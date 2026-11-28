@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-27T16:20:25.369Z",
+  "generatedAt": "2026-11-28T15:13:57.689Z",
   "defaultSize": 512,
   "assetBase": "https://assets.football-logos.cc/logos",
   "countries": [
@@ -548,7 +548,7 @@
       "iso2": "DE",
       "name": "Germany",
       "defaultLeague": "bundesliga",
-      "clubCount": 396
+      "clubCount": 397
     },
     {
       "slug": "ghana",
@@ -569,7 +569,7 @@
       "iso2": "GR",
       "name": "Greece",
       "defaultLeague": "super-league-1",
-      "clubCount": 109
+      "clubCount": 110
     },
     {
       "slug": "greenland",
@@ -590,7 +590,7 @@
       "iso2": "GP",
       "name": "Guadeloupe",
       "defaultLeague": "guadeloupe-national-team",
-      "clubCount": 0
+      "clubCount": 1
     },
     {
       "slug": "guam",
@@ -716,7 +716,7 @@
       "iso2": "JP",
       "name": "Japan",
       "defaultLeague": "j-league",
-      "clubCount": 62
+      "clubCount": 63
     },
     {
       "slug": "jordan",
@@ -912,7 +912,7 @@
       "iso2": "MX",
       "name": "Mexico",
       "defaultLeague": "liga-mx",
-      "clubCount": 65
+      "clubCount": 66
     },
     {
       "slug": "moldova",
@@ -1608,5 +1608,5 @@
       "clubCount": 1
     }
   ],
-  "contentHash": "8760454901cf692f"
+  "contentHash": "3dc99acd3dddc53d"
 }

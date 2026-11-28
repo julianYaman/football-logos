@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-11T13:46:16.002Z",
+  "generatedAt": "2026-11-28T15:13:57.689Z",
   "country": {
     "slug": "japan",
     "iso2": "JP",
@@ -401,6 +401,12 @@
         "league": "j-league",
         "name": "Tokyo 23 FC",
         "hash": "0c22cae2"
+      },
+      "nojima-stella-kanagawa-sagamihara": {
+        "slug": "nojima-stella-kanagawa-sagamihara",
+        "league": "j-league",
+        "name": "Nojima Stella Kanagawa Sagamihara",
+        "hash": "1712285a"
       }
     }
   }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-27T16:20:25.369Z",
+  "generatedAt": "2026-11-28T15:13:57.689Z",
   "defaultSize": 512,
   "assetBase": "https://assets.football-logos.cc/logos",
   "countries": {
@@ -14914,6 +14914,12 @@
           "league": "bundesliga",
           "name": "TSV Kornburg",
           "hash": "4d14d2fb"
+        },
+        "1-ffc-turbine-potsdam": {
+          "slug": "1-ffc-turbine-potsdam",
+          "league": "bundesliga",
+          "name": "1. FFC Turbine Potsdam",
+          "hash": "fc619914"
         }
       }
     },
@@ -15811,6 +15817,12 @@
           "league": "super-league-1",
           "name": "Pamisos Messini",
           "hash": "54dca320"
+        },
+        "acharnaiikos": {
+          "slug": "acharnaiikos",
+          "league": "super-league-1",
+          "name": "Acharnaiikos",
+          "hash": "5eebb49a"
         }
       }
     },
@@ -15857,7 +15869,14 @@
           "code": "GP"
         }
       },
-      "clubs": {}
+      "clubs": {
+        "la-gauloise-de-basse-terre": {
+          "slug": "la-gauloise-de-basse-terre",
+          "league": "guadeloupe-national-team",
+          "name": "La Gauloise de Basse-Terre",
+          "hash": "94d2405d"
+        }
+      }
     },
     "guam": {
       "slug": "guam",
@@ -19939,6 +19958,12 @@
           "league": "j-league",
           "name": "Tokyo 23 FC",
           "hash": "0c22cae2"
+        },
+        "nojima-stella-kanagawa-sagamihara": {
+          "slug": "nojima-stella-kanagawa-sagamihara",
+          "league": "j-league",
+          "name": "Nojima Stella Kanagawa Sagamihara",
+          "hash": "1712285a"
         }
       }
     },
@@ -21622,6 +21647,12 @@
           "league": "liga-mx",
           "name": "Tritones Vallarta MFC",
           "hash": "8b8d08a2"
+        },
+        "zacatepec": {
+          "slug": "zacatepec",
+          "league": "liga-mx",
+          "name": "Zacatepec",
+          "hash": "9b94bede"
         }
       }
     },
@@ -33772,5 +33803,5 @@
       "clubs": {}
     }
   },
-  "contentHash": "8760454901cf692f"
+  "contentHash": "3dc99acd3dddc53d"
 }
