@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T15:13:57.689Z",
+  "generatedAt": "2026-11-29T15:16:10.746Z",
   "country": {
     "slug": "greece",
     "iso2": "GR",
@@ -684,6 +684,12 @@
         "league": "super-league-1",
         "name": "Acharnaiikos",
         "hash": "5eebb49a"
+      },
+      "thesprotos": {
+        "slug": "thesprotos",
+        "league": "super-league-1",
+        "name": "Thesprotos",
+        "hash": "835eae1e"
       }
     }
   }

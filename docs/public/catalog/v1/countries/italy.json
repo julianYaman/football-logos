@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-27T16:20:25.369Z",
+  "generatedAt": "2026-11-29T15:16:10.746Z",
   "country": {
     "slug": "italy",
     "iso2": "IT",
@@ -1863,6 +1863,30 @@
         "league": "serie-a",
         "name": "Puteolana 1902",
         "hash": "44427b36"
+      },
+      "casoria-calcio": {
+        "slug": "casoria-calcio",
+        "league": "serie-a",
+        "name": "Casoria Calcio",
+        "hash": "8a906768"
+      },
+      "salernum-baronissi": {
+        "slug": "salernum-baronissi",
+        "league": "serie-a",
+        "name": "Salernum Baronissi",
+        "hash": "dc251b8d"
+      },
+      "nuorese-calcio": {
+        "slug": "nuorese-calcio",
+        "league": "serie-a",
+        "name": "Nuorese Calcio",
+        "hash": "71dd6f9c"
+      },
+      "brilla-campi": {
+        "slug": "brilla-campi",
+        "league": "serie-a",
+        "name": "Brilla Campi",
+        "hash": "3cac0694"
       }
     }
   }

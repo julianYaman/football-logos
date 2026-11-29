@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T15:13:57.689Z",
+  "generatedAt": "2026-11-29T15:16:10.746Z",
   "defaultSize": 512,
   "assetBase": "https://assets.football-logos.cc/logos",
   "countries": {
@@ -14920,6 +14920,24 @@
           "league": "bundesliga",
           "name": "1. FFC Turbine Potsdam",
           "hash": "fc619914"
+        },
+        "fsv-spandauer-kickers": {
+          "slug": "fsv-spandauer-kickers",
+          "league": "bundesliga",
+          "name": "FSV Spandauer Kickers",
+          "hash": "59171eb5"
+        },
+        "spvg-olpe": {
+          "slug": "spvg-olpe",
+          "league": "bundesliga",
+          "name": "SpVg Olpe",
+          "hash": "8f90918d"
+        },
+        "sv-stahl-thale": {
+          "slug": "sv-stahl-thale",
+          "league": "bundesliga",
+          "name": "SV Stahl Thale",
+          "hash": "79ae2df1"
         }
       }
     },
@@ -15823,6 +15841,12 @@
           "league": "super-league-1",
           "name": "Acharnaiikos",
           "hash": "5eebb49a"
+        },
+        "thesprotos": {
+          "slug": "thesprotos",
+          "league": "super-league-1",
+          "name": "Thesprotos",
+          "hash": "835eae1e"
         }
       }
     },
@@ -19497,6 +19521,30 @@
           "league": "serie-a",
           "name": "Puteolana 1902",
           "hash": "44427b36"
+        },
+        "casoria-calcio": {
+          "slug": "casoria-calcio",
+          "league": "serie-a",
+          "name": "Casoria Calcio",
+          "hash": "8a906768"
+        },
+        "salernum-baronissi": {
+          "slug": "salernum-baronissi",
+          "league": "serie-a",
+          "name": "Salernum Baronissi",
+          "hash": "dc251b8d"
+        },
+        "nuorese-calcio": {
+          "slug": "nuorese-calcio",
+          "league": "serie-a",
+          "name": "Nuorese Calcio",
+          "hash": "71dd6f9c"
+        },
+        "brilla-campi": {
+          "slug": "brilla-campi",
+          "league": "serie-a",
+          "name": "Brilla Campi",
+          "hash": "3cac0694"
         }
       }
     },
@@ -21653,6 +21701,12 @@
           "league": "liga-mx",
           "name": "Zacatepec",
           "hash": "9b94bede"
+        },
+        "chapulineros-de-oaxaca": {
+          "slug": "chapulineros-de-oaxaca",
+          "league": "liga-mx",
+          "name": "Chapulineros de Oaxaca",
+          "hash": "816583d2"
         }
       }
     },
@@ -29796,6 +29850,12 @@
           "league": "allsvenskan",
           "name": "IK Uppsala Fotboll",
           "hash": "64e7bd62"
+        },
+        "eskilstuna-united-dff": {
+          "slug": "eskilstuna-united-dff",
+          "league": "allsvenskan",
+          "name": "Eskilstuna United DFF",
+          "hash": "9392059c"
         }
       }
     },
@@ -33803,5 +33863,5 @@
       "clubs": {}
     }
   },
-  "contentHash": "3dc99acd3dddc53d"
+  "contentHash": "4be9770a3c307c64"
 }

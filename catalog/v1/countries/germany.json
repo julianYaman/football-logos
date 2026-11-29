@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T15:13:57.689Z",
+  "generatedAt": "2026-11-29T15:16:10.746Z",
   "country": {
     "slug": "germany",
     "iso2": "DE",
@@ -2452,6 +2452,24 @@
         "league": "bundesliga",
         "name": "1. FFC Turbine Potsdam",
         "hash": "fc619914"
+      },
+      "fsv-spandauer-kickers": {
+        "slug": "fsv-spandauer-kickers",
+        "league": "bundesliga",
+        "name": "FSV Spandauer Kickers",
+        "hash": "59171eb5"
+      },
+      "spvg-olpe": {
+        "slug": "spvg-olpe",
+        "league": "bundesliga",
+        "name": "SpVg Olpe",
+        "hash": "8f90918d"
+      },
+      "sv-stahl-thale": {
+        "slug": "sv-stahl-thale",
+        "league": "bundesliga",
+        "name": "SV Stahl Thale",
+        "hash": "79ae2df1"
       }
     }
   }
