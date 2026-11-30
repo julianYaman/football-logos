@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2026-11-30T18:41:08.246Z",
   "country": {
     "slug": "el-salvador",
     "iso2": "SV",
@@ -19,6 +19,37 @@
         "hash": "e83f7e3c"
       }
     },
-    "clubs": {}
+    "clubs": {
+      "cd-fas": {
+        "slug": "cd-fas",
+        "league": "el-salvador-national-team",
+        "name": "CD FAS",
+        "hash": "d91a8ce3"
+      },
+      "alianza-fc": {
+        "slug": "alianza-fc",
+        "league": "el-salvador-national-team",
+        "name": "Alianza FC",
+        "hash": "aa237eeb"
+      },
+      "cd-aguila": {
+        "slug": "cd-aguila",
+        "league": "el-salvador-national-team",
+        "name": "CD Águila",
+        "hash": "eb614dd3"
+      },
+      "luis-angel-firpo": {
+        "slug": "luis-angel-firpo",
+        "league": "el-salvador-national-team",
+        "name": "CD Luis Ángel Firpo",
+        "hash": "0964c885"
+      },
+      "isidro-metapan": {
+        "slug": "isidro-metapan",
+        "league": "el-salvador-national-team",
+        "name": "AD Isidro Metapán",
+        "hash": "06037497"
+      }
+    }
   }
 }

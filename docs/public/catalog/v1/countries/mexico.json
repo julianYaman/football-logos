@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T15:16:10.746Z",
+  "generatedAt": "2026-11-30T18:41:08.246Z",
   "country": {
     "slug": "mexico",
     "iso2": "MX",
@@ -431,6 +431,12 @@
         "league": "liga-mx",
         "name": "Chapulineros de Oaxaca",
         "hash": "816583d2"
+      },
+      "deportiva-venados": {
+        "slug": "deportiva-venados",
+        "league": "liga-mx",
+        "name": "Deportiva Venados",
+        "hash": "ada85c89"
       }
     }
   }

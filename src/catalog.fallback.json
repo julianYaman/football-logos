@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T15:16:10.746Z",
+  "generatedAt": "2026-11-30T18:41:08.246Z",
   "defaultSize": 512,
   "assetBase": "https://assets.football-logos.cc/logos",
   "countries": {
@@ -5125,6 +5125,12 @@
           "name": "Halifax Tides FC",
           "hash": "23b72414",
           "league": ""
+        },
+        "montreal-roses-fc": {
+          "slug": "montreal-roses-fc",
+          "league": "canadian-premier-league",
+          "name": "Montréal Roses FC",
+          "hash": "844213a4"
         }
       }
     },
@@ -7332,7 +7338,38 @@
           "hash": "e83f7e3c"
         }
       },
-      "clubs": {}
+      "clubs": {
+        "cd-fas": {
+          "slug": "cd-fas",
+          "league": "el-salvador-national-team",
+          "name": "CD FAS",
+          "hash": "d91a8ce3"
+        },
+        "alianza-fc": {
+          "slug": "alianza-fc",
+          "league": "el-salvador-national-team",
+          "name": "Alianza FC",
+          "hash": "aa237eeb"
+        },
+        "cd-aguila": {
+          "slug": "cd-aguila",
+          "league": "el-salvador-national-team",
+          "name": "CD Águila",
+          "hash": "eb614dd3"
+        },
+        "luis-angel-firpo": {
+          "slug": "luis-angel-firpo",
+          "league": "el-salvador-national-team",
+          "name": "CD Luis Ángel Firpo",
+          "hash": "0964c885"
+        },
+        "isidro-metapan": {
+          "slug": "isidro-metapan",
+          "league": "el-salvador-national-team",
+          "name": "AD Isidro Metapán",
+          "hash": "06037497"
+        }
+      }
     },
     "england": {
       "slug": "england",
@@ -14938,6 +14975,12 @@
           "league": "bundesliga",
           "name": "SV Stahl Thale",
           "hash": "79ae2df1"
+        },
+        "1-fc-nordenham": {
+          "slug": "1-fc-nordenham",
+          "league": "bundesliga",
+          "name": "1. FC Nordenham",
+          "hash": "25680031"
         }
       }
     },
@@ -15847,6 +15890,18 @@
           "league": "super-league-1",
           "name": "Thesprotos",
           "hash": "835eae1e"
+        },
+        "aris-palaiochori": {
+          "slug": "aris-palaiochori",
+          "league": "super-league-1",
+          "name": "Aris Palaiochori",
+          "hash": "cfdadd66"
+        },
+        "elpida-tripolis": {
+          "slug": "elpida-tripolis",
+          "league": "super-league-1",
+          "name": "Elpida Tripolis",
+          "hash": "2b58f825"
         }
       }
     },
@@ -16092,7 +16147,7 @@
         "liga-nacional-de-futbol-de-honduras": {
           "slug": "liga-nacional-de-futbol-de-honduras",
           "name": "Liga Hondubet",
-          "hash": "d46e86e7"
+          "hash": "874f3ce1"
         }
       },
       "clubs": {
@@ -16149,6 +16204,12 @@
           "league": "honduras-national-team",
           "name": "Real España",
           "hash": "7c362f92"
+        },
+        "olancho-fc": {
+          "slug": "olancho-fc",
+          "league": "honduras-national-team",
+          "name": "Olancho FC",
+          "hash": "11f4260e"
         }
       }
     },
@@ -19545,6 +19606,24 @@
           "league": "serie-a",
           "name": "Brilla Campi",
           "hash": "3cac0694"
+        },
+        "us-tempio": {
+          "slug": "us-tempio",
+          "league": "serie-a",
+          "name": "US Tempio",
+          "hash": "0610c6f9"
+        },
+        "atletico-acquaviva": {
+          "slug": "atletico-acquaviva",
+          "league": "serie-a",
+          "name": "Atletico Acquaviva",
+          "hash": "1fb5b9b4"
+        },
+        "santa-maria-la-carita": {
+          "slug": "santa-maria-la-carita",
+          "league": "serie-a",
+          "name": "Santa Maria la Carità",
+          "hash": "440fd2d7"
         }
       }
     },
@@ -21707,6 +21786,12 @@
           "league": "liga-mx",
           "name": "Chapulineros de Oaxaca",
           "hash": "816583d2"
+        },
+        "deportiva-venados": {
+          "slug": "deportiva-venados",
+          "league": "liga-mx",
+          "name": "Deportiva Venados",
+          "hash": "ada85c89"
         }
       }
     },
@@ -23050,7 +23135,20 @@
           "code": "NI"
         }
       },
-      "clubs": {}
+      "clubs": {
+        "real-esteli": {
+          "slug": "real-esteli",
+          "league": "nicaragua-national-team",
+          "name": "Real Estelí FC",
+          "hash": "df1f2f5c"
+        },
+        "diriangen-fc": {
+          "slug": "diriangen-fc",
+          "league": "nicaragua-national-team",
+          "name": "Diriangén FC",
+          "hash": "056d86b2"
+        }
+      }
     },
     "niger": {
       "slug": "niger",
@@ -33863,5 +33961,5 @@
       "clubs": {}
     }
   },
-  "contentHash": "4be9770a3c307c64"
+  "contentHash": "90f1b6ff9d7b66c6"
 }

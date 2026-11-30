@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2026-11-30T18:41:08.246Z",
   "country": {
     "slug": "nicaragua",
     "iso2": "NI",
@@ -14,6 +14,19 @@
         "code": "NI"
       }
     },
-    "clubs": {}
+    "clubs": {
+      "real-esteli": {
+        "slug": "real-esteli",
+        "league": "nicaragua-national-team",
+        "name": "Real Estelí FC",
+        "hash": "df1f2f5c"
+      },
+      "diriangen-fc": {
+        "slug": "diriangen-fc",
+        "league": "nicaragua-national-team",
+        "name": "Diriangén FC",
+        "hash": "056d86b2"
+      }
+    }
   }
 }

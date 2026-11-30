@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T15:16:10.746Z",
+  "generatedAt": "2026-11-30T18:41:08.246Z",
   "defaultSize": 512,
   "assetBase": "https://assets.football-logos.cc/logos",
   "countries": [
@@ -268,7 +268,7 @@
       "iso2": "CA",
       "name": "Canada",
       "defaultLeague": "canadian-premier-league",
-      "clubCount": 12
+      "clubCount": 13
     },
     {
       "slug": "catalonia",
@@ -443,7 +443,7 @@
       "iso2": "SV",
       "name": "El Salvador",
       "defaultLeague": "el-salvador-national-team",
-      "clubCount": 0
+      "clubCount": 5
     },
     {
       "slug": "england",
@@ -548,7 +548,7 @@
       "iso2": "DE",
       "name": "Germany",
       "defaultLeague": "bundesliga",
-      "clubCount": 400
+      "clubCount": 401
     },
     {
       "slug": "ghana",
@@ -569,7 +569,7 @@
       "iso2": "GR",
       "name": "Greece",
       "defaultLeague": "super-league-1",
-      "clubCount": 111
+      "clubCount": 113
     },
     {
       "slug": "greenland",
@@ -639,7 +639,7 @@
       "iso2": "HN",
       "name": "Honduras",
       "defaultLeague": "honduras-national-team",
-      "clubCount": 9
+      "clubCount": 10
     },
     {
       "slug": "hong-kong",
@@ -702,7 +702,7 @@
       "iso2": "IT",
       "name": "Italy",
       "defaultLeague": "serie-a",
-      "clubCount": 308
+      "clubCount": 311
     },
     {
       "slug": "jamaica",
@@ -912,7 +912,7 @@
       "iso2": "MX",
       "name": "Mexico",
       "defaultLeague": "liga-mx",
-      "clubCount": 67
+      "clubCount": 68
     },
     {
       "slug": "moldova",
@@ -1010,7 +1010,7 @@
       "iso2": "NI",
       "name": "Nicaragua",
       "defaultLeague": "nicaragua-national-team",
-      "clubCount": 0
+      "clubCount": 2
     },
     {
       "slug": "niger",
@@ -1608,5 +1608,5 @@
       "clubCount": 1
     }
   ],
-  "contentHash": "4be9770a3c307c64"
+  "contentHash": "90f1b6ff9d7b66c6"
 }
