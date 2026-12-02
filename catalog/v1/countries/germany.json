@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T18:41:08.246Z",
+  "generatedAt": "2026-12-02T01:34:39.301Z",
   "country": {
     "slug": "germany",
     "iso2": "DE",
@@ -2476,6 +2476,24 @@
         "league": "bundesliga",
         "name": "1. FC Nordenham",
         "hash": "25680031"
+      },
+      "bielefelder-tg": {
+        "slug": "bielefelder-tg",
+        "league": "bundesliga",
+        "name": "Bielefelder TG",
+        "hash": "f170c09d"
+      },
+      "sc-poppenbuttel": {
+        "slug": "sc-poppenbuttel",
+        "league": "bundesliga",
+        "name": "SC Poppenbüttel",
+        "hash": "a2f8e4ff"
+      },
+      "vfb-friedrichshafen": {
+        "slug": "vfb-friedrichshafen",
+        "league": "bundesliga",
+        "name": "VfB Friedrichshafen",
+        "hash": "c493927f"
       }
     }
   }

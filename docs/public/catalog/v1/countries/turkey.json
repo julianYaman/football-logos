@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-27T16:20:25.369Z",
+  "generatedAt": "2026-12-02T01:34:39.301Z",
   "country": {
     "slug": "turkey",
     "iso2": "TR",
@@ -674,6 +674,12 @@
         "league": "super-lig",
         "name": "Balıkesirspor",
         "hash": "5e3288e2"
+      },
+      "ferikoy-sk": {
+        "slug": "ferikoy-sk",
+        "league": "super-lig",
+        "name": "Feriköy SK",
+        "hash": "b73f280b"
       }
     }
   }

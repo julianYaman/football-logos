@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T18:41:08.246Z",
+  "generatedAt": "2026-12-02T01:34:39.301Z",
   "defaultSize": 512,
   "assetBase": "https://assets.football-logos.cc/logos",
   "countries": {
@@ -1645,6 +1645,12 @@
           "league": "a-league",
           "name": "Sutherland Sharks FC",
           "hash": "2452730c"
+        },
+        "bankstown-united-fc": {
+          "slug": "bankstown-united-fc",
+          "league": "a-league",
+          "name": "Bankstown United FC",
+          "hash": "c4fedd4e"
         }
       }
     },
@@ -14981,6 +14987,24 @@
           "league": "bundesliga",
           "name": "1. FC Nordenham",
           "hash": "25680031"
+        },
+        "bielefelder-tg": {
+          "slug": "bielefelder-tg",
+          "league": "bundesliga",
+          "name": "Bielefelder TG",
+          "hash": "f170c09d"
+        },
+        "sc-poppenbuttel": {
+          "slug": "sc-poppenbuttel",
+          "league": "bundesliga",
+          "name": "SC Poppenbüttel",
+          "hash": "a2f8e4ff"
+        },
+        "vfb-friedrichshafen": {
+          "slug": "vfb-friedrichshafen",
+          "league": "bundesliga",
+          "name": "VfB Friedrichshafen",
+          "hash": "c493927f"
         }
       }
     },
@@ -15902,6 +15926,12 @@
           "league": "super-league-1",
           "name": "Elpida Tripolis",
           "hash": "2b58f825"
+        },
+        "aek-tripolis": {
+          "slug": "aek-tripolis",
+          "league": "super-league-1",
+          "name": "AEK Tripolis",
+          "hash": "10d18d79"
         }
       }
     },
@@ -21792,6 +21822,12 @@
           "league": "liga-mx",
           "name": "Deportiva Venados",
           "hash": "ada85c89"
+        },
+        "inter-playa-del-carmen": {
+          "slug": "inter-playa-del-carmen",
+          "league": "liga-mx",
+          "name": "Inter Playa del Carmen",
+          "hash": "5747b5b3"
         }
       }
     },
@@ -31379,6 +31415,12 @@
           "league": "super-lig",
           "name": "Balıkesirspor",
           "hash": "5e3288e2"
+        },
+        "ferikoy-sk": {
+          "slug": "ferikoy-sk",
+          "league": "super-lig",
+          "name": "Feriköy SK",
+          "hash": "b73f280b"
         }
       }
     },
@@ -33961,5 +34003,5 @@
       "clubs": {}
     }
   },
-  "contentHash": "90f1b6ff9d7b66c6"
+  "contentHash": "de6b7a10ef26f7aa"
 }
