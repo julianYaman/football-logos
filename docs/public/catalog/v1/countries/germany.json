@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T01:34:39.301Z",
+  "generatedAt": "2026-12-03T06:33:27.296Z",
   "country": {
     "slug": "germany",
     "iso2": "DE",
@@ -2494,6 +2494,18 @@
         "league": "bundesliga",
         "name": "VfB Friedrichshafen",
         "hash": "c493927f"
+      },
+      "sv-polizei-hamburg": {
+        "slug": "sv-polizei-hamburg",
+        "league": "bundesliga",
+        "name": "SV Polizei Hamburg",
+        "hash": "ec28de36"
+      },
+      "tsv-weisstal": {
+        "slug": "tsv-weisstal",
+        "league": "bundesliga",
+        "name": "TSV Weißtal",
+        "hash": "9b3fbc95"
       }
     }
   }

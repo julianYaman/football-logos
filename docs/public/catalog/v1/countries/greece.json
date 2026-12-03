@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T01:34:39.301Z",
+  "generatedAt": "2026-12-03T06:33:27.296Z",
   "country": {
     "slug": "greece",
     "iso2": "GR",
@@ -708,6 +708,18 @@
         "league": "super-league-1",
         "name": "AEK Tripolis",
         "hash": "10d18d79"
+      },
+      "episkopi": {
+        "slug": "episkopi",
+        "league": "super-league-1",
+        "name": "Episkopi",
+        "hash": "9d057c8c"
+      },
+      "panthrakikos": {
+        "slug": "panthrakikos",
+        "league": "super-league-1",
+        "name": "Panthrakikos",
+        "hash": "13271a46"
       }
     }
   }

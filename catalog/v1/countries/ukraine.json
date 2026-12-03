@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2026-12-03T06:33:27.296Z",
   "country": {
     "slug": "ukraine",
     "iso2": "UA",
@@ -234,6 +234,12 @@
         "name": "Minaj",
         "hash": "7a186e97",
         "league": ""
+      },
+      "skala-1911": {
+        "slug": "skala-1911",
+        "league": "ukrainian-premier-league",
+        "name": "Skala 1911 Stryi",
+        "hash": "8e612e6b"
       }
     }
   }

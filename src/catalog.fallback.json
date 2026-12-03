@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T01:34:39.301Z",
+  "generatedAt": "2026-12-03T06:33:27.296Z",
   "defaultSize": 512,
   "assetBase": "https://assets.football-logos.cc/logos",
   "countries": {
@@ -15005,6 +15005,18 @@
           "league": "bundesliga",
           "name": "VfB Friedrichshafen",
           "hash": "c493927f"
+        },
+        "sv-polizei-hamburg": {
+          "slug": "sv-polizei-hamburg",
+          "league": "bundesliga",
+          "name": "SV Polizei Hamburg",
+          "hash": "ec28de36"
+        },
+        "tsv-weisstal": {
+          "slug": "tsv-weisstal",
+          "league": "bundesliga",
+          "name": "TSV Weißtal",
+          "hash": "9b3fbc95"
         }
       }
     },
@@ -15932,6 +15944,18 @@
           "league": "super-league-1",
           "name": "AEK Tripolis",
           "hash": "10d18d79"
+        },
+        "episkopi": {
+          "slug": "episkopi",
+          "league": "super-league-1",
+          "name": "Episkopi",
+          "hash": "9d057c8c"
+        },
+        "panthrakikos": {
+          "slug": "panthrakikos",
+          "league": "super-league-1",
+          "name": "Panthrakikos",
+          "hash": "13271a46"
         }
       }
     },
@@ -20121,6 +20145,12 @@
           "league": "j-league",
           "name": "Nojima Stella Kanagawa Sagamihara",
           "hash": "1712285a"
+        },
+        "chifure-as-elfen-saitama": {
+          "slug": "chifure-as-elfen-saitama",
+          "league": "j-league",
+          "name": "Chifure AS Elfen Saitama",
+          "hash": "700f5a8a"
         }
       }
     },
@@ -21828,6 +21858,12 @@
           "league": "liga-mx",
           "name": "Inter Playa del Carmen",
           "hash": "5747b5b3"
+        },
+        "jaguares-fc": {
+          "slug": "jaguares-fc",
+          "league": "liga-mx",
+          "name": "Jaguares FC",
+          "hash": "41065279"
         }
       }
     },
@@ -23339,6 +23375,12 @@
           "name": "Wikki Tourists",
           "hash": "be5e0cdb",
           "league": "nigeria-premier-football-league"
+        },
+        "heartland": {
+          "slug": "heartland",
+          "league": "nigeria-premier-football-league",
+          "name": "Heartland",
+          "hash": "f0d85e73"
         }
       }
     },
@@ -31841,6 +31883,12 @@
           "name": "Minaj",
           "hash": "7a186e97",
           "league": ""
+        },
+        "skala-1911": {
+          "slug": "skala-1911",
+          "league": "ukrainian-premier-league",
+          "name": "Skala 1911 Stryi",
+          "hash": "8e612e6b"
         }
       }
     },
@@ -34003,5 +34051,5 @@
       "clubs": {}
     }
   },
-  "contentHash": "de6b7a10ef26f7aa"
+  "contentHash": "822504fd78ad8c49"
 }

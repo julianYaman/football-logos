@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T01:34:39.301Z",
+  "generatedAt": "2026-12-03T06:33:27.296Z",
   "defaultSize": 512,
   "assetBase": "https://assets.football-logos.cc/logos",
   "countries": [
@@ -548,7 +548,7 @@
       "iso2": "DE",
       "name": "Germany",
       "defaultLeague": "bundesliga",
-      "clubCount": 404
+      "clubCount": 406
     },
     {
       "slug": "ghana",
@@ -569,7 +569,7 @@
       "iso2": "GR",
       "name": "Greece",
       "defaultLeague": "super-league-1",
-      "clubCount": 114
+      "clubCount": 116
     },
     {
       "slug": "greenland",
@@ -716,7 +716,7 @@
       "iso2": "JP",
       "name": "Japan",
       "defaultLeague": "j-league",
-      "clubCount": 63
+      "clubCount": 64
     },
     {
       "slug": "jordan",
@@ -912,7 +912,7 @@
       "iso2": "MX",
       "name": "Mexico",
       "defaultLeague": "liga-mx",
-      "clubCount": 69
+      "clubCount": 70
     },
     {
       "slug": "moldova",
@@ -1024,7 +1024,7 @@
       "iso2": "NG",
       "name": "Nigeria",
       "defaultLeague": "nigeria-premier-football-league",
-      "clubCount": 20
+      "clubCount": 21
     },
     {
       "slug": "north-korea",
@@ -1514,7 +1514,7 @@
       "iso2": "UA",
       "name": "Ukraine",
       "defaultLeague": "ukrainian-premier-league",
-      "clubCount": 35
+      "clubCount": 36
     },
     {
       "slug": "uae",
@@ -1608,5 +1608,5 @@
       "clubCount": 1
     }
   ],
-  "contentHash": "de6b7a10ef26f7aa"
+  "contentHash": "822504fd78ad8c49"
 }

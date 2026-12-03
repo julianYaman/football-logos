@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2026-12-03T06:33:27.296Z",
   "country": {
     "slug": "nigeria",
     "iso2": "NG",
@@ -139,6 +139,12 @@
         "name": "Wikki Tourists",
         "hash": "be5e0cdb",
         "league": "nigeria-premier-football-league"
+      },
+      "heartland": {
+        "slug": "heartland",
+        "league": "nigeria-premier-football-league",
+        "name": "Heartland",
+        "hash": "f0d85e73"
       }
     }
   }

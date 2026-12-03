@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T15:13:57.689Z",
+  "generatedAt": "2026-12-03T06:33:27.296Z",
   "country": {
     "slug": "japan",
     "iso2": "JP",
@@ -407,6 +407,12 @@
         "league": "j-league",
         "name": "Nojima Stella Kanagawa Sagamihara",
         "hash": "1712285a"
+      },
+      "chifure-as-elfen-saitama": {
+        "slug": "chifure-as-elfen-saitama",
+        "league": "j-league",
+        "name": "Chifure AS Elfen Saitama",
+        "hash": "700f5a8a"
       }
     }
   }
