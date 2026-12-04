@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T18:41:08.246Z",
+  "generatedAt": "2026-12-04T14:30:15.491Z",
   "country": {
     "slug": "italy",
     "iso2": "IT",
@@ -1905,6 +1905,30 @@
         "league": "serie-a",
         "name": "Santa Maria la Carità",
         "hash": "440fd2d7"
+      },
+      "eccellenza": {
+        "slug": "eccellenza",
+        "league": "serie-a",
+        "name": "Eccellenza",
+        "hash": "91510c2b"
+      },
+      "promozione": {
+        "slug": "promozione",
+        "league": "serie-a",
+        "name": "Promozione",
+        "hash": "4d57d337"
+      },
+      "us-agropoli": {
+        "slug": "us-agropoli",
+        "league": "serie-a",
+        "name": "US Agropoli",
+        "hash": "c4907074"
+      },
+      "polisportiva-santa-maria": {
+        "slug": "polisportiva-santa-maria",
+        "league": "serie-a",
+        "name": "Polisportiva Santa Maria",
+        "hash": "002790d9"
       }
     }
   }

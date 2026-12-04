@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-27T16:20:25.369Z",
+  "generatedAt": "2026-12-04T14:30:15.491Z",
   "country": {
     "slug": "portugal",
     "iso2": "PT",
@@ -963,6 +963,12 @@
         "league": "primeira-liga",
         "name": "Supertaça Cândido de Oliveira",
         "hash": "f93b3d75"
+      },
+      "aguias-da-musgueira": {
+        "slug": "aguias-da-musgueira",
+        "league": "primeira-liga",
+        "name": "Águias da Musgueira",
+        "hash": "4b261731"
       }
     }
   }

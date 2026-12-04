@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T06:33:27.296Z",
+  "generatedAt": "2026-12-04T14:30:15.491Z",
   "defaultSize": 512,
   "assetBase": "https://assets.football-logos.cc/logos",
   "countries": [
@@ -513,7 +513,7 @@
       "iso2": "FR",
       "name": "France",
       "defaultLeague": "ligue-1",
-      "clubCount": 371
+      "clubCount": 372
     },
     {
       "slug": "french-guiana",
@@ -548,7 +548,7 @@
       "iso2": "DE",
       "name": "Germany",
       "defaultLeague": "bundesliga",
-      "clubCount": 406
+      "clubCount": 414
     },
     {
       "slug": "ghana",
@@ -569,7 +569,7 @@
       "iso2": "GR",
       "name": "Greece",
       "defaultLeague": "super-league-1",
-      "clubCount": 116
+      "clubCount": 119
     },
     {
       "slug": "greenland",
@@ -702,7 +702,7 @@
       "iso2": "IT",
       "name": "Italy",
       "defaultLeague": "serie-a",
-      "clubCount": 311
+      "clubCount": 315
     },
     {
       "slug": "jamaica",
@@ -716,14 +716,14 @@
       "iso2": "JP",
       "name": "Japan",
       "defaultLeague": "j-league",
-      "clubCount": 64
+      "clubCount": 65
     },
     {
       "slug": "jordan",
       "iso2": "JO",
       "name": "Jordan",
       "defaultLeague": "jordan-national-team",
-      "clubCount": 5
+      "clubCount": 6
     },
     {
       "slug": "kazakhstan",
@@ -912,7 +912,7 @@
       "iso2": "MX",
       "name": "Mexico",
       "defaultLeague": "liga-mx",
-      "clubCount": 70
+      "clubCount": 72
     },
     {
       "slug": "moldova",
@@ -1024,7 +1024,7 @@
       "iso2": "NG",
       "name": "Nigeria",
       "defaultLeague": "nigeria-premier-football-league",
-      "clubCount": 21
+      "clubCount": 22
     },
     {
       "slug": "north-korea",
@@ -1136,7 +1136,7 @@
       "iso2": "PT",
       "name": "Portugal",
       "defaultLeague": "primeira-liga",
-      "clubCount": 154
+      "clubCount": 155
     },
     {
       "slug": "puerto-rico",
@@ -1374,7 +1374,7 @@
       "iso2": "SE",
       "name": "Sweden",
       "defaultLeague": "allsvenskan",
-      "clubCount": 69
+      "clubCount": 70
     },
     {
       "slug": "switzerland",
@@ -1472,14 +1472,14 @@
       "iso2": "TR",
       "name": "Turkey",
       "defaultLeague": "super-lig",
-      "clubCount": 106
+      "clubCount": 107
     },
     {
       "slug": "turkmenistan",
       "iso2": "TM",
       "name": "Turkmenistan",
       "defaultLeague": "turkmenistan-national-team",
-      "clubCount": 0
+      "clubCount": 3
     },
     {
       "slug": "turks-and-caicos-islands",
@@ -1514,7 +1514,7 @@
       "iso2": "UA",
       "name": "Ukraine",
       "defaultLeague": "ukrainian-premier-league",
-      "clubCount": 36
+      "clubCount": 37
     },
     {
       "slug": "uae",
@@ -1608,5 +1608,5 @@
       "clubCount": 1
     }
   ],
-  "contentHash": "822504fd78ad8c49"
+  "contentHash": "9b3526c3c6c81e76"
 }

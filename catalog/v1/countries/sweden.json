@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T15:16:10.746Z",
+  "generatedAt": "2026-12-04T14:30:15.491Z",
   "country": {
     "slug": "sweden",
     "iso2": "SE",
@@ -438,6 +438,12 @@
         "league": "allsvenskan",
         "name": "Eskilstuna United DFF",
         "hash": "9392059c"
+      },
+      "vaxjo-dff": {
+        "slug": "vaxjo-dff",
+        "league": "allsvenskan",
+        "name": "Växjö DFF",
+        "hash": "50d91666"
       }
     }
   }

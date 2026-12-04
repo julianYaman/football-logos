@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T06:33:27.296Z",
+  "generatedAt": "2026-12-04T14:30:15.491Z",
   "country": {
     "slug": "greece",
     "iso2": "GR",
@@ -720,6 +720,24 @@
         "league": "super-league-1",
         "name": "Panthrakikos",
         "hash": "13271a46"
+      },
+      "doxa-drama": {
+        "slug": "doxa-drama",
+        "league": "super-league-1",
+        "name": "Doxa Drama",
+        "hash": "aee57a75"
+      },
+      "almyros": {
+        "slug": "almyros",
+        "league": "super-league-1",
+        "name": "Almyros",
+        "hash": "6d84635b"
+      },
+      "kastoria": {
+        "slug": "kastoria",
+        "league": "super-league-1",
+        "name": "Kastoria",
+        "hash": "d81fed2a"
       }
     }
   }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T06:33:27.296Z",
+  "generatedAt": "2026-12-04T14:30:15.491Z",
   "country": {
     "slug": "germany",
     "iso2": "DE",
@@ -2506,6 +2506,54 @@
         "league": "bundesliga",
         "name": "TSV Weißtal",
         "hash": "9b3fbc95"
+      },
+      "sc-hessen-dreieich": {
+        "slug": "sc-hessen-dreieich",
+        "league": "bundesliga",
+        "name": "SC Hessen Dreieich",
+        "hash": "43bb1d55"
+      },
+      "sc-westend-1901": {
+        "slug": "sc-westend-1901",
+        "league": "bundesliga",
+        "name": "SC Westend 1901",
+        "hash": "fdd818b7"
+      },
+      "sv-schermbeck": {
+        "slug": "sv-schermbeck",
+        "league": "bundesliga",
+        "name": "SV Schermbeck",
+        "hash": "9c19ec2d"
+      },
+      "vfb-speldorf": {
+        "slug": "vfb-speldorf",
+        "league": "bundesliga",
+        "name": "VfB Speldorf",
+        "hash": "458479b2"
+      },
+      "fc-oberneuland": {
+        "slug": "fc-oberneuland",
+        "league": "bundesliga",
+        "name": "FC Oberneuland",
+        "hash": "1d90d2f3"
+      },
+      "sc-leichlingen": {
+        "slug": "sc-leichlingen",
+        "league": "bundesliga",
+        "name": "SC Leichlingen",
+        "hash": "ac910267"
+      },
+      "sv-neuhof": {
+        "slug": "sv-neuhof",
+        "league": "bundesliga",
+        "name": "SV Neuhof",
+        "hash": "320c3110"
+      },
+      "sva-bad-hersfeld": {
+        "slug": "sva-bad-hersfeld",
+        "league": "bundesliga",
+        "name": "SVA Bad Hersfeld",
+        "hash": "37fb57f1"
       }
     }
   }

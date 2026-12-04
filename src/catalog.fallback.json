@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T06:33:27.296Z",
+  "generatedAt": "2026-12-04T14:30:15.491Z",
   "defaultSize": 512,
   "assetBase": "https://assets.football-logos.cc/logos",
   "countries": {
@@ -12311,6 +12311,12 @@
           "league": "ligue-1",
           "name": "Pouzauges Bocage FC",
           "hash": "4c9742d7"
+        },
+        "us-castanet": {
+          "slug": "us-castanet",
+          "league": "ligue-1",
+          "name": "US Castanet",
+          "hash": "7c4fcc9a"
         }
       }
     },
@@ -15017,6 +15023,54 @@
           "league": "bundesliga",
           "name": "TSV Weißtal",
           "hash": "9b3fbc95"
+        },
+        "sc-hessen-dreieich": {
+          "slug": "sc-hessen-dreieich",
+          "league": "bundesliga",
+          "name": "SC Hessen Dreieich",
+          "hash": "43bb1d55"
+        },
+        "sc-westend-1901": {
+          "slug": "sc-westend-1901",
+          "league": "bundesliga",
+          "name": "SC Westend 1901",
+          "hash": "fdd818b7"
+        },
+        "sv-schermbeck": {
+          "slug": "sv-schermbeck",
+          "league": "bundesliga",
+          "name": "SV Schermbeck",
+          "hash": "9c19ec2d"
+        },
+        "vfb-speldorf": {
+          "slug": "vfb-speldorf",
+          "league": "bundesliga",
+          "name": "VfB Speldorf",
+          "hash": "458479b2"
+        },
+        "fc-oberneuland": {
+          "slug": "fc-oberneuland",
+          "league": "bundesliga",
+          "name": "FC Oberneuland",
+          "hash": "1d90d2f3"
+        },
+        "sc-leichlingen": {
+          "slug": "sc-leichlingen",
+          "league": "bundesliga",
+          "name": "SC Leichlingen",
+          "hash": "ac910267"
+        },
+        "sv-neuhof": {
+          "slug": "sv-neuhof",
+          "league": "bundesliga",
+          "name": "SV Neuhof",
+          "hash": "320c3110"
+        },
+        "sva-bad-hersfeld": {
+          "slug": "sva-bad-hersfeld",
+          "league": "bundesliga",
+          "name": "SVA Bad Hersfeld",
+          "hash": "37fb57f1"
         }
       }
     },
@@ -15956,6 +16010,24 @@
           "league": "super-league-1",
           "name": "Panthrakikos",
           "hash": "13271a46"
+        },
+        "doxa-drama": {
+          "slug": "doxa-drama",
+          "league": "super-league-1",
+          "name": "Doxa Drama",
+          "hash": "aee57a75"
+        },
+        "almyros": {
+          "slug": "almyros",
+          "league": "super-league-1",
+          "name": "Almyros",
+          "hash": "6d84635b"
+        },
+        "kastoria": {
+          "slug": "kastoria",
+          "league": "super-league-1",
+          "name": "Kastoria",
+          "hash": "d81fed2a"
         }
       }
     },
@@ -19678,6 +19750,30 @@
           "league": "serie-a",
           "name": "Santa Maria la Carità",
           "hash": "440fd2d7"
+        },
+        "eccellenza": {
+          "slug": "eccellenza",
+          "league": "serie-a",
+          "name": "Eccellenza",
+          "hash": "91510c2b"
+        },
+        "promozione": {
+          "slug": "promozione",
+          "league": "serie-a",
+          "name": "Promozione",
+          "hash": "4d57d337"
+        },
+        "us-agropoli": {
+          "slug": "us-agropoli",
+          "league": "serie-a",
+          "name": "US Agropoli",
+          "hash": "c4907074"
+        },
+        "polisportiva-santa-maria": {
+          "slug": "polisportiva-santa-maria",
+          "league": "serie-a",
+          "name": "Polisportiva Santa Maria",
+          "hash": "002790d9"
         }
       }
     },
@@ -20151,6 +20247,12 @@
           "league": "j-league",
           "name": "Chifure AS Elfen Saitama",
           "hash": "700f5a8a"
+        },
+        "mynavi-sendai-ladies": {
+          "slug": "mynavi-sendai-ladies",
+          "league": "j-league",
+          "name": "Mynavi Sendai Ladies",
+          "hash": "63192677"
         }
       }
     },
@@ -20197,6 +20299,12 @@
           "league": "jordan-national-team",
           "name": "Al-Salt",
           "hash": "e08bd8fb"
+        },
+        "shabab-al-ordon": {
+          "slug": "shabab-al-ordon",
+          "league": "jordan-national-team",
+          "name": "Shabab Al-Ordon",
+          "hash": "aaa85b12"
         }
       }
     },
@@ -21864,6 +21972,18 @@
           "league": "liga-mx",
           "name": "Jaguares FC",
           "hash": "41065279"
+        },
+        "pioneros-de-cancun": {
+          "slug": "pioneros-de-cancun",
+          "league": "liga-mx",
+          "name": "Pioneros de Cancún",
+          "hash": "5e4f9163"
+        },
+        "montaneses-fc": {
+          "slug": "montaneses-fc",
+          "league": "liga-mx",
+          "name": "Montañeses FC",
+          "hash": "9efab0f5"
         }
       }
     },
@@ -23381,6 +23501,12 @@
           "league": "nigeria-premier-football-league",
           "name": "Heartland",
           "hash": "f0d85e73"
+        },
+        "sunshine-stars": {
+          "slug": "sunshine-stars",
+          "league": "nigeria-premier-football-league",
+          "name": "Sunshine Stars",
+          "hash": "1bb24469"
         }
       }
     },
@@ -25696,6 +25822,12 @@
           "league": "primeira-liga",
           "name": "Supertaça Cândido de Oliveira",
           "hash": "f93b3d75"
+        },
+        "aguias-da-musgueira": {
+          "slug": "aguias-da-musgueira",
+          "league": "primeira-liga",
+          "name": "Águias da Musgueira",
+          "hash": "4b261731"
         }
       }
     },
@@ -30032,6 +30164,12 @@
           "league": "allsvenskan",
           "name": "Eskilstuna United DFF",
           "hash": "9392059c"
+        },
+        "vaxjo-dff": {
+          "slug": "vaxjo-dff",
+          "league": "allsvenskan",
+          "name": "Växjö DFF",
+          "hash": "50d91666"
         }
       }
     },
@@ -31463,6 +31601,12 @@
           "league": "super-lig",
           "name": "Feriköy SK",
           "hash": "b73f280b"
+        },
+        "giresunspor": {
+          "slug": "giresunspor",
+          "league": "super-lig",
+          "name": "Giresunspor",
+          "hash": "2af472ec"
         }
       }
     },
@@ -31479,7 +31623,26 @@
           "code": "TM"
         }
       },
-      "clubs": {}
+      "clubs": {
+        "ahal-fk": {
+          "slug": "ahal-fk",
+          "league": "turkmenistan-national-team",
+          "name": "Ahal FK",
+          "hash": "975efd2b"
+        },
+        "altyn-asyr": {
+          "slug": "altyn-asyr",
+          "league": "turkmenistan-national-team",
+          "name": "Altyn Asyr",
+          "hash": "fd8cc749"
+        },
+        "fk-lebap": {
+          "slug": "fk-lebap",
+          "league": "turkmenistan-national-team",
+          "name": "FK Lebap",
+          "hash": "8687cb90"
+        }
+      }
     },
     "turks-and-caicos-islands": {
       "slug": "turks-and-caicos-islands",
@@ -31889,6 +32052,12 @@
           "league": "ukrainian-premier-league",
           "name": "Skala 1911 Stryi",
           "hash": "8e612e6b"
+        },
+        "nyva-vinnytsia": {
+          "slug": "nyva-vinnytsia",
+          "league": "ukrainian-premier-league",
+          "name": "Nyva Vinnytsia",
+          "hash": "f3ecadac"
         }
       }
     },
@@ -34051,5 +34220,5 @@
       "clubs": {}
     }
   },
-  "contentHash": "822504fd78ad8c49"
+  "contentHash": "9b3526c3c6c81e76"
 }
