@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-21T14:24:11.830Z",
+  "generatedAt": "2026-12-05T15:20:30.838Z",
   "country": {
     "slug": "tournaments",
     "iso2": "INT",
@@ -414,6 +414,11 @@
         "slug": "caf-super-cup",
         "name": "CAF Super Cup",
         "hash": "264341f3"
+      },
+      "caf-confederation-cup": {
+        "slug": "caf-confederation-cup",
+        "name": "CAF Confederation Cup",
+        "hash": "445a54f4"
       }
     },
     "clubs": {}
