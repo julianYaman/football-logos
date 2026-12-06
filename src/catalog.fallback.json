@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T15:20:30.838Z",
+  "generatedAt": "2026-12-06T15:24:03.993Z",
   "defaultSize": 512,
   "assetBase": "https://assets.football-logos.cc/logos",
   "countries": {
@@ -15077,6 +15077,30 @@
           "league": "bundesliga",
           "name": "SVA Bad Hersfeld",
           "hash": "37fb57f1"
+        },
+        "1-ffv-erfurt": {
+          "slug": "1-ffv-erfurt",
+          "league": "bundesliga",
+          "name": "1. FFV Erfurt",
+          "hash": "57e204d5"
+        },
+        "fc-ismaning": {
+          "slug": "fc-ismaning",
+          "league": "bundesliga",
+          "name": "FC Ismaning",
+          "hash": "3b8a5f1b"
+        },
+        "sc-viktoria-griesheim": {
+          "slug": "sc-viktoria-griesheim",
+          "league": "bundesliga",
+          "name": "SC Viktoria Griesheim",
+          "hash": "94f9f84e"
+        },
+        "vfl-06-saalfeld": {
+          "slug": "vfl-06-saalfeld",
+          "league": "bundesliga",
+          "name": "VfL 06 Saalfeld",
+          "hash": "cf968f8b"
         }
       }
     },
@@ -16034,6 +16058,18 @@
           "league": "super-league-1",
           "name": "Kastoria",
           "hash": "d81fed2a"
+        },
+        "aer-afantou": {
+          "slug": "aer-afantou",
+          "league": "super-league-1",
+          "name": "AER Afantou",
+          "hash": "10ab928a"
+        },
+        "orfeas-xanthi": {
+          "slug": "orfeas-xanthi",
+          "league": "super-league-1",
+          "name": "Orfeas Xanthi",
+          "hash": "c54be095"
         }
       }
     },
@@ -30176,6 +30212,12 @@
           "league": "allsvenskan",
           "name": "Växjö DFF",
           "hash": "50d91666"
+        },
+        "kif-orebro": {
+          "slug": "kif-orebro",
+          "league": "allsvenskan",
+          "name": "KIF Örebro",
+          "hash": "657ba0d5"
         }
       }
     },
@@ -34231,5 +34273,5 @@
       "clubs": {}
     }
   },
-  "contentHash": "8cd4e47077533e55"
+  "contentHash": "8fedfb7a410ce430"
 }

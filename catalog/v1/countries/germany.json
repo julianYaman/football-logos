@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:30:15.491Z",
+  "generatedAt": "2026-12-06T15:24:03.993Z",
   "country": {
     "slug": "germany",
     "iso2": "DE",
@@ -2554,6 +2554,30 @@
         "league": "bundesliga",
         "name": "SVA Bad Hersfeld",
         "hash": "37fb57f1"
+      },
+      "1-ffv-erfurt": {
+        "slug": "1-ffv-erfurt",
+        "league": "bundesliga",
+        "name": "1. FFV Erfurt",
+        "hash": "57e204d5"
+      },
+      "fc-ismaning": {
+        "slug": "fc-ismaning",
+        "league": "bundesliga",
+        "name": "FC Ismaning",
+        "hash": "3b8a5f1b"
+      },
+      "sc-viktoria-griesheim": {
+        "slug": "sc-viktoria-griesheim",
+        "league": "bundesliga",
+        "name": "SC Viktoria Griesheim",
+        "hash": "94f9f84e"
+      },
+      "vfl-06-saalfeld": {
+        "slug": "vfl-06-saalfeld",
+        "league": "bundesliga",
+        "name": "VfL 06 Saalfeld",
+        "hash": "cf968f8b"
       }
     }
   }

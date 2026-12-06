@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:30:15.491Z",
+  "generatedAt": "2026-12-06T15:24:03.993Z",
   "country": {
     "slug": "sweden",
     "iso2": "SE",
@@ -444,6 +444,12 @@
         "league": "allsvenskan",
         "name": "Växjö DFF",
         "hash": "50d91666"
+      },
+      "kif-orebro": {
+        "slug": "kif-orebro",
+        "league": "allsvenskan",
+        "name": "KIF Örebro",
+        "hash": "657ba0d5"
       }
     }
   }

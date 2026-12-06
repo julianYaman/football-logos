@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:30:15.491Z",
+  "generatedAt": "2026-12-06T15:24:03.993Z",
   "country": {
     "slug": "greece",
     "iso2": "GR",
@@ -738,6 +738,18 @@
         "league": "super-league-1",
         "name": "Kastoria",
         "hash": "d81fed2a"
+      },
+      "aer-afantou": {
+        "slug": "aer-afantou",
+        "league": "super-league-1",
+        "name": "AER Afantou",
+        "hash": "10ab928a"
+      },
+      "orfeas-xanthi": {
+        "slug": "orfeas-xanthi",
+        "league": "super-league-1",
+        "name": "Orfeas Xanthi",
+        "hash": "c54be095"
       }
     }
   }
