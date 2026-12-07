@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T15:24:03.993Z",
+  "generatedAt": "2026-12-07T18:48:37.429Z",
   "country": {
     "slug": "germany",
     "iso2": "DE",
@@ -2578,6 +2578,18 @@
         "league": "bundesliga",
         "name": "VfL 06 Saalfeld",
         "hash": "cf968f8b"
+      },
+      "fc-coburg": {
+        "slug": "fc-coburg",
+        "league": "bundesliga",
+        "name": "FC Coburg",
+        "hash": "d10dc1e2"
+      },
+      "herforder-sv": {
+        "slug": "herforder-sv",
+        "league": "bundesliga",
+        "name": "Herforder SV",
+        "hash": "df8936b3"
       }
     }
   }

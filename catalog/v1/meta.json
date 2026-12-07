@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T15:24:03.993Z",
+  "generatedAt": "2026-12-07T18:48:37.429Z",
   "defaultSize": 512,
   "assetBase": "https://assets.football-logos.cc/logos",
   "countries": [
@@ -338,7 +338,7 @@
       "iso2": "CD",
       "name": "Congo DR",
       "defaultLeague": "congo-dr-national-team",
-      "clubCount": 1
+      "clubCount": 2
     },
     {
       "slug": "cook-islands",
@@ -513,7 +513,7 @@
       "iso2": "FR",
       "name": "France",
       "defaultLeague": "ligue-1",
-      "clubCount": 373
+      "clubCount": 375
     },
     {
       "slug": "french-guiana",
@@ -548,7 +548,7 @@
       "iso2": "DE",
       "name": "Germany",
       "defaultLeague": "bundesliga",
-      "clubCount": 418
+      "clubCount": 420
     },
     {
       "slug": "ghana",
@@ -569,7 +569,7 @@
       "iso2": "GR",
       "name": "Greece",
       "defaultLeague": "super-league-1",
-      "clubCount": 121
+      "clubCount": 122
     },
     {
       "slug": "greenland",
@@ -702,7 +702,7 @@
       "iso2": "IT",
       "name": "Italy",
       "defaultLeague": "serie-a",
-      "clubCount": 315
+      "clubCount": 316
     },
     {
       "slug": "jamaica",
@@ -877,7 +877,7 @@
       "iso2": "ML",
       "name": "Mali",
       "defaultLeague": "mali-national-team",
-      "clubCount": 0
+      "clubCount": 1
     },
     {
       "slug": "malta",
@@ -898,7 +898,7 @@
       "iso2": "MR",
       "name": "Mauritania",
       "defaultLeague": "mauritania-national-team",
-      "clubCount": 1
+      "clubCount": 2
     },
     {
       "slug": "mauritius",
@@ -954,7 +954,7 @@
       "iso2": "MZ",
       "name": "Mozambique",
       "defaultLeague": "mozambique-national-team",
-      "clubCount": 0
+      "clubCount": 1
     },
     {
       "slug": "myanmar",
@@ -1024,7 +1024,7 @@
       "iso2": "NG",
       "name": "Nigeria",
       "defaultLeague": "nigeria-premier-football-league",
-      "clubCount": 22
+      "clubCount": 23
     },
     {
       "slug": "north-korea",
@@ -1374,14 +1374,14 @@
       "iso2": "SE",
       "name": "Sweden",
       "defaultLeague": "allsvenskan",
-      "clubCount": 71
+      "clubCount": 72
     },
     {
       "slug": "switzerland",
       "iso2": "CH",
       "name": "Switzerland",
       "defaultLeague": "swiss-football-league",
-      "clubCount": 24
+      "clubCount": 30
     },
     {
       "slug": "syria",
@@ -1437,7 +1437,7 @@
       "iso2": "TG",
       "name": "Togo",
       "defaultLeague": "togo-national-team",
-      "clubCount": 0
+      "clubCount": 1
     },
     {
       "slug": "tonga",
@@ -1608,5 +1608,5 @@
       "clubCount": 1
     }
   ],
-  "contentHash": "8fedfb7a410ce430"
+  "contentHash": "d828c33278cbc315"
 }

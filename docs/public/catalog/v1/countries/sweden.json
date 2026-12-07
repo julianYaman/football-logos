@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T15:24:03.993Z",
+  "generatedAt": "2026-12-07T18:48:37.429Z",
   "country": {
     "slug": "sweden",
     "iso2": "SE",
@@ -450,6 +450,12 @@
         "league": "allsvenskan",
         "name": "KIF Örebro",
         "hash": "657ba0d5"
+      },
+      "umea-ik": {
+        "slug": "umea-ik",
+        "league": "allsvenskan",
+        "name": "Umeå IK",
+        "hash": "4285ef1b"
       }
     }
   }

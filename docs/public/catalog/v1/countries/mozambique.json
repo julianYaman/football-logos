@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2026-12-07T18:48:37.429Z",
   "country": {
     "slug": "mozambique",
     "iso2": "MZ",
@@ -14,6 +14,13 @@
         "code": "MZ"
       }
     },
-    "clubs": {}
+    "clubs": {
+      "black-bulls": {
+        "slug": "black-bulls",
+        "league": "mozambique-national-team",
+        "name": "Black Bulls",
+        "hash": "f6cbd0cc"
+      }
+    }
   }
 }

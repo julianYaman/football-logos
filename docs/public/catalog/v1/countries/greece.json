@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T15:24:03.993Z",
+  "generatedAt": "2026-12-07T18:48:37.429Z",
   "country": {
     "slug": "greece",
     "iso2": "GR",
@@ -750,6 +750,12 @@
         "league": "super-league-1",
         "name": "Orfeas Xanthi",
         "hash": "c54be095"
+      },
+      "anagennisi-epanomi": {
+        "slug": "anagennisi-epanomi",
+        "league": "super-league-1",
+        "name": "Anagennisi Epanomi",
+        "hash": "1d02227b"
       }
     }
   }

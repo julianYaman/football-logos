@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-10-25T10:58:29.453Z",
+  "generatedAt": "2026-12-07T18:48:37.429Z",
   "country": {
     "slug": "switzerland",
     "iso2": "CH",
@@ -173,6 +173,42 @@
         "league": "swiss-football-league",
         "name": "SC Cham",
         "hash": "dc277847"
+      },
+      "fc-amical-saint-prex": {
+        "slug": "fc-amical-saint-prex",
+        "league": "swiss-football-league",
+        "name": "FC Amical Saint-Prex",
+        "hash": "b0685cc8"
+      },
+      "fc-bavois": {
+        "slug": "fc-bavois",
+        "league": "swiss-football-league",
+        "name": "FC Bavois",
+        "hash": "3adefaff"
+      },
+      "fc-biel-bienne": {
+        "slug": "fc-biel-bienne",
+        "league": "swiss-football-league",
+        "name": "FC Biel-Bienne",
+        "hash": "26232921"
+      },
+      "fc-grand-saconnex": {
+        "slug": "fc-grand-saconnex",
+        "league": "swiss-football-league",
+        "name": "FC Grand-Saconnex",
+        "hash": "01f2a945"
+      },
+      "fc-kreuzlingen": {
+        "slug": "fc-kreuzlingen",
+        "league": "swiss-football-league",
+        "name": "FC Kreuzlingen",
+        "hash": "b10bab63"
+      },
+      "fc-paradiso": {
+        "slug": "fc-paradiso",
+        "league": "swiss-football-league",
+        "name": "FC Paradiso",
+        "hash": "a06b59dd"
       }
     }
   }

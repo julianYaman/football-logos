@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-27T16:20:25.369Z",
+  "generatedAt": "2026-12-07T18:48:37.429Z",
   "country": {
     "slug": "mauritania",
     "iso2": "MR",
@@ -20,6 +20,12 @@
         "league": "mauritania-national-team",
         "name": "FC Nouadhibou",
         "hash": "b90ba5c2"
+      },
+      "as-douanes": {
+        "slug": "as-douanes",
+        "league": "mauritania-national-team",
+        "name": "AS Douanes",
+        "hash": "121ab8e7"
       }
     }
   }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:30:15.491Z",
+  "generatedAt": "2026-12-07T18:48:37.429Z",
   "country": {
     "slug": "nigeria",
     "iso2": "NG",
@@ -151,6 +151,12 @@
         "league": "nigeria-premier-football-league",
         "name": "Sunshine Stars",
         "hash": "1bb24469"
+      },
+      "kada-city": {
+        "slug": "kada-city",
+        "league": "nigeria-premier-football-league",
+        "name": "Kada City",
+        "hash": "bf090365"
       }
     }
   }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-03T13:49:33.407Z",
+  "generatedAt": "2026-12-07T18:48:37.429Z",
   "country": {
     "slug": "congo-dr",
     "iso2": "CD",
@@ -20,6 +20,12 @@
         "league": "congo-dr-national-team",
         "name": "TP Mazembe",
         "hash": "4f710306"
+      },
+      "as-maniema-union": {
+        "slug": "as-maniema-union",
+        "league": "congo-dr-national-team",
+        "name": "AS Maniema Union",
+        "hash": "c29a8ca7"
       }
     }
   }

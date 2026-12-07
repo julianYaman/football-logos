@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T15:24:03.993Z",
+  "generatedAt": "2026-12-07T18:48:37.429Z",
   "defaultSize": 512,
   "assetBase": "https://assets.football-logos.cc/logos",
   "countries": {
@@ -5839,6 +5839,12 @@
           "league": "congo-dr-national-team",
           "name": "TP Mazembe",
           "hash": "4f710306"
+        },
+        "as-maniema-union": {
+          "slug": "as-maniema-union",
+          "league": "congo-dr-national-team",
+          "name": "AS Maniema Union",
+          "hash": "c29a8ca7"
         }
       }
     },
@@ -12323,6 +12329,18 @@
           "league": "ligue-1",
           "name": "US Combourg",
           "hash": "887c3c88"
+        },
+        "maccabi-paris-metropole": {
+          "slug": "maccabi-paris-metropole",
+          "league": "ligue-1",
+          "name": "UJA Maccabi Paris Métropole",
+          "hash": "d58f92a1"
+        },
+        "olympique-noisy-le-sec": {
+          "slug": "olympique-noisy-le-sec",
+          "league": "ligue-1",
+          "name": "Olympique Noisy-le-Sec",
+          "hash": "630b05cf"
         }
       }
     },
@@ -15101,6 +15119,18 @@
           "league": "bundesliga",
           "name": "VfL 06 Saalfeld",
           "hash": "cf968f8b"
+        },
+        "fc-coburg": {
+          "slug": "fc-coburg",
+          "league": "bundesliga",
+          "name": "FC Coburg",
+          "hash": "d10dc1e2"
+        },
+        "herforder-sv": {
+          "slug": "herforder-sv",
+          "league": "bundesliga",
+          "name": "Herforder SV",
+          "hash": "df8936b3"
         }
       }
     },
@@ -16070,6 +16100,12 @@
           "league": "super-league-1",
           "name": "Orfeas Xanthi",
           "hash": "c54be095"
+        },
+        "anagennisi-epanomi": {
+          "slug": "anagennisi-epanomi",
+          "league": "super-league-1",
+          "name": "Anagennisi Epanomi",
+          "hash": "1d02227b"
         }
       }
     },
@@ -19816,6 +19852,12 @@
           "league": "serie-a",
           "name": "Polisportiva Santa Maria",
           "hash": "002790d9"
+        },
+        "telese-terme": {
+          "slug": "telese-terme",
+          "league": "serie-a",
+          "name": "Telese Terme",
+          "hash": "56f394d9"
         }
       }
     },
@@ -21382,7 +21424,14 @@
           "code": "ML"
         }
       },
-      "clubs": {}
+      "clubs": {
+        "real-bamako": {
+          "slug": "real-bamako",
+          "league": "mali-national-team",
+          "name": "Réal Bamako",
+          "hash": "5abad1db"
+        }
+      }
     },
     "malta": {
       "slug": "malta",
@@ -21548,6 +21597,12 @@
           "league": "mauritania-national-team",
           "name": "FC Nouadhibou",
           "hash": "b90ba5c2"
+        },
+        "as-douanes": {
+          "slug": "as-douanes",
+          "league": "mauritania-national-team",
+          "name": "AS Douanes",
+          "hash": "121ab8e7"
         }
       }
     },
@@ -22376,7 +22431,14 @@
           "code": "MZ"
         }
       },
-      "clubs": {}
+      "clubs": {
+        "black-bulls": {
+          "slug": "black-bulls",
+          "league": "mozambique-national-team",
+          "name": "Black Bulls",
+          "hash": "f6cbd0cc"
+        }
+      }
     },
     "myanmar": {
       "slug": "myanmar",
@@ -23549,6 +23611,12 @@
           "league": "nigeria-premier-football-league",
           "name": "Sunshine Stars",
           "hash": "1bb24469"
+        },
+        "kada-city": {
+          "slug": "kada-city",
+          "league": "nigeria-premier-football-league",
+          "name": "Kada City",
+          "hash": "bf090365"
         }
       }
     },
@@ -30218,6 +30286,12 @@
           "league": "allsvenskan",
           "name": "KIF Örebro",
           "hash": "657ba0d5"
+        },
+        "umea-ik": {
+          "slug": "umea-ik",
+          "league": "allsvenskan",
+          "name": "Umeå IK",
+          "hash": "4285ef1b"
         }
       }
     },
@@ -30393,6 +30467,42 @@
           "league": "swiss-football-league",
           "name": "SC Cham",
           "hash": "dc277847"
+        },
+        "fc-amical-saint-prex": {
+          "slug": "fc-amical-saint-prex",
+          "league": "swiss-football-league",
+          "name": "FC Amical Saint-Prex",
+          "hash": "b0685cc8"
+        },
+        "fc-bavois": {
+          "slug": "fc-bavois",
+          "league": "swiss-football-league",
+          "name": "FC Bavois",
+          "hash": "3adefaff"
+        },
+        "fc-biel-bienne": {
+          "slug": "fc-biel-bienne",
+          "league": "swiss-football-league",
+          "name": "FC Biel-Bienne",
+          "hash": "26232921"
+        },
+        "fc-grand-saconnex": {
+          "slug": "fc-grand-saconnex",
+          "league": "swiss-football-league",
+          "name": "FC Grand-Saconnex",
+          "hash": "01f2a945"
+        },
+        "fc-kreuzlingen": {
+          "slug": "fc-kreuzlingen",
+          "league": "swiss-football-league",
+          "name": "FC Kreuzlingen",
+          "hash": "b10bab63"
+        },
+        "fc-paradiso": {
+          "slug": "fc-paradiso",
+          "league": "swiss-football-league",
+          "name": "FC Paradiso",
+          "hash": "a06b59dd"
         }
       }
     },
@@ -30797,7 +30907,14 @@
           "code": "TG"
         }
       },
-      "clubs": {}
+      "clubs": {
+        "asko-kara": {
+          "slug": "asko-kara",
+          "league": "togo-national-team",
+          "name": "ASKO Kara",
+          "hash": "2617dd5d"
+        }
+      }
     },
     "tonga": {
       "slug": "tonga",
@@ -34273,5 +34390,5 @@
       "clubs": {}
     }
   },
-  "contentHash": "8fedfb7a410ce430"
+  "contentHash": "d828c33278cbc315"
 }
