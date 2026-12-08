@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T18:48:37.429Z",
+  "generatedAt": "2026-12-08T17:51:34.028Z",
   "country": {
     "slug": "germany",
     "iso2": "DE",
@@ -2590,6 +2590,24 @@
         "league": "bundesliga",
         "name": "Herforder SV",
         "hash": "df8936b3"
+      },
+      "bsv-cottbus-ost": {
+        "slug": "bsv-cottbus-ost",
+        "league": "bundesliga",
+        "name": "BSV Cottbus-Ost",
+        "hash": "deedd52c"
+      },
+      "sv-wiesbaden": {
+        "slug": "sv-wiesbaden",
+        "league": "bundesliga",
+        "name": "SV Wiesbaden",
+        "hash": "f2adc1e1"
+      },
+      "vfr-neumunster": {
+        "slug": "vfr-neumunster",
+        "league": "bundesliga",
+        "name": "VfR Neumünster",
+        "hash": "9ffe3f56"
       }
     }
   }

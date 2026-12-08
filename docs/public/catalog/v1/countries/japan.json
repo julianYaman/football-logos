@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:30:15.491Z",
+  "generatedAt": "2026-12-08T17:51:34.028Z",
   "country": {
     "slug": "japan",
     "iso2": "JP",
@@ -419,6 +419,12 @@
         "league": "j-league",
         "name": "Mynavi Sendai Ladies",
         "hash": "63192677"
+      },
+      "fc-kariya": {
+        "slug": "fc-kariya",
+        "league": "j-league",
+        "name": "FC Kariya",
+        "hash": "70574878"
       }
     }
   }

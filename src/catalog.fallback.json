@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T18:48:37.429Z",
+  "generatedAt": "2026-12-08T17:51:34.028Z",
   "defaultSize": 512,
   "assetBase": "https://assets.football-logos.cc/logos",
   "countries": {
@@ -1651,6 +1651,12 @@
           "league": "a-league",
           "name": "Bankstown United FC",
           "hash": "c4fedd4e"
+        },
+        "parramatta-fc": {
+          "slug": "parramatta-fc",
+          "league": "a-league",
+          "name": "Parramatta FC",
+          "hash": "bc8389a0"
         }
       }
     },
@@ -15131,6 +15137,24 @@
           "league": "bundesliga",
           "name": "Herforder SV",
           "hash": "df8936b3"
+        },
+        "bsv-cottbus-ost": {
+          "slug": "bsv-cottbus-ost",
+          "league": "bundesliga",
+          "name": "BSV Cottbus-Ost",
+          "hash": "deedd52c"
+        },
+        "sv-wiesbaden": {
+          "slug": "sv-wiesbaden",
+          "league": "bundesliga",
+          "name": "SV Wiesbaden",
+          "hash": "f2adc1e1"
+        },
+        "vfr-neumunster": {
+          "slug": "vfr-neumunster",
+          "league": "bundesliga",
+          "name": "VfR Neumünster",
+          "hash": "9ffe3f56"
         }
       }
     },
@@ -16106,6 +16130,12 @@
           "league": "super-league-1",
           "name": "Anagennisi Epanomi",
           "hash": "1d02227b"
+        },
+        "ao-trikala": {
+          "slug": "ao-trikala",
+          "league": "super-league-1",
+          "name": "AO Trikala",
+          "hash": "e13f47b7"
         }
       }
     },
@@ -20337,6 +20367,12 @@
           "league": "j-league",
           "name": "Mynavi Sendai Ladies",
           "hash": "63192677"
+        },
+        "fc-kariya": {
+          "slug": "fc-kariya",
+          "league": "j-league",
+          "name": "FC Kariya",
+          "hash": "70574878"
         }
       }
     },
@@ -22081,6 +22117,12 @@
           "league": "liga-mx",
           "name": "Montañeses FC",
           "hash": "9efab0f5"
+        },
+        "racing-de-veracruz": {
+          "slug": "racing-de-veracruz",
+          "league": "liga-mx",
+          "name": "Racing de Veracruz",
+          "hash": "144ee940"
         }
       }
     },
@@ -31772,6 +31814,12 @@
           "league": "super-lig",
           "name": "Giresunspor",
           "hash": "2af472ec"
+        },
+        "yeni-malatyaspor": {
+          "slug": "yeni-malatyaspor",
+          "league": "super-lig",
+          "name": "Yeni Malatyaspor",
+          "hash": "ac781786"
         }
       }
     },
@@ -34390,5 +34438,5 @@
       "clubs": {}
     }
   },
-  "contentHash": "d828c33278cbc315"
+  "contentHash": "c743ba6c82d0988c"
 }

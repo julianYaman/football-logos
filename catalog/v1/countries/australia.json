@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T01:34:39.301Z",
+  "generatedAt": "2026-12-08T17:51:34.028Z",
   "country": {
     "slug": "australia",
     "iso2": "AU",
@@ -205,6 +205,12 @@
         "league": "a-league",
         "name": "Bankstown United FC",
         "hash": "c4fedd4e"
+      },
+      "parramatta-fc": {
+        "slug": "parramatta-fc",
+        "league": "a-league",
+        "name": "Parramatta FC",
+        "hash": "bc8389a0"
       }
     }
   }

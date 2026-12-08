@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T18:48:37.429Z",
+  "generatedAt": "2026-12-08T17:51:34.028Z",
   "country": {
     "slug": "greece",
     "iso2": "GR",
@@ -756,6 +756,12 @@
         "league": "super-league-1",
         "name": "Anagennisi Epanomi",
         "hash": "1d02227b"
+      },
+      "ao-trikala": {
+        "slug": "ao-trikala",
+        "league": "super-league-1",
+        "name": "AO Trikala",
+        "hash": "e13f47b7"
       }
     }
   }
