@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T17:51:34.028Z",
+  "generatedAt": "2026-12-09T20:12:08.006Z",
   "defaultSize": 512,
   "assetBase": "https://assets.football-logos.cc/logos",
   "countries": {
@@ -15155,6 +15155,24 @@
           "league": "bundesliga",
           "name": "VfR Neumünster",
           "hash": "9ffe3f56"
+        },
+        "sv-viktoria-preussen-07-frankfurt": {
+          "slug": "sv-viktoria-preussen-07-frankfurt",
+          "league": "bundesliga",
+          "name": "SV Viktoria Preußen 07 Frankfurt",
+          "hash": "1b805249"
+        },
+        "tsv-victoria-clarholz": {
+          "slug": "tsv-victoria-clarholz",
+          "league": "bundesliga",
+          "name": "TSV Victoria Clarholz",
+          "hash": "6e2859ff"
+        },
+        "tus-ennepetal": {
+          "slug": "tus-ennepetal",
+          "league": "bundesliga",
+          "name": "TuS Ennepetal",
+          "hash": "91e6f5c3"
         }
       }
     },
@@ -19888,6 +19906,18 @@
           "league": "serie-a",
           "name": "Telese Terme",
           "hash": "56f394d9"
+        },
+        "citta-di-pontecagnano-faiano": {
+          "slug": "citta-di-pontecagnano-faiano",
+          "league": "serie-a",
+          "name": "Città di Pontecagnano Faiano",
+          "hash": "f6936cb2"
+        },
+        "sant-antonio-abate": {
+          "slug": "sant-antonio-abate",
+          "league": "serie-a",
+          "name": "Sant'Antonio Abate",
+          "hash": "bad4e0b7"
         }
       }
     },
@@ -25009,6 +25039,18 @@
           "name": "Znicz Pruszków",
           "hash": "511f0997",
           "league": ""
+        },
+        "chojniczanka-chojnice": {
+          "slug": "chojniczanka-chojnice",
+          "league": "ekstraklasa",
+          "name": "Chojniczanka Chojnice",
+          "hash": "469532d8"
+        },
+        "avia-swidnik": {
+          "slug": "avia-swidnik",
+          "league": "ekstraklasa",
+          "name": "Avia Świdnik",
+          "hash": "397f0e42"
         }
       }
     },
@@ -34438,5 +34480,5 @@
       "clubs": {}
     }
   },
-  "contentHash": "c743ba6c82d0988c"
+  "contentHash": "1c6d49bf7c9b4e59"
 }

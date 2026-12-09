@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2026-12-09T20:12:08.006Z",
   "country": {
     "slug": "poland",
     "iso2": "PL",
@@ -269,6 +269,18 @@
         "name": "Znicz Pruszków",
         "hash": "511f0997",
         "league": ""
+      },
+      "chojniczanka-chojnice": {
+        "slug": "chojniczanka-chojnice",
+        "league": "ekstraklasa",
+        "name": "Chojniczanka Chojnice",
+        "hash": "469532d8"
+      },
+      "avia-swidnik": {
+        "slug": "avia-swidnik",
+        "league": "ekstraklasa",
+        "name": "Avia Świdnik",
+        "hash": "397f0e42"
       }
     }
   }

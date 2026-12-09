@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T17:51:34.028Z",
+  "generatedAt": "2026-12-09T20:12:08.006Z",
   "country": {
     "slug": "germany",
     "iso2": "DE",
@@ -2608,6 +2608,24 @@
         "league": "bundesliga",
         "name": "VfR Neumünster",
         "hash": "9ffe3f56"
+      },
+      "sv-viktoria-preussen-07-frankfurt": {
+        "slug": "sv-viktoria-preussen-07-frankfurt",
+        "league": "bundesliga",
+        "name": "SV Viktoria Preußen 07 Frankfurt",
+        "hash": "1b805249"
+      },
+      "tsv-victoria-clarholz": {
+        "slug": "tsv-victoria-clarholz",
+        "league": "bundesliga",
+        "name": "TSV Victoria Clarholz",
+        "hash": "6e2859ff"
+      },
+      "tus-ennepetal": {
+        "slug": "tus-ennepetal",
+        "league": "bundesliga",
+        "name": "TuS Ennepetal",
+        "hash": "91e6f5c3"
       }
     }
   }
