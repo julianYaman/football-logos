@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:12:08.006Z",
+  "generatedAt": "2026-12-10T22:08:55.294Z",
   "country": {
     "slug": "germany",
     "iso2": "DE",
@@ -2626,6 +2626,12 @@
         "league": "bundesliga",
         "name": "TuS Ennepetal",
         "hash": "91e6f5c3"
+      },
+      "sv-09-arnstadt": {
+        "slug": "sv-09-arnstadt",
+        "league": "bundesliga",
+        "name": "SV 09 Arnstadt",
+        "hash": "8c428642"
       }
     }
   }

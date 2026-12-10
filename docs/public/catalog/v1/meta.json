@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:12:08.006Z",
+  "generatedAt": "2026-12-10T22:08:55.294Z",
   "defaultSize": 512,
   "assetBase": "https://assets.football-logos.cc/logos",
   "countries": [
@@ -548,7 +548,7 @@
       "iso2": "DE",
       "name": "Germany",
       "defaultLeague": "bundesliga",
-      "clubCount": 426
+      "clubCount": 427
     },
     {
       "slug": "ghana",
@@ -1129,7 +1129,7 @@
       "iso2": "PL",
       "name": "Poland",
       "defaultLeague": "ekstraklasa",
-      "clubCount": 42
+      "clubCount": 43
     },
     {
       "slug": "portugal",
@@ -1608,5 +1608,5 @@
       "clubCount": 1
     }
   ],
-  "contentHash": "1c6d49bf7c9b4e59"
+  "contentHash": "467bdabe2c4cd07c"
 }

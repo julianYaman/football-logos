@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:12:08.006Z",
+  "generatedAt": "2026-12-10T22:08:55.294Z",
   "country": {
     "slug": "poland",
     "iso2": "PL",
@@ -281,6 +281,12 @@
         "league": "ekstraklasa",
         "name": "Avia Świdnik",
         "hash": "397f0e42"
+      },
+      "lechia-zielona-gora": {
+        "slug": "lechia-zielona-gora",
+        "league": "ekstraklasa",
+        "name": "Lechia Zielona Góra",
+        "hash": "a124805f"
       }
     }
   }

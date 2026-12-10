@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:12:08.006Z",
+  "generatedAt": "2026-12-10T22:08:55.294Z",
   "defaultSize": 512,
   "assetBase": "https://assets.football-logos.cc/logos",
   "countries": {
@@ -15173,6 +15173,12 @@
           "league": "bundesliga",
           "name": "TuS Ennepetal",
           "hash": "91e6f5c3"
+        },
+        "sv-09-arnstadt": {
+          "slug": "sv-09-arnstadt",
+          "league": "bundesliga",
+          "name": "SV 09 Arnstadt",
+          "hash": "8c428642"
         }
       }
     },
@@ -25051,6 +25057,12 @@
           "league": "ekstraklasa",
           "name": "Avia Świdnik",
           "hash": "397f0e42"
+        },
+        "lechia-zielona-gora": {
+          "slug": "lechia-zielona-gora",
+          "league": "ekstraklasa",
+          "name": "Lechia Zielona Góra",
+          "hash": "a124805f"
         }
       }
     },
@@ -34480,5 +34492,5 @@
       "clubs": {}
     }
   },
-  "contentHash": "1c6d49bf7c9b4e59"
+  "contentHash": "467bdabe2c4cd07c"
 }
