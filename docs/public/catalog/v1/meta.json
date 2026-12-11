@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T22:08:55.294Z",
+  "generatedAt": "2026-12-11T23:01:03.102Z",
   "defaultSize": 512,
   "assetBase": "https://assets.football-logos.cc/logos",
   "countries": [
@@ -702,7 +702,7 @@
       "iso2": "IT",
       "name": "Italy",
       "defaultLeague": "serie-a",
-      "clubCount": 318
+      "clubCount": 322
     },
     {
       "slug": "jamaica",
@@ -1129,7 +1129,7 @@
       "iso2": "PL",
       "name": "Poland",
       "defaultLeague": "ekstraklasa",
-      "clubCount": 43
+      "clubCount": 44
     },
     {
       "slug": "portugal",
@@ -1255,7 +1255,7 @@
       "iso2": "RS",
       "name": "Serbia",
       "defaultLeague": "serbian-superliga",
-      "clubCount": 22
+      "clubCount": 23
     },
     {
       "slug": "seychelles",
@@ -1374,7 +1374,7 @@
       "iso2": "SE",
       "name": "Sweden",
       "defaultLeague": "allsvenskan",
-      "clubCount": 72
+      "clubCount": 73
     },
     {
       "slug": "switzerland",
@@ -1608,5 +1608,5 @@
       "clubCount": 1
     }
   ],
-  "contentHash": "467bdabe2c4cd07c"
+  "contentHash": "5f9eab4bbdefab50"
 }

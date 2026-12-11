@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T18:48:37.429Z",
+  "generatedAt": "2026-12-11T23:01:03.102Z",
   "country": {
     "slug": "sweden",
     "iso2": "SE",
@@ -456,6 +456,12 @@
         "league": "allsvenskan",
         "name": "Umeå IK",
         "hash": "4285ef1b"
+      },
+      "rosengard-ff": {
+        "slug": "rosengard-ff",
+        "league": "allsvenskan",
+        "name": "Rosengård FF",
+        "hash": "1ffbbcba"
       }
     }
   }

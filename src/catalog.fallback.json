@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T22:08:55.294Z",
+  "generatedAt": "2026-12-11T23:01:03.102Z",
   "defaultSize": 512,
   "assetBase": "https://assets.football-logos.cc/logos",
   "countries": {
@@ -19924,6 +19924,30 @@
           "league": "serie-a",
           "name": "Sant'Antonio Abate",
           "hash": "bad4e0b7"
+        },
+        "marsala": {
+          "slug": "marsala",
+          "league": "serie-a",
+          "name": "Marsala",
+          "hash": "0735123e"
+        },
+        "niscemi-calcio": {
+          "slug": "niscemi-calcio",
+          "league": "serie-a",
+          "name": "Niscemi Calcio",
+          "hash": "fa074f32"
+        },
+        "kamarat": {
+          "slug": "kamarat",
+          "league": "serie-a",
+          "name": "Kamarat",
+          "hash": "c67681bd"
+        },
+        "bitetto": {
+          "slug": "bitetto",
+          "league": "serie-a",
+          "name": "Bitetto",
+          "hash": "cc9faa60"
         }
       }
     },
@@ -25063,6 +25087,12 @@
           "league": "ekstraklasa",
           "name": "Lechia Zielona Góra",
           "hash": "a124805f"
+        },
+        "olimpia-grudziadz": {
+          "slug": "olimpia-grudziadz",
+          "league": "ekstraklasa",
+          "name": "Olimpia Grudziądz",
+          "hash": "5359ee6a"
         }
       }
     },
@@ -27983,6 +28013,12 @@
           "name": "FK Voždovac",
           "hash": "8b142d71",
           "league": ""
+        },
+        "fk-teleoptik": {
+          "slug": "fk-teleoptik",
+          "league": "serbian-superliga",
+          "name": "FK Teleoptik",
+          "hash": "ae9ed9f9"
         }
       }
     },
@@ -30388,6 +30424,12 @@
           "league": "allsvenskan",
           "name": "Umeå IK",
           "hash": "4285ef1b"
+        },
+        "rosengard-ff": {
+          "slug": "rosengard-ff",
+          "league": "allsvenskan",
+          "name": "Rosengård FF",
+          "hash": "1ffbbcba"
         }
       }
     },
@@ -34492,5 +34534,5 @@
       "clubs": {}
     }
   },
-  "contentHash": "467bdabe2c4cd07c"
+  "contentHash": "5f9eab4bbdefab50"
 }

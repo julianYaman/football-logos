@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2026-12-11T23:01:03.102Z",
   "country": {
     "slug": "serbia",
     "iso2": "RS",
@@ -151,6 +151,12 @@
         "name": "FK Voždovac",
         "hash": "8b142d71",
         "league": ""
+      },
+      "fk-teleoptik": {
+        "slug": "fk-teleoptik",
+        "league": "serbian-superliga",
+        "name": "FK Teleoptik",
+        "hash": "ae9ed9f9"
       }
     }
   }

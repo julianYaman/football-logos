@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:12:08.006Z",
+  "generatedAt": "2026-12-11T23:01:03.102Z",
   "country": {
     "slug": "italy",
     "iso2": "IT",
@@ -1947,6 +1947,30 @@
         "league": "serie-a",
         "name": "Sant'Antonio Abate",
         "hash": "bad4e0b7"
+      },
+      "marsala": {
+        "slug": "marsala",
+        "league": "serie-a",
+        "name": "Marsala",
+        "hash": "0735123e"
+      },
+      "niscemi-calcio": {
+        "slug": "niscemi-calcio",
+        "league": "serie-a",
+        "name": "Niscemi Calcio",
+        "hash": "fa074f32"
+      },
+      "kamarat": {
+        "slug": "kamarat",
+        "league": "serie-a",
+        "name": "Kamarat",
+        "hash": "c67681bd"
+      },
+      "bitetto": {
+        "slug": "bitetto",
+        "league": "serie-a",
+        "name": "Bitetto",
+        "hash": "cc9faa60"
       }
     }
   }
