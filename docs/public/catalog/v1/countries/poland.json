@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T23:01:03.102Z",
+  "generatedAt": "2026-12-12T21:46:00.330Z",
   "country": {
     "slug": "poland",
     "iso2": "PL",
@@ -293,6 +293,12 @@
         "league": "ekstraklasa",
         "name": "Olimpia Grudziądz",
         "hash": "5359ee6a"
+      },
+      "podhale-nowy-targ": {
+        "slug": "podhale-nowy-targ",
+        "league": "ekstraklasa",
+        "name": "Podhale Nowy Targ",
+        "hash": "0088d20a"
       }
     }
   }

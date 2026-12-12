@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2026-12-12T21:46:00.330Z",
   "country": {
     "slug": "kazakhstan",
     "iso2": "KZ",
@@ -139,6 +139,48 @@
         "name": "Ulytau",
         "hash": "b15e85f3",
         "league": ""
+      },
+      "altai": {
+        "slug": "altai",
+        "league": "kazakhstan-premier-league",
+        "name": "Altai Öskemen",
+        "hash": "fa099ae6"
+      },
+      "akzhayik": {
+        "slug": "akzhayik",
+        "league": "kazakhstan-premier-league",
+        "name": "Akzhayik",
+        "hash": "e8ba29ff"
+      },
+      "ekibastuz": {
+        "slug": "ekibastuz",
+        "league": "kazakhstan-premier-league",
+        "name": "Ekibastuz",
+        "hash": "249db11e"
+      },
+      "turkistan": {
+        "slug": "turkistan",
+        "league": "kazakhstan-premier-league",
+        "name": "Turkistan",
+        "hash": "538c4875"
+      },
+      "akas": {
+        "slug": "akas",
+        "league": "kazakhstan-premier-league",
+        "name": "AKAS",
+        "hash": "e4df2b84"
+      },
+      "kazast": {
+        "slug": "kazast",
+        "league": "kazakhstan-premier-league",
+        "name": "KazAST",
+        "hash": "1539b059"
+      },
+      "talas": {
+        "slug": "talas",
+        "league": "kazakhstan-premier-league",
+        "name": "Talas",
+        "hash": "3d811e41"
       }
     }
   }

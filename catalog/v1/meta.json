@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T23:01:03.102Z",
+  "generatedAt": "2026-12-12T21:46:00.330Z",
   "defaultSize": 512,
   "assetBase": "https://assets.football-logos.cc/logos",
   "countries": [
@@ -660,7 +660,7 @@
       "iso2": "IS",
       "name": "Iceland",
       "defaultLeague": "besta-deild-karla",
-      "clubCount": 27
+      "clubCount": 28
     },
     {
       "slug": "india",
@@ -730,7 +730,7 @@
       "iso2": "KZ",
       "name": "Kazakhstan",
       "defaultLeague": "kazakhstan-premier-league",
-      "clubCount": 20
+      "clubCount": 27
     },
     {
       "slug": "kenya",
@@ -1129,7 +1129,7 @@
       "iso2": "PL",
       "name": "Poland",
       "defaultLeague": "ekstraklasa",
-      "clubCount": 44
+      "clubCount": 45
     },
     {
       "slug": "portugal",
@@ -1297,7 +1297,7 @@
       "iso2": "SI",
       "name": "Slovenia",
       "defaultLeague": "slovenian-prvaliga",
-      "clubCount": 19
+      "clubCount": 20
     },
     {
       "slug": "solomon-islands",
@@ -1608,5 +1608,5 @@
       "clubCount": 1
     }
   ],
-  "contentHash": "5f9eab4bbdefab50"
+  "contentHash": "2f0f49461fac583d"
 }

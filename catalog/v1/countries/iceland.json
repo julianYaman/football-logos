@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-28T13:14:26.551Z",
+  "generatedAt": "2026-12-12T21:46:00.330Z",
   "country": {
     "slug": "iceland",
     "iso2": "IS",
@@ -181,6 +181,12 @@
         "league": "besta-deild-karla",
         "name": "Dalvík/Reynir",
         "hash": "19a6e48f"
+      },
+      "umf-sindri": {
+        "slug": "umf-sindri",
+        "league": "besta-deild-karla",
+        "name": "UMF Sindri",
+        "hash": "bc685f5a"
       }
     }
   }
