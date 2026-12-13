@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T21:46:00.330Z",
+  "generatedAt": "2026-12-13T21:03:07.016Z",
   "country": {
     "slug": "poland",
     "iso2": "PL",
@@ -299,6 +299,12 @@
         "league": "ekstraklasa",
         "name": "Podhale Nowy Targ",
         "hash": "0088d20a"
+      },
+      "rekord-bielsko-biala": {
+        "slug": "rekord-bielsko-biala",
+        "league": "ekstraklasa",
+        "name": "Rekord Bielsko-Biała",
+        "hash": "a50402f9"
       }
     }
   }

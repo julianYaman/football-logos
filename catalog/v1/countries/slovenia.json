@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T21:46:00.330Z",
+  "generatedAt": "2026-12-13T21:03:07.016Z",
   "country": {
     "slug": "slovenia",
     "iso2": "SI",
@@ -139,6 +139,18 @@
         "league": "slovenian-prvaliga",
         "name": "ND Beltinci",
         "hash": "c7a72637"
+      },
+      "nk-brezice-1919": {
+        "slug": "nk-brezice-1919",
+        "league": "slovenian-prvaliga",
+        "name": "NK Brežice 1919",
+        "hash": "6dc5b6c8"
+      },
+      "nd-dravinja": {
+        "slug": "nd-dravinja",
+        "league": "slovenian-prvaliga",
+        "name": "ND Dravinja",
+        "hash": "53f02e61"
       }
     }
   }

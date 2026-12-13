@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T22:08:55.294Z",
+  "generatedAt": "2026-12-13T21:03:07.016Z",
   "country": {
     "slug": "germany",
     "iso2": "DE",
@@ -2632,6 +2632,12 @@
         "league": "bundesliga",
         "name": "SV 09 Arnstadt",
         "hash": "8c428642"
+      },
+      "sc-hassel": {
+        "slug": "sc-hassel",
+        "league": "bundesliga",
+        "name": "SC Hassel",
+        "hash": "590d6fa5"
       }
     }
   }

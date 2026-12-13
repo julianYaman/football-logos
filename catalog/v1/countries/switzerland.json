@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T18:48:37.429Z",
+  "generatedAt": "2026-12-13T21:03:07.016Z",
   "country": {
     "slug": "switzerland",
     "iso2": "CH",
@@ -209,6 +209,48 @@
         "league": "swiss-football-league",
         "name": "FC Paradiso",
         "hash": "a06b59dd"
+      },
+      "fc-kosova-zurich": {
+        "slug": "fc-kosova-zurich",
+        "league": "swiss-football-league",
+        "name": "FC Kosova Zürich",
+        "hash": "3c64a564"
+      },
+      "fc-naters-oberwallis": {
+        "slug": "fc-naters-oberwallis",
+        "league": "swiss-football-league",
+        "name": "FC Naters Oberwallis",
+        "hash": "2c9c8e6c"
+      },
+      "lancy-fc": {
+        "slug": "lancy-fc",
+        "league": "swiss-football-league",
+        "name": "Lancy FC",
+        "hash": "dbf7c4a8"
+      },
+      "meyrin-fc": {
+        "slug": "meyrin-fc",
+        "league": "swiss-football-league",
+        "name": "Meyrin FC",
+        "hash": "eed64f06"
+      },
+      "fc-solothurn": {
+        "slug": "fc-solothurn",
+        "league": "swiss-football-league",
+        "name": "FC Solothurn",
+        "hash": "8d57bed9"
+      },
+      "fc-munsingen": {
+        "slug": "fc-munsingen",
+        "league": "swiss-football-league",
+        "name": "FC Münsingen",
+        "hash": "a3c473b2"
+      },
+      "fc-monthey": {
+        "slug": "fc-monthey",
+        "league": "swiss-football-league",
+        "name": "FC Monthey",
+        "hash": "d58e80a5"
       }
     }
   }

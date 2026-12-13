@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T21:46:00.330Z",
+  "generatedAt": "2026-12-13T21:03:07.016Z",
   "defaultSize": 512,
   "assetBase": "https://assets.football-logos.cc/logos",
   "countries": {
@@ -15179,6 +15179,12 @@
           "league": "bundesliga",
           "name": "SV 09 Arnstadt",
           "hash": "8c428642"
+        },
+        "sc-hassel": {
+          "slug": "sc-hassel",
+          "league": "bundesliga",
+          "name": "SC Hassel",
+          "hash": "590d6fa5"
         }
       }
     },
@@ -25147,6 +25153,12 @@
           "league": "ekstraklasa",
           "name": "Podhale Nowy Targ",
           "hash": "0088d20a"
+        },
+        "rekord-bielsko-biala": {
+          "slug": "rekord-bielsko-biala",
+          "league": "ekstraklasa",
+          "name": "Rekord Bielsko-Biała",
+          "hash": "a50402f9"
         }
       }
     },
@@ -28463,6 +28475,18 @@
           "league": "slovenian-prvaliga",
           "name": "ND Beltinci",
           "hash": "c7a72637"
+        },
+        "nk-brezice-1919": {
+          "slug": "nk-brezice-1919",
+          "league": "slovenian-prvaliga",
+          "name": "NK Brežice 1919",
+          "hash": "6dc5b6c8"
+        },
+        "nd-dravinja": {
+          "slug": "nd-dravinja",
+          "league": "slovenian-prvaliga",
+          "name": "ND Dravinja",
+          "hash": "53f02e61"
         }
       }
     },
@@ -30701,6 +30725,48 @@
           "league": "swiss-football-league",
           "name": "FC Paradiso",
           "hash": "a06b59dd"
+        },
+        "fc-kosova-zurich": {
+          "slug": "fc-kosova-zurich",
+          "league": "swiss-football-league",
+          "name": "FC Kosova Zürich",
+          "hash": "3c64a564"
+        },
+        "fc-naters-oberwallis": {
+          "slug": "fc-naters-oberwallis",
+          "league": "swiss-football-league",
+          "name": "FC Naters Oberwallis",
+          "hash": "2c9c8e6c"
+        },
+        "lancy-fc": {
+          "slug": "lancy-fc",
+          "league": "swiss-football-league",
+          "name": "Lancy FC",
+          "hash": "dbf7c4a8"
+        },
+        "meyrin-fc": {
+          "slug": "meyrin-fc",
+          "league": "swiss-football-league",
+          "name": "Meyrin FC",
+          "hash": "eed64f06"
+        },
+        "fc-solothurn": {
+          "slug": "fc-solothurn",
+          "league": "swiss-football-league",
+          "name": "FC Solothurn",
+          "hash": "8d57bed9"
+        },
+        "fc-munsingen": {
+          "slug": "fc-munsingen",
+          "league": "swiss-football-league",
+          "name": "FC Münsingen",
+          "hash": "a3c473b2"
+        },
+        "fc-monthey": {
+          "slug": "fc-monthey",
+          "league": "swiss-football-league",
+          "name": "FC Monthey",
+          "hash": "d58e80a5"
         }
       }
     },
@@ -32792,8 +32858,8 @@
         },
         "la-galaxy": {
           "slug": "la-galaxy",
-          "name": "Los Angeles Galaxy",
-          "hash": "9de2c882",
+          "name": "LA Galaxy",
+          "hash": "c0ad82b4",
           "league": "mls"
         },
         "los-angeles-fc": {
@@ -34594,5 +34660,5 @@
       "clubs": {}
     }
   },
-  "contentHash": "2f0f49461fac583d"
+  "contentHash": "4d19e0135b38b39c"
 }

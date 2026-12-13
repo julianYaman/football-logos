@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-27T16:20:25.369Z",
+  "generatedAt": "2026-12-13T21:03:07.016Z",
   "country": {
     "slug": "usa",
     "iso2": "US",
@@ -124,8 +124,8 @@
       },
       "la-galaxy": {
         "slug": "la-galaxy",
-        "name": "Los Angeles Galaxy",
-        "hash": "9de2c882",
+        "name": "LA Galaxy",
+        "hash": "c0ad82b4",
         "league": "mls"
       },
       "los-angeles-fc": {

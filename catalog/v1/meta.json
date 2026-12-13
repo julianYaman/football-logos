@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T21:46:00.330Z",
+  "generatedAt": "2026-12-13T21:03:07.016Z",
   "defaultSize": 512,
   "assetBase": "https://assets.football-logos.cc/logos",
   "countries": [
@@ -548,7 +548,7 @@
       "iso2": "DE",
       "name": "Germany",
       "defaultLeague": "bundesliga",
-      "clubCount": 427
+      "clubCount": 428
     },
     {
       "slug": "ghana",
@@ -1129,7 +1129,7 @@
       "iso2": "PL",
       "name": "Poland",
       "defaultLeague": "ekstraklasa",
-      "clubCount": 45
+      "clubCount": 46
     },
     {
       "slug": "portugal",
@@ -1297,7 +1297,7 @@
       "iso2": "SI",
       "name": "Slovenia",
       "defaultLeague": "slovenian-prvaliga",
-      "clubCount": 20
+      "clubCount": 22
     },
     {
       "slug": "solomon-islands",
@@ -1381,7 +1381,7 @@
       "iso2": "CH",
       "name": "Switzerland",
       "defaultLeague": "swiss-football-league",
-      "clubCount": 30
+      "clubCount": 37
     },
     {
       "slug": "syria",
@@ -1608,5 +1608,5 @@
       "clubCount": 1
     }
   ],
-  "contentHash": "2f0f49461fac583d"
+  "contentHash": "4d19e0135b38b39c"
 }
