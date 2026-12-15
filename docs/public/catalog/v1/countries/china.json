@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-21T14:24:11.830Z",
+  "generatedAt": "2026-12-15T00:55:01.002Z",
   "country": {
     "slug": "china",
     "iso2": "CN",
@@ -157,6 +157,12 @@
         "league": "chinese-super-league",
         "name": "Guangzhou City",
         "hash": "0d9e60e6"
+      },
+      "wuxi-wugo": {
+        "slug": "wuxi-wugo",
+        "league": "chinese-super-league",
+        "name": "Wuxi Wugo",
+        "hash": "256b1ee7"
       }
     }
   }

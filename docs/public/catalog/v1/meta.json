@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T21:03:07.016Z",
+  "generatedAt": "2026-12-15T00:55:01.002Z",
   "defaultSize": 512,
   "assetBase": "https://assets.football-logos.cc/logos",
   "countries": [
@@ -310,7 +310,7 @@
       "iso2": "CN",
       "name": "China",
       "defaultLeague": "chinese-super-league",
-      "clubCount": 23
+      "clubCount": 24
     },
     {
       "slug": "colombia",
@@ -1129,7 +1129,7 @@
       "iso2": "PL",
       "name": "Poland",
       "defaultLeague": "ekstraklasa",
-      "clubCount": 46
+      "clubCount": 47
     },
     {
       "slug": "portugal",
@@ -1178,7 +1178,7 @@
       "iso2": "RU",
       "name": "Russia",
       "defaultLeague": "russian-premier-league",
-      "clubCount": 48
+      "clubCount": 49
     },
     {
       "slug": "rwanda",
@@ -1297,7 +1297,7 @@
       "iso2": "SI",
       "name": "Slovenia",
       "defaultLeague": "slovenian-prvaliga",
-      "clubCount": 22
+      "clubCount": 24
     },
     {
       "slug": "solomon-islands",
@@ -1381,7 +1381,7 @@
       "iso2": "CH",
       "name": "Switzerland",
       "defaultLeague": "swiss-football-league",
-      "clubCount": 37
+      "clubCount": 48
     },
     {
       "slug": "syria",
@@ -1608,5 +1608,5 @@
       "clubCount": 1
     }
   ],
-  "contentHash": "4d19e0135b38b39c"
+  "contentHash": "d0fda567492b6081"
 }

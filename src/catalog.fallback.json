@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T21:03:07.016Z",
+  "generatedAt": "2026-12-15T00:55:01.002Z",
   "defaultSize": 512,
   "assetBase": "https://assets.football-logos.cc/logos",
   "countries": {
@@ -5628,6 +5628,12 @@
           "league": "chinese-super-league",
           "name": "Guangzhou City",
           "hash": "0d9e60e6"
+        },
+        "wuxi-wugo": {
+          "slug": "wuxi-wugo",
+          "league": "chinese-super-league",
+          "name": "Wuxi Wugo",
+          "hash": "256b1ee7"
         }
       }
     },
@@ -25159,6 +25165,12 @@
           "league": "ekstraklasa",
           "name": "Rekord Bielsko-Biała",
           "hash": "a50402f9"
+        },
+        "resovia": {
+          "slug": "resovia",
+          "league": "ekstraklasa",
+          "name": "Resovia Rzeszów",
+          "hash": "637fd0f5"
         }
       }
     },
@@ -27073,6 +27085,12 @@
           "league": "russian-premier-league",
           "name": "Alania Vladikavkaz",
           "hash": "bb5027c0"
+        },
+        "kuban": {
+          "slug": "kuban",
+          "league": "russian-premier-league",
+          "name": "Kuban Krasnodar",
+          "hash": "561ed26d"
         }
       }
     },
@@ -28487,6 +28505,18 @@
           "league": "slovenian-prvaliga",
           "name": "ND Dravinja",
           "hash": "53f02e61"
+        },
+        "nk-jesenice": {
+          "slug": "nk-jesenice",
+          "league": "slovenian-prvaliga",
+          "name": "NK Jesenice",
+          "hash": "55af0a83"
+        },
+        "nk-krsko-posavje": {
+          "slug": "nk-krsko-posavje",
+          "league": "slovenian-prvaliga",
+          "name": "NK Krško Posavje",
+          "hash": "a2a480ba"
         }
       }
     },
@@ -30767,6 +30797,72 @@
           "league": "swiss-football-league",
           "name": "FC Monthey",
           "hash": "d58e80a5"
+        },
+        "fc-black-stars-basel": {
+          "slug": "fc-black-stars-basel",
+          "league": "swiss-football-league",
+          "name": "FC Black Stars Basel",
+          "hash": "d916d65d"
+        },
+        "fc-echallens-region": {
+          "slug": "fc-echallens-region",
+          "league": "swiss-football-league",
+          "name": "FC Echallens Région",
+          "hash": "d55c6d85"
+        },
+        "fc-muri-gumligen": {
+          "slug": "fc-muri-gumligen",
+          "league": "swiss-football-league",
+          "name": "FC Muri-Gümligen",
+          "hash": "ee8ce978"
+        },
+        "fc-bassecourt": {
+          "slug": "fc-bassecourt",
+          "league": "swiss-football-league",
+          "name": "FC Bassecourt",
+          "hash": "5c490ea2"
+        },
+        "sr-delemont": {
+          "slug": "sr-delemont",
+          "league": "swiss-football-league",
+          "name": "SR Delémont",
+          "hash": "49816451"
+        },
+        "zug-94": {
+          "slug": "zug-94",
+          "league": "swiss-football-league",
+          "name": "Zug 94",
+          "hash": "2d3c3867"
+        },
+        "sc-buochs": {
+          "slug": "sc-buochs",
+          "league": "swiss-football-league",
+          "name": "SC Buochs",
+          "hash": "5837a89f"
+        },
+        "fc-breitenrain": {
+          "slug": "fc-breitenrain",
+          "league": "swiss-football-league",
+          "name": "FC Breitenrain",
+          "hash": "0d67a53a"
+        },
+        "fc-schaffhausen": {
+          "slug": "fc-schaffhausen",
+          "league": "swiss-football-league",
+          "name": "FC Schaffhausen",
+          "hash": "ce3cf60a"
+        },
+        "sc-bruhl": {
+          "slug": "sc-bruhl",
+          "league": "swiss-football-league",
+          "name": "SC Brühl",
+          "hash": "70d6c7d1"
+        },
+        "fc-bulle": {
+          "slug": "fc-bulle",
+          "league": "swiss-football-league",
+          "name": "FC Bulle",
+          "hash": "0b3ec172"
         }
       }
     },
@@ -34660,5 +34756,5 @@
       "clubs": {}
     }
   },
-  "contentHash": "4d19e0135b38b39c"
+  "contentHash": "d0fda567492b6081"
 }
