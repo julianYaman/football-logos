@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-27T16:20:25.369Z",
+  "generatedAt": "2026-12-16T16:50:46.857Z",
   "country": {
     "slug": "brazil",
     "iso2": "BR",
@@ -1684,6 +1684,24 @@
         "league": "brazilian-serie-a",
         "name": "Club Athletico Paulistano",
         "hash": "6003593b"
+      },
+      "jabaquara": {
+        "slug": "jabaquara",
+        "league": "brazilian-serie-a",
+        "name": "Jabaquara",
+        "hash": "d6c1657f"
+      },
+      "portuguesa-santista": {
+        "slug": "portuguesa-santista",
+        "league": "brazilian-serie-a",
+        "name": "Portuguesa Santista",
+        "hash": "31b0e8fc"
+      },
+      "sao-bento": {
+        "slug": "sao-bento",
+        "league": "brazilian-serie-a",
+        "name": "São Bento",
+        "hash": "002832eb"
       }
     }
   }

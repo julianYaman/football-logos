@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T23:01:03.102Z",
+  "generatedAt": "2026-12-16T16:50:46.857Z",
   "country": {
     "slug": "italy",
     "iso2": "IT",
@@ -1971,6 +1971,18 @@
         "league": "serie-a",
         "name": "Bitetto",
         "hash": "cc9faa60"
+      },
+      "modica": {
+        "slug": "modica",
+        "league": "serie-a",
+        "name": "Modica",
+        "hash": "71d73d37"
+      },
+      "arboris-belli": {
+        "slug": "arboris-belli",
+        "league": "serie-a",
+        "name": "Arboris Belli",
+        "hash": "40ce8dd3"
       }
     }
   }

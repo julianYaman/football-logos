@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-25T16:56:57.517Z",
+  "generatedAt": "2026-12-16T16:50:46.857Z",
   "country": {
     "slug": "netherlands",
     "iso2": "NL",
@@ -802,6 +802,12 @@
         "league": "eredivisie",
         "name": "VV Yerseke",
         "hash": "11128d3f"
+      },
+      "vc-vlissingen": {
+        "slug": "vc-vlissingen",
+        "league": "eredivisie",
+        "name": "VC Vlissingen",
+        "hash": "ad27a679"
       }
     }
   }

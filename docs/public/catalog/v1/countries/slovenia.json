@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T00:55:01.002Z",
+  "generatedAt": "2026-12-16T16:50:46.857Z",
   "country": {
     "slug": "slovenia",
     "iso2": "SI",
@@ -163,6 +163,18 @@
         "league": "slovenian-prvaliga",
         "name": "NK Krško Posavje",
         "hash": "a2a480ba"
+      },
+      "nd-slovan": {
+        "slug": "nd-slovan",
+        "league": "slovenian-prvaliga",
+        "name": "ND Slovan",
+        "hash": "95f9facb"
+      },
+      "nk-triglav-kranj": {
+        "slug": "nk-triglav-kranj",
+        "league": "slovenian-prvaliga",
+        "name": "NK Triglav Kranj",
+        "hash": "a4030103"
       }
     }
   }

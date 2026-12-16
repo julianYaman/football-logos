@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2026-12-16T16:50:46.857Z",
   "country": {
     "slug": "liechtenstein",
     "iso2": "LI",
@@ -32,6 +32,12 @@
         "name": "Vaduz",
         "hash": "19641ce5",
         "league": ""
+      },
+      "balzers": {
+        "slug": "balzers",
+        "league": "liechtenstein-national-team",
+        "name": "Balzers",
+        "hash": "691c9d13"
       }
     }
   }

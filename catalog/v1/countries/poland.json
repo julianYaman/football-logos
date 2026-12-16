@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T02:00:54.800Z",
+  "generatedAt": "2026-12-16T16:50:46.857Z",
   "country": {
     "slug": "poland",
     "iso2": "PL",
@@ -317,6 +317,12 @@
         "league": "ekstraklasa",
         "name": "Sandecja Nowy Sącz",
         "hash": "70215e5d"
+      },
+      "sokol-kleczew": {
+        "slug": "sokol-kleczew",
+        "league": "ekstraklasa",
+        "name": "Sokół Kleczew",
+        "hash": "f2f216d0"
       }
     }
   }
