@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T16:50:46.857Z",
+  "generatedAt": "2026-12-17T12:36:10.723Z",
   "defaultSize": 512,
   "assetBase": "https://assets.football-logos.cc/logos",
   "countries": [
@@ -205,7 +205,7 @@
       "iso2": "BR",
       "name": "Brazil",
       "defaultLeague": "brazilian-serie-a",
-      "clubCount": 278
+      "clubCount": 281
     },
     {
       "slug": "british-virgin-islands",
@@ -702,7 +702,7 @@
       "iso2": "IT",
       "name": "Italy",
       "defaultLeague": "serie-a",
-      "clubCount": 324
+      "clubCount": 325
     },
     {
       "slug": "jamaica",
@@ -716,7 +716,7 @@
       "iso2": "JP",
       "name": "Japan",
       "defaultLeague": "j-league",
-      "clubCount": 67
+      "clubCount": 68
     },
     {
       "slug": "jordan",
@@ -1129,7 +1129,7 @@
       "iso2": "PL",
       "name": "Poland",
       "defaultLeague": "ekstraklasa",
-      "clubCount": 49
+      "clubCount": 50
     },
     {
       "slug": "portugal",
@@ -1248,7 +1248,7 @@
       "iso2": "SN",
       "name": "Senegal",
       "defaultLeague": "senegal-national-team",
-      "clubCount": 1
+      "clubCount": 8
     },
     {
       "slug": "serbia",
@@ -1608,5 +1608,5 @@
       "clubCount": 1
     }
   ],
-  "contentHash": "315734e1aa6c712d"
+  "contentHash": "c5964cd041d61ae3"
 }

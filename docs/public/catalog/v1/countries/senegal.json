@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-10-08T13:01:30.846Z",
+  "generatedAt": "2026-12-17T12:36:10.723Z",
   "country": {
     "slug": "senegal",
     "iso2": "SN",
@@ -20,6 +20,48 @@
         "league": "senegal-national-team",
         "name": "AS Dakar Sacré-Cœur",
         "hash": "a78f4810"
+      },
+      "essamaye-fc": {
+        "slug": "essamaye-fc",
+        "league": "senegal-national-team",
+        "name": "Essamaye FC",
+        "hash": "eb85a133"
+      },
+      "ajel-de-rufisque": {
+        "slug": "ajel-de-rufisque",
+        "league": "senegal-national-team",
+        "name": "AJEL de Rufisque",
+        "hash": "20b084d2"
+      },
+      "casa-sports": {
+        "slug": "casa-sports",
+        "league": "senegal-national-team",
+        "name": "Casa Sports",
+        "hash": "d7d74ebc"
+      },
+      "generation-foot": {
+        "slug": "generation-foot",
+        "league": "senegal-national-team",
+        "name": "Génération Foot",
+        "hash": "73388705"
+      },
+      "us-ouakam": {
+        "slug": "us-ouakam",
+        "league": "senegal-national-team",
+        "name": "US Ouakam",
+        "hash": "29b583c6"
+      },
+      "wallydaan-fc": {
+        "slug": "wallydaan-fc",
+        "league": "senegal-national-team",
+        "name": "Wallydaan FC",
+        "hash": "2e0a52ed"
+      },
+      "asc-la-linguere": {
+        "slug": "asc-la-linguere",
+        "league": "senegal-national-team",
+        "name": "ASC La Linguère",
+        "hash": "4dc3071e"
       }
     }
   }

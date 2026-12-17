@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T16:50:46.857Z",
+  "generatedAt": "2026-12-17T12:36:10.723Z",
   "country": {
     "slug": "brazil",
     "iso2": "BR",
@@ -1702,6 +1702,24 @@
         "league": "brazilian-serie-a",
         "name": "São Bento",
         "hash": "002832eb"
+      },
+      "bonsucesso": {
+        "slug": "bonsucesso",
+        "league": "brazilian-serie-a",
+        "name": "Bonsucesso",
+        "hash": "63edd57f"
+      },
+      "olaria": {
+        "slug": "olaria",
+        "league": "brazilian-serie-a",
+        "name": "Olaria",
+        "hash": "fb806089"
+      },
+      "sao-cristovao": {
+        "slug": "sao-cristovao",
+        "league": "brazilian-serie-a",
+        "name": "São Cristóvão",
+        "hash": "78a13415"
       }
     }
   }

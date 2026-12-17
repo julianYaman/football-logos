@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T16:50:46.857Z",
+  "generatedAt": "2026-12-17T12:36:10.723Z",
   "country": {
     "slug": "italy",
     "iso2": "IT",
@@ -1983,6 +1983,12 @@
         "league": "serie-a",
         "name": "Arboris Belli",
         "hash": "40ce8dd3"
+      },
+      "marianella": {
+        "slug": "marianella",
+        "league": "serie-a",
+        "name": "Marianella",
+        "hash": "4527104f"
       }
     }
   }

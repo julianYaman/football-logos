@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T02:00:54.800Z",
+  "generatedAt": "2026-12-17T12:36:10.723Z",
   "country": {
     "slug": "japan",
     "iso2": "JP",
@@ -436,6 +436,12 @@
         "league": "j-league",
         "name": "YSCC Yokohama",
         "hash": "20736ee9"
+      },
+      "iwate-grulla-morioka": {
+        "slug": "iwate-grulla-morioka",
+        "league": "j-league",
+        "name": "Iwate Grulla Morioka",
+        "hash": "3c438d30"
       }
     }
   }

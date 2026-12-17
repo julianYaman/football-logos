@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T16:50:46.857Z",
+  "generatedAt": "2026-12-17T12:36:10.723Z",
   "defaultSize": 512,
   "assetBase": "https://assets.football-logos.cc/logos",
   "countries": {
@@ -4751,6 +4751,24 @@
           "league": "brazilian-serie-a",
           "name": "São Bento",
           "hash": "002832eb"
+        },
+        "bonsucesso": {
+          "slug": "bonsucesso",
+          "league": "brazilian-serie-a",
+          "name": "Bonsucesso",
+          "hash": "63edd57f"
+        },
+        "olaria": {
+          "slug": "olaria",
+          "league": "brazilian-serie-a",
+          "name": "Olaria",
+          "hash": "fb806089"
+        },
+        "sao-cristovao": {
+          "slug": "sao-cristovao",
+          "league": "brazilian-serie-a",
+          "name": "São Cristóvão",
+          "hash": "78a13415"
         }
       }
     },
@@ -20002,6 +20020,12 @@
           "league": "serie-a",
           "name": "Arboris Belli",
           "hash": "40ce8dd3"
+        },
+        "marianella": {
+          "slug": "marianella",
+          "league": "serie-a",
+          "name": "Marianella",
+          "hash": "4527104f"
         }
       }
     },
@@ -20498,6 +20522,12 @@
           "league": "j-league",
           "name": "YSCC Yokohama",
           "hash": "20736ee9"
+        },
+        "iwate-grulla-morioka": {
+          "slug": "iwate-grulla-morioka",
+          "league": "j-league",
+          "name": "Iwate Grulla Morioka",
+          "hash": "3c438d30"
         }
       }
     },
@@ -25242,6 +25272,12 @@
           "league": "ekstraklasa",
           "name": "Sokół Kleczew",
           "hash": "f2f216d0"
+        },
+        "stal-stalowa-wola": {
+          "slug": "stal-stalowa-wola",
+          "league": "ekstraklasa",
+          "name": "Stal Stalowa Wola",
+          "hash": "bfbee25e"
         }
       }
     },
@@ -28015,6 +28051,48 @@
           "league": "senegal-national-team",
           "name": "AS Dakar Sacré-Cœur",
           "hash": "a78f4810"
+        },
+        "essamaye-fc": {
+          "slug": "essamaye-fc",
+          "league": "senegal-national-team",
+          "name": "Essamaye FC",
+          "hash": "eb85a133"
+        },
+        "ajel-de-rufisque": {
+          "slug": "ajel-de-rufisque",
+          "league": "senegal-national-team",
+          "name": "AJEL de Rufisque",
+          "hash": "20b084d2"
+        },
+        "casa-sports": {
+          "slug": "casa-sports",
+          "league": "senegal-national-team",
+          "name": "Casa Sports",
+          "hash": "d7d74ebc"
+        },
+        "generation-foot": {
+          "slug": "generation-foot",
+          "league": "senegal-national-team",
+          "name": "Génération Foot",
+          "hash": "73388705"
+        },
+        "us-ouakam": {
+          "slug": "us-ouakam",
+          "league": "senegal-national-team",
+          "name": "US Ouakam",
+          "hash": "29b583c6"
+        },
+        "wallydaan-fc": {
+          "slug": "wallydaan-fc",
+          "league": "senegal-national-team",
+          "name": "Wallydaan FC",
+          "hash": "2e0a52ed"
+        },
+        "asc-la-linguere": {
+          "slug": "asc-la-linguere",
+          "league": "senegal-national-team",
+          "name": "ASC La Linguère",
+          "hash": "4dc3071e"
         }
       }
     },
@@ -34899,5 +34977,5 @@
       "clubs": {}
     }
   },
-  "contentHash": "315734e1aa6c712d"
+  "contentHash": "c5964cd041d61ae3"
 }
