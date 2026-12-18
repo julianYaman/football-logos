@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T12:36:10.723Z",
+  "generatedAt": "2026-12-18T12:12:06.407Z",
   "defaultSize": 512,
   "assetBase": "https://assets.football-logos.cc/logos",
   "countries": [
@@ -310,7 +310,7 @@
       "iso2": "CN",
       "name": "China",
       "defaultLeague": "chinese-super-league",
-      "clubCount": 25
+      "clubCount": 26
     },
     {
       "slug": "colombia",
@@ -1129,7 +1129,7 @@
       "iso2": "PL",
       "name": "Poland",
       "defaultLeague": "ekstraklasa",
-      "clubCount": 50
+      "clubCount": 51
     },
     {
       "slug": "portugal",
@@ -1297,7 +1297,7 @@
       "iso2": "SI",
       "name": "Slovenia",
       "defaultLeague": "slovenian-prvaliga",
-      "clubCount": 26
+      "clubCount": 28
     },
     {
       "slug": "solomon-islands",
@@ -1608,5 +1608,5 @@
       "clubCount": 1
     }
   ],
-  "contentHash": "c5964cd041d61ae3"
+  "contentHash": "0c1b34a65acd13d9"
 }

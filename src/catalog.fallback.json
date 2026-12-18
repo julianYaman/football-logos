@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T12:36:10.723Z",
+  "generatedAt": "2026-12-18T12:12:06.407Z",
   "defaultSize": 512,
   "assetBase": "https://assets.football-logos.cc/logos",
   "countries": {
@@ -5676,6 +5676,12 @@
           "league": "chinese-super-league",
           "name": "Shanxi Chongde Ronghai",
           "hash": "20f4932c"
+        },
+        "nantong-haian-new-dreams": {
+          "slug": "nantong-haian-new-dreams",
+          "league": "chinese-super-league",
+          "name": "Nantong Hai'an New Dreams",
+          "hash": "a4c36bfe"
         }
       }
     },
@@ -25278,6 +25284,12 @@
           "league": "ekstraklasa",
           "name": "Stal Stalowa Wola",
           "hash": "bfbee25e"
+        },
+        "swit-szczecin": {
+          "slug": "swit-szczecin",
+          "league": "ekstraklasa",
+          "name": "Świt Szczecin",
+          "hash": "077f279b"
         }
       }
     },
@@ -28678,6 +28690,18 @@
           "league": "slovenian-prvaliga",
           "name": "NK Triglav Kranj",
           "hash": "a4030103"
+        },
+        "nk-vrhnika": {
+          "slug": "nk-vrhnika",
+          "league": "slovenian-prvaliga",
+          "name": "NK Vrhnika",
+          "hash": "38d6d8cf"
+        },
+        "sd-tabor-69": {
+          "slug": "sd-tabor-69",
+          "league": "slovenian-prvaliga",
+          "name": "ŠD Tabor 69",
+          "hash": "f4f93ddc"
         }
       }
     },
@@ -34977,5 +35001,5 @@
       "clubs": {}
     }
   },
-  "contentHash": "c5964cd041d61ae3"
+  "contentHash": "0c1b34a65acd13d9"
 }

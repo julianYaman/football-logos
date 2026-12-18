@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T12:36:10.723Z",
+  "generatedAt": "2026-12-18T12:12:06.407Z",
   "country": {
     "slug": "poland",
     "iso2": "PL",
@@ -329,6 +329,12 @@
         "league": "ekstraklasa",
         "name": "Stal Stalowa Wola",
         "hash": "bfbee25e"
+      },
+      "swit-szczecin": {
+        "slug": "swit-szczecin",
+        "league": "ekstraklasa",
+        "name": "Świt Szczecin",
+        "hash": "077f279b"
       }
     }
   }
