@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T18:48:37.429Z",
+  "generatedAt": "2026-12-19T11:39:23.389Z",
   "country": {
     "slug": "nigeria",
     "iso2": "NG",
@@ -157,6 +157,12 @@
         "league": "nigeria-premier-football-league",
         "name": "Kada City",
         "hash": "bf090365"
+      },
+      "jigawa-golden-stars": {
+        "slug": "jigawa-golden-stars",
+        "league": "nigeria-premier-football-league",
+        "name": "Jigawa Golden Stars",
+        "hash": "9c66aa66"
       }
     }
   }

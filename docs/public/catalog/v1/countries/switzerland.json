@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T16:50:46.857Z",
+  "generatedAt": "2026-12-19T11:39:23.389Z",
   "country": {
     "slug": "switzerland",
     "iso2": "CH",
@@ -371,6 +371,66 @@
         "league": "swiss-football-league",
         "name": "FC Wohlen",
         "hash": "76a0e533"
+      },
+      "fc-chiasso": {
+        "slug": "fc-chiasso",
+        "league": "swiss-football-league",
+        "name": "FC Chiasso",
+        "hash": "aada4925"
+      },
+      "fc-ibach": {
+        "slug": "fc-ibach",
+        "league": "swiss-football-league",
+        "name": "FC Ibach",
+        "hash": "0e9738b1"
+      },
+      "fc-malcantone": {
+        "slug": "fc-malcantone",
+        "league": "swiss-football-league",
+        "name": "FC Malcantone",
+        "hash": "7fbb2b2b"
+      },
+      "sc-goldau": {
+        "slug": "sc-goldau",
+        "league": "swiss-football-league",
+        "name": "SC Goldau",
+        "hash": "113370ca"
+      },
+      "bsc-old-boys": {
+        "slug": "bsc-old-boys",
+        "league": "swiss-football-league",
+        "name": "BSC Old Boys",
+        "hash": "fbb33f5e"
+      },
+      "fc-liestal": {
+        "slug": "fc-liestal",
+        "league": "swiss-football-league",
+        "name": "FC Liestal",
+        "hash": "e3f0f0b2"
+      },
+      "fc-allschwil": {
+        "slug": "fc-allschwil",
+        "league": "swiss-football-league",
+        "name": "FC Allschwil",
+        "hash": "4f859e4a"
+      },
+      "fc-rothrist": {
+        "slug": "fc-rothrist",
+        "league": "swiss-football-league",
+        "name": "FC Rothrist",
+        "hash": "d06c8808"
+      },
+      "fc-bern-1894": {
+        "slug": "fc-bern-1894",
+        "league": "swiss-football-league",
+        "name": "FC Bern 1894",
+        "hash": "22426551"
+      },
+      "fc-koniz": {
+        "slug": "fc-koniz",
+        "league": "swiss-football-league",
+        "name": "FC Köniz",
+        "hash": "e2a5f68b"
       }
     }
   }

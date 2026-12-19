@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:12:06.407Z",
+  "generatedAt": "2026-12-19T11:39:23.389Z",
   "defaultSize": 512,
   "assetBase": "https://assets.football-logos.cc/logos",
   "countries": [
@@ -65,7 +65,7 @@
       "iso2": "AR",
       "name": "Argentina",
       "defaultLeague": "argentina-primera-division",
-      "clubCount": 142
+      "clubCount": 143
     },
     {
       "slug": "armenia",
@@ -548,7 +548,7 @@
       "iso2": "DE",
       "name": "Germany",
       "defaultLeague": "bundesliga",
-      "clubCount": 428
+      "clubCount": 430
     },
     {
       "slug": "ghana",
@@ -569,7 +569,7 @@
       "iso2": "GR",
       "name": "Greece",
       "defaultLeague": "super-league-1",
-      "clubCount": 123
+      "clubCount": 124
     },
     {
       "slug": "greenland",
@@ -702,7 +702,7 @@
       "iso2": "IT",
       "name": "Italy",
       "defaultLeague": "serie-a",
-      "clubCount": 325
+      "clubCount": 326
     },
     {
       "slug": "jamaica",
@@ -1024,7 +1024,7 @@
       "iso2": "NG",
       "name": "Nigeria",
       "defaultLeague": "nigeria-premier-football-league",
-      "clubCount": 23
+      "clubCount": 24
     },
     {
       "slug": "north-korea",
@@ -1129,7 +1129,7 @@
       "iso2": "PL",
       "name": "Poland",
       "defaultLeague": "ekstraklasa",
-      "clubCount": 51
+      "clubCount": 52
     },
     {
       "slug": "portugal",
@@ -1297,7 +1297,7 @@
       "iso2": "SI",
       "name": "Slovenia",
       "defaultLeague": "slovenian-prvaliga",
-      "clubCount": 28
+      "clubCount": 30
     },
     {
       "slug": "solomon-islands",
@@ -1374,14 +1374,14 @@
       "iso2": "SE",
       "name": "Sweden",
       "defaultLeague": "allsvenskan",
-      "clubCount": 73
+      "clubCount": 74
     },
     {
       "slug": "switzerland",
       "iso2": "CH",
       "name": "Switzerland",
       "defaultLeague": "swiss-football-league",
-      "clubCount": 57
+      "clubCount": 67
     },
     {
       "slug": "syria",
@@ -1608,5 +1608,5 @@
       "clubCount": 1
     }
   ],
-  "contentHash": "0c1b34a65acd13d9"
+  "contentHash": "88f547451f086fb9"
 }

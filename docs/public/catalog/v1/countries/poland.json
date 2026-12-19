@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:12:06.407Z",
+  "generatedAt": "2026-12-19T11:39:23.389Z",
   "country": {
     "slug": "poland",
     "iso2": "PL",
@@ -335,6 +335,12 @@
         "league": "ekstraklasa",
         "name": "Świt Szczecin",
         "hash": "077f279b"
+      },
+      "zawisza-bydgoszcz": {
+        "slug": "zawisza-bydgoszcz",
+        "league": "ekstraklasa",
+        "name": "Zawisza Bydgoszcz",
+        "hash": "03177a07"
       }
     }
   }

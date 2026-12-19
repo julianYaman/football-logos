@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:12:06.407Z",
+  "generatedAt": "2026-12-19T11:39:23.389Z",
   "defaultSize": 512,
   "assetBase": "https://assets.football-logos.cc/logos",
   "countries": {
@@ -1336,6 +1336,12 @@
           "league": "argentina-primera-division",
           "name": "Supercopa Argentina",
           "hash": "b6716dc0"
+        },
+        "costa-brava": {
+          "slug": "costa-brava",
+          "league": "argentina-primera-division",
+          "name": "Costa Brava",
+          "hash": "78b31177"
         }
       }
     },
@@ -15239,6 +15245,18 @@
           "league": "bundesliga",
           "name": "SC Hassel",
           "hash": "590d6fa5"
+        },
+        "fsv-neunkirchen-seelscheid": {
+          "slug": "fsv-neunkirchen-seelscheid",
+          "league": "bundesliga",
+          "name": "FSV Neunkirchen-Seelscheid",
+          "hash": "b99068c0"
+        },
+        "sg-finnentrop-bamenohl": {
+          "slug": "sg-finnentrop-bamenohl",
+          "league": "bundesliga",
+          "name": "SG Finnentrop/Bamenohl",
+          "hash": "42ed2911"
         }
       }
     },
@@ -16220,6 +16238,12 @@
           "league": "super-league-1",
           "name": "AO Trikala",
           "hash": "e13f47b7"
+        },
+        "iraklis-thermaikou": {
+          "slug": "iraklis-thermaikou",
+          "league": "super-league-1",
+          "name": "Iraklis Thermaikou",
+          "hash": "3aafe866"
         }
       }
     },
@@ -20032,6 +20056,12 @@
           "league": "serie-a",
           "name": "Marianella",
           "hash": "4527104f"
+        },
+        "citta-di-anagni": {
+          "slug": "citta-di-anagni",
+          "league": "serie-a",
+          "name": "Città di Anagni",
+          "hash": "eac81f62"
         }
       }
     },
@@ -23874,6 +23904,12 @@
           "league": "nigeria-premier-football-league",
           "name": "Kada City",
           "hash": "bf090365"
+        },
+        "jigawa-golden-stars": {
+          "slug": "jigawa-golden-stars",
+          "league": "nigeria-premier-football-league",
+          "name": "Jigawa Golden Stars",
+          "hash": "9c66aa66"
         }
       }
     },
@@ -25290,6 +25326,12 @@
           "league": "ekstraklasa",
           "name": "Świt Szczecin",
           "hash": "077f279b"
+        },
+        "zawisza-bydgoszcz": {
+          "slug": "zawisza-bydgoszcz",
+          "league": "ekstraklasa",
+          "name": "Zawisza Bydgoszcz",
+          "hash": "03177a07"
         }
       }
     },
@@ -28702,6 +28744,18 @@
           "league": "slovenian-prvaliga",
           "name": "ŠD Tabor 69",
           "hash": "f4f93ddc"
+        },
+        "nk-britof": {
+          "slug": "nk-britof",
+          "league": "slovenian-prvaliga",
+          "name": "NK Britof",
+          "hash": "fd15f003"
+        },
+        "sd-bukovci": {
+          "slug": "sd-bukovci",
+          "league": "slovenian-prvaliga",
+          "name": "ŠD Bukovci",
+          "hash": "cea328e2"
         }
       }
     },
@@ -30729,6 +30783,12 @@
           "league": "allsvenskan",
           "name": "Rosengård FF",
           "hash": "1ffbbcba"
+        },
+        "vittsjo-gik": {
+          "slug": "vittsjo-gik",
+          "league": "allsvenskan",
+          "name": "Vittsjö GIK",
+          "hash": "fb3162b9"
         }
       }
     },
@@ -31102,6 +31162,66 @@
           "league": "swiss-football-league",
           "name": "FC Wohlen",
           "hash": "76a0e533"
+        },
+        "fc-chiasso": {
+          "slug": "fc-chiasso",
+          "league": "swiss-football-league",
+          "name": "FC Chiasso",
+          "hash": "aada4925"
+        },
+        "fc-ibach": {
+          "slug": "fc-ibach",
+          "league": "swiss-football-league",
+          "name": "FC Ibach",
+          "hash": "0e9738b1"
+        },
+        "fc-malcantone": {
+          "slug": "fc-malcantone",
+          "league": "swiss-football-league",
+          "name": "FC Malcantone",
+          "hash": "7fbb2b2b"
+        },
+        "sc-goldau": {
+          "slug": "sc-goldau",
+          "league": "swiss-football-league",
+          "name": "SC Goldau",
+          "hash": "113370ca"
+        },
+        "bsc-old-boys": {
+          "slug": "bsc-old-boys",
+          "league": "swiss-football-league",
+          "name": "BSC Old Boys",
+          "hash": "fbb33f5e"
+        },
+        "fc-liestal": {
+          "slug": "fc-liestal",
+          "league": "swiss-football-league",
+          "name": "FC Liestal",
+          "hash": "e3f0f0b2"
+        },
+        "fc-allschwil": {
+          "slug": "fc-allschwil",
+          "league": "swiss-football-league",
+          "name": "FC Allschwil",
+          "hash": "4f859e4a"
+        },
+        "fc-rothrist": {
+          "slug": "fc-rothrist",
+          "league": "swiss-football-league",
+          "name": "FC Rothrist",
+          "hash": "d06c8808"
+        },
+        "fc-bern-1894": {
+          "slug": "fc-bern-1894",
+          "league": "swiss-football-league",
+          "name": "FC Bern 1894",
+          "hash": "22426551"
+        },
+        "fc-koniz": {
+          "slug": "fc-koniz",
+          "league": "swiss-football-league",
+          "name": "FC Köniz",
+          "hash": "e2a5f68b"
         }
       }
     },
@@ -35001,5 +35121,5 @@
       "clubs": {}
     }
   },
-  "contentHash": "0c1b34a65acd13d9"
+  "contentHash": "88f547451f086fb9"
 }

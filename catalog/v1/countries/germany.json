@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T21:03:07.016Z",
+  "generatedAt": "2026-12-19T11:39:23.389Z",
   "country": {
     "slug": "germany",
     "iso2": "DE",
@@ -2638,6 +2638,18 @@
         "league": "bundesliga",
         "name": "SC Hassel",
         "hash": "590d6fa5"
+      },
+      "fsv-neunkirchen-seelscheid": {
+        "slug": "fsv-neunkirchen-seelscheid",
+        "league": "bundesliga",
+        "name": "FSV Neunkirchen-Seelscheid",
+        "hash": "b99068c0"
+      },
+      "sg-finnentrop-bamenohl": {
+        "slug": "sg-finnentrop-bamenohl",
+        "league": "bundesliga",
+        "name": "SG Finnentrop/Bamenohl",
+        "hash": "42ed2911"
       }
     }
   }
