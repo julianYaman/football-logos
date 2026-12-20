@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T11:39:23.389Z",
+  "generatedAt": "2026-12-20T11:47:31.665Z",
   "defaultSize": 512,
   "assetBase": "https://assets.football-logos.cc/logos",
   "countries": {
@@ -5688,6 +5688,12 @@
           "league": "chinese-super-league",
           "name": "Nantong Hai'an New Dreams",
           "hash": "a4c36bfe"
+        },
+        "hangzhou-linping-wuyue": {
+          "slug": "hangzhou-linping-wuyue",
+          "league": "chinese-super-league",
+          "name": "Hangzhou Linping Wuyue",
+          "hash": "e6705e9e"
         }
       }
     },
@@ -35121,5 +35127,5 @@
       "clubs": {}
     }
   },
-  "contentHash": "88f547451f086fb9"
+  "contentHash": "5775ea601ded3192"
 }
