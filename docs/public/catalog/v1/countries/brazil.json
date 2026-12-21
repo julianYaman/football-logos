@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T12:36:10.723Z",
+  "generatedAt": "2026-12-21T14:33:04.619Z",
   "country": {
     "slug": "brazil",
     "iso2": "BR",
@@ -1720,6 +1720,42 @@
         "league": "brazilian-serie-a",
         "name": "São Cristóvão",
         "hash": "78a13415"
+      },
+      "xv-de-jau": {
+        "slug": "xv-de-jau",
+        "league": "brazilian-serie-a",
+        "name": "XV de Jaú",
+        "hash": "9395c1e6"
+      },
+      "tubarao": {
+        "slug": "tubarao",
+        "league": "brazilian-serie-a",
+        "name": "Tubarão",
+        "hash": "c4cf063b"
+      },
+      "porto-pe": {
+        "slug": "porto-pe",
+        "league": "brazilian-serie-a",
+        "name": "Porto-PE",
+        "hash": "346bc791"
+      },
+      "atletico-roraima": {
+        "slug": "atletico-roraima",
+        "league": "brazilian-serie-a",
+        "name": "Atlético Roraima",
+        "hash": "db9badf0"
+      },
+      "santos-ap": {
+        "slug": "santos-ap",
+        "league": "brazilian-serie-a",
+        "name": "Santos-AP",
+        "hash": "e7bd0115"
+      },
+      "aimore": {
+        "slug": "aimore",
+        "league": "brazilian-serie-a",
+        "name": "Aimoré",
+        "hash": "78d8c40a"
       }
     }
   }

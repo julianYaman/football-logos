@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2026-12-21T14:33:04.619Z",
   "country": {
     "slug": "estonia",
     "iso2": "EE",
@@ -97,6 +97,12 @@
         "name": "Tulevik",
         "hash": "aaf1326a",
         "league": ""
+      },
+      "tartu-jk-welco": {
+        "slug": "tartu-jk-welco",
+        "league": "premium-liiga",
+        "name": "Tartu JK Welco",
+        "hash": "9ba28ea9"
       }
     }
   }

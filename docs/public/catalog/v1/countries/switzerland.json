@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T11:39:23.389Z",
+  "generatedAt": "2026-12-21T14:33:04.619Z",
   "country": {
     "slug": "switzerland",
     "iso2": "CH",
@@ -431,6 +431,60 @@
         "league": "swiss-football-league",
         "name": "FC Köniz",
         "hash": "e2a5f68b"
+      },
+      "fc-seuzach": {
+        "slug": "fc-seuzach",
+        "league": "swiss-football-league",
+        "name": "FC Seuzach",
+        "hash": "6da61c21"
+      },
+      "sc-yf-juventus": {
+        "slug": "sc-yf-juventus",
+        "league": "swiss-football-league",
+        "name": "SC YF Juventus",
+        "hash": "64a3ce92"
+      },
+      "fc-seefeld-zurich": {
+        "slug": "fc-seefeld-zurich",
+        "league": "swiss-football-league",
+        "name": "FC Seefeld Zürich",
+        "hash": "818115b1"
+      },
+      "fc-stafa": {
+        "slug": "fc-stafa",
+        "league": "swiss-football-league",
+        "name": "FC Stäfa",
+        "hash": "5edafaa0"
+      },
+      "fc-rorschach-goldach-17": {
+        "slug": "fc-rorschach-goldach-17",
+        "league": "swiss-football-league",
+        "name": "FC Rorschach-Goldach 17",
+        "hash": "c96ff6ce"
+      },
+      "fc-altstatten": {
+        "slug": "fc-altstatten",
+        "league": "swiss-football-league",
+        "name": "FC Altstätten",
+        "hash": "7e2072cd"
+      },
+      "fc-linth-04": {
+        "slug": "fc-linth-04",
+        "league": "swiss-football-league",
+        "name": "FC Linth 04",
+        "hash": "453a6fa8"
+      },
+      "fc-uzwil": {
+        "slug": "fc-uzwil",
+        "league": "swiss-football-league",
+        "name": "FC Uzwil",
+        "hash": "8e9707bb"
+      },
+      "fc-frauenfeld": {
+        "slug": "fc-frauenfeld",
+        "league": "swiss-football-league",
+        "name": "FC Frauenfeld",
+        "hash": "dd6ead4f"
       }
     }
   }

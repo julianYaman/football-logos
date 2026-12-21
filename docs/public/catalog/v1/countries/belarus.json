@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2026-12-21T14:33:04.619Z",
   "country": {
     "slug": "belarus",
     "iso2": "BY",
@@ -17,6 +17,11 @@
         "slug": "belarus-national-team",
         "name": "Belarus National Team",
         "hash": "f01c7aa4"
+      },
+      "belarusian-cup": {
+        "slug": "belarusian-cup",
+        "name": "Belarusian Cup",
+        "hash": "d3d51dbd"
       }
     },
     "clubs": {

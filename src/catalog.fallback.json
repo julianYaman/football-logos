@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T11:47:31.665Z",
+  "generatedAt": "2026-12-21T14:33:04.619Z",
   "defaultSize": 512,
   "assetBase": "https://assets.football-logos.cc/logos",
   "countries": {
@@ -1342,6 +1342,12 @@
           "league": "argentina-primera-division",
           "name": "Costa Brava",
           "hash": "78b31177"
+        },
+        "defensores-de-vilelas": {
+          "slug": "defensores-de-vilelas",
+          "league": "argentina-primera-division",
+          "name": "Defensores de Vilelas",
+          "hash": "39b09280"
         }
       }
     },
@@ -2180,6 +2186,11 @@
           "slug": "belarus-national-team",
           "name": "Belarus National Team",
           "hash": "f01c7aa4"
+        },
+        "belarusian-cup": {
+          "slug": "belarusian-cup",
+          "name": "Belarusian Cup",
+          "hash": "d3d51dbd"
         }
       },
       "clubs": {
@@ -4775,6 +4786,42 @@
           "league": "brazilian-serie-a",
           "name": "São Cristóvão",
           "hash": "78a13415"
+        },
+        "xv-de-jau": {
+          "slug": "xv-de-jau",
+          "league": "brazilian-serie-a",
+          "name": "XV de Jaú",
+          "hash": "9395c1e6"
+        },
+        "tubarao": {
+          "slug": "tubarao",
+          "league": "brazilian-serie-a",
+          "name": "Tubarão",
+          "hash": "c4cf063b"
+        },
+        "porto-pe": {
+          "slug": "porto-pe",
+          "league": "brazilian-serie-a",
+          "name": "Porto-PE",
+          "hash": "346bc791"
+        },
+        "atletico-roraima": {
+          "slug": "atletico-roraima",
+          "league": "brazilian-serie-a",
+          "name": "Atlético Roraima",
+          "hash": "db9badf0"
+        },
+        "santos-ap": {
+          "slug": "santos-ap",
+          "league": "brazilian-serie-a",
+          "name": "Santos-AP",
+          "hash": "e7bd0115"
+        },
+        "aimore": {
+          "slug": "aimore",
+          "league": "brazilian-serie-a",
+          "name": "Aimoré",
+          "hash": "78d8c40a"
         }
       }
     },
@@ -9771,6 +9818,12 @@
           "name": "Tulevik",
           "hash": "aaf1326a",
           "league": ""
+        },
+        "tartu-jk-welco": {
+          "slug": "tartu-jk-welco",
+          "league": "premium-liiga",
+          "name": "Tartu JK Welco",
+          "hash": "9ba28ea9"
         }
       }
     },
@@ -16904,6 +16957,12 @@
           "name": "Karcagi SC",
           "hash": "e3edd2d7",
           "league": ""
+        },
+        "fc-dunafoldvar": {
+          "slug": "fc-dunafoldvar",
+          "league": "nemzeti-bajnoksag",
+          "name": "FC Dunaföldvár",
+          "hash": "a8f403c6"
         }
       }
     },
@@ -20068,6 +20127,12 @@
           "league": "serie-a",
           "name": "Città di Anagni",
           "hash": "eac81f62"
+        },
+        "akragas": {
+          "slug": "akragas",
+          "league": "serie-a",
+          "name": "Akragas",
+          "hash": "769a5c46"
         }
       }
     },
@@ -21131,6 +21196,12 @@
           "name": "FK Spartaks Jūrmala",
           "hash": "aa34f20b",
           "league": ""
+        },
+        "fk-iecava": {
+          "slug": "fk-iecava",
+          "league": "virsliga",
+          "name": "FK Iecava",
+          "hash": "72aa4f60"
         }
       }
     },
@@ -21367,6 +21438,12 @@
           "league": "toplyga",
           "name": "FK Palanga",
           "hash": "4d963943"
+        },
+        "fk-be1": {
+          "slug": "fk-be1",
+          "league": "toplyga",
+          "name": "FK Be1",
+          "hash": "e4eba404"
         }
       }
     },
@@ -27258,6 +27335,12 @@
           "league": "russian-premier-league",
           "name": "Kuban Krasnodar",
           "hash": "561ed26d"
+        },
+        "volgar-astrakhan": {
+          "slug": "volgar-astrakhan",
+          "league": "russian-premier-league",
+          "name": "Volgar Astrakhan",
+          "hash": "3766a596"
         }
       }
     },
@@ -28762,6 +28845,18 @@
           "league": "slovenian-prvaliga",
           "name": "ŠD Bukovci",
           "hash": "cea328e2"
+        },
+        "nk-jadran-hrpelje-kozina": {
+          "slug": "nk-jadran-hrpelje-kozina",
+          "league": "slovenian-prvaliga",
+          "name": "NK Jadran Hrpelje-Kozina",
+          "hash": "ef30b551"
+        },
+        "nk-cankova": {
+          "slug": "nk-cankova",
+          "league": "slovenian-prvaliga",
+          "name": "NK Cankova",
+          "hash": "e648c29f"
         }
       }
     },
@@ -31228,6 +31323,60 @@
           "league": "swiss-football-league",
           "name": "FC Köniz",
           "hash": "e2a5f68b"
+        },
+        "fc-seuzach": {
+          "slug": "fc-seuzach",
+          "league": "swiss-football-league",
+          "name": "FC Seuzach",
+          "hash": "6da61c21"
+        },
+        "sc-yf-juventus": {
+          "slug": "sc-yf-juventus",
+          "league": "swiss-football-league",
+          "name": "SC YF Juventus",
+          "hash": "64a3ce92"
+        },
+        "fc-seefeld-zurich": {
+          "slug": "fc-seefeld-zurich",
+          "league": "swiss-football-league",
+          "name": "FC Seefeld Zürich",
+          "hash": "818115b1"
+        },
+        "fc-stafa": {
+          "slug": "fc-stafa",
+          "league": "swiss-football-league",
+          "name": "FC Stäfa",
+          "hash": "5edafaa0"
+        },
+        "fc-rorschach-goldach-17": {
+          "slug": "fc-rorschach-goldach-17",
+          "league": "swiss-football-league",
+          "name": "FC Rorschach-Goldach 17",
+          "hash": "c96ff6ce"
+        },
+        "fc-altstatten": {
+          "slug": "fc-altstatten",
+          "league": "swiss-football-league",
+          "name": "FC Altstätten",
+          "hash": "7e2072cd"
+        },
+        "fc-linth-04": {
+          "slug": "fc-linth-04",
+          "league": "swiss-football-league",
+          "name": "FC Linth 04",
+          "hash": "453a6fa8"
+        },
+        "fc-uzwil": {
+          "slug": "fc-uzwil",
+          "league": "swiss-football-league",
+          "name": "FC Uzwil",
+          "hash": "8e9707bb"
+        },
+        "fc-frauenfeld": {
+          "slug": "fc-frauenfeld",
+          "league": "swiss-football-league",
+          "name": "FC Frauenfeld",
+          "hash": "dd6ead4f"
         }
       }
     },
@@ -33850,6 +33999,30 @@
           "league": "mls",
           "name": "Vice City Club de Fútbol",
           "hash": "4624be90"
+        },
+        "rockford-fc": {
+          "slug": "rockford-fc",
+          "league": "mls",
+          "name": "Rockford FC",
+          "hash": "d1be95e1"
+        },
+        "st-louis-development-academy": {
+          "slug": "st-louis-development-academy",
+          "league": "mls",
+          "name": "St. Louis Development Academy",
+          "hash": "fab9c22e"
+        },
+        "the-town-fc": {
+          "slug": "the-town-fc",
+          "league": "mls",
+          "name": "The Town FC",
+          "hash": "9a4e9786"
+        },
+        "bohfs-st-louis": {
+          "slug": "bohfs-st-louis",
+          "league": "mls",
+          "name": "BOHFS St. Louis",
+          "hash": "a594e74d"
         }
       }
     },
@@ -35127,5 +35300,5 @@
       "clubs": {}
     }
   },
-  "contentHash": "5775ea601ded3192"
+  "contentHash": "1019f07171974d99"
 }

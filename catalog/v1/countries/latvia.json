@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2026-12-21T14:33:04.619Z",
   "country": {
     "slug": "latvia",
     "iso2": "LV",
@@ -103,6 +103,12 @@
         "name": "FK Spartaks Jūrmala",
         "hash": "aa34f20b",
         "league": ""
+      },
+      "fk-iecava": {
+        "slug": "fk-iecava",
+        "league": "virsliga",
+        "name": "FK Iecava",
+        "hash": "72aa4f60"
       }
     }
   }

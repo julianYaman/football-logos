@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2026-12-21T14:33:04.619Z",
   "country": {
     "slug": "hungary",
     "iso2": "HU",
@@ -263,6 +263,12 @@
         "name": "Karcagi SC",
         "hash": "e3edd2d7",
         "league": ""
+      },
+      "fc-dunafoldvar": {
+        "slug": "fc-dunafoldvar",
+        "league": "nemzeti-bajnoksag",
+        "name": "FC Dunaföldvár",
+        "hash": "a8f403c6"
       }
     }
   }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-10-27T11:47:28.785Z",
+  "generatedAt": "2026-12-21T14:33:04.619Z",
   "country": {
     "slug": "lithuania",
     "iso2": "LT",
@@ -109,6 +109,12 @@
         "league": "toplyga",
         "name": "FK Palanga",
         "hash": "4d963943"
+      },
+      "fk-be1": {
+        "slug": "fk-be1",
+        "league": "toplyga",
+        "name": "FK Be1",
+        "hash": "e4eba404"
       }
     }
   }

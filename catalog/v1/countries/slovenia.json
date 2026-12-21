@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T11:39:23.389Z",
+  "generatedAt": "2026-12-21T14:33:04.619Z",
   "country": {
     "slug": "slovenia",
     "iso2": "SI",
@@ -199,6 +199,18 @@
         "league": "slovenian-prvaliga",
         "name": "ŠD Bukovci",
         "hash": "cea328e2"
+      },
+      "nk-jadran-hrpelje-kozina": {
+        "slug": "nk-jadran-hrpelje-kozina",
+        "league": "slovenian-prvaliga",
+        "name": "NK Jadran Hrpelje-Kozina",
+        "hash": "ef30b551"
+      },
+      "nk-cankova": {
+        "slug": "nk-cankova",
+        "league": "slovenian-prvaliga",
+        "name": "NK Cankova",
+        "hash": "e648c29f"
       }
     }
   }

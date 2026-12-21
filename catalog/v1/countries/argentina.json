@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T11:39:23.389Z",
+  "generatedAt": "2026-12-21T14:33:04.619Z",
   "country": {
     "slug": "argentina",
     "iso2": "AR",
@@ -892,6 +892,12 @@
         "league": "argentina-primera-division",
         "name": "Costa Brava",
         "hash": "78b31177"
+      },
+      "defensores-de-vilelas": {
+        "slug": "defensores-de-vilelas",
+        "league": "argentina-primera-division",
+        "name": "Defensores de Vilelas",
+        "hash": "39b09280"
       }
     }
   }
