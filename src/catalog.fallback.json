@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T14:33:04.619Z",
+  "generatedAt": "2026-12-22T13:40:54.760Z",
   "defaultSize": 512,
   "assetBase": "https://assets.football-logos.cc/logos",
   "countries": {
@@ -2337,6 +2337,12 @@
           "name": "Zvezda",
           "hash": "fa593a35",
           "league": ""
+        },
+        "uni-x-labs": {
+          "slug": "uni-x-labs",
+          "league": "belarusian-premier-league",
+          "name": "Uni X Labs",
+          "hash": "07eabc7c"
         }
       }
     },
@@ -4822,6 +4828,54 @@
           "league": "brazilian-serie-a",
           "name": "Aimoré",
           "hash": "78d8c40a"
+        },
+        "comercial-ms": {
+          "slug": "comercial-ms",
+          "league": "brazilian-serie-a",
+          "name": "Comercial-MS",
+          "hash": "01ff4776"
+        },
+        "itabuna": {
+          "slug": "itabuna",
+          "league": "brazilian-serie-a",
+          "name": "Itabuna",
+          "hash": "09d48ca4"
+        },
+        "toledo-ec": {
+          "slug": "toledo-ec",
+          "league": "brazilian-serie-a",
+          "name": "Toledo EC",
+          "hash": "dce3d350"
+        },
+        "america-teofilo-otoni": {
+          "slug": "america-teofilo-otoni",
+          "league": "brazilian-serie-a",
+          "name": "América de Teófilo Otoni",
+          "hash": "6b5292c1"
+        },
+        "placido-de-castro": {
+          "slug": "placido-de-castro",
+          "league": "brazilian-serie-a",
+          "name": "Plácido de Castro",
+          "hash": "fb339607"
+        },
+        "palmas": {
+          "slug": "palmas",
+          "league": "brazilian-serie-a",
+          "name": "Palmas",
+          "hash": "b70d15e3"
+        },
+        "auto-esporte-pb": {
+          "slug": "auto-esporte-pb",
+          "league": "brazilian-serie-a",
+          "name": "Auto Esporte-PB",
+          "hash": "23117301"
+        },
+        "alecrim": {
+          "slug": "alecrim",
+          "league": "brazilian-serie-a",
+          "name": "Alecrim",
+          "hash": "dc44268e"
         }
       }
     },
@@ -5741,6 +5795,12 @@
           "league": "chinese-super-league",
           "name": "Hangzhou Linping Wuyue",
           "hash": "e6705e9e"
+        },
+        "taian-tiankuang": {
+          "slug": "taian-tiankuang",
+          "league": "chinese-super-league",
+          "name": "Tai'an Tiankuang",
+          "hash": "2e216e43"
         }
       }
     },
@@ -7074,6 +7134,12 @@
           "name": "Vanløse IF",
           "hash": "d7c55950",
           "league": ""
+        },
+        "holstebro-bk": {
+          "slug": "holstebro-bk",
+          "league": "danish-super-liga",
+          "name": "Holstebro BK",
+          "hash": "a02a8948"
         }
       }
     },
@@ -20870,6 +20936,12 @@
           "league": "kazakhstan-premier-league",
           "name": "Talas",
           "hash": "3d811e41"
+        },
+        "akademiya-05": {
+          "slug": "akademiya-05",
+          "league": "kazakhstan-premier-league",
+          "name": "Akademiya 05",
+          "hash": "425b5598"
         }
       }
     },
@@ -27341,6 +27413,12 @@
           "league": "russian-premier-league",
           "name": "Volgar Astrakhan",
           "hash": "3766a596"
+        },
+        "sibir-novosibirsk": {
+          "slug": "sibir-novosibirsk",
+          "league": "russian-premier-league",
+          "name": "Sibir Novosibirsk",
+          "hash": "85efeb87"
         }
       }
     },
@@ -28857,6 +28935,12 @@
           "league": "slovenian-prvaliga",
           "name": "NK Cankova",
           "hash": "e648c29f"
+        },
+        "nk-dravograd": {
+          "slug": "nk-dravograd",
+          "league": "slovenian-prvaliga",
+          "name": "NK Dravograd",
+          "hash": "47cbe558"
         }
       }
     },
@@ -34023,6 +34107,18 @@
           "league": "mls",
           "name": "BOHFS St. Louis",
           "hash": "a594e74d"
+        },
+        "chicago-house-ac": {
+          "slug": "chicago-house-ac",
+          "league": "mls",
+          "name": "Chicago House AC",
+          "hash": "f77d030d"
+        },
+        "players-development-academy": {
+          "slug": "players-development-academy",
+          "league": "mls",
+          "name": "Players Development Academy",
+          "hash": "cee65323"
         }
       }
     },
@@ -34158,6 +34254,12 @@
           "name": "Metallurg Bekabad",
           "hash": "af484018",
           "league": ""
+        },
+        "kattakurgan": {
+          "slug": "kattakurgan",
+          "league": "uzbekistan-super-league",
+          "name": "Kattakurgan",
+          "hash": "1037e6d5"
         }
       }
     },
@@ -35300,5 +35402,5 @@
       "clubs": {}
     }
   },
-  "contentHash": "1019f07171974d99"
+  "contentHash": "c11cacd17f78ed84"
 }

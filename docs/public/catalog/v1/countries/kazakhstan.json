@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T21:46:00.330Z",
+  "generatedAt": "2026-12-22T13:40:54.760Z",
   "country": {
     "slug": "kazakhstan",
     "iso2": "KZ",
@@ -181,6 +181,12 @@
         "league": "kazakhstan-premier-league",
         "name": "Talas",
         "hash": "3d811e41"
+      },
+      "akademiya-05": {
+        "slug": "akademiya-05",
+        "league": "kazakhstan-premier-league",
+        "name": "Akademiya 05",
+        "hash": "425b5598"
       }
     }
   }

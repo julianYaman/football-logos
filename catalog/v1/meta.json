@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T14:33:04.619Z",
+  "generatedAt": "2026-12-22T13:40:54.760Z",
   "defaultSize": 512,
   "assetBase": "https://assets.football-logos.cc/logos",
   "countries": [
@@ -135,7 +135,7 @@
       "iso2": "BY",
       "name": "Belarus",
       "defaultLeague": "belarusian-premier-league",
-      "clubCount": 24
+      "clubCount": 25
     },
     {
       "slug": "belgium",
@@ -205,7 +205,7 @@
       "iso2": "BR",
       "name": "Brazil",
       "defaultLeague": "brazilian-serie-a",
-      "clubCount": 287
+      "clubCount": 295
     },
     {
       "slug": "british-virgin-islands",
@@ -310,7 +310,7 @@
       "iso2": "CN",
       "name": "China",
       "defaultLeague": "chinese-super-league",
-      "clubCount": 27
+      "clubCount": 28
     },
     {
       "slug": "colombia",
@@ -401,7 +401,7 @@
       "iso2": "DK",
       "name": "Denmark",
       "defaultLeague": "danish-super-liga",
-      "clubCount": 46
+      "clubCount": 47
     },
     {
       "slug": "djibouti",
@@ -730,7 +730,7 @@
       "iso2": "KZ",
       "name": "Kazakhstan",
       "defaultLeague": "kazakhstan-premier-league",
-      "clubCount": 27
+      "clubCount": 28
     },
     {
       "slug": "kenya",
@@ -1178,7 +1178,7 @@
       "iso2": "RU",
       "name": "Russia",
       "defaultLeague": "russian-premier-league",
-      "clubCount": 50
+      "clubCount": 51
     },
     {
       "slug": "rwanda",
@@ -1297,7 +1297,7 @@
       "iso2": "SI",
       "name": "Slovenia",
       "defaultLeague": "slovenian-prvaliga",
-      "clubCount": 32
+      "clubCount": 33
     },
     {
       "slug": "solomon-islands",
@@ -1528,7 +1528,7 @@
       "iso2": "US",
       "name": "United States",
       "defaultLeague": "mls",
-      "clubCount": 105
+      "clubCount": 107
     },
     {
       "slug": "uruguay",
@@ -1542,7 +1542,7 @@
       "iso2": "UZ",
       "name": "Uzbekistan",
       "defaultLeague": "uzbekistan-super-league",
-      "clubCount": 19
+      "clubCount": 20
     },
     {
       "slug": "vanuatu",
@@ -1608,5 +1608,5 @@
       "clubCount": 1
     }
   ],
-  "contentHash": "1019f07171974d99"
+  "contentHash": "c11cacd17f78ed84"
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-19T15:25:49.314Z",
+  "generatedAt": "2026-12-22T13:40:54.760Z",
   "country": {
     "slug": "denmark",
     "iso2": "DK",
@@ -310,6 +310,12 @@
         "name": "Vanløse IF",
         "hash": "d7c55950",
         "league": ""
+      },
+      "holstebro-bk": {
+        "slug": "holstebro-bk",
+        "league": "danish-super-liga",
+        "name": "Holstebro BK",
+        "hash": "a02a8948"
       }
     }
   }

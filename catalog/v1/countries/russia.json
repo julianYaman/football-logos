@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T14:33:04.619Z",
+  "generatedAt": "2026-12-22T13:40:54.760Z",
   "country": {
     "slug": "russia",
     "iso2": "RU",
@@ -339,6 +339,12 @@
         "league": "russian-premier-league",
         "name": "Volgar Astrakhan",
         "hash": "3766a596"
+      },
+      "sibir-novosibirsk": {
+        "slug": "sibir-novosibirsk",
+        "league": "russian-premier-league",
+        "name": "Sibir Novosibirsk",
+        "hash": "85efeb87"
       }
     }
   }
