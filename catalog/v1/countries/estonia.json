@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T14:33:04.619Z",
+  "generatedAt": "2026-12-23T13:18:22.254Z",
   "country": {
     "slug": "estonia",
     "iso2": "EE",
@@ -103,6 +103,12 @@
         "league": "premium-liiga",
         "name": "Tartu JK Welco",
         "hash": "9ba28ea9"
+      },
+      "johvi-fc-phoenix": {
+        "slug": "johvi-fc-phoenix",
+        "league": "premium-liiga",
+        "name": "Jõhvi FC Phoenix",
+        "hash": "c482c1f9"
       }
     }
   }

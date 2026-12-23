@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T14:33:04.619Z",
+  "generatedAt": "2026-12-23T13:18:22.254Z",
   "country": {
     "slug": "switzerland",
     "iso2": "CH",
@@ -485,6 +485,18 @@
         "league": "swiss-football-league",
         "name": "FC Frauenfeld",
         "hash": "dd6ead4f"
+      },
+      "fc-concordia-basel": {
+        "slug": "fc-concordia-basel",
+        "league": "swiss-football-league",
+        "name": "FC Concordia Basel",
+        "hash": "d7d2757f"
+      },
+      "fc-schotz": {
+        "slug": "fc-schotz",
+        "league": "swiss-football-league",
+        "name": "FC Schötz",
+        "hash": "66b78c3b"
       }
     }
   }

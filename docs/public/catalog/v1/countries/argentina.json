@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T14:33:04.619Z",
+  "generatedAt": "2026-12-23T13:18:22.254Z",
   "country": {
     "slug": "argentina",
     "iso2": "AR",
@@ -898,6 +898,12 @@
         "league": "argentina-primera-division",
         "name": "Defensores de Vilelas",
         "hash": "39b09280"
+      },
+      "torneo-federal-a": {
+        "slug": "torneo-federal-a",
+        "league": "argentina-primera-division",
+        "name": "Torneo Federal A",
+        "hash": "995f65fb"
       }
     }
   }

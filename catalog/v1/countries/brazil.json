@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T13:40:54.760Z",
+  "generatedAt": "2026-12-23T13:18:22.254Z",
   "country": {
     "slug": "brazil",
     "iso2": "BR",
@@ -1804,6 +1804,54 @@
         "league": "brazilian-serie-a",
         "name": "Alecrim",
         "hash": "dc44268e"
+      },
+      "salgueiro": {
+        "slug": "salgueiro",
+        "league": "brazilian-serie-a",
+        "name": "Salgueiro",
+        "hash": "f0488648"
+      },
+      "ji-parana": {
+        "slug": "ji-parana",
+        "league": "brazilian-serie-a",
+        "name": "Ji-Paraná",
+        "hash": "d6ac36b2"
+      },
+      "river-pi": {
+        "slug": "river-pi",
+        "league": "brazilian-serie-a",
+        "name": "River-PI",
+        "hash": "eed3535c"
+      },
+      "pelotas": {
+        "slug": "pelotas",
+        "league": "brazilian-serie-a",
+        "name": "Pelotas",
+        "hash": "6fd01794"
+      },
+      "coruripe": {
+        "slug": "coruripe",
+        "league": "brazilian-serie-a",
+        "name": "Coruripe",
+        "hash": "b411b755"
+      },
+      "tupi": {
+        "slug": "tupi",
+        "league": "brazilian-serie-a",
+        "name": "Tupi",
+        "hash": "2089f77e"
+      },
+      "bare": {
+        "slug": "bare",
+        "league": "brazilian-serie-a",
+        "name": "Baré",
+        "hash": "f9cf1765"
+      },
+      "gurupi": {
+        "slug": "gurupi",
+        "league": "brazilian-serie-a",
+        "name": "Gurupi",
+        "hash": "ccb1982d"
       }
     }
   }

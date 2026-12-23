@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T23:01:03.102Z",
+  "generatedAt": "2026-12-23T13:18:22.254Z",
   "country": {
     "slug": "serbia",
     "iso2": "RS",
@@ -157,6 +157,12 @@
         "league": "serbian-superliga",
         "name": "FK Teleoptik",
         "hash": "ae9ed9f9"
+      },
+      "fk-jedinstvo-ub": {
+        "slug": "fk-jedinstvo-ub",
+        "league": "serbian-superliga",
+        "name": "FK Jedinstvo Ub",
+        "hash": "27c3c659"
       }
     }
   }

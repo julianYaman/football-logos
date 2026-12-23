@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T11:39:23.389Z",
+  "generatedAt": "2026-12-23T13:18:22.254Z",
   "country": {
     "slug": "germany",
     "iso2": "DE",
@@ -2650,6 +2650,12 @@
         "league": "bundesliga",
         "name": "SG Finnentrop/Bamenohl",
         "hash": "42ed2911"
+      },
+      "tennis-borussia-berlin": {
+        "slug": "tennis-borussia-berlin",
+        "league": "bundesliga",
+        "name": "Tennis Borussia Berlin",
+        "hash": "16a64ba0"
       }
     }
   }

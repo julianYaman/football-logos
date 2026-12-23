@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T13:40:54.760Z",
+  "generatedAt": "2026-12-23T13:18:22.254Z",
   "country": {
     "slug": "usa",
     "iso2": "US",
@@ -691,6 +691,18 @@
         "league": "mls",
         "name": "Players Development Academy",
         "hash": "cee65323"
+      },
+      "ristozi-fc": {
+        "slug": "ristozi-fc",
+        "league": "mls",
+        "name": "Ristozi FC",
+        "hash": "33e9c918"
+      },
+      "union-10-fc": {
+        "slug": "union-10-fc",
+        "league": "mls",
+        "name": "Union 10 FC",
+        "hash": "23f7d2fc"
       }
     }
   }

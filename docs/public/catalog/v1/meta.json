@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T13:40:54.760Z",
+  "generatedAt": "2026-12-23T13:18:22.254Z",
   "defaultSize": 512,
   "assetBase": "https://assets.football-logos.cc/logos",
   "countries": [
@@ -65,7 +65,7 @@
       "iso2": "AR",
       "name": "Argentina",
       "defaultLeague": "argentina-primera-division",
-      "clubCount": 144
+      "clubCount": 145
     },
     {
       "slug": "armenia",
@@ -205,7 +205,7 @@
       "iso2": "BR",
       "name": "Brazil",
       "defaultLeague": "brazilian-serie-a",
-      "clubCount": 295
+      "clubCount": 303
     },
     {
       "slug": "british-virgin-islands",
@@ -471,7 +471,7 @@
       "iso2": "EE",
       "name": "Estonia",
       "defaultLeague": "premium-liiga",
-      "clubCount": 14
+      "clubCount": 15
     },
     {
       "slug": "eswatini",
@@ -548,7 +548,7 @@
       "iso2": "DE",
       "name": "Germany",
       "defaultLeague": "bundesliga",
-      "clubCount": 430
+      "clubCount": 431
     },
     {
       "slug": "ghana",
@@ -828,7 +828,7 @@
       "iso2": "LT",
       "name": "Lithuania",
       "defaultLeague": "toplyga",
-      "clubCount": 16
+      "clubCount": 17
     },
     {
       "slug": "luxembourg",
@@ -1255,7 +1255,7 @@
       "iso2": "RS",
       "name": "Serbia",
       "defaultLeague": "serbian-superliga",
-      "clubCount": 23
+      "clubCount": 24
     },
     {
       "slug": "seychelles",
@@ -1297,7 +1297,7 @@
       "iso2": "SI",
       "name": "Slovenia",
       "defaultLeague": "slovenian-prvaliga",
-      "clubCount": 33
+      "clubCount": 34
     },
     {
       "slug": "solomon-islands",
@@ -1381,7 +1381,7 @@
       "iso2": "CH",
       "name": "Switzerland",
       "defaultLeague": "swiss-football-league",
-      "clubCount": 76
+      "clubCount": 78
     },
     {
       "slug": "syria",
@@ -1528,7 +1528,7 @@
       "iso2": "US",
       "name": "United States",
       "defaultLeague": "mls",
-      "clubCount": 107
+      "clubCount": 109
     },
     {
       "slug": "uruguay",
@@ -1542,7 +1542,7 @@
       "iso2": "UZ",
       "name": "Uzbekistan",
       "defaultLeague": "uzbekistan-super-league",
-      "clubCount": 20
+      "clubCount": 21
     },
     {
       "slug": "vanuatu",
@@ -1608,5 +1608,5 @@
       "clubCount": 1
     }
   ],
-  "contentHash": "c11cacd17f78ed84"
+  "contentHash": "edf8c5378bbb60e7"
 }

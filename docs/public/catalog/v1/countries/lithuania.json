@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T14:33:04.619Z",
+  "generatedAt": "2026-12-23T13:18:22.254Z",
   "country": {
     "slug": "lithuania",
     "iso2": "LT",
@@ -115,6 +115,12 @@
         "league": "toplyga",
         "name": "FK Be1",
         "hash": "e4eba404"
+      },
+      "utenis": {
+        "slug": "utenis",
+        "league": "toplyga",
+        "name": "Utenis",
+        "hash": "bf71374f"
       }
     }
   }

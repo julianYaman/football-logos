@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T13:40:54.760Z",
+  "generatedAt": "2026-12-23T13:18:22.254Z",
   "defaultSize": 512,
   "assetBase": "https://assets.football-logos.cc/logos",
   "countries": {
@@ -1348,6 +1348,12 @@
           "league": "argentina-primera-division",
           "name": "Defensores de Vilelas",
           "hash": "39b09280"
+        },
+        "torneo-federal-a": {
+          "slug": "torneo-federal-a",
+          "league": "argentina-primera-division",
+          "name": "Torneo Federal A",
+          "hash": "995f65fb"
         }
       }
     },
@@ -4876,6 +4882,54 @@
           "league": "brazilian-serie-a",
           "name": "Alecrim",
           "hash": "dc44268e"
+        },
+        "salgueiro": {
+          "slug": "salgueiro",
+          "league": "brazilian-serie-a",
+          "name": "Salgueiro",
+          "hash": "f0488648"
+        },
+        "ji-parana": {
+          "slug": "ji-parana",
+          "league": "brazilian-serie-a",
+          "name": "Ji-Paraná",
+          "hash": "d6ac36b2"
+        },
+        "river-pi": {
+          "slug": "river-pi",
+          "league": "brazilian-serie-a",
+          "name": "River-PI",
+          "hash": "eed3535c"
+        },
+        "pelotas": {
+          "slug": "pelotas",
+          "league": "brazilian-serie-a",
+          "name": "Pelotas",
+          "hash": "6fd01794"
+        },
+        "coruripe": {
+          "slug": "coruripe",
+          "league": "brazilian-serie-a",
+          "name": "Coruripe",
+          "hash": "b411b755"
+        },
+        "tupi": {
+          "slug": "tupi",
+          "league": "brazilian-serie-a",
+          "name": "Tupi",
+          "hash": "2089f77e"
+        },
+        "bare": {
+          "slug": "bare",
+          "league": "brazilian-serie-a",
+          "name": "Baré",
+          "hash": "f9cf1765"
+        },
+        "gurupi": {
+          "slug": "gurupi",
+          "league": "brazilian-serie-a",
+          "name": "Gurupi",
+          "hash": "ccb1982d"
         }
       }
     },
@@ -9890,6 +9944,12 @@
           "league": "premium-liiga",
           "name": "Tartu JK Welco",
           "hash": "9ba28ea9"
+        },
+        "johvi-fc-phoenix": {
+          "slug": "johvi-fc-phoenix",
+          "league": "premium-liiga",
+          "name": "Jõhvi FC Phoenix",
+          "hash": "c482c1f9"
         }
       }
     },
@@ -15382,6 +15442,12 @@
           "league": "bundesliga",
           "name": "SG Finnentrop/Bamenohl",
           "hash": "42ed2911"
+        },
+        "tennis-borussia-berlin": {
+          "slug": "tennis-borussia-berlin",
+          "league": "bundesliga",
+          "name": "Tennis Borussia Berlin",
+          "hash": "16a64ba0"
         }
       }
     },
@@ -21516,6 +21582,12 @@
           "league": "toplyga",
           "name": "FK Be1",
           "hash": "e4eba404"
+        },
+        "utenis": {
+          "slug": "utenis",
+          "league": "toplyga",
+          "name": "Utenis",
+          "hash": "bf71374f"
         }
       }
     },
@@ -28473,6 +28545,12 @@
           "league": "serbian-superliga",
           "name": "FK Teleoptik",
           "hash": "ae9ed9f9"
+        },
+        "fk-jedinstvo-ub": {
+          "slug": "fk-jedinstvo-ub",
+          "league": "serbian-superliga",
+          "name": "FK Jedinstvo Ub",
+          "hash": "27c3c659"
         }
       }
     },
@@ -28941,6 +29019,12 @@
           "league": "slovenian-prvaliga",
           "name": "NK Dravograd",
           "hash": "47cbe558"
+        },
+        "nk-sencur": {
+          "slug": "nk-sencur",
+          "league": "slovenian-prvaliga",
+          "name": "NK Šenčur",
+          "hash": "17bd36eb"
         }
       }
     },
@@ -31461,6 +31545,18 @@
           "league": "swiss-football-league",
           "name": "FC Frauenfeld",
           "hash": "dd6ead4f"
+        },
+        "fc-concordia-basel": {
+          "slug": "fc-concordia-basel",
+          "league": "swiss-football-league",
+          "name": "FC Concordia Basel",
+          "hash": "d7d2757f"
+        },
+        "fc-schotz": {
+          "slug": "fc-schotz",
+          "league": "swiss-football-league",
+          "name": "FC Schötz",
+          "hash": "66b78c3b"
         }
       }
     },
@@ -34119,6 +34215,18 @@
           "league": "mls",
           "name": "Players Development Academy",
           "hash": "cee65323"
+        },
+        "ristozi-fc": {
+          "slug": "ristozi-fc",
+          "league": "mls",
+          "name": "Ristozi FC",
+          "hash": "33e9c918"
+        },
+        "union-10-fc": {
+          "slug": "union-10-fc",
+          "league": "mls",
+          "name": "Union 10 FC",
+          "hash": "23f7d2fc"
         }
       }
     },
@@ -34260,6 +34368,12 @@
           "league": "uzbekistan-super-league",
           "name": "Kattakurgan",
           "hash": "1037e6d5"
+        },
+        "gazalkent": {
+          "slug": "gazalkent",
+          "league": "uzbekistan-super-league",
+          "name": "Gazalkent",
+          "hash": "e47a1ef4"
         }
       }
     },
@@ -35402,5 +35516,5 @@
       "clubs": {}
     }
   },
-  "contentHash": "c11cacd17f78ed84"
+  "contentHash": "edf8c5378bbb60e7"
 }
