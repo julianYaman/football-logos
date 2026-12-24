@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T13:18:22.254Z",
+  "generatedAt": "2026-12-24T13:28:25.446Z",
   "country": {
     "slug": "slovenia",
     "iso2": "SI",
@@ -223,6 +223,12 @@
         "league": "slovenian-prvaliga",
         "name": "NK Šenčur",
         "hash": "17bd36eb"
+      },
+      "nk-vipava": {
+        "slug": "nk-vipava",
+        "league": "slovenian-prvaliga",
+        "name": "NK Vipava",
+        "hash": "d6e6fa06"
       }
     }
   }

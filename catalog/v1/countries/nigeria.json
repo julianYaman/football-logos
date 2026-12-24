@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T11:39:23.389Z",
+  "generatedAt": "2026-12-24T13:28:25.446Z",
   "country": {
     "slug": "nigeria",
     "iso2": "NG",
@@ -163,6 +163,12 @@
         "league": "nigeria-premier-football-league",
         "name": "Jigawa Golden Stars",
         "hash": "9c66aa66"
+      },
+      "beyond-limits": {
+        "slug": "beyond-limits",
+        "league": "nigeria-premier-football-league",
+        "name": "Beyond Limits",
+        "hash": "99cc4ccc"
       }
     }
   }

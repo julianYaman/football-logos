@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T13:18:22.254Z",
+  "generatedAt": "2026-12-24T13:28:25.446Z",
   "defaultSize": 512,
   "assetBase": "https://assets.football-logos.cc/logos",
   "countries": {
@@ -2349,6 +2349,12 @@
           "league": "belarusian-premier-league",
           "name": "Uni X Labs",
           "hash": "07eabc7c"
+        },
+        "ska-1938": {
+          "slug": "ska-1938",
+          "league": "belarusian-premier-league",
+          "name": "SKA-1938 Minsk",
+          "hash": "2231e314"
         }
       }
     },
@@ -15448,6 +15454,12 @@
           "league": "bundesliga",
           "name": "Tennis Borussia Berlin",
           "hash": "16a64ba0"
+        },
+        "sc-klinge-seckach": {
+          "slug": "sc-klinge-seckach",
+          "league": "bundesliga",
+          "name": "SC Klinge Seckach",
+          "hash": "977d9868"
         }
       }
     },
@@ -20265,6 +20277,36 @@
           "league": "serie-a",
           "name": "Akragas",
           "hash": "769a5c46"
+        },
+        "albanova": {
+          "slug": "albanova",
+          "league": "serie-a",
+          "name": "Albanova",
+          "hash": "f482f82e"
+        },
+        "antiochense": {
+          "slug": "antiochense",
+          "league": "serie-a",
+          "name": "Antiochense",
+          "hash": "00d0a241"
+        },
+        "calcio-schio": {
+          "slug": "calcio-schio",
+          "league": "serie-a",
+          "name": "Calcio Schio",
+          "hash": "381f33be"
+        },
+        "lavarian-mortean-esperia": {
+          "slug": "lavarian-mortean-esperia",
+          "league": "serie-a",
+          "name": "Lavarian Mortean Esperia",
+          "hash": "95649638"
+        },
+        "sedriano": {
+          "slug": "sedriano",
+          "league": "serie-a",
+          "name": "Sedriano",
+          "hash": "a3b383e8"
         }
       }
     },
@@ -24137,6 +24179,12 @@
           "league": "nigeria-premier-football-league",
           "name": "Jigawa Golden Stars",
           "hash": "9c66aa66"
+        },
+        "beyond-limits": {
+          "slug": "beyond-limits",
+          "league": "nigeria-premier-football-league",
+          "name": "Beyond Limits",
+          "hash": "99cc4ccc"
         }
       }
     },
@@ -27491,6 +27539,12 @@
           "league": "russian-premier-league",
           "name": "Sibir Novosibirsk",
           "hash": "85efeb87"
+        },
+        "irtysh-omsk": {
+          "slug": "irtysh-omsk",
+          "league": "russian-premier-league",
+          "name": "Irtysh Omsk",
+          "hash": "352864b5"
         }
       }
     },
@@ -29025,6 +29079,12 @@
           "league": "slovenian-prvaliga",
           "name": "NK Šenčur",
           "hash": "17bd36eb"
+        },
+        "nk-vipava": {
+          "slug": "nk-vipava",
+          "league": "slovenian-prvaliga",
+          "name": "NK Vipava",
+          "hash": "d6e6fa06"
         }
       }
     },
@@ -31087,6 +31147,11 @@
           "slug": "swiss-football-association",
           "name": "Swiss Football Association",
           "hash": "7996d790"
+        },
+        "1-liga-classic": {
+          "slug": "1-liga-classic",
+          "name": "1. Liga Classic",
+          "hash": "f3a70c1c"
         }
       },
       "clubs": {
@@ -34227,6 +34292,30 @@
           "league": "mls",
           "name": "Union 10 FC",
           "hash": "23f7d2fc"
+        },
+        "aledo-sc": {
+          "slug": "aledo-sc",
+          "league": "mls",
+          "name": "Aledo SC",
+          "hash": "035f83b9"
+        },
+        "la-sol-athletics": {
+          "slug": "la-sol-athletics",
+          "league": "mls",
+          "name": "LA Sol Athletics",
+          "hash": "f18a3373"
+        },
+        "futsoc": {
+          "slug": "futsoc",
+          "league": "mls",
+          "name": "FUTSOC",
+          "hash": "50e1eefa"
+        },
+        "fort-worth-vaqueros-fc": {
+          "slug": "fort-worth-vaqueros-fc",
+          "league": "mls",
+          "name": "Fort Worth Vaqueros FC",
+          "hash": "ff470ab5"
         }
       }
     },
@@ -35516,5 +35605,5 @@
       "clubs": {}
     }
   },
-  "contentHash": "edf8c5378bbb60e7"
+  "contentHash": "8b5d710f79a914dd"
 }
