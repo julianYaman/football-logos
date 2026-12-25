@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:28:25.446Z",
+  "generatedAt": "2026-12-25T13:17:11.984Z",
   "country": {
     "slug": "slovenia",
     "iso2": "SI",
@@ -229,6 +229,18 @@
         "league": "slovenian-prvaliga",
         "name": "NK Vipava",
         "hash": "d6e6fa06"
+      },
+      "nk-ankaran": {
+        "slug": "nk-ankaran",
+        "league": "slovenian-prvaliga",
+        "name": "NK Ankaran",
+        "hash": "d9ef26e1"
+      },
+      "nk-goricanka": {
+        "slug": "nk-goricanka",
+        "league": "slovenian-prvaliga",
+        "name": "NK Goričanka",
+        "hash": "1f35e52b"
       }
     }
   }

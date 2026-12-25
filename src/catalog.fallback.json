@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:28:25.446Z",
+  "generatedAt": "2026-12-25T13:17:11.984Z",
   "defaultSize": 512,
   "assetBase": "https://assets.football-logos.cc/logos",
   "countries": {
@@ -4936,6 +4936,30 @@
           "league": "brazilian-serie-a",
           "name": "Gurupi",
           "hash": "ccb1982d"
+        },
+        "nacional-sp": {
+          "slug": "nacional-sp",
+          "league": "brazilian-serie-a",
+          "name": "Nacional-SP",
+          "hash": "4bb06376"
+        },
+        "rio-preto": {
+          "slug": "rio-preto",
+          "league": "brazilian-serie-a",
+          "name": "Rio Preto",
+          "hash": "b65c97d5"
+        },
+        "ssa-fc": {
+          "slug": "ssa-fc",
+          "league": "brazilian-serie-a",
+          "name": "SSA FC",
+          "hash": "6370f039"
+        },
+        "tanabi": {
+          "slug": "tanabi",
+          "league": "brazilian-serie-a",
+          "name": "Tanabi",
+          "hash": "2388064c"
         }
       }
     },
@@ -9956,6 +9980,18 @@
           "league": "premium-liiga",
           "name": "Jõhvi FC Phoenix",
           "hash": "c482c1f9"
+        },
+        "raasiku-fc-joker": {
+          "slug": "raasiku-fc-joker",
+          "league": "premium-liiga",
+          "name": "Raasiku FC Joker",
+          "hash": "319b760b"
+        },
+        "raplamaa-jk": {
+          "slug": "raplamaa-jk",
+          "league": "premium-liiga",
+          "name": "Raplamaa JK",
+          "hash": "8c1bdd30"
         }
       }
     },
@@ -17296,6 +17332,12 @@
           "league": "besta-deild-karla",
           "name": "UMF Sindri",
           "hash": "bc685f5a"
+        },
+        "alftanes": {
+          "slug": "alftanes",
+          "league": "besta-deild-karla",
+          "name": "Álftanes",
+          "hash": "cc3d8e20"
         }
       }
     },
@@ -20307,6 +20349,18 @@
           "league": "serie-a",
           "name": "Sedriano",
           "hash": "a3b383e8"
+        },
+        "ideale-bari": {
+          "slug": "ideale-bari",
+          "league": "serie-a",
+          "name": "Ideale Bari",
+          "hash": "34908186"
+        },
+        "sant-elena-quartu": {
+          "slug": "sant-elena-quartu",
+          "league": "serie-a",
+          "name": "Sant'Elena Quartu",
+          "hash": "2b0106d6"
         }
       }
     },
@@ -27545,6 +27599,12 @@
           "league": "russian-premier-league",
           "name": "Irtysh Omsk",
           "hash": "352864b5"
+        },
+        "torpedo-miass": {
+          "slug": "torpedo-miass",
+          "league": "russian-premier-league",
+          "name": "Torpedo Miass",
+          "hash": "cb497e6e"
         }
       }
     },
@@ -29085,6 +29145,18 @@
           "league": "slovenian-prvaliga",
           "name": "NK Vipava",
           "hash": "d6e6fa06"
+        },
+        "nk-ankaran": {
+          "slug": "nk-ankaran",
+          "league": "slovenian-prvaliga",
+          "name": "NK Ankaran",
+          "hash": "d9ef26e1"
+        },
+        "nk-goricanka": {
+          "slug": "nk-goricanka",
+          "league": "slovenian-prvaliga",
+          "name": "NK Goričanka",
+          "hash": "1f35e52b"
         }
       }
     },
@@ -34316,6 +34388,42 @@
           "league": "mls",
           "name": "Fort Worth Vaqueros FC",
           "hash": "ff470ab5"
+        },
+        "jacksonville-armada-fc": {
+          "slug": "jacksonville-armada-fc",
+          "league": "mls",
+          "name": "Jacksonville Armada FC",
+          "hash": "3b08ce77"
+        },
+        "maryland-bobcats-fc": {
+          "slug": "maryland-bobcats-fc",
+          "league": "mls",
+          "name": "Maryland Bobcats FC",
+          "hash": "7c22db04"
+        },
+        "west-chester-united-sc": {
+          "slug": "west-chester-united-sc",
+          "league": "mls",
+          "name": "West Chester United SC",
+          "hash": "ac03574a"
+        },
+        "rkc-third-coast-fc": {
+          "slug": "rkc-third-coast-fc",
+          "league": "mls",
+          "name": "RKC Third Coast FC",
+          "hash": "ff27d2a5"
+        },
+        "mississippi-brilla-fc": {
+          "slug": "mississippi-brilla-fc",
+          "league": "mls",
+          "name": "Mississippi Brilla FC",
+          "hash": "95ac069d"
+        },
+        "south-carolina-united-fc": {
+          "slug": "south-carolina-united-fc",
+          "league": "mls",
+          "name": "South Carolina United FC",
+          "hash": "3cedbcd8"
         }
       }
     },
@@ -34463,6 +34571,12 @@
           "league": "uzbekistan-super-league",
           "name": "Gazalkent",
           "hash": "e47a1ef4"
+        },
+        "akfa": {
+          "slug": "akfa",
+          "league": "uzbekistan-super-league",
+          "name": "AKFA",
+          "hash": "e005c665"
         }
       }
     },
@@ -35605,5 +35719,5 @@
       "clubs": {}
     }
   },
-  "contentHash": "8b5d710f79a914dd"
+  "contentHash": "5ae383640c7e7bbc"
 }

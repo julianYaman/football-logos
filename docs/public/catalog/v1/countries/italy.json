@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:28:25.446Z",
+  "generatedAt": "2026-12-25T13:17:11.984Z",
   "country": {
     "slug": "italy",
     "iso2": "IT",
@@ -2031,6 +2031,18 @@
         "league": "serie-a",
         "name": "Sedriano",
         "hash": "a3b383e8"
+      },
+      "ideale-bari": {
+        "slug": "ideale-bari",
+        "league": "serie-a",
+        "name": "Ideale Bari",
+        "hash": "34908186"
+      },
+      "sant-elena-quartu": {
+        "slug": "sant-elena-quartu",
+        "league": "serie-a",
+        "name": "Sant'Elena Quartu",
+        "hash": "2b0106d6"
       }
     }
   }

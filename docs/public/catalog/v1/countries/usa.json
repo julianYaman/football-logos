@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:28:25.446Z",
+  "generatedAt": "2026-12-25T13:17:11.984Z",
   "country": {
     "slug": "usa",
     "iso2": "US",
@@ -727,6 +727,42 @@
         "league": "mls",
         "name": "Fort Worth Vaqueros FC",
         "hash": "ff470ab5"
+      },
+      "jacksonville-armada-fc": {
+        "slug": "jacksonville-armada-fc",
+        "league": "mls",
+        "name": "Jacksonville Armada FC",
+        "hash": "3b08ce77"
+      },
+      "maryland-bobcats-fc": {
+        "slug": "maryland-bobcats-fc",
+        "league": "mls",
+        "name": "Maryland Bobcats FC",
+        "hash": "7c22db04"
+      },
+      "west-chester-united-sc": {
+        "slug": "west-chester-united-sc",
+        "league": "mls",
+        "name": "West Chester United SC",
+        "hash": "ac03574a"
+      },
+      "rkc-third-coast-fc": {
+        "slug": "rkc-third-coast-fc",
+        "league": "mls",
+        "name": "RKC Third Coast FC",
+        "hash": "ff27d2a5"
+      },
+      "mississippi-brilla-fc": {
+        "slug": "mississippi-brilla-fc",
+        "league": "mls",
+        "name": "Mississippi Brilla FC",
+        "hash": "95ac069d"
+      },
+      "south-carolina-united-fc": {
+        "slug": "south-carolina-united-fc",
+        "league": "mls",
+        "name": "South Carolina United FC",
+        "hash": "3cedbcd8"
       }
     }
   }

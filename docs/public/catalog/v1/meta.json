@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:28:25.446Z",
+  "generatedAt": "2026-12-25T13:17:11.984Z",
   "defaultSize": 512,
   "assetBase": "https://assets.football-logos.cc/logos",
   "countries": [
@@ -205,7 +205,7 @@
       "iso2": "BR",
       "name": "Brazil",
       "defaultLeague": "brazilian-serie-a",
-      "clubCount": 303
+      "clubCount": 307
     },
     {
       "slug": "british-virgin-islands",
@@ -471,7 +471,7 @@
       "iso2": "EE",
       "name": "Estonia",
       "defaultLeague": "premium-liiga",
-      "clubCount": 15
+      "clubCount": 17
     },
     {
       "slug": "eswatini",
@@ -660,7 +660,7 @@
       "iso2": "IS",
       "name": "Iceland",
       "defaultLeague": "besta-deild-karla",
-      "clubCount": 28
+      "clubCount": 29
     },
     {
       "slug": "india",
@@ -702,7 +702,7 @@
       "iso2": "IT",
       "name": "Italy",
       "defaultLeague": "serie-a",
-      "clubCount": 332
+      "clubCount": 334
     },
     {
       "slug": "jamaica",
@@ -1178,7 +1178,7 @@
       "iso2": "RU",
       "name": "Russia",
       "defaultLeague": "russian-premier-league",
-      "clubCount": 52
+      "clubCount": 53
     },
     {
       "slug": "rwanda",
@@ -1297,7 +1297,7 @@
       "iso2": "SI",
       "name": "Slovenia",
       "defaultLeague": "slovenian-prvaliga",
-      "clubCount": 35
+      "clubCount": 37
     },
     {
       "slug": "solomon-islands",
@@ -1528,7 +1528,7 @@
       "iso2": "US",
       "name": "United States",
       "defaultLeague": "mls",
-      "clubCount": 113
+      "clubCount": 119
     },
     {
       "slug": "uruguay",
@@ -1542,7 +1542,7 @@
       "iso2": "UZ",
       "name": "Uzbekistan",
       "defaultLeague": "uzbekistan-super-league",
-      "clubCount": 21
+      "clubCount": 22
     },
     {
       "slug": "vanuatu",
@@ -1608,5 +1608,5 @@
       "clubCount": 1
     }
   ],
-  "contentHash": "8b5d710f79a914dd"
+  "contentHash": "5ae383640c7e7bbc"
 }
