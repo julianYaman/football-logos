@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T13:17:11.984Z",
+  "generatedAt": "2026-12-26T12:38:08.596Z",
   "country": {
     "slug": "russia",
     "iso2": "RU",
@@ -357,6 +357,18 @@
         "league": "russian-premier-league",
         "name": "Torpedo Miass",
         "hash": "cb497e6e"
+      },
+      "dynamo-vologda": {
+        "slug": "dynamo-vologda",
+        "league": "russian-premier-league",
+        "name": "Dynamo Vologda",
+        "hash": "43a5a96a"
+      },
+      "druzhba-maykop": {
+        "slug": "druzhba-maykop",
+        "league": "russian-premier-league",
+        "name": "Druzhba Maykop",
+        "hash": "f1c20396"
       }
     }
   }

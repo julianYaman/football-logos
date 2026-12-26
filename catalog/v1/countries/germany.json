@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:28:25.446Z",
+  "generatedAt": "2026-12-26T12:38:08.596Z",
   "country": {
     "slug": "germany",
     "iso2": "DE",
@@ -2662,6 +2662,30 @@
         "league": "bundesliga",
         "name": "SC Klinge Seckach",
         "hash": "977d9868"
+      },
+      "fc-kray": {
+        "slug": "fc-kray",
+        "league": "bundesliga",
+        "name": "FC Kray",
+        "hash": "bffa3545"
+      },
+      "msv-normannia-08": {
+        "slug": "msv-normannia-08",
+        "league": "bundesliga",
+        "name": "MSV Normannia 08",
+        "hash": "35c1017f"
+      },
+      "sc-hauenstein": {
+        "slug": "sc-hauenstein",
+        "league": "bundesliga",
+        "name": "SC Hauenstein",
+        "hash": "adf7c8f2"
+      },
+      "tsv-essingen": {
+        "slug": "tsv-essingen",
+        "league": "bundesliga",
+        "name": "TSV Essingen",
+        "hash": "077c7229"
       }
     }
   }

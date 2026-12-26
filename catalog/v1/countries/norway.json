@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-14T13:10:28.839Z",
+  "generatedAt": "2026-12-26T12:38:08.596Z",
   "country": {
     "slug": "norway",
     "iso2": "NO",
@@ -288,6 +288,12 @@
         "league": "eliteserien",
         "name": "Tromsdalen UIL",
         "hash": "50e21997"
+      },
+      "grorud-il": {
+        "slug": "grorud-il",
+        "league": "eliteserien",
+        "name": "Grorud IL",
+        "hash": "85e21b57"
       }
     }
   }

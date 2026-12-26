@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T13:17:11.984Z",
+  "generatedAt": "2026-12-26T12:38:08.596Z",
   "country": {
     "slug": "estonia",
     "iso2": "EE",
@@ -121,6 +121,12 @@
         "league": "premium-liiga",
         "name": "Raplamaa JK",
         "hash": "8c1bdd30"
+      },
+      "rumori-calcio": {
+        "slug": "rumori-calcio",
+        "league": "premium-liiga",
+        "name": "Rumori Calcio Tallinn",
+        "hash": "522610da"
       }
     }
   }

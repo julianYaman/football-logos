@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T13:17:11.984Z",
+  "generatedAt": "2026-12-26T12:38:08.596Z",
   "country": {
     "slug": "usa",
     "iso2": "US",
@@ -763,6 +763,24 @@
         "league": "mls",
         "name": "South Carolina United FC",
         "hash": "3cedbcd8"
+      },
+      "colorado-storm": {
+        "slug": "colorado-storm",
+        "league": "mls",
+        "name": "Colorado Storm",
+        "hash": "bbf5517b"
+      },
+      "lancaster-inferno": {
+        "slug": "lancaster-inferno",
+        "league": "mls",
+        "name": "Lancaster Inferno",
+        "hash": "82d06ff0"
+      },
+      "sioux-falls-city-fc": {
+        "slug": "sioux-falls-city-fc",
+        "league": "mls",
+        "name": "Sioux Falls City FC",
+        "hash": "868b025b"
       }
     }
   }

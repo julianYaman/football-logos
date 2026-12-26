@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T13:17:11.984Z",
+  "generatedAt": "2026-12-26T12:38:08.596Z",
   "defaultSize": 512,
   "assetBase": "https://assets.football-logos.cc/logos",
   "countries": {
@@ -1354,6 +1354,12 @@
           "league": "argentina-primera-division",
           "name": "Torneo Federal A",
           "hash": "995f65fb"
+        },
+        "escobar-fc": {
+          "slug": "escobar-fc",
+          "league": "argentina-primera-division",
+          "name": "Escobar FC",
+          "hash": "b6a910d0"
         }
       }
     },
@@ -9992,6 +9998,12 @@
           "league": "premium-liiga",
           "name": "Raplamaa JK",
           "hash": "8c1bdd30"
+        },
+        "rumori-calcio": {
+          "slug": "rumori-calcio",
+          "league": "premium-liiga",
+          "name": "Rumori Calcio Tallinn",
+          "hash": "522610da"
         }
       }
     },
@@ -10338,6 +10350,12 @@
           "league": "veikkausliiga",
           "name": "JIPPO",
           "hash": "7e898776"
+        },
+        "fc-santa-claus": {
+          "slug": "fc-santa-claus",
+          "league": "veikkausliiga",
+          "name": "FC Santa Claus",
+          "hash": "68b8356b"
         }
       }
     },
@@ -15496,6 +15514,30 @@
           "league": "bundesliga",
           "name": "SC Klinge Seckach",
           "hash": "977d9868"
+        },
+        "fc-kray": {
+          "slug": "fc-kray",
+          "league": "bundesliga",
+          "name": "FC Kray",
+          "hash": "bffa3545"
+        },
+        "msv-normannia-08": {
+          "slug": "msv-normannia-08",
+          "league": "bundesliga",
+          "name": "MSV Normannia 08",
+          "hash": "35c1017f"
+        },
+        "sc-hauenstein": {
+          "slug": "sc-hauenstein",
+          "league": "bundesliga",
+          "name": "SC Hauenstein",
+          "hash": "adf7c8f2"
+        },
+        "tsv-essingen": {
+          "slug": "tsv-essingen",
+          "league": "bundesliga",
+          "name": "TSV Essingen",
+          "hash": "077c7229"
         }
       }
     },
@@ -20361,6 +20403,18 @@
           "league": "serie-a",
           "name": "Sant'Elena Quartu",
           "hash": "2b0106d6"
+        },
+        "zeta-milano": {
+          "slug": "zeta-milano",
+          "league": "serie-a",
+          "name": "Zeta Milano",
+          "hash": "aeabdd03"
+        },
+        "zeta-napoli": {
+          "slug": "zeta-napoli",
+          "league": "serie-a",
+          "name": "Zeta Napoli",
+          "hash": "313a21e6"
         }
       }
     },
@@ -24781,6 +24835,12 @@
           "league": "eliteserien",
           "name": "Tromsdalen UIL",
           "hash": "50e21997"
+        },
+        "grorud-il": {
+          "slug": "grorud-il",
+          "league": "eliteserien",
+          "name": "Grorud IL",
+          "hash": "85e21b57"
         }
       }
     },
@@ -27605,6 +27665,18 @@
           "league": "russian-premier-league",
           "name": "Torpedo Miass",
           "hash": "cb497e6e"
+        },
+        "dynamo-vologda": {
+          "slug": "dynamo-vologda",
+          "league": "russian-premier-league",
+          "name": "Dynamo Vologda",
+          "hash": "43a5a96a"
+        },
+        "druzhba-maykop": {
+          "slug": "druzhba-maykop",
+          "league": "russian-premier-league",
+          "name": "Druzhba Maykop",
+          "hash": "f1c20396"
         }
       }
     },
@@ -29157,6 +29229,12 @@
           "league": "slovenian-prvaliga",
           "name": "NK Goričanka",
           "hash": "1f35e52b"
+        },
+        "sd-gorisnica": {
+          "slug": "sd-gorisnica",
+          "league": "slovenian-prvaliga",
+          "name": "ŠD Gorišnica",
+          "hash": "df22bd37"
         }
       }
     },
@@ -31694,6 +31772,24 @@
           "league": "swiss-football-league",
           "name": "FC Schötz",
           "hash": "66b78c3b"
+        },
+        "fc-grenchen-15": {
+          "slug": "fc-grenchen-15",
+          "league": "swiss-football-league",
+          "name": "FC Grenchen 15",
+          "hash": "1e1e7c9e"
+        },
+        "sc-binningen": {
+          "slug": "sc-binningen",
+          "league": "swiss-football-league",
+          "name": "SC Binningen",
+          "hash": "36113362"
+        },
+        "sc-dudingen": {
+          "slug": "sc-dudingen",
+          "league": "swiss-football-league",
+          "name": "SC Düdingen",
+          "hash": "ba103614"
         }
       }
     },
@@ -34424,6 +34520,24 @@
           "league": "mls",
           "name": "South Carolina United FC",
           "hash": "3cedbcd8"
+        },
+        "colorado-storm": {
+          "slug": "colorado-storm",
+          "league": "mls",
+          "name": "Colorado Storm",
+          "hash": "bbf5517b"
+        },
+        "lancaster-inferno": {
+          "slug": "lancaster-inferno",
+          "league": "mls",
+          "name": "Lancaster Inferno",
+          "hash": "82d06ff0"
+        },
+        "sioux-falls-city-fc": {
+          "slug": "sioux-falls-city-fc",
+          "league": "mls",
+          "name": "Sioux Falls City FC",
+          "hash": "868b025b"
         }
       }
     },
@@ -35719,5 +35833,5 @@
       "clubs": {}
     }
   },
-  "contentHash": "5ae383640c7e7bbc"
+  "contentHash": "21211f0173d04c8c"
 }

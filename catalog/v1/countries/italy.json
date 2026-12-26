@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T13:17:11.984Z",
+  "generatedAt": "2026-12-26T12:38:08.596Z",
   "country": {
     "slug": "italy",
     "iso2": "IT",
@@ -2043,6 +2043,18 @@
         "league": "serie-a",
         "name": "Sant'Elena Quartu",
         "hash": "2b0106d6"
+      },
+      "zeta-milano": {
+        "slug": "zeta-milano",
+        "league": "serie-a",
+        "name": "Zeta Milano",
+        "hash": "aeabdd03"
+      },
+      "zeta-napoli": {
+        "slug": "zeta-napoli",
+        "league": "serie-a",
+        "name": "Zeta Napoli",
+        "hash": "313a21e6"
       }
     }
   }

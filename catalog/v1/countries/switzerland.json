@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:28:25.446Z",
+  "generatedAt": "2026-12-26T12:38:08.596Z",
   "country": {
     "slug": "switzerland",
     "iso2": "CH",
@@ -502,6 +502,24 @@
         "league": "swiss-football-league",
         "name": "FC Schötz",
         "hash": "66b78c3b"
+      },
+      "fc-grenchen-15": {
+        "slug": "fc-grenchen-15",
+        "league": "swiss-football-league",
+        "name": "FC Grenchen 15",
+        "hash": "1e1e7c9e"
+      },
+      "sc-binningen": {
+        "slug": "sc-binningen",
+        "league": "swiss-football-league",
+        "name": "SC Binningen",
+        "hash": "36113362"
+      },
+      "sc-dudingen": {
+        "slug": "sc-dudingen",
+        "league": "swiss-football-league",
+        "name": "SC Düdingen",
+        "hash": "ba103614"
       }
     }
   }
