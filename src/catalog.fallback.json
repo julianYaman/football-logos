@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:38:08.596Z",
+  "generatedAt": "2026-12-27T12:50:19.034Z",
   "defaultSize": 512,
   "assetBase": "https://assets.football-logos.cc/logos",
   "countries": {
@@ -1360,6 +1360,12 @@
           "league": "argentina-primera-division",
           "name": "Escobar FC",
           "hash": "b6a910d0"
+        },
+        "bartolome-mitre": {
+          "slug": "bartolome-mitre",
+          "league": "argentina-primera-division",
+          "name": "Bartolomé Mitre",
+          "hash": "38ff7049"
         }
       }
     },
@@ -10004,6 +10010,12 @@
           "league": "premium-liiga",
           "name": "Rumori Calcio Tallinn",
           "hash": "522610da"
+        },
+        "merkuur-juunior": {
+          "slug": "merkuur-juunior",
+          "league": "premium-liiga",
+          "name": "Tartu JK Merkuur-Juunior",
+          "hash": "6d5087d8"
         }
       }
     },
@@ -15538,6 +15550,30 @@
           "league": "bundesliga",
           "name": "TSV Essingen",
           "hash": "077c7229"
+        },
+        "fc-teutonia-weiden": {
+          "slug": "fc-teutonia-weiden",
+          "league": "bundesliga",
+          "name": "FC Teutonia Weiden",
+          "hash": "94f26064"
+        },
+        "hombrucher-sv-09-72": {
+          "slug": "hombrucher-sv-09-72",
+          "league": "bundesliga",
+          "name": "Hombrucher SV 09/72",
+          "hash": "153e39d7"
+        },
+        "sv-lurup": {
+          "slug": "sv-lurup",
+          "league": "bundesliga",
+          "name": "SV Lurup",
+          "hash": "b5e5a3d8"
+        },
+        "tsg-thannhausen": {
+          "slug": "tsg-thannhausen",
+          "league": "bundesliga",
+          "name": "TSG Thannhausen",
+          "hash": "3c568273"
         }
       }
     },
@@ -27677,6 +27713,18 @@
           "league": "russian-premier-league",
           "name": "Druzhba Maykop",
           "hash": "f1c20396"
+        },
+        "fc-izhevsk": {
+          "slug": "fc-izhevsk",
+          "league": "russian-premier-league",
+          "name": "FC Izhevsk",
+          "hash": "ece8c161"
+        },
+        "kdv-tomsk": {
+          "slug": "kdv-tomsk",
+          "league": "russian-premier-league",
+          "name": "KDV Tomsk",
+          "hash": "d5ea2145"
         }
       }
     },
@@ -29235,6 +29283,12 @@
           "league": "slovenian-prvaliga",
           "name": "ŠD Gorišnica",
           "hash": "df22bd37"
+        },
+        "nk-grad": {
+          "slug": "nk-grad",
+          "league": "slovenian-prvaliga",
+          "name": "NK Grad",
+          "hash": "eaea44a5"
         }
       }
     },
@@ -34538,6 +34592,30 @@
           "league": "mls",
           "name": "Sioux Falls City FC",
           "hash": "868b025b"
+        },
+        "nevada-futbol-club": {
+          "slug": "nevada-futbol-club",
+          "league": "mls",
+          "name": "Nevada Futbol Club",
+          "hash": "9c77003d"
+        },
+        "los-angeles-sc": {
+          "slug": "los-angeles-sc",
+          "league": "mls",
+          "name": "Los Angeles SC",
+          "hash": "1ca7fe57"
+        },
+        "tennessee-sc": {
+          "slug": "tennessee-sc",
+          "league": "mls",
+          "name": "Tennessee SC",
+          "hash": "48d5a0cc"
+        },
+        "lane-united-fc": {
+          "slug": "lane-united-fc",
+          "league": "mls",
+          "name": "Lane United FC",
+          "hash": "67fce38b"
         }
       }
     },
@@ -35833,5 +35911,5 @@
       "clubs": {}
     }
   },
-  "contentHash": "21211f0173d04c8c"
+  "contentHash": "15fa7f050eadf168"
 }

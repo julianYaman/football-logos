@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:38:08.596Z",
+  "generatedAt": "2026-12-27T12:50:19.034Z",
   "country": {
     "slug": "slovenia",
     "iso2": "SI",
@@ -247,6 +247,12 @@
         "league": "slovenian-prvaliga",
         "name": "ŠD Gorišnica",
         "hash": "df22bd37"
+      },
+      "nk-grad": {
+        "slug": "nk-grad",
+        "league": "slovenian-prvaliga",
+        "name": "NK Grad",
+        "hash": "eaea44a5"
       }
     }
   }

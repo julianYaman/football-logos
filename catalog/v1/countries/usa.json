@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:38:08.596Z",
+  "generatedAt": "2026-12-27T12:50:19.034Z",
   "country": {
     "slug": "usa",
     "iso2": "US",
@@ -781,6 +781,30 @@
         "league": "mls",
         "name": "Sioux Falls City FC",
         "hash": "868b025b"
+      },
+      "nevada-futbol-club": {
+        "slug": "nevada-futbol-club",
+        "league": "mls",
+        "name": "Nevada Futbol Club",
+        "hash": "9c77003d"
+      },
+      "los-angeles-sc": {
+        "slug": "los-angeles-sc",
+        "league": "mls",
+        "name": "Los Angeles SC",
+        "hash": "1ca7fe57"
+      },
+      "tennessee-sc": {
+        "slug": "tennessee-sc",
+        "league": "mls",
+        "name": "Tennessee SC",
+        "hash": "48d5a0cc"
+      },
+      "lane-united-fc": {
+        "slug": "lane-united-fc",
+        "league": "mls",
+        "name": "Lane United FC",
+        "hash": "67fce38b"
       }
     }
   }

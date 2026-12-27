@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:38:08.596Z",
+  "generatedAt": "2026-12-27T12:50:19.034Z",
   "country": {
     "slug": "germany",
     "iso2": "DE",
@@ -2686,6 +2686,30 @@
         "league": "bundesliga",
         "name": "TSV Essingen",
         "hash": "077c7229"
+      },
+      "fc-teutonia-weiden": {
+        "slug": "fc-teutonia-weiden",
+        "league": "bundesliga",
+        "name": "FC Teutonia Weiden",
+        "hash": "94f26064"
+      },
+      "hombrucher-sv-09-72": {
+        "slug": "hombrucher-sv-09-72",
+        "league": "bundesliga",
+        "name": "Hombrucher SV 09/72",
+        "hash": "153e39d7"
+      },
+      "sv-lurup": {
+        "slug": "sv-lurup",
+        "league": "bundesliga",
+        "name": "SV Lurup",
+        "hash": "b5e5a3d8"
+      },
+      "tsg-thannhausen": {
+        "slug": "tsg-thannhausen",
+        "league": "bundesliga",
+        "name": "TSG Thannhausen",
+        "hash": "3c568273"
       }
     }
   }
