@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T12:50:19.034Z",
+  "generatedAt": "2026-12-28T15:50:46.677Z",
   "country": {
     "slug": "slovenia",
     "iso2": "SI",
@@ -253,6 +253,18 @@
         "league": "slovenian-prvaliga",
         "name": "NK Grad",
         "hash": "eaea44a5"
+      },
+      "nk-rogaska": {
+        "slug": "nk-rogaska",
+        "league": "slovenian-prvaliga",
+        "name": "NK Rogaška",
+        "hash": "73c3f28b"
+      },
+      "sd-grajena": {
+        "slug": "sd-grajena",
+        "league": "slovenian-prvaliga",
+        "name": "ŠD Grajena",
+        "hash": "025ed270"
       }
     }
   }

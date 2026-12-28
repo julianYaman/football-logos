@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T12:50:19.034Z",
+  "generatedAt": "2026-12-28T15:50:46.677Z",
   "country": {
     "slug": "usa",
     "iso2": "US",
@@ -805,6 +805,42 @@
         "league": "mls",
         "name": "Lane United FC",
         "hash": "67fce38b"
+      },
+      "fc-tucson": {
+        "slug": "fc-tucson",
+        "league": "mls",
+        "name": "FC Tucson",
+        "hash": "535c86ce"
+      },
+      "dayton-dutch-lions-fc": {
+        "slug": "dayton-dutch-lions-fc",
+        "league": "mls",
+        "name": "Dayton Dutch Lions FC",
+        "hash": "a6a70526"
+      },
+      "portland-cherry-bombs-fc": {
+        "slug": "portland-cherry-bombs-fc",
+        "league": "mls",
+        "name": "Portland Cherry Bombs FC",
+        "hash": "afad0538"
+      },
+      "rally-madison-fc": {
+        "slug": "rally-madison-fc",
+        "league": "mls",
+        "name": "Rally Madison FC",
+        "hash": "ede78cab"
+      },
+      "reading-united-ac": {
+        "slug": "reading-united-ac",
+        "league": "mls",
+        "name": "Reading United AC",
+        "hash": "3428f3ed"
+      },
+      "chattanooga-fc": {
+        "slug": "chattanooga-fc",
+        "league": "mls",
+        "name": "Chattanooga FC",
+        "hash": "25afdb2d"
       }
     }
   }

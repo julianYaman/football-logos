@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T13:17:11.984Z",
+  "generatedAt": "2026-12-28T15:50:46.677Z",
   "country": {
     "slug": "brazil",
     "iso2": "BR",
@@ -1876,6 +1876,42 @@
         "league": "brazilian-serie-a",
         "name": "Tanabi",
         "hash": "2388064c"
+      },
+      "flamengo-pi": {
+        "slug": "flamengo-pi",
+        "league": "brazilian-serie-a",
+        "name": "Flamengo-PI",
+        "hash": "6179549f"
+      },
+      "mogi-mirim": {
+        "slug": "mogi-mirim",
+        "league": "brazilian-serie-a",
+        "name": "Mogi Mirim",
+        "hash": "2b712e0d"
+      },
+      "gramadense": {
+        "slug": "gramadense",
+        "league": "brazilian-serie-a",
+        "name": "Gramadense",
+        "hash": "20d50362"
+      },
+      "dom-bosco": {
+        "slug": "dom-bosco",
+        "league": "brazilian-serie-a",
+        "name": "Dom Bosco",
+        "hash": "f5cb279e"
+      },
+      "audax-rio": {
+        "slug": "audax-rio",
+        "league": "brazilian-serie-a",
+        "name": "Audax Rio",
+        "hash": "f97ba616"
+      },
+      "rondoniense": {
+        "slug": "rondoniense",
+        "league": "brazilian-serie-a",
+        "name": "Rondoniense",
+        "hash": "97e40950"
       }
     }
   }

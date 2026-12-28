@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:38:08.596Z",
+  "generatedAt": "2026-12-28T15:50:46.677Z",
   "country": {
     "slug": "italy",
     "iso2": "IT",
@@ -2055,6 +2055,24 @@
         "league": "serie-a",
         "name": "Zeta Napoli",
         "hash": "313a21e6"
+      },
+      "alessandria": {
+        "slug": "alessandria",
+        "league": "serie-a",
+        "name": "Alessandria",
+        "hash": "47d8bc8c"
+      },
+      "casale-1909": {
+        "slug": "casale-1909",
+        "league": "serie-a",
+        "name": "Casale 1909",
+        "hash": "722f64e1"
+      },
+      "uc-bisceglie": {
+        "slug": "uc-bisceglie",
+        "league": "serie-a",
+        "name": "UC Bisceglie",
+        "hash": "a45a1521"
       }
     }
   }

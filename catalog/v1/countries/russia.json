@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T12:50:19.034Z",
+  "generatedAt": "2026-12-28T15:50:46.677Z",
   "country": {
     "slug": "russia",
     "iso2": "RU",
@@ -381,6 +381,30 @@
         "league": "russian-premier-league",
         "name": "KDV Tomsk",
         "hash": "d5ea2145"
+      },
+      "kvant-obninsk": {
+        "slug": "kvant-obninsk",
+        "league": "russian-premier-league",
+        "name": "Kvant Obninsk",
+        "hash": "a3c8d091"
+      },
+      "luki-energiya": {
+        "slug": "luki-energiya",
+        "league": "russian-premier-league",
+        "name": "Luki-Energiya",
+        "hash": "f0f68360"
+      },
+      "pobeda-nizhny-novgorod": {
+        "slug": "pobeda-nizhny-novgorod",
+        "league": "russian-premier-league",
+        "name": "Pobeda Nizhny Novgorod",
+        "hash": "1d9b5f91"
+      },
+      "salyut-belgorod": {
+        "slug": "salyut-belgorod",
+        "league": "russian-premier-league",
+        "name": "Salyut Belgorod",
+        "hash": "ee517a3a"
       }
     }
   }

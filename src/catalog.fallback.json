@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T12:50:19.034Z",
+  "generatedAt": "2026-12-28T15:50:46.677Z",
   "defaultSize": 512,
   "assetBase": "https://assets.football-logos.cc/logos",
   "countries": {
@@ -1366,6 +1366,12 @@
           "league": "argentina-primera-division",
           "name": "Bartolomé Mitre",
           "hash": "38ff7049"
+        },
+        "independiente-de-chivilcoy": {
+          "slug": "independiente-de-chivilcoy",
+          "league": "argentina-primera-division",
+          "name": "Independiente de Chivilcoy",
+          "hash": "bc5b503f"
         }
       }
     },
@@ -4972,6 +4978,42 @@
           "league": "brazilian-serie-a",
           "name": "Tanabi",
           "hash": "2388064c"
+        },
+        "flamengo-pi": {
+          "slug": "flamengo-pi",
+          "league": "brazilian-serie-a",
+          "name": "Flamengo-PI",
+          "hash": "6179549f"
+        },
+        "mogi-mirim": {
+          "slug": "mogi-mirim",
+          "league": "brazilian-serie-a",
+          "name": "Mogi Mirim",
+          "hash": "2b712e0d"
+        },
+        "gramadense": {
+          "slug": "gramadense",
+          "league": "brazilian-serie-a",
+          "name": "Gramadense",
+          "hash": "20d50362"
+        },
+        "dom-bosco": {
+          "slug": "dom-bosco",
+          "league": "brazilian-serie-a",
+          "name": "Dom Bosco",
+          "hash": "f5cb279e"
+        },
+        "audax-rio": {
+          "slug": "audax-rio",
+          "league": "brazilian-serie-a",
+          "name": "Audax Rio",
+          "hash": "f97ba616"
+        },
+        "rondoniense": {
+          "slug": "rondoniense",
+          "league": "brazilian-serie-a",
+          "name": "Rondoniense",
+          "hash": "97e40950"
         }
       }
     },
@@ -17221,6 +17263,12 @@
           "league": "nemzeti-bajnoksag",
           "name": "FC Dunaföldvár",
           "hash": "a8f403c6"
+        },
+        "bicskei-tc": {
+          "slug": "bicskei-tc",
+          "league": "nemzeti-bajnoksag",
+          "name": "Bicskei TC",
+          "hash": "706d17ea"
         }
       }
     },
@@ -20451,6 +20499,24 @@
           "league": "serie-a",
           "name": "Zeta Napoli",
           "hash": "313a21e6"
+        },
+        "alessandria": {
+          "slug": "alessandria",
+          "league": "serie-a",
+          "name": "Alessandria",
+          "hash": "47d8bc8c"
+        },
+        "casale-1909": {
+          "slug": "casale-1909",
+          "league": "serie-a",
+          "name": "Casale 1909",
+          "hash": "722f64e1"
+        },
+        "uc-bisceglie": {
+          "slug": "uc-bisceglie",
+          "league": "serie-a",
+          "name": "UC Bisceglie",
+          "hash": "a45a1521"
         }
       }
     },
@@ -27725,6 +27791,30 @@
           "league": "russian-premier-league",
           "name": "KDV Tomsk",
           "hash": "d5ea2145"
+        },
+        "kvant-obninsk": {
+          "slug": "kvant-obninsk",
+          "league": "russian-premier-league",
+          "name": "Kvant Obninsk",
+          "hash": "a3c8d091"
+        },
+        "luki-energiya": {
+          "slug": "luki-energiya",
+          "league": "russian-premier-league",
+          "name": "Luki-Energiya",
+          "hash": "f0f68360"
+        },
+        "pobeda-nizhny-novgorod": {
+          "slug": "pobeda-nizhny-novgorod",
+          "league": "russian-premier-league",
+          "name": "Pobeda Nizhny Novgorod",
+          "hash": "1d9b5f91"
+        },
+        "salyut-belgorod": {
+          "slug": "salyut-belgorod",
+          "league": "russian-premier-league",
+          "name": "Salyut Belgorod",
+          "hash": "ee517a3a"
         }
       }
     },
@@ -29289,6 +29379,18 @@
           "league": "slovenian-prvaliga",
           "name": "NK Grad",
           "hash": "eaea44a5"
+        },
+        "nk-rogaska": {
+          "slug": "nk-rogaska",
+          "league": "slovenian-prvaliga",
+          "name": "NK Rogaška",
+          "hash": "73c3f28b"
+        },
+        "sd-grajena": {
+          "slug": "sd-grajena",
+          "league": "slovenian-prvaliga",
+          "name": "ŠD Grajena",
+          "hash": "025ed270"
         }
       }
     },
@@ -34616,6 +34718,42 @@
           "league": "mls",
           "name": "Lane United FC",
           "hash": "67fce38b"
+        },
+        "fc-tucson": {
+          "slug": "fc-tucson",
+          "league": "mls",
+          "name": "FC Tucson",
+          "hash": "535c86ce"
+        },
+        "dayton-dutch-lions-fc": {
+          "slug": "dayton-dutch-lions-fc",
+          "league": "mls",
+          "name": "Dayton Dutch Lions FC",
+          "hash": "a6a70526"
+        },
+        "portland-cherry-bombs-fc": {
+          "slug": "portland-cherry-bombs-fc",
+          "league": "mls",
+          "name": "Portland Cherry Bombs FC",
+          "hash": "afad0538"
+        },
+        "rally-madison-fc": {
+          "slug": "rally-madison-fc",
+          "league": "mls",
+          "name": "Rally Madison FC",
+          "hash": "ede78cab"
+        },
+        "reading-united-ac": {
+          "slug": "reading-united-ac",
+          "league": "mls",
+          "name": "Reading United AC",
+          "hash": "3428f3ed"
+        },
+        "chattanooga-fc": {
+          "slug": "chattanooga-fc",
+          "league": "mls",
+          "name": "Chattanooga FC",
+          "hash": "25afdb2d"
         }
       }
     },
@@ -35911,5 +36049,5 @@
       "clubs": {}
     }
   },
-  "contentHash": "15fa7f050eadf168"
+  "contentHash": "4a8398e9fa1b26d7"
 }

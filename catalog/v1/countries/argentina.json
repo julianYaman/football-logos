@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T12:50:19.034Z",
+  "generatedAt": "2026-12-28T15:50:46.677Z",
   "country": {
     "slug": "argentina",
     "iso2": "AR",
@@ -916,6 +916,12 @@
         "league": "argentina-primera-division",
         "name": "Bartolomé Mitre",
         "hash": "38ff7049"
+      },
+      "independiente-de-chivilcoy": {
+        "slug": "independiente-de-chivilcoy",
+        "league": "argentina-primera-division",
+        "name": "Independiente de Chivilcoy",
+        "hash": "bc5b503f"
       }
     }
   }

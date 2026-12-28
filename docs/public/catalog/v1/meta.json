@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T12:50:19.034Z",
+  "generatedAt": "2026-12-28T15:50:46.677Z",
   "defaultSize": 512,
   "assetBase": "https://assets.football-logos.cc/logos",
   "countries": [
@@ -65,7 +65,7 @@
       "iso2": "AR",
       "name": "Argentina",
       "defaultLeague": "argentina-primera-division",
-      "clubCount": 147
+      "clubCount": 148
     },
     {
       "slug": "armenia",
@@ -205,7 +205,7 @@
       "iso2": "BR",
       "name": "Brazil",
       "defaultLeague": "brazilian-serie-a",
-      "clubCount": 307
+      "clubCount": 313
     },
     {
       "slug": "british-virgin-islands",
@@ -653,7 +653,7 @@
       "iso2": "HU",
       "name": "Hungary",
       "defaultLeague": "nemzeti-bajnoksag",
-      "clubCount": 40
+      "clubCount": 41
     },
     {
       "slug": "iceland",
@@ -702,7 +702,7 @@
       "iso2": "IT",
       "name": "Italy",
       "defaultLeague": "serie-a",
-      "clubCount": 336
+      "clubCount": 339
     },
     {
       "slug": "jamaica",
@@ -1178,7 +1178,7 @@
       "iso2": "RU",
       "name": "Russia",
       "defaultLeague": "russian-premier-league",
-      "clubCount": 57
+      "clubCount": 61
     },
     {
       "slug": "rwanda",
@@ -1297,7 +1297,7 @@
       "iso2": "SI",
       "name": "Slovenia",
       "defaultLeague": "slovenian-prvaliga",
-      "clubCount": 39
+      "clubCount": 41
     },
     {
       "slug": "solomon-islands",
@@ -1528,7 +1528,7 @@
       "iso2": "US",
       "name": "United States",
       "defaultLeague": "mls",
-      "clubCount": 126
+      "clubCount": 132
     },
     {
       "slug": "uruguay",
@@ -1608,5 +1608,5 @@
       "clubCount": 1
     }
   ],
-  "contentHash": "15fa7f050eadf168"
+  "contentHash": "4a8398e9fa1b26d7"
 }
