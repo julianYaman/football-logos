@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T15:50:46.677Z",
+  "generatedAt": "2026-12-29T14:42:50.090Z",
   "country": {
     "slug": "usa",
     "iso2": "US",
@@ -841,6 +841,18 @@
         "league": "mls",
         "name": "Chattanooga FC",
         "hash": "25afdb2d"
+      },
+      "ventura-county-fusion": {
+        "slug": "ventura-county-fusion",
+        "league": "mls",
+        "name": "Ventura County Fusion",
+        "hash": "6ec79493"
+      },
+      "forest-city-cleveland": {
+        "slug": "forest-city-cleveland",
+        "league": "mls",
+        "name": "Forest City Cleveland",
+        "hash": "a73a348f"
       }
     }
   }

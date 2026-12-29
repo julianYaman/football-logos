@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T15:50:46.677Z",
+  "generatedAt": "2026-12-29T14:42:50.090Z",
   "defaultSize": 512,
   "assetBase": "https://assets.football-logos.cc/logos",
   "countries": {
@@ -1372,6 +1372,12 @@
           "league": "argentina-primera-division",
           "name": "Independiente de Chivilcoy",
           "hash": "bc5b503f"
+        },
+        "9-de-julio-de-rafaela": {
+          "slug": "9-de-julio-de-rafaela",
+          "league": "argentina-primera-division",
+          "name": "9 de Julio de Rafaela",
+          "hash": "d5be3680"
         }
       }
     },
@@ -5424,6 +5430,12 @@
           "league": "canadian-premier-league",
           "name": "Montréal Roses FC",
           "hash": "844213a4"
+        },
+        "vancouver-rise-fc": {
+          "slug": "vancouver-rise-fc",
+          "league": "canadian-premier-league",
+          "name": "Vancouver Rise FC",
+          "hash": "3cc79031"
         }
       }
     },
@@ -15616,6 +15628,12 @@
           "league": "bundesliga",
           "name": "TSG Thannhausen",
           "hash": "3c568273"
+        },
+        "tsv-emmelshausen": {
+          "slug": "tsv-emmelshausen",
+          "league": "bundesliga",
+          "name": "TSV Emmelshausen",
+          "hash": "2248c3d9"
         }
       }
     },
@@ -21071,6 +21089,12 @@
           "league": "jordan-national-team",
           "name": "Shabab Al-Ordon",
           "hash": "aaa85b12"
+        },
+        "sama-al-sarhan": {
+          "slug": "sama-al-sarhan",
+          "league": "jordan-national-team",
+          "name": "Sama Al-Sarhan",
+          "hash": "4c31fcfe"
         }
       }
     },
@@ -24395,6 +24419,12 @@
           "league": "nigeria-premier-football-league",
           "name": "Beyond Limits",
           "hash": "99cc4ccc"
+        },
+        "calabar-rovers": {
+          "slug": "calabar-rovers",
+          "league": "nigeria-premier-football-league",
+          "name": "Calabar Rovers",
+          "hash": "d0f31f72"
         }
       }
     },
@@ -27815,6 +27845,24 @@
           "league": "russian-premier-league",
           "name": "Salyut Belgorod",
           "hash": "ee517a3a"
+        },
+        "shumbrat-saransk": {
+          "slug": "shumbrat-saransk",
+          "league": "russian-premier-league",
+          "name": "Shumbrat Saransk",
+          "hash": "776fc8aa"
+        },
+        "nosta-novotroitsk": {
+          "slug": "nosta-novotroitsk",
+          "league": "russian-premier-league",
+          "name": "Nosta Novotroitsk",
+          "hash": "bea9b2b0"
+        },
+        "zvezda-2005-perm": {
+          "slug": "zvezda-2005-perm",
+          "league": "russian-premier-league",
+          "name": "Zvezda-2005 Perm",
+          "hash": "a41e79f4"
         }
       }
     },
@@ -29391,6 +29439,18 @@
           "league": "slovenian-prvaliga",
           "name": "ŠD Grajena",
           "hash": "025ed270"
+        },
+        "sd-hajdose": {
+          "slug": "sd-hajdose",
+          "league": "slovenian-prvaliga",
+          "name": "ŠD Hajdoše",
+          "hash": "13b4abbb"
+        },
+        "nk-kresnice": {
+          "slug": "nk-kresnice",
+          "league": "slovenian-prvaliga",
+          "name": "NK Kresnice",
+          "hash": "1d1241b2"
         }
       }
     },
@@ -34754,6 +34814,18 @@
           "league": "mls",
           "name": "Chattanooga FC",
           "hash": "25afdb2d"
+        },
+        "ventura-county-fusion": {
+          "slug": "ventura-county-fusion",
+          "league": "mls",
+          "name": "Ventura County Fusion",
+          "hash": "6ec79493"
+        },
+        "forest-city-cleveland": {
+          "slug": "forest-city-cleveland",
+          "league": "mls",
+          "name": "Forest City Cleveland",
+          "hash": "a73a348f"
         }
       }
     },
@@ -36049,5 +36121,5 @@
       "clubs": {}
     }
   },
-  "contentHash": "4a8398e9fa1b26d7"
+  "contentHash": "0e57b476b4637004"
 }

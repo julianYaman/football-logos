@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T15:50:46.677Z",
+  "generatedAt": "2026-12-29T14:42:50.090Z",
   "country": {
     "slug": "slovenia",
     "iso2": "SI",
@@ -265,6 +265,18 @@
         "league": "slovenian-prvaliga",
         "name": "ŠD Grajena",
         "hash": "025ed270"
+      },
+      "sd-hajdose": {
+        "slug": "sd-hajdose",
+        "league": "slovenian-prvaliga",
+        "name": "ŠD Hajdoše",
+        "hash": "13b4abbb"
+      },
+      "nk-kresnice": {
+        "slug": "nk-kresnice",
+        "league": "slovenian-prvaliga",
+        "name": "NK Kresnice",
+        "hash": "1d1241b2"
       }
     }
   }
