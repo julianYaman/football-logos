@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T14:42:50.090Z",
+  "generatedAt": "2026-12-30T13:50:34.641Z",
   "country": {
     "slug": "usa",
     "iso2": "US",
@@ -853,6 +853,42 @@
         "league": "mls",
         "name": "Forest City Cleveland",
         "hash": "a73a348f"
+      },
+      "port-st-lucie-sc": {
+        "slug": "port-st-lucie-sc",
+        "league": "mls",
+        "name": "Port St. Lucie SC",
+        "hash": "ce8bf8b2"
+      },
+      "south-georgia-tormenta-fc": {
+        "slug": "south-georgia-tormenta-fc",
+        "league": "mls",
+        "name": "South Georgia Tormenta FC",
+        "hash": "29e2b557"
+      },
+      "soccer-paradise-fc": {
+        "slug": "soccer-paradise-fc",
+        "league": "mls",
+        "name": "Soccer Paradise FC",
+        "hash": "2ab35687"
+      },
+      "kings-hammer-columbus": {
+        "slug": "kings-hammer-columbus",
+        "league": "mls",
+        "name": "Kings Hammer Columbus",
+        "hash": "534318e8"
+      },
+      "san-juan-sc": {
+        "slug": "san-juan-sc",
+        "league": "mls",
+        "name": "San Juan SC",
+        "hash": "45d6c947"
+      },
+      "tacoma-stars": {
+        "slug": "tacoma-stars",
+        "league": "mls",
+        "name": "Tacoma Stars",
+        "hash": "a7d12823"
       }
     }
   }
