@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T13:50:34.641Z",
+  "generatedAt": "2026-12-31T14:02:48.372Z",
   "defaultSize": 512,
   "assetBase": "https://assets.football-logos.cc/logos",
   "countries": {
@@ -5026,6 +5026,24 @@
           "league": "brazilian-serie-a",
           "name": "Rondoniense",
           "hash": "97e40950"
+        },
+        "rio-claro": {
+          "slug": "rio-claro",
+          "league": "brazilian-serie-a",
+          "name": "Rio Claro",
+          "hash": "bf45f48c"
+        },
+        "votuporanguense": {
+          "slug": "votuporanguense",
+          "league": "brazilian-serie-a",
+          "name": "Votuporanguense",
+          "hash": "05fcc3ff"
+        },
+        "baraunas": {
+          "slug": "baraunas",
+          "league": "brazilian-serie-a",
+          "name": "Baraúnas",
+          "hash": "226c7681"
         }
       }
     },
@@ -15652,6 +15670,12 @@
           "league": "bundesliga",
           "name": "SC Spelle-Venhaus",
           "hash": "a203130f"
+        },
+        "fsv-wacker-03-gotha": {
+          "slug": "fsv-wacker-03-gotha",
+          "league": "bundesliga",
+          "name": "FSV Wacker 03 Gotha",
+          "hash": "d29d29f2"
         }
       }
     },
@@ -20565,6 +20589,18 @@
           "league": "serie-a",
           "name": "UC Bisceglie",
           "hash": "a45a1521"
+        },
+        "montesilvano": {
+          "slug": "montesilvano",
+          "league": "serie-a",
+          "name": "Montesilvano",
+          "hash": "8fd8bb7d"
+        },
+        "santegidiese": {
+          "slug": "santegidiese",
+          "league": "serie-a",
+          "name": "Santegidiese",
+          "hash": "6ba88421"
         }
       }
     },
@@ -26854,6 +26890,36 @@
           "league": "primeira-liga",
           "name": "Águias da Musgueira",
           "hash": "4b261731"
+        },
+        "guarda-fc": {
+          "slug": "guarda-fc",
+          "league": "primeira-liga",
+          "name": "Guarda FC",
+          "hash": "b0462ee4"
+        },
+        "maria-da-fonte": {
+          "slug": "maria-da-fonte",
+          "league": "primeira-liga",
+          "name": "Maria da Fonte",
+          "hash": "55fff4d4"
+        },
+        "estrela-da-calheta": {
+          "slug": "estrela-da-calheta",
+          "league": "primeira-liga",
+          "name": "Estrela da Calheta",
+          "hash": "0aec1fcb"
+        },
+        "ad-nogueirense": {
+          "slug": "ad-nogueirense",
+          "league": "primeira-liga",
+          "name": "AD Nogueirense",
+          "hash": "8cd2f774"
+        },
+        "b-sad": {
+          "slug": "b-sad",
+          "league": "primeira-liga",
+          "name": "B-SAD",
+          "hash": "6a7d9fa5"
         }
       }
     },
@@ -30958,6 +31024,12 @@
           "league": "la-liga",
           "name": "SCD Durango",
           "hash": "b227a0e8"
+        },
+        "salamandra-fc": {
+          "slug": "salamandra-fc",
+          "league": "la-liga",
+          "name": "Salamandra FC",
+          "hash": "0e9010ef"
         }
       }
     },
@@ -34904,6 +34976,48 @@
           "league": "mls",
           "name": "Tacoma Stars",
           "hash": "a7d12823"
+        },
+        "austin-rise-fc": {
+          "slug": "austin-rise-fc",
+          "league": "mls",
+          "name": "Austin Rise FC",
+          "hash": "73b524f7"
+        },
+        "ac-st-louis": {
+          "slug": "ac-st-louis",
+          "league": "mls",
+          "name": "AC St. Louis",
+          "hash": "375132da"
+        },
+        "atlanta-silverbacks": {
+          "slug": "atlanta-silverbacks",
+          "league": "mls",
+          "name": "Atlanta Silverbacks",
+          "hash": "7ae1a748"
+        },
+        "austin-bold-fc": {
+          "slug": "austin-bold-fc",
+          "league": "mls",
+          "name": "Austin Bold FC",
+          "hash": "c25efd61"
+        },
+        "bethlehem-steel-fc": {
+          "slug": "bethlehem-steel-fc",
+          "league": "mls",
+          "name": "Bethlehem Steel FC",
+          "hash": "4b455913"
+        },
+        "central-valley-fuego-fc": {
+          "slug": "central-valley-fuego-fc",
+          "league": "mls",
+          "name": "Central Valley Fuego FC",
+          "hash": "b9d40211"
+        },
+        "cincinnati-kings": {
+          "slug": "cincinnati-kings",
+          "league": "mls",
+          "name": "Cincinnati Kings",
+          "hash": "112a225d"
         }
       }
     },
@@ -36199,5 +36313,5 @@
       "clubs": {}
     }
   },
-  "contentHash": "40fdddbec4186657"
+  "contentHash": "f3fc4c30ba81007f"
 }

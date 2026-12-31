@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T13:50:34.641Z",
+  "generatedAt": "2026-12-31T14:02:48.372Z",
   "country": {
     "slug": "usa",
     "iso2": "US",
@@ -889,6 +889,48 @@
         "league": "mls",
         "name": "Tacoma Stars",
         "hash": "a7d12823"
+      },
+      "austin-rise-fc": {
+        "slug": "austin-rise-fc",
+        "league": "mls",
+        "name": "Austin Rise FC",
+        "hash": "73b524f7"
+      },
+      "ac-st-louis": {
+        "slug": "ac-st-louis",
+        "league": "mls",
+        "name": "AC St. Louis",
+        "hash": "375132da"
+      },
+      "atlanta-silverbacks": {
+        "slug": "atlanta-silverbacks",
+        "league": "mls",
+        "name": "Atlanta Silverbacks",
+        "hash": "7ae1a748"
+      },
+      "austin-bold-fc": {
+        "slug": "austin-bold-fc",
+        "league": "mls",
+        "name": "Austin Bold FC",
+        "hash": "c25efd61"
+      },
+      "bethlehem-steel-fc": {
+        "slug": "bethlehem-steel-fc",
+        "league": "mls",
+        "name": "Bethlehem Steel FC",
+        "hash": "4b455913"
+      },
+      "central-valley-fuego-fc": {
+        "slug": "central-valley-fuego-fc",
+        "league": "mls",
+        "name": "Central Valley Fuego FC",
+        "hash": "b9d40211"
+      },
+      "cincinnati-kings": {
+        "slug": "cincinnati-kings",
+        "league": "mls",
+        "name": "Cincinnati Kings",
+        "hash": "112a225d"
       }
     }
   }

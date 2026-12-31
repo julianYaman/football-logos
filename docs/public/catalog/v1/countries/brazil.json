@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T15:50:46.677Z",
+  "generatedAt": "2026-12-31T14:02:48.372Z",
   "country": {
     "slug": "brazil",
     "iso2": "BR",
@@ -1912,6 +1912,24 @@
         "league": "brazilian-serie-a",
         "name": "Rondoniense",
         "hash": "97e40950"
+      },
+      "rio-claro": {
+        "slug": "rio-claro",
+        "league": "brazilian-serie-a",
+        "name": "Rio Claro",
+        "hash": "bf45f48c"
+      },
+      "votuporanguense": {
+        "slug": "votuporanguense",
+        "league": "brazilian-serie-a",
+        "name": "Votuporanguense",
+        "hash": "05fcc3ff"
+      },
+      "baraunas": {
+        "slug": "baraunas",
+        "league": "brazilian-serie-a",
+        "name": "Baraúnas",
+        "hash": "226c7681"
       }
     }
   }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T15:50:46.677Z",
+  "generatedAt": "2026-12-31T14:02:48.372Z",
   "country": {
     "slug": "italy",
     "iso2": "IT",
@@ -2073,6 +2073,18 @@
         "league": "serie-a",
         "name": "UC Bisceglie",
         "hash": "a45a1521"
+      },
+      "montesilvano": {
+        "slug": "montesilvano",
+        "league": "serie-a",
+        "name": "Montesilvano",
+        "hash": "8fd8bb7d"
+      },
+      "santegidiese": {
+        "slug": "santegidiese",
+        "league": "serie-a",
+        "name": "Santegidiese",
+        "hash": "6ba88421"
       }
     }
   }

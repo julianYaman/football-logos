@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:30:15.491Z",
+  "generatedAt": "2026-12-31T14:02:48.372Z",
   "country": {
     "slug": "portugal",
     "iso2": "PT",
@@ -969,6 +969,36 @@
         "league": "primeira-liga",
         "name": "Águias da Musgueira",
         "hash": "4b261731"
+      },
+      "guarda-fc": {
+        "slug": "guarda-fc",
+        "league": "primeira-liga",
+        "name": "Guarda FC",
+        "hash": "b0462ee4"
+      },
+      "maria-da-fonte": {
+        "slug": "maria-da-fonte",
+        "league": "primeira-liga",
+        "name": "Maria da Fonte",
+        "hash": "55fff4d4"
+      },
+      "estrela-da-calheta": {
+        "slug": "estrela-da-calheta",
+        "league": "primeira-liga",
+        "name": "Estrela da Calheta",
+        "hash": "0aec1fcb"
+      },
+      "ad-nogueirense": {
+        "slug": "ad-nogueirense",
+        "league": "primeira-liga",
+        "name": "AD Nogueirense",
+        "hash": "8cd2f774"
+      },
+      "b-sad": {
+        "slug": "b-sad",
+        "league": "primeira-liga",
+        "name": "B-SAD",
+        "hash": "6a7d9fa5"
       }
     }
   }

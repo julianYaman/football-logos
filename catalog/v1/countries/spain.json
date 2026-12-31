@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-10-28T12:21:23.444Z",
+  "generatedAt": "2026-12-31T14:02:48.372Z",
   "country": {
     "slug": "spain",
     "iso2": "ES",
@@ -1071,6 +1071,12 @@
         "league": "la-liga",
         "name": "SCD Durango",
         "hash": "b227a0e8"
+      },
+      "salamandra-fc": {
+        "slug": "salamandra-fc",
+        "league": "la-liga",
+        "name": "Salamandra FC",
+        "hash": "0e9010ef"
       }
     }
   }
