@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "saint-vincent-and-the-grenadines",
     "iso2": "VC",
@@ -11,7 +11,15 @@
         "slug": "saint-vincent-and-the-grenadines-national-team",
         "name": "Saint Vincent and the Grenadines National Team",
         "hash": "de9b837c",
-        "code": "VC"
+        "code": "VC",
+        "sizes": {
+          "64": "8d65390b",
+          "128": "eca78d33",
+          "256": "f0a2b12e",
+          "700": "bb7c1210",
+          "1500": "8b6646b6",
+          "3000": "cc1c3394"
+        }
       }
     },
     "clubs": {}

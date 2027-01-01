@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-16T15:09:50.342Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "malawi",
     "iso2": "MW",
@@ -11,7 +11,15 @@
         "slug": "malawi-national-team",
         "name": "Malawi National Team",
         "hash": "3ade0059",
-        "code": "MW"
+        "code": "MW",
+        "sizes": {
+          "64": "e2d2003e",
+          "128": "03ead5eb",
+          "256": "4f19bc13",
+          "700": "45f1259c",
+          "1500": "ef120ea9",
+          "3000": "23f8bb90"
+        }
       }
     },
     "clubs": {
@@ -19,7 +27,15 @@
         "slug": "mighty-wanderers-fc",
         "league": "malawi-national-team",
         "name": "Mighty Wanderers FC",
-        "hash": "7cd53e0a"
+        "hash": "7cd53e0a",
+        "sizes": {
+          "64": "77d87663",
+          "128": "df141577",
+          "256": "4f1dda65",
+          "700": "a5aad317",
+          "1500": "c3a8f3bf",
+          "3000": "2be6c914"
+        }
       }
     }
   }

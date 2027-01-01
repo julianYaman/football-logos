@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-20T15:02:28.597Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "india",
     "iso2": "IN",
@@ -11,12 +11,28 @@
         "slug": "indian-super-league",
         "name": "Indian Super League",
         "hash": "8fd5406f",
-        "code": "IN"
+        "code": "IN",
+        "sizes": {
+          "64": "85ea3984",
+          "128": "8cdc3a07",
+          "256": "da9da186",
+          "700": "09e49309",
+          "1500": "2d4a23a0",
+          "3000": "42994e2c"
+        }
       },
       "i-league-2": {
         "slug": "i-league-2",
         "name": "I-League 2",
-        "hash": "bc02cdfd"
+        "hash": "bc02cdfd",
+        "sizes": {
+          "64": "610dd9fc",
+          "128": "ec7398d7",
+          "256": "0dde7b27",
+          "700": "afce1062",
+          "1500": "01c55ac2",
+          "3000": "1def6f0d"
+        }
       },
       "india-national-team": {
         "slug": "india-national-team",
@@ -29,145 +45,337 @@
         "slug": "mohun-bagan-super-giant",
         "name": "Mohun Bagan Super Giant",
         "hash": "c79a5217",
-        "league": "indian-super-league"
+        "league": "indian-super-league",
+        "sizes": {
+          "64": "c800e3c2",
+          "128": "71010e61",
+          "256": "a17ad1fd",
+          "700": "d6861338",
+          "1500": "0b5d7d77",
+          "3000": "2c537cbf"
+        }
       },
       "fc-goa": {
         "slug": "fc-goa",
         "name": "FC Goa",
         "hash": "85ad2136",
-        "league": "indian-super-league"
+        "league": "indian-super-league",
+        "sizes": {
+          "64": "db4de99c",
+          "128": "595681f4",
+          "256": "6d0ebc2e",
+          "700": "26c3f9bf",
+          "1500": "1bf438c6",
+          "3000": "a24abbc3"
+        }
       },
       "bengaluru-fc": {
         "slug": "bengaluru-fc",
         "name": "Bengaluru FC",
         "hash": "98dfa719",
-        "league": "indian-super-league"
+        "league": "indian-super-league",
+        "sizes": {
+          "64": "ac1da8b7",
+          "128": "0dbead99",
+          "256": "ddf717bc",
+          "700": "69ee8697",
+          "1500": "83b33737",
+          "3000": "7237ae5b"
+        }
       },
       "northeast-united-fc": {
         "slug": "northeast-united-fc",
         "name": "NorthEast United FC",
         "hash": "edb37474",
-        "league": "indian-super-league"
+        "league": "indian-super-league",
+        "sizes": {
+          "64": "fab72b88",
+          "128": "10069082",
+          "256": "85e6266d",
+          "700": "9fa9a0ac",
+          "1500": "17de809a",
+          "3000": "f6034583"
+        }
       },
       "jamshedpur-fc": {
         "slug": "jamshedpur-fc",
         "name": "Jamshedpur FC",
         "hash": "41ea10c0",
-        "league": "indian-super-league"
+        "league": "indian-super-league",
+        "sizes": {
+          "64": "341741fc",
+          "128": "8d1c5b96",
+          "256": "21dfd252",
+          "700": "b14ad707",
+          "1500": "1df431d3",
+          "3000": "d9c9799d"
+        }
       },
       "mumbai-city-fc": {
         "slug": "mumbai-city-fc",
         "name": "Mumbai City FC",
         "hash": "133b0e2c",
-        "league": "indian-super-league"
+        "league": "indian-super-league",
+        "sizes": {
+          "64": "924b9573",
+          "128": "7707bfb1",
+          "256": "d4d6f7a1",
+          "700": "a48843b7",
+          "1500": "e36b6d49",
+          "3000": "4274d066"
+        }
       },
       "odisha-fc": {
         "slug": "odisha-fc",
         "name": "Odisha FC",
         "hash": "15af1992",
-        "league": "indian-super-league"
+        "league": "indian-super-league",
+        "sizes": {
+          "64": "d6df0ae8",
+          "128": "8c865eb1",
+          "256": "04853e25",
+          "700": "4842b67a",
+          "1500": "f51b62a3",
+          "3000": "563a056a"
+        }
       },
       "kerala-blasters-fc": {
         "slug": "kerala-blasters-fc",
         "name": "Kerala Blasters FC",
         "hash": "d63783ba",
-        "league": "indian-super-league"
+        "league": "indian-super-league",
+        "sizes": {
+          "64": "4d815d66",
+          "128": "09ea290a",
+          "256": "07fda439",
+          "700": "1a3b8830",
+          "1500": "7068ca37",
+          "3000": "af2f4b7b"
+        }
       },
       "east-bengal-fc": {
         "slug": "east-bengal-fc",
         "name": "East Bengal FC",
         "hash": "daff9cd4",
-        "league": "indian-super-league"
+        "league": "indian-super-league",
+        "sizes": {
+          "64": "4a0f2dda",
+          "128": "606b64f2",
+          "256": "3e27eb81",
+          "700": "adf22495",
+          "1500": "9ff1b734",
+          "3000": "2ca3395d"
+        }
       },
       "punjab-fc": {
         "slug": "punjab-fc",
         "name": "Punjab FC",
         "hash": "76cde997",
-        "league": "indian-super-league"
+        "league": "indian-super-league",
+        "sizes": {
+          "64": "455fa9d9",
+          "128": "a2076ee5",
+          "256": "66c17ce4",
+          "700": "77b8d8a3",
+          "1500": "6ebe3440",
+          "3000": "dead0636"
+        }
       },
       "chennaiyin-fc": {
         "slug": "chennaiyin-fc",
         "name": "Chennaiyin FC",
         "hash": "faad9a3c",
-        "league": "indian-super-league"
+        "league": "indian-super-league",
+        "sizes": {
+          "64": "33ae74bf",
+          "128": "abd8da27",
+          "256": "e15aa290",
+          "700": "c9e99cf6",
+          "1500": "794b0e04",
+          "3000": "acbbf539"
+        }
       },
       "hyderabad-fc": {
         "slug": "hyderabad-fc",
         "name": "Hyderabad FC",
         "hash": "d17e3253",
-        "league": "indian-super-league"
+        "league": "indian-super-league",
+        "sizes": {
+          "64": "3513665d",
+          "128": "64a1063c",
+          "256": "b0ad6263",
+          "700": "164cb95e",
+          "1500": "e3ba02ab",
+          "3000": "4d445085"
+        }
       },
       "mohammedan-sc": {
         "slug": "mohammedan-sc",
         "name": "Mohammedan SC",
         "hash": "06beab7b",
-        "league": "indian-super-league"
+        "league": "indian-super-league",
+        "sizes": {
+          "64": "b7a1682a",
+          "128": "c6f1f11d",
+          "256": "a4690970",
+          "700": "b610aaf2",
+          "1500": "b9b5b946",
+          "3000": "c9a39054"
+        }
       },
       "inter-kashi": {
         "slug": "inter-kashi",
         "name": "Inter Kashi",
         "hash": "9aa08a88",
-        "league": "indian-super-league"
+        "league": "indian-super-league",
+        "sizes": {
+          "64": "96cff82c",
+          "128": "b57853aa",
+          "256": "d0f4e2c7",
+          "700": "382780de",
+          "1500": "33a9928f",
+          "3000": "fac4df62"
+        }
       },
       "delhi-fc": {
         "slug": "delhi-fc",
         "name": "Delhi FC",
         "hash": "b102fe33",
-        "league": "i-league-2"
+        "league": "i-league-2",
+        "sizes": {
+          "64": "e91ace77",
+          "128": "334d20eb",
+          "256": "40d1c14a",
+          "700": "db873423",
+          "1500": "4e6d4a8a",
+          "3000": "196e614c"
+        }
       },
       "fc-bengaluru-united": {
         "slug": "fc-bengaluru-united",
         "name": "FC Bengaluru United",
         "hash": "45e3ec4a",
-        "league": "i-league-2"
+        "league": "i-league-2",
+        "sizes": {
+          "64": "02c319c2",
+          "128": "19199f41",
+          "256": "a1744522",
+          "700": "667f20e4",
+          "1500": "e5d74259",
+          "3000": "7d7d90b2"
+        }
       },
       "united-sc": {
         "slug": "united-sc",
         "name": "United SC",
         "hash": "83ba4846",
-        "league": "i-league-2"
+        "league": "i-league-2",
+        "sizes": {
+          "64": "5e2ebd78",
+          "128": "7783d27c",
+          "256": "94058069",
+          "700": "063bd52c",
+          "1500": "38962f58",
+          "3000": "7021f4ff"
+        }
       },
       "sporting-club-bengaluru": {
         "slug": "sporting-club-bengaluru",
         "name": "Sporting Club Bengaluru",
         "hash": "513e1103",
-        "league": "i-league-2"
+        "league": "i-league-2",
+        "sizes": {
+          "64": "ed540923",
+          "128": "06c00961",
+          "256": "d26ca5b8",
+          "700": "0077b239",
+          "1500": "3f8d6085",
+          "3000": "270fb728"
+        }
       },
       "sporting-clube-de-goa": {
         "slug": "sporting-clube-de-goa",
         "name": "Sporting Clube de Goa",
         "hash": "d3aa9780",
-        "league": "i-league-2"
+        "league": "i-league-2",
+        "sizes": {
+          "64": "6415bd36",
+          "128": "be81c900",
+          "256": "0ea123d0",
+          "700": "941e2200",
+          "1500": "d3997ff0",
+          "3000": "57242d5d"
+        }
       },
       "karbi-anglong-morning-star": {
         "slug": "karbi-anglong-morning-star",
         "name": "Karbi Anglong Morning Star FC",
         "hash": "c30f548f",
-        "league": "i-league-2"
+        "league": "i-league-2",
+        "sizes": {
+          "64": "9bbdd80d",
+          "128": "065d4606",
+          "256": "19a75f11",
+          "700": "3941f7ab",
+          "1500": "7be46370",
+          "3000": "dacb6856"
+        }
       },
       "sudeva-delhi": {
         "slug": "sudeva-delhi",
         "name": "Sudeva Delhi FC",
         "hash": "35418872",
-        "league": "i-league-2"
+        "league": "i-league-2",
+        "sizes": {
+          "64": "7d45f2e9",
+          "128": "7f22d7e5",
+          "256": "7b0f0bbe",
+          "700": "68769dd1",
+          "1500": "fc160eac",
+          "3000": "a63831da"
+        }
       },
       "myj-gmsc": {
         "slug": "myj-gmsc",
         "name": "MYJ-GMSC",
         "hash": "fb20f31f",
-        "league": "i-league-2"
+        "league": "i-league-2",
+        "sizes": {
+          "64": "13dcc5b2",
+          "128": "b47990ce",
+          "256": "16540084",
+          "700": "d14853a7",
+          "1500": "e3602dcd",
+          "3000": "5231f4be"
+        }
       },
       "neroca-fc": {
         "slug": "neroca-fc",
         "name": "NEROCA FC",
         "hash": "4107b030",
-        "league": "i-league-2"
+        "league": "i-league-2",
+        "sizes": {
+          "64": "0c87ab6e",
+          "128": "16343ecb",
+          "256": "74e4fa19",
+          "700": "7001b17a",
+          "1500": "fc1452df",
+          "3000": "911bc168"
+        }
       },
       "churchill-brothers": {
         "slug": "churchill-brothers",
         "league": "indian-super-league",
         "name": "Churchill Brothers",
-        "hash": "3cbe9b30"
+        "hash": "3cbe9b30",
+        "sizes": {
+          "64": "664036a2",
+          "128": "8e5ac9dd",
+          "256": "de233839",
+          "700": "05c50ca5",
+          "1500": "76c0b04e",
+          "3000": "03066c14"
+        }
       }
     }
   }

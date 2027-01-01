@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "somalia",
     "iso2": "SO",
@@ -11,7 +11,15 @@
         "slug": "somalia-national-team",
         "name": "Somalia National Team",
         "hash": "0a679912",
-        "code": "SO"
+        "code": "SO",
+        "sizes": {
+          "64": "cc96d6c9",
+          "128": "fad4f8ef",
+          "256": "392d1a85",
+          "700": "e471ef18",
+          "1500": "7bb498c4",
+          "3000": "ebbcdbc4"
+        }
       }
     },
     "clubs": {}

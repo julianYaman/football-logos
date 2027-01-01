@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "tanzania",
     "iso2": "TZ",
@@ -11,12 +11,28 @@
         "slug": "nbc-premier-league",
         "name": "NBC Premier League",
         "hash": "d0998d49",
-        "code": "TZ"
+        "code": "TZ",
+        "sizes": {
+          "64": "ce1bf7f1",
+          "128": "b77c9a68",
+          "256": "421db222",
+          "700": "f4eaf6b7",
+          "1500": "11d2c8ec",
+          "3000": "674aa09e"
+        }
       },
       "tanzania-national-team": {
         "slug": "tanzania-national-team",
         "name": "Tanzania National Team",
-        "hash": "7480b0e9"
+        "hash": "7480b0e9",
+        "sizes": {
+          "64": "e8bf2304",
+          "128": "0cdd9284",
+          "256": "88c88693",
+          "700": "dcacec20",
+          "1500": "a69ad535",
+          "3000": "192ee647"
+        }
       }
     },
     "clubs": {
@@ -24,115 +40,267 @@
         "slug": "young-africans",
         "name": "Young Africans",
         "hash": "dd0b18b1",
-        "league": "nbc-premier-league"
+        "league": "nbc-premier-league",
+        "sizes": {
+          "64": "3c802752",
+          "128": "e6e51d65",
+          "256": "3622ca96",
+          "700": "0d95104d",
+          "1500": "f3bd614e",
+          "3000": "79be7e58"
+        }
       },
       "simba-sc": {
         "slug": "simba-sc",
         "name": "Simba SC",
         "hash": "c27505f6",
-        "league": "nbc-premier-league"
+        "league": "nbc-premier-league",
+        "sizes": {
+          "64": "24b9fb76",
+          "128": "bb00fc39",
+          "256": "219780dc",
+          "700": "2e99c137",
+          "1500": "8deb0810",
+          "3000": "704fbc6d"
+        }
       },
       "azam-fc": {
         "slug": "azam-fc",
         "name": "Azam FC",
         "hash": "c4cae06a",
-        "league": "nbc-premier-league"
+        "league": "nbc-premier-league",
+        "sizes": {
+          "64": "0f26295c",
+          "128": "dd523a1e",
+          "256": "0f495829",
+          "700": "b83a0c1f",
+          "1500": "c64a2900",
+          "3000": "b0a9785e"
+        }
       },
       "singida-black-stars": {
         "slug": "singida-black-stars",
         "name": "Singida Black Stars",
         "hash": "fc97b26f",
-        "league": "nbc-premier-league"
+        "league": "nbc-premier-league",
+        "sizes": {
+          "64": "94eebda0",
+          "128": "d9855295",
+          "256": "9d209c74",
+          "700": "e73caffe",
+          "1500": "c9968f2c",
+          "3000": "f2226993"
+        }
       },
       "tra-united": {
         "slug": "tra-united",
         "name": "TRA United",
         "hash": "3044fc56",
-        "league": "nbc-premier-league"
+        "league": "nbc-premier-league",
+        "sizes": {
+          "64": "92f911a4",
+          "128": "dbe30555",
+          "256": "7bfdfc07",
+          "700": "a657b583",
+          "1500": "7241d694",
+          "3000": "f83ac1a1"
+        }
       },
       "jkt-tanzania": {
         "slug": "jkt-tanzania",
         "name": "JKT Tanzania",
         "hash": "ead29f59",
-        "league": "nbc-premier-league"
+        "league": "nbc-premier-league",
+        "sizes": {
+          "64": "b8ca5ec4",
+          "128": "add17cda",
+          "256": "95e41249",
+          "700": "2c935f71",
+          "1500": "27ecc30d",
+          "3000": "ea05bdd4"
+        }
       },
       "pamba-jiji": {
         "slug": "pamba-jiji",
         "name": "Pamba Jiji",
         "hash": "139f2bf0",
-        "league": "nbc-premier-league"
+        "league": "nbc-premier-league",
+        "sizes": {
+          "64": "524da148",
+          "128": "3c590cd7",
+          "256": "b758389d",
+          "700": "1f1eab23",
+          "1500": "d80ffc6d",
+          "3000": "c492a5e0"
+        }
       },
       "coastal-union": {
         "slug": "coastal-union",
         "name": "Coastal Union",
         "hash": "5ddaa146",
-        "league": "nbc-premier-league"
+        "league": "nbc-premier-league",
+        "sizes": {
+          "64": "105cb399",
+          "128": "7de2191c",
+          "256": "762976c8",
+          "700": "3fe9b7f4",
+          "1500": "a1d38ac2",
+          "3000": "dba608f2"
+        }
       },
       "dodoma-jiji": {
         "slug": "dodoma-jiji",
         "name": "Dodoma Jiji",
         "hash": "2b4e5f5b",
-        "league": "nbc-premier-league"
+        "league": "nbc-premier-league",
+        "sizes": {
+          "64": "718a9848",
+          "128": "606304ed",
+          "256": "41993fdf",
+          "700": "47243b1f",
+          "1500": "3edcf9f6",
+          "3000": "4b5bc246"
+        }
       },
       "namungo-fc": {
         "slug": "namungo-fc",
         "name": "Namungo FC",
         "hash": "f44ca16c",
-        "league": "nbc-premier-league"
+        "league": "nbc-premier-league",
+        "sizes": {
+          "64": "5f3863d0",
+          "128": "46e0bb58",
+          "256": "f184ead4",
+          "700": "51d4d12e",
+          "1500": "2a35e708",
+          "3000": "6c5755b1"
+        }
       },
       "mashujaa-fc": {
         "slug": "mashujaa-fc",
         "name": "Mashujaa FC",
         "hash": "cdc513a8",
-        "league": "nbc-premier-league"
+        "league": "nbc-premier-league",
+        "sizes": {
+          "64": "6aa4f604",
+          "128": "0165571a",
+          "256": "9cea72e6",
+          "700": "28fdbdbf",
+          "1500": "11afa7d0",
+          "3000": "47b7c3d1"
+        }
       },
       "fountain-gate-fc": {
         "slug": "fountain-gate-fc",
         "name": "Fountain Gate FC",
         "hash": "91971fbe",
-        "league": "nbc-premier-league"
+        "league": "nbc-premier-league",
+        "sizes": {
+          "64": "1e1041dd",
+          "128": "9c8271f4",
+          "256": "5977ea41",
+          "700": "0961aaa8",
+          "1500": "1932a3cf",
+          "3000": "1b0e3870"
+        }
       },
       "mbeya-city": {
         "slug": "mbeya-city",
         "name": "Mbeya City",
         "hash": "e51435b7",
-        "league": "nbc-premier-league"
+        "league": "nbc-premier-league",
+        "sizes": {
+          "64": "f133a7d2",
+          "128": "1712b9dc",
+          "256": "2e9a60b3",
+          "700": "9f017271",
+          "1500": "201189e0",
+          "3000": "42da9da1"
+        }
       },
       "geita-gold-fc": {
         "slug": "geita-gold-fc",
         "name": "Geita Gold FC",
         "hash": "7dd5b817",
-        "league": "nbc-premier-league"
+        "league": "nbc-premier-league",
+        "sizes": {
+          "64": "fc8a5ca0",
+          "128": "50570c93",
+          "256": "81bfb840",
+          "700": "56952f79",
+          "1500": "8937ce59",
+          "3000": "120e3e7e"
+        }
       },
       "kagera-sugar-fc": {
         "slug": "kagera-sugar-fc",
         "name": "Kagera Sugar FC",
         "hash": "a1fc9628",
-        "league": "nbc-premier-league"
+        "league": "nbc-premier-league",
+        "sizes": {
+          "64": "f36d9877",
+          "128": "c06f0fe3",
+          "256": "a0085f11",
+          "700": "665eabae",
+          "1500": "e6ddebba",
+          "3000": "8d2b9516"
+        }
       },
       "polisi-tanzania-fc": {
         "slug": "polisi-tanzania-fc",
         "name": "Polisi Tanzania FC",
         "hash": "1d4c0816",
-        "league": "nbc-premier-league"
+        "league": "nbc-premier-league",
+        "sizes": {
+          "64": "d5799e70",
+          "128": "0046cd30",
+          "256": "0b13b21f",
+          "700": "40ffda29",
+          "1500": "f83f9da4",
+          "3000": "69367c3d"
+        }
       },
       "tanzania-prisons": {
         "slug": "tanzania-prisons",
         "name": "Tanzania Prisons",
         "hash": "bacda9c4",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "ba760199",
+          "128": "0f3629a9",
+          "256": "c24023c6",
+          "700": "81adb94a",
+          "1500": "2540cf87",
+          "3000": "6bfcb897"
+        }
       },
       "mtibwa-sugar": {
         "slug": "mtibwa-sugar",
         "name": "Mtibwa Sugar",
         "hash": "8ca7426d",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "44b2f12c",
+          "128": "186900f2",
+          "256": "50a641d5",
+          "700": "6e51e3d8",
+          "1500": "5ae19f5b",
+          "3000": "0450be7d"
+        }
       },
       "kmc-fc": {
         "slug": "kmc-fc",
         "name": "KMC FC",
         "hash": "756162af",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "e59c2325",
+          "128": "6dc0da11",
+          "256": "784b7ff9",
+          "700": "ddffdc02",
+          "1500": "5dc11804",
+          "3000": "3f2dd199"
+        }
       }
     }
   }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "vietnam",
     "iso2": "VN",
@@ -11,17 +11,41 @@
         "slug": "v-league",
         "name": "V League 1",
         "hash": "53143aa4",
-        "code": "VN"
+        "code": "VN",
+        "sizes": {
+          "64": "d1e888c9",
+          "128": "9154f555",
+          "256": "967192af",
+          "700": "e985afa1",
+          "1500": "4ea74e31",
+          "3000": "51c9d6dc"
+        }
       },
       "vietnam-national-team": {
         "slug": "vietnam-national-team",
         "name": "Vietnam National Team",
-        "hash": "8afd8315"
+        "hash": "8afd8315",
+        "sizes": {
+          "64": "7f2c4bc9",
+          "128": "dcd3fec1",
+          "256": "77182a1e",
+          "700": "713eddaf",
+          "1500": "e6366b0d",
+          "3000": "e77f07e8"
+        }
       },
       "vietnam-football-federation": {
         "slug": "vietnam-football-federation",
         "name": "Vietnam Football Federation",
-        "hash": "1a3db655"
+        "hash": "1a3db655",
+        "sizes": {
+          "64": "81413b4a",
+          "128": "a3c6ba87",
+          "256": "c12875d0",
+          "700": "f98058fd",
+          "1500": "6199c7a1",
+          "3000": "dd8d1d82"
+        }
       }
     },
     "clubs": {
@@ -29,13 +53,29 @@
         "slug": "cong-an-ha-noi",
         "name": "Công An Hà Nội FC",
         "hash": "f755d4b1",
-        "league": "v-league"
+        "league": "v-league",
+        "sizes": {
+          "64": "d2c8b983",
+          "128": "a534073c",
+          "256": "16e52794",
+          "700": "2ba2b7fc",
+          "1500": "61d59eca",
+          "3000": "c9fd546b"
+        }
       },
       "ninh-binh": {
         "slug": "ninh-binh",
         "name": "Ninh Bình FC",
         "hash": "a02869d8",
-        "league": "v-league"
+        "league": "v-league",
+        "sizes": {
+          "64": "af673beb",
+          "128": "52985f33",
+          "256": "e405c0f0",
+          "700": "5c038a8b",
+          "1500": "dc69cdb9",
+          "3000": "6866d683"
+        }
       },
       "viettel": {
         "slug": "viettel",
@@ -47,7 +87,15 @@
         "slug": "hai-phong",
         "name": "Hải Phòng FC",
         "hash": "45edba76",
-        "league": "v-league"
+        "league": "v-league",
+        "sizes": {
+          "64": "81f9ac07",
+          "128": "c91c8da4",
+          "256": "d83d449c",
+          "700": "89943111",
+          "1500": "56c7b445",
+          "3000": "113633a9"
+        }
       },
       "ho-chi-minh-city": {
         "slug": "ho-chi-minh-city",
@@ -65,7 +113,15 @@
         "slug": "hong-linh-ha-tinh",
         "name": "Hồng Lĩnh Hà Tĩnh FC",
         "hash": "ce9359b6",
-        "league": "v-league"
+        "league": "v-league",
+        "sizes": {
+          "64": "99217fd6",
+          "128": "8b92f905",
+          "256": "7ea8edf9",
+          "700": "1b52be9c",
+          "1500": "ebada6dc",
+          "3000": "0b0b7a0b"
+        }
       },
       "nam-dinh": {
         "slug": "nam-dinh",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "dominica",
     "iso2": "DM",
@@ -11,7 +11,15 @@
         "slug": "dominica-national-team",
         "name": "Dominica National Team",
         "hash": "bffe44a8",
-        "code": "DM"
+        "code": "DM",
+        "sizes": {
+          "64": "78df09c1",
+          "128": "ffb81668",
+          "256": "213985b3",
+          "700": "c89073e2",
+          "1500": "bfd66156",
+          "3000": "460d4a3b"
+        }
       }
     },
     "clubs": {}

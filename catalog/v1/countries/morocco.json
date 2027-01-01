@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "morocco",
     "iso2": "MA",
@@ -16,7 +16,15 @@
       "morocco-national-team": {
         "slug": "morocco-national-team",
         "name": "Morocco National Team",
-        "hash": "b1090da0"
+        "hash": "b1090da0",
+        "sizes": {
+          "64": "9197e8ab",
+          "128": "87929070",
+          "256": "337d4152",
+          "700": "9f36aa1b",
+          "1500": "219ca75f",
+          "3000": "97cc78d9"
+        }
       }
     },
     "clubs": {
@@ -24,115 +32,267 @@
         "slug": "wydad-ac",
         "name": "Wydad AC",
         "hash": "3c1b30d8",
-        "league": "botola-pro"
+        "league": "botola-pro",
+        "sizes": {
+          "64": "434f878d",
+          "128": "68bc8c62",
+          "256": "a2d3227e",
+          "700": "c8979910",
+          "1500": "9c5c1dee",
+          "3000": "999cb49b"
+        }
       },
       "rs-berkane": {
         "slug": "rs-berkane",
         "name": "RS Berkane",
         "hash": "34a47ba3",
-        "league": "botola-pro"
+        "league": "botola-pro",
+        "sizes": {
+          "64": "0cdd9320",
+          "128": "f7dee8eb",
+          "256": "9f2aec32",
+          "700": "0ac78817",
+          "1500": "fd6e0977",
+          "3000": "b4c8522a"
+        }
       },
       "as-far": {
         "slug": "as-far",
         "name": "AS FAR",
         "hash": "e4696dc0",
-        "league": "botola-pro"
+        "league": "botola-pro",
+        "sizes": {
+          "64": "0d60a793",
+          "128": "d600bf7f",
+          "256": "2903de13",
+          "700": "9e21c90d",
+          "1500": "5362ee4c",
+          "3000": "9bbc0bcb"
+        }
       },
       "maghreb-of-fez": {
         "slug": "maghreb-of-fez",
         "name": "Maghreb of Fez",
         "hash": "af5687d3",
-        "league": "botola-pro"
+        "league": "botola-pro",
+        "sizes": {
+          "64": "7a243d83",
+          "128": "ef51a08d",
+          "256": "53f85aa6",
+          "700": "c5ebf8e3",
+          "1500": "428657b6",
+          "3000": "40746773"
+        }
       },
       "raja-ca": {
         "slug": "raja-ca",
         "name": "Raja Casablanca",
         "hash": "14b63b39",
-        "league": "botola-pro"
+        "league": "botola-pro",
+        "sizes": {
+          "64": "03d61634",
+          "128": "3abf1550",
+          "256": "8b32b083",
+          "700": "69331a94",
+          "1500": "ba14aabe",
+          "3000": "c5ff5621"
+        }
       },
       "cod-meknes": {
         "slug": "cod-meknes",
         "name": "COD Meknès",
         "hash": "ee585029",
-        "league": "botola-pro"
+        "league": "botola-pro",
+        "sizes": {
+          "64": "d1b389e1",
+          "128": "080f6fda",
+          "256": "0fdd6a55",
+          "700": "0a03aa8e",
+          "1500": "c426f303",
+          "3000": "7df41cab"
+        }
       },
       "uts-rabat": {
         "slug": "uts-rabat",
         "name": "Union Touarga Sport Rabat",
         "hash": "848564cc",
-        "league": "botola-pro"
+        "league": "botola-pro",
+        "sizes": {
+          "64": "a151efc8",
+          "128": "43e84296",
+          "256": "89f0b409",
+          "700": "64ec52c7",
+          "1500": "f1cf445b",
+          "3000": "ff5249c5"
+        }
       },
       "fus-rabat": {
         "slug": "fus-rabat",
         "name": "Fath Union Sports Rabat",
         "hash": "6d8f3539",
-        "league": "botola-pro"
+        "league": "botola-pro",
+        "sizes": {
+          "64": "172f6f4a",
+          "128": "e4577b7f",
+          "256": "88fb97ce",
+          "700": "0887aa0a",
+          "1500": "7968471e",
+          "3000": "b9aae882"
+        }
       },
       "hassania-agadir": {
         "slug": "hassania-agadir",
         "name": "Hassania Agadir",
         "hash": "13961d97",
-        "league": "botola-pro"
+        "league": "botola-pro",
+        "sizes": {
+          "64": "d49c8648",
+          "128": "d446795f",
+          "256": "719c5d64",
+          "700": "2cfca3fb",
+          "1500": "fc71e44b",
+          "3000": "48a9de17"
+        }
       },
       "ir-tanger": {
         "slug": "ir-tanger",
         "name": "IR Tanger",
         "hash": "497bede1",
-        "league": "botola-pro"
+        "league": "botola-pro",
+        "sizes": {
+          "64": "ebb5605e",
+          "128": "f535aa06",
+          "256": "dad7551e",
+          "700": "5bc60de1",
+          "1500": "ba2e8bfb",
+          "3000": "6d1af7cc"
+        }
       },
       "dh-jadida": {
         "slug": "dh-jadida",
         "name": "Difaâ Hassani El Jadidi",
         "hash": "7f2f70c6",
-        "league": "botola-pro"
+        "league": "botola-pro",
+        "sizes": {
+          "64": "aa5d0932",
+          "128": "81b0b64f",
+          "256": "935be320",
+          "700": "1b274fcf",
+          "1500": "2b3dbbcd",
+          "3000": "c5903447"
+        }
       },
       "rca-zemamra": {
         "slug": "rca-zemamra",
         "name": "RCA Zemamra",
         "hash": "95a2499c",
-        "league": "botola-pro"
+        "league": "botola-pro",
+        "sizes": {
+          "64": "fcd95b83",
+          "128": "536ce5a5",
+          "256": "c9ed03ab",
+          "700": "8d8fed00",
+          "1500": "7a883e86",
+          "3000": "752058d5"
+        }
       },
       "kac-marrakech": {
         "slug": "kac-marrakech",
         "name": "Kawkab of Marrakech",
         "hash": "dbe0b246",
-        "league": "botola-pro"
+        "league": "botola-pro",
+        "sizes": {
+          "64": "eba0771e",
+          "128": "5215d4fe",
+          "256": "38639a95",
+          "700": "93b89bd9",
+          "1500": "b1f2b06a",
+          "3000": "5f67d2dd"
+        }
       },
       "moghreb-tetouan": {
         "slug": "moghreb-tetouan",
         "name": "Moghreb Tetouan",
         "hash": "c99c30c7",
-        "league": "botola-pro"
+        "league": "botola-pro",
+        "sizes": {
+          "64": "43ca3110",
+          "128": "24e10af4",
+          "256": "6dfeda30",
+          "700": "f4112476",
+          "1500": "483ee3f2",
+          "3000": "093a6893"
+        }
       },
       "us-amal-tiznit": {
         "slug": "us-amal-tiznit",
         "name": "US Amal Tiznit",
         "hash": "8510a8b5",
-        "league": "botola-pro"
+        "league": "botola-pro",
+        "sizes": {
+          "64": "bf813ab2",
+          "128": "2b9b691d",
+          "256": "402b6846",
+          "700": "743b65df",
+          "1500": "86c51b47",
+          "3000": "d0e832a9"
+        }
       },
       "widad-temara": {
         "slug": "widad-temara",
         "name": "Widad Temara",
         "hash": "4c5422cd",
-        "league": "botola-pro"
+        "league": "botola-pro",
+        "sizes": {
+          "64": "7ed37197",
+          "128": "71d9da5c",
+          "256": "25298ce9",
+          "700": "4606ce7e",
+          "1500": "c237af19",
+          "3000": "f57e9784"
+        }
       },
       "olympique-dcheira": {
         "slug": "olympique-dcheira",
         "name": "Olympique Dcheira",
         "hash": "f178c2f1",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "a2484818",
+          "128": "fcea2d0f",
+          "256": "698ecb01",
+          "700": "71ff2d7d",
+          "1500": "4620562f",
+          "3000": "78757e93"
+        }
       },
       "olympic-club-safi": {
         "slug": "olympic-club-safi",
         "name": "Olympic Club Safi",
         "hash": "218332e8",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "c98800a6",
+          "128": "39510f76",
+          "256": "786eb718",
+          "700": "3d58d54e",
+          "1500": "63df01bb",
+          "3000": "a8e07b91"
+        }
       },
       "union-yacoub-el-mansour": {
         "slug": "union-yacoub-el-mansour",
         "name": "Union Yacoub El Mansour",
         "hash": "9910df67",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "ca2cc158",
+          "128": "d36733a0",
+          "256": "c658931b",
+          "700": "7eae0f65",
+          "1500": "952f12dc",
+          "3000": "1c4bcf19"
+        }
       }
     }
   }

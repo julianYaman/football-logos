@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-15T13:39:10.772Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "tunisia",
     "iso2": "TN",
@@ -11,12 +11,28 @@
         "slug": "ligue-1",
         "name": "Ligue 1",
         "hash": "3edd788e",
-        "code": "TN"
+        "code": "TN",
+        "sizes": {
+          "64": "088be27c",
+          "128": "17a9f998",
+          "256": "b7592401",
+          "700": "ba9b3bb7",
+          "1500": "8dc832e2",
+          "3000": "815ebb33"
+        }
       },
       "tunisia-national-team": {
         "slug": "tunisia-national-team",
         "name": "Tunisia National Team",
-        "hash": "add7228e"
+        "hash": "add7228e",
+        "sizes": {
+          "64": "85055123",
+          "128": "d043b0e8",
+          "256": "143580d3",
+          "700": "55eea647",
+          "1500": "0ae62b2f",
+          "3000": "dc839871"
+        }
       }
     },
     "clubs": {
@@ -24,43 +40,99 @@
         "slug": "stade-tunisien",
         "name": "Stade Tunisien",
         "hash": "29b0c879",
-        "league": "ligue-1"
+        "league": "ligue-1",
+        "sizes": {
+          "64": "361d9f78",
+          "128": "b6ba97ac",
+          "256": "50925f82",
+          "700": "278797b9",
+          "1500": "54933a19",
+          "3000": "9e64dbdc"
+        }
       },
       "club-africain": {
         "slug": "club-africain",
         "name": "Club Africain",
         "hash": "0448c341",
-        "league": "ligue-1"
+        "league": "ligue-1",
+        "sizes": {
+          "64": "8757dda5",
+          "128": "9a753595",
+          "256": "39849e6a",
+          "700": "e8b68c81",
+          "1500": "5a4df64a",
+          "3000": "e8f54fdb"
+        }
       },
       "cs-sfaxien": {
         "slug": "cs-sfaxien",
         "name": "CS Sfaxien",
         "hash": "bb514a74",
-        "league": "ligue-1"
+        "league": "ligue-1",
+        "sizes": {
+          "64": "46f3369e",
+          "128": "70427a10",
+          "256": "0781a022",
+          "700": "a0c20fc4",
+          "1500": "08520852",
+          "3000": "89849f7f"
+        }
       },
       "esperance": {
         "slug": "esperance",
         "name": "Espérance Sportive de Tunis",
         "hash": "dcd9ea69",
-        "league": "ligue-1"
+        "league": "ligue-1",
+        "sizes": {
+          "64": "abea993d",
+          "128": "3f6b2e23",
+          "256": "b48427aa",
+          "700": "38b2d1b2",
+          "1500": "68632709",
+          "3000": "19957601"
+        }
       },
       "js-el-omrane": {
         "slug": "js-el-omrane",
         "name": "Jeunesse Sportive d&#39;El Omrane",
         "hash": "ffaf07d4",
-        "league": "ligue-1"
+        "league": "ligue-1",
+        "sizes": {
+          "64": "392ce63d",
+          "128": "9ccb9f65",
+          "256": "a0ebdc7e",
+          "700": "1f98a034",
+          "1500": "82272b70",
+          "3000": "0351f0c5"
+        }
       },
       "etoile-du-sahel": {
         "slug": "etoile-du-sahel",
         "name": "Étoile Sportive du Sahel",
         "hash": "efb71b7b",
-        "league": "ligue-1"
+        "league": "ligue-1",
+        "sizes": {
+          "64": "6f31de51",
+          "128": "f56980cb",
+          "256": "1bafac56",
+          "700": "c9a8f029",
+          "1500": "d4612824",
+          "3000": "01cb08c2"
+        }
       },
       "olympique-de-beja": {
         "slug": "olympique-de-beja",
         "name": "Olympique Béja",
         "hash": "25f2ac3b",
-        "league": "ligue-1"
+        "league": "ligue-1",
+        "sizes": {
+          "64": "4c70e4d5",
+          "128": "2feea2ca",
+          "256": "3ada537a",
+          "700": "2e8e6b1e",
+          "1500": "52fbec37",
+          "3000": "ca22107a"
+        }
       },
       "us-monastir": {
         "slug": "us-monastir",
@@ -72,73 +144,169 @@
         "slug": "ca-bizertin",
         "name": "Club Athlétique Bizertin",
         "hash": "59238e90",
-        "league": "ligue-1"
+        "league": "ligue-1",
+        "sizes": {
+          "64": "b205be57",
+          "128": "0414f09e",
+          "256": "25165c96",
+          "700": "c10293f6",
+          "1500": "65af1ffe",
+          "3000": "37eb89b9"
+        }
       },
       "ben-guerdane": {
         "slug": "ben-guerdane",
         "name": "US Ben Guerdane",
         "hash": "5c0adc4b",
-        "league": "ligue-1"
+        "league": "ligue-1",
+        "sizes": {
+          "64": "273e898a",
+          "128": "bf090dee",
+          "256": "174e1129",
+          "700": "adbcf1bc",
+          "1500": "9d4eb554",
+          "3000": "d75def40"
+        }
       },
       "etoile-metlaoui": {
         "slug": "etoile-metlaoui",
         "name": "Étoile Sportive de Métlaoui",
         "hash": "7631eb9d",
-        "league": "ligue-1"
+        "league": "ligue-1",
+        "sizes": {
+          "64": "90a62d5f",
+          "128": "1487e5eb",
+          "256": "4f92cf73",
+          "700": "0d371da2",
+          "1500": "d4e57a3a",
+          "3000": "328fa9b1"
+        }
       },
       "avenir-de-la-marsa": {
         "slug": "avenir-de-la-marsa",
         "name": "Avenir Sportif de La Marsa",
         "hash": "49392e0e",
-        "league": "ligue-1"
+        "league": "ligue-1",
+        "sizes": {
+          "64": "c7cbad42",
+          "128": "91ded620",
+          "256": "557a04aa",
+          "700": "5dd4e1e5",
+          "1500": "ce71b276",
+          "3000": "a88bad87"
+        }
       },
       "zarzis": {
         "slug": "zarzis",
         "name": "ES Zarzis",
         "hash": "503eac15",
-        "league": "ligue-1"
+        "league": "ligue-1",
+        "sizes": {
+          "64": "579605e9",
+          "128": "1255fce1",
+          "256": "7a885c42",
+          "700": "752fbb3b",
+          "1500": "8582cc03",
+          "3000": "29460aba"
+        }
       },
       "ps-sakiet-eddaier": {
         "slug": "ps-sakiet-eddaier",
         "name": "PS Sakiet Eddaier",
         "hash": "87a48ea4",
-        "league": "ligue-1"
+        "league": "ligue-1",
+        "sizes": {
+          "64": "3f9b56a7",
+          "128": "b4f36680",
+          "256": "5bdbe328",
+          "700": "2c5ac959",
+          "1500": "a3e4269c",
+          "3000": "0fcc9961"
+        }
       },
       "es-hammam-sousse": {
         "slug": "es-hammam-sousse",
         "name": "ES Hammam Sousse",
         "hash": "cfb59977",
-        "league": "ligue-1"
+        "league": "ligue-1",
+        "sizes": {
+          "64": "46faf9be",
+          "128": "7f5f8fe2",
+          "256": "18f55e01",
+          "700": "0f8f1e5c",
+          "1500": "197657dc",
+          "3000": "d8b2796e"
+        }
       },
       "cs-hammam-lif": {
         "slug": "cs-hammam-lif",
         "name": "CS Hammam-Lif",
         "hash": "c3b42950",
-        "league": "ligue-1"
+        "league": "ligue-1",
+        "sizes": {
+          "64": "8eb1447a",
+          "128": "40386c28",
+          "256": "42b9b564",
+          "700": "115ab6fe",
+          "1500": "aa98d36b",
+          "3000": "c2a6b532"
+        }
       },
       "as-gabes": {
         "slug": "as-gabes",
         "name": "Avenir Sportif de Gabès",
         "hash": "08ad153a",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "6b5c8537",
+          "128": "862c6235",
+          "256": "f2f52c4d",
+          "700": "bfdde639",
+          "1500": "dceba1fa",
+          "3000": "3148eb22"
+        }
       },
       "js-kairouanaise": {
         "slug": "js-kairouanaise",
         "name": "Jeunesse Sportive Kairouanaise",
         "hash": "e8c561ef",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "60789120",
+          "128": "e713ad73",
+          "256": "a56b71d9",
+          "700": "f166f5fb",
+          "1500": "d5c40801",
+          "3000": "e5240f20"
+        }
       },
       "as-soliman": {
         "slug": "as-soliman",
         "name": "AS Soliman",
         "hash": "b6b937db",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "38ad734e",
+          "128": "4e5b30ef",
+          "256": "28c237cb",
+          "700": "57448f6f",
+          "1500": "6d9ab2e3",
+          "3000": "bbfa490d"
+        }
       },
       "us-tataouine": {
         "slug": "us-tataouine",
         "league": "ligue-1",
         "name": "US Tataouine",
-        "hash": "22ad1522"
+        "hash": "22ad1522",
+        "sizes": {
+          "64": "56777e65",
+          "128": "07529efd",
+          "256": "34c6c3f0",
+          "700": "092d8eb2",
+          "1500": "a4c460b0",
+          "3000": "b858286d"
+        }
       }
     }
   }

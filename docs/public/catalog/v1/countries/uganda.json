@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-10-21T11:22:55.404Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "uganda",
     "iso2": "UG",
@@ -19,7 +19,15 @@
         "slug": "kitara-fc",
         "league": "uganda-national-team",
         "name": "Kitara FC",
-        "hash": "d26c36e3"
+        "hash": "d26c36e3",
+        "sizes": {
+          "64": "c66454f4",
+          "128": "fb3fdcf4",
+          "256": "c48bbfa6",
+          "700": "3ceda221",
+          "1500": "a2eb17e0",
+          "3000": "70478368"
+        }
       }
     }
   }

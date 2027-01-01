@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "oman",
     "iso2": "OM",
@@ -11,7 +11,15 @@
         "slug": "oman-national-team",
         "name": "Oman National Team",
         "hash": "2f50c5ad",
-        "code": "OM"
+        "code": "OM",
+        "sizes": {
+          "64": "d47967a1",
+          "128": "d2eb13ce",
+          "256": "c7f74f22",
+          "700": "a2bedda5",
+          "1500": "f0e065c3",
+          "3000": "dd24921b"
+        }
       }
     },
     "clubs": {}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "wales",
     "iso2": "WAL",
@@ -11,22 +11,54 @@
         "slug": "cymru-premier",
         "name": "Cymru Premier",
         "hash": "26097fd1",
-        "code": "WAL"
+        "code": "WAL",
+        "sizes": {
+          "64": "0a24e9c8",
+          "128": "459855e1",
+          "256": "a13f6806",
+          "700": "860a9793",
+          "1500": "97a97d0f",
+          "3000": "76253b64"
+        }
       },
       "cymru-north": {
         "slug": "cymru-north",
         "name": "Cymru North",
-        "hash": "facab449"
+        "hash": "facab449",
+        "sizes": {
+          "64": "ffdf2a8a",
+          "128": "0d0fa5aa",
+          "256": "1533dc77",
+          "700": "bea7be32",
+          "1500": "fb0963bc",
+          "3000": "ca4fe4a3"
+        }
       },
       "cymru-south": {
         "slug": "cymru-south",
         "name": "Cymru South",
-        "hash": "2272e9ab"
+        "hash": "2272e9ab",
+        "sizes": {
+          "64": "721ff934",
+          "128": "2f079e39",
+          "256": "a3dc1745",
+          "700": "37467136",
+          "1500": "bc50ccd7",
+          "3000": "500e54c0"
+        }
       },
       "wales-national-team": {
         "slug": "wales-national-team",
         "name": "Wales National Team",
-        "hash": "71fe1f6e"
+        "hash": "71fe1f6e",
+        "sizes": {
+          "64": "c8e9a413",
+          "128": "4dc59723",
+          "256": "e97f6151",
+          "700": "4bf265c9",
+          "1500": "68fd0e8f",
+          "3000": "ed38f6ee"
+        }
       }
     },
     "clubs": {
@@ -34,343 +66,795 @@
         "slug": "the-new-saints",
         "name": "The New Saints",
         "hash": "912ab0d0",
-        "league": "cymru-premier"
+        "league": "cymru-premier",
+        "sizes": {
+          "64": "1392a4ae",
+          "128": "deb6c971",
+          "256": "33b7f843",
+          "700": "4acfa7a2",
+          "1500": "d5dddc02",
+          "3000": "99875cc9"
+        }
       },
       "penybont": {
         "slug": "penybont",
         "name": "Penybont",
         "hash": "bcbbf065",
-        "league": "cymru-premier"
+        "league": "cymru-premier",
+        "sizes": {
+          "64": "05a91dac",
+          "128": "ae0e2212",
+          "256": "0776502d",
+          "700": "37417664",
+          "1500": "9451fef7",
+          "3000": "36c9fa5c"
+        }
       },
       "haverfordwest-county": {
         "slug": "haverfordwest-county",
         "name": "Haverfordwest County",
         "hash": "ae4840c1",
-        "league": "cymru-premier"
+        "league": "cymru-premier",
+        "sizes": {
+          "64": "c080cfc3",
+          "128": "fe30a0a8",
+          "256": "6bc16e8c",
+          "700": "ecf657d1",
+          "1500": "40d32b63",
+          "3000": "8573ef38"
+        }
       },
       "caernarfon-town": {
         "slug": "caernarfon-town",
         "name": "Caernarfon Town",
         "hash": "12aeda12",
-        "league": "cymru-premier"
+        "league": "cymru-premier",
+        "sizes": {
+          "64": "624f90c9",
+          "128": "f21a9e67",
+          "256": "16c51fbc",
+          "700": "5f2994d8",
+          "1500": "caf75a2c",
+          "3000": "e6cb09aa"
+        }
       },
       "cardiff-metropolitan-university": {
         "slug": "cardiff-metropolitan-university",
         "name": "Cardiff Metropolitan University",
         "hash": "c882f268",
-        "league": "cymru-premier"
+        "league": "cymru-premier",
+        "sizes": {
+          "64": "25d0988a",
+          "128": "21dd45ad",
+          "256": "e9d5f87b",
+          "700": "b16921ba",
+          "1500": "972cee4b",
+          "3000": "4e87a9e0"
+        }
       },
       "barry-town-united": {
         "slug": "barry-town-united",
         "name": "Barry Town United",
         "hash": "80fe6caa",
-        "league": "cymru-premier"
+        "league": "cymru-premier",
+        "sizes": {
+          "64": "5c2373f9",
+          "128": "99d93b9f",
+          "256": "3428bc8d",
+          "700": "8609bbf3",
+          "1500": "daa0838d",
+          "3000": "e15a325e"
+        }
       },
       "connahs-quay-nomads": {
         "slug": "connahs-quay-nomads",
         "name": "Connah&#39;s Quay Nomads",
         "hash": "efbec69d",
-        "league": "cymru-premier"
+        "league": "cymru-premier",
+        "sizes": {
+          "64": "665ed215",
+          "128": "0dbd0b5d",
+          "256": "50ad22e9",
+          "700": "ceaf3f63",
+          "1500": "1a8530a1",
+          "3000": "6c638f7f"
+        }
       },
       "flint-town-united": {
         "slug": "flint-town-united",
         "name": "Flint Town United",
         "hash": "789adc26",
-        "league": "cymru-premier"
+        "league": "cymru-premier",
+        "sizes": {
+          "64": "d2c7bccb",
+          "128": "1f8dd38d",
+          "256": "790da850",
+          "700": "9eb20c3e",
+          "1500": "bf1daeb7",
+          "3000": "f30a0c1f"
+        }
       },
       "briton-ferry-llansawel": {
         "slug": "briton-ferry-llansawel",
         "name": "Briton Ferry Llansawel",
         "hash": "06c803d4",
-        "league": "cymru-premier"
+        "league": "cymru-premier",
+        "sizes": {
+          "64": "7a4fca56",
+          "128": "ff35626f",
+          "256": "8a5137ae",
+          "700": "e83cbde7",
+          "1500": "dd6195c0",
+          "3000": "f7739c15"
+        }
       },
       "broughton": {
         "slug": "broughton",
         "name": "Airbus UK Broughton",
         "hash": "73e1eefb",
-        "league": "cymru-premier"
+        "league": "cymru-premier",
+        "sizes": {
+          "64": "9ac583d8",
+          "128": "6c0f0fdd",
+          "256": "3ffab7ed",
+          "700": "cf440bc1",
+          "1500": "f987abf5",
+          "3000": "d313a4c8"
+        }
       },
       "colwyn-bay": {
         "slug": "colwyn-bay",
         "name": "Colwyn Bay",
         "hash": "1bb2822f",
-        "league": "cymru-premier"
+        "league": "cymru-premier",
+        "sizes": {
+          "64": "98372593",
+          "128": "85703988",
+          "256": "057172b8",
+          "700": "75ecc6af",
+          "1500": "79bcfecb",
+          "3000": "9af3fcec"
+        }
       },
       "holywell-town": {
         "slug": "holywell-town",
         "name": "Holywell Town",
         "hash": "db944467",
-        "league": "cymru-premier"
+        "league": "cymru-premier",
+        "sizes": {
+          "64": "2dad4328",
+          "128": "7b3521b7",
+          "256": "060e842b",
+          "700": "9cc3649e",
+          "1500": "58ff085f",
+          "3000": "80823b29"
+        }
       },
       "llandudno": {
         "slug": "llandudno",
         "name": "Llandudno",
         "hash": "e861064f",
-        "league": "cymru-premier"
+        "league": "cymru-premier",
+        "sizes": {
+          "64": "d161d253",
+          "128": "11d177de",
+          "256": "51f43da2",
+          "700": "7f8fd9fd",
+          "1500": "671df717",
+          "3000": "a1941692"
+        }
       },
       "ammanford-afc": {
         "slug": "ammanford-afc",
         "name": "Ammanford AFC",
         "hash": "cfca94cc",
-        "league": "cymru-premier"
+        "league": "cymru-premier",
+        "sizes": {
+          "64": "2333d384",
+          "128": "425d480b",
+          "256": "edb711a5",
+          "700": "7bcaff59",
+          "1500": "4b3b19e9",
+          "3000": "3bec44a6"
+        }
       },
       "cambrian-united": {
         "slug": "cambrian-united",
         "name": "Cambrian United",
         "hash": "c3dcaaa8",
-        "league": "cymru-premier"
+        "league": "cymru-premier",
+        "sizes": {
+          "64": "b6e1a3fb",
+          "128": "eae66449",
+          "256": "41488e35",
+          "700": "91e1c557",
+          "1500": "095c5f80",
+          "3000": "6a804ff9"
+        }
       },
       "trefelin-bgc": {
         "slug": "trefelin-bgc",
         "name": "Trefelin BGC",
         "hash": "d317a47e",
-        "league": "cymru-premier"
+        "league": "cymru-premier",
+        "sizes": {
+          "64": "481c376e",
+          "128": "c344a34f",
+          "256": "95414eb9",
+          "700": "60ef65fa",
+          "1500": "99c49c28",
+          "3000": "968e4c4c"
+        }
       },
       "bala-town-fc": {
         "slug": "bala-town-fc",
         "name": "Bala Town FC",
         "hash": "a35958c7",
-        "league": "cymru-north"
+        "league": "cymru-north",
+        "sizes": {
+          "64": "c6015660",
+          "128": "5effaf44",
+          "256": "ac2e2102",
+          "700": "c09eeaaa",
+          "1500": "1a345020",
+          "3000": "55e401ba"
+        }
       },
       "newtown-afc": {
         "slug": "newtown-afc",
         "name": "Newtown AFC",
         "hash": "67dbdbc5",
-        "league": "cymru-north"
+        "league": "cymru-north",
+        "sizes": {
+          "64": "3ba078e0",
+          "128": "c3ccd39f",
+          "256": "49d6d042",
+          "700": "518a807d",
+          "1500": "8332bc7a",
+          "3000": "4b950c7e"
+        }
       },
       "bangor-1876": {
         "slug": "bangor-1876",
         "name": "Bangor 1876",
         "hash": "77f85832",
-        "league": "cymru-north"
+        "league": "cymru-north",
+        "sizes": {
+          "64": "9ba9cc49",
+          "128": "7a8623f7",
+          "256": "7c095fe2",
+          "700": "78ec8bf0",
+          "1500": "78637710",
+          "3000": "7c8a53e7"
+        }
       },
       "buckley-town": {
         "slug": "buckley-town",
         "name": "Buckley Town",
         "hash": "96bc25e1",
-        "league": "cymru-north"
+        "league": "cymru-north",
+        "sizes": {
+          "64": "133e58b0",
+          "128": "bb01bcb1",
+          "256": "fec77fae",
+          "700": "76dc64c1",
+          "1500": "424d0601",
+          "3000": "6a7890e7"
+        }
       },
       "caersws": {
         "slug": "caersws",
         "name": "Caersws",
         "hash": "90956ae0",
-        "league": "cymru-north"
+        "league": "cymru-north",
+        "sizes": {
+          "64": "a5553256",
+          "128": "558265eb",
+          "256": "f6c10dec",
+          "700": "bf4356c0",
+          "1500": "0bd5d122",
+          "3000": "be4c9224"
+        }
       },
       "gresford-athletic": {
         "slug": "gresford-athletic",
         "name": "CPD Gresford Athletic",
         "hash": "a3e3a82b",
-        "league": "cymru-north"
+        "league": "cymru-north",
+        "sizes": {
+          "64": "cfa3dc16",
+          "128": "96a7aecd",
+          "256": "cc3c07ab",
+          "700": "8cfed1bd",
+          "1500": "f961613d",
+          "3000": "486ae718"
+        }
       },
       "guilsfield-fc": {
         "slug": "guilsfield-fc",
         "name": "Guilsfield FC",
         "hash": "a606420c",
-        "league": "cymru-north"
+        "league": "cymru-north",
+        "sizes": {
+          "64": "c528f71d",
+          "128": "f5dbf7d0",
+          "256": "b870001c",
+          "700": "c45d022b",
+          "1500": "e46c339d",
+          "3000": "7924b8a3"
+        }
       },
       "holyhead-hotspur": {
         "slug": "holyhead-hotspur",
         "name": "Holyhead Hotspur",
         "hash": "2aa838ce",
-        "league": "cymru-north"
+        "league": "cymru-north",
+        "sizes": {
+          "64": "85949285",
+          "128": "7bc599d6",
+          "256": "aa82a84d",
+          "700": "eb7f4d6d",
+          "1500": "5659b3b0",
+          "3000": "dad83b43"
+        }
       },
       "mold-alexandra": {
         "slug": "mold-alexandra",
         "name": "Mold Alexandra",
         "hash": "d09c2bfc",
-        "league": "cymru-north"
+        "league": "cymru-north",
+        "sizes": {
+          "64": "77906063",
+          "128": "16c7c73a",
+          "256": "4e43797a",
+          "700": "1f59a2c7",
+          "1500": "94d60334",
+          "3000": "cf4a5fcd"
+        }
       },
       "penrhyncoch": {
         "slug": "penrhyncoch",
         "name": "Penrhyncoch",
         "hash": "8e96cd64",
-        "league": "cymru-north"
+        "league": "cymru-north",
+        "sizes": {
+          "64": "3c545c27",
+          "128": "763628a2",
+          "256": "6c3c3d87",
+          "700": "40eda4a6",
+          "1500": "4f55ecd6",
+          "3000": "f53111bb"
+        }
       },
       "porthmadog": {
         "slug": "porthmadog",
         "name": "Porthmadog",
         "hash": "4e14d243",
-        "league": "cymru-north"
+        "league": "cymru-north",
+        "sizes": {
+          "64": "880a5695",
+          "128": "0ba8b41e",
+          "256": "f3955752",
+          "700": "7c712a62",
+          "1500": "88713b47",
+          "3000": "f2172071"
+        }
       },
       "ruthin-town": {
         "slug": "ruthin-town",
         "name": "Ruthin Town",
         "hash": "1e9e91fb",
-        "league": "cymru-north"
+        "league": "cymru-north",
+        "sizes": {
+          "64": "a6cae397",
+          "128": "cc3fce00",
+          "256": "c9e843ad",
+          "700": "5e054b53",
+          "1500": "95f3455f",
+          "3000": "e2f9847a"
+        }
       },
       "brickfield-rangers": {
         "slug": "brickfield-rangers",
         "name": "Brickfield Rangers",
         "hash": "652bd3f8",
-        "league": "cymru-north"
+        "league": "cymru-north",
+        "sizes": {
+          "64": "d6ed517c",
+          "128": "4b5ea558",
+          "256": "5d7ae621",
+          "700": "251aba32",
+          "1500": "7a0fd741",
+          "3000": "4bf0d002"
+        }
       },
       "llanuwchllyn-fc": {
         "slug": "llanuwchllyn-fc",
         "name": "Llanuwchllyn FC",
         "hash": "1731cac0",
-        "league": "cymru-north"
+        "league": "cymru-north",
+        "sizes": {
+          "64": "dfda5f8e",
+          "128": "dda96b74",
+          "256": "e77cc347",
+          "700": "d0eedc11",
+          "1500": "a13756a1",
+          "3000": "d1333482"
+        }
       },
       "rhyl-1879": {
         "slug": "rhyl-1879",
         "name": "CPD Y Rhyl 1879",
         "hash": "bc80c623",
-        "league": "cymru-north"
+        "league": "cymru-north",
+        "sizes": {
+          "64": "3cde9b0e",
+          "128": "02eaee35",
+          "256": "99d0731a",
+          "700": "be78872c",
+          "1500": "58af86a6",
+          "3000": "3a93e3f1"
+        }
       },
       "denbigh-town": {
         "slug": "denbigh-town",
         "name": "Denbigh Town",
         "hash": "35758f80",
-        "league": "cymru-north"
+        "league": "cymru-north",
+        "sizes": {
+          "64": "0228380d",
+          "128": "a9ea891e",
+          "256": "fbd64aa2",
+          "700": "fb4ae6fc",
+          "1500": "4262583b",
+          "3000": "eaeef07c"
+        }
       },
       "aberystwyth-town": {
         "slug": "aberystwyth-town",
         "name": "Aberystwyth Town",
         "hash": "081a99c5",
-        "league": "cymru-south"
+        "league": "cymru-south",
+        "sizes": {
+          "64": "52e91a14",
+          "128": "e26f90ee",
+          "256": "c6d5a672",
+          "700": "09474a65",
+          "1500": "149fa459",
+          "3000": "22729484"
+        }
       },
       "afan-lido": {
         "slug": "afan-lido",
         "name": "Afan Lido",
         "hash": "17e36ddf",
-        "league": "cymru-south"
+        "league": "cymru-south",
+        "sizes": {
+          "64": "3f1f0654",
+          "128": "f9e896ad",
+          "256": "a631e1f8",
+          "700": "123f1726",
+          "1500": "360e434a",
+          "3000": "4d2ce598"
+        }
       },
       "caerau-ely": {
         "slug": "caerau-ely",
         "name": "Caerau Ely",
         "hash": "616ebd7e",
-        "league": "cymru-south"
+        "league": "cymru-south",
+        "sizes": {
+          "64": "6b9fe86f",
+          "128": "5cc98608",
+          "256": "94a47c9b",
+          "700": "8e01f164",
+          "1500": "c23d5941",
+          "3000": "e1382a2b"
+        }
       },
       "carmarthen": {
         "slug": "carmarthen",
         "name": "Carmarthen",
         "hash": "56f96ef5",
-        "league": "cymru-south"
+        "league": "cymru-south",
+        "sizes": {
+          "64": "88fa375b",
+          "128": "b46ccc83",
+          "256": "e088251e",
+          "700": "6e2829a0",
+          "1500": "dc9c086d",
+          "3000": "5f30222e"
+        }
       },
       "llanelli-town": {
         "slug": "llanelli-town",
         "name": "Llanelli Town",
         "hash": "5a6563de",
-        "league": "cymru-south"
+        "league": "cymru-south",
+        "sizes": {
+          "64": "b1aa941c",
+          "128": "00950bc4",
+          "256": "02806ffd",
+          "700": "364d982b",
+          "1500": "22138b3c",
+          "3000": "351035f9"
+        }
       },
       "llantwit-major-fc": {
         "slug": "llantwit-major-fc",
         "name": "Llantwit Major FC",
         "hash": "9f6b8a94",
-        "league": "cymru-south"
+        "league": "cymru-south",
+        "sizes": {
+          "64": "020dbdda",
+          "128": "8fe09b1d",
+          "256": "a5fe2510",
+          "700": "e5a8c051",
+          "1500": "dd187ad0",
+          "3000": "8813449c"
+        }
       },
       "pontypridd-united": {
         "slug": "pontypridd-united",
         "name": "Pontypridd United",
         "hash": "6cb040f4",
-        "league": "cymru-south"
+        "league": "cymru-south",
+        "sizes": {
+          "64": "2a2e35a4",
+          "128": "f6795275",
+          "256": "1e4175f9",
+          "700": "51b295c8",
+          "1500": "0c20b604",
+          "3000": "0beef79f"
+        }
       },
       "baglan-dragons": {
         "slug": "baglan-dragons",
         "name": "Baglan Dragons",
         "hash": "4956d103",
-        "league": "cymru-south"
+        "league": "cymru-south",
+        "sizes": {
+          "64": "ec379aca",
+          "128": "256bc32d",
+          "256": "6eacff69",
+          "700": "e16fbe28",
+          "1500": "529dc6b7",
+          "3000": "f910f06c"
+        }
       },
       "caerphilly-athletic": {
         "slug": "caerphilly-athletic",
         "name": "Caerphilly Athletic",
         "hash": "9413c56a",
-        "league": "cymru-south"
+        "league": "cymru-south",
+        "sizes": {
+          "64": "ab760c0b",
+          "128": "c113086c",
+          "256": "7fc62987",
+          "700": "907916eb",
+          "1500": "ace87aea",
+          "3000": "4861f86c"
+        }
       },
       "cardiff-draconians": {
         "slug": "cardiff-draconians",
         "name": "Cardiff Draconians",
         "hash": "52252ea8",
-        "league": "cymru-south"
+        "league": "cymru-south",
+        "sizes": {
+          "64": "230c8e4a",
+          "128": "7723487b",
+          "256": "a9015fa4",
+          "700": "2c0eb654",
+          "1500": "0714fce8",
+          "3000": "77cbb00d"
+        }
       },
       "newport-city": {
         "slug": "newport-city",
         "name": "Newport City",
         "hash": "45997b86",
-        "league": "cymru-south"
+        "league": "cymru-south",
+        "sizes": {
+          "64": "86224524",
+          "128": "722784a1",
+          "256": "1b344b6f",
+          "700": "4507ccc4",
+          "1500": "2451a3a2",
+          "3000": "85202ad0"
+        }
       },
       "pontardawe-town": {
         "slug": "pontardawe-town",
         "name": "Pontardawe Town",
         "hash": "a193e329",
-        "league": "cymru-south"
+        "league": "cymru-south",
+        "sizes": {
+          "64": "ba66bb09",
+          "128": "b4c176d9",
+          "256": "edf0b30e",
+          "700": "33b23eab",
+          "1500": "e61c9b95",
+          "3000": "61f85e63"
+        }
       },
       "pure-swansea": {
         "slug": "pure-swansea",
         "name": "Pure Swansea",
         "hash": "70ef881f",
-        "league": "cymru-south"
+        "league": "cymru-south",
+        "sizes": {
+          "64": "7bae889f",
+          "128": "9025032b",
+          "256": "2f899d91",
+          "700": "3ddeadca",
+          "1500": "ed3bec69",
+          "3000": "eba4d31b"
+        }
       },
       "treowen-stars": {
         "slug": "treowen-stars",
         "name": "Treowen Stars",
         "hash": "40f999e0",
-        "league": "cymru-south"
+        "league": "cymru-south",
+        "sizes": {
+          "64": "8c5cbce2",
+          "128": "288adda1",
+          "256": "927f41fd",
+          "700": "5d6366cd",
+          "1500": "8176afd1",
+          "3000": "f24ae85e"
+        }
       },
       "trethomas-bluebirds": {
         "slug": "trethomas-bluebirds",
         "name": "Trethomas Bluebirds",
         "hash": "3434973d",
-        "league": "cymru-south"
+        "league": "cymru-south",
+        "sizes": {
+          "64": "853b7cec",
+          "128": "1ff2edbd",
+          "256": "1104dcdd",
+          "700": "922dcb7e",
+          "1500": "6d0c8844",
+          "3000": "d4b26094"
+        }
       },
       "ynyshir-albions": {
         "slug": "ynyshir-albions",
         "name": "Ynyshir Albions",
         "hash": "b53c42ea",
-        "league": "cymru-south"
+        "league": "cymru-south",
+        "sizes": {
+          "64": "d85b91a6",
+          "128": "acb34bf5",
+          "256": "e006d14b",
+          "700": "6d730c23",
+          "1500": "c837f96e",
+          "3000": "07057320"
+        }
       },
       "corwen": {
         "slug": "corwen",
         "name": "Corwen",
         "hash": "a932d7f0",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "2cb9927e",
+          "128": "ff34d819",
+          "256": "6dcda66c",
+          "700": "0f882646"
+        }
       },
       "cwmbran-town": {
         "slug": "cwmbran-town",
         "name": "Cwmbran Town",
         "hash": "c3acfffc",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "2221cb35",
+          "128": "3c7d2af2",
+          "256": "9b10ebf0",
+          "700": "f28283dc",
+          "1500": "2044fdee",
+          "3000": "09ab66a2"
+        }
       },
       "cwmbran-celtic": {
         "slug": "cwmbran-celtic",
         "name": "Cwmbran Celtic",
         "hash": "bbe63fa0",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "46f899f6",
+          "128": "988d98f9",
+          "256": "3a4b66ca",
+          "700": "0daf64bd",
+          "1500": "ecc2fd19",
+          "3000": "ac0866c3"
+        }
       },
       "goytre-united": {
         "slug": "goytre-united",
         "name": "Goytre United",
         "hash": "8d076216",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "bddb69aa",
+          "128": "c0cd1317",
+          "256": "982bf002",
+          "700": "71e81ba7",
+          "1500": "b49e7606",
+          "3000": "3cba0306"
+        }
       },
       "llangefni": {
         "slug": "llangefni",
         "name": "Llangefni",
         "hash": "4a04677a",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "76122b24",
+          "128": "4771fd1f",
+          "256": "0279ae64",
+          "700": "eb454123"
+        }
       },
       "monmouth-town": {
         "slug": "monmouth-town",
         "name": "Monmouth Town",
         "hash": "e34819a5",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "34e25189",
+          "128": "96c878eb",
+          "256": "22a95d03",
+          "700": "a6b01101",
+          "1500": "b9c325ac",
+          "3000": "ae01b3db"
+        }
       },
       "prestatyn-town": {
         "slug": "prestatyn-town",
         "name": "Prestatyn Town",
         "hash": "ece19d32",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "3dea3c4f",
+          "128": "822474da",
+          "256": "8e104a79",
+          "700": "ec075f7f",
+          "1500": "692ec0d9",
+          "3000": "8ba4b785"
+        }
       },
       "merthyr-town": {
         "slug": "merthyr-town",
         "name": "Merthyr Town",
         "hash": "ef1676b7",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "09f909e0",
+          "128": "c1c69c12",
+          "256": "9fc51bec",
+          "700": "a9558610",
+          "1500": "0d3497d0",
+          "3000": "3a7d8304"
+        }
       },
       "chirk-aaa": {
         "slug": "chirk-aaa",
         "name": "Chirk AAA FC",
         "hash": "3fd3df84",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "ffa89ba5",
+          "128": "fb751a34",
+          "256": "67342654",
+          "700": "6abd06ae",
+          "1500": "5a96d93b",
+          "3000": "b637b0fb"
+        }
       }
     }
   }

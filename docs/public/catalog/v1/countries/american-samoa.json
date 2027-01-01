@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "american-samoa",
     "iso2": "AS",
@@ -11,7 +11,15 @@
         "slug": "american-samoa-national-team",
         "name": "American Samoa National Team",
         "hash": "c97d8c3c",
-        "code": "AS"
+        "code": "AS",
+        "sizes": {
+          "64": "5d4c1da3",
+          "128": "f9c1d8d2",
+          "256": "16dc7d21",
+          "700": "6579e1b4",
+          "1500": "28d633fd",
+          "3000": "ca9a4048"
+        }
       }
     },
     "clubs": {}

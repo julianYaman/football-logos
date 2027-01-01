@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "bulgaria",
     "iso2": "BG",
@@ -11,12 +11,28 @@
         "slug": "parva-liga",
         "name": "Parva Liga",
         "hash": "3169d48a",
-        "code": "BG"
+        "code": "BG",
+        "sizes": {
+          "64": "9b492455",
+          "128": "a08cb04e",
+          "256": "e0ebbfcd",
+          "700": "ab260f73",
+          "1500": "75fd5f44",
+          "3000": "29081ffa"
+        }
       },
       "bulgaria-national-team": {
         "slug": "bulgaria-national-team",
         "name": "Bulgaria National Team",
-        "hash": "98775b36"
+        "hash": "98775b36",
+        "sizes": {
+          "64": "340b1dbe",
+          "128": "ea0ac8b3",
+          "256": "4185bb77",
+          "700": "ca389292",
+          "1500": "09378956",
+          "3000": "b1f724e6"
+        }
       }
     },
     "clubs": {
@@ -24,145 +40,337 @@
         "slug": "arda",
         "name": "Arda",
         "hash": "2c3e2f93",
-        "league": "parva-liga"
+        "league": "parva-liga",
+        "sizes": {
+          "64": "1544586f",
+          "128": "bbb82898",
+          "256": "82380260",
+          "700": "85699dac",
+          "1500": "e4ae837d",
+          "3000": "c6afbb48"
+        }
       },
       "botev-plovdiv": {
         "slug": "botev-plovdiv",
         "name": "Botev Plovdiv",
         "hash": "1c47bda7",
-        "league": "parva-liga"
+        "league": "parva-liga",
+        "sizes": {
+          "64": "8a52202d",
+          "128": "c8729dab",
+          "256": "b02d47e1",
+          "700": "710b18ac",
+          "1500": "9451e9e9",
+          "3000": "74844573"
+        }
       },
       "botev-vratsa": {
         "slug": "botev-vratsa",
         "name": "Botev Vratsa",
         "hash": "68cfe708",
-        "league": "parva-liga"
+        "league": "parva-liga",
+        "sizes": {
+          "64": "7441b766",
+          "128": "7a84e4f8",
+          "256": "1e65fa07",
+          "700": "dc833d2e",
+          "1500": "2e5d6ce1",
+          "3000": "d6ba2881"
+        }
       },
       "cherno-more": {
         "slug": "cherno-more",
         "name": "Cherno More",
         "hash": "b972aecb",
-        "league": "parva-liga"
+        "league": "parva-liga",
+        "sizes": {
+          "64": "20f01809",
+          "128": "7dc85825",
+          "256": "4df09c39",
+          "700": "84b2613f",
+          "1500": "54cd01c4",
+          "3000": "865e0d1f"
+        }
       },
       "cska-1948": {
         "slug": "cska-1948",
         "name": "CSKA 1948",
         "hash": "007a85e3",
-        "league": "parva-liga"
+        "league": "parva-liga",
+        "sizes": {
+          "64": "a0e923b1",
+          "128": "3259316c",
+          "256": "230955bd",
+          "700": "22886870",
+          "1500": "7f3cbbb4",
+          "3000": "aaa59efb"
+        }
       },
       "cska-sofia": {
         "slug": "cska-sofia",
         "name": "CSKA-Sofia",
         "hash": "fcd46a4f",
-        "league": "parva-liga"
+        "league": "parva-liga",
+        "sizes": {
+          "64": "fc9f006a",
+          "128": "ac11318c",
+          "256": "742c2b90",
+          "700": "04789141",
+          "1500": "f4f63462",
+          "3000": "d00165bc"
+        }
       },
       "dunav": {
         "slug": "dunav",
         "name": "Dunav Ruse",
         "hash": "5aa3567f",
-        "league": "parva-liga"
+        "league": "parva-liga",
+        "sizes": {
+          "64": "6b0c5eae",
+          "128": "ef32ae4e",
+          "256": "5bed05db",
+          "700": "ff4c74d0",
+          "1500": "13b177f6",
+          "3000": "bf9e43dc"
+        }
       },
       "levski": {
         "slug": "levski",
         "name": "Levski Sofia",
         "hash": "d5c548b1",
-        "league": "parva-liga"
+        "league": "parva-liga",
+        "sizes": {
+          "64": "7d02bb6a",
+          "128": "fa6ff51d",
+          "256": "14deca21",
+          "700": "8652f60e",
+          "1500": "ebc9b2a8",
+          "3000": "4e76a04b"
+        }
       },
       "lokomotiv-plovdiv": {
         "slug": "lokomotiv-plovdiv",
         "name": "Lokomotiv Plovdiv",
         "hash": "46d4b550",
-        "league": "parva-liga"
+        "league": "parva-liga",
+        "sizes": {
+          "64": "afd3e3a1",
+          "128": "7b290d86",
+          "256": "701a54be",
+          "700": "ffee3f51",
+          "1500": "639fda5a",
+          "3000": "e20e34a4"
+        }
       },
       "lokomotiv-sofia": {
         "slug": "lokomotiv-sofia",
         "name": "Lokomotiv Sofia",
         "hash": "ac1fc6c6",
-        "league": "parva-liga"
+        "league": "parva-liga",
+        "sizes": {
+          "64": "5f4bf34f",
+          "128": "8b2d7088",
+          "256": "7f12ff7f",
+          "700": "5559143b",
+          "1500": "9031ee59",
+          "3000": "9da9c01a"
+        }
       },
       "ludogorets": {
         "slug": "ludogorets",
         "name": "Ludogorets",
         "hash": "ce1adba6",
-        "league": "parva-liga"
+        "league": "parva-liga",
+        "sizes": {
+          "64": "8b255432",
+          "128": "ea6dd1fe",
+          "256": "801c642e",
+          "700": "2f6d3f87",
+          "1500": "520481fb",
+          "3000": "60d702f9"
+        }
       },
       "septemvri": {
         "slug": "septemvri",
         "name": "Septemvri",
         "hash": "302c74d0",
-        "league": "parva-liga"
+        "league": "parva-liga",
+        "sizes": {
+          "64": "1dbd4ae9",
+          "128": "5c11f9cb",
+          "256": "9b6740d2",
+          "700": "8a64278f",
+          "1500": "34173301",
+          "3000": "e12ae225"
+        }
       },
       "slavia-sofia": {
         "slug": "slavia-sofia",
         "name": "Slavia Sofia",
         "hash": "82a4e44b",
-        "league": "parva-liga"
+        "league": "parva-liga",
+        "sizes": {
+          "64": "f87a8223",
+          "128": "e8922c66",
+          "256": "43990133",
+          "700": "85c2a760",
+          "1500": "5b154d0c",
+          "3000": "1e6125ef"
+        }
       },
       "spartak-varna": {
         "slug": "spartak-varna",
         "name": "Spartak Varna",
         "hash": "4a8ba35d",
-        "league": "parva-liga"
+        "league": "parva-liga",
+        "sizes": {
+          "64": "7f727648",
+          "128": "0279d537",
+          "256": "fcea8532",
+          "700": "33f37c48",
+          "1500": "27a15346",
+          "3000": "22c3826f"
+        }
       },
       "beroe": {
         "slug": "beroe",
         "name": "Beroe",
         "hash": "2a923fba",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "2ee02f3d",
+          "128": "9a8ed523",
+          "256": "f7af5378",
+          "700": "22b53d18",
+          "1500": "c77e3f37",
+          "3000": "e540b36c"
+        }
       },
       "etar": {
         "slug": "etar",
         "name": "Etar",
         "hash": "695e629b",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "4a68ca84",
+          "128": "3098a01e",
+          "256": "8e442cf5",
+          "700": "6f90aaef",
+          "1500": "92a9d025",
+          "3000": "ebd59ee1"
+        }
       },
       "hebar": {
         "slug": "hebar",
         "name": "Hebar",
         "hash": "1c81848d",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "3f9e75c0",
+          "128": "ec4da2e6",
+          "256": "55e46ae2",
+          "700": "210e0978",
+          "1500": "45c969a1",
+          "3000": "b6f913f1"
+        }
       },
       "litex": {
         "slug": "litex",
         "name": "Litex",
         "hash": "65234bd6",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "5ee51491",
+          "128": "8cd758af",
+          "256": "8c3c6fef",
+          "700": "9ad047f3",
+          "1500": "1095be70",
+          "3000": "3c0778ab"
+        }
       },
       "lovech": {
         "slug": "lovech",
         "name": "Lovech",
         "hash": "f15b9dad",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "81f3f381",
+          "128": "eeb46088",
+          "256": "b26f224b",
+          "700": "a4b515c9",
+          "1500": "9e8bf1de",
+          "3000": "d4b8bdd3"
+        }
       },
       "marek": {
         "slug": "marek",
         "name": "Marek",
         "hash": "c9274476",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "d3937c81",
+          "128": "e38408d6",
+          "256": "c2ae4a3f",
+          "700": "643dfa27",
+          "1500": "353467f8",
+          "3000": "7defa52f"
+        }
       },
       "montana": {
         "slug": "montana",
         "name": "Montana",
         "hash": "ce9f1eb9",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "7162c940",
+          "128": "4a4afb1b",
+          "256": "cb12edf3",
+          "700": "cc1659b8",
+          "1500": "6497d1eb",
+          "3000": "b28e4fc0"
+        }
       },
       "neftochimic": {
         "slug": "neftochimic",
         "name": "Neftochimic",
         "hash": "fceb8278",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "22ccf00f",
+          "128": "08bd58e2",
+          "256": "003131f6",
+          "700": "5ca2bd80",
+          "1500": "9bf072a3",
+          "3000": "523c02ff"
+        }
       },
       "pfc-dobrudzha-dobrich": {
         "slug": "pfc-dobrudzha-dobrich",
         "name": "PFC Dobrudzha Dobrich",
         "hash": "c6bccf0a",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "474f3f65",
+          "128": "03d82162",
+          "256": "99cf562c",
+          "700": "8825ea05",
+          "1500": "6a14e155",
+          "3000": "6eb14ddc"
+        }
       },
       "pirin": {
         "slug": "pirin",
         "name": "Pirin",
         "hash": "ab2a6b2b",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "d5ae6acd",
+          "128": "146e266f",
+          "256": "39b53e10",
+          "700": "b4b2ebb1",
+          "1500": "c3477034",
+          "3000": "c89002d9"
+        }
       }
     }
   }

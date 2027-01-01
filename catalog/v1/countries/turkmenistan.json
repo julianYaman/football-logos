@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:30:15.491Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "turkmenistan",
     "iso2": "TM",
@@ -11,7 +11,15 @@
         "slug": "turkmenistan-national-team",
         "name": "Turkmenistan National Team",
         "hash": "af70e13e",
-        "code": "TM"
+        "code": "TM",
+        "sizes": {
+          "64": "bcfbc194",
+          "128": "adc8ed0d",
+          "256": "27138686",
+          "700": "25a83c1a",
+          "1500": "c12f81f1",
+          "3000": "4ce915f3"
+        }
       }
     },
     "clubs": {
@@ -19,19 +27,43 @@
         "slug": "ahal-fk",
         "league": "turkmenistan-national-team",
         "name": "Ahal FK",
-        "hash": "975efd2b"
+        "hash": "975efd2b",
+        "sizes": {
+          "64": "e10279fa",
+          "128": "b446e0d1",
+          "256": "b03fa766",
+          "700": "93ab160f",
+          "1500": "8e072e1b",
+          "3000": "9bb5e5bb"
+        }
       },
       "altyn-asyr": {
         "slug": "altyn-asyr",
         "league": "turkmenistan-national-team",
         "name": "Altyn Asyr",
-        "hash": "fd8cc749"
+        "hash": "fd8cc749",
+        "sizes": {
+          "64": "9669602a",
+          "128": "c8bf7d5a",
+          "256": "1d0ea2f6",
+          "700": "f71cc165",
+          "1500": "d1f19e83",
+          "3000": "b0efd2ff"
+        }
       },
       "fk-lebap": {
         "slug": "fk-lebap",
         "league": "turkmenistan-national-team",
         "name": "FK Lebap",
-        "hash": "8687cb90"
+        "hash": "8687cb90",
+        "sizes": {
+          "64": "6414f23f",
+          "128": "33f02a2a",
+          "256": "6a4a6f4f",
+          "700": "35ac111c",
+          "1500": "f00cd981",
+          "3000": "47a55556"
+        }
       }
     }
   }

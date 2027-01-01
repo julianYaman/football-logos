@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "montserrat",
     "iso2": "MS",
@@ -11,7 +11,15 @@
         "slug": "montserrat-national-team",
         "name": "Montserrat National Team",
         "hash": "022656fa",
-        "code": "MS"
+        "code": "MS",
+        "sizes": {
+          "64": "a8f855d4",
+          "128": "fbcc7db2",
+          "256": "80d54b32",
+          "700": "0ca9d932",
+          "1500": "89102c52",
+          "3000": "a83bc734"
+        }
       }
     },
     "clubs": {}

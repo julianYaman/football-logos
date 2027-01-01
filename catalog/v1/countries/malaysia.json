@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-23T17:39:20.607Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "malaysia",
     "iso2": "MY",
@@ -11,12 +11,28 @@
         "slug": "malaysia-national-team",
         "name": "Malaysia National Team",
         "hash": "7023587f",
-        "code": "MY"
+        "code": "MY",
+        "sizes": {
+          "64": "761cf335",
+          "128": "cf01e36e",
+          "256": "5f9193fd",
+          "700": "cb06d133",
+          "1500": "bd2af411",
+          "3000": "70a2c205"
+        }
       },
       "malaysia-super-league": {
         "slug": "malaysia-super-league",
         "name": "Malaysia Super League",
-        "hash": "4ffa1e38"
+        "hash": "4ffa1e38",
+        "sizes": {
+          "64": "f99c8a67",
+          "128": "ce7e144d",
+          "256": "eb153262",
+          "700": "18ca559f",
+          "1500": "b783e4ae",
+          "3000": "7757397f"
+        }
       }
     },
     "clubs": {
@@ -24,67 +40,155 @@
         "slug": "dpmm-fc",
         "name": "DPMM FC",
         "hash": "6ede0521",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "6d519421",
+          "128": "919ffd5d",
+          "256": "c8cf33b4",
+          "700": "f95d8cf7",
+          "1500": "edf64413",
+          "3000": "f414169c"
+        }
       },
       "imigresen-fc": {
         "slug": "imigresen-fc",
         "name": "Imigresen FC",
         "hash": "a448ff7b",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "e2240282",
+          "128": "17b8475a",
+          "256": "0dede95f",
+          "700": "b4cd6ebb",
+          "1500": "bfb2bac4",
+          "3000": "1c6ba6a6"
+        }
       },
       "johor-darul-tazim": {
         "slug": "johor-darul-tazim",
         "name": "Johor Darul Ta&#39;zim",
         "hash": "6930484d",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "0e9c4b0c",
+          "128": "c3f7d4a4",
+          "256": "b1c458f2",
+          "700": "eaa9bb73",
+          "1500": "d29d0d5f",
+          "3000": "bbacf670"
+        }
       },
       "kelantan-the-real-warriors-fc": {
         "slug": "kelantan-the-real-warriors-fc",
         "name": "Kelantan The Real Warriors FC",
         "hash": "39cb267f",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "19e750b4",
+          "128": "8493eaf5",
+          "256": "d7ce25cb",
+          "700": "2d504ea3",
+          "1500": "af0a3dd8",
+          "3000": "61fdcec2"
+        }
       },
       "kuala-lumpur-city-fc": {
         "slug": "kuala-lumpur-city-fc",
         "name": "Kuala Lumpur City FC",
         "hash": "f722db71",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "38829983",
+          "128": "d726162e",
+          "256": "735bb6aa",
+          "700": "7021b86f",
+          "1500": "04ad7d8c",
+          "3000": "f3b36ecb"
+        }
       },
       "kuching-city-fc": {
         "slug": "kuching-city-fc",
         "name": "Kuching City FC",
         "hash": "b9a1dbf5",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "e271299e",
+          "128": "ea9e0ba6",
+          "256": "dc49a036",
+          "700": "64b9e0a1",
+          "1500": "c7c04957",
+          "3000": "dcb763a5"
+        }
       },
       "negeri-sembilan-fc": {
         "slug": "negeri-sembilan-fc",
         "name": "Negeri Sembilan FC",
         "hash": "4917efe3",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "828c33da",
+          "128": "cfcfb3c4",
+          "256": "108d18ae",
+          "700": "21911143",
+          "1500": "5baf8b10",
+          "3000": "2b92c1ae"
+        }
       },
       "penang-fc": {
         "slug": "penang-fc",
         "name": "Penang FC",
         "hash": "57f1dd65",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "befdf61b",
+          "128": "710ae318",
+          "256": "880b0168",
+          "700": "f13b4592",
+          "1500": "29ab2c4f",
+          "3000": "65070388"
+        }
       },
       "selangor-fc": {
         "slug": "selangor-fc",
         "name": "Selangor FC",
         "hash": "245bc5c3",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "cc1fd4ee",
+          "128": "4f8ebd35",
+          "256": "081fe5fa",
+          "700": "ad386040",
+          "1500": "20467b2b",
+          "3000": "71296277"
+        }
       },
       "terengganu-fc": {
         "slug": "terengganu-fc",
         "name": "Terengganu FC",
         "hash": "fe57f6ec",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "b3c5a3cc",
+          "128": "e98d2b38",
+          "256": "f6fad6db",
+          "700": "9e5c5e80",
+          "1500": "2db3f1dd",
+          "3000": "b4cd8779"
+        }
       },
       "kedah-darul-aman": {
         "slug": "kedah-darul-aman",
         "league": "malaysia-national-team",
         "name": "Kedah Darul Aman",
-        "hash": "90cec814"
+        "hash": "90cec814",
+        "sizes": {
+          "64": "626aedf8",
+          "128": "e7a66ac3",
+          "256": "2aa618a5",
+          "700": "e2ce7ba8",
+          "1500": "63d1ea0a",
+          "3000": "ddd13ce0"
+        }
       }
     }
   }

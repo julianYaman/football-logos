@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T17:51:34.028Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "turkey",
     "iso2": "TR",
@@ -16,32 +16,80 @@
       "1st-lig": {
         "slug": "1st-lig",
         "name": "1. Lig",
-        "hash": "5c243aa9"
+        "hash": "5c243aa9",
+        "sizes": {
+          "64": "708087a0",
+          "128": "097f6009",
+          "256": "ae41d252",
+          "700": "ab08ea8d",
+          "1500": "25862973",
+          "3000": "04811036"
+        }
       },
       "2nd-lig": {
         "slug": "2nd-lig",
         "name": "2. Lig",
-        "hash": "43b1178b"
+        "hash": "43b1178b",
+        "sizes": {
+          "64": "5a763092",
+          "128": "f3c8c96f",
+          "256": "84ae3af9",
+          "700": "70516cb5",
+          "1500": "c86c2a7b",
+          "3000": "e1198e4e"
+        }
       },
       "turkey-national-team": {
         "slug": "turkey-national-team",
         "name": "Turkey National Team",
-        "hash": "4d49e062"
+        "hash": "4d49e062",
+        "sizes": {
+          "64": "f8d784a2",
+          "128": "000d3f47",
+          "256": "47b9d986",
+          "700": "2e627602",
+          "1500": "d3a4077e",
+          "3000": "f97c1ab4"
+        }
       },
       "turkish-football-federation": {
         "slug": "turkish-football-federation",
         "name": "Turkish Football Federation",
-        "hash": "91d55f3a"
+        "hash": "91d55f3a",
+        "sizes": {
+          "64": "06d3f441",
+          "128": "257e8edc",
+          "256": "bce4ccb0",
+          "700": "d8ab6a38",
+          "1500": "fbe50b34",
+          "3000": "b7fee3f6"
+        }
       },
       "turkish-cup": {
         "slug": "turkish-cup",
         "name": "Turkish Cup",
-        "hash": "4a2b9eb1"
+        "hash": "4a2b9eb1",
+        "sizes": {
+          "64": "5216f813",
+          "128": "07058f3e",
+          "256": "8d57c4ba",
+          "700": "e298a147",
+          "1500": "42a3a6ff",
+          "3000": "4baee3ee"
+        }
       },
       "turkish-super-cup": {
         "slug": "turkish-super-cup",
         "name": "Turkish Super Cup",
-        "hash": "ac047a18"
+        "hash": "ac047a18",
+        "sizes": {
+          "64": "f0bd67dc",
+          "128": "811b5961",
+          "256": "013e0e08",
+          "700": "8b387c9b",
+          "1500": "589dcaea",
+          "3000": "49b39d93"
+        }
       }
     },
     "clubs": {
@@ -55,13 +103,29 @@
         "slug": "fenerbahce",
         "name": "Fenerbahçe",
         "hash": "ad038cac",
-        "league": "super-lig"
+        "league": "super-lig",
+        "sizes": {
+          "64": "f684dfb1",
+          "128": "1604cc4c",
+          "256": "2a1e22fd",
+          "700": "623eae5c",
+          "1500": "f49fe460",
+          "3000": "3e874fe5"
+        }
       },
       "samsunspor": {
         "slug": "samsunspor",
         "name": "Samsunspor",
         "hash": "25e088cd",
-        "league": "super-lig"
+        "league": "super-lig",
+        "sizes": {
+          "64": "58757604",
+          "128": "7b44a900",
+          "256": "7f57a80e",
+          "700": "3af81479",
+          "1500": "66d1e321",
+          "3000": "ec6b51ef"
+        }
       },
       "besiktas": {
         "slug": "besiktas",
@@ -73,31 +137,71 @@
         "slug": "basaksehir",
         "name": "Başakşehir",
         "hash": "49a7c330",
-        "league": "super-lig"
+        "league": "super-lig",
+        "sizes": {
+          "64": "cb889df1",
+          "128": "bbd5b910",
+          "256": "35ffe15e",
+          "700": "c7750a25",
+          "1500": "18e3925c",
+          "3000": "869e451e"
+        }
       },
       "eyupspor": {
         "slug": "eyupspor",
         "name": "Eyüpspor",
         "hash": "a6f59ece",
-        "league": "super-lig"
+        "league": "super-lig",
+        "sizes": {
+          "64": "42d86717",
+          "128": "589e80f1",
+          "256": "61622458",
+          "700": "b1731077",
+          "1500": "0dcd211d",
+          "3000": "3ca851ce"
+        }
       },
       "trabzonspor": {
         "slug": "trabzonspor",
         "name": "Trabzonspor",
         "hash": "32812ba8",
-        "league": "super-lig"
+        "league": "super-lig",
+        "sizes": {
+          "64": "91407510",
+          "128": "640b4743",
+          "256": "1e906ab3",
+          "700": "6bb4a75a",
+          "1500": "dea11b78",
+          "3000": "b35a5aa1"
+        }
       },
       "goztepe-izmir": {
         "slug": "goztepe-izmir",
         "name": "Göztepe Izmir",
         "hash": "d56025de",
-        "league": "super-lig"
+        "league": "super-lig",
+        "sizes": {
+          "64": "dcada23e",
+          "128": "94adf460",
+          "256": "97b34eb2",
+          "700": "38f41b7f",
+          "1500": "f22c729a",
+          "3000": "8cef5688"
+        }
       },
       "rizespor": {
         "slug": "rizespor",
         "name": "Çaykur Rizespor",
         "hash": "91844f4d",
-        "league": "super-lig"
+        "league": "super-lig",
+        "sizes": {
+          "64": "5d081ce6",
+          "128": "8a27a448",
+          "256": "ce5e503b",
+          "700": "66163e07",
+          "1500": "bb8c7526",
+          "3000": "f95f2de1"
+        }
       },
       "kasimpasa": {
         "slug": "kasimpasa",
@@ -109,295 +213,687 @@
         "slug": "konyaspor",
         "name": "Konyaspor",
         "hash": "7fb1c091",
-        "league": "super-lig"
+        "league": "super-lig",
+        "sizes": {
+          "64": "4758bb4e",
+          "128": "42d89304",
+          "256": "748221f7",
+          "700": "fab7f89c",
+          "1500": "2af53489",
+          "3000": "b2e7502c"
+        }
       },
       "alanyaspor": {
         "slug": "alanyaspor",
         "name": "Alanyaspor",
         "hash": "c7dab604",
-        "league": "super-lig"
+        "league": "super-lig",
+        "sizes": {
+          "64": "1a4bb5e8",
+          "128": "0e2abe50",
+          "256": "f5697a8a",
+          "700": "7e2fcb61",
+          "1500": "273f4ad1",
+          "3000": "0b840e85"
+        }
       },
       "gaziantep": {
         "slug": "gaziantep",
         "name": "Gaziantep",
         "hash": "46eb63e9",
-        "league": "super-lig"
+        "league": "super-lig",
+        "sizes": {
+          "64": "8fe98f9b",
+          "128": "bea29881",
+          "256": "2b19f697",
+          "700": "820deaa9",
+          "1500": "cf6c7b60",
+          "3000": "00b1852c"
+        }
       },
       "genclerbirligi": {
         "slug": "genclerbirligi",
         "name": "Gençlerbirliği",
         "hash": "5f34f7a5",
-        "league": "super-lig"
+        "league": "super-lig",
+        "sizes": {
+          "64": "141ca9af",
+          "128": "16bd9052",
+          "256": "05bc9f65",
+          "700": "f6b21607",
+          "1500": "e4cf70a6",
+          "3000": "bcde0b37"
+        }
       },
       "kocaelispor": {
         "slug": "kocaelispor",
         "name": "Kocaelispor",
         "hash": "b35e8c3d",
-        "league": "super-lig"
+        "league": "super-lig",
+        "sizes": {
+          "64": "d6459524",
+          "128": "a0b6b47e",
+          "256": "b0fcb3b7",
+          "700": "13e99cc4",
+          "1500": "77c52592",
+          "3000": "c3881fbc"
+        }
       },
       "amed": {
         "slug": "amed",
         "name": "Amed SFK",
         "hash": "9e9bcf30",
-        "league": "super-lig"
+        "league": "super-lig",
+        "sizes": {
+          "64": "67857af1",
+          "128": "0e52e176",
+          "256": "38690353",
+          "700": "013c2443",
+          "1500": "f1f25a66",
+          "3000": "96dbfa26"
+        }
       },
       "erzurumspor": {
         "slug": "erzurumspor",
         "name": "erzurumspor",
         "hash": "1de456f6",
-        "league": "super-lig"
+        "league": "super-lig",
+        "sizes": {
+          "64": "837b9b69",
+          "128": "31547418",
+          "256": "5ea75ed9",
+          "700": "c58a43cc",
+          "1500": "f2655d13",
+          "3000": "2fac5671"
+        }
       },
       "corum": {
         "slug": "corum",
         "name": "Çorum FK",
         "hash": "48e6a97a",
-        "league": "super-lig"
+        "league": "super-lig",
+        "sizes": {
+          "64": "55157c14",
+          "128": "105e6c8b",
+          "256": "b3322201",
+          "700": "7b23686b",
+          "1500": "6565bf1b",
+          "3000": "ebe2308c"
+        }
       },
       "kayserispor": {
         "slug": "kayserispor",
         "name": "Kayserispor",
         "hash": "3377174e",
-        "league": "1st-lig"
+        "league": "1st-lig",
+        "sizes": {
+          "64": "35bf914a",
+          "128": "bc83ac9f",
+          "256": "527dfb92",
+          "700": "29497e24",
+          "1500": "ebaf1992",
+          "3000": "bc6c4055"
+        }
       },
       "antalyaspor": {
         "slug": "antalyaspor",
         "name": "Antalyaspor",
         "hash": "7a96787f",
-        "league": "1st-lig"
+        "league": "1st-lig",
+        "sizes": {
+          "64": "7fbe8333",
+          "128": "7e751e71",
+          "256": "a15602d3",
+          "700": "53a88c53",
+          "1500": "e69e695e",
+          "3000": "ba06ba0e"
+        }
       },
       "bodrum-fk": {
         "slug": "bodrum-fk",
         "name": "Bodrum FK",
         "hash": "cccfdb46",
-        "league": "1st-lig"
+        "league": "1st-lig",
+        "sizes": {
+          "64": "be3c0c88",
+          "128": "8f691f99",
+          "256": "4a7cb95d",
+          "700": "f8a1ea05",
+          "1500": "722a0fd4",
+          "3000": "36351104"
+        }
       },
       "sivasspor": {
         "slug": "sivasspor",
         "name": "Sivasspor",
         "hash": "6b297881",
-        "league": "1st-lig"
+        "league": "1st-lig",
+        "sizes": {
+          "64": "b4916411",
+          "128": "f1a25701",
+          "256": "4b159afe",
+          "700": "ebb35825",
+          "1500": "6e755a26",
+          "3000": "3b78c179"
+        }
       },
       "boluspor": {
         "slug": "boluspor",
         "name": "Boluspor",
         "hash": "0984bb3c",
-        "league": "1st-lig"
+        "league": "1st-lig",
+        "sizes": {
+          "64": "e83de9ca",
+          "128": "ab9d96aa",
+          "256": "0a34125f",
+          "700": "faffcc2f",
+          "1500": "c4aeed35",
+          "3000": "4c983b96"
+        }
       },
       "bursaspor": {
         "slug": "bursaspor",
         "name": "Bursaspor",
         "hash": "aecf4bef",
-        "league": "1st-lig"
+        "league": "1st-lig",
+        "sizes": {
+          "64": "c0a1b60f",
+          "128": "5396da38",
+          "256": "55006f93",
+          "700": "f5544d39",
+          "1500": "82fb8869",
+          "3000": "d67bb43c"
+        }
       },
       "fatih-karagumruk": {
         "slug": "fatih-karagumruk",
         "name": "Fatih Karagümrük",
         "hash": "0bba335d",
-        "league": "1st-lig"
+        "league": "1st-lig",
+        "sizes": {
+          "64": "544e219f",
+          "128": "e8d412b8",
+          "256": "a4d349d6",
+          "700": "c670fefd",
+          "1500": "e4b1b9f8",
+          "3000": "ead15a0a"
+        }
       },
       "esenler-erokspor": {
         "slug": "esenler-erokspor",
         "name": "Esenler Erokspor",
         "hash": "f6506a68",
-        "league": "1st-lig"
+        "league": "1st-lig",
+        "sizes": {
+          "64": "94f83771",
+          "128": "c076a177",
+          "256": "e7eb9a0a",
+          "700": "a74333ec",
+          "1500": "ad216518",
+          "3000": "414ace82"
+        }
       },
       "pendikspor": {
         "slug": "pendikspor",
         "name": "Pendikspor",
         "hash": "6c789bfd",
-        "league": "1st-lig"
+        "league": "1st-lig",
+        "sizes": {
+          "64": "97cc8d78",
+          "128": "da0407a4",
+          "256": "7167812f",
+          "700": "37cdb927",
+          "1500": "af6b2116",
+          "3000": "9db91ed8"
+        }
       },
       "igdir": {
         "slug": "igdir",
         "name": "Iğdır FK",
         "hash": "f31f4eef",
-        "league": "1st-lig"
+        "league": "1st-lig",
+        "sizes": {
+          "64": "bf0982cc",
+          "128": "3d4b614c",
+          "256": "b74788e1",
+          "700": "65a5081a",
+          "1500": "7caec1f1",
+          "3000": "71aa5cd6"
+        }
       },
       "keciorengucu": {
         "slug": "keciorengucu",
         "name": "Keçiörengücü",
         "hash": "821473aa",
-        "league": "1st-lig"
+        "league": "1st-lig",
+        "sizes": {
+          "64": "6b51ff45",
+          "128": "b3f16b6c",
+          "256": "1da4a561",
+          "700": "9bc14918",
+          "1500": "5bddbfdd",
+          "3000": "27a6597f"
+        }
       },
       "bandirmaspor": {
         "slug": "bandirmaspor",
         "name": "Bandırmaspor",
         "hash": "dca4893a",
-        "league": "1st-lig"
+        "league": "1st-lig",
+        "sizes": {
+          "64": "4358cafe",
+          "128": "bd9b1e5a",
+          "256": "7b76f092",
+          "700": "d05da209",
+          "1500": "ea9ddb0d",
+          "3000": "9aa45fa5"
+        }
       },
       "van-spor": {
         "slug": "van-spor",
         "name": "Van Spor FK",
         "hash": "2b293d5d",
-        "league": "1st-lig"
+        "league": "1st-lig",
+        "sizes": {
+          "64": "68f0b498",
+          "128": "22105059",
+          "256": "7b54b4a6",
+          "700": "848be142",
+          "1500": "0acbc6a3",
+          "3000": "fd7f5887"
+        }
       },
       "manisa": {
         "slug": "manisa",
         "name": "Manisa FK",
         "hash": "8b0e2d05",
-        "league": "1st-lig"
+        "league": "1st-lig",
+        "sizes": {
+          "64": "fe5cda21",
+          "128": "9dfab62b",
+          "256": "051e348e",
+          "700": "077d64cb",
+          "1500": "435e524f",
+          "3000": "634f51c4"
+        }
       },
       "istanbulspor": {
         "slug": "istanbulspor",
         "name": "İstanbulspor",
         "hash": "d28540b7",
-        "league": "1st-lig"
+        "league": "1st-lig",
+        "sizes": {
+          "64": "52ac811e",
+          "128": "72b55045",
+          "256": "1671c184",
+          "700": "97403964",
+          "1500": "7eb426a4",
+          "3000": "55d3db8c"
+        }
       },
       "sariyer": {
         "slug": "sariyer",
         "name": "Sarıyer",
         "hash": "89cf0d8e",
-        "league": "1st-lig"
+        "league": "1st-lig",
+        "sizes": {
+          "64": "c3617b84",
+          "128": "000af85a",
+          "256": "44b174b2",
+          "700": "a39aef29",
+          "1500": "4b1fcbd5",
+          "3000": "3a33e375"
+        }
       },
       "umraniyespor": {
         "slug": "umraniyespor",
         "name": "Ümraniyespor",
         "hash": "106ee11e",
-        "league": "1st-lig"
+        "league": "1st-lig",
+        "sizes": {
+          "64": "0f23f7e1",
+          "128": "c5ed999c",
+          "256": "d279e79e",
+          "700": "09d147ae",
+          "1500": "f9ae4523",
+          "3000": "022b96a3"
+        }
       },
       "batman-petrolspor": {
         "slug": "batman-petrolspor",
         "name": "Batman Petrolspor",
         "hash": "3639992b",
-        "league": "1st-lig"
+        "league": "1st-lig",
+        "sizes": {
+          "64": "6669e820",
+          "128": "c11aeef3",
+          "256": "e6e9c2cb",
+          "700": "bf9a0d36",
+          "1500": "7aab70e0",
+          "3000": "b29b445d"
+        }
       },
       "mardin-1969-spor": {
         "slug": "mardin-1969-spor",
         "name": "Mardin 1969 Spor",
         "hash": "371d2034",
-        "league": "1st-lig"
+        "league": "1st-lig",
+        "sizes": {
+          "64": "72673584",
+          "128": "d29a813d",
+          "256": "2034dd48",
+          "700": "51bd3db9",
+          "1500": "15d726db",
+          "3000": "e1fd5f20"
+        }
       },
       "muglaspor": {
         "slug": "muglaspor",
         "name": "Muğlaspor",
         "hash": "c74db282",
-        "league": "1st-lig"
+        "league": "1st-lig",
+        "sizes": {
+          "64": "9565934f",
+          "128": "3787f1da",
+          "256": "8ec8acf6",
+          "700": "2c03cef2",
+          "1500": "8122dfcd",
+          "3000": "5f80e47c"
+        }
       },
       "hatayspor": {
         "slug": "hatayspor",
         "name": "Hatayspor",
         "hash": "10984fd5",
-        "league": "2nd-lig"
+        "league": "2nd-lig",
+        "sizes": {
+          "64": "0ca8ddb8",
+          "128": "9c6bfad5",
+          "256": "40e6c59a",
+          "700": "8069d039",
+          "1500": "05358506",
+          "3000": "6026f91d"
+        }
       },
       "adana-demirspor": {
         "slug": "adana-demirspor",
         "name": "Adana Demirspor",
         "hash": "68f33309",
-        "league": "2nd-lig"
+        "league": "2nd-lig",
+        "sizes": {
+          "64": "e521226d",
+          "128": "8106fe02",
+          "256": "9806864c",
+          "700": "d07da5f0",
+          "1500": "531fd93a",
+          "3000": "f3d0ed09"
+        }
       },
       "ankaragucu": {
         "slug": "ankaragucu",
         "name": "Ankaragücü",
         "hash": "c9bd6128",
-        "league": "2nd-lig"
+        "league": "2nd-lig",
+        "sizes": {
+          "64": "1ce6fbea",
+          "128": "439bd065",
+          "256": "9d37b239",
+          "700": "0c101244",
+          "1500": "9ebab782",
+          "3000": "31e6a88f"
+        }
       },
       "serik-belediyespor": {
         "slug": "serik-belediyespor",
         "name": "Serik Belediyespor",
         "hash": "176707a4",
-        "league": "2nd-lig"
+        "league": "2nd-lig",
+        "sizes": {
+          "64": "59fd203a",
+          "128": "b11748cd",
+          "256": "7715e51b",
+          "700": "0e3693d9",
+          "1500": "5a9247a6",
+          "3000": "7b499f2f"
+        }
       },
       "sakaryaspor": {
         "slug": "sakaryaspor",
         "name": "Sakaryaspor",
         "hash": "1f4a97ce",
-        "league": "2nd-lig"
+        "league": "2nd-lig",
+        "sizes": {
+          "64": "e885cbca",
+          "128": "32ef74dc",
+          "256": "d62f9d1a",
+          "700": "9f0b7b43",
+          "1500": "1c476e09",
+          "3000": "b48a2dd5"
+        }
       },
       "12-bingolspor": {
         "slug": "12-bingolspor",
         "name": "12 Bingölspor",
         "hash": "e706a754",
-        "league": "2nd-lig"
+        "league": "2nd-lig",
+        "sizes": {
+          "64": "5ef99f41",
+          "128": "a8169626",
+          "256": "e424e60c",
+          "700": "f428a334",
+          "1500": "8ea0caa8",
+          "3000": "e084ea13"
+        }
       },
       "1461-trabzon": {
         "slug": "1461-trabzon",
         "name": "1461 Trabzon FK",
         "hash": "edbf5ca9",
-        "league": "2nd-lig"
+        "league": "2nd-lig",
+        "sizes": {
+          "64": "02bc16ed",
+          "128": "4615f148",
+          "256": "c012f7b7",
+          "700": "a909603c",
+          "1500": "4170c02e",
+          "3000": "3d56da57"
+        }
       },
       "erzincanspor": {
         "slug": "erzincanspor",
         "name": "Erzincanspor",
         "hash": "fe0fcb23",
-        "league": "2nd-lig"
+        "league": "2nd-lig",
+        "sizes": {
+          "64": "f8b92b17",
+          "128": "2969de7a",
+          "256": "fb82666a",
+          "700": "95078b34",
+          "1500": "11c7bb4f",
+          "3000": "7938d2d2"
+        }
       },
       "52-orduspor": {
         "slug": "52-orduspor",
         "name": "52 Orduspor FK",
         "hash": "95873e67",
-        "league": "2nd-lig"
+        "league": "2nd-lig",
+        "sizes": {
+          "64": "40f54b69",
+          "128": "74e26fd4",
+          "256": "b6b02b4f",
+          "700": "72e2b8de",
+          "1500": "8a22fd9d",
+          "3000": "b165b3b5"
+        }
       },
       "adana-01": {
         "slug": "adana-01",
         "name": "Adana 01 FK",
         "hash": "650b1ff6",
-        "league": "2nd-lig"
+        "league": "2nd-lig",
+        "sizes": {
+          "64": "652f3dc4",
+          "128": "86fa0a20",
+          "256": "0c3373a6",
+          "700": "6e9425d9",
+          "1500": "5fd12518",
+          "3000": "3b2ebf89"
+        }
       },
       "ankara-demirspor": {
         "slug": "ankara-demirspor",
         "name": "Ankara Demirspor",
         "hash": "7eaed133",
-        "league": "2nd-lig"
+        "league": "2nd-lig",
+        "sizes": {
+          "64": "2552d141",
+          "128": "6bf2566b",
+          "256": "dd8f97e1",
+          "700": "5a3b54d4",
+          "1500": "64b7c6bc",
+          "3000": "d4a26b11"
+        }
       },
       "beyoglu-yeni-carsi": {
         "slug": "beyoglu-yeni-carsi",
         "name": "Beyoğlu Yeni Çarşı FK",
         "hash": "8607df26",
-        "league": "2nd-lig"
+        "league": "2nd-lig",
+        "sizes": {
+          "64": "2a04c8aa",
+          "128": "7ca42812",
+          "256": "85795993",
+          "700": "af7dcd89",
+          "1500": "a2df55ee",
+          "3000": "636cb975"
+        }
       },
       "fethiyespor": {
         "slug": "fethiyespor",
         "name": "Fethiyespor",
         "hash": "3aa5dc94",
-        "league": "2nd-lig"
+        "league": "2nd-lig",
+        "sizes": {
+          "64": "a8051871",
+          "128": "d6ad6470",
+          "256": "9c7178d3",
+          "700": "cf2910d5",
+          "1500": "2c5955b9",
+          "3000": "f7d9ecfc"
+        }
       },
       "inegolspor": {
         "slug": "inegolspor",
         "name": "İnegölspor",
         "hash": "8463d110",
-        "league": "2nd-lig"
+        "league": "2nd-lig",
+        "sizes": {
+          "64": "8fbdeda0",
+          "128": "d583c6fb",
+          "256": "852f1e94",
+          "700": "41f8ffc6",
+          "1500": "6ad0201c",
+          "3000": "ca56f74c"
+        }
       },
       "iskenderunspor": {
         "slug": "iskenderunspor",
         "name": "İskenderunspor",
         "hash": "bbb9a0ea",
-        "league": "2nd-lig"
+        "league": "2nd-lig",
+        "sizes": {
+          "64": "2a5dc9ed",
+          "128": "b8c8e6e5",
+          "256": "0bb8a809",
+          "700": "00002d67",
+          "1500": "f434692d",
+          "3000": "16c2e110"
+        }
       },
       "kahramanmaras-istiklalspor": {
         "slug": "kahramanmaras-istiklalspor",
         "name": "Kahramanmaraş İstiklalspor",
         "hash": "18c862e4",
-        "league": "2nd-lig"
+        "league": "2nd-lig",
+        "sizes": {
+          "64": "60f4e42b",
+          "128": "8b73dc77",
+          "256": "f5ca4e77",
+          "700": "fcaa48fc",
+          "1500": "611713c4",
+          "3000": "10dc06a0"
+        }
       },
       "karacabey-belediye-spor": {
         "slug": "karacabey-belediye-spor",
         "name": "Karacabey Belediye Spor",
         "hash": "a4d76330",
-        "league": "2nd-lig"
+        "league": "2nd-lig",
+        "sizes": {
+          "64": "6db7801c",
+          "128": "59016c4e",
+          "256": "46b4df7f",
+          "700": "2aa37e0e",
+          "1500": "375a500b",
+          "3000": "dad6a9bc"
+        }
       },
       "kirklarelispor": {
         "slug": "kirklarelispor",
         "name": "Kırklarelispor",
         "hash": "4d9e591c",
-        "league": "2nd-lig"
+        "league": "2nd-lig",
+        "sizes": {
+          "64": "34fece12",
+          "128": "5a661993",
+          "256": "f89cb069",
+          "700": "6f1e91e3",
+          "1500": "2f6faee0",
+          "3000": "14e656cd"
+        }
       },
       "kutahyaspor": {
         "slug": "kutahyaspor",
         "name": "Kütahyaspor",
         "hash": "d3b62097",
-        "league": "2nd-lig"
+        "league": "2nd-lig",
+        "sizes": {
+          "64": "70c4134d",
+          "128": "5f9d2f9b",
+          "256": "c61dbf95",
+          "700": "0f246989",
+          "1500": "6d4113ce",
+          "3000": "b944eefa"
+        }
       },
       "68-aksaray-belediyespor": {
         "slug": "68-aksaray-belediyespor",
         "name": "68 Aksaray Belediyespor",
         "hash": "036992d0",
-        "league": "2nd-lig"
+        "league": "2nd-lig",
+        "sizes": {
+          "64": "52986ef4",
+          "128": "a5a3801a",
+          "256": "8a60e085",
+          "700": "20204f0b",
+          "1500": "afd12eea",
+          "3000": "389ef2bc"
+        }
       },
       "aliaga-fk": {
         "slug": "aliaga-fk",
         "name": "Aliağa FK",
         "hash": "1e9929fd",
-        "league": "2nd-lig"
+        "league": "2nd-lig",
+        "sizes": {
+          "64": "9f602485",
+          "128": "a62530ff",
+          "256": "4564e103",
+          "700": "a1c5617d",
+          "1500": "86149f8e",
+          "3000": "a6aacc71"
+        }
       },
       "ankaraspor": {
         "slug": "ankaraspor",
@@ -409,229 +905,533 @@
         "slug": "arnavutkoy-belediyespor",
         "name": "Arnavutköy Belediyespor",
         "hash": "703352a8",
-        "league": "2nd-lig"
+        "league": "2nd-lig",
+        "sizes": {
+          "64": "15e91da4",
+          "128": "9a7fce78",
+          "256": "628fcec3",
+          "700": "e2cc5023",
+          "1500": "827d0dd4",
+          "3000": "65b31617"
+        }
       },
       "corluspor-1947": {
         "slug": "corluspor-1947",
         "name": "Çorluspor 1947",
         "hash": "191062b2",
-        "league": "2nd-lig"
+        "league": "2nd-lig",
+        "sizes": {
+          "64": "17a8c932",
+          "128": "30712170",
+          "256": "7cfcc040",
+          "700": "9fc5ac5b",
+          "1500": "ae92dbc7",
+          "3000": "805e9061"
+        }
       },
       "elazigspor": {
         "slug": "elazigspor",
         "name": "Elazığspor",
         "hash": "1289295e",
-        "league": "2nd-lig"
+        "league": "2nd-lig",
+        "sizes": {
+          "64": "044bfce7",
+          "128": "89d05dd4",
+          "256": "63fe6c57",
+          "700": "c0abe3cb",
+          "1500": "b27fef11",
+          "3000": "f2989c5f"
+        }
       },
       "erbaaspor": {
         "slug": "erbaaspor",
         "name": "Erbaaspor",
         "hash": "adfe7a29",
-        "league": "2nd-lig"
+        "league": "2nd-lig",
+        "sizes": {
+          "64": "5c9d18f5",
+          "128": "08299d7e",
+          "256": "30ba0e46",
+          "700": "789ba029",
+          "1500": "fb512ce7",
+          "3000": "9e0d960b"
+        }
       },
       "guzide-gebzespor": {
         "slug": "guzide-gebzespor",
         "name": "Güzide Gebzespor",
         "hash": "7ee2c6b1",
-        "league": "2nd-lig"
+        "league": "2nd-lig",
+        "sizes": {
+          "64": "25b568f0",
+          "128": "60972365",
+          "256": "d17d813d",
+          "700": "09117589",
+          "1500": "24598aad",
+          "3000": "c1eeb823"
+        }
       },
       "inegol-kafkas": {
         "slug": "inegol-kafkas",
         "name": "İnegöl Kafkas",
         "hash": "3f59fafb",
-        "league": "2nd-lig"
+        "league": "2nd-lig",
+        "sizes": {
+          "64": "a313b0c0",
+          "128": "5d500541",
+          "256": "7384db2a",
+          "700": "6c4eac28",
+          "1500": "259e16cd",
+          "3000": "39dca903"
+        }
       },
       "isparta-32-spor": {
         "slug": "isparta-32-spor",
         "name": "Isparta 32 Spor",
         "hash": "622c70a9",
-        "league": "2nd-lig"
+        "league": "2nd-lig",
+        "sizes": {
+          "64": "c96a467c",
+          "128": "d5123e1f",
+          "256": "9467e447",
+          "700": "e73081ac",
+          "1500": "717aed48",
+          "3000": "12d9bef0"
+        }
       },
       "kastamonuspor": {
         "slug": "kastamonuspor",
         "name": "Kastamonuspor",
         "hash": "00486165",
-        "league": "2nd-lig"
+        "league": "2nd-lig",
+        "sizes": {
+          "64": "3b70e5d1",
+          "128": "b9194220",
+          "256": "97d1d77a",
+          "700": "21ea280d",
+          "1500": "52419b0c",
+          "3000": "8fccb923"
+        }
       },
       "menemen-fk": {
         "slug": "menemen-fk",
         "name": "Menemen FK",
         "hash": "eb03a50e",
-        "league": "2nd-lig"
+        "league": "2nd-lig",
+        "sizes": {
+          "64": "b0b21ab7",
+          "128": "5a1b4caf",
+          "256": "4c048bf3",
+          "700": "ab75ba81",
+          "1500": "8e2d6f3b",
+          "3000": "be671702"
+        }
       },
       "musspor": {
         "slug": "musspor",
         "name": "Muşspor",
         "hash": "d849585c",
-        "league": "2nd-lig"
+        "league": "2nd-lig",
+        "sizes": {
+          "64": "b695f9db",
+          "128": "685d4cff",
+          "256": "5d8db132",
+          "700": "76c8ab1d",
+          "1500": "70478d50",
+          "3000": "2e422a70"
+        }
       },
       "sanliurfaspor": {
         "slug": "sanliurfaspor",
         "name": "Şanlıurfaspor",
         "hash": "2c3cfdd0",
-        "league": "2nd-lig"
+        "league": "2nd-lig",
+        "sizes": {
+          "64": "d7e4d36f",
+          "128": "e60e9dc8",
+          "256": "a9775eca",
+          "700": "5e88bb00",
+          "1500": "523a6116",
+          "3000": "f01dc3b1"
+        }
       },
       "sebat-genclik-spor": {
         "slug": "sebat-genclik-spor",
         "name": "Sebat Gençlik Spor",
         "hash": "10188a6b",
-        "league": "2nd-lig"
+        "league": "2nd-lig",
+        "sizes": {
+          "64": "7ba651ad",
+          "128": "7799fb3b",
+          "256": "802a61a0",
+          "700": "9144f8bf",
+          "1500": "7a580c4b",
+          "3000": "7e0c0920"
+        }
       },
       "somaspor": {
         "slug": "somaspor",
         "name": "Somaspor",
         "hash": "34e64b22",
-        "league": "2nd-lig"
+        "league": "2nd-lig",
+        "sizes": {
+          "64": "e583d8d9",
+          "128": "5356eb92",
+          "256": "f324ca9f",
+          "700": "8ab16bbf",
+          "1500": "36a8e8bb",
+          "3000": "58c168da"
+        }
       },
       "adanaspor": {
         "slug": "adanaspor",
         "name": "Adanaspor",
         "hash": "ff3e3685",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "5f1e1a99",
+          "128": "98f67438",
+          "256": "3dd71df0",
+          "700": "c5631472",
+          "1500": "89726b52",
+          "3000": "364ceb7a"
+        }
       },
       "bartinspor": {
         "slug": "bartinspor",
         "name": "Bartınspor",
         "hash": "3ea92837",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "e5bf49a7",
+          "128": "3411d54f",
+          "256": "c184eb50",
+          "700": "e507125d",
+          "1500": "e75f57df",
+          "3000": "3c12655c"
+        }
       },
       "denizlispor": {
         "slug": "denizlispor",
         "name": "Denizlispor",
         "hash": "c37de90c",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "f6c5f503",
+          "128": "96926f24",
+          "256": "14a3357c",
+          "700": "feed63f4",
+          "1500": "2ec1235b",
+          "3000": "a046cb68"
+        }
       },
       "osmanlispor": {
         "slug": "osmanlispor",
         "name": "Osmanlıspor",
         "hash": "94476761",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "a521d815",
+          "128": "0c2238db",
+          "256": "5f18e0cc",
+          "700": "79f4e911",
+          "1500": "e3178d96",
+          "3000": "32861860"
+        }
       },
       "aydinspor": {
         "slug": "aydinspor",
         "league": "super-lig",
         "name": "Aydınspor",
-        "hash": "8fb399a5"
+        "hash": "8fb399a5",
+        "sizes": {
+          "64": "55b533dd",
+          "128": "2f4975fa",
+          "256": "6d785164",
+          "700": "88b6c0d6",
+          "1500": "88b1fe27",
+          "3000": "0c00a7da"
+        }
       },
       "bakirkoyspor": {
         "slug": "bakirkoyspor",
         "league": "super-lig",
         "name": "Bakırköyspor",
-        "hash": "f1860d50"
+        "hash": "f1860d50",
+        "sizes": {
+          "64": "e0fbbed8",
+          "128": "d27d8c72",
+          "256": "c3956863",
+          "700": "c4a38f2d",
+          "1500": "0562895f",
+          "3000": "80f57244"
+        }
       },
       "adiyamanspor": {
         "slug": "adiyamanspor",
         "league": "super-lig",
         "name": "Adıyamanspor",
-        "hash": "b1b7d84b"
+        "hash": "b1b7d84b",
+        "sizes": {
+          "64": "5cb9133e",
+          "128": "66de72df",
+          "256": "7a48979e",
+          "700": "0953abc9",
+          "1500": "e4f769b9",
+          "3000": "30c822c0"
+        }
       },
       "kardemir-karabukspor": {
         "slug": "kardemir-karabukspor",
         "league": "super-lig",
         "name": "Kardemir Karabükspor",
-        "hash": "4eab236d"
+        "hash": "4eab236d",
+        "sizes": {
+          "64": "70b02ebb",
+          "128": "b9ab76b9",
+          "256": "179cc533",
+          "700": "02111eea",
+          "1500": "3642a294",
+          "3000": "242c9a2d"
+        }
       },
       "mardinspor": {
         "slug": "mardinspor",
         "league": "super-lig",
         "name": "Mardinspor",
-        "hash": "31acc66f"
+        "hash": "31acc66f",
+        "sizes": {
+          "64": "974bae12",
+          "128": "d3d8a111",
+          "256": "619419e5",
+          "700": "b06ebc2f",
+          "1500": "8c2714b0",
+          "3000": "cbd5700c"
+        }
       },
       "diyarbakirspor": {
         "slug": "diyarbakirspor",
         "league": "super-lig",
         "name": "Diyarbakırspor",
-        "hash": "a9ce133a"
+        "hash": "a9ce133a",
+        "sizes": {
+          "64": "4c435a08",
+          "128": "9f2d11f4",
+          "256": "2a3060e0",
+          "700": "b080ab91",
+          "1500": "e27a12a8",
+          "3000": "62f6a0a0"
+        }
       },
       "beyogluspor": {
         "slug": "beyogluspor",
         "league": "super-lig",
         "name": "Beyoğluspor",
-        "hash": "8b036d29"
+        "hash": "8b036d29",
+        "sizes": {
+          "64": "f571ee59",
+          "128": "1ca5e9cc",
+          "256": "01bfc2d2",
+          "700": "15b44b95",
+          "1500": "a8a633e4",
+          "3000": "de707d71"
+        }
       },
       "araklispor": {
         "slug": "araklispor",
         "league": "super-lig",
         "name": "Araklıspor",
-        "hash": "15a5917d"
+        "hash": "15a5917d",
+        "sizes": {
+          "64": "86b49237",
+          "128": "cecd00e3",
+          "256": "a225985c",
+          "700": "42f237c4",
+          "1500": "6cd735f3",
+          "3000": "f1c098d7"
+        }
       },
       "akhisarspor": {
         "slug": "akhisarspor",
         "league": "super-lig",
         "name": "Akhisarspor",
-        "hash": "1815e47d"
+        "hash": "1815e47d",
+        "sizes": {
+          "64": "c1958a49",
+          "128": "daeebc7d",
+          "256": "29477ad4",
+          "700": "511f74b1",
+          "1500": "ffbf23d9",
+          "3000": "3aa29210"
+        }
       },
       "gaziantepspor": {
         "slug": "gaziantepspor",
         "league": "super-lig",
         "name": "Gaziantepspor",
-        "hash": "3ed3d3d4"
+        "hash": "3ed3d3d4",
+        "sizes": {
+          "64": "7fb0b51e",
+          "128": "081803f6",
+          "256": "88a1c3d3",
+          "700": "a2884ede",
+          "1500": "1add3ddc",
+          "3000": "3e307e0a"
+        }
       },
       "gaziosmanpasaspor": {
         "slug": "gaziosmanpasaspor",
         "league": "super-lig",
         "name": "Gaziosmanpaşaspor",
-        "hash": "cd43023b"
+        "hash": "cd43023b",
+        "sizes": {
+          "64": "4d5dcbde",
+          "128": "5b228042",
+          "256": "6c8e4e73",
+          "700": "904addf3",
+          "1500": "c43dbe30",
+          "3000": "789671bf"
+        }
       },
       "maltepespor": {
         "slug": "maltepespor",
         "league": "super-lig",
         "name": "Maltepespor",
-        "hash": "f253bce4"
+        "hash": "f253bce4",
+        "sizes": {
+          "64": "eb942ad6",
+          "128": "8e31b359",
+          "256": "6f63f3bc",
+          "700": "47dfead1",
+          "1500": "336c6aa3",
+          "3000": "a6d7a28c"
+        }
       },
       "mke-kirikkalespor": {
         "slug": "mke-kirikkalespor",
         "league": "super-lig",
         "name": "MKE Kırıkkalespor",
-        "hash": "940b2312"
+        "hash": "940b2312",
+        "sizes": {
+          "64": "79581796",
+          "128": "3b7ec64f",
+          "256": "5d01451e",
+          "700": "aecd26bd",
+          "1500": "b0994957",
+          "3000": "74b9c5fc"
+        }
       },
       "beykozspor-1908": {
         "slug": "beykozspor-1908",
         "league": "super-lig",
         "name": "Beykozspor 1908",
-        "hash": "a48abd5a"
+        "hash": "a48abd5a",
+        "sizes": {
+          "64": "0d133791",
+          "128": "1e63ae86",
+          "256": "293dba08",
+          "700": "1cbd2b08",
+          "1500": "3a5864b6",
+          "3000": "7b7b525f"
+        }
       },
       "uskudar-anadolu": {
         "slug": "uskudar-anadolu",
         "league": "super-lig",
         "name": "Üsküdar Anadolu",
-        "hash": "778f0dfe"
+        "hash": "778f0dfe",
+        "sizes": {
+          "64": "567c5db2",
+          "128": "78ba320a",
+          "256": "0cfa0058",
+          "700": "6ece5386",
+          "1500": "d854040a",
+          "3000": "3897f1c1"
+        }
       },
       "darica-genclerbirligi": {
         "slug": "darica-genclerbirligi",
         "league": "super-lig",
         "name": "Darıca Gençlerbirliği",
-        "hash": "b4bdaada"
+        "hash": "b4bdaada",
+        "sizes": {
+          "64": "5367cee3",
+          "128": "93ee3f5e",
+          "256": "7b369113",
+          "700": "fdddbda1",
+          "1500": "437b36da",
+          "3000": "f9e20f78"
+        }
       },
       "eskisehirspor": {
         "slug": "eskisehirspor",
         "league": "super-lig",
         "name": "Eskişehirspor",
-        "hash": "aa14e1b6"
+        "hash": "aa14e1b6",
+        "sizes": {
+          "64": "3263a3ca",
+          "128": "d6695307",
+          "256": "7c5e2b3a",
+          "700": "f8c0b885",
+          "1500": "15b66e8e",
+          "3000": "8f3b7126"
+        }
       },
       "alibeykoyspor": {
         "slug": "alibeykoyspor",
         "league": "super-lig",
         "name": "Alibeyköyspor",
-        "hash": "9592ef69"
+        "hash": "9592ef69",
+        "sizes": {
+          "64": "f6d5a899",
+          "128": "ee5fb849",
+          "256": "6f0e2de0",
+          "700": "14c4bb8e",
+          "1500": "4d29d943",
+          "3000": "eda61954"
+        }
       },
       "kahramanmarasspor": {
         "slug": "kahramanmarasspor",
         "league": "super-lig",
         "name": "Kahramanmaraşspor",
-        "hash": "927472e6"
+        "hash": "927472e6",
+        "sizes": {
+          "64": "5d246d1b",
+          "128": "ab360229",
+          "256": "22f766e4",
+          "700": "e1b3d38b",
+          "1500": "2bf54ae7",
+          "3000": "2a122784"
+        }
       },
       "tuzlaspor": {
         "slug": "tuzlaspor",
         "league": "super-lig",
         "name": "Tuzlaspor",
-        "hash": "8e5b015a"
+        "hash": "8e5b015a",
+        "sizes": {
+          "64": "3957ab7d",
+          "128": "a0f62d2a",
+          "256": "21e5999c",
+          "700": "7ee9770d",
+          "1500": "0076bf44",
+          "3000": "0c4eebd0"
+        }
       },
       "karsiyaka-sk": {
         "slug": "karsiyaka-sk",
         "league": "super-lig",
         "name": "Karşıyaka SK",
-        "hash": "b6a5a924"
+        "hash": "b6a5a924",
+        "sizes": {
+          "64": "b164100e",
+          "128": "9661ae24",
+          "256": "e16575db",
+          "700": "05c9bc9c",
+          "1500": "cd9b5ff1",
+          "3000": "39c21b12"
+        }
       },
       "orduspor": {
         "slug": "orduspor",
@@ -643,55 +1443,127 @@
         "slug": "altay-sk",
         "league": "super-lig",
         "name": "Altay SK",
-        "hash": "469e4569"
+        "hash": "469e4569",
+        "sizes": {
+          "64": "0b58e013",
+          "128": "4464027c",
+          "256": "aa28a9c8",
+          "700": "e6429151",
+          "1500": "f9fc852e",
+          "3000": "c92765eb"
+        }
       },
       "malatyaspor": {
         "slug": "malatyaspor",
         "league": "super-lig",
         "name": "Malatyaspor",
-        "hash": "8a740fc4"
+        "hash": "8a740fc4",
+        "sizes": {
+          "64": "14421f80",
+          "128": "3d3a998e",
+          "256": "5f965f7a",
+          "700": "0e7f94b9",
+          "1500": "c36fa0bb",
+          "3000": "5acfb87d"
+        }
       },
       "tarsus-idman-yurdu": {
         "slug": "tarsus-idman-yurdu",
         "league": "super-lig",
         "name": "Tarsus İdman Yurdu",
-        "hash": "ebd9d32b"
+        "hash": "ebd9d32b",
+        "sizes": {
+          "64": "a372a74e",
+          "128": "c5d5fc4d",
+          "256": "374cbfbb",
+          "700": "b1e337e6",
+          "1500": "f292de64",
+          "3000": "d8a4f819"
+        }
       },
       "zeytinburnuspor": {
         "slug": "zeytinburnuspor",
         "league": "super-lig",
         "name": "Zeytinburnuspor",
-        "hash": "8044208e"
+        "hash": "8044208e",
+        "sizes": {
+          "64": "e6c23c32",
+          "128": "c1f96ba6",
+          "256": "3263a7e7",
+          "700": "a328c516",
+          "1500": "a357240e",
+          "3000": "43946eb1"
+        }
       },
       "arsinspor": {
         "slug": "arsinspor",
         "league": "super-lig",
         "name": "Arsinspor",
-        "hash": "a73c1a33"
+        "hash": "a73c1a33",
+        "sizes": {
+          "64": "e5b12149",
+          "128": "8b3ca1a7",
+          "256": "184290b4",
+          "700": "df2950ef",
+          "1500": "c2c6917f",
+          "3000": "2dd344da"
+        }
       },
       "balikesirspor": {
         "slug": "balikesirspor",
         "league": "super-lig",
         "name": "Balıkesirspor",
-        "hash": "5e3288e2"
+        "hash": "5e3288e2",
+        "sizes": {
+          "64": "5579a89c",
+          "128": "f571c2ea",
+          "256": "27356edf",
+          "700": "dfa90442",
+          "1500": "b5e6c184",
+          "3000": "0e69d118"
+        }
       },
       "ferikoy-sk": {
         "slug": "ferikoy-sk",
         "league": "super-lig",
         "name": "Feriköy SK",
-        "hash": "b73f280b"
+        "hash": "b73f280b",
+        "sizes": {
+          "64": "1aae7ced",
+          "128": "4c4e1c2a",
+          "256": "6ed613b7",
+          "700": "1aae1ad2",
+          "1500": "bc720623",
+          "3000": "4a9cdbf9"
+        }
       },
       "giresunspor": {
         "slug": "giresunspor",
         "league": "super-lig",
         "name": "Giresunspor",
-        "hash": "2af472ec"
+        "hash": "2af472ec",
+        "sizes": {
+          "64": "b6a56047",
+          "128": "3eabfd1e",
+          "256": "222cd6bc",
+          "700": "4be70451",
+          "1500": "94117784",
+          "3000": "f98ed1db"
+        }
       },
       "yeni-malatyaspor": {
         "slug": "yeni-malatyaspor",
         "league": "super-lig",
         "name": "Yeni Malatyaspor",
-        "hash": "ac781786"
+        "hash": "ac781786",
+        "sizes": {
+          "64": "c8025184",
+          "128": "d59f2379",
+          "256": "111be235",
+          "700": "103744b9",
+          "1500": "fbc873f2",
+          "3000": "ef4788ce"
+        }
       }
     }
   }

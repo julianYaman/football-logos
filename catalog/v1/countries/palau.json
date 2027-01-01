@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "palau",
     "iso2": "PW",
@@ -11,7 +11,15 @@
         "slug": "palau-national-team",
         "name": "Palau National Team",
         "hash": "b90f02eb",
-        "code": "PW"
+        "code": "PW",
+        "sizes": {
+          "64": "5b3ce92b",
+          "128": "16ef67da",
+          "256": "532207bf",
+          "700": "2db16ceb",
+          "1500": "7b0f51dd",
+          "3000": "c63b8394"
+        }
       }
     },
     "clubs": {}

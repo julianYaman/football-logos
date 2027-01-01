@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "guinea-bissau",
     "iso2": "GW",
@@ -11,7 +11,15 @@
         "slug": "guinea-bissau-national-team",
         "name": "Guinea-Bissau National Team",
         "hash": "913aca4a",
-        "code": "GW"
+        "code": "GW",
+        "sizes": {
+          "64": "a9c61171",
+          "128": "df940ad8",
+          "256": "f229318a",
+          "700": "987d4ee4",
+          "1500": "6a1206fe",
+          "3000": "8f6f47c9"
+        }
       }
     },
     "clubs": {}

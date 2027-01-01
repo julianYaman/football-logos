@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "panama",
     "iso2": "PA",
@@ -11,12 +11,28 @@
         "slug": "panamanian-football-league",
         "name": "Panamanian Football League",
         "hash": "74ec04b7",
-        "code": "PA"
+        "code": "PA",
+        "sizes": {
+          "64": "f0ca8b3f",
+          "128": "f879ac58",
+          "256": "6d24673b",
+          "700": "78adf979",
+          "1500": "90294a35",
+          "3000": "097fe977"
+        }
       },
       "panama-national-team": {
         "slug": "panama-national-team",
         "name": "Panama National Team",
-        "hash": "6451dd7e"
+        "hash": "6451dd7e",
+        "sizes": {
+          "64": "2d24cff3",
+          "128": "d26b5937",
+          "256": "f7f1c835",
+          "700": "155ff4e6",
+          "1500": "beb6a4a1",
+          "3000": "1156cb37"
+        }
       }
     },
     "clubs": {
@@ -24,73 +40,169 @@
         "slug": "plaza-amador",
         "name": "Plaza Amador",
         "hash": "fa6a1279",
-        "league": "panamanian-football-league"
+        "league": "panamanian-football-league",
+        "sizes": {
+          "64": "ca2e7ea3",
+          "128": "691c6e6f",
+          "256": "ab766a6c",
+          "700": "9ed23ceb",
+          "1500": "7a5ce233",
+          "3000": "16a1b028"
+        }
       },
       "alianza-fc": {
         "slug": "alianza-fc",
         "name": "Alianza FC",
         "hash": "f8fe7aaf",
-        "league": "panamanian-football-league"
+        "league": "panamanian-football-league",
+        "sizes": {
+          "64": "f67a2a6d",
+          "128": "243a2976",
+          "256": "665ad980",
+          "700": "4bd8a398",
+          "1500": "0c4df77a",
+          "3000": "38c9e171"
+        }
       },
       "arabe-unido": {
         "slug": "arabe-unido",
         "name": "Árabe Unido",
         "hash": "f5ac350c",
-        "league": "panamanian-football-league"
+        "league": "panamanian-football-league",
+        "sizes": {
+          "64": "d54cf8f7",
+          "128": "dbca9a46",
+          "256": "cd652a36",
+          "700": "d821ba74",
+          "1500": "1f81886c",
+          "3000": "e695ad10"
+        }
       },
       "sporting-san-miguelito": {
         "slug": "sporting-san-miguelito",
         "name": "Sporting San Miguelito",
         "hash": "b1380dc8",
-        "league": "panamanian-football-league"
+        "league": "panamanian-football-league",
+        "sizes": {
+          "64": "a992a31c",
+          "128": "26641fd9",
+          "256": "0873762f",
+          "700": "528b9ff4",
+          "1500": "c3f7dec7",
+          "3000": "38d0d0c6"
+        }
       },
       "tauro-fc": {
         "slug": "tauro-fc",
         "name": "Tauro FC",
         "hash": "473a6c4a",
-        "league": "panamanian-football-league"
+        "league": "panamanian-football-league",
+        "sizes": {
+          "64": "a8e7656d",
+          "128": "80a984f3",
+          "256": "d347955c",
+          "700": "5c69f6f5",
+          "1500": "5973db58",
+          "3000": "4e4950c4"
+        }
       },
       "umecit-fc": {
         "slug": "umecit-fc",
         "name": "UMECIT FC",
         "hash": "660f0932",
-        "league": "panamanian-football-league"
+        "league": "panamanian-football-league",
+        "sizes": {
+          "64": "357261c9",
+          "128": "0f88b819",
+          "256": "7f41b037",
+          "700": "35000ced",
+          "1500": "a813c4dc",
+          "3000": "3d201fcf"
+        }
       },
       "san-francisco-fc": {
         "slug": "san-francisco-fc",
         "name": "San Francisco FC",
         "hash": "107b1b4c",
-        "league": "panamanian-football-league"
+        "league": "panamanian-football-league",
+        "sizes": {
+          "64": "0b842514",
+          "128": "8313c4f8",
+          "256": "3c84b56e",
+          "700": "d272011d",
+          "1500": "7e400f62",
+          "3000": "29412fe3"
+        }
       },
       "veraguas-united": {
         "slug": "veraguas-united",
         "name": "Veraguas United",
         "hash": "3524b3d5",
-        "league": "panamanian-football-league"
+        "league": "panamanian-football-league",
+        "sizes": {
+          "64": "8ab10001",
+          "128": "e216eea6",
+          "256": "0937058f",
+          "700": "bf2b40c7",
+          "1500": "b65a174a",
+          "3000": "9240b1f2"
+        }
       },
       "independiente-de-la-chorrera": {
         "slug": "independiente-de-la-chorrera",
         "name": "Independiente de La Chorrera",
         "hash": "73a6efc7",
-        "league": "panamanian-football-league"
+        "league": "panamanian-football-league",
+        "sizes": {
+          "64": "cf677ef2",
+          "128": "3b967b69",
+          "256": "f8917f3e",
+          "700": "8c0cb268",
+          "1500": "9b7340bc",
+          "3000": "fb467edb"
+        }
       },
       "cd-universitario": {
         "slug": "cd-universitario",
         "name": "CD Universitario",
         "hash": "1cdae5db",
-        "league": "panamanian-football-league"
+        "league": "panamanian-football-league",
+        "sizes": {
+          "64": "18d2a861",
+          "128": "14562afe",
+          "256": "b3ae7486",
+          "700": "3a589b47",
+          "1500": "dd348774",
+          "3000": "ba276f07"
+        }
       },
       "herrera-fc": {
         "slug": "herrera-fc",
         "name": "Herrera FC",
         "hash": "315560e8",
-        "league": "panamanian-football-league"
+        "league": "panamanian-football-league",
+        "sizes": {
+          "64": "5cefe487",
+          "128": "76f2e23c",
+          "256": "9c593d97",
+          "700": "78e26045",
+          "1500": "fa7b061d",
+          "3000": "3978b6ff"
+        }
       },
       "union-cocle-fc": {
         "slug": "union-cocle-fc",
         "name": "Unión Coclé FC",
         "hash": "e304e747",
-        "league": "panamanian-football-league"
+        "league": "panamanian-football-league",
+        "sizes": {
+          "64": "4a4ce484",
+          "128": "fca262ed",
+          "256": "8da219e4",
+          "700": "903a8d59",
+          "1500": "1d1777ff",
+          "3000": "e47bd645"
+        }
       }
     }
   }

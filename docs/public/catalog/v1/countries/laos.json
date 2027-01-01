@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "laos",
     "iso2": "LA",
@@ -11,7 +11,15 @@
         "slug": "laos-national-team",
         "name": "Laos National Team",
         "hash": "98d25ee2",
-        "code": "LA"
+        "code": "LA",
+        "sizes": {
+          "64": "b61291e4",
+          "128": "e9f26e33",
+          "256": "9081a5dc",
+          "700": "999e9eed",
+          "1500": "0bfb5216",
+          "3000": "4c7e4d56"
+        }
       }
     },
     "clubs": {}

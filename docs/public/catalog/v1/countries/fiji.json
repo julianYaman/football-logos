@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "fiji",
     "iso2": "FJ",
@@ -11,7 +11,15 @@
         "slug": "fiji-national-team",
         "name": "Fiji National Team",
         "hash": "a32fc16f",
-        "code": "FJ"
+        "code": "FJ",
+        "sizes": {
+          "64": "c964031a",
+          "128": "3e69182a",
+          "256": "47a0a77b",
+          "700": "7e01c205",
+          "1500": "7f88230e",
+          "3000": "179f5b7d"
+        }
       }
     },
     "clubs": {}

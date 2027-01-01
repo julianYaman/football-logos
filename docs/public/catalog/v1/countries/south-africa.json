@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-27T16:20:25.369Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "south-africa",
     "iso2": "ZA",
@@ -11,12 +11,28 @@
         "slug": "premier-soccer-league",
         "name": "Premier Soccer League",
         "hash": "3b6d47dc",
-        "code": "ZA"
+        "code": "ZA",
+        "sizes": {
+          "64": "2ae674d6",
+          "128": "6535dd7d",
+          "256": "04c961e2",
+          "700": "670acf1c",
+          "1500": "70b0b17a",
+          "3000": "d5f0555c"
+        }
       },
       "south-africa-national-team": {
         "slug": "south-africa-national-team",
         "name": "South Africa National Team",
-        "hash": "48ee4470"
+        "hash": "48ee4470",
+        "sizes": {
+          "64": "ab027758",
+          "128": "25e9ba03",
+          "256": "1c61515b",
+          "700": "fe892688",
+          "1500": "69ffdba0",
+          "3000": "fdf63241"
+        }
       }
     },
     "clubs": {
@@ -24,127 +40,295 @@
         "slug": "mamelodi-sundowns",
         "name": "Mamelodi Sundowns",
         "hash": "6a4c94c1",
-        "league": "premier-soccer-league"
+        "league": "premier-soccer-league",
+        "sizes": {
+          "64": "435ac696",
+          "128": "1cacfc06",
+          "256": "70c7e478",
+          "700": "f9d049eb",
+          "1500": "9c5fa01a",
+          "3000": "5fb3b65c"
+        }
       },
       "sekhukhune-united": {
         "slug": "sekhukhune-united",
         "name": "Sekhukhune United",
         "hash": "03a8a7a2",
-        "league": "premier-soccer-league"
+        "league": "premier-soccer-league",
+        "sizes": {
+          "64": "8f25c3a1",
+          "128": "a24985b9",
+          "256": "47a3a730",
+          "700": "be5ccd64",
+          "1500": "23c6ade6",
+          "3000": "27d8e22e"
+        }
       },
       "orlando-pirates": {
         "slug": "orlando-pirates",
         "name": "Orlando Pirates",
         "hash": "93e94437",
-        "league": "premier-soccer-league"
+        "league": "premier-soccer-league",
+        "sizes": {
+          "64": "0cec7bec",
+          "128": "42bb7616",
+          "256": "bcd8e029",
+          "700": "e4379a06",
+          "1500": "ab635eae",
+          "3000": "4efb3491"
+        }
       },
       "kaizer-chiefs": {
         "slug": "kaizer-chiefs",
         "name": "Kaizer Chiefs",
         "hash": "dfd9fe03",
-        "league": "premier-soccer-league"
+        "league": "premier-soccer-league",
+        "sizes": {
+          "64": "d245328e",
+          "128": "7f13b324",
+          "256": "68719510",
+          "700": "de551d5d",
+          "1500": "18e308de",
+          "3000": "0fd7a790"
+        }
       },
       "amazulu-fc": {
         "slug": "amazulu-fc",
         "name": "AmaZulu FC",
         "hash": "8562a7e9",
-        "league": "premier-soccer-league"
+        "league": "premier-soccer-league",
+        "sizes": {
+          "64": "779d5f71",
+          "128": "3ca10903",
+          "256": "19d338c8",
+          "700": "a77d582f",
+          "1500": "469f35bf",
+          "3000": "12043903"
+        }
       },
       "golden-arrows": {
         "slug": "golden-arrows",
         "name": "Golden Arrows",
         "hash": "7cf860ae",
-        "league": "premier-soccer-league"
+        "league": "premier-soccer-league",
+        "sizes": {
+          "64": "d59483ae",
+          "128": "9621e117",
+          "256": "7a072d7d",
+          "700": "3777b5a3",
+          "1500": "6c27e70f",
+          "3000": "05bc4451"
+        }
       },
       "marumo-gallants": {
         "slug": "marumo-gallants",
         "name": "Marumo Gallants",
         "hash": "95316317",
-        "league": "premier-soccer-league"
+        "league": "premier-soccer-league",
+        "sizes": {
+          "64": "bf06215e",
+          "128": "120d2b74",
+          "256": "5f479484",
+          "700": "5db3a35e",
+          "1500": "b32efb64",
+          "3000": "43ef2eaf"
+        }
       },
       "chippa-united": {
         "slug": "chippa-united",
         "name": "Chippa United",
         "hash": "5ceeab9e",
-        "league": "premier-soccer-league"
+        "league": "premier-soccer-league",
+        "sizes": {
+          "64": "86106f45",
+          "128": "792d45e6",
+          "256": "f3e4169a",
+          "700": "79187b75",
+          "1500": "a46ba2ae",
+          "3000": "be7cbde5"
+        }
       },
       "stellenbosch": {
         "slug": "stellenbosch",
         "name": "Stellenbosch FC",
         "hash": "e1b1abae",
-        "league": "premier-soccer-league"
+        "league": "premier-soccer-league",
+        "sizes": {
+          "64": "a58bd4d5",
+          "128": "d2f8b82f",
+          "256": "36736190",
+          "700": "28a60e85",
+          "1500": "4b9a7237",
+          "3000": "10ba322c"
+        }
       },
       "durban-city": {
         "slug": "durban-city",
         "name": "Durban City FC",
         "hash": "3d05417c",
-        "league": "premier-soccer-league"
+        "league": "premier-soccer-league",
+        "sizes": {
+          "64": "5ea7c757",
+          "128": "b8da1dee",
+          "256": "65761e09",
+          "700": "02dd46f8",
+          "1500": "8f1e4dc7",
+          "3000": "a26e8936"
+        }
       },
       "polokwane-city": {
         "slug": "polokwane-city",
         "name": "Polokwane City",
         "hash": "4a197baa",
-        "league": "premier-soccer-league"
+        "league": "premier-soccer-league",
+        "sizes": {
+          "64": "4fc85a29",
+          "128": "31f4a7ed",
+          "256": "2e628ad5",
+          "700": "9737363a",
+          "1500": "ab4e4ac1",
+          "3000": "2aaada68"
+        }
       },
       "richards-bay": {
         "slug": "richards-bay",
         "name": "Richards Bay FC",
         "hash": "c5e1eabf",
-        "league": "premier-soccer-league"
+        "league": "premier-soccer-league",
+        "sizes": {
+          "64": "79df1363",
+          "128": "636d3423",
+          "256": "6a8b2bbc",
+          "700": "63b75947",
+          "1500": "e4afe9f7",
+          "3000": "1ca07c48"
+        }
       },
       "ts-galaxy": {
         "slug": "ts-galaxy",
         "name": "TS Galaxy",
         "hash": "56042916",
-        "league": "premier-soccer-league"
+        "league": "premier-soccer-league",
+        "sizes": {
+          "64": "3ea9f18f",
+          "128": "94f3e0c3",
+          "256": "b0027ca8",
+          "700": "a5d941a0",
+          "1500": "46b3bf15",
+          "3000": "2c6751ca"
+        }
       },
       "siwelele": {
         "slug": "siwelele",
         "name": "Siwelele FC",
         "hash": "1dc4f0f4",
-        "league": "premier-soccer-league"
+        "league": "premier-soccer-league",
+        "sizes": {
+          "64": "ec94f546",
+          "128": "3d952ffe",
+          "256": "aab68111",
+          "700": "9b2fe07f",
+          "1500": "6929d367",
+          "3000": "47af6652"
+        }
       },
       "kruger-united": {
         "slug": "kruger-united",
         "name": "Kruger United",
         "hash": "f79885c0",
-        "league": "premier-soccer-league"
+        "league": "premier-soccer-league",
+        "sizes": {
+          "64": "54f4f9c1",
+          "128": "c2df8d5a",
+          "256": "f22524a7",
+          "700": "d0bc88c4",
+          "1500": "c5394c91",
+          "3000": "00523855"
+        }
       },
       "milford-fc": {
         "slug": "milford-fc",
         "name": "Milford FC",
         "hash": "68dd4df7",
-        "league": "premier-soccer-league"
+        "league": "premier-soccer-league",
+        "sizes": {
+          "64": "63c19441",
+          "128": "b6a75461",
+          "256": "cdc1ebc4",
+          "700": "c92ca06b",
+          "1500": "14641049",
+          "3000": "c0c005f5"
+        }
       },
       "mtn-8": {
         "slug": "mtn-8",
         "name": "MTN8",
         "hash": "a41baf54",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "646bc7e9",
+          "128": "4f99ca05",
+          "256": "d56df4cc",
+          "700": "8af8e5b5",
+          "1500": "40640b4e",
+          "3000": "7215da4f"
+        }
       },
       "magesi": {
         "slug": "magesi",
         "name": "Magesi FC",
         "hash": "c6948c1a",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "0a705387",
+          "128": "4341b38e",
+          "256": "5a2b914a",
+          "700": "6c97c377",
+          "1500": "4990eefb",
+          "3000": "a060a72e"
+        }
       },
       "orbit-college": {
         "slug": "orbit-college",
         "name": "Orbit College FC",
         "hash": "04013f81",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "448cc85d",
+          "128": "9ac7536b",
+          "256": "038b61c4",
+          "700": "602dacb6",
+          "1500": "e3893f4a",
+          "3000": "2c785efe"
+        }
       },
       "lerumo-lions": {
         "slug": "lerumo-lions",
         "name": "Lerumo Lions",
         "hash": "9847f262",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "bb4b404a",
+          "128": "f318b2a8",
+          "256": "396fd5cf",
+          "700": "fabcefe2",
+          "1500": "8a4660db",
+          "3000": "e91d3968"
+        }
       },
       "cape-town-city": {
         "slug": "cape-town-city",
         "league": "premier-soccer-league",
         "name": "Cape Town City",
-        "hash": "777b4795"
+        "hash": "777b4795",
+        "sizes": {
+          "64": "dbbd03a2",
+          "128": "27553b3e",
+          "256": "8d36e7f6",
+          "700": "27988dd8",
+          "1500": "7e225ab8",
+          "3000": "fe4a9129"
+        }
       }
     }
   }

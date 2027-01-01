@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "seychelles",
     "iso2": "SC",
@@ -11,7 +11,15 @@
         "slug": "seychelles-national-team",
         "name": "Seychelles National Team",
         "hash": "5b023ed1",
-        "code": "SC"
+        "code": "SC",
+        "sizes": {
+          "64": "11ddd054",
+          "128": "7f00037a",
+          "256": "5839693d",
+          "700": "83d1a945",
+          "1500": "17dd38b1",
+          "3000": "f5ec75c8"
+        }
       }
     },
     "clubs": {}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T13:18:22.254Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "lithuania",
     "iso2": "LT",
@@ -11,12 +11,28 @@
         "slug": "toplyga",
         "name": "TOPLYGA",
         "hash": "e04eeb8b",
-        "code": "LT"
+        "code": "LT",
+        "sizes": {
+          "64": "0544fec6",
+          "128": "f27b3934",
+          "256": "a916fd64",
+          "700": "e6639b72",
+          "1500": "636c1f41",
+          "3000": "976c27ba"
+        }
       },
       "lithuania-national-team": {
         "slug": "lithuania-national-team",
         "name": "Lithuania National Team",
-        "hash": "7146cff1"
+        "hash": "7146cff1",
+        "sizes": {
+          "64": "004b3da2",
+          "128": "b011ea50",
+          "256": "fabfc0f1",
+          "700": "93e3840a",
+          "1500": "fb800aba",
+          "3000": "3e3a4c70"
+        }
       }
     },
     "clubs": {
@@ -24,103 +40,239 @@
         "slug": "banga",
         "name": "Banga",
         "hash": "911773cf",
-        "league": "toplyga"
+        "league": "toplyga",
+        "sizes": {
+          "64": "40142f27",
+          "128": "9658e3af",
+          "256": "18767152",
+          "700": "3b6fcdf5",
+          "1500": "ef61b91c",
+          "3000": "3ca72829"
+        }
       },
       "dziugas": {
         "slug": "dziugas",
         "name": "Džiugas",
         "hash": "3322b7ec",
-        "league": "toplyga"
+        "league": "toplyga",
+        "sizes": {
+          "64": "a708f836",
+          "128": "9d68f5a1",
+          "256": "fb3f74ef",
+          "700": "a1223a25",
+          "1500": "fa49c5af",
+          "3000": "b73c4440"
+        }
       },
       "hegelmann": {
         "slug": "hegelmann",
         "name": "Hegelmann",
         "hash": "07708230",
-        "league": "toplyga"
+        "league": "toplyga",
+        "sizes": {
+          "64": "fc0a5349",
+          "128": "786fb21f",
+          "256": "9fb4d36c",
+          "700": "22c15950",
+          "1500": "5f600ede",
+          "3000": "cccc8580"
+        }
       },
       "kauno-zalgiris": {
         "slug": "kauno-zalgiris",
         "name": "Kauno Žalgiris",
         "hash": "55ffbeea",
-        "league": "toplyga"
+        "league": "toplyga",
+        "sizes": {
+          "64": "120430c7",
+          "128": "c7e03211",
+          "256": "2c2baa7b",
+          "700": "4e4e0c2c",
+          "1500": "1e39cdcb",
+          "3000": "08b22330"
+        }
       },
       "panevezys": {
         "slug": "panevezys",
         "name": "Panevėžys",
         "hash": "24c2c307",
-        "league": "toplyga"
+        "league": "toplyga",
+        "sizes": {
+          "64": "47699157",
+          "128": "a303fd80",
+          "256": "b4a92d62",
+          "700": "8678762e",
+          "1500": "3b0b127f",
+          "3000": "b69bc8ab"
+        }
       },
       "siauliai": {
         "slug": "siauliai",
         "name": "Šiauliai",
         "hash": "e1d290c5",
-        "league": "toplyga"
+        "league": "toplyga",
+        "sizes": {
+          "64": "2572f8c8",
+          "128": "9023e209",
+          "256": "c0a7a505",
+          "700": "066b7f5a",
+          "1500": "c09c9ec2",
+          "3000": "b6125dd8"
+        }
       },
       "suduva": {
         "slug": "suduva",
         "name": "Sūduva",
         "hash": "6c7ffa3d",
-        "league": "toplyga"
+        "league": "toplyga",
+        "sizes": {
+          "64": "dc731db5",
+          "128": "c89c26b3",
+          "256": "c49c1a93",
+          "700": "9ed42813",
+          "1500": "0d77b0ee",
+          "3000": "37040997"
+        }
       },
       "transinvest": {
         "slug": "transinvest",
         "name": "TransINVEST",
         "hash": "e06fc33d",
-        "league": "toplyga"
+        "league": "toplyga",
+        "sizes": {
+          "64": "8ca92d3b",
+          "128": "f48cdf5d",
+          "256": "361339d8",
+          "700": "7989b8ca",
+          "1500": "51845577",
+          "3000": "0920259e"
+        }
       },
       "zalgiris-vilnius": {
         "slug": "zalgiris-vilnius",
         "name": "Žalgiris Vilnius",
         "hash": "e0f03a59",
-        "league": "toplyga"
+        "league": "toplyga",
+        "sizes": {
+          "64": "1bdfd7d3",
+          "128": "b194401d",
+          "256": "786de503",
+          "700": "319e603a",
+          "1500": "06472063",
+          "3000": "f22f9693"
+        }
       },
       "dainava": {
         "slug": "dainava",
         "name": "Dainava",
         "hash": "9220039e",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "a8c80434",
+          "128": "6418d43c",
+          "256": "68881406",
+          "700": "8d74c8b9",
+          "1500": "f35efd81",
+          "3000": "c6ed08b2"
+        }
       },
       "ekranas": {
         "slug": "ekranas",
         "name": "Ekranas",
         "hash": "cd8c7f6e",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "a9c87728",
+          "128": "a204c2e6",
+          "256": "3a66b160",
+          "700": "7b7f6b8b",
+          "1500": "6442bb0a",
+          "3000": "5214e56d"
+        }
       },
       "jonava": {
         "slug": "jonava",
         "name": "Jonava",
         "hash": "0b504ba4",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "dfa1960d",
+          "128": "b8b01797",
+          "256": "8829373e",
+          "700": "89d6c202",
+          "1500": "1e69ffe3",
+          "3000": "b7a914a6"
+        }
       },
       "riteriai": {
         "slug": "riteriai",
         "name": "Riteriai",
         "hash": "04f3fcbf",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "941148e8",
+          "128": "88bbf963",
+          "256": "d044c150",
+          "700": "43cecd14",
+          "1500": "b22cb118",
+          "3000": "243fa69e"
+        }
       },
       "tauras": {
         "slug": "tauras",
         "name": "Tauras",
         "hash": "3152599b",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "877fc803",
+          "128": "a18b2051",
+          "256": "9c9b1b50",
+          "700": "7fc2e3a1",
+          "1500": "1b69e13b",
+          "3000": "1bdb9cd2"
+        }
       },
       "fk-palanga": {
         "slug": "fk-palanga",
         "league": "toplyga",
         "name": "FK Palanga",
-        "hash": "4d963943"
+        "hash": "4d963943",
+        "sizes": {
+          "64": "ba43ed67",
+          "128": "257a44d6",
+          "256": "6fe80e0f",
+          "700": "05be0f40",
+          "1500": "c3260acd",
+          "3000": "1c64ca85"
+        }
       },
       "fk-be1": {
         "slug": "fk-be1",
         "league": "toplyga",
         "name": "FK Be1",
-        "hash": "e4eba404"
+        "hash": "e4eba404",
+        "sizes": {
+          "64": "5c8da0de",
+          "128": "fca95ac4",
+          "256": "e54a26eb",
+          "700": "9515dcf3",
+          "1500": "e8e54b7f",
+          "3000": "b77a56a2"
+        }
       },
       "utenis": {
         "slug": "utenis",
         "league": "toplyga",
         "name": "Utenis",
-        "hash": "bf71374f"
+        "hash": "bf71374f",
+        "sizes": {
+          "64": "db4f5798",
+          "128": "5c6882ca",
+          "256": "0cf5d659",
+          "700": "c21ed19f",
+          "1500": "17d9d31b",
+          "3000": "1202cc84"
+        }
       }
     }
   }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T13:40:54.760Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "denmark",
     "iso2": "DK",
@@ -11,27 +11,67 @@
         "slug": "danish-super-liga",
         "name": "Danish Super League",
         "hash": "d6485ddb",
-        "code": "DK"
+        "code": "DK",
+        "sizes": {
+          "64": "9c940fdd",
+          "128": "75ddc698",
+          "256": "4a4cd939",
+          "700": "acfeb027",
+          "1500": "d0fbfbe8",
+          "3000": "272bef50"
+        }
       },
       "1st-division": {
         "slug": "1st-division",
         "name": "1st Division",
-        "hash": "57f4f672"
+        "hash": "57f4f672",
+        "sizes": {
+          "64": "f05de822",
+          "128": "603a51c5",
+          "256": "0cf09cd6",
+          "700": "875d50fb",
+          "1500": "a37efc4d",
+          "3000": "7835fd69"
+        }
       },
       "2nd-division": {
         "slug": "2nd-division",
         "name": "2nd Division",
-        "hash": "75e8c161"
+        "hash": "75e8c161",
+        "sizes": {
+          "64": "a9bb418d",
+          "128": "f4701371",
+          "256": "4c4eaf0d",
+          "700": "c4fca44e",
+          "1500": "25871b81",
+          "3000": "102c897b"
+        }
       },
       "denmark-national-team": {
         "slug": "denmark-national-team",
         "name": "Denmark National Team",
-        "hash": "62482d4b"
+        "hash": "62482d4b",
+        "sizes": {
+          "64": "c9ed4531",
+          "128": "bbd79f4c",
+          "256": "9d5a1b50",
+          "700": "46b84447",
+          "1500": "bc724aca",
+          "3000": "4fdba16d"
+        }
       },
       "danish-cup": {
         "slug": "danish-cup",
         "name": "Danish Cup",
-        "hash": "69fa65eb"
+        "hash": "69fa65eb",
+        "sizes": {
+          "64": "e049bc73",
+          "128": "23fb249c",
+          "256": "bf4bf6b1",
+          "700": "f7962bd9",
+          "1500": "d66cdf1d",
+          "3000": "bd68e1a5"
+        }
       }
     },
     "clubs": {
@@ -39,283 +79,659 @@
         "slug": "copenhagen",
         "name": "F.C. Copenhagen",
         "hash": "2271b52a",
-        "league": "danish-super-liga"
+        "league": "danish-super-liga",
+        "sizes": {
+          "64": "d1411a56",
+          "128": "0904a60c",
+          "256": "4b2af707",
+          "700": "3bf78938",
+          "1500": "70464c49",
+          "3000": "8c68bce4"
+        }
       },
       "randers": {
         "slug": "randers",
         "name": "Randers FC",
         "hash": "84e20429",
-        "league": "danish-super-liga"
+        "league": "danish-super-liga",
+        "sizes": {
+          "64": "7bb42de6",
+          "128": "d5c8db02",
+          "256": "16d3b1ee",
+          "700": "8c6d4b17",
+          "1500": "4cbdfb03",
+          "3000": "15dd1d38"
+        }
       },
       "brondby": {
         "slug": "brondby",
         "name": "Brøndby IF",
         "hash": "11c26327",
-        "league": "danish-super-liga"
+        "league": "danish-super-liga",
+        "sizes": {
+          "64": "5c09d07b",
+          "128": "69e657f5",
+          "256": "9d29b99f",
+          "700": "2c0c83f3",
+          "1500": "4759b342",
+          "3000": "7f8a12f6"
+        }
       },
       "viborg": {
         "slug": "viborg",
         "name": "Viborg FF",
         "hash": "923af2e3",
-        "league": "danish-super-liga"
+        "league": "danish-super-liga",
+        "sizes": {
+          "64": "2dcd7718",
+          "128": "6523548d",
+          "256": "549d4865",
+          "700": "37a0c9e1",
+          "1500": "bc7c0207",
+          "3000": "35a94338"
+        }
       },
       "midtjylland": {
         "slug": "midtjylland",
         "name": "FC Midtjylland",
         "hash": "560464fe",
-        "league": "danish-super-liga"
+        "league": "danish-super-liga",
+        "sizes": {
+          "64": "36eefb00",
+          "128": "bf9279c5",
+          "256": "d292d123",
+          "700": "bf3ff002",
+          "1500": "b0a8da1c",
+          "3000": "be09d5c4"
+        }
       },
       "agf": {
         "slug": "agf",
         "name": "AGF",
         "hash": "e91c3900",
-        "league": "danish-super-liga"
+        "league": "danish-super-liga",
+        "sizes": {
+          "64": "dbceb779",
+          "128": "56170416",
+          "256": "ea55c15c",
+          "700": "fcd6eb20",
+          "1500": "760eec43",
+          "3000": "3f1f5395"
+        }
       },
       "odense-boldklub": {
         "slug": "odense-boldklub",
         "name": "OB",
         "hash": "39f42db3",
-        "league": "danish-super-liga"
+        "league": "danish-super-liga",
+        "sizes": {
+          "64": "38b78f7d",
+          "128": "e45aab27",
+          "256": "79a328d5",
+          "700": "7972ca04",
+          "1500": "682b983a",
+          "3000": "ff5bd5ad"
+        }
       },
       "sonderjyske": {
         "slug": "sonderjyske",
         "name": "Sonderjyske",
         "hash": "698119cc",
-        "league": "danish-super-liga"
+        "league": "danish-super-liga",
+        "sizes": {
+          "64": "0a90b467",
+          "128": "805d7946",
+          "256": "0b839e77",
+          "700": "7ae0f76f",
+          "1500": "16080606",
+          "3000": "2d9890aa"
+        }
       },
       "nordsjaelland": {
         "slug": "nordsjaelland",
         "name": "FC Nordsjælland",
         "hash": "e66c6eed",
-        "league": "danish-super-liga"
+        "league": "danish-super-liga",
+        "sizes": {
+          "64": "9b78c6c6",
+          "128": "83a2c816",
+          "256": "5d50d581",
+          "700": "d4168914",
+          "1500": "d25fd4ca",
+          "3000": "1578bdb4"
+        }
       },
       "silkeborg": {
         "slug": "silkeborg",
         "name": "Silkeborg IF",
         "hash": "d79194d5",
-        "league": "danish-super-liga"
+        "league": "danish-super-liga",
+        "sizes": {
+          "64": "e31a39e4",
+          "128": "68c61d55",
+          "256": "714b48ad",
+          "700": "2a4d1c34",
+          "1500": "2fcc8576",
+          "3000": "3c6f0afd"
+        }
       },
       "horsens": {
         "slug": "horsens",
         "name": "Horsens",
         "hash": "7c419609",
-        "league": "danish-super-liga"
+        "league": "danish-super-liga",
+        "sizes": {
+          "64": "5b3eb944",
+          "128": "2183b4bb",
+          "256": "baef2dfd",
+          "700": "8dd082f8",
+          "1500": "d778f696",
+          "3000": "b51d6e65"
+        }
       },
       "lyngby": {
         "slug": "lyngby",
         "name": "Lyngby",
         "hash": "f80c9096",
-        "league": "danish-super-liga"
+        "league": "danish-super-liga",
+        "sizes": {
+          "64": "91735bf3",
+          "128": "7d4494aa",
+          "256": "8051e210",
+          "700": "dd81cc33",
+          "1500": "020b2050",
+          "3000": "536b8b26"
+        }
       },
       "vejle-boldklub": {
         "slug": "vejle-boldklub",
         "name": "VB",
         "hash": "dde56acf",
-        "league": "1st-division"
+        "league": "1st-division",
+        "sizes": {
+          "64": "926fcafb",
+          "128": "1f9f5828",
+          "256": "16af6d4c",
+          "700": "292e1d00",
+          "1500": "b6617372",
+          "3000": "b09056c1"
+        }
       },
       "fredericia": {
         "slug": "fredericia",
         "name": "FC Fredericia",
         "hash": "df8c9e61",
-        "league": "1st-division"
+        "league": "1st-division",
+        "sizes": {
+          "64": "571be3e0",
+          "128": "7557705a",
+          "256": "db1d838a",
+          "700": "1ae80015",
+          "1500": "1b223d4a",
+          "3000": "99e72473"
+        }
       },
       "aab": {
         "slug": "aab",
         "name": "AaB",
         "hash": "77acfaa7",
-        "league": "1st-division"
+        "league": "1st-division",
+        "sizes": {
+          "64": "b942f75b",
+          "128": "b1b37cff",
+          "256": "d9e73ae6",
+          "700": "63e28794",
+          "1500": "0ad28c4b",
+          "3000": "bcf6d4bf"
+        }
       },
       "ab": {
         "slug": "ab",
         "name": "AB",
         "hash": "b6b4804f",
-        "league": "1st-division"
+        "league": "1st-division",
+        "sizes": {
+          "64": "8bc99251",
+          "128": "766147ad",
+          "256": "563e8ab6",
+          "700": "d328655c",
+          "1500": "ce2088fb",
+          "3000": "86db03ae"
+        }
       },
       "esbjerg": {
         "slug": "esbjerg",
         "name": "Esbjerg",
         "hash": "fd61cdb9",
-        "league": "1st-division"
+        "league": "1st-division",
+        "sizes": {
+          "64": "5aaf10f7",
+          "128": "e6437dc7",
+          "256": "4774083f",
+          "700": "9e62fc99",
+          "1500": "47b6042c",
+          "3000": "ce90d6ac"
+        }
       },
       "hvidovre-if": {
         "slug": "hvidovre-if",
         "name": "Hvidovre IF",
         "hash": "ccbaf6b5",
-        "league": "1st-division"
+        "league": "1st-division",
+        "sizes": {
+          "64": "ea1a0ae3",
+          "128": "ac5c0542",
+          "256": "164944fd",
+          "700": "48dc32af",
+          "1500": "69bf3318",
+          "3000": "1589dbb9"
+        }
       },
       "koge": {
         "slug": "koge",
         "name": "Køge",
         "hash": "6d41f164",
-        "league": "1st-division"
+        "league": "1st-division",
+        "sizes": {
+          "64": "b32829a0",
+          "128": "e70acc62",
+          "256": "f39d9a09",
+          "700": "70cf49b7",
+          "1500": "d4765640",
+          "3000": "662b3f28"
+        }
       },
       "vendsyssel": {
         "slug": "vendsyssel",
         "name": "Vendsyssel",
         "hash": "2a0a910d",
-        "league": "1st-division"
+        "league": "1st-division",
+        "sizes": {
+          "64": "f91011ea",
+          "128": "7c42bcdb",
+          "256": "2b5286ac",
+          "700": "e3c6c84b",
+          "1500": "cc3abe41",
+          "3000": "c8857242"
+        }
       },
       "aarhus-fremad": {
         "slug": "aarhus-fremad",
         "name": "Aarhus Fremad",
         "hash": "f9ec840b",
-        "league": "1st-division"
+        "league": "1st-division",
+        "sizes": {
+          "64": "56e0dce0",
+          "128": "fda4deab",
+          "256": "741f76c8",
+          "700": "6793c8b8",
+          "1500": "9e881076",
+          "3000": "19901921"
+        }
       },
       "kolding-if": {
         "slug": "kolding-if",
         "name": "Kolding IF",
         "hash": "ab6f0c3d",
-        "league": "1st-division"
+        "league": "1st-division",
+        "sizes": {
+          "64": "73934075",
+          "128": "81237fe5",
+          "256": "5bad7ad2",
+          "700": "8086b642",
+          "1500": "48087381",
+          "3000": "62bf5b20"
+        }
       },
       "hobro-ik": {
         "slug": "hobro-ik",
         "name": "Hobro IK",
         "hash": "b4fc1cd4",
-        "league": "1st-division"
+        "league": "1st-division",
+        "sizes": {
+          "64": "e962cc27",
+          "128": "b2223563",
+          "256": "13dab5b2",
+          "700": "2ac7e78c",
+          "1500": "3a3da4a9",
+          "3000": "4d29374a"
+        }
       },
       "hillerod-fodbold": {
         "slug": "hillerod-fodbold",
         "name": "Hillerød Fodbold",
         "hash": "5ba08c08",
-        "league": "1st-division"
+        "league": "1st-division",
+        "sizes": {
+          "64": "8c864ef9",
+          "128": "34939c21",
+          "256": "01697bff",
+          "700": "01e8da71",
+          "1500": "74d25a48",
+          "3000": "99860f29"
+        }
       },
       "naestved": {
         "slug": "naestved",
         "name": "Næstved",
         "hash": "54374dcc",
-        "league": "2nd-division"
+        "league": "2nd-division",
+        "sizes": {
+          "64": "cc282f7a",
+          "128": "b4a6e6bb",
+          "256": "30f3c85b",
+          "700": "65ef5885",
+          "1500": "6b488ff8",
+          "3000": "366d040a"
+        }
       },
       "skive": {
         "slug": "skive",
         "name": "Skive",
         "hash": "fbc119d3",
-        "league": "2nd-division"
+        "league": "2nd-division",
+        "sizes": {
+          "64": "0f2e2f5e",
+          "128": "3bc985e9",
+          "256": "f60f4071",
+          "700": "ecc083f6",
+          "1500": "d1411b1b",
+          "3000": "4b8609a3"
+        }
       },
       "b-93": {
         "slug": "b-93",
         "name": "B.93",
         "hash": "e2422a4b",
-        "league": "2nd-division"
+        "league": "2nd-division",
+        "sizes": {
+          "64": "c2604b72",
+          "128": "27190391",
+          "256": "76e347bc",
+          "700": "90b829a6",
+          "1500": "7669ec97",
+          "3000": "af69ecaa"
+        }
       },
       "brabrand-if": {
         "slug": "brabrand-if",
         "name": "Brabrand IF",
         "hash": "aca3beba",
-        "league": "2nd-division"
+        "league": "2nd-division",
+        "sizes": {
+          "64": "6c621b7c",
+          "128": "c669e54a",
+          "256": "bd0d0e19",
+          "700": "f2d95251",
+          "1500": "91cf077f",
+          "3000": "c42c8eda"
+        }
       },
       "fa-2000": {
         "slug": "fa-2000",
         "name": "FA 2000",
         "hash": "ca588c33",
-        "league": "2nd-division"
+        "league": "2nd-division",
+        "sizes": {
+          "64": "b5d9123a",
+          "128": "d14d9ec8",
+          "256": "0ca257f5",
+          "700": "577dbb93",
+          "1500": "53aebcf6",
+          "3000": "2f26dfed"
+        }
       },
       "fc-roskilde": {
         "slug": "fc-roskilde",
         "name": "FC Roskilde",
         "hash": "c1b543fd",
-        "league": "2nd-division"
+        "league": "2nd-division",
+        "sizes": {
+          "64": "fd0cf658",
+          "128": "a61a0ada",
+          "256": "7f9b0e3e",
+          "700": "bba972ac",
+          "1500": "b54f2e26",
+          "3000": "f28510c5"
+        }
       },
       "fremad-amager": {
         "slug": "fremad-amager",
         "name": "Fremad Amager",
         "hash": "bc4e835c",
-        "league": "2nd-division"
+        "league": "2nd-division",
+        "sizes": {
+          "64": "60f898ae",
+          "128": "6f89b4c5",
+          "256": "91ffe943",
+          "700": "82cf584e",
+          "1500": "2fa618be",
+          "3000": "b9d5d349"
+        }
       },
       "hik": {
         "slug": "hik",
         "name": "HIK",
         "hash": "aa51f7a0",
-        "league": "2nd-division"
+        "league": "2nd-division",
+        "sizes": {
+          "64": "42dee7f2",
+          "128": "4ecb958a",
+          "256": "bac2875d",
+          "700": "d9f9c79c",
+          "1500": "72e4cd3a",
+          "3000": "7874319b"
+        }
       },
       "middelfart-boldklub": {
         "slug": "middelfart-boldklub",
         "name": "Middelfart Boldklub",
         "hash": "5ef4db50",
-        "league": "2nd-division"
+        "league": "2nd-division",
+        "sizes": {
+          "64": "35aecf6e",
+          "128": "f0888505",
+          "256": "9fda8c35",
+          "700": "5079316c",
+          "1500": "b4b4f976",
+          "3000": "4e848f60"
+        }
       },
       "nykobing-fc": {
         "slug": "nykobing-fc",
         "name": "Nykøbing FC",
         "hash": "b764a3d8",
-        "league": "2nd-division"
+        "league": "2nd-division",
+        "sizes": {
+          "64": "9b313f95",
+          "128": "4c604b32",
+          "256": "f5e95bb9",
+          "700": "a17990b6",
+          "1500": "51eecc4f",
+          "3000": "0e6c506a"
+        }
       },
       "thisted-fc": {
         "slug": "thisted-fc",
         "name": "Thisted FC",
         "hash": "897a6243",
-        "league": "2nd-division"
+        "league": "2nd-division",
+        "sizes": {
+          "64": "253920ea",
+          "128": "ee6608bc",
+          "256": "9bfa74fb",
+          "700": "ef578f19",
+          "1500": "18749122",
+          "3000": "710def4e"
+        }
       },
       "vsk-aarhus": {
         "slug": "vsk-aarhus",
         "name": "VSK Aarhus",
         "hash": "25e85e16",
-        "league": "2nd-division"
+        "league": "2nd-division",
+        "sizes": {
+          "64": "d25e89a0",
+          "128": "814251d3",
+          "256": "7f940c64",
+          "700": "88866d10",
+          "1500": "2a00d74a",
+          "3000": "1a7b215c"
+        }
       },
       "b-1908": {
         "slug": "b-1908",
         "name": "B 1908",
         "hash": "24c768f9",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "895e107d",
+          "128": "735c47d6",
+          "256": "6af4a693",
+          "700": "763b4a10",
+          "1500": "24cf29f1",
+          "3000": "eb81eb1b"
+        }
       },
       "b-1913": {
         "slug": "b-1913",
         "name": "B 1913",
         "hash": "a729fd12",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "0b2ae567",
+          "128": "d21c0dc9",
+          "256": "35384a17",
+          "700": "970c27f8",
+          "1500": "0eaf97d3",
+          "3000": "59bc3b53"
+        }
       },
       "bronshoj": {
         "slug": "bronshoj",
         "name": "Brønshøj",
         "hash": "121771a1",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "b8d8a718",
+          "128": "8a4fa53e",
+          "256": "e0c9cf8b",
+          "700": "d4737fe0",
+          "1500": "eb32565a",
+          "3000": "a3655f62"
+        }
       },
       "frem": {
         "slug": "frem",
         "name": "Frem",
         "hash": "9ba90524",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "074cfbbd",
+          "128": "723b9051",
+          "256": "039c1016",
+          "700": "b150e939",
+          "1500": "de815dc3",
+          "3000": "eeed30fb"
+        }
       },
       "fc-helsingor": {
         "slug": "fc-helsingor",
         "name": "FC Helsingør",
         "hash": "44eb8528",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "deef61a0",
+          "128": "003dc021",
+          "256": "b466609c",
+          "700": "dfe52ada",
+          "1500": "c6188d4d",
+          "3000": "f63ead6c"
+        }
       },
       "aia-tranbjerg": {
         "slug": "aia-tranbjerg",
         "name": "AIA-Tranbjerg",
         "hash": "2db541d9",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "098dd0bf",
+          "128": "d5580a3a",
+          "256": "35b6d807",
+          "700": "5e2c19f4",
+          "1500": "9e52eb05",
+          "3000": "66b999b8"
+        }
       },
       "bk-avarta": {
         "slug": "bk-avarta",
         "name": "BK Avarta",
         "hash": "618c608c",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "8f9abd4c",
+          "128": "116f1eda",
+          "256": "e66494e6",
+          "700": "c2df1347",
+          "1500": "13946551",
+          "3000": "2f2d925f"
+        }
       },
       "bk-skjold": {
         "slug": "bk-skjold",
         "name": "BK Skjold",
         "hash": "89e08c44",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "23ebebba",
+          "128": "6afa1fb1",
+          "256": "f9075ae4",
+          "700": "a595c3d9",
+          "1500": "30d3adaf",
+          "3000": "b7b1da28"
+        }
       },
       "koge-nord-fc": {
         "slug": "koge-nord-fc",
         "name": "Køge Nord FC",
         "hash": "098301d7",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "7cbc3bb3",
+          "128": "fbea3c90",
+          "256": "a7c6eb29",
+          "700": "ea835c64",
+          "1500": "f0dc39e5",
+          "3000": "f916c10a"
+        }
       },
       "vanlose-if": {
         "slug": "vanlose-if",
         "name": "Vanløse IF",
         "hash": "d7c55950",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "efc958f5",
+          "128": "93df6670",
+          "256": "7ae58cf5",
+          "700": "3e07514a",
+          "1500": "9c917540",
+          "3000": "ec6f0c17"
+        }
       },
       "holstebro-bk": {
         "slug": "holstebro-bk",
         "league": "danish-super-liga",
         "name": "Holstebro BK",
-        "hash": "a02a8948"
+        "hash": "a02a8948",
+        "sizes": {
+          "64": "f5b0ffc7",
+          "128": "127c95e7",
+          "256": "5187239e",
+          "700": "7588a987",
+          "1500": "4e172c00",
+          "3000": "7878e3d7"
+        }
       }
     }
   }

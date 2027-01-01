@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "central-african-republic",
     "iso2": "CF",
@@ -11,7 +11,15 @@
         "slug": "central-african-republic-national-team",
         "name": "Central African Republic National Team",
         "hash": "d4477448",
-        "code": "CF"
+        "code": "CF",
+        "sizes": {
+          "64": "25c13a26",
+          "128": "502e3483",
+          "256": "35f986e1",
+          "700": "092c434b",
+          "1500": "5b42b4af",
+          "3000": "8902ea67"
+        }
       }
     },
     "clubs": {}

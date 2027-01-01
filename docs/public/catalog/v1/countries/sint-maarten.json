@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "sint-maarten",
     "iso2": "SX",
@@ -11,7 +11,15 @@
         "slug": "sint-maarten-national-team",
         "name": "Sint Maarten National Team",
         "hash": "3a45bb60",
-        "code": "SX"
+        "code": "SX",
+        "sizes": {
+          "64": "702e37ee",
+          "128": "069979e7",
+          "256": "9b43c253",
+          "700": "99438992",
+          "1500": "1f69edc5",
+          "3000": "8c3df010"
+        }
       }
     },
     "clubs": {}

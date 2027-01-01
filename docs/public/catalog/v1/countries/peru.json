@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-27T16:20:25.369Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "peru",
     "iso2": "PE",
@@ -11,12 +11,28 @@
         "slug": "peruvian-primera-division",
         "name": "Peruvian Primera División",
         "hash": "b1901309",
-        "code": "PE"
+        "code": "PE",
+        "sizes": {
+          "64": "2f1118b8",
+          "128": "c662d8cd",
+          "256": "c6f20ea8",
+          "700": "76279814",
+          "1500": "beceb56f",
+          "3000": "25f3649d"
+        }
       },
       "peru-national-team": {
         "slug": "peru-national-team",
         "name": "Peru National Team",
-        "hash": "4da8d8d1"
+        "hash": "4da8d8d1",
+        "sizes": {
+          "64": "fc8278fb",
+          "128": "dbf317f0",
+          "256": "9b887a65",
+          "700": "ab2d1f4f",
+          "1500": "c6c91c36",
+          "3000": "d1d436e7"
+        }
       }
     },
     "clubs": {
@@ -24,181 +40,421 @@
         "slug": "universitario",
         "name": "Universitario de Deportes",
         "hash": "44477a49",
-        "league": "peruvian-primera-division"
+        "league": "peruvian-primera-division",
+        "sizes": {
+          "64": "15f07a3d",
+          "128": "359b0420",
+          "256": "4ca4d60f",
+          "700": "8bf2d6ff",
+          "1500": "868fa07a",
+          "3000": "3b8791d8"
+        }
       },
       "cusco": {
         "slug": "cusco",
         "name": "Cusco FC",
         "hash": "1a6f0822",
-        "league": "peruvian-primera-division"
+        "league": "peruvian-primera-division",
+        "sizes": {
+          "64": "bd48d07e",
+          "128": "1519b506",
+          "256": "1429cb61",
+          "700": "7cdfc99a",
+          "1500": "df4d93a9",
+          "3000": "dbdefd80"
+        }
       },
       "sporting-cristal": {
         "slug": "sporting-cristal",
         "name": "Sporting Cristal",
         "hash": "62530aec",
-        "league": "peruvian-primera-division"
+        "league": "peruvian-primera-division",
+        "sizes": {
+          "64": "6a0cd430",
+          "128": "f24ebe5d",
+          "256": "7afad984",
+          "700": "27379946",
+          "1500": "976ec8c2",
+          "3000": "4c1833d1"
+        }
       },
       "alianza-lima": {
         "slug": "alianza-lima",
         "name": "Alianza Lima",
         "hash": "bf26e02b",
-        "league": "peruvian-primera-division"
+        "league": "peruvian-primera-division",
+        "sizes": {
+          "64": "af1fa61e",
+          "128": "c822adb7",
+          "256": "15ec2654",
+          "700": "40382b44",
+          "1500": "d8192e17",
+          "3000": "18fc9ed9"
+        }
       },
       "cienciano-del-cusco": {
         "slug": "cienciano-del-cusco",
         "name": "Cienciano del Cusco",
         "hash": "335bfcda",
-        "league": "peruvian-primera-division"
+        "league": "peruvian-primera-division",
+        "sizes": {
+          "64": "96d692e5",
+          "128": "658c7b82",
+          "256": "214adf80",
+          "700": "a21e7600",
+          "1500": "ca1f2fbd",
+          "3000": "96c9875e"
+        }
       },
       "los-chankas": {
         "slug": "los-chankas",
         "name": "Deportivo Los Chankas",
         "hash": "6348c48d",
-        "league": "peruvian-primera-division"
+        "league": "peruvian-primera-division",
+        "sizes": {
+          "64": "73690b7f",
+          "128": "cad96cc7",
+          "256": "1bf70e2f",
+          "700": "6c8a2caf",
+          "1500": "680a57ad",
+          "3000": "de863259"
+        }
       },
       "comerciantes-unidos": {
         "slug": "comerciantes-unidos",
         "name": "Comerciantes Unidos",
         "hash": "4e8c54ba",
-        "league": "peruvian-primera-division"
+        "league": "peruvian-primera-division",
+        "sizes": {
+          "64": "1c59d46c",
+          "128": "f76ecccf",
+          "256": "0c1a16f8",
+          "700": "26e9047f",
+          "1500": "cb72f520",
+          "3000": "e2ab723b"
+        }
       },
       "melgar": {
         "slug": "melgar",
         "name": "FBC Melgar",
         "hash": "8445d24d",
-        "league": "peruvian-primera-division"
+        "league": "peruvian-primera-division",
+        "sizes": {
+          "64": "fe3090df",
+          "128": "92929e75",
+          "256": "20b505cc",
+          "700": "f1cc8fc8",
+          "1500": "bf68cdae",
+          "3000": "23a2e22d"
+        }
       },
       "deportivo-garcilaso": {
         "slug": "deportivo-garcilaso",
         "name": "Deportivo Garcilaso",
         "hash": "537f12aa",
-        "league": "peruvian-primera-division"
+        "league": "peruvian-primera-division",
+        "sizes": {
+          "64": "b47a233f",
+          "128": "d2e1a3f3",
+          "256": "009a0079",
+          "700": "9935a720",
+          "1500": "3fd5c655",
+          "3000": "1c452280"
+        }
       },
       "adt": {
         "slug": "adt",
         "name": "Asociación Deportiva Tarma",
         "hash": "bf42b3dd",
-        "league": "peruvian-primera-division"
+        "league": "peruvian-primera-division",
+        "sizes": {
+          "64": "c8dafc6b",
+          "128": "32643bac",
+          "256": "f5f73b3c",
+          "700": "59dfbc18",
+          "1500": "2628e151",
+          "3000": "8e47fff8"
+        }
       },
       "alianza-atletico": {
         "slug": "alianza-atletico",
         "name": "Alianza Atlético",
         "hash": "df5da276",
-        "league": "peruvian-primera-division"
+        "league": "peruvian-primera-division",
+        "sizes": {
+          "64": "6d96b92a",
+          "128": "a5a24b15",
+          "256": "d2ac3263",
+          "700": "4c645021",
+          "1500": "0dc0045f",
+          "3000": "4c677a02"
+        }
       },
       "sport-huancayo": {
         "slug": "sport-huancayo",
         "name": "Sport Huancayo",
         "hash": "ec8d0e0f",
-        "league": "peruvian-primera-division"
+        "league": "peruvian-primera-division",
+        "sizes": {
+          "64": "2f976dcb",
+          "128": "c1489a15",
+          "256": "b876fed3",
+          "700": "ac2a2a20",
+          "1500": "13f5365e",
+          "3000": "7a6482cc"
+        }
       },
       "atletico-grau": {
         "slug": "atletico-grau",
         "name": "Atlético Grau",
         "hash": "606e575d",
-        "league": "peruvian-primera-division"
+        "league": "peruvian-primera-division",
+        "sizes": {
+          "64": "a30ac303",
+          "128": "2448c9a5",
+          "256": "080f1b8f",
+          "700": "e0975f23",
+          "1500": "610a6d64",
+          "3000": "d0553753"
+        }
       },
       "sport-boys": {
         "slug": "sport-boys",
         "name": "Sport Boys",
         "hash": "aba30a9d",
-        "league": "peruvian-primera-division"
+        "league": "peruvian-primera-division",
+        "sizes": {
+          "64": "58f494d4",
+          "128": "c2997e76",
+          "256": "cead858d",
+          "700": "a7911b55",
+          "1500": "d5df94e1",
+          "3000": "24352992"
+        }
       },
       "utc": {
         "slug": "utc",
         "name": "Universidad Técnica de Cajamarca",
         "hash": "4236f5c2",
-        "league": "peruvian-primera-division"
+        "league": "peruvian-primera-division",
+        "sizes": {
+          "64": "9667947a",
+          "128": "a445a83b",
+          "256": "08412711",
+          "700": "561bb203",
+          "1500": "8863afe9",
+          "3000": "1314af28"
+        }
       },
       "juan-pablo-ii": {
         "slug": "juan-pablo-ii",
         "name": "ADC Juan Pablo II",
         "hash": "f69887e7",
-        "league": "peruvian-primera-division"
+        "league": "peruvian-primera-division",
+        "sizes": {
+          "64": "e7d7c5ad",
+          "128": "817e62ed",
+          "256": "d8df64f7",
+          "700": "a3ba4bcc",
+          "1500": "5d131ecb",
+          "3000": "abcc461c"
+        }
       },
       "deportivo-moquegua": {
         "slug": "deportivo-moquegua",
         "name": "Club Deportivo Moquegua",
         "hash": "d2f04643",
-        "league": "peruvian-primera-division"
+        "league": "peruvian-primera-division",
+        "sizes": {
+          "64": "22b17bef",
+          "128": "2ff6f756",
+          "256": "3b5b2adb",
+          "700": "75b757a1",
+          "1500": "cb5739e9",
+          "3000": "4c195183"
+        }
       },
       "fc-cajamarca": {
         "slug": "fc-cajamarca",
         "name": "FC Cajamarca",
         "hash": "d53aef82",
-        "league": "peruvian-primera-division"
+        "league": "peruvian-primera-division",
+        "sizes": {
+          "64": "b1261fc2",
+          "128": "05dc795b",
+          "256": "cee03143",
+          "700": "811d2484",
+          "1500": "b491142f",
+          "3000": "006dd849"
+        }
       },
       "alianza-universidad": {
         "slug": "alianza-universidad",
         "name": "Alianza Universidad",
         "hash": "8db5128f",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "b8ac67a0",
+          "128": "395d4001",
+          "256": "d069b2f7",
+          "700": "0f1e6359",
+          "1500": "c4e9189d",
+          "3000": "7d090382"
+        }
       },
       "ayacucho": {
         "slug": "ayacucho",
         "name": "Ayacucho",
         "hash": "edd15743",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "ce29ead9",
+          "128": "2c75fdf2",
+          "256": "a2997e38",
+          "700": "4051eb67",
+          "1500": "eb2938ac",
+          "3000": "f5235dcf"
+        }
       },
       "defensor-lima": {
         "slug": "defensor-lima",
         "name": "Defensor Lima",
         "hash": "800a177b",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "86ff32e4",
+          "128": "8ca62a60",
+          "256": "1b9f0b0e",
+          "700": "19cd4ee6",
+          "1500": "8f8c91da",
+          "3000": "860d8b7d"
+        }
       },
       "ada-jaen": {
         "slug": "ada-jaen",
         "name": "ADA Jaén",
         "hash": "ae795ebe",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "5ef9441d",
+          "128": "e55f34ae",
+          "256": "86027a5e",
+          "700": "3a87d7c5",
+          "1500": "3716f514",
+          "3000": "573b51f5"
+        }
       },
       "coronel-bolognesi": {
         "slug": "coronel-bolognesi",
         "name": "Coronel Bolognesi",
         "hash": "73eacd81",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "09a163e9",
+          "128": "c9e07169",
+          "256": "a6707647",
+          "700": "1472fb72",
+          "1500": "4ad21f1e",
+          "3000": "85940996"
+        }
       },
       "deportivo-municipal": {
         "slug": "deportivo-municipal",
         "name": "Deportivo Municipal",
         "hash": "48cdb2ff",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "be14d0a9",
+          "128": "0a8a9e3c",
+          "256": "a7d5e5a9",
+          "700": "12822418",
+          "1500": "e2822e32",
+          "3000": "b54f79a0"
+        }
       },
       "union-comercio": {
         "slug": "union-comercio",
         "name": "Unión Comercio",
         "hash": "f24987cd",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "e9b797c2",
+          "128": "ccde416b",
+          "256": "f7c4b803",
+          "700": "0dc99000",
+          "1500": "abcc2a3d",
+          "3000": "c0ab6549"
+        }
       },
       "universidad-cesar-vallejo": {
         "slug": "universidad-cesar-vallejo",
         "league": "peruvian-primera-division",
         "name": "Universidad César Vallejo",
-        "hash": "d4be9b11"
+        "hash": "d4be9b11",
+        "sizes": {
+          "64": "41f92899",
+          "128": "587c4676",
+          "256": "53d27ea8",
+          "700": "f37a95c8",
+          "1500": "a34d86a1",
+          "3000": "c3c4923f"
+        }
       },
       "juan-aurich": {
         "slug": "juan-aurich",
         "league": "peruvian-primera-division",
         "name": "Juan Aurich",
-        "hash": "b18ec620"
+        "hash": "b18ec620",
+        "sizes": {
+          "64": "2762bb9b",
+          "128": "d57ca486",
+          "256": "cb6df5a8",
+          "700": "acf3dc48",
+          "1500": "dec7ca05",
+          "3000": "f4527f42"
+        }
       },
       "sportivo-huracan-arequipa": {
         "slug": "sportivo-huracan-arequipa",
         "league": "peruvian-primera-division",
         "name": "Sportivo Huracán",
-        "hash": "eeca5b1c"
+        "hash": "eeca5b1c",
+        "sizes": {
+          "64": "d95192c4",
+          "128": "559ca626",
+          "256": "435bd4c0",
+          "700": "0cf87af1",
+          "1500": "b40f86b4",
+          "3000": "e402acf9"
+        }
       },
       "universidad-san-martin": {
         "slug": "universidad-san-martin",
         "league": "peruvian-primera-division",
         "name": "Universidad San Martín",
-        "hash": "dc3054cf"
+        "hash": "dc3054cf",
+        "sizes": {
+          "64": "54bfb7d9",
+          "128": "a21af6cf",
+          "256": "9ee0eb3f",
+          "700": "c2fe92eb",
+          "1500": "48f9e939",
+          "3000": "516a121e"
+        }
       },
       "deportivo-binacional": {
         "slug": "deportivo-binacional",
         "league": "peruvian-primera-division",
         "name": "Deportivo Binacional",
-        "hash": "0aacc076"
+        "hash": "0aacc076",
+        "sizes": {
+          "64": "6e103dec",
+          "128": "e6cb2a2d",
+          "256": "491dab5d",
+          "700": "117ddbd6",
+          "1500": "7afab1dc",
+          "3000": "f4131712"
+        }
       }
     }
   }

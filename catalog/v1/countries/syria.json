@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-17T15:41:16.200Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "syria",
     "iso2": "SY",
@@ -11,7 +11,15 @@
         "slug": "syria-national-team",
         "name": "Syria National Team",
         "hash": "47d97239",
-        "code": "SY"
+        "code": "SY",
+        "sizes": {
+          "64": "8bc9aa5d",
+          "128": "f29a73ca",
+          "256": "b804643d",
+          "700": "6ff5c50f",
+          "1500": "d410277c",
+          "3000": "e3ed061c"
+        }
       }
     },
     "clubs": {
@@ -19,7 +27,15 @@
         "slug": "al-ittihad-ahli-of-aleppo",
         "league": "syria-national-team",
         "name": "Al-Ittihad Ahli of Aleppo SC",
-        "hash": "1b23b912"
+        "hash": "1b23b912",
+        "sizes": {
+          "64": "d19eeb78",
+          "128": "ac35d0f3",
+          "256": "3738f9d0",
+          "700": "40f9d281",
+          "1500": "9392067a",
+          "3000": "071f6f44"
+        }
       }
     }
   }

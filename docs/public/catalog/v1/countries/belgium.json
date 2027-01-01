@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-17T15:41:16.200Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "belgium",
     "iso2": "BE",
@@ -11,27 +11,67 @@
         "slug": "jupiler-pro-league",
         "name": "Jupiler Pro League",
         "hash": "93c1eb39",
-        "code": "BE"
+        "code": "BE",
+        "sizes": {
+          "64": "0c2c01b4",
+          "128": "e514e0ce",
+          "256": "88f9b202",
+          "700": "0a11c474",
+          "1500": "b2cec643",
+          "3000": "60963a70"
+        }
       },
       "challenger-pro-league": {
         "slug": "challenger-pro-league",
         "name": "Challenger Pro League",
-        "hash": "d74f9fca"
+        "hash": "d74f9fca",
+        "sizes": {
+          "64": "2d522050",
+          "128": "e3e5ea85",
+          "256": "bc8a2f5a",
+          "700": "a29a7df0",
+          "1500": "037650f3",
+          "3000": "54dde957"
+        }
       },
       "belgium-national-team": {
         "slug": "belgium-national-team",
         "name": "Belgium National Team",
-        "hash": "7eb3e80b"
+        "hash": "7eb3e80b",
+        "sizes": {
+          "64": "6ea3a8b4",
+          "128": "cf58a5e0",
+          "256": "28a4fd00",
+          "700": "51d98d15",
+          "1500": "fa9a5779",
+          "3000": "d86cdbf0"
+        }
       },
       "belgian-pro-league": {
         "slug": "belgian-pro-league",
         "name": "Belgian Pro League",
-        "hash": "af260e34"
+        "hash": "af260e34",
+        "sizes": {
+          "64": "fe0ec138",
+          "128": "015346f2",
+          "256": "f9a34a39",
+          "700": "1016173b",
+          "1500": "7e60399a",
+          "3000": "c0ac174d"
+        }
       },
       "belgian-cup": {
         "slug": "belgian-cup",
         "name": "Belgian Cup",
-        "hash": "9e6131c0"
+        "hash": "9e6131c0",
+        "sizes": {
+          "64": "f3674ba9",
+          "128": "96fa957a",
+          "256": "8d0a1477",
+          "700": "523dfaa9",
+          "1500": "0963fd36",
+          "3000": "ed3a9411"
+        }
       }
     },
     "clubs": {
@@ -39,337 +79,785 @@
         "slug": "anderlecht",
         "name": "RSC Anderlecht",
         "hash": "b94329d9",
-        "league": "jupiler-pro-league"
+        "league": "jupiler-pro-league",
+        "sizes": {
+          "64": "5db9736d",
+          "128": "8526a56f",
+          "256": "225ae34e",
+          "700": "6c79b99b",
+          "1500": "c417e19a",
+          "3000": "e451fea9"
+        }
       },
       "antwerp": {
         "slug": "antwerp",
         "name": "Royal Antwerp FC",
         "hash": "89e84f75",
-        "league": "jupiler-pro-league"
+        "league": "jupiler-pro-league",
+        "sizes": {
+          "64": "d58478c8",
+          "128": "819af876",
+          "256": "8f7b0701",
+          "700": "15f4d638",
+          "1500": "742342aa",
+          "3000": "05483f2a"
+        }
       },
       "cercle-brugge": {
         "slug": "cercle-brugge",
         "name": "Cercle Brugge KSV",
         "hash": "6419c71e",
-        "league": "jupiler-pro-league"
+        "league": "jupiler-pro-league",
+        "sizes": {
+          "64": "fa894bb6",
+          "128": "62b05d62",
+          "256": "ba969d8e",
+          "700": "4422b24b",
+          "1500": "d5fac54b",
+          "3000": "68c4e520"
+        }
       },
       "club-brugge": {
         "slug": "club-brugge",
         "name": "Club Brugge",
         "hash": "ad7d3798",
-        "league": "jupiler-pro-league"
+        "league": "jupiler-pro-league",
+        "sizes": {
+          "64": "941bf247",
+          "128": "92415e6c",
+          "256": "b8870937",
+          "700": "fd6c7f8b",
+          "1500": "d0728075",
+          "3000": "ecae31b3"
+        }
       },
       "genk": {
         "slug": "genk",
         "name": "KRC Genk",
         "hash": "c28e8502",
-        "league": "jupiler-pro-league"
+        "league": "jupiler-pro-league",
+        "sizes": {
+          "64": "69d3303b",
+          "128": "4c27aef7",
+          "256": "7f39c354",
+          "700": "c1ec310d",
+          "1500": "b8cbd189",
+          "3000": "bf2a557c"
+        }
       },
       "gent": {
         "slug": "gent",
         "name": "KAA Gent",
         "hash": "b32c5beb",
-        "league": "jupiler-pro-league"
+        "league": "jupiler-pro-league",
+        "sizes": {
+          "64": "e7a4c4a0",
+          "128": "b779f2af",
+          "256": "448b926f",
+          "700": "5e195555",
+          "1500": "ef1b017e",
+          "3000": "492ebf26"
+        }
       },
       "mechelen": {
         "slug": "mechelen",
         "name": "KV Mechelen",
         "hash": "d3df8905",
-        "league": "jupiler-pro-league"
+        "league": "jupiler-pro-league",
+        "sizes": {
+          "64": "91c1be60",
+          "128": "7e51198d",
+          "256": "78af1e3a",
+          "700": "93c47bc8",
+          "1500": "c4584292",
+          "3000": "d78e94e2"
+        }
       },
       "oud-heverlee-leuven": {
         "slug": "oud-heverlee-leuven",
         "name": "Oud-Heverlee Leuven",
         "hash": "5058093b",
-        "league": "jupiler-pro-league"
+        "league": "jupiler-pro-league",
+        "sizes": {
+          "64": "1fa58bc5",
+          "128": "c0cf897e",
+          "256": "fd625f06",
+          "700": "187c23dc",
+          "1500": "fdac6e80",
+          "3000": "511c56f1"
+        }
       },
       "raal-la-louviere": {
         "slug": "raal-la-louviere",
         "name": "RAAL La Louvière",
         "hash": "49dba7cc",
-        "league": "jupiler-pro-league"
+        "league": "jupiler-pro-league",
+        "sizes": {
+          "64": "d549f5c0",
+          "128": "1e655dd6",
+          "256": "9801fb4f",
+          "700": "749fada1",
+          "1500": "486d1ad0",
+          "3000": "b376f222"
+        }
       },
       "sint-truidense": {
         "slug": "sint-truidense",
         "name": "Sint-Truidense VV",
         "hash": "49b7c951",
-        "league": "jupiler-pro-league"
+        "league": "jupiler-pro-league",
+        "sizes": {
+          "64": "a2bb0b43",
+          "128": "56d1fb77",
+          "256": "1514d325",
+          "700": "87c68c5d",
+          "1500": "8f4afcf8",
+          "3000": "1daaac2f"
+        }
       },
       "charleroi": {
         "slug": "charleroi",
         "name": "Royal Charleroi S.C.",
         "hash": "753a5f31",
-        "league": "jupiler-pro-league"
+        "league": "jupiler-pro-league",
+        "sizes": {
+          "64": "9175aeba",
+          "128": "9747bd8a",
+          "256": "80e0448b",
+          "700": "ccd5fcfe",
+          "1500": "89c50afa",
+          "3000": "25856741"
+        }
       },
       "standard-liege": {
         "slug": "standard-liege",
         "name": "Standard Liège SL16 FC",
         "hash": "9e24459d",
-        "league": "jupiler-pro-league"
+        "league": "jupiler-pro-league",
+        "sizes": {
+          "64": "76864ae0",
+          "128": "5255a694",
+          "256": "ce182b3d",
+          "700": "4a39f4f8",
+          "1500": "b71a0f82",
+          "3000": "9c09e617"
+        }
       },
       "union-saint-gilloise": {
         "slug": "union-saint-gilloise",
         "name": "Union Saint-Gilloise",
         "hash": "50eea2a3",
-        "league": "jupiler-pro-league"
+        "league": "jupiler-pro-league",
+        "sizes": {
+          "64": "0e6520ae",
+          "128": "0de0075c",
+          "256": "a8fdde43",
+          "700": "a98a05dc",
+          "1500": "41e8808a",
+          "3000": "36d038ff"
+        }
       },
       "westerlo": {
         "slug": "westerlo",
         "name": "KVC Westerlo",
         "hash": "13e09113",
-        "league": "jupiler-pro-league"
+        "league": "jupiler-pro-league",
+        "sizes": {
+          "64": "df6706b5",
+          "128": "5f6e4f6c",
+          "256": "8b6b1595",
+          "700": "9de84c54",
+          "1500": "363758cb",
+          "3000": "eafe8b80"
+        }
       },
       "zulte-waregem": {
         "slug": "zulte-waregem",
         "name": "Zulte Waregem",
         "hash": "fcf32549",
-        "league": "jupiler-pro-league"
+        "league": "jupiler-pro-league",
+        "sizes": {
+          "64": "bb2b6da2",
+          "128": "49e6aae6",
+          "256": "14c3a83a",
+          "700": "1fdaa511",
+          "1500": "87c22016",
+          "3000": "6a3503cc"
+        }
       },
       "beveren": {
         "slug": "beveren",
         "name": "S.K. Beveren",
         "hash": "cdaec87f",
-        "league": "jupiler-pro-league"
+        "league": "jupiler-pro-league",
+        "sizes": {
+          "64": "af94a18b",
+          "128": "314730b5",
+          "256": "514e2330",
+          "700": "0004a58e",
+          "1500": "d6f8bdc8",
+          "3000": "686da081"
+        }
       },
       "kortrijk": {
         "slug": "kortrijk",
         "name": "KV Kortrijk",
         "hash": "53b58cc0",
-        "league": "jupiler-pro-league"
+        "league": "jupiler-pro-league",
+        "sizes": {
+          "64": "3552e2db",
+          "128": "09983019",
+          "256": "d0cc624c",
+          "700": "4bdae7b4",
+          "1500": "99ad9142",
+          "3000": "17e2a2fc"
+        }
       },
       "lommel": {
         "slug": "lommel",
         "name": "Lommel SK",
         "hash": "57d1670a",
-        "league": "jupiler-pro-league"
+        "league": "jupiler-pro-league",
+        "sizes": {
+          "64": "37a41719",
+          "128": "30d0c002",
+          "256": "882cfe93",
+          "700": "d86ab4fd",
+          "1500": "48ca3d90",
+          "3000": "722c5e7c"
+        }
       },
       "fcv-dender-eh": {
         "slug": "fcv-dender-eh",
         "name": "FCV Dender EH",
         "hash": "237a3edb",
-        "league": "challenger-pro-league"
+        "league": "challenger-pro-league",
+        "sizes": {
+          "64": "6b61ba86",
+          "128": "7bf5a30a",
+          "256": "a8285b32",
+          "700": "e913cbe3",
+          "1500": "48bf4ebb",
+          "3000": "a33944fe"
+        }
       },
       "beerschot-wilrijk": {
         "slug": "beerschot-wilrijk",
         "name": "Beerschot",
         "hash": "6204312f",
-        "league": "challenger-pro-league"
+        "league": "challenger-pro-league",
+        "sizes": {
+          "64": "40fc3c4a",
+          "128": "b52b7801",
+          "256": "cbb4c113",
+          "700": "c7026657",
+          "1500": "0e6e05e0",
+          "3000": "f5e15c2d"
+        }
       },
       "eupen": {
         "slug": "eupen",
         "name": "KAS Eupen",
         "hash": "612afd94",
-        "league": "challenger-pro-league"
+        "league": "challenger-pro-league",
+        "sizes": {
+          "64": "34adc050",
+          "128": "601c95b1",
+          "256": "b6e1fb1c",
+          "700": "ac1d5a4f",
+          "1500": "d7b5c7c4",
+          "3000": "bf58a905"
+        }
       },
       "seraing": {
         "slug": "seraing",
         "name": "RFC Seraing",
         "hash": "dac35194",
-        "league": "challenger-pro-league"
+        "league": "challenger-pro-league",
+        "sizes": {
+          "64": "9dfd5059",
+          "128": "d6d6dfd9",
+          "256": "66c21060",
+          "700": "7a5a591e",
+          "1500": "a0a7a145",
+          "3000": "067defac"
+        }
       },
       "rfc-liege": {
         "slug": "rfc-liege",
         "name": "RFC Liège",
         "hash": "9894b817",
-        "league": "challenger-pro-league"
+        "league": "challenger-pro-league",
+        "sizes": {
+          "64": "034988b2",
+          "128": "5f92aee4",
+          "256": "0ce16b33",
+          "700": "d4abcfe3",
+          "1500": "05db283c",
+          "3000": "7f88c96b"
+        }
       },
       "lokeren": {
         "slug": "lokeren",
         "name": "KSC Lokeren-Temse",
         "hash": "ad5fead8",
-        "league": "challenger-pro-league"
+        "league": "challenger-pro-league",
+        "sizes": {
+          "64": "5dc3b661",
+          "128": "cde63ccb",
+          "256": "1c65025c",
+          "700": "c39e76da",
+          "1500": "59bf9cdc",
+          "3000": "3858ed95"
+        }
       },
       "francs-borains": {
         "slug": "francs-borains",
         "name": "Royal Francs Borains",
         "hash": "3d378ee8",
-        "league": "challenger-pro-league"
+        "league": "challenger-pro-league",
+        "sizes": {
+          "64": "ae876f41",
+          "128": "9f9b894e",
+          "256": "e3b97415",
+          "700": "951e2d14",
+          "1500": "c45b39c1",
+          "3000": "93b66678"
+        }
       },
       "patro-eisden-maasmechelen": {
         "slug": "patro-eisden-maasmechelen",
         "name": "Patro Eisden Maasmechelen",
         "hash": "9a435ac1",
-        "league": "challenger-pro-league"
+        "league": "challenger-pro-league",
+        "sizes": {
+          "64": "95d9ffdb",
+          "128": "fbeae932",
+          "256": "4986ff4c",
+          "700": "cf392815",
+          "1500": "3b6d12a7",
+          "3000": "22933926"
+        }
       },
       "lierse": {
         "slug": "lierse",
         "name": "K. Lierse S.K.",
         "hash": "ed6eb1d2",
-        "league": "challenger-pro-league"
+        "league": "challenger-pro-league",
+        "sizes": {
+          "64": "a7677be8",
+          "128": "f768ea05",
+          "256": "5728ad3d",
+          "700": "e20a8711",
+          "1500": "29700772",
+          "3000": "28b1bdc6"
+        }
       },
       "virton": {
         "slug": "virton",
         "name": "Royal Excelsior Virton",
         "hash": "d5949b98",
-        "league": "challenger-pro-league"
+        "league": "challenger-pro-league",
+        "sizes": {
+          "64": "3731f53e",
+          "128": "8a029c87",
+          "256": "f544dd92",
+          "700": "21c1cab2",
+          "1500": "431db7dd",
+          "3000": "5618c55c"
+        }
       },
       "sporting-hasselt": {
         "slug": "sporting-hasselt",
         "name": "Sporting Hasselt",
         "hash": "43dfcecc",
-        "league": "challenger-pro-league"
+        "league": "challenger-pro-league",
+        "sizes": {
+          "64": "66a35c10",
+          "128": "e16ffeda",
+          "256": "7129a4b7",
+          "700": "7cd85c14",
+          "1500": "7eac9b82",
+          "3000": "8ab591f4"
+        }
       },
       "dessel": {
         "slug": "dessel",
         "name": "KFC Dessel Sport",
         "hash": "3583c565",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "e4c50b08",
+          "128": "4708db5c",
+          "256": "1207e9a5",
+          "700": "3d43e601",
+          "1500": "d86244a2",
+          "3000": "06b5bea7"
+        }
       },
       "oostende": {
         "slug": "oostende",
         "name": "KV Oostende",
         "hash": "8a929321",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "b8cbd960",
+          "128": "df1ccedf",
+          "256": "30ed8abf",
+          "700": "1de2a496",
+          "1500": "d84078cf",
+          "3000": "6133706d"
+        }
       },
       "rupel-boom": {
         "slug": "rupel-boom",
         "name": "K. Rupel Boom F.C.",
         "hash": "d49dfcf8",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "7383cacf",
+          "128": "cf69c94c",
+          "256": "10a3ad69",
+          "700": "674df67c",
+          "1500": "38f44e11",
+          "3000": "8819c091"
+        }
       },
       "rwd-molenbeek": {
         "slug": "rwd-molenbeek",
         "name": "RWDM Brussels",
         "hash": "ddba13b6",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "258a2e33",
+          "128": "b653a003",
+          "256": "dd000805",
+          "700": "8dc8a107",
+          "1500": "1fdcaf3e",
+          "3000": "4d2ac5e5"
+        }
       },
       "olympic-charleroi": {
         "slug": "olympic-charleroi",
         "name": "Olympic Charleroi",
         "hash": "1687c5ff",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "f3bd68d4",
+          "128": "22529231",
+          "256": "0790c6ef",
+          "700": "d2c9d11f",
+          "1500": "4e730509",
+          "3000": "8f406773"
+        }
       },
       "kmsk-deinze": {
         "slug": "kmsk-deinze",
         "name": "KMSK Deinze",
         "hash": "f26258ec",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "fbcde824",
+          "128": "4ae30418",
+          "256": "ed988291",
+          "700": "8e0755a2",
+          "1500": "e5924f62",
+          "3000": "f5cdcd6c"
+        }
       },
       "eendracht-wervik": {
         "slug": "eendracht-wervik",
         "name": "Eendracht Wervik",
         "hash": "0095d589",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "2ce8f61b",
+          "128": "c5be54d1",
+          "256": "ab60617b",
+          "700": "43efa96c",
+          "1500": "98fbdb3c",
+          "3000": "59016bc2"
+        }
       },
       "ksk-heist": {
         "slug": "ksk-heist",
         "league": "jupiler-pro-league",
         "name": "KSK Heist",
-        "hash": "e54569ba"
+        "hash": "e54569ba",
+        "sizes": {
+          "64": "23377f0b",
+          "128": "15f4deb4",
+          "256": "49d6d326",
+          "700": "b4218757",
+          "1500": "9e50cd18",
+          "3000": "103252bd"
+        }
       },
       "belisia-bilzen": {
         "slug": "belisia-bilzen",
         "league": "jupiler-pro-league",
         "name": "Belisia Bilzen",
-        "hash": "9cfca68c"
+        "hash": "9cfca68c",
+        "sizes": {
+          "64": "6eabb13b",
+          "128": "420a4dd0",
+          "256": "e3a778fc",
+          "700": "83cc756d",
+          "1500": "89cdbbe7",
+          "3000": "b652e012"
+        }
       },
       "kfc-houtvenne": {
         "slug": "kfc-houtvenne",
         "league": "jupiler-pro-league",
         "name": "KFC Houtvenne",
-        "hash": "2b1dd8f6"
+        "hash": "2b1dd8f6",
+        "sizes": {
+          "64": "16baf459",
+          "128": "277a4f04",
+          "256": "02f72400",
+          "700": "707bd153",
+          "1500": "54ed0d16",
+          "3000": "07b8ea57"
+        }
       },
       "krc-harelbeke": {
         "slug": "krc-harelbeke",
         "league": "jupiler-pro-league",
         "name": "KRC Harelbeke",
-        "hash": "a1ac95ba"
+        "hash": "a1ac95ba",
+        "sizes": {
+          "64": "df64ee23",
+          "128": "b733837f",
+          "256": "1eea53c4",
+          "700": "b4fd1128",
+          "1500": "991093b5",
+          "3000": "6da3b19d"
+        }
       },
       "kvv-thes-sport": {
         "slug": "kvv-thes-sport",
         "league": "jupiler-pro-league",
         "name": "KVV Thes Sport",
-        "hash": "d0de4333"
+        "hash": "d0de4333",
+        "sizes": {
+          "64": "abea844b",
+          "128": "c0760693",
+          "256": "1bb5355c",
+          "700": "39531c3b",
+          "1500": "66d82c70",
+          "3000": "74f11176"
+        }
       },
       "kvv-zelzate": {
         "slug": "kvv-zelzate",
         "league": "jupiler-pro-league",
         "name": "KVV Zelzate",
-        "hash": "084cdba2"
+        "hash": "084cdba2",
+        "sizes": {
+          "64": "b8a1dd63",
+          "128": "ecb162d7",
+          "256": "64995e8c",
+          "700": "9816d4bb",
+          "1500": "41115650",
+          "3000": "8145312f"
+        }
       },
       "mandel-united": {
         "slug": "mandel-united",
         "league": "jupiler-pro-league",
         "name": "Mandel United",
-        "hash": "5564847d"
+        "hash": "5564847d",
+        "sizes": {
+          "64": "57d902ce",
+          "128": "be67e7f3",
+          "256": "d9754ebb",
+          "700": "10fc6277",
+          "1500": "ec6910b5",
+          "3000": "12cb154f"
+        }
       },
       "sk-roeselare": {
         "slug": "sk-roeselare",
         "league": "jupiler-pro-league",
         "name": "SK Roeselare",
-        "hash": "0e8fd574"
+        "hash": "0e8fd574",
+        "sizes": {
+          "64": "01cbec3e",
+          "128": "7e5596a4",
+          "256": "ef92422c",
+          "700": "90d2dcf9",
+          "1500": "9847c6ba",
+          "3000": "ed4b733d"
+        }
       },
       "royal-knokke-fc": {
         "slug": "royal-knokke-fc",
         "league": "jupiler-pro-league",
         "name": "Royal Knokke FC",
-        "hash": "e3bf2970"
+        "hash": "e3bf2970",
+        "sizes": {
+          "64": "b227b497",
+          "128": "ad25ea2f",
+          "256": "7dfe0480",
+          "700": "dfc59498",
+          "1500": "6430618c",
+          "3000": "c799f0cc"
+        }
       },
       "krc-mechelen": {
         "slug": "krc-mechelen",
         "league": "jupiler-pro-league",
         "name": "KRC Mechelen",
-        "hash": "f3f132bd"
+        "hash": "f3f132bd",
+        "sizes": {
+          "64": "e05d4b7b",
+          "128": "3d79ae0c",
+          "256": "4e882d29",
+          "700": "21257b62",
+          "1500": "974346ad",
+          "3000": "dd2beabf"
+        }
       },
       "raec-mons": {
         "slug": "raec-mons",
         "league": "jupiler-pro-league",
         "name": "RAEC Mons",
-        "hash": "f518a341"
+        "hash": "f518a341",
+        "sizes": {
+          "64": "08be5f22",
+          "128": "179f4b9e",
+          "256": "0b2930c8",
+          "700": "990607c3",
+          "1500": "660f7b0d",
+          "3000": "c54a39bc"
+        }
       },
       "fc-wezel-sport": {
         "slug": "fc-wezel-sport",
         "league": "jupiler-pro-league",
         "name": "FC Wezel Sport",
-        "hash": "62078459"
+        "hash": "62078459",
+        "sizes": {
+          "64": "b593f0a2",
+          "128": "a1351214",
+          "256": "db438be0",
+          "700": "e7f81b4e",
+          "1500": "9f1878fb",
+          "3000": "1f7b667f"
+        }
       },
       "rsc-habay": {
         "slug": "rsc-habay",
         "league": "jupiler-pro-league",
         "name": "RSC Habay",
-        "hash": "a6bf7d01"
+        "hash": "a6bf7d01",
+        "sizes": {
+          "64": "9760c195",
+          "128": "7d530b35",
+          "256": "a6d4d989",
+          "700": "f29b1836",
+          "1500": "eab8e3c3",
+          "3000": "e2711451"
+        }
       },
       "tubize-braine": {
         "slug": "tubize-braine",
         "league": "jupiler-pro-league",
         "name": "Tubize-Braine",
-        "hash": "034406cd"
+        "hash": "034406cd",
+        "sizes": {
+          "64": "11e1ab55",
+          "128": "8ffab16e",
+          "256": "7525aa08",
+          "700": "9ec578a8",
+          "1500": "cb1ab8a6",
+          "3000": "d845587a"
+        }
       },
       "union-namur": {
         "slug": "union-namur",
         "league": "jupiler-pro-league",
         "name": "Union Namur",
-        "hash": "11386bd9"
+        "hash": "11386bd9",
+        "sizes": {
+          "64": "9615a09e",
+          "128": "205e9bf1",
+          "256": "f61e5115",
+          "700": "31d5f724",
+          "1500": "27bdf59b",
+          "3000": "3f9608dd"
+        }
       },
       "lyra-lierse": {
         "slug": "lyra-lierse",
         "league": "jupiler-pro-league",
         "name": "Lyra-Lierse",
-        "hash": "9fd374e9"
+        "hash": "9fd374e9",
+        "sizes": {
+          "64": "1f7ddf6d",
+          "128": "e46945af",
+          "256": "853db5e2",
+          "700": "04777c7f",
+          "1500": "55f08443",
+          "3000": "6ee1e92e"
+        }
       },
       "kvk-tienen": {
         "slug": "kvk-tienen",
         "league": "jupiler-pro-league",
         "name": "KVK Tienen",
-        "hash": "cf06ac02"
+        "hash": "cf06ac02",
+        "sizes": {
+          "64": "c73e56da",
+          "128": "f8e95135",
+          "256": "281c3119",
+          "700": "6d0bd43e",
+          "1500": "5eba14da",
+          "3000": "157b8079"
+        }
       },
       "ksv-bornem": {
         "slug": "ksv-bornem",
         "league": "jupiler-pro-league",
         "name": "KSV Bornem",
-        "hash": "eaeacd45"
+        "hash": "eaeacd45",
+        "sizes": {
+          "64": "c3e62dce",
+          "128": "b6270385",
+          "256": "8d53d237",
+          "700": "40fda837",
+          "1500": "5fa5ecb5",
+          "3000": "b7153824"
+        }
       },
       "kfc-sporting-sint-gillis-waas": {
         "slug": "kfc-sporting-sint-gillis-waas",
         "league": "jupiler-pro-league",
         "name": "KFC Sporting Sint-Gillis-Waas",
-        "hash": "72bfaa94"
+        "hash": "72bfaa94",
+        "sizes": {
+          "64": "498cb9c0",
+          "128": "df4992ea",
+          "256": "bd57f40c",
+          "700": "9c0c0fd6",
+          "1500": "77c0975c",
+          "3000": "89147b21"
+        }
       },
       "hoogstraten-vv": {
         "slug": "hoogstraten-vv",
         "league": "jupiler-pro-league",
         "name": "Hoogstraten VV",
-        "hash": "5e2ffe3f"
+        "hash": "5e2ffe3f",
+        "sizes": {
+          "64": "9b4d82fe",
+          "128": "7861243f",
+          "256": "7ab47daa",
+          "700": "d06ca057",
+          "1500": "bf065581",
+          "3000": "12895125"
+        }
       }
     }
   }

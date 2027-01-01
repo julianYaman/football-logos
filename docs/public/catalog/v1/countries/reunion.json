@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "reunion",
     "iso2": "RE",
@@ -11,7 +11,15 @@
         "slug": "reunion-national-team",
         "name": "Réunion National Team",
         "hash": "8aafffa7",
-        "code": "RE"
+        "code": "RE",
+        "sizes": {
+          "64": "01bde6c0",
+          "128": "458e2e8d",
+          "256": "cc4f8184",
+          "700": "b72d0443",
+          "1500": "a167973a",
+          "3000": "059186a4"
+        }
       }
     },
     "clubs": {
@@ -19,7 +27,15 @@
         "slug": "saint-pauloise-fc",
         "name": "Saint-Pauloise FC",
         "hash": "ceac8346",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "28a3ed76",
+          "128": "bb80b196",
+          "256": "3d9e043d",
+          "700": "364da1d9",
+          "1500": "986e7434",
+          "3000": "bc3b60ba"
+        }
       }
     }
   }

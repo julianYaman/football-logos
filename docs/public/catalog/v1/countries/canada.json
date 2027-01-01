@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T14:42:50.090Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "canada",
     "iso2": "CA",
@@ -11,12 +11,28 @@
         "slug": "canadian-premier-league",
         "name": "Canadian Premier League",
         "hash": "bd0e6f5e",
-        "code": "CA"
+        "code": "CA",
+        "sizes": {
+          "64": "a48372a6",
+          "128": "0f8d54a4",
+          "256": "9754c5aa",
+          "700": "72076b5f",
+          "1500": "d8802d74",
+          "3000": "32fd4ba4"
+        }
       },
       "canada-national-team": {
         "slug": "canada-national-team",
         "name": "Canada National Team",
-        "hash": "1ecbb8ed"
+        "hash": "1ecbb8ed",
+        "sizes": {
+          "64": "25ac2d3d",
+          "128": "60dcaaff",
+          "256": "4fb0854a",
+          "700": "05214b96",
+          "1500": "59961a8a",
+          "3000": "dd14725b"
+        }
       }
     },
     "clubs": {
@@ -24,85 +40,197 @@
         "slug": "forge",
         "name": "Forge",
         "hash": "e654e9e0",
-        "league": "canadian-premier-league"
+        "league": "canadian-premier-league",
+        "sizes": {
+          "64": "645f24d3",
+          "128": "6b7ca10b",
+          "256": "57dcc53c",
+          "700": "545033a5",
+          "1500": "d1cc1cec",
+          "3000": "bf7cb894"
+        }
       },
       "atletico-ottawa": {
         "slug": "atletico-ottawa",
         "name": "Atlético Ottawa",
         "hash": "0fefa489",
-        "league": "canadian-premier-league"
+        "league": "canadian-premier-league",
+        "sizes": {
+          "64": "1dbc786a",
+          "128": "2d871f7e",
+          "256": "8857cd30",
+          "700": "a5f3fa74",
+          "1500": "55618a5d",
+          "3000": "a91a1d87"
+        }
       },
       "cavalry": {
         "slug": "cavalry",
         "name": "Cavalry",
         "hash": "cd1685ba",
-        "league": "canadian-premier-league"
+        "league": "canadian-premier-league",
+        "sizes": {
+          "64": "fe721a2d",
+          "128": "b807d0f1",
+          "256": "4491359a",
+          "700": "40f0d3a9",
+          "1500": "3402930c",
+          "3000": "5696d093"
+        }
       },
       "hfx-wanderers": {
         "slug": "hfx-wanderers",
         "name": "HFX Wanderers",
         "hash": "f1fc7ef4",
-        "league": "canadian-premier-league"
+        "league": "canadian-premier-league",
+        "sizes": {
+          "64": "257017a9",
+          "128": "4a0c99dd",
+          "256": "d603428b",
+          "700": "14e06935",
+          "1500": "22a507bb",
+          "3000": "6b0baca9"
+        }
       },
       "pacific": {
         "slug": "pacific",
         "name": "Pacific",
         "hash": "39f6ce13",
-        "league": "canadian-premier-league"
+        "league": "canadian-premier-league",
+        "sizes": {
+          "64": "9519dc54",
+          "128": "874297b4",
+          "256": "71d0e02a",
+          "700": "86b6ee12",
+          "1500": "72557c97",
+          "3000": "8394ac73"
+        }
       },
       "vancouver-fc": {
         "slug": "vancouver-fc",
         "name": "Vancouver FC",
         "hash": "130006b5",
-        "league": "canadian-premier-league"
+        "league": "canadian-premier-league",
+        "sizes": {
+          "64": "a98305de",
+          "128": "2623e55c",
+          "256": "a922436f",
+          "700": "3677b9c2",
+          "1500": "ad14f77e",
+          "3000": "7632bc43"
+        }
       },
       "fc-supra-du-quebec": {
         "slug": "fc-supra-du-quebec",
         "name": "FC Supra du Québec",
         "hash": "5b6810d5",
-        "league": "canadian-premier-league"
+        "league": "canadian-premier-league",
+        "sizes": {
+          "64": "6bf979fb",
+          "128": "134f40de",
+          "256": "3d7a2a73",
+          "700": "483386fa",
+          "1500": "96acf54c",
+          "3000": "a002cb64"
+        }
       },
       "inter-toronto-fc": {
         "slug": "inter-toronto-fc",
         "name": "Inter Toronto FC",
         "hash": "ffb04867",
-        "league": "canadian-premier-league"
+        "league": "canadian-premier-league",
+        "sizes": {
+          "64": "6f6fe850",
+          "128": "b1042c3e",
+          "256": "3802ec33",
+          "700": "ddee78c4",
+          "1500": "e8757cef",
+          "3000": "e4469805"
+        }
       },
       "york-united": {
         "slug": "york-united",
         "name": "York United",
         "hash": "a6078d89",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "bbe0cda3",
+          "128": "52f7b3a5",
+          "256": "d8153988",
+          "700": "1cfdc74a",
+          "1500": "94d279e8",
+          "3000": "13c84580"
+        }
       },
       "valour": {
         "slug": "valour",
         "name": "Valour",
         "hash": "711c90c2",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "4f4a12d8",
+          "128": "239b48d0",
+          "256": "246e91f4",
+          "700": "30a3a2d2",
+          "1500": "1ce2d476",
+          "3000": "1255b3e3"
+        }
       },
       "calgary-wild-fc": {
         "slug": "calgary-wild-fc",
         "name": "Calgary Wild FC",
         "hash": "2c77557e",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "b97beef1",
+          "128": "e6b8ed5d",
+          "256": "77b5881c",
+          "700": "9201375d",
+          "1500": "9174332a",
+          "3000": "c27e6f78"
+        }
       },
       "halifax-tides-fc": {
         "slug": "halifax-tides-fc",
         "name": "Halifax Tides FC",
         "hash": "23b72414",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "be87443c",
+          "128": "7d65c317",
+          "256": "a7f980b1",
+          "700": "bc83e929",
+          "1500": "09b8f246",
+          "3000": "4d161eea"
+        }
       },
       "montreal-roses-fc": {
         "slug": "montreal-roses-fc",
         "league": "canadian-premier-league",
         "name": "Montréal Roses FC",
-        "hash": "844213a4"
+        "hash": "844213a4",
+        "sizes": {
+          "64": "7bea8af9",
+          "128": "a33c045a",
+          "256": "c518fd02",
+          "700": "5bf282fd",
+          "1500": "1e77c92a",
+          "3000": "79381966"
+        }
       },
       "vancouver-rise-fc": {
         "slug": "vancouver-rise-fc",
         "league": "canadian-premier-league",
         "name": "Vancouver Rise FC",
-        "hash": "3cc79031"
+        "hash": "3cc79031",
+        "sizes": {
+          "64": "60eb7331",
+          "128": "514f0438",
+          "256": "e4274c2f",
+          "700": "00446315",
+          "1500": "5c1be4dd",
+          "3000": "3e5b5015"
+        }
       }
     }
   }
