@@ -1,4 +1,5 @@
-import { parseVariants } from "./variants.js";
+import { fetchVariants } from "./variants.js";
+import { DEFAULT_CATALOG_URL } from "./catalog-url.js";
 import fallbackCatalog from "./catalog.fallback.json";
 import type { Catalog, LookupInput } from "./types.js";
 import {
@@ -12,8 +13,7 @@ import {
 } from "./resolve.js";
 
 let catalog: Catalog = fallbackCatalog as Catalog;
-let catalogBaseUrl =
-  "https://cdn.jsdelivr.net/gh/julianYaman/football-logos@main/catalog/v1";
+let catalogBaseUrl = DEFAULT_CATALOG_URL;
 let refreshTimer: ReturnType<typeof setInterval> | undefined;
 const DEFAULT_REFRESH_INTERVAL_MS = 24 * 60 * 60 * 1000;
 
@@ -136,7 +136,5 @@ export type { LogoVariants } from "./variants.js";
 /** Fetch color metadata on the server. Only the HTML detail page is requested. */
 export async function loadLogoVariants(input: Pick<LookupInput, "country" | "club">) {
   const { pagePath, slug } = resolveFootballLogo({ country: input.country, club: input.club });
-  const response = await fetch("https://football-logos.cc" + pagePath);
-  if (!response.ok) throw new Error(`Could not load ${pagePath} (HTTP ${response.status})`);
-  return parseVariants(await response.text(), pagePath, slug);
+  return fetchVariants(pagePath, slug);
 }

@@ -52,6 +52,11 @@
       "import": "./dist/index.js",
       "require": "./dist/index.cjs"
     },
+    "./lite": {
+      "types": "./dist/lite.d.ts",
+      "import": "./dist/lite.js",
+      "require": "./dist/lite.cjs"
+    },
     "./react": {
       "types": "./dist/react.d.ts",
       "import": "./dist/react.js",
@@ -79,6 +84,7 @@
   "types": "./dist/index.d.ts",
   "scripts": {
     "build": "tsup",
+    "check:lite": "node scripts/check-lite.mjs",
     "test": "vitest run",
     "test:watch": "vitest",
     "index-catalog": "node scripts/index-catalog.mjs",
@@ -120,6 +126,7 @@
     "@vitejs/plugin-vue": "^6.0.9",
     "@vue/test-utils": "^2.5.1",
     "astro": "^7.3.3",
+    "esbuild": "^0.27.2",
     "jsdom": "^30.1.0",
     "playwright": "^1.63.0",
     "react": "^19.1.1",
