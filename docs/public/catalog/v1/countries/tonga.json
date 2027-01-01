@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-09-20T07:45:35.461Z",
   "country": {
     "slug": "tonga",
     "iso2": "TO",
@@ -11,15 +11,7 @@
         "slug": "tonga-national-team",
         "name": "Tonga National Team",
         "hash": "79a8134d",
-        "code": "TO",
-        "sizes": {
-          "64": "38ee7fc6",
-          "128": "4dae3901",
-          "256": "a1608171",
-          "700": "90980f73",
-          "1500": "16c53565",
-          "3000": "cdd6d1c5"
-        }
+        "code": "TO"
       }
     },
     "clubs": {}

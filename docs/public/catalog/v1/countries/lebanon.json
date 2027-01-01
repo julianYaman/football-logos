@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-09-20T07:45:35.461Z",
   "country": {
     "slug": "lebanon",
     "iso2": "LB",
@@ -11,15 +11,7 @@
         "slug": "lebanon-national-team",
         "name": "Lebanon National Team",
         "hash": "2603a790",
-        "code": "LB",
-        "sizes": {
-          "64": "2906b921",
-          "128": "ae0805fe",
-          "256": "ec5acf33",
-          "700": "92afc4df",
-          "1500": "3b324821",
-          "3000": "1609efc6"
-        }
+        "code": "LB"
       }
     },
     "clubs": {}

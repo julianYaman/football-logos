@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-09-20T07:45:35.461Z",
   "country": {
     "slug": "cameroon",
     "iso2": "CM",
@@ -11,28 +11,12 @@
         "slug": "cameroon-national-team",
         "name": "Cameroon National Team",
         "hash": "60645beb",
-        "code": "CM",
-        "sizes": {
-          "64": "5d501901",
-          "128": "a742709e",
-          "256": "4985f1e1",
-          "700": "6b284548",
-          "1500": "7d44c538",
-          "3000": "f792d90d"
-        }
+        "code": "CM"
       },
       "cameroonian-football-federation": {
         "slug": "cameroonian-football-federation",
         "name": "Cameroonian Football Federation",
-        "hash": "13e6ef39",
-        "sizes": {
-          "64": "2368f847",
-          "128": "604d3105",
-          "256": "5c701123",
-          "700": "ad57d79e",
-          "1500": "8621e212",
-          "3000": "23fdb31a"
-        }
+        "hash": "13e6ef39"
       }
     },
     "clubs": {}

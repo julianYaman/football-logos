@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-09-20T07:45:35.461Z",
   "country": {
     "slug": "slovakia",
     "iso2": "SK",
@@ -11,28 +11,12 @@
         "slug": "slovak-first-football-league",
         "name": "Slovak First Football League",
         "hash": "8b39d081",
-        "code": "SK",
-        "sizes": {
-          "64": "3c7cd9aa",
-          "128": "c872e6c3",
-          "256": "9e47f62c",
-          "700": "a99a3f18",
-          "1500": "14ba18d9",
-          "3000": "d40a69c4"
-        }
+        "code": "SK"
       },
       "slovakia-national-team": {
         "slug": "slovakia-national-team",
         "name": "Slovakia National Team",
-        "hash": "02dd9aa5",
-        "sizes": {
-          "64": "ae7af9fe",
-          "128": "7fe4b979",
-          "256": "59718f80",
-          "700": "e89e1c42",
-          "1500": "58062337",
-          "3000": "a8434d0c"
-        }
+        "hash": "02dd9aa5"
       }
     },
     "clubs": {
@@ -40,267 +24,115 @@
         "slug": "dunajska-streda",
         "name": "Dunajská Streda",
         "hash": "f1c05ef8",
-        "league": "slovak-first-football-league",
-        "sizes": {
-          "64": "1e6bf53f",
-          "128": "3ce6cfdf",
-          "256": "050878f4",
-          "700": "7d97e053",
-          "1500": "ad1222f7",
-          "3000": "df9ad9d4"
-        }
+        "league": "slovak-first-football-league"
       },
       "komarno": {
         "slug": "komarno",
         "name": "Komárno",
         "hash": "b6ca1a1b",
-        "league": "slovak-first-football-league",
-        "sizes": {
-          "64": "3d607815",
-          "128": "0a52abae",
-          "256": "85017d71",
-          "700": "8471d924",
-          "1500": "2699a20f",
-          "3000": "5ed830d5"
-        }
+        "league": "slovak-first-football-league"
       },
       "kosice": {
         "slug": "kosice",
         "name": "Košice",
         "hash": "3f0f4b67",
-        "league": "slovak-first-football-league",
-        "sizes": {
-          "64": "49e7bbc4",
-          "128": "b7ac05a0",
-          "256": "a496b024",
-          "700": "1129ae56",
-          "1500": "5a557f3d",
-          "3000": "ad4567d2"
-        }
+        "league": "slovak-first-football-league"
       },
       "zemplin-michalovce": {
         "slug": "zemplin-michalovce",
         "name": "Zemplín Michalovce",
         "hash": "8d06476c",
-        "league": "slovak-first-football-league",
-        "sizes": {
-          "64": "a28e442f",
-          "128": "a508b161",
-          "256": "7f9810fc",
-          "700": "5911d7b1",
-          "1500": "a0dfbe54",
-          "3000": "6ddbcc92"
-        }
+        "league": "slovak-first-football-league"
       },
       "podbrezova": {
         "slug": "podbrezova",
         "name": "Podbrezová",
         "hash": "0b3453a7",
-        "league": "slovak-first-football-league",
-        "sizes": {
-          "64": "a2b7c949",
-          "128": "15ce9d2c",
-          "256": "4680a117",
-          "700": "df0ed50c",
-          "1500": "0a15ed85",
-          "3000": "fd5206ab"
-        }
+        "league": "slovak-first-football-league"
       },
       "ruzomberok": {
         "slug": "ruzomberok",
         "name": "MFK Ružomberok",
         "hash": "2ed8ca38",
-        "league": "slovak-first-football-league",
-        "sizes": {
-          "64": "d46d7acc",
-          "128": "150c2a5a",
-          "256": "962fa331",
-          "700": "6c10c942",
-          "1500": "6afbc797",
-          "3000": "da00cda5"
-        }
+        "league": "slovak-first-football-league"
       },
       "s-bratislava": {
         "slug": "s-bratislava",
         "name": "Slovan Bratislava",
         "hash": "7ff3b71c",
-        "league": "slovak-first-football-league",
-        "sizes": {
-          "64": "b5d6d5f2",
-          "128": "5b7ae09e",
-          "256": "dd35f4ab",
-          "700": "2c8ce08e",
-          "1500": "506a4949",
-          "3000": "776d5c24"
-        }
+        "league": "slovak-first-football-league"
       },
       "skalica": {
         "slug": "skalica",
         "name": "Skalica",
         "hash": "c7a7c7e7",
-        "league": "slovak-first-football-league",
-        "sizes": {
-          "64": "bf9f8c8b",
-          "128": "87841e20",
-          "256": "ea61f49f",
-          "700": "f12bd1be",
-          "1500": "ddbd66d8",
-          "3000": "b1a7e9df"
-        }
+        "league": "slovak-first-football-league"
       },
       "spartak-trnava": {
         "slug": "spartak-trnava",
         "name": "Spartak Trnava",
         "hash": "839f4cf3",
-        "league": "slovak-first-football-league",
-        "sizes": {
-          "64": "46d921f3",
-          "128": "5499d64a",
-          "256": "e8ae97ee",
-          "700": "f754f2ce",
-          "1500": "3ebabb91",
-          "3000": "d766a183"
-        }
+        "league": "slovak-first-football-league"
       },
       "trencin": {
         "slug": "trencin",
         "name": "Trenčín",
         "hash": "86f029a9",
-        "league": "slovak-first-football-league",
-        "sizes": {
-          "64": "f42dfc8f",
-          "128": "ddfe71e1",
-          "256": "4e5193d1",
-          "700": "be2a8106",
-          "1500": "ad5bfeb9",
-          "3000": "8a3cbee6"
-        }
+        "league": "slovak-first-football-league"
       },
       "zilina": {
         "slug": "zilina",
         "name": "Žilina",
         "hash": "0384a246",
-        "league": "slovak-first-football-league",
-        "sizes": {
-          "64": "80f91c94",
-          "128": "1a107628",
-          "256": "12bda08d",
-          "700": "e6b35831",
-          "1500": "e7a3d866",
-          "3000": "588a2eb0"
-        }
+        "league": "slovak-first-football-league"
       },
       "dukla-banska-bystrica": {
         "slug": "dukla-banska-bystrica",
         "name": "Dukla Banská Bystrica",
         "hash": "622d8b2f",
-        "league": "slovak-first-football-league",
-        "sizes": {
-          "64": "a077d2c3",
-          "128": "d4e55e16",
-          "256": "54e2be29",
-          "700": "73a45fe3",
-          "1500": "7084f6a9",
-          "3000": "f2c9595c"
-        }
+        "league": "slovak-first-football-league"
       },
       "nitra": {
         "slug": "nitra",
         "name": "Nitra",
         "hash": "959bfb3c",
-        "league": "",
-        "sizes": {
-          "64": "b22bc125",
-          "128": "10f13f53",
-          "256": "6703eb4c",
-          "700": "904ea517",
-          "1500": "a13975c0",
-          "3000": "cd0e81c8"
-        }
+        "league": ""
       },
       "pohronie": {
         "slug": "pohronie",
         "name": "Pohronie",
         "hash": "ff915774",
-        "league": "",
-        "sizes": {
-          "64": "70adfcfa",
-          "128": "2df1edbd",
-          "256": "3d8db451",
-          "700": "ff5a2d7d",
-          "1500": "4a471f5a",
-          "3000": "aaac7a23"
-        }
+        "league": ""
       },
       "puchov": {
         "slug": "puchov",
         "name": "MSK Púchov",
         "hash": "1bdcdb86",
-        "league": "",
-        "sizes": {
-          "64": "fec7edaa",
-          "128": "63e3381d",
-          "256": "ebab53b8",
-          "700": "dd6c4125",
-          "1500": "0e30b25e",
-          "3000": "8138848d"
-        }
+        "league": ""
       },
       "sered": {
         "slug": "sered",
         "name": "ŠKF Sereď",
         "hash": "2192d0e5",
-        "league": "",
-        "sizes": {
-          "64": "991d6495",
-          "128": "743fd66c",
-          "256": "8638807a",
-          "700": "03ccb206",
-          "1500": "7c4bb9c3",
-          "3000": "0ac39ff0"
-        }
+        "league": ""
       },
       "spartak-myjava": {
         "slug": "spartak-myjava",
         "name": "Spartak Myjava",
         "hash": "146bcad6",
-        "league": "",
-        "sizes": {
-          "64": "ae55a9d2",
-          "128": "d5dc1ae1",
-          "256": "0e9cc6cf",
-          "700": "f281f043",
-          "1500": "a081d4c5",
-          "3000": "458921f6"
-        }
+        "league": ""
       },
       "tatran": {
         "slug": "tatran",
         "name": "Tatran",
         "hash": "c46a8807",
-        "league": "",
-        "sizes": {
-          "64": "45a9693e",
-          "128": "47e4dc98",
-          "256": "92319eca",
-          "700": "f5229cb4",
-          "1500": "8083cfab",
-          "3000": "a62a90ab"
-        }
+        "league": ""
       },
       "zlate-moravce": {
         "slug": "zlate-moravce",
         "name": "ViOn Zlaté Moravce",
         "hash": "492a36db",
-        "league": "",
-        "sizes": {
-          "64": "4e7bf76a",
-          "128": "26e4d10c",
-          "256": "d7885b8e",
-          "700": "07d17e79",
-          "1500": "66c3057c",
-          "3000": "d239d956"
-        }
+        "league": ""
       }
     }
   }

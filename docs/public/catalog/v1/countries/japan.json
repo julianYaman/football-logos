@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-12-17T12:36:10.723Z",
   "country": {
     "slug": "japan",
     "iso2": "JP",
@@ -11,67 +11,27 @@
         "slug": "j-league",
         "name": "J1 League",
         "hash": "337e64b4",
-        "code": "JP",
-        "sizes": {
-          "64": "d7c8514a",
-          "128": "887efa55",
-          "256": "2f1a2128",
-          "700": "47f49cf3",
-          "1500": "53f17469",
-          "3000": "a924e7dd"
-        }
+        "code": "JP"
       },
       "j2-league": {
         "slug": "j2-league",
         "name": "J2 League",
-        "hash": "89069c7e",
-        "sizes": {
-          "64": "58112a95",
-          "128": "85f74f1f",
-          "256": "7aee2ee3",
-          "700": "feea1c25",
-          "1500": "27ee7754",
-          "3000": "09910c77"
-        }
+        "hash": "89069c7e"
       },
       "j3-league": {
         "slug": "j3-league",
         "name": "J3 League",
-        "hash": "20fb8229",
-        "sizes": {
-          "64": "53f4ceed",
-          "128": "01c4d754",
-          "256": "51b0d1b9",
-          "700": "7bf07b88",
-          "1500": "86a9280c",
-          "3000": "fbc0d7d5"
-        }
+        "hash": "20fb8229"
       },
       "japan-national-team": {
         "slug": "japan-national-team",
         "name": "Japan National Team",
-        "hash": "2aebfdef",
-        "sizes": {
-          "64": "873d5cb6",
-          "128": "1322fb78",
-          "256": "f37cca5f",
-          "700": "0783a9e9",
-          "1500": "d5f74c77",
-          "3000": "27350985"
-        }
+        "hash": "2aebfdef"
       },
       "japan-football-league": {
         "slug": "japan-football-league",
         "name": "Japan Football League",
-        "hash": "9bb53bed",
-        "sizes": {
-          "64": "aa3881da",
-          "128": "6e4d2645",
-          "256": "8c90f2c8",
-          "700": "94a235d1",
-          "1500": "ea0b3076",
-          "3000": "13abcd30"
-        }
+        "hash": "9bb53bed"
       }
     },
     "clubs": {
@@ -79,953 +39,409 @@
         "slug": "kashima-antlers",
         "name": "Kashima Antlers",
         "hash": "8a7ef9b6",
-        "league": "j-league",
-        "sizes": {
-          "64": "99119074",
-          "128": "8dcb046a",
-          "256": "5c8392b8",
-          "700": "7ee531fd",
-          "1500": "de45cca0",
-          "3000": "ae340ce6"
-        }
+        "league": "j-league"
       },
       "kashiwa-reysol": {
         "slug": "kashiwa-reysol",
         "name": "Kashiwa Reysol",
         "hash": "4e97ae65",
-        "league": "j-league",
-        "sizes": {
-          "64": "03ad59c5",
-          "128": "e3bbeb8e",
-          "256": "73fbf857",
-          "700": "59e5bcd0",
-          "1500": "e255bdde",
-          "3000": "687c554b"
-        }
+        "league": "j-league"
       },
       "kyoto-sanga": {
         "slug": "kyoto-sanga",
         "name": "Kyoto Sanga",
         "hash": "52b9c7e9",
-        "league": "j-league",
-        "sizes": {
-          "64": "e9f28693",
-          "128": "bc7dbbf3",
-          "256": "664c65da",
-          "700": "f4a1658b",
-          "1500": "3bd6a21f",
-          "3000": "6cb1a73e"
-        }
+        "league": "j-league"
       },
       "urawa-reds": {
         "slug": "urawa-reds",
         "name": "Urawa Reds",
         "hash": "255e38d4",
-        "league": "j-league",
-        "sizes": {
-          "64": "9892ef90",
-          "128": "e1278b46",
-          "256": "a663b0d2",
-          "700": "698cd218",
-          "1500": "70460168",
-          "3000": "663a3723"
-        }
+        "league": "j-league"
       },
       "sanfrecce-hiroshima": {
         "slug": "sanfrecce-hiroshima",
         "name": "Sanfrecce Hiroshima",
         "hash": "58899603",
-        "league": "j-league",
-        "sizes": {
-          "64": "da40515b",
-          "128": "aac576aa",
-          "256": "f7066470",
-          "700": "4f29f21d",
-          "1500": "36b86019",
-          "3000": "9c01ed1a"
-        }
+        "league": "j-league"
       },
       "vissel-kobe": {
         "slug": "vissel-kobe",
         "name": "Vissel Kobe",
         "hash": "c4083472",
-        "league": "j-league",
-        "sizes": {
-          "64": "8892e156",
-          "128": "716a4a68",
-          "256": "02a99f8c",
-          "700": "120262d1",
-          "1500": "78a25829",
-          "3000": "4a9289e9"
-        }
+        "league": "j-league"
       },
       "kawasaki-frontale": {
         "slug": "kawasaki-frontale",
         "name": "Kawasaki Frontale",
         "hash": "e6589bb5",
-        "league": "j-league",
-        "sizes": {
-          "64": "94f9ff96",
-          "128": "5c8d785c",
-          "256": "8dff32df",
-          "700": "255feaf7",
-          "1500": "b159e593",
-          "3000": "0c8c2c31"
-        }
+        "league": "j-league"
       },
       "cerezo-osaka": {
         "slug": "cerezo-osaka",
         "name": "Cerezo Osaka",
         "hash": "9d03f592",
-        "league": "j-league",
-        "sizes": {
-          "64": "4c76f1c0",
-          "128": "74317d9e",
-          "256": "b24b0f1f",
-          "700": "9bb1ad73",
-          "1500": "413c603e",
-          "3000": "2b88e366"
-        }
+        "league": "j-league"
       },
       "machida-zelvia": {
         "slug": "machida-zelvia",
         "name": "Machida Zelvia",
         "hash": "8c1d555c",
-        "league": "j-league",
-        "sizes": {
-          "64": "92c5529c",
-          "128": "886c897d",
-          "256": "52b40d44",
-          "700": "f135da8c",
-          "1500": "f9a79050",
-          "3000": "2198d7f0"
-        }
+        "league": "j-league"
       },
       "shimizu-s-pulse": {
         "slug": "shimizu-s-pulse",
         "name": "Shimizu S-Pulse",
         "hash": "603b19ef",
-        "league": "j-league",
-        "sizes": {
-          "64": "3d08532b",
-          "128": "da2a536c",
-          "256": "5d20a393",
-          "700": "1a4f7e4d",
-          "1500": "df8c7d9d",
-          "3000": "201dee96"
-        }
+        "league": "j-league"
       },
       "avispa-fukuoka": {
         "slug": "avispa-fukuoka",
         "name": "Avispa Fukuoka",
         "hash": "62b97f21",
-        "league": "j-league",
-        "sizes": {
-          "64": "3fb48592",
-          "128": "965dc850",
-          "256": "29a8870a",
-          "700": "327cc602",
-          "1500": "8cc27058",
-          "3000": "5dfcc044"
-        }
+        "league": "j-league"
       },
       "gamba-osaka": {
         "slug": "gamba-osaka",
         "name": "Gamba Osaka",
         "hash": "9d303e05",
-        "league": "j-league",
-        "sizes": {
-          "64": "13455d1b",
-          "128": "412cf125",
-          "256": "3c641b15",
-          "700": "f6fa6694",
-          "1500": "d0a83b2e",
-          "3000": "076d9e5f"
-        }
+        "league": "j-league"
       },
       "fagiano-okayama": {
         "slug": "fagiano-okayama",
         "name": "Fagiano Okayama",
         "hash": "7b703037",
-        "league": "j-league",
-        "sizes": {
-          "64": "71498843",
-          "128": "c187b665",
-          "256": "1a26e88d",
-          "700": "12f1921d",
-          "1500": "5c0a361c",
-          "3000": "f0e6aef1"
-        }
+        "league": "j-league"
       },
       "tokyo-verdy": {
         "slug": "tokyo-verdy",
         "name": "Tokyo Verdy",
         "hash": "76aa8899",
-        "league": "j-league",
-        "sizes": {
-          "64": "29cfa7c6",
-          "128": "68d724d4",
-          "256": "76482cf5",
-          "700": "5cd53c44",
-          "1500": "b8a5862e",
-          "3000": "84888f3e"
-        }
+        "league": "j-league"
       },
       "nagoya-grampus": {
         "slug": "nagoya-grampus",
         "name": "Nagoya Grampus",
         "hash": "627e921e",
-        "league": "j-league",
-        "sizes": {
-          "64": "146ac574",
-          "128": "6cc9eb39",
-          "256": "a6b8f2a5",
-          "700": "54cb7a88",
-          "1500": "8571af46",
-          "3000": "a89ed687"
-        }
+        "league": "j-league"
       },
       "fc-tokyo": {
         "slug": "fc-tokyo",
         "name": "FC Tokyo",
         "hash": "ed5e5480",
-        "league": "j-league",
-        "sizes": {
-          "64": "3d5d763a",
-          "128": "8b6cbd80",
-          "256": "4b2237cc",
-          "700": "e10a99ff",
-          "1500": "79807f51",
-          "3000": "8ca78964"
-        }
+        "league": "j-league"
       },
       "yokohama-f-marinos": {
         "slug": "yokohama-f-marinos",
         "name": "Yokohama F. Marinos",
         "hash": "85e43725",
-        "league": "j-league",
-        "sizes": {
-          "64": "4a9192f0",
-          "128": "53ecbf10",
-          "256": "0b048f68",
-          "700": "c6558284",
-          "1500": "662b800d",
-          "3000": "96897b51"
-        }
+        "league": "j-league"
       },
       "mito-hollyhock": {
         "slug": "mito-hollyhock",
         "name": "Mito HollyHock",
         "hash": "ee62dfd7",
-        "league": "j-league",
-        "sizes": {
-          "64": "ca36d9ae",
-          "128": "9b0915ea",
-          "256": "137a97b5",
-          "700": "dfd317d4",
-          "1500": "c21152aa",
-          "3000": "6980ad6a"
-        }
+        "league": "j-league"
       },
       "jef-united-chiba": {
         "slug": "jef-united-chiba",
         "name": "JEF United Chiba",
         "hash": "e9853e90",
-        "league": "j-league",
-        "sizes": {
-          "64": "2f334567",
-          "128": "afeb84c0",
-          "256": "25a8ea4f",
-          "700": "8e6577ba",
-          "1500": "5394b1ee",
-          "3000": "432e4f1a"
-        }
+        "league": "j-league"
       },
       "v-varen-nagasaki": {
         "slug": "v-varen-nagasaki",
         "name": "V-Varen Nagasaki",
         "hash": "561bc3bc",
-        "league": "j-league",
-        "sizes": {
-          "64": "cf3f6cc7",
-          "128": "30f58fa8",
-          "256": "b3a0794c",
-          "700": "c18035e7",
-          "1500": "54cbde87",
-          "3000": "62dc037f"
-        }
+        "league": "j-league"
       },
       "tokushima-vortis": {
         "slug": "tokushima-vortis",
         "name": "Tokushima Vortis",
         "hash": "3fc226c4",
-        "league": "j2-league",
-        "sizes": {
-          "64": "bc018c0f",
-          "128": "60bca3d2",
-          "256": "a229014f",
-          "700": "d676026b",
-          "1500": "c66b4a7c",
-          "3000": "525e2aee"
-        }
+        "league": "j2-league"
       },
       "oita-trinita": {
         "slug": "oita-trinita",
         "name": "Oita Trinita",
         "hash": "5936eb5a",
-        "league": "j2-league",
-        "sizes": {
-          "64": "a394ad26",
-          "128": "7a0fa87c",
-          "256": "eb495841",
-          "700": "d96a20e1",
-          "1500": "b1a9acd7",
-          "3000": "a77a1e8d"
-        }
+        "league": "j2-league"
       },
       "shonan-bellmare": {
         "slug": "shonan-bellmare",
         "name": "Shonan Bellmare",
         "hash": "b81c4e13",
-        "league": "j2-league",
-        "sizes": {
-          "64": "780937fe",
-          "128": "c0318e11",
-          "256": "72d7acfd",
-          "700": "95567ae3",
-          "1500": "df7f4c93",
-          "3000": "125bc82a"
-        }
+        "league": "j2-league"
       },
       "albirex-niigata": {
         "slug": "albirex-niigata",
         "name": "Albirex Niigata",
         "hash": "c76b3101",
-        "league": "j2-league",
-        "sizes": {
-          "64": "c1eb9fa5",
-          "128": "ecea6902",
-          "256": "2f1f5a11",
-          "700": "b78bd144",
-          "1500": "5f1c3ce4",
-          "3000": "807d0689"
-        }
+        "league": "j2-league"
       },
       "yokohama-fc": {
         "slug": "yokohama-fc",
         "name": "Yokohama FC",
         "hash": "71c92da8",
-        "league": "j2-league",
-        "sizes": {
-          "64": "c3a3c2fb",
-          "128": "da6e8eab",
-          "256": "9a93728f",
-          "700": "2c2b9976",
-          "1500": "41d73286",
-          "3000": "ad2a5b49"
-        }
+        "league": "j2-league"
       },
       "hokkaido-consadole-sapporo": {
         "slug": "hokkaido-consadole-sapporo",
         "name": "Hokkaido Consadole Sapporo",
         "hash": "4ab71df9",
-        "league": "j2-league",
-        "sizes": {
-          "64": "e0125af5",
-          "128": "7cecc508",
-          "256": "4e84c952",
-          "700": "0c177d98",
-          "1500": "e19c9905",
-          "3000": "3c24ce57"
-        }
+        "league": "j2-league"
       },
       "vanraure-hachinohe": {
         "slug": "vanraure-hachinohe",
         "name": "Vanraure Hachinohe",
         "hash": "1d2b8e63",
-        "league": "j2-league",
-        "sizes": {
-          "64": "c58bd4bd",
-          "128": "7c654a4f",
-          "256": "513888ef",
-          "700": "61632c0f",
-          "1500": "b5ac013c",
-          "3000": "945561ac"
-        }
+        "league": "j2-league"
       },
       "vegalta-sendai": {
         "slug": "vegalta-sendai",
         "name": "Vegalta Sendai",
         "hash": "1b77749f",
-        "league": "j2-league",
-        "sizes": {
-          "64": "e02ab37a",
-          "128": "a6fa4990",
-          "256": "07a72e57",
-          "700": "65a552bb",
-          "1500": "93f6b9d4",
-          "3000": "d1b3640f"
-        }
+        "league": "j2-league"
       },
       "blaublitz-akita": {
         "slug": "blaublitz-akita",
         "name": "Blaublitz Akita",
         "hash": "07e389d9",
-        "league": "j2-league",
-        "sizes": {
-          "64": "d681b438",
-          "128": "a0ef30f6",
-          "256": "0f9e855e",
-          "700": "1a9a68f3",
-          "1500": "a3599cc0",
-          "3000": "fdf8b1f6"
-        }
+        "league": "j2-league"
       },
       "montedio-yamagata": {
         "slug": "montedio-yamagata",
         "name": "Montedio Yamagata",
         "hash": "b9f9ac60",
-        "league": "j2-league",
-        "sizes": {
-          "64": "f8e2187a",
-          "128": "a4a8b22d",
-          "256": "da848464",
-          "700": "1e2997be",
-          "1500": "e9194aae",
-          "3000": "eecd255c"
-        }
+        "league": "j2-league"
       },
       "iwaki-fc": {
         "slug": "iwaki-fc",
         "name": "Iwaki FC",
         "hash": "67aeb2a1",
-        "league": "j2-league",
-        "sizes": {
-          "64": "12604a55",
-          "128": "15d8eaf4",
-          "256": "1f91d16f",
-          "700": "07f824d0",
-          "1500": "b64ee1fa",
-          "3000": "eb85eeb2"
-        }
+        "league": "j2-league"
       },
       "tochigi-city": {
         "slug": "tochigi-city",
         "name": "Tochigi City",
         "hash": "f9c8d448",
-        "league": "j2-league",
-        "sizes": {
-          "64": "43a8972a",
-          "128": "da3760e2",
-          "256": "7490f23d",
-          "700": "28583db9",
-          "1500": "b829f89f",
-          "3000": "2244d67b"
-        }
+        "league": "j2-league"
       },
       "rb-omiya-ardija": {
         "slug": "rb-omiya-ardija",
         "name": "RB Omiya Ardija",
         "hash": "7566a859",
-        "league": "j2-league",
-        "sizes": {
-          "64": "2101a70d",
-          "128": "b97388fc",
-          "256": "57aaaf9f",
-          "700": "1ff9d862",
-          "1500": "bd856707",
-          "3000": "d1b84715"
-        }
+        "league": "j2-league"
       },
       "ventforet-kofu": {
         "slug": "ventforet-kofu",
         "name": "Ventforet Kofu",
         "hash": "36f8e096",
-        "league": "j2-league",
-        "sizes": {
-          "64": "accd4087",
-          "128": "c6b7979c",
-          "256": "b962f0ba",
-          "700": "ffdda54e",
-          "1500": "c2505058",
-          "3000": "06fc3b91"
-        }
+        "league": "j2-league"
       },
       "kataller-toyama": {
         "slug": "kataller-toyama",
         "name": "Kataller Toyama",
         "hash": "a6d66404",
-        "league": "j2-league",
-        "sizes": {
-          "64": "1acc875f",
-          "128": "902c9a07",
-          "256": "0b2807c9",
-          "700": "a0a764fa",
-          "1500": "8472ff2a",
-          "3000": "81341565"
-        }
+        "league": "j2-league"
       },
       "jubilo-iwata": {
         "slug": "jubilo-iwata",
         "name": "Jubilo Iwata",
         "hash": "1479db89",
-        "league": "j2-league",
-        "sizes": {
-          "64": "3ec6d1b1",
-          "128": "5feb6f00",
-          "256": "504e3128",
-          "700": "e860eeca",
-          "1500": "4f58f1e8",
-          "3000": "c536e610"
-        }
+        "league": "j2-league"
       },
       "fujieda-myfc": {
         "slug": "fujieda-myfc",
         "name": "Fujieda MYFC",
         "hash": "3bfe1b70",
-        "league": "j2-league",
-        "sizes": {
-          "64": "ac17ede6",
-          "128": "f8e47024",
-          "256": "6d519775",
-          "700": "ef14daea",
-          "1500": "c5ebb4da",
-          "3000": "68afafb7"
-        }
+        "league": "j2-league"
       },
       "fc-imabari": {
         "slug": "fc-imabari",
         "name": "FC Imabari",
         "hash": "58917656",
-        "league": "j2-league",
-        "sizes": {
-          "64": "54aa904d",
-          "128": "a8032469",
-          "256": "b7cd702b",
-          "700": "7e321273",
-          "1500": "17cf25ab",
-          "3000": "df90943c"
-        }
+        "league": "j2-league"
       },
       "sagan-tosu": {
         "slug": "sagan-tosu",
         "name": "Sagan Tosu",
         "hash": "59e9afd8",
-        "league": "j2-league",
-        "sizes": {
-          "64": "d9162548",
-          "128": "126a127f",
-          "256": "4d523eb9",
-          "700": "bda547a7",
-          "1500": "84a3337d",
-          "3000": "9fbe055c"
-        }
+        "league": "j2-league"
       },
       "tegevajaro-miyazaki": {
         "slug": "tegevajaro-miyazaki",
         "name": "Tegevajaro Miyazaki",
         "hash": "3050de72",
-        "league": "j2-league",
-        "sizes": {
-          "64": "801fa0d7",
-          "128": "38847587",
-          "256": "61b03458",
-          "700": "9bfab7b0",
-          "1500": "43f94984",
-          "3000": "16ef9c9c"
-        }
+        "league": "j2-league"
       },
       "fukushima-united": {
         "slug": "fukushima-united",
         "name": "Fukushima United FC",
         "hash": "c940277d",
-        "league": "j3-league",
-        "sizes": {
-          "64": "66c46fd9",
-          "128": "dbf10754",
-          "256": "3cc99d1b",
-          "700": "244b057d",
-          "1500": "d4a52b86",
-          "3000": "b2dd85b7"
-        }
+        "league": "j3-league"
       },
       "tochigi-sc": {
         "slug": "tochigi-sc",
         "name": "Tochigi SC",
         "hash": "c93f604b",
-        "league": "j3-league",
-        "sizes": {
-          "64": "752f5a7f",
-          "128": "d513bbf0",
-          "256": "ca2a0476",
-          "700": "fa5c3e11",
-          "1500": "38ec7fdf",
-          "3000": "6c12776f"
-        }
+        "league": "j3-league"
       },
       "thespa-gunma": {
         "slug": "thespa-gunma",
         "name": "Thespa Gunma",
         "hash": "599942df",
-        "league": "j3-league",
-        "sizes": {
-          "64": "663489de",
-          "128": "a1dbb348",
-          "256": "b1290683",
-          "700": "8748f0d3",
-          "1500": "e2210bec",
-          "3000": "1f4eef21"
-        }
+        "league": "j3-league"
       },
       "sc-sagamihara": {
         "slug": "sc-sagamihara",
         "name": "SC Sagamihara",
         "hash": "4b85b946",
-        "league": "j3-league",
-        "sizes": {
-          "64": "b6998415",
-          "128": "5191aca0",
-          "256": "3e619431",
-          "700": "9e27750f",
-          "1500": "5d991d3d",
-          "3000": "b3e47b3b"
-        }
+        "league": "j3-league"
       },
       "matsumoto-yamaga": {
         "slug": "matsumoto-yamaga",
         "name": "Matsumoto Yamaga FC",
         "hash": "988e5f1b",
-        "league": "j3-league",
-        "sizes": {
-          "64": "17c7c39b",
-          "128": "bed2d23d",
-          "256": "889159c9",
-          "700": "4910e8c5",
-          "1500": "85e89552",
-          "3000": "0d35085b"
-        }
+        "league": "j3-league"
       },
       "ac-nagano-parceiro": {
         "slug": "ac-nagano-parceiro",
         "name": "AC Nagano Parceiro",
         "hash": "0f2e76ec",
-        "league": "j3-league",
-        "sizes": {
-          "64": "e61838c2",
-          "128": "fd52d141",
-          "256": "810bf081",
-          "700": "215648f2",
-          "1500": "f59864b1",
-          "3000": "49d59c8e"
-        }
+        "league": "j3-league"
       },
       "zweigen-kanazawa": {
         "slug": "zweigen-kanazawa",
         "name": "Zweigen Kanazawa",
         "hash": "d91a67ec",
-        "league": "j3-league",
-        "sizes": {
-          "64": "b8158e9d",
-          "128": "e5b23cdc",
-          "256": "97d38215",
-          "700": "aec48da8",
-          "1500": "12c63f78",
-          "3000": "855315d4"
-        }
+        "league": "j3-league"
       },
       "fc-gifu": {
         "slug": "fc-gifu",
         "name": "FC Gifu",
         "hash": "a14dc6ea",
-        "league": "j3-league",
-        "sizes": {
-          "64": "785b0fd8",
-          "128": "14f81e76",
-          "256": "f384b472",
-          "700": "15915d4b",
-          "1500": "a40d9baf",
-          "3000": "37c31ee4"
-        }
+        "league": "j3-league"
       },
       "reilac-shiga": {
         "slug": "reilac-shiga",
         "name": "Reilac Shiga FC",
         "hash": "e46dadfe",
-        "league": "j3-league",
-        "sizes": {
-          "64": "31fe7bff",
-          "128": "f82b6a6c",
-          "256": "e0f947d4",
-          "700": "97febe94",
-          "1500": "da59533e",
-          "3000": "942f9c8d"
-        }
+        "league": "j3-league"
       },
       "fc-osaka": {
         "slug": "fc-osaka",
         "name": "FC Osaka",
         "hash": "5d28b235",
-        "league": "j3-league",
-        "sizes": {
-          "64": "c2a047f6",
-          "128": "22b7e6fa",
-          "256": "e5af08a8",
-          "700": "45a644f7",
-          "1500": "8a11bb03",
-          "3000": "a0d23d66"
-        }
+        "league": "j3-league"
       },
       "nara-club": {
         "slug": "nara-club",
         "name": "Nara Club",
         "hash": "e69c6844",
-        "league": "j3-league",
-        "sizes": {
-          "64": "be0a8f2b",
-          "128": "1ef2bd5b",
-          "256": "9875fbb6",
-          "700": "8bbd1076",
-          "1500": "89308b66",
-          "3000": "602e8e10"
-        }
+        "league": "j3-league"
       },
       "gainare-tottori": {
         "slug": "gainare-tottori",
         "name": "Gainare Tottori",
         "hash": "30a50907",
-        "league": "j3-league",
-        "sizes": {
-          "64": "12c1d0ef",
-          "128": "aa73fbd7",
-          "256": "328c1df6",
-          "700": "3df54482",
-          "1500": "32485afd",
-          "3000": "6fe2e430"
-        }
+        "league": "j3-league"
       },
       "renofa-yamaguchi": {
         "slug": "renofa-yamaguchi",
         "name": "Renofa Yamaguchi FC",
         "hash": "d9cd2247",
-        "league": "j3-league",
-        "sizes": {
-          "64": "c65c2128",
-          "128": "72ce5c0f",
-          "256": "12a9f28c",
-          "700": "083cbcac",
-          "1500": "0f08ebf5",
-          "3000": "d71aff89"
-        }
+        "league": "j3-league"
       },
       "kamatamare-sanuki": {
         "slug": "kamatamare-sanuki",
         "name": "Kamatamare Sanuki",
         "hash": "5744522d",
-        "league": "j3-league",
-        "sizes": {
-          "64": "4f80d3e3",
-          "128": "1d8a819b",
-          "256": "de86e5d2",
-          "700": "716a7234",
-          "1500": "87a53b99",
-          "3000": "65b4b6f1"
-        }
+        "league": "j3-league"
       },
       "ehime-fc": {
         "slug": "ehime-fc",
         "name": "Ehime FC",
         "hash": "e0b76c0b",
-        "league": "j3-league",
-        "sizes": {
-          "64": "00f37a7c",
-          "128": "83517bb4",
-          "256": "b6d62628",
-          "700": "0d467060",
-          "1500": "53bbe6ee",
-          "3000": "fc622dc2"
-        }
+        "league": "j3-league"
       },
       "kochi-united": {
         "slug": "kochi-united",
         "name": "Kochi United SC",
         "hash": "85602c04",
-        "league": "j3-league",
-        "sizes": {
-          "64": "e71f291d",
-          "128": "d256c1ee",
-          "256": "991ce8f4",
-          "700": "d821fc13",
-          "1500": "470ef990",
-          "3000": "f036430c"
-        }
+        "league": "j3-league"
       },
       "giravanz-kitakyushu": {
         "slug": "giravanz-kitakyushu",
         "name": "Giravanz Kitakyushu",
         "hash": "6e50a6f6",
-        "league": "j3-league",
-        "sizes": {
-          "64": "1e815c41",
-          "128": "b628947e",
-          "256": "9ddb93a8",
-          "700": "5b6c2eb4",
-          "1500": "dcc84db3",
-          "3000": "2e06ce97"
-        }
+        "league": "j3-league"
       },
       "roasso-kumamoto": {
         "slug": "roasso-kumamoto",
         "name": "Roasso Kumamoto",
         "hash": "867ed3a1",
-        "league": "j3-league",
-        "sizes": {
-          "64": "dc6bf226",
-          "128": "74ecd2d0",
-          "256": "d5a94dfc",
-          "700": "fb99528c",
-          "1500": "f8e00dc4",
-          "3000": "bc64440e"
-        }
+        "league": "j3-league"
       },
       "kagoshima-united": {
         "slug": "kagoshima-united",
         "name": "Kagoshima United FC",
         "hash": "f977c2d8",
-        "league": "j3-league",
-        "sizes": {
-          "64": "1c8e7971",
-          "128": "d61e9086",
-          "256": "8b58f1e9",
-          "700": "60f939f7",
-          "1500": "b323077d",
-          "3000": "b379a9b4"
-        }
+        "league": "j3-league"
       },
       "fc-ryukyu": {
         "slug": "fc-ryukyu",
         "name": "FC Ryukyu",
         "hash": "b182db78",
-        "league": "j3-league",
-        "sizes": {
-          "64": "9ed88646",
-          "128": "e39ac63e",
-          "256": "e8d01d71",
-          "700": "0357481a",
-          "1500": "51d18d12",
-          "3000": "eb590dc8"
-        }
+        "league": "j3-league"
       },
       "nankatsu-sc": {
         "slug": "nankatsu-sc",
         "league": "j-league",
         "name": "Nankatsu SC",
-        "hash": "54a68603",
-        "sizes": {
-          "64": "dbcbda68",
-          "128": "70b90467",
-          "256": "2f257f1b",
-          "700": "61117c66",
-          "1500": "fce4da8f",
-          "3000": "c1cad78c"
-        }
+        "hash": "54a68603"
       },
       "tokyo-23-fc": {
         "slug": "tokyo-23-fc",
         "league": "j-league",
         "name": "Tokyo 23 FC",
-        "hash": "0c22cae2",
-        "sizes": {
-          "64": "8c16af2d",
-          "128": "0078ea1f",
-          "256": "11fbe352",
-          "700": "46650e0b",
-          "1500": "005abee8",
-          "3000": "5db2931c"
-        }
+        "hash": "0c22cae2"
       },
       "nojima-stella-kanagawa-sagamihara": {
         "slug": "nojima-stella-kanagawa-sagamihara",
         "league": "j-league",
         "name": "Nojima Stella Kanagawa Sagamihara",
-        "hash": "1712285a",
-        "sizes": {
-          "64": "0c658dd4",
-          "128": "c2175dde",
-          "256": "739807bc",
-          "700": "bf55ba1c",
-          "1500": "9ce185f0",
-          "3000": "4f6ded65"
-        }
+        "hash": "1712285a"
       },
       "chifure-as-elfen-saitama": {
         "slug": "chifure-as-elfen-saitama",
         "league": "j-league",
         "name": "Chifure AS Elfen Saitama",
-        "hash": "700f5a8a",
-        "sizes": {
-          "64": "3a548219",
-          "128": "b95f7d80",
-          "256": "e867255b",
-          "700": "b0dc87ce",
-          "1500": "00d67dec",
-          "3000": "02d9087d"
-        }
+        "hash": "700f5a8a"
       },
       "mynavi-sendai-ladies": {
         "slug": "mynavi-sendai-ladies",
         "league": "j-league",
         "name": "Mynavi Sendai Ladies",
-        "hash": "63192677",
-        "sizes": {
-          "64": "614f5c26",
-          "128": "69460651",
-          "256": "e87abf28",
-          "700": "a23dccf7",
-          "1500": "493e2dd3",
-          "3000": "f048b928"
-        }
+        "hash": "63192677"
       },
       "fc-kariya": {
         "slug": "fc-kariya",
         "league": "j-league",
         "name": "FC Kariya",
-        "hash": "70574878",
-        "sizes": {
-          "64": "7b62f41b",
-          "128": "740b15a5",
-          "256": "576f1326",
-          "700": "3538464a",
-          "1500": "644d1eb5",
-          "3000": "c20af37f"
-        }
+        "hash": "70574878"
       },
       "yscc-yokohama": {
         "slug": "yscc-yokohama",
         "league": "j-league",
         "name": "YSCC Yokohama",
-        "hash": "20736ee9",
-        "sizes": {
-          "64": "5e475db9",
-          "128": "a212f765",
-          "256": "2355d3e5",
-          "700": "77af3749",
-          "1500": "4b2107dd",
-          "3000": "b6ac63a5"
-        }
+        "hash": "20736ee9"
       },
       "iwate-grulla-morioka": {
         "slug": "iwate-grulla-morioka",
         "league": "j-league",
         "name": "Iwate Grulla Morioka",
-        "hash": "3c438d30",
-        "sizes": {
-          "64": "5db7c8da",
-          "128": "64b52dee",
-          "256": "4f2eabc5",
-          "700": "df83c6e9",
-          "1500": "f415a636",
-          "3000": "724098bd"
-        }
+        "hash": "3c438d30"
       }
     }
   }

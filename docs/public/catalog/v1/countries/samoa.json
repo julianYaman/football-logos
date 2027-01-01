@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-09-20T07:45:35.461Z",
   "country": {
     "slug": "samoa",
     "iso2": "WS",
@@ -11,15 +11,7 @@
         "slug": "samoa-national-team",
         "name": "Samoa National Team",
         "hash": "4ac6f0fb",
-        "code": "WS",
-        "sizes": {
-          "64": "e055a128",
-          "128": "a0d75606",
-          "256": "dfa21244",
-          "700": "35b940a8",
-          "1500": "e269d803",
-          "3000": "97b6ccbc"
-        }
+        "code": "WS"
       }
     },
     "clubs": {}

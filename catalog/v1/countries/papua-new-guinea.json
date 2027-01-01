@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-09-20T07:45:35.461Z",
   "country": {
     "slug": "papua-new-guinea",
     "iso2": "PG",
@@ -11,15 +11,7 @@
         "slug": "papua-new-guinea-national-team",
         "name": "Papua New Guinea National Team",
         "hash": "a58b3cf8",
-        "code": "PG",
-        "sizes": {
-          "64": "acb48a3e",
-          "128": "cd76084c",
-          "256": "ae004714",
-          "700": "1a3e7dc2",
-          "1500": "cebf98de",
-          "3000": "30d451ad"
-        }
+        "code": "PG"
       }
     },
     "clubs": {}

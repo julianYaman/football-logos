@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-11-16T15:09:50.342Z",
   "country": {
     "slug": "zimbabwe",
     "iso2": "ZW",
@@ -11,15 +11,7 @@
         "slug": "zimbabwe-national-team",
         "name": "Zimbabwe National Team",
         "hash": "7c9b9b0c",
-        "code": "ZW",
-        "sizes": {
-          "64": "64bfa325",
-          "128": "f34cbe55",
-          "256": "b3824d42",
-          "700": "687f45ba",
-          "1500": "63e8322b",
-          "3000": "01b561a2"
-        }
+        "code": "ZW"
       }
     },
     "clubs": {
@@ -27,15 +19,7 @@
         "slug": "scottland-fc",
         "league": "zimbabwe-national-team",
         "name": "Scottland FC",
-        "hash": "cfea0775",
-        "sizes": {
-          "64": "35a976d9",
-          "128": "f5a41e91",
-          "256": "712f086f",
-          "700": "4aaf14b3",
-          "1500": "4142bde5",
-          "3000": "941c1387"
-        }
+        "hash": "cfea0775"
       }
     }
   }

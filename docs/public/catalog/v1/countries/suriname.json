@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-11-09T15:32:16.058Z",
   "country": {
     "slug": "suriname",
     "iso2": "SR",
@@ -11,15 +11,7 @@
         "slug": "suriname-national-team",
         "name": "Suriname National Team",
         "hash": "c2135482",
-        "code": "SR",
-        "sizes": {
-          "64": "f256e542",
-          "128": "192317d6",
-          "256": "c78548e8",
-          "700": "ca8f9c90",
-          "1500": "54fcf577",
-          "3000": "1ad2cd6f"
-        }
+        "code": "SR"
       }
     },
     "clubs": {
@@ -27,57 +19,25 @@
         "slug": "inter-wanica",
         "league": "suriname-national-team",
         "name": "Inter Wanica",
-        "hash": "339bd414",
-        "sizes": {
-          "64": "db347462",
-          "128": "81428968",
-          "256": "8afb2831",
-          "700": "d40b3bae",
-          "1500": "627582ac",
-          "3000": "a78fa357"
-        }
+        "hash": "339bd414"
       },
       "sv-flora": {
         "slug": "sv-flora",
         "league": "suriname-national-team",
         "name": "SV Flora",
-        "hash": "857d1681",
-        "sizes": {
-          "64": "6610c72f",
-          "128": "3fe7546c",
-          "256": "2a3ee0d8",
-          "700": "1aed8a4f",
-          "1500": "8ad9c7b1",
-          "3000": "93e03666"
-        }
+        "hash": "857d1681"
       },
       "sv-notch": {
         "slug": "sv-notch",
         "league": "suriname-national-team",
         "name": "SV Notch",
-        "hash": "133bc65d",
-        "sizes": {
-          "64": "39162a2a",
-          "128": "d5efd4a6",
-          "256": "78796d40",
-          "700": "d839dadc",
-          "1500": "79401c1a",
-          "3000": "a97cd90d"
-        }
+        "hash": "133bc65d"
       },
       "sv-robinhood": {
         "slug": "sv-robinhood",
         "league": "suriname-national-team",
         "name": "SV Robinhood",
-        "hash": "74b639f7",
-        "sizes": {
-          "64": "c3a57422",
-          "128": "b7f33bca",
-          "256": "0a3a34b4",
-          "700": "e6cd9351",
-          "1500": "d7886de2",
-          "3000": "db225437"
-        }
+        "hash": "74b639f7"
       },
       "sv-voorwaarts": {
         "slug": "sv-voorwaarts",

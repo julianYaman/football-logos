@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-12-21T14:33:04.619Z",
   "country": {
     "slug": "latvia",
     "iso2": "LV",
@@ -11,28 +11,12 @@
         "slug": "virsliga",
         "name": "Latvian Higher League",
         "hash": "4e77b277",
-        "code": "LV",
-        "sizes": {
-          "64": "5d9b7d11",
-          "128": "76ea3914",
-          "256": "f1f736cc",
-          "700": "b17483a3",
-          "1500": "bbf4676a",
-          "3000": "85d4c306"
-        }
+        "code": "LV"
       },
       "latvia-national-team": {
         "slug": "latvia-national-team",
         "name": "Latvia National Team",
-        "hash": "5e07b38f",
-        "sizes": {
-          "64": "64c6433f",
-          "128": "e0fbc1c6",
-          "256": "92d2da68",
-          "700": "fad575ef",
-          "1500": "a662ef32",
-          "3000": "78acea4f"
-        }
+        "hash": "5e07b38f"
       }
     },
     "clubs": {
@@ -40,211 +24,91 @@
         "slug": "auda",
         "name": "Auda",
         "hash": "f62b964b",
-        "league": "virsliga",
-        "sizes": {
-          "64": "e3234f79",
-          "128": "0bedbf99",
-          "256": "f827c030",
-          "700": "c57da309",
-          "1500": "3a31fd47",
-          "3000": "42e98e95"
-        }
+        "league": "virsliga"
       },
       "daugavpils": {
         "slug": "daugavpils",
         "name": "Daugavpils",
         "hash": "7c99a66e",
-        "league": "virsliga",
-        "sizes": {
-          "64": "5d941c5f",
-          "128": "8f402290",
-          "256": "9ddd7316",
-          "700": "a73a1241",
-          "1500": "0cd22406",
-          "3000": "ad7773b4"
-        }
+        "league": "virsliga"
       },
       "liepaja": {
         "slug": "liepaja",
         "name": "Liepāja",
         "hash": "bd151e6c",
-        "league": "virsliga",
-        "sizes": {
-          "64": "eefe9471",
-          "128": "dc21c1b8",
-          "256": "9b521423",
-          "700": "91b32139",
-          "1500": "e2dc1f79",
-          "3000": "3277effa"
-        }
+        "league": "virsliga"
       },
       "rfs": {
         "slug": "rfs",
         "name": "RFS",
         "hash": "adc1fe69",
-        "league": "virsliga",
-        "sizes": {
-          "64": "ad23a78b",
-          "128": "bb0d3709",
-          "256": "89f122b2",
-          "700": "74113ca0",
-          "1500": "2f146ce9",
-          "3000": "ccb1bce7"
-        }
+        "league": "virsliga"
       },
       "riga": {
         "slug": "riga",
         "name": "Riga",
         "hash": "3ff4ac51",
-        "league": "virsliga",
-        "sizes": {
-          "64": "1440645f",
-          "128": "56e1a06d",
-          "256": "29b24c5a",
-          "700": "ee5a8968",
-          "1500": "cb8666fa",
-          "3000": "8051536e"
-        }
+        "league": "virsliga"
       },
       "sk-super-nova": {
         "slug": "sk-super-nova",
         "name": "SK Super Nova",
         "hash": "3556f964",
-        "league": "virsliga",
-        "sizes": {
-          "64": "24cc9a85",
-          "128": "94ca7b42",
-          "256": "cb4e12e8",
-          "700": "8bf4160b",
-          "1500": "6a3644e9",
-          "3000": "80b558f9"
-        }
+        "league": "virsliga"
       },
       "tukums-2000": {
         "slug": "tukums-2000",
         "name": "Tukums 2000",
         "hash": "7d228cc8",
-        "league": "virsliga",
-        "sizes": {
-          "64": "d37bcffe",
-          "128": "a6016c5e",
-          "256": "ccb5d3b2",
-          "700": "c44bec23",
-          "1500": "769ce99c",
-          "3000": "fe082764"
-        }
+        "league": "virsliga"
       },
       "jelgava": {
         "slug": "jelgava",
         "name": "Jelgava",
         "hash": "684868ab",
-        "league": "virsliga",
-        "sizes": {
-          "64": "eb8fd3a9",
-          "128": "c22adc53",
-          "256": "e3318f0c",
-          "700": "e416c4e0",
-          "1500": "a92ab3a3",
-          "3000": "17c831df"
-        }
+        "league": "virsliga"
       },
       "grobina": {
         "slug": "grobina",
         "name": "Grobiņa",
         "hash": "4eb11d6b",
-        "league": "virsliga",
-        "sizes": {
-          "64": "9090ad52",
-          "128": "8130ae4c",
-          "256": "8db5e0c6",
-          "700": "f2f25b48",
-          "1500": "6fd40790",
-          "3000": "b14c1fc0"
-        }
+        "league": "virsliga"
       },
       "ogre-united": {
         "slug": "ogre-united",
         "name": "Ogre United",
         "hash": "babc3eb3",
-        "league": "virsliga",
-        "sizes": {
-          "64": "97f8133e",
-          "128": "455350b8",
-          "256": "180e7e94",
-          "700": "96459a07",
-          "1500": "723ff49b",
-          "3000": "ea711aa0"
-        }
+        "league": "virsliga"
       },
       "metta": {
         "slug": "metta",
         "name": "Metta",
         "hash": "e0fd7020",
-        "league": "",
-        "sizes": {
-          "64": "619cca7e",
-          "128": "38696616",
-          "256": "d0b75df3",
-          "700": "7744710a",
-          "1500": "fc0e7d52",
-          "3000": "3870abb2"
-        }
+        "league": ""
       },
       "rezeknes-bjss": {
         "slug": "rezeknes-bjss",
         "name": "Rezeknes BJSS",
         "hash": "aa91b7cc",
-        "league": "",
-        "sizes": {
-          "64": "70374c75",
-          "128": "d6b3d294",
-          "256": "79bbbdd2",
-          "700": "e09e0fa6",
-          "1500": "9da2f3ea",
-          "3000": "5827fe09"
-        }
+        "league": ""
       },
       "valmiera": {
         "slug": "valmiera",
         "name": "Valmiera",
         "hash": "24b60837",
-        "league": "",
-        "sizes": {
-          "64": "3597b3cf",
-          "128": "c7426302",
-          "256": "cf0a1729",
-          "700": "f4427723",
-          "1500": "358c153a",
-          "3000": "7bff565c"
-        }
+        "league": ""
       },
       "fk-spartaks-jurmala": {
         "slug": "fk-spartaks-jurmala",
         "name": "FK Spartaks Jūrmala",
         "hash": "aa34f20b",
-        "league": "",
-        "sizes": {
-          "64": "e1b8879d",
-          "128": "2b214c09",
-          "256": "d3103299",
-          "700": "0f5a51f6",
-          "1500": "2c31b431",
-          "3000": "5eeff66a"
-        }
+        "league": ""
       },
       "fk-iecava": {
         "slug": "fk-iecava",
         "league": "virsliga",
         "name": "FK Iecava",
-        "hash": "72aa4f60",
-        "sizes": {
-          "64": "204386ff",
-          "128": "96e819d5",
-          "256": "6d97aa49",
-          "700": "354c7a82",
-          "1500": "c517ea22",
-          "3000": "4846ed49"
-        }
+        "hash": "72aa4f60"
       }
     }
   }

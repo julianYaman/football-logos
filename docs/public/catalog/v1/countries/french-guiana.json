@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-09-20T07:45:35.461Z",
   "country": {
     "slug": "french-guiana",
     "iso2": "GF",
@@ -11,15 +11,7 @@
         "slug": "french-guiana-national-team",
         "name": "French Guiana National Team",
         "hash": "ffb2cb13",
-        "code": "GF",
-        "sizes": {
-          "64": "05462dc8",
-          "128": "6802588e",
-          "256": "5b4d3c37",
-          "700": "99458c67",
-          "1500": "02dcbaf7",
-          "3000": "01c8544d"
-        }
+        "code": "GF"
       }
     },
     "clubs": {}

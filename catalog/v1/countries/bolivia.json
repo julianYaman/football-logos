@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-09-20T07:45:35.461Z",
   "country": {
     "slug": "bolivia",
     "iso2": "BO",
@@ -11,28 +11,12 @@
         "slug": "primera-division-de-bolivia",
         "name": "Primera División de Bolivia",
         "hash": "203cd822",
-        "code": "BO",
-        "sizes": {
-          "64": "70b74dfb",
-          "128": "30c0783e",
-          "256": "5bad0948",
-          "700": "a172b8c1",
-          "1500": "4488ebb7",
-          "3000": "fbdd2a56"
-        }
+        "code": "BO"
       },
       "bolivia-national-team": {
         "slug": "bolivia-national-team",
         "name": "Bolivia National Team",
-        "hash": "f28e1e12",
-        "sizes": {
-          "64": "747f013c",
-          "128": "c6b68857",
-          "256": "eeb4d18e",
-          "700": "fd8bc524",
-          "1500": "2762cb79",
-          "3000": "90ad3102"
-        }
+        "hash": "f28e1e12"
       }
     },
     "clubs": {
@@ -40,253 +24,109 @@
         "slug": "always-ready",
         "name": "Always Ready",
         "hash": "80eb3e6b",
-        "league": "primera-division-de-bolivia",
-        "sizes": {
-          "64": "7d187a2c",
-          "128": "de7d87c7",
-          "256": "0e911d7a",
-          "700": "98f58b3d",
-          "1500": "d109aa21",
-          "3000": "8620167d"
-        }
+        "league": "primera-division-de-bolivia"
       },
       "bolivar": {
         "slug": "bolivar",
         "name": "Bolívar",
         "hash": "030159a9",
-        "league": "primera-division-de-bolivia",
-        "sizes": {
-          "64": "6791d1b7",
-          "128": "ad80042f",
-          "256": "9edd81db",
-          "700": "55220d23",
-          "1500": "68ee342b",
-          "3000": "ee78c213"
-        }
+        "league": "primera-division-de-bolivia"
       },
       "san-antonio-bulo-bulo": {
         "slug": "san-antonio-bulo-bulo",
         "name": "CD San Antonio Bulo Bulo",
         "hash": "a4d539f6",
-        "league": "primera-division-de-bolivia",
-        "sizes": {
-          "64": "8cfee9b4",
-          "128": "524797ba",
-          "256": "1171e83b",
-          "700": "c3ca1a66",
-          "1500": "2a82d4f7",
-          "3000": "ae1fedff"
-        }
+        "league": "primera-division-de-bolivia"
       },
       "nacional-potosi": {
         "slug": "nacional-potosi",
         "name": "Atlético Nacional Potosí",
         "hash": "126f6c6e",
-        "league": "primera-division-de-bolivia",
-        "sizes": {
-          "64": "0a6241e0",
-          "128": "66d104b0",
-          "256": "81e75375",
-          "700": "f4ec2a60",
-          "1500": "bb295408",
-          "3000": "5d6d0d6c"
-        }
+        "league": "primera-division-de-bolivia"
       },
       "independiente-petrolero": {
         "slug": "independiente-petrolero",
         "name": "Independiente Petrolero",
         "hash": "5dcb4014",
-        "league": "primera-division-de-bolivia",
-        "sizes": {
-          "64": "3d7cfe73",
-          "128": "a41c0b07",
-          "256": "3e51c35b",
-          "700": "efa65f07",
-          "1500": "318da1c8",
-          "3000": "96ccbe0c"
-        }
+        "league": "primera-division-de-bolivia"
       },
       "aurora": {
         "slug": "aurora",
         "name": "Aurora",
         "hash": "17b9584b",
-        "league": "primera-division-de-bolivia",
-        "sizes": {
-          "64": "65b75971",
-          "128": "17455598",
-          "256": "a31182ab",
-          "700": "f3410cca",
-          "1500": "c60e4c9d",
-          "3000": "7c6ed310"
-        }
+        "league": "primera-division-de-bolivia"
       },
       "guabira": {
         "slug": "guabira",
         "name": "Deportivo Guabirá",
         "hash": "66827a4c",
-        "league": "primera-division-de-bolivia",
-        "sizes": {
-          "64": "2e4054a6",
-          "128": "a99fee11",
-          "256": "34941f06",
-          "700": "cc44860e",
-          "1500": "9becb084",
-          "3000": "3f0c20a0"
-        }
+        "league": "primera-division-de-bolivia"
       },
       "gv-san-jose": {
         "slug": "gv-san-jose",
         "name": "Gualberto Villarroel Deportivo San José",
         "hash": "7e768039",
-        "league": "primera-division-de-bolivia",
-        "sizes": {
-          "64": "022a78cc",
-          "128": "483ba5bd",
-          "256": "698e66b3",
-          "700": "bca6e4c0",
-          "1500": "d923e232",
-          "3000": "82fed3d1"
-        }
+        "league": "primera-division-de-bolivia"
       },
       "real-oruro": {
         "slug": "real-oruro",
         "name": "Deportivo Totora Real Oruro",
         "hash": "935ffade",
-        "league": "primera-division-de-bolivia",
-        "sizes": {
-          "64": "94b22c25",
-          "128": "4ac72d94",
-          "256": "e224bb32",
-          "700": "3e565f86",
-          "1500": "ca5ec1cb",
-          "3000": "7d9a7b96"
-        }
+        "league": "primera-division-de-bolivia"
       },
       "the-strongest": {
         "slug": "the-strongest",
         "name": "The Strongest",
         "hash": "d0cfb256",
-        "league": "primera-division-de-bolivia",
-        "sizes": {
-          "64": "d9350269",
-          "128": "69fb9ed5",
-          "256": "ca268f60",
-          "700": "3bbcdc26",
-          "1500": "81140066",
-          "3000": "b7c4c825"
-        }
+        "league": "primera-division-de-bolivia"
       },
       "real-tomayapo": {
         "slug": "real-tomayapo",
         "name": "Real Tomayapo",
         "hash": "78b09a55",
-        "league": "primera-division-de-bolivia",
-        "sizes": {
-          "64": "82617feb",
-          "128": "ef47ca41",
-          "256": "45d8124f",
-          "700": "09e69cfe",
-          "1500": "90a63b41",
-          "3000": "f3e1d105"
-        }
+        "league": "primera-division-de-bolivia"
       },
       "blooming": {
         "slug": "blooming",
         "name": "Blooming",
         "hash": "25cb938d",
-        "league": "primera-division-de-bolivia",
-        "sizes": {
-          "64": "1da1682e",
-          "128": "16a78f17",
-          "256": "df928de1",
-          "700": "57a8e131",
-          "1500": "2d2f8e9f",
-          "3000": "18b1fe32"
-        }
+        "league": "primera-division-de-bolivia"
       },
       "jorge-wilstermann": {
         "slug": "jorge-wilstermann",
         "name": "Jorge Wilstermann",
         "hash": "fa45c553",
-        "league": "primera-division-de-bolivia",
-        "sizes": {
-          "64": "0cfe1b59",
-          "128": "99fc12d4",
-          "256": "d2a87ea4",
-          "700": "afc4fb7c",
-          "1500": "4899c177",
-          "3000": "f0da9b14"
-        }
+        "league": "primera-division-de-bolivia"
       },
       "oriente-petrolero": {
         "slug": "oriente-petrolero",
         "name": "Deportivo Oriente Petrolero",
         "hash": "dfbb9602",
-        "league": "primera-division-de-bolivia",
-        "sizes": {
-          "64": "2a11bff0",
-          "128": "35e3e1aa",
-          "256": "5a4a084e",
-          "700": "2d8225f4",
-          "1500": "ffa8eda8",
-          "3000": "5592708e"
-        }
+        "league": "primera-division-de-bolivia"
       },
       "abb": {
         "slug": "abb",
         "name": "Academia del Balompié Boliviano",
         "hash": "6f0f79dd",
-        "league": "primera-division-de-bolivia",
-        "sizes": {
-          "64": "dad9836b",
-          "128": "72a49b65",
-          "256": "845de89b",
-          "700": "dd394dee",
-          "1500": "3cc6174f",
-          "3000": "cb545ab7"
-        }
+        "league": "primera-division-de-bolivia"
       },
       "universitario-de-vinto": {
         "slug": "universitario-de-vinto",
         "name": "Universitario de Vinto",
         "hash": "878ad2a0",
-        "league": "primera-division-de-bolivia",
-        "sizes": {
-          "64": "8efddcf1",
-          "128": "f2269250",
-          "256": "7a385eca",
-          "700": "4680f1c6",
-          "1500": "8e288c04",
-          "3000": "8adb8941"
-        }
+        "league": "primera-division-de-bolivia"
       },
       "real-santa-cruz": {
         "slug": "real-santa-cruz",
         "name": "Real Santa Cruz",
         "hash": "018c161f",
-        "league": "",
-        "sizes": {
-          "64": "2c179872",
-          "128": "8436e00e",
-          "256": "72284e87",
-          "700": "27501e93",
-          "1500": "05c6e855",
-          "3000": "5d806eac"
-        }
+        "league": ""
       },
       "universitario-de-sucre": {
         "slug": "universitario-de-sucre",
         "name": "Universitario de Sucre",
         "hash": "0b506716",
-        "league": "",
-        "sizes": {
-          "64": "a4720383",
-          "128": "965cfba8",
-          "256": "741c0f81",
-          "700": "170e150a",
-          "1500": "33422ca0",
-          "3000": "52d5e340"
-        }
+        "league": ""
       }
     }
   }

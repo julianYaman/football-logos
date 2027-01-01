@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-12-31T14:02:48.372Z",
   "country": {
     "slug": "germany",
     "iso2": "DE",
@@ -11,159 +11,63 @@
         "slug": "bundesliga",
         "name": "Bundesliga logo",
         "hash": "24d9c6f9",
-        "code": "DE",
-        "sizes": {
-          "64": "a474741c",
-          "128": "92a1f169",
-          "256": "fe50b6c0",
-          "700": "dd519ce6",
-          "1500": "77719ba2",
-          "3000": "e21fa951"
-        }
+        "code": "DE"
       },
       "2-bundesliga": {
         "slug": "2-bundesliga",
         "name": "2. Bundesliga logo",
         "hash": "11755b17",
-        "code": "GER2",
-        "sizes": {
-          "64": "ccec4b7c",
-          "128": "2d8b4b55",
-          "256": "3af0138e",
-          "700": "e2512d8d",
-          "1500": "a2e42082",
-          "3000": "198d3a60"
-        }
+        "code": "GER2"
       },
       "3-liga": {
         "slug": "3-liga",
         "name": "3. Liga logo",
-        "hash": "86275a77",
-        "sizes": {
-          "64": "0bf06627",
-          "128": "b1472620",
-          "256": "d8504584",
-          "700": "6188a003",
-          "1500": "9ac4d1e4",
-          "3000": "21bd9504"
-        }
+        "hash": "86275a77"
       },
       "regionalliga-nord": {
         "slug": "regionalliga-nord",
         "name": "Regionalliga Nord logo",
-        "hash": "bb7cd698",
-        "sizes": {
-          "64": "67acb65b",
-          "128": "42ba949c",
-          "256": "8f220f0b",
-          "700": "1b37c8dd",
-          "1500": "bc297edd",
-          "3000": "b07d01d2"
-        }
+        "hash": "bb7cd698"
       },
       "regionalliga-nordost": {
         "slug": "regionalliga-nordost",
         "name": "Regionalliga Nordost logo",
-        "hash": "5881ffa8",
-        "sizes": {
-          "64": "f49c473b",
-          "128": "40b8a3bb",
-          "256": "edd4bbdd",
-          "700": "94d2b5e4",
-          "1500": "7e09974e",
-          "3000": "2f9a5503"
-        }
+        "hash": "5881ffa8"
       },
       "regionalliga-west": {
         "slug": "regionalliga-west",
         "name": "Regionalliga West logo",
-        "hash": "bec28f81",
-        "sizes": {
-          "64": "5f0ec256",
-          "128": "2a10bf68",
-          "256": "7c9dc7bc",
-          "700": "8dd23279",
-          "1500": "2d899052",
-          "3000": "9024d3cd"
-        }
+        "hash": "bec28f81"
       },
       "regionalliga-sudwest": {
         "slug": "regionalliga-sudwest",
         "name": "Regionalliga Südwest logo",
-        "hash": "7c292e60",
-        "sizes": {
-          "64": "27b64d54",
-          "128": "3be16633",
-          "256": "1683575e",
-          "700": "7ad3d389",
-          "1500": "0e4a2679",
-          "3000": "0a00d3ca"
-        }
+        "hash": "7c292e60"
       },
       "regionalliga-bayern": {
         "slug": "regionalliga-bayern",
         "name": "Regionalliga Bayern logo",
-        "hash": "a4012fce",
-        "sizes": {
-          "64": "803db188",
-          "128": "b23c270c",
-          "256": "c2153cb2",
-          "700": "44e96741",
-          "1500": "ea3c7aa9",
-          "3000": "a80f99b7"
-        }
+        "hash": "a4012fce"
       },
       "germany-national-team": {
         "slug": "germany-national-team",
         "name": "Germany National Team",
-        "hash": "d354ad14",
-        "sizes": {
-          "64": "4fe03ac9",
-          "128": "79838a55",
-          "256": "6c5e7edf",
-          "700": "11d44e81",
-          "1500": "0c1f52af",
-          "3000": "6ca797da"
-        }
+        "hash": "d354ad14"
       },
       "dfb-german-football-association": {
         "slug": "dfb-german-football-association",
         "name": "DFB German Football Association",
-        "hash": "416c0153",
-        "sizes": {
-          "64": "699f3231",
-          "128": "903bb755",
-          "256": "29afc177",
-          "700": "d362eb03",
-          "1500": "c355fbca",
-          "3000": "f86d6b1e"
-        }
+        "hash": "416c0153"
       },
       "dfb-pokal": {
         "slug": "dfb-pokal",
         "name": "DFB Pokal",
-        "hash": "f99edcba",
-        "sizes": {
-          "64": "96822173",
-          "128": "ed64a89b",
-          "256": "75b0671d",
-          "700": "97dbec3a",
-          "1500": "368025c3",
-          "3000": "1791727d"
-        }
+        "hash": "f99edcba"
       },
       "franz-beckenbauer-supercup": {
         "slug": "franz-beckenbauer-supercup",
         "name": "Franz Beckenbauer Supercup",
-        "hash": "81fd4a13",
-        "sizes": {
-          "64": "2b79b003",
-          "128": "954a0f26",
-          "256": "3bbe190d",
-          "700": "8b104317",
-          "1500": "3048fb86",
-          "3000": "3ae0011d"
-        }
+        "hash": "81fd4a13"
       }
     },
     "clubs": {
@@ -171,6217 +75,2665 @@
         "slug": "bayern-munchen",
         "name": "Bayern Munich",
         "hash": "8eda8ecc",
-        "league": "bundesliga",
-        "sizes": {
-          "64": "f16d6ee3",
-          "128": "7e9b6124",
-          "256": "6c38f13a",
-          "700": "90b9d770",
-          "1500": "1eac18e8",
-          "3000": "9fede68b"
-        }
+        "league": "bundesliga"
       },
       "borussia-dortmund": {
         "slug": "borussia-dortmund",
         "name": "Borussia Dortmund",
         "hash": "ebd95525",
-        "league": "bundesliga",
-        "sizes": {
-          "64": "ef170070",
-          "128": "e9247e1c",
-          "256": "09ffedcd",
-          "700": "c2e456ab",
-          "1500": "145250de",
-          "3000": "3db721e7"
-        }
+        "league": "bundesliga"
       },
       "rb-leipzig": {
         "slug": "rb-leipzig",
         "name": "RB Leipzig",
         "hash": "5a21bcbd",
-        "league": "bundesliga",
-        "sizes": {
-          "64": "a7dc6e0b",
-          "128": "b8f8faf2",
-          "256": "9d65faeb",
-          "700": "4948a7be",
-          "1500": "ea056608",
-          "3000": "255a01c6"
-        }
+        "league": "bundesliga"
       },
       "bayer-leverkusen": {
         "slug": "bayer-leverkusen",
         "name": "Bayer Leverkusen",
         "hash": "8e88c731",
-        "league": "bundesliga",
-        "sizes": {
-          "64": "3986d60b",
-          "128": "0f6b4c95",
-          "256": "72f211d8",
-          "700": "7c4c95f5",
-          "1500": "ada32552",
-          "3000": "c97133e5"
-        }
+        "league": "bundesliga"
       },
       "eintracht-frankfurt": {
         "slug": "eintracht-frankfurt",
         "name": "Eintracht Frankfurt",
         "hash": "422e036d",
-        "league": "bundesliga",
-        "sizes": {
-          "64": "e0ecac51",
-          "128": "12714589",
-          "256": "a8244b07",
-          "700": "28da30fd",
-          "1500": "7c29dd10",
-          "3000": "66345e6c"
-        }
+        "league": "bundesliga"
       },
       "union-berlin": {
         "slug": "union-berlin",
         "name": "Union Berlin",
         "hash": "484bbfaa",
-        "league": "bundesliga",
-        "sizes": {
-          "64": "8323fd39",
-          "128": "2a4cf6dc",
-          "256": "b0d180f9",
-          "700": "621cc16d",
-          "1500": "c52a8c27",
-          "3000": "01182605"
-        }
+        "league": "bundesliga"
       },
       "schalke-04": {
         "slug": "schalke-04",
         "name": "Schalke 04",
         "hash": "54ee2b84",
-        "league": "bundesliga",
-        "sizes": {
-          "64": "929ca1a5",
-          "128": "93f2bd7a",
-          "256": "9a871467",
-          "700": "a2412c18",
-          "1500": "1bf03bd5",
-          "3000": "3ee58ef4"
-        }
+        "league": "bundesliga"
       },
       "hamburger-sv": {
         "slug": "hamburger-sv",
         "name": "Hamburger SV",
         "hash": "6a4c40a6",
-        "league": "bundesliga",
-        "sizes": {
-          "64": "b6225921",
-          "128": "b85f3f44",
-          "256": "04c2a597",
-          "700": "761202ca",
-          "1500": "4429099c",
-          "3000": "ee347e34"
-        }
+        "league": "bundesliga"
       },
       "augsburg": {
         "slug": "augsburg",
         "name": "Augsburg",
         "hash": "75361590",
-        "league": "bundesliga",
-        "sizes": {
-          "64": "7d247ce5",
-          "128": "dad22954",
-          "256": "2bc910e0",
-          "700": "e3fa9cb8",
-          "1500": "d9c1d8e1",
-          "3000": "adddb1a7"
-        }
+        "league": "bundesliga"
       },
       "werder-bremen": {
         "slug": "werder-bremen",
         "name": "Werder Bremen",
         "hash": "7dbfe857",
-        "league": "bundesliga",
-        "sizes": {
-          "64": "35e99fc4",
-          "128": "6d610a5b",
-          "256": "f8333154",
-          "700": "cf26bff4",
-          "1500": "1f55046e",
-          "3000": "4c17cc4d"
-        }
+        "league": "bundesliga"
       },
       "freiburg": {
         "slug": "freiburg",
         "name": "Freiburg",
         "hash": "40e62d41",
-        "league": "bundesliga",
-        "sizes": {
-          "64": "504ef9a4",
-          "128": "178ab8c9",
-          "256": "2eec4784",
-          "700": "d230478e",
-          "1500": "54adc1be",
-          "3000": "6936c6e9"
-        }
+        "league": "bundesliga"
       },
       "hoffenheim": {
         "slug": "hoffenheim",
         "name": "Hoffenheim",
         "hash": "73bc855e",
-        "league": "bundesliga",
-        "sizes": {
-          "64": "b2c74b03",
-          "128": "4d0724c5",
-          "256": "23c07771",
-          "700": "b7d2b115",
-          "1500": "2f2360de",
-          "3000": "02a614cd"
-        }
+        "league": "bundesliga"
       },
       "koln": {
         "slug": "koln",
         "name": "Cologne",
         "hash": "4221251d",
-        "league": "bundesliga",
-        "sizes": {
-          "64": "203b0d57",
-          "128": "c32321c9",
-          "256": "47dabc55",
-          "700": "455c33da",
-          "1500": "a7446cd4",
-          "3000": "908f7e30"
-        }
+        "league": "bundesliga"
       },
       "mainz-05": {
         "slug": "mainz-05",
         "name": "Mainz 05",
         "hash": "a086fb18",
-        "league": "bundesliga",
-        "sizes": {
-          "64": "24457112",
-          "128": "fc76688e",
-          "256": "508fc81a",
-          "700": "7a2b4739",
-          "1500": "8c9e3bc2",
-          "3000": "77f3a70e"
-        }
+        "league": "bundesliga"
       },
       "borussia-monchengladbach": {
         "slug": "borussia-monchengladbach",
         "name": "Borussia Mönchengladbach",
         "hash": "452424e7",
-        "league": "bundesliga",
-        "sizes": {
-          "64": "f8857fb2",
-          "128": "baa9d8b8",
-          "256": "94366357",
-          "700": "1cc352e0",
-          "1500": "b7e9b162",
-          "3000": "432db4cd"
-        }
+        "league": "bundesliga"
       },
       "paderborn": {
         "slug": "paderborn",
         "name": "SC Paderborn",
         "hash": "7a64d8e2",
-        "league": "bundesliga",
-        "sizes": {
-          "64": "fc4c1d58",
-          "128": "849a58f1",
-          "256": "5abab17b",
-          "700": "47be2a08",
-          "1500": "9cefca17",
-          "3000": "c37b5061"
-        }
+        "league": "bundesliga"
       },
       "sv-elversberg": {
         "slug": "sv-elversberg",
         "name": "SV Elversberg",
         "hash": "f52c2cf6",
-        "league": "bundesliga",
-        "sizes": {
-          "64": "803d172e",
-          "128": "c6a53d8d",
-          "256": "b3a70987",
-          "700": "bef66ef1",
-          "1500": "a3127b4f",
-          "3000": "8ee1165a"
-        }
+        "league": "bundesliga"
       },
       "vfb-stuttgart": {
         "slug": "vfb-stuttgart",
         "name": "VfB Stuttgart",
         "hash": "67491c8f",
-        "league": "bundesliga",
-        "sizes": {
-          "64": "1505e660",
-          "128": "3932a816",
-          "256": "5b4b15e7",
-          "700": "384702b0",
-          "1500": "f5cd8411",
-          "3000": "596a7017"
-        }
+        "league": "bundesliga"
       },
       "arminia-bielefeld": {
         "slug": "arminia-bielefeld",
         "name": "Arminia Bielefeld",
         "hash": "659fb3ef",
-        "league": "2-bundesliga",
-        "sizes": {
-          "64": "2ae199a3",
-          "128": "4a991c04",
-          "256": "9e47d26c",
-          "700": "01a1de7f",
-          "1500": "0d6a00f5",
-          "3000": "912489a0"
-        }
+        "league": "2-bundesliga"
       },
       "vfl-bochum": {
         "slug": "vfl-bochum",
         "name": "VfL Bochum",
         "hash": "f0d20331",
-        "league": "2-bundesliga",
-        "sizes": {
-          "64": "21bd9676",
-          "128": "39ac3c4a",
-          "256": "6288d903",
-          "700": "e06527fb",
-          "1500": "80b48071",
-          "3000": "840d6408"
-        }
+        "league": "2-bundesliga"
       },
       "darmstadt": {
         "slug": "darmstadt",
         "name": "SV Darmstadt 98",
         "hash": "4cbd3171",
-        "league": "2-bundesliga",
-        "sizes": {
-          "64": "eee4d48c",
-          "128": "463141ed",
-          "256": "324ece43",
-          "700": "5e74cce4",
-          "1500": "9d66c765",
-          "3000": "64da1d04"
-        }
+        "league": "2-bundesliga"
       },
       "dynamo-dresden": {
         "slug": "dynamo-dresden",
         "name": "Dynamo Dresden",
         "hash": "050805b5",
-        "league": "2-bundesliga",
-        "sizes": {
-          "64": "f936408a",
-          "128": "bb143571",
-          "256": "01813977",
-          "700": "a7603b81",
-          "1500": "8cddabe4",
-          "3000": "d75910bf"
-        }
+        "league": "2-bundesliga"
       },
       "energie-cottbus": {
         "slug": "energie-cottbus",
         "name": "Energie Cottbus",
         "hash": "c854e5f5",
-        "league": "2-bundesliga",
-        "sizes": {
-          "64": "b65e177a",
-          "128": "13e384bf",
-          "256": "185c4200",
-          "700": "2a7075f6",
-          "1500": "c4106e24",
-          "3000": "3304273a"
-        }
+        "league": "2-bundesliga"
       },
       "eintracht-braunschweig": {
         "slug": "eintracht-braunschweig",
         "name": "Eintracht Braunschweig",
         "hash": "4db56b40",
-        "league": "2-bundesliga",
-        "sizes": {
-          "64": "9301aeb7",
-          "128": "98c13784",
-          "256": "e715b570",
-          "700": "7359c8c2",
-          "1500": "7ca513ef",
-          "3000": "5fd3af3e"
-        }
+        "league": "2-bundesliga"
       },
       "spvgg-greuther-furth": {
         "slug": "spvgg-greuther-furth",
         "name": "SpVgg Greuther Fürth",
         "hash": "b0649499",
-        "league": "2-bundesliga",
-        "sizes": {
-          "64": "284178f6",
-          "128": "6c75978b",
-          "256": "a2c53e85",
-          "700": "a9ae0ed8",
-          "1500": "c140a149",
-          "3000": "7ece923c"
-        }
+        "league": "2-bundesliga"
       },
       "hannover-96": {
         "slug": "hannover-96",
         "name": "Hannover 96",
         "hash": "80091d52",
-        "league": "2-bundesliga",
-        "sizes": {
-          "64": "d0a5176b",
-          "128": "faa4a98f",
-          "256": "0da3807f",
-          "700": "876a74ae",
-          "1500": "600c304d",
-          "3000": "d8a1f2ab"
-        }
+        "league": "2-bundesliga"
       },
       "fc-heidenheim": {
         "slug": "fc-heidenheim",
         "name": "FC Heidenheim",
         "hash": "d464a653",
-        "league": "2-bundesliga",
-        "sizes": {
-          "64": "6044ff30",
-          "128": "ae003bde",
-          "256": "5798143f",
-          "700": "7e4154f6",
-          "1500": "102ae86d",
-          "3000": "b7ce063c"
-        }
+        "league": "2-bundesliga"
       },
       "hertha-bsc": {
         "slug": "hertha-bsc",
         "name": "Hertha BSC",
         "hash": "fbe045b0",
-        "league": "2-bundesliga",
-        "sizes": {
-          "64": "a55bae1a",
-          "128": "fc8d083f",
-          "256": "2f104454",
-          "700": "0958e49a",
-          "1500": "e1e27349",
-          "3000": "42929ecc"
-        }
+        "league": "2-bundesliga"
       },
       "holstein-kiel": {
         "slug": "holstein-kiel",
         "name": "Holstein Kiel",
         "hash": "d5143fa3",
-        "league": "2-bundesliga",
-        "sizes": {
-          "64": "af752e8c",
-          "128": "63c9aa8c",
-          "256": "88cbd066",
-          "700": "08dcf4a5",
-          "1500": "278dbec8",
-          "3000": "3c8912f9"
-        }
+        "league": "2-bundesliga"
       },
       "fc-kaiserslautern": {
         "slug": "fc-kaiserslautern",
         "name": "FC Kaiserslautern",
         "hash": "ee2d7f41",
-        "league": "2-bundesliga",
-        "sizes": {
-          "64": "30667a2d",
-          "128": "f56cd2c5",
-          "256": "dd69845b",
-          "700": "810f9984",
-          "1500": "5ca3bfa5",
-          "3000": "639702c3"
-        }
+        "league": "2-bundesliga"
       },
       "karlsruher": {
         "slug": "karlsruher",
         "name": "Karlsruher SC",
         "hash": "a36bdb13",
-        "league": "2-bundesliga",
-        "sizes": {
-          "64": "06772e9f",
-          "128": "27af79a6",
-          "256": "c1e834ee",
-          "700": "134fffa3",
-          "1500": "f11e9333",
-          "3000": "b080917e"
-        }
+        "league": "2-bundesliga"
       },
       "1-fc-magdeburg": {
         "slug": "1-fc-magdeburg",
         "name": "1. FC Magdeburg",
         "hash": "214e033c",
-        "league": "2-bundesliga",
-        "sizes": {
-          "64": "6e7a0a14",
-          "128": "874ad1a0",
-          "256": "d286014d",
-          "700": "6bc6a596",
-          "1500": "30674987",
-          "3000": "b1d8f3dd"
-        }
+        "league": "2-bundesliga"
       },
       "fc-nurnberg": {
         "slug": "fc-nurnberg",
         "name": "FC Nürnberg",
         "hash": "02fdda16",
-        "league": "2-bundesliga",
-        "sizes": {
-          "64": "b2b49cf9",
-          "128": "60f2fd8c",
-          "256": "7688006f",
-          "700": "f1aef004",
-          "1500": "1fc7e589",
-          "3000": "0c13732c"
-        }
+        "league": "2-bundesliga"
       },
       "osnabruck": {
         "slug": "osnabruck",
         "name": "Osnabrück",
         "hash": "c7ff5d9f",
-        "league": "2-bundesliga",
-        "sizes": {
-          "64": "fa51589b",
-          "128": "e1e080b5",
-          "256": "0848c2dc",
-          "700": "860ece04",
-          "1500": "51aba282",
-          "3000": "8fccbd59"
-        }
+        "league": "2-bundesliga"
       },
       "st-pauli": {
         "slug": "st-pauli",
         "name": "St Pauli",
         "hash": "b84f62fc",
-        "league": "2-bundesliga",
-        "sizes": {
-          "64": "11e22877",
-          "128": "254d622e",
-          "256": "929cbb17",
-          "700": "60a426c3",
-          "1500": "4603e7f7",
-          "3000": "0f878d38"
-        }
+        "league": "2-bundesliga"
       },
       "wolfsburg": {
         "slug": "wolfsburg",
         "name": "Wolfsburg",
         "hash": "4cae0d89",
-        "league": "2-bundesliga",
-        "sizes": {
-          "64": "6dc611b9",
-          "128": "a0dba160",
-          "256": "11ad950e",
-          "700": "b0537927",
-          "1500": "addfa528",
-          "3000": "9c3ec8ef"
-        }
+        "league": "2-bundesliga"
       },
       "alemannia-aachen": {
         "slug": "alemannia-aachen",
         "name": "Alemannia Aachen",
         "hash": "a8ae9f24",
-        "league": "3-liga",
-        "sizes": {
-          "64": "7d09564a",
-          "128": "74042abe",
-          "256": "6d580145",
-          "700": "b0a2d029",
-          "1500": "c8e2af94",
-          "3000": "4ac57217"
-        }
+        "league": "3-liga"
       },
       "fortuna-dusseldorf": {
         "slug": "fortuna-dusseldorf",
         "name": "Fortuna Düsseldorf",
         "hash": "bbbf2d40",
-        "league": "3-liga",
-        "sizes": {
-          "64": "a8546ac3",
-          "128": "b95636e2",
-          "256": "e6e456f0",
-          "700": "64ec2bb0",
-          "1500": "0aaa0376",
-          "3000": "0c81e29e"
-        }
+        "league": "3-liga"
       },
       "essen": {
         "slug": "essen",
         "name": "Essen",
         "hash": "2192fffa",
-        "league": "3-liga",
-        "sizes": {
-          "64": "dc869013",
-          "128": "acdb8062",
-          "256": "b71fdf77",
-          "700": "a39bfa4c",
-          "1500": "9adb1d5a",
-          "3000": "675d1cff"
-        }
+        "league": "3-liga"
       },
       "hansa-rostock": {
         "slug": "hansa-rostock",
         "name": "Hansa Rostock",
         "hash": "0bcf57e1",
-        "league": "3-liga",
-        "sizes": {
-          "64": "2dcdf61a",
-          "128": "1245d773",
-          "256": "0e79d560",
-          "700": "7fb30c10",
-          "1500": "5e31ba1c",
-          "3000": "30db4dfb"
-        }
+        "league": "3-liga"
       },
       "ingolstadt": {
         "slug": "ingolstadt",
         "name": "Ingolstadt",
         "hash": "942f1a54",
-        "league": "3-liga",
-        "sizes": {
-          "64": "43a27059",
-          "128": "f1af435d",
-          "256": "fa444a00",
-          "700": "4b605023",
-          "1500": "51c65b9f",
-          "3000": "9f6305ee"
-        }
+        "league": "3-liga"
       },
       "jahn": {
         "slug": "jahn",
         "name": "Jahn",
         "hash": "bdbca521",
-        "league": "3-liga",
-        "sizes": {
-          "64": "cbfedcf4",
-          "128": "e5c30b43",
-          "256": "14b8e3e6",
-          "700": "944ea6d5",
-          "1500": "6958ed81",
-          "3000": "37d45ba4"
-        }
+        "league": "3-liga"
       },
       "msv-duisburg": {
         "slug": "msv-duisburg",
         "name": "MSV Duisburg",
         "hash": "a0e500e9",
-        "league": "3-liga",
-        "sizes": {
-          "64": "7df9bff9",
-          "128": "d0735b28",
-          "256": "f0d2398e",
-          "700": "eeb4b975",
-          "1500": "2fcab56d",
-          "3000": "e133ad2c"
-        }
+        "league": "3-liga"
       },
       "fc-viktoria-koln": {
         "slug": "fc-viktoria-koln",
         "name": "FC Viktoria Köln",
         "hash": "5bf26e4d",
-        "league": "3-liga",
-        "sizes": {
-          "64": "f09d913c",
-          "128": "85c5b617",
-          "256": "440e6c5e",
-          "700": "acc0f0e8",
-          "1500": "045af369",
-          "3000": "6925fc28"
-        }
+        "league": "3-liga"
       },
       "preussen-munster": {
         "slug": "preussen-munster",
         "name": "Preußen Münster",
         "hash": "6ea1b7ef",
-        "league": "3-liga",
-        "sizes": {
-          "64": "a1874dc8",
-          "128": "2970c5cd",
-          "256": "ac6722b7",
-          "700": "07c7cac8",
-          "1500": "5f55a60a",
-          "3000": "2d20fdac"
-        }
+        "league": "3-liga"
       },
       "saarbrucken": {
         "slug": "saarbrucken",
         "name": "Saarbrücken",
         "hash": "ce244187",
-        "league": "3-liga",
-        "sizes": {
-          "64": "431b4da2",
-          "128": "0aa8ea39",
-          "256": "3e24707f",
-          "700": "c2e9094e",
-          "1500": "e30eabe7",
-          "3000": "73eb8b07"
-        }
+        "league": "3-liga"
       },
       "sc-verl": {
         "slug": "sc-verl",
         "name": "SC Verl",
         "hash": "5a054625",
-        "league": "3-liga",
-        "sizes": {
-          "64": "a49aa022",
-          "128": "492196c2",
-          "256": "0e10825c",
-          "700": "21a8982d",
-          "1500": "692be90d",
-          "3000": "43bc22bd"
-        }
+        "league": "3-liga"
       },
       "sv-waldhof-mannheim": {
         "slug": "sv-waldhof-mannheim",
         "name": "SV Waldhof Mannheim",
         "hash": "ec293c53",
-        "league": "3-liga",
-        "sizes": {
-          "64": "e8166fc5",
-          "128": "ae7fe5c2",
-          "256": "f1601d05",
-          "700": "823a6299",
-          "1500": "b6e9e060",
-          "3000": "0913fb72"
-        }
+        "league": "3-liga"
       },
       "tsv-havelse": {
         "slug": "tsv-havelse",
         "name": "TSV Havelse",
         "hash": "20fd5075",
-        "league": "3-liga",
-        "sizes": {
-          "64": "f61ff535",
-          "128": "87d0a04f",
-          "256": "e78cb908",
-          "700": "b4b20ff7",
-          "1500": "23502110",
-          "3000": "b1232f2c"
-        }
+        "league": "3-liga"
       },
       "wiesbaden": {
         "slug": "wiesbaden",
         "name": "Wiesbaden",
         "hash": "03df5025",
-        "league": "3-liga",
-        "sizes": {
-          "64": "68abc2ea",
-          "128": "e5506909",
-          "256": "7753212e",
-          "700": "6385b887",
-          "1500": "a941ddee",
-          "3000": "ca3580dc"
-        }
+        "league": "3-liga"
       },
       "wurzburger-kickers": {
         "slug": "wurzburger-kickers",
         "name": "Würzburger Kickers",
         "hash": "46fe39cb",
-        "league": "3-liga",
-        "sizes": {
-          "64": "e47cc4f9",
-          "128": "8e785be0",
-          "256": "49bfe174",
-          "700": "2ace34c8",
-          "1500": "9f139d9d",
-          "3000": "122d8bfb"
-        }
+        "league": "3-liga"
       },
       "meppen": {
         "slug": "meppen",
         "name": "SV Meppen",
         "hash": "8a999fa6",
-        "league": "3-liga",
-        "sizes": {
-          "64": "fcc4f8f5",
-          "128": "8f6f1dd0",
-          "256": "ebbdf6c2",
-          "700": "70ab69cc",
-          "1500": "166a88e8",
-          "3000": "f5393c7b"
-        }
+        "league": "3-liga"
       },
       "fortuna-koln": {
         "slug": "fortuna-koln",
         "name": "SC Fortuna Köln",
         "hash": "b067149c",
-        "league": "3-liga",
-        "sizes": {
-          "64": "e2fabb5e",
-          "128": "aef6d941",
-          "256": "e1688381",
-          "700": "199df14d",
-          "1500": "0493e8fa",
-          "3000": "78d0cef7"
-        }
+        "league": "3-liga"
       },
       "sg-sonnenhof-grossaspach": {
         "slug": "sg-sonnenhof-grossaspach",
         "name": "SG Sonnenhof Großaspach",
         "hash": "5f216dc0",
-        "league": "3-liga",
-        "sizes": {
-          "64": "fcb77a16",
-          "128": "e0f70328",
-          "256": "3bfaf88b",
-          "700": "04a54331",
-          "1500": "d0ad5e8d",
-          "3000": "6e1aee13"
-        }
+        "league": "3-liga"
       },
       "sv-drochtersen-assel": {
         "slug": "sv-drochtersen-assel",
         "name": "SV Drochtersen/Assel",
         "hash": "252bbd90",
-        "league": "regionalliga-nord",
-        "sizes": {
-          "64": "e8488e11",
-          "128": "7f40660d",
-          "256": "a2424735",
-          "700": "11df7f1c",
-          "1500": "7f8cfe49",
-          "3000": "d41b0ab8"
-        }
+        "league": "regionalliga-nord"
       },
       "vfb-lubeck": {
         "slug": "vfb-lubeck",
         "name": "VfB Lübeck",
         "hash": "6ad22f88",
-        "league": "regionalliga-nord",
-        "sizes": {
-          "64": "e8ec2278",
-          "128": "bd41194b",
-          "256": "f0c2ef72",
-          "700": "903ad220",
-          "1500": "76ccef05",
-          "3000": "9901dff6"
-        }
+        "league": "regionalliga-nord"
       },
       "kickers-emden": {
         "slug": "kickers-emden",
         "name": "BSV Kickers Emden",
         "hash": "63e83e87",
-        "league": "regionalliga-nord",
-        "sizes": {
-          "64": "30a9c69d",
-          "128": "50613746",
-          "256": "a7cb5ff8",
-          "700": "f8d7a411",
-          "1500": "0ce5c996",
-          "3000": "843ca096"
-        }
+        "league": "regionalliga-nord"
       },
       "bremer-sv": {
         "slug": "bremer-sv",
         "name": "Bremer SV",
         "hash": "92a662e8",
-        "league": "regionalliga-nord",
-        "sizes": {
-          "64": "fa536227",
-          "128": "7937bcb6",
-          "256": "aa69c883",
-          "700": "87b2f434",
-          "1500": "4530a8d2",
-          "3000": "0299b1f7"
-        }
+        "league": "regionalliga-nord"
       },
       "vfb-oldenburg": {
         "slug": "vfb-oldenburg",
         "name": "VfB Oldenburg",
         "hash": "55e177d1",
-        "league": "regionalliga-nord",
-        "sizes": {
-          "64": "cb2356ee",
-          "128": "fff44e4e",
-          "256": "9f971c22",
-          "700": "049bb5b3",
-          "1500": "8cfb71fb",
-          "3000": "642f2af4"
-        }
+        "league": "regionalliga-nord"
       },
       "ssv-jeddeloh-ii": {
         "slug": "ssv-jeddeloh-ii",
         "name": "SSV Jeddeloh II",
         "hash": "ad9eb36b",
-        "league": "regionalliga-nord",
-        "sizes": {
-          "64": "4c346ec5",
-          "128": "0254fe9a",
-          "256": "2b3fc2f1",
-          "700": "9554df5f",
-          "1500": "76918cbc",
-          "3000": "b7bdd0a8"
-        }
+        "league": "regionalliga-nord"
       },
       "sc-weiche-flensburg-08": {
         "slug": "sc-weiche-flensburg-08",
         "name": "SC Weiche Flensburg 08",
         "hash": "5d02f864",
-        "league": "regionalliga-nord",
-        "sizes": {
-          "64": "5cbfe569",
-          "128": "8faf72ec",
-          "256": "950ecc2a",
-          "700": "bfe13d1c",
-          "1500": "943d0aff",
-          "3000": "c4905374"
-        }
+        "league": "regionalliga-nord"
       },
       "fsv-schoningen-2011": {
         "slug": "fsv-schoningen-2011",
         "name": "FSV Schöningen 2011",
         "hash": "6493437b",
-        "league": "regionalliga-nord",
-        "sizes": {
-          "64": "e2a03a0b",
-          "128": "67db28ce",
-          "256": "0d0ee798",
-          "700": "804c1112",
-          "1500": "58ad7252",
-          "3000": "35bb91ec"
-        }
+        "league": "regionalliga-nord"
       },
       "eintracht-norderstedt": {
         "slug": "eintracht-norderstedt",
         "name": "FC Eintracht Norderstedt",
         "hash": "1d3ef1b9",
-        "league": "regionalliga-nord",
-        "sizes": {
-          "64": "d740fe3c",
-          "128": "092225ec",
-          "256": "ffc5e1c4",
-          "700": "4d0e27cf",
-          "1500": "bd04d549",
-          "3000": "97daefac"
-        }
+        "league": "regionalliga-nord"
       },
       "1-fc-phonix-lubeck": {
         "slug": "1-fc-phonix-lubeck",
         "name": "1. FC Phönix Lübeck",
         "hash": "03679114",
-        "league": "regionalliga-nord",
-        "sizes": {
-          "64": "084ca165",
-          "128": "8bccfde5",
-          "256": "2bf71f84",
-          "700": "42a8107f",
-          "1500": "ec927008",
-          "3000": "b49533b7"
-        }
+        "league": "regionalliga-nord"
       },
       "hsc-hannover": {
         "slug": "hsc-hannover",
         "name": "HSC Hannover",
         "hash": "ec965d74",
-        "league": "regionalliga-nord",
-        "sizes": {
-          "64": "694ffa83",
-          "128": "405e509a",
-          "256": "32024ab5",
-          "700": "8e4e3ef2",
-          "1500": "37cc4e3c",
-          "3000": "5cc99931"
-        }
+        "league": "regionalliga-nord"
       },
       "eimsbutteler-tv": {
         "slug": "eimsbutteler-tv",
         "name": "Eimsbütteler TV",
         "hash": "3b2cebd6",
-        "league": "regionalliga-nord",
-        "sizes": {
-          "64": "f1d2058f",
-          "128": "515599bb",
-          "256": "0cb887c6",
-          "700": "623de573",
-          "1500": "5e098f3e",
-          "3000": "dd95afe2"
-        }
+        "league": "regionalliga-nord"
       },
       "atlas-delmenhorst": {
         "slug": "atlas-delmenhorst",
         "name": "Atlas Delmenhorst",
         "hash": "91e4bd8b",
-        "league": "regionalliga-nord",
-        "sizes": {
-          "64": "c373c3b3",
-          "128": "265f7261",
-          "256": "9958b5d9",
-          "700": "875952bd",
-          "1500": "9ed5a90d",
-          "3000": "77d1b630"
-        }
+        "league": "regionalliga-nord"
       },
       "sv-todesfelde": {
         "slug": "sv-todesfelde",
         "name": "SV Todesfelde",
         "hash": "c7c7bd72",
-        "league": "regionalliga-nord",
-        "sizes": {
-          "64": "2fe5b7be",
-          "128": "c2ce0fdd",
-          "256": "81740785",
-          "700": "a97b8ed3",
-          "1500": "32fd47cf",
-          "3000": "c48aa620"
-        }
+        "league": "regionalliga-nord"
       },
       "erzgebirge": {
         "slug": "erzgebirge",
         "name": "Erzgebirge",
         "hash": "e2738044",
-        "league": "regionalliga-nordost",
-        "sizes": {
-          "64": "15f711be",
-          "128": "fccc6757",
-          "256": "c0a800b9",
-          "700": "ba21857a",
-          "1500": "e185215b",
-          "3000": "9f4e9d2b"
-        }
+        "league": "regionalliga-nordost"
       },
       "hallescher": {
         "slug": "hallescher",
         "name": "Hallescher",
         "hash": "cd2de2f3",
-        "league": "regionalliga-nordost",
-        "sizes": {
-          "64": "5d091075",
-          "128": "fc411fe9",
-          "256": "534007d9",
-          "700": "3d272ec7",
-          "1500": "c9c6fc51",
-          "3000": "2cfab44f"
-        }
+        "league": "regionalliga-nordost"
       },
       "jena": {
         "slug": "jena",
         "name": "Jena",
         "hash": "7d896103",
-        "league": "regionalliga-nordost",
-        "sizes": {
-          "64": "82f8baae",
-          "128": "35c076fc",
-          "256": "8d1a602e",
-          "700": "8f94b9e3",
-          "1500": "abde7694",
-          "3000": "d05de341"
-        }
+        "league": "regionalliga-nordost"
       },
       "1-fc-lokomotive-leipzig": {
         "slug": "1-fc-lokomotive-leipzig",
         "name": "1. FC Lokomotive Leipzig",
         "hash": "c822f3a1",
-        "league": "regionalliga-nordost",
-        "sizes": {
-          "64": "a7f28326",
-          "128": "a5288f10",
-          "256": "8a9955bb",
-          "700": "78128ef2",
-          "1500": "349e7739",
-          "3000": "16140dd5"
-        }
+        "league": "regionalliga-nordost"
       },
       "rot-weiss-erfurt": {
         "slug": "rot-weiss-erfurt",
         "name": "FC Rot-Weiß Erfurt",
         "hash": "ff104f16",
-        "league": "regionalliga-nordost",
-        "sizes": {
-          "64": "67374cd9",
-          "128": "69b61614",
-          "256": "633696b5",
-          "700": "40710e91",
-          "1500": "4515c9c9",
-          "3000": "30b695a8"
-        }
+        "league": "regionalliga-nordost"
       },
       "bfc-dynamo": {
         "slug": "bfc-dynamo",
         "name": "BFC Dynamo",
         "hash": "bf15386a",
-        "league": "regionalliga-nordost",
-        "sizes": {
-          "64": "58694e27",
-          "128": "1d46979b",
-          "256": "77e10f32",
-          "700": "7aa1b4b0",
-          "1500": "67341810",
-          "3000": "cfd34a8f"
-        }
+        "league": "regionalliga-nordost"
       },
       "fsv-zwickau": {
         "slug": "fsv-zwickau",
         "name": "FSV Zwickau",
         "hash": "28e182ff",
-        "league": "regionalliga-nordost",
-        "sizes": {
-          "64": "a3584f19",
-          "128": "f4dc54b2",
-          "256": "384ff759",
-          "700": "cc3fae50",
-          "1500": "369c16a1",
-          "3000": "4c35bac4"
-        }
+        "league": "regionalliga-nordost"
       },
       "chemnitzer": {
         "slug": "chemnitzer",
         "name": "Chemnitzer FC",
         "hash": "ad36ef18",
-        "league": "regionalliga-nordost",
-        "sizes": {
-          "64": "9c3f5fb1",
-          "128": "4836026a",
-          "256": "0c5a87dc",
-          "700": "915d89a8",
-          "1500": "29c050a4",
-          "3000": "badd9c44"
-        }
+        "league": "regionalliga-nordost"
       },
       "fsv-luckenwalde": {
         "slug": "fsv-luckenwalde",
         "name": "FSV 63 Luckenwalde",
         "hash": "af785a13",
-        "league": "regionalliga-nordost",
-        "sizes": {
-          "64": "6733eb41",
-          "128": "b7636abc",
-          "256": "189bf882",
-          "700": "37b22daf",
-          "1500": "5ba3b599",
-          "3000": "93a45095"
-        }
+        "league": "regionalliga-nordost"
       },
       "bsg-chemie-leipzig": {
         "slug": "bsg-chemie-leipzig",
         "name": "BSG Chemie Leipzig",
         "hash": "bddc745f",
-        "league": "regionalliga-nordost",
-        "sizes": {
-          "64": "8ca26b49",
-          "128": "5eb0c4d9",
-          "256": "2391c26d",
-          "700": "aa1a9347",
-          "1500": "9f17c239",
-          "3000": "321d7807"
-        }
+        "league": "regionalliga-nordost"
       },
       "greifswalder": {
         "slug": "greifswalder",
         "name": "Greifswalder FC",
         "hash": "e13acd54",
-        "league": "regionalliga-nordost",
-        "sizes": {
-          "64": "eb272384",
-          "128": "5daa16d1",
-          "256": "534967d8",
-          "700": "e7184d65",
-          "1500": "725bfd65",
-          "3000": "d5369a39"
-        }
+        "league": "regionalliga-nordost"
       },
       "sv-babelsberg-03": {
         "slug": "sv-babelsberg-03",
         "name": "SV Babelsberg 03",
         "hash": "59d43761",
-        "league": "regionalliga-nordost",
-        "sizes": {
-          "64": "7e472bc2",
-          "128": "d58be7d9",
-          "256": "43d2d226",
-          "700": "546bcae2",
-          "1500": "cdf93853",
-          "3000": "d9755eea"
-        }
+        "league": "regionalliga-nordost"
       },
       "bfc-preussen": {
         "slug": "bfc-preussen",
         "name": "BFC Preussen",
         "hash": "e069e718",
-        "league": "regionalliga-nordost",
-        "sizes": {
-          "64": "f7a4cd33",
-          "128": "569aafa6",
-          "256": "b54fc93c",
-          "700": "fff0286b",
-          "1500": "d7c6b4d1",
-          "3000": "c53591ec"
-        }
+        "league": "regionalliga-nordost"
       },
       "vsg-altglienicke": {
         "slug": "vsg-altglienicke",
         "name": "VSG Altglienicke",
         "hash": "8ffec13b",
-        "league": "regionalliga-nordost",
-        "sizes": {
-          "64": "4a817b1e",
-          "128": "95b57f31",
-          "256": "43f528ee",
-          "700": "0a87c767",
-          "1500": "c248e7fa",
-          "3000": "88d442ea"
-        }
+        "league": "regionalliga-nordost"
       },
       "rsv-eintracht-1949": {
         "slug": "rsv-eintracht-1949",
         "name": "RSV Eintracht 1949",
         "hash": "31698897",
-        "league": "regionalliga-nordost",
-        "sizes": {
-          "64": "0e71193a",
-          "128": "1e2a47da",
-          "256": "fe308670",
-          "700": "4dc57b68",
-          "1500": "cc07eb16",
-          "3000": "07abcdeb"
-        }
+        "league": "regionalliga-nordost"
       },
       "tasmania-berlin": {
         "slug": "tasmania-berlin",
         "name": "Tasmania Berlin",
         "hash": "a93fdad8",
-        "league": "regionalliga-nordost",
-        "sizes": {
-          "64": "2aa033b6",
-          "128": "692b2b3f",
-          "256": "9acd9074",
-          "700": "99295489",
-          "1500": "87e080d6",
-          "3000": "d2fd50b2"
-        }
+        "league": "regionalliga-nordost"
       },
       "rot-weiss-oberhausen": {
         "slug": "rot-weiss-oberhausen",
         "name": "Rot-Weiß Oberhausen",
         "hash": "4d2aac9d",
-        "league": "regionalliga-west",
-        "sizes": {
-          "64": "d5088f37",
-          "128": "a0ef37cf",
-          "256": "7b21af4f",
-          "700": "e8142c46",
-          "1500": "42a76118",
-          "3000": "9d61e7ef"
-        }
+        "league": "regionalliga-west"
       },
       "sportfreunde-siegen": {
         "slug": "sportfreunde-siegen",
         "name": "Sportfreunde Siegen",
         "hash": "a1b09f64",
-        "league": "regionalliga-west",
-        "sizes": {
-          "64": "9ecfff7b",
-          "128": "0dcf1e78",
-          "256": "0bfda0ac",
-          "700": "324caf18",
-          "1500": "dc1ab847",
-          "3000": "e393f3e1"
-        }
+        "league": "regionalliga-west"
       },
       "bonner-sc": {
         "slug": "bonner-sc",
         "name": "Bonner SC",
         "hash": "3fde85a0",
-        "league": "regionalliga-west",
-        "sizes": {
-          "64": "d050c09e",
-          "128": "0d848de2",
-          "256": "1953f8db",
-          "700": "b853cd11",
-          "1500": "3ff2d2a2",
-          "3000": "7983badb"
-        }
+        "league": "regionalliga-west"
       },
       "sportfreunde-lotte": {
         "slug": "sportfreunde-lotte",
         "name": "Sportfreunde Lotte",
         "hash": "2addb7ed",
-        "league": "regionalliga-west",
-        "sizes": {
-          "64": "f5757ec9",
-          "128": "ff499dbe",
-          "256": "938c54c0",
-          "700": "e71bf22e",
-          "1500": "d542e900",
-          "3000": "2e2cf412"
-        }
+        "league": "regionalliga-west"
       },
       "sc-wiedenbruck": {
         "slug": "sc-wiedenbruck",
         "name": "SC Wiedenbrück",
         "hash": "834b981a",
-        "league": "regionalliga-west",
-        "sizes": {
-          "64": "271ff907",
-          "128": "a910ddbb",
-          "256": "c1c58f99",
-          "700": "a7eeb0ab",
-          "1500": "b3af37f9",
-          "3000": "eaf123a6"
-        }
+        "league": "regionalliga-west"
       },
       "sv-rodinghausen": {
         "slug": "sv-rodinghausen",
         "name": "SV Rödinghausen",
         "hash": "547f2b1a",
-        "league": "regionalliga-west",
-        "sizes": {
-          "64": "ce553aaa",
-          "128": "19e6496d",
-          "256": "21b501e1",
-          "700": "d428c017",
-          "1500": "a488e58e",
-          "3000": "b27c5e4a"
-        }
+        "league": "regionalliga-west"
       },
       "fc-bocholt": {
         "slug": "fc-bocholt",
         "name": "1. FC Bocholt",
         "hash": "6ea4be94",
-        "league": "regionalliga-west",
-        "sizes": {
-          "64": "6a86c399",
-          "128": "1e2fc39d",
-          "256": "e3581c29",
-          "700": "0aa651f5",
-          "1500": "f3276b00",
-          "3000": "1abde145"
-        }
+        "league": "regionalliga-west"
       },
       "fc-gutersloh": {
         "slug": "fc-gutersloh",
         "name": "FC Gütersloh",
         "hash": "89b319b5",
-        "league": "regionalliga-west",
-        "sizes": {
-          "64": "af0955f0",
-          "128": "b27d19ac",
-          "256": "f0fcc550",
-          "700": "7a1a9ab3",
-          "1500": "7a33e491",
-          "3000": "4a14b13c"
-        }
+        "league": "regionalliga-west"
       },
       "bergisch-gladbach-09": {
         "slug": "bergisch-gladbach-09",
         "name": "Bergisch Gladbach 09",
         "hash": "245b7028",
-        "league": "regionalliga-west",
-        "sizes": {
-          "64": "bcba1988",
-          "128": "6c0743dd",
-          "256": "1ee5cba9",
-          "700": "769b0e12",
-          "1500": "e6527994",
-          "3000": "a03a5fa4"
-        }
+        "league": "regionalliga-west"
       },
       "vfb-hilden": {
         "slug": "vfb-hilden",
         "name": "VfB Hilden",
         "hash": "d26ecbc0",
-        "league": "regionalliga-west",
-        "sizes": {
-          "64": "a46a2279",
-          "128": "fc52b575",
-          "256": "6348d887",
-          "700": "8a6a7f58",
-          "1500": "0f7ef4b2",
-          "3000": "3bd259da"
-        }
+        "league": "regionalliga-west"
       },
       "wattenscheid-09": {
         "slug": "wattenscheid-09",
         "name": "Wattenscheid 09",
         "hash": "e635e7ea",
-        "league": "regionalliga-west",
-        "sizes": {
-          "64": "fc9c3f6e",
-          "128": "087acf10",
-          "256": "0c315418",
-          "700": "bea4b6a0",
-          "1500": "f88d9314",
-          "3000": "2fd9ffc1"
-        }
+        "league": "regionalliga-west"
       },
       "westfalia-rhynern": {
         "slug": "westfalia-rhynern",
         "name": "Westfalia Rhynern",
         "hash": "dd073dc8",
-        "league": "regionalliga-west",
-        "sizes": {
-          "64": "89c5862b",
-          "128": "8b5c9819",
-          "256": "227cd804",
-          "700": "f0505de7",
-          "1500": "19e06757",
-          "3000": "44129451"
-        }
+        "league": "regionalliga-west"
       },
       "ssv-ulm-1846": {
         "slug": "ssv-ulm-1846",
         "name": "SSV Ulm 1846 Fußball",
         "hash": "86c4bb3b",
-        "league": "regionalliga-sudwest",
-        "sizes": {
-          "64": "99928ec5",
-          "128": "ce1f0292",
-          "256": "8d2d6993",
-          "700": "1d8941b7",
-          "1500": "4779b2eb",
-          "3000": "31f869e7"
-        }
+        "league": "regionalliga-sudwest"
       },
       "sv-sandhausen": {
         "slug": "sv-sandhausen",
         "name": "SV Sandhausen",
         "hash": "32b455b3",
-        "league": "regionalliga-sudwest",
-        "sizes": {
-          "64": "76ef8573",
-          "128": "cc5cfc73",
-          "256": "54283885",
-          "700": "5c8c272a",
-          "1500": "39e080ef",
-          "3000": "759a5267"
-        }
+        "league": "regionalliga-sudwest"
       },
       "sgv-freiberg": {
         "slug": "sgv-freiberg",
         "name": "SGV Freiberg",
         "hash": "6107fedc",
-        "league": "regionalliga-sudwest",
-        "sizes": {
-          "64": "ce6ad9bf",
-          "128": "c869c836",
-          "256": "bb245d57",
-          "700": "401117a2",
-          "1500": "8f45716a",
-          "3000": "6786e61c"
-        }
+        "league": "regionalliga-sudwest"
       },
       "stuttgarter-kickers": {
         "slug": "stuttgarter-kickers",
         "name": "Stuttgarter Kickers",
         "hash": "f79cf273",
-        "league": "regionalliga-sudwest",
-        "sizes": {
-          "64": "9be84c07",
-          "128": "cf051265",
-          "256": "4dac56c7",
-          "700": "bc7e1b16",
-          "1500": "9d8c84fe",
-          "3000": "c5a86019"
-        }
+        "league": "regionalliga-sudwest"
       },
       "fc-08-homburg": {
         "slug": "fc-08-homburg",
         "name": "FC 08 Homburg",
         "hash": "b08e3312",
-        "league": "regionalliga-sudwest",
-        "sizes": {
-          "64": "9fc0e72a",
-          "128": "ec6fb39f",
-          "256": "4523993a",
-          "700": "fc66c6a6",
-          "1500": "2b35aae5",
-          "3000": "c336647b"
-        }
+        "league": "regionalliga-sudwest"
       },
       "sg-barockstadt-fulda-lehnerz": {
         "slug": "sg-barockstadt-fulda-lehnerz",
         "name": "SG Barockstadt Fulda-Lehnerz",
         "hash": "52fe643e",
-        "league": "regionalliga-sudwest",
-        "sizes": {
-          "64": "c7ce2278",
-          "128": "fa66c814",
-          "256": "d02077f2",
-          "700": "da3b897e",
-          "1500": "b6e514c2",
-          "3000": "acd0b73a"
-        }
+        "league": "regionalliga-sudwest"
       },
       "fc-astoria-walldorf": {
         "slug": "fc-astoria-walldorf",
         "name": "FC Astoria Walldorf",
         "hash": "d5b643fe",
-        "league": "regionalliga-sudwest",
-        "sizes": {
-          "64": "607cfba0",
-          "128": "c19896bf",
-          "256": "fc514c51",
-          "700": "cae4fc64",
-          "1500": "7b1472fb",
-          "3000": "0c3bf703"
-        }
+        "league": "regionalliga-sudwest"
       },
       "fsv-frankfurt": {
         "slug": "fsv-frankfurt",
         "name": "FSV Frankfurt",
         "hash": "ed1df31b",
-        "league": "regionalliga-sudwest",
-        "sizes": {
-          "64": "bf21cc84",
-          "128": "6a38c07f",
-          "256": "78e1869a",
-          "700": "5aef94f0",
-          "1500": "e3f6127c",
-          "3000": "9b98b1d1"
-        }
+        "league": "regionalliga-sudwest"
       },
       "ksv-hessen-kassel": {
         "slug": "ksv-hessen-kassel",
         "name": "KSV Hessen Kassel",
         "hash": "17275f87",
-        "league": "regionalliga-sudwest",
-        "sizes": {
-          "64": "3cb379d7",
-          "128": "f5364e40",
-          "256": "ebeda7be",
-          "700": "58133b35",
-          "1500": "6c046a75",
-          "3000": "0a9d1931"
-        }
+        "league": "regionalliga-sudwest"
       },
       "kickers-offenbach": {
         "slug": "kickers-offenbach",
         "name": "Kickers Offenbach",
         "hash": "c023a630",
-        "league": "regionalliga-sudwest",
-        "sizes": {
-          "64": "11d1ef4d",
-          "128": "f1959e47",
-          "256": "14292ca4",
-          "700": "5b4549ba",
-          "1500": "4900529a",
-          "3000": "9df21762"
-        }
+        "league": "regionalliga-sudwest"
       },
       "eintracht-trier": {
         "slug": "eintracht-trier",
         "name": "SV Eintracht Trier 05",
         "hash": "5fce40c3",
-        "league": "regionalliga-sudwest",
-        "sizes": {
-          "64": "cc969699",
-          "128": "f4a227d3",
-          "256": "7021128c",
-          "700": "c5a2b447",
-          "1500": "8480c13b",
-          "3000": "fc708dbf"
-        }
+        "league": "regionalliga-sudwest"
       },
       "tsv-steinbach-haiger": {
         "slug": "tsv-steinbach-haiger",
         "name": "TSV Steinbach Haiger",
         "hash": "5faebca3",
-        "league": "regionalliga-sudwest",
-        "sizes": {
-          "64": "be093fb1",
-          "128": "8d83eb68",
-          "256": "b6153130",
-          "700": "0086e9bf",
-          "1500": "9ea6f632",
-          "3000": "5ef78855"
-        }
+        "league": "regionalliga-sudwest"
       },
       "vfr-aalen": {
         "slug": "vfr-aalen",
         "name": "VfR Aalen",
         "hash": "12da71e4",
-        "league": "regionalliga-sudwest",
-        "sizes": {
-          "64": "5adb07ef",
-          "128": "facd375f",
-          "256": "e5ed4a69",
-          "700": "801a912d",
-          "1500": "3b32350c",
-          "3000": "3c1185e6"
-        }
+        "league": "regionalliga-sudwest"
       },
       "vfr-mannheim": {
         "slug": "vfr-mannheim",
         "name": "VfR Mannheim",
         "hash": "9aab1f0e",
-        "league": "regionalliga-sudwest",
-        "sizes": {
-          "64": "2a170c18",
-          "128": "9cad6a5c",
-          "256": "9db22e3e",
-          "700": "a9c0fd66",
-          "1500": "bb2ecd62",
-          "3000": "8ef64f40"
-        }
+        "league": "regionalliga-sudwest"
       },
       "1-fc-schweinfurt-05": {
         "slug": "1-fc-schweinfurt-05",
         "name": "1. FC Schweinfurt 05",
         "hash": "cd813715",
-        "league": "regionalliga-bayern",
-        "sizes": {
-          "64": "4bec424d",
-          "128": "2476f463",
-          "256": "8f7cfbd0",
-          "700": "a2cd2da2",
-          "1500": "28ba7a20",
-          "3000": "2c685bb6"
-        }
+        "league": "regionalliga-bayern"
       },
       "tsv-1860-munchen": {
         "slug": "tsv-1860-munchen",
         "name": "TSV 1860 München",
         "hash": "ee38107d",
-        "league": "regionalliga-bayern",
-        "sizes": {
-          "64": "81df5805",
-          "128": "9b570ef7",
-          "256": "a31506d8",
-          "700": "1d1d6d8f",
-          "1500": "51576b20",
-          "3000": "d03c4305"
-        }
+        "league": "regionalliga-bayern"
       },
       "spvgg-unterhaching": {
         "slug": "spvgg-unterhaching",
         "name": "SpVgg Unterhaching",
         "hash": "7a3a36b3",
-        "league": "regionalliga-bayern",
-        "sizes": {
-          "64": "bab86657",
-          "128": "0fbfccd9",
-          "256": "fb30d399",
-          "700": "41da8215",
-          "1500": "2ccc8e5b",
-          "3000": "9fc4b9f8"
-        }
+        "league": "regionalliga-bayern"
       },
       "fv-illertissen": {
         "slug": "fv-illertissen",
         "name": "FV Illertissen",
         "hash": "9c0196a6",
-        "league": "regionalliga-bayern",
-        "sizes": {
-          "64": "63aee969",
-          "128": "8eb2e255",
-          "256": "32e398d0",
-          "700": "6365b00e",
-          "1500": "81025186",
-          "3000": "de7fdb52"
-        }
+        "league": "regionalliga-bayern"
       },
       "vfb-eichstatt": {
         "slug": "vfb-eichstatt",
         "name": "VfB Eichstätt",
         "hash": "e9a5aeef",
-        "league": "regionalliga-bayern",
-        "sizes": {
-          "64": "0089451b",
-          "128": "978dd0bf",
-          "256": "da1bd6b8",
-          "700": "5689c1bc",
-          "1500": "12b654f2",
-          "3000": "0fd1d3a9"
-        }
+        "league": "regionalliga-bayern"
       },
       "tsv-aubstadt": {
         "slug": "tsv-aubstadt",
         "name": "TSV Aubstadt",
         "hash": "fdd8e958",
-        "league": "regionalliga-bayern",
-        "sizes": {
-          "64": "42fedc6f",
-          "128": "914d8adb",
-          "256": "7ff6c2e3",
-          "700": "5c11a769",
-          "1500": "1c090fb3",
-          "3000": "1be7d6ed"
-        }
+        "league": "regionalliga-bayern"
       },
       "djk-vilzing": {
         "slug": "djk-vilzing",
         "name": "DJK Vilzing",
         "hash": "cce4a9b6",
-        "league": "regionalliga-bayern",
-        "sizes": {
-          "64": "ea37a02b",
-          "128": "abdc0639",
-          "256": "e84a4c5d",
-          "700": "b5b8e021",
-          "1500": "a342d335",
-          "3000": "f095df68"
-        }
+        "league": "regionalliga-bayern"
       },
       "wacker-burghausen": {
         "slug": "wacker-burghausen",
         "name": "Wacker Burghausen",
         "hash": "4aac37c5",
-        "league": "regionalliga-bayern",
-        "sizes": {
-          "64": "d7965fe4",
-          "128": "836421f6",
-          "256": "a7e974fd",
-          "700": "514f5c77",
-          "1500": "d2aada0c",
-          "3000": "1a997a77"
-        }
+        "league": "regionalliga-bayern"
       },
       "spvgg-ansbach": {
         "slug": "spvgg-ansbach",
         "name": "SpVgg Ansbach 09",
         "hash": "132bb1f5",
-        "league": "regionalliga-bayern",
-        "sizes": {
-          "64": "6b63a313",
-          "128": "ea14ceb7",
-          "256": "e28985be",
-          "700": "b4d62616",
-          "1500": "5b6d34d1",
-          "3000": "e36ca8ba"
-        }
+        "league": "regionalliga-bayern"
       },
       "tsv-buchbach": {
         "slug": "tsv-buchbach",
         "name": "TSV Buchbach",
         "hash": "1b07f3a0",
-        "league": "regionalliga-bayern",
-        "sizes": {
-          "64": "26abe62c",
-          "128": "e18b17b5",
-          "256": "5a943a1b",
-          "700": "701faff9",
-          "1500": "5ac6f645",
-          "3000": "98a450d3"
-        }
+        "league": "regionalliga-bayern"
       },
       "spvgg-bayreuth": {
         "slug": "spvgg-bayreuth",
         "name": "SpVgg Bayreuth",
         "hash": "1167caea",
-        "league": "regionalliga-bayern",
-        "sizes": {
-          "64": "afb1d53f",
-          "128": "52d2d461",
-          "256": "42f5801c",
-          "700": "475b44f6",
-          "1500": "c73c8086",
-          "3000": "6fe26cf1"
-        }
+        "league": "regionalliga-bayern"
       },
       "fc-memmingen": {
         "slug": "fc-memmingen",
         "name": "FC Memmingen",
         "hash": "efddc79a",
-        "league": "regionalliga-bayern",
-        "sizes": {
-          "64": "ea14b743",
-          "128": "87d592a8",
-          "256": "72f80be6",
-          "700": "60a13aac",
-          "1500": "d343884c",
-          "3000": "f9c587f0"
-        }
+        "league": "regionalliga-bayern"
       },
       "tsv-schwaben-augsburg": {
         "slug": "tsv-schwaben-augsburg",
         "name": "TSV Schwaben Augsburg",
         "hash": "1fc8fd1b",
-        "league": "regionalliga-bayern",
-        "sizes": {
-          "64": "cbdb5e6c",
-          "128": "25eb417c",
-          "256": "5219a5cc",
-          "700": "77772739",
-          "1500": "90707c9d",
-          "3000": "0e881619"
-        }
+        "league": "regionalliga-bayern"
       },
       "sc-eltersdorf": {
         "slug": "sc-eltersdorf",
         "name": "SC Eltersdorf",
         "hash": "da2cbc61",
-        "league": "regionalliga-bayern",
-        "sizes": {
-          "64": "06c63b6f",
-          "128": "7e87f784",
-          "256": "82ef4ff6",
-          "700": "af7e09b5",
-          "1500": "4fc2fbe6",
-          "3000": "5d64ee21"
-        }
+        "league": "regionalliga-bayern"
       },
       "tsv-landsberg": {
         "slug": "tsv-landsberg",
         "name": "TSV Landsberg",
         "hash": "a75e2db6",
-        "league": "regionalliga-bayern",
-        "sizes": {
-          "64": "f914bccb",
-          "128": "0c636458",
-          "256": "abe69666",
-          "700": "7abb1928",
-          "1500": "308b609c",
-          "3000": "f6f5d155"
-        }
+        "league": "regionalliga-bayern"
       },
       "fc-viktoria-1889-berlin": {
         "slug": "fc-viktoria-1889-berlin",
         "name": "FC Viktoria 1889 Berlin",
         "hash": "62e3f6d5",
-        "league": "",
-        "sizes": {
-          "64": "d95230b6",
-          "128": "3dc99dd7",
-          "256": "9c2bf3d5",
-          "700": "5919c094",
-          "1500": "773d7404",
-          "3000": "7eec8937"
-        }
+        "league": ""
       },
       "blau-weiss-lohne": {
         "slug": "blau-weiss-lohne",
         "name": "Blau-Weiß Lohne",
         "hash": "1f87e2a1",
-        "league": "",
-        "sizes": {
-          "64": "de300469",
-          "128": "591ed250",
-          "256": "0df12cd9",
-          "700": "48c381b8",
-          "1500": "c7a41ea8",
-          "3000": "7b87e992"
-        }
+        "league": ""
       },
       "altona-93": {
         "slug": "altona-93",
         "name": "Altonaer FC 93",
         "hash": "67e198f4",
-        "league": "",
-        "sizes": {
-          "64": "a69d787c",
-          "128": "19153da1",
-          "256": "c939fd2f",
-          "700": "d486259a",
-          "1500": "f90431d9",
-          "3000": "720f4224"
-        }
+        "league": ""
       },
       "zfc-meuselwitz": {
         "slug": "zfc-meuselwitz",
         "name": "ZFC Meuselwitz",
         "hash": "aeafa781",
-        "league": "",
-        "sizes": {
-          "64": "b4970fa1",
-          "128": "5ffaca11",
-          "256": "34b3f4be",
-          "700": "82f86cff",
-          "1500": "931364af",
-          "3000": "8e8cf548"
-        }
+        "league": ""
       },
       "fc-eilenburg": {
         "slug": "fc-eilenburg",
         "name": "FC Eilenburg",
         "hash": "0248bace",
-        "league": "",
-        "sizes": {
-          "64": "8882bf81",
-          "128": "d008526e",
-          "256": "8a13de0c",
-          "700": "9c2ccc16",
-          "1500": "1c471120",
-          "3000": "ef88de16"
-        }
+        "league": ""
       },
       "hertha-zehlendorf": {
         "slug": "hertha-zehlendorf",
         "name": "FC Hertha 03 Zehlendorf",
         "hash": "b8ce302a",
-        "league": "",
-        "sizes": {
-          "64": "6e8ac275",
-          "128": "6458f8ce",
-          "256": "4a77fbc1",
-          "700": "0ccebbd3",
-          "1500": "2c4d81a8",
-          "3000": "f9a5d49f"
-        }
+        "league": ""
       },
       "ssvg-velbert-02": {
         "slug": "ssvg-velbert-02",
         "name": "SSVg Velbert 02",
         "hash": "332d097d",
-        "league": "",
-        "sizes": {
-          "64": "f5e0d67e",
-          "128": "db7c2e7c",
-          "256": "3f7772ec",
-          "700": "8ddd6628",
-          "1500": "21c34bbe",
-          "3000": "03c5a914"
-        }
+        "league": ""
       },
       "wuppertaler-sv": {
         "slug": "wuppertaler-sv",
         "name": "Wuppertaler SV",
         "hash": "47ebd5bb",
-        "league": "",
-        "sizes": {
-          "64": "0c2234da",
-          "128": "8797d545",
-          "256": "f835758d",
-          "700": "cc306ff8",
-          "1500": "54d320a3",
-          "3000": "27ef21d7"
-        }
+        "league": ""
       },
       "bayern-alzenau": {
         "slug": "bayern-alzenau",
         "name": "FC Bayern Alzenau",
         "hash": "cd0ad517",
-        "league": "",
-        "sizes": {
-          "64": "7cbe47c5",
-          "128": "15b86acc",
-          "256": "066cf524",
-          "700": "d823436a",
-          "1500": "1af2eb45",
-          "3000": "8c52f50a"
-        }
+        "league": ""
       },
       "tsv-schott-mainz": {
         "slug": "tsv-schott-mainz",
         "name": "TSV Schott Mainz",
         "hash": "c41becde",
-        "league": "",
-        "sizes": {
-          "64": "81a17109",
-          "128": "b2e51a89",
-          "256": "ee9958e7",
-          "700": "4e919a27",
-          "1500": "d9ad510d",
-          "3000": "5d8487dc"
-        }
+        "league": ""
       },
       "tsg-balingen": {
         "slug": "tsg-balingen",
         "name": "TSG Balingen",
         "hash": "cb5fcb7d",
-        "league": "",
-        "sizes": {
-          "64": "c53e110b",
-          "128": "64217acf",
-          "256": "1ddae106",
-          "700": "7d92a480",
-          "1500": "1e73ce6f",
-          "3000": "6024d7b6"
-        }
+        "league": ""
       },
       "bahlinger-sc": {
         "slug": "bahlinger-sc",
         "name": "Bahlinger SC",
         "hash": "b008de7f",
-        "league": "",
-        "sizes": {
-          "64": "fed355cc",
-          "128": "7fc651b7",
-          "256": "296bb654",
-          "700": "21240c6c",
-          "1500": "8830aff0",
-          "3000": "db541d8e"
-        }
+        "league": ""
       },
       "viktoria-aschaffenburg": {
         "slug": "viktoria-aschaffenburg",
         "name": "Viktoria Aschaffenburg",
         "hash": "31b3feb9",
-        "league": "",
-        "sizes": {
-          "64": "d22f2fda",
-          "128": "995ad578",
-          "256": "3547aec3",
-          "700": "aa6966b0",
-          "1500": "29d1f5a2",
-          "3000": "b73effa3"
-        }
+        "league": ""
       },
       "spvgg-hankofen-hailing": {
         "slug": "spvgg-hankofen-hailing",
         "name": "SpVgg Hankofen-Hailing",
         "hash": "87cfbc1b",
-        "league": "",
-        "sizes": {
-          "64": "b3767c09",
-          "128": "3b7901bc",
-          "256": "5ae97bcc",
-          "700": "6dabee2c",
-          "1500": "6f86718b",
-          "3000": "7b04fe66"
-        }
+        "league": ""
       },
       "djk-teutonia-st-toenis": {
         "slug": "djk-teutonia-st-toenis",
         "name": "DJK Teutonia St. Tönis",
         "hash": "477bc8b6",
-        "league": "",
-        "sizes": {
-          "64": "fd38014d",
-          "128": "c8e8f9ff",
-          "256": "47dc6216",
-          "700": "c325596c",
-          "1500": "b251ff66",
-          "3000": "bd1c4e03"
-        }
+        "league": ""
       },
       "lueneburger-sk-hansa": {
         "slug": "lueneburger-sk-hansa",
         "name": "Lüneburger SK Hansa",
         "hash": "e06f7f7f",
-        "league": "",
-        "sizes": {
-          "64": "271fc526",
-          "128": "0171671f",
-          "256": "6920b985",
-          "700": "93526310",
-          "1500": "38ab3bbd",
-          "3000": "d7c68c85"
-        }
+        "league": ""
       },
       "sv-hemelingen": {
         "slug": "sv-hemelingen",
         "name": "SV Hemelingen",
         "hash": "a3af9966",
-        "league": "",
-        "sizes": {
-          "64": "6050a7fc",
-          "128": "2eea0f96",
-          "256": "cb1a94da",
-          "700": "f6cd746f",
-          "1500": "244878ae",
-          "3000": "e3c32b9b"
-        }
+        "league": ""
       },
       "vfb-krieschow": {
         "slug": "vfb-krieschow",
         "name": "VfB 1921 Krieschow",
         "hash": "b9bf0d61",
-        "league": "",
-        "sizes": {
-          "64": "32694a18",
-          "128": "bf228f71",
-          "256": "85f4311d",
-          "700": "5b0cfb0e",
-          "1500": "2b948b99",
-          "3000": "5d656ab6"
-        }
+        "league": ""
       },
       "arminia-hannover": {
         "slug": "arminia-hannover",
         "name": "Arminia Hannover",
         "hash": "045444ec",
-        "league": "",
-        "sizes": {
-          "64": "cf649318",
-          "128": "f8fafbe6",
-          "256": "6c787218",
-          "700": "b0dcfbce",
-          "1500": "4a3877fb",
-          "3000": "651c0f4a"
-        }
+        "league": ""
       },
       "borussia-neunkirchen": {
         "slug": "borussia-neunkirchen",
         "name": "Borussia Neunkirchen",
         "hash": "da4e972f",
-        "league": "",
-        "sizes": {
-          "64": "a122bff7",
-          "128": "285226cd",
-          "256": "2a2c1b47",
-          "700": "3828f5fb",
-          "1500": "5a486e59",
-          "3000": "57b035e9"
-        }
+        "league": ""
       },
       "kfc-uerdingen-05": {
         "slug": "kfc-uerdingen-05",
         "name": "KFC Uerdingen 05",
         "hash": "714cac90",
-        "league": "",
-        "sizes": {
-          "64": "89f34fd3",
-          "128": "b644163f",
-          "256": "eddc55a6",
-          "700": "cae9b75b",
-          "1500": "16efd24d",
-          "3000": "39ca3759"
-        }
+        "league": ""
       },
       "1-cfr-pforzheim": {
         "slug": "1-cfr-pforzheim",
         "name": "1. CfR Pforzheim",
         "hash": "7c62fef5",
-        "league": "",
-        "sizes": {
-          "64": "e3578446",
-          "128": "1ed93986",
-          "256": "b50875c7",
-          "700": "5c8728b9",
-          "1500": "39970543",
-          "3000": "2b2c7079"
-        }
+        "league": ""
       },
       "1-fc-gera-03": {
         "slug": "1-fc-gera-03",
         "name": "1. FC Gera 03",
         "hash": "be471f24",
-        "league": "",
-        "sizes": {
-          "64": "f6146d4a",
-          "128": "ac5415ef",
-          "256": "7dc2c99b",
-          "700": "fd0e96bd",
-          "1500": "9993e930",
-          "3000": "0de82bde"
-        }
+        "league": ""
       },
       "1-fc-lok-stendal": {
         "slug": "1-fc-lok-stendal",
         "name": "1. FC Lok Stendal",
         "hash": "aebd374e",
-        "league": "",
-        "sizes": {
-          "64": "34cf4aaf",
-          "128": "ee26e80e",
-          "256": "0a318301",
-          "700": "41e3118b",
-          "1500": "7cb725a5",
-          "3000": "127a9f84"
-        }
+        "league": ""
       },
       "1-fc-passau": {
         "slug": "1-fc-passau",
         "name": "1. FC Passau",
         "hash": "80386081",
-        "league": "",
-        "sizes": {
-          "64": "a297cdc6",
-          "128": "50c17799",
-          "256": "b492a507",
-          "700": "48b507f5",
-          "1500": "c7456e64",
-          "3000": "a30edae4"
-        }
+        "league": ""
       },
       "1-fc-romonta-amsdorf": {
         "slug": "1-fc-romonta-amsdorf",
         "name": "1. FC Romonta Amsdorf",
         "hash": "c9389033",
-        "league": "",
-        "sizes": {
-          "64": "c7f0e6bf",
-          "128": "29a9b1d7",
-          "256": "11a9f41e",
-          "700": "ee31aa0e",
-          "1500": "ea5f2d91",
-          "3000": "7a9df405"
-        }
+        "league": ""
       },
       "1-fc-spich": {
         "slug": "1-fc-spich",
         "name": "1. FC Spich",
         "hash": "1e116c04",
-        "league": "",
-        "sizes": {
-          "64": "593f3f2d",
-          "128": "58249a8f",
-          "256": "3220fbfe",
-          "700": "ad106851",
-          "1500": "a59b6df9",
-          "3000": "59af0c02"
-        }
+        "league": ""
       },
       "1-fc-union-solingen": {
         "slug": "1-fc-union-solingen",
         "name": "1. FC Union Solingen",
         "hash": "ae52dbad",
-        "league": "",
-        "sizes": {
-          "64": "41f8127e",
-          "128": "57c1b0bd",
-          "256": "b10c3eef",
-          "700": "c9e7a0b8",
-          "1500": "66d8339e",
-          "3000": "5f032bae"
-        }
+        "league": ""
       },
       "1-fc-zeitz": {
         "slug": "1-fc-zeitz",
         "name": "1. FC Zeitz",
         "hash": "cd076051",
-        "league": "",
-        "sizes": {
-          "64": "6341b196",
-          "128": "d35d1368",
-          "256": "ded6c270",
-          "700": "70d9d342",
-          "1500": "6290dfc3",
-          "3000": "8f3bb6f5"
-        }
+        "league": ""
       },
       "1-sc-feucht": {
         "slug": "1-sc-feucht",
         "name": "1. SC Feucht",
         "hash": "1ba9fcc5",
-        "league": "",
-        "sizes": {
-          "64": "dc71b84f",
-          "128": "a0d5ea6b",
-          "256": "db86f750",
-          "700": "e22633b9",
-          "1500": "6c0e901f",
-          "3000": "f6b42578"
-        }
+        "league": ""
       },
       "asv-burglengenfeld": {
         "slug": "asv-burglengenfeld",
         "name": "ASV Burglengenfeld",
         "hash": "bebecfce",
-        "league": "",
-        "sizes": {
-          "64": "5c811bc6",
-          "128": "f72f0b65",
-          "256": "72cbd051",
-          "700": "d6828fac",
-          "1500": "3017872f",
-          "3000": "4a34e012"
-        }
+        "league": ""
       },
       "asv-herzogenaurach": {
         "slug": "asv-herzogenaurach",
         "name": "ASV Herzogenaurach",
         "hash": "f4612aac",
-        "league": "",
-        "sizes": {
-          "64": "956f5a3d",
-          "128": "aa0bc548",
-          "256": "05652dba",
-          "700": "f273c220",
-          "1500": "a3845a5a",
-          "3000": "bc0b519c"
-        }
+        "league": ""
       },
       "bfc-alemannia-90": {
         "slug": "bfc-alemannia-90",
         "name": "BFC Alemannia 90",
         "hash": "9259fdeb",
-        "league": "",
-        "sizes": {
-          "64": "50b47811",
-          "128": "afad483a",
-          "256": "a0f45af5",
-          "700": "e81fb21f",
-          "1500": "bf88c314",
-          "3000": "3071427f"
-        }
+        "league": ""
       },
       "bischofswerdaer-fv-08": {
         "slug": "bischofswerdaer-fv-08",
         "name": "Bischofswerdaer FV 08",
         "hash": "26233da6",
-        "league": "",
-        "sizes": {
-          "64": "904f707a",
-          "128": "b3876bf5",
-          "256": "591e3a12",
-          "700": "160352cb",
-          "1500": "3fe4d0d9",
-          "3000": "648681eb"
-        }
+        "league": ""
       },
       "borussia-droschede": {
         "slug": "borussia-droschede",
         "name": "Borussia Dröschede",
         "hash": "db4c471f",
-        "league": "",
-        "sizes": {
-          "64": "4e22f910",
-          "128": "8e39e2d7",
-          "256": "664b157b",
-          "700": "3fb766c1",
-          "1500": "24e595f7",
-          "3000": "b9833bfa"
-        }
+        "league": ""
       },
       "bsv-eintracht-sondershausen": {
         "slug": "bsv-eintracht-sondershausen",
         "name": "BSV Eintracht Sondershausen",
         "hash": "3f450d26",
-        "league": "",
-        "sizes": {
-          "64": "330fad8c",
-          "128": "13e68307",
-          "256": "855b3fd5",
-          "700": "d165533f",
-          "1500": "5094fc36",
-          "3000": "0da06d0f"
-        }
+        "league": ""
       },
       "cothener-fc-germania-03": {
         "slug": "cothener-fc-germania-03",
         "name": "Cöthener FC Germania 03",
         "hash": "4454771a",
-        "league": "",
-        "sizes": {
-          "64": "0f21fbe4",
-          "128": "f105e0f1",
-          "256": "d45877a0",
-          "700": "04e6747e",
-          "1500": "ed2e8743",
-          "3000": "4f9c51e8"
-        }
+        "league": ""
       },
       "dresdner-sc": {
         "slug": "dresdner-sc",
         "name": "Dresdner SC",
         "hash": "43c44fb2",
-        "league": "",
-        "sizes": {
-          "64": "79690674",
-          "128": "9d6eaa2c",
-          "256": "4b978ce2",
-          "700": "232ec6b6",
-          "1500": "1649638a",
-          "3000": "415abf4b"
-        }
+        "league": ""
       },
       "eutin-08": {
         "slug": "eutin-08",
         "name": "Eutin 08",
         "hash": "7cbadfae",
-        "league": "",
-        "sizes": {
-          "64": "5df9dfbf",
-          "128": "35446c09",
-          "256": "1a0ac8aa",
-          "700": "9d2021f8",
-          "1500": "3e2e51ff",
-          "3000": "3704d055"
-        }
+        "league": ""
       },
       "fc-brucken": {
         "slug": "fc-brucken",
         "name": "FC Brücken",
         "hash": "63fae426",
-        "league": "",
-        "sizes": {
-          "64": "e4bde690",
-          "128": "fa4e382d",
-          "256": "264440e6",
-          "700": "2a56c02b",
-          "1500": "6c3366be",
-          "3000": "29aa2939"
-        }
+        "league": ""
       },
       "fc-dresden": {
         "slug": "fc-dresden",
         "name": "FC Dresden",
         "hash": "13d62775",
-        "league": "",
-        "sizes": {
-          "64": "9a1fa54d",
-          "128": "00458c1c",
-          "256": "103ae6c6",
-          "700": "41591ee3",
-          "1500": "d118d9d0",
-          "3000": "101c491e"
-        }
+        "league": ""
       },
       "fc-einheit-wernigerode": {
         "slug": "fc-einheit-wernigerode",
         "name": "FC Einheit Wernigerode",
         "hash": "476ea1d8",
-        "league": "",
-        "sizes": {
-          "64": "055f8f41",
-          "128": "30b30069",
-          "256": "1637aba5",
-          "700": "b6553bd8",
-          "1500": "e769e5f7",
-          "3000": "d8fc71c3"
-        }
+        "league": ""
       },
       "fc-eintracht-rheine": {
         "slug": "fc-eintracht-rheine",
         "name": "FC Eintracht Rheine",
         "hash": "fac3a8f5",
-        "league": "",
-        "sizes": {
-          "64": "2faa8be8",
-          "128": "b8702049",
-          "256": "c8098046",
-          "700": "2cc1efbc",
-          "1500": "a02e424e",
-          "3000": "c4866cba"
-        }
+        "league": ""
       },
       "fc-hertha-munchen": {
         "slug": "fc-hertha-munchen",
         "name": "FC Hertha München",
         "hash": "8287170b",
-        "league": "",
-        "sizes": {
-          "64": "0ff37298",
-          "128": "7e1750c9",
-          "256": "3006455f",
-          "700": "8569f4f7",
-          "1500": "1d8f14e0",
-          "3000": "9ff8a9c5"
-        }
+        "league": ""
       },
       "fsv-08-bietigheim-bissingen": {
         "slug": "fsv-08-bietigheim-bissingen",
         "name": "FSV 08 Bietigheim-Bissingen",
         "hash": "b37bb6ee",
-        "league": "",
-        "sizes": {
-          "64": "39a9e8b7",
-          "128": "0cff3dac",
-          "256": "537831de",
-          "700": "18d2104d",
-          "1500": "40fcac5b",
-          "3000": "ab3173c3"
-        }
+        "league": ""
       },
       "fsv-1926-fernwald": {
         "slug": "fsv-1926-fernwald",
         "name": "FSV 1926 Fernwald",
         "hash": "337a55cd",
-        "league": "",
-        "sizes": {
-          "64": "4ce3cb2d",
-          "128": "db0b3105",
-          "256": "4d2d3eaf",
-          "700": "efec0ab0",
-          "1500": "c90c754e",
-          "3000": "f2705a9a"
-        }
+        "league": ""
       },
       "fsv-hettstedt": {
         "slug": "fsv-hettstedt",
         "name": "FSV Hettstedt",
         "hash": "b8ae0cf1",
-        "league": "",
-        "sizes": {
-          "64": "6915692f",
-          "128": "769de1ed",
-          "256": "4e000dca",
-          "700": "d5845d90",
-          "1500": "2008227b",
-          "3000": "d1e04cc6"
-        }
+        "league": ""
       },
       "germania-wernigerode": {
         "slug": "germania-wernigerode",
         "name": "Germania Wernigerode",
         "hash": "2b411eb0",
-        "league": "",
-        "sizes": {
-          "64": "cfe7d7ba",
-          "128": "6e447076",
-          "256": "db13c90e",
-          "700": "8fb94307",
-          "1500": "de66d786",
-          "3000": "65937470"
-        }
+        "league": ""
       },
       "hasper-sv": {
         "slug": "hasper-sv",
         "name": "Hasper SV",
         "hash": "71fe7531",
-        "league": "",
-        "sizes": {
-          "64": "494a4e15",
-          "128": "b9490b6b",
-          "256": "f9489887",
-          "700": "7a375741",
-          "1500": "55691700",
-          "3000": "c883811d"
-        }
+        "league": ""
       },
       "ludwigshafener-sc": {
         "slug": "ludwigshafener-sc",
         "name": "Ludwigshafener SC",
         "hash": "67237207",
-        "league": "",
-        "sizes": {
-          "64": "93732b84",
-          "128": "91e64ae8",
-          "256": "14219a3f",
-          "700": "68c9f3da",
-          "1500": "e9902f66",
-          "3000": "5bfbde8f"
-        }
+        "league": ""
       },
       "osc-bremerhaven": {
         "slug": "osc-bremerhaven",
         "name": "OSC Bremerhaven",
         "hash": "15f0bdf9",
-        "league": "",
-        "sizes": {
-          "64": "b74cd696",
-          "128": "e75a585a",
-          "256": "224cc30c",
-          "700": "5cf975e9",
-          "1500": "369f0a25",
-          "3000": "ebe3da87"
-        }
+        "league": ""
       },
       "prenzlauer-sv-rot-weiss": {
         "slug": "prenzlauer-sv-rot-weiss",
         "name": "Prenzlauer SV Rot-Weiß",
         "hash": "cd76fd1f",
-        "league": "",
-        "sizes": {
-          "64": "270bbe72",
-          "128": "0799e13b",
-          "256": "63e4cdcc",
-          "700": "f7af99f9",
-          "1500": "7ae111b3",
-          "3000": "e514f4c8"
-        }
+        "league": ""
       },
       "sc-07-idar-oberstein": {
         "slug": "sc-07-idar-oberstein",
         "name": "SC 07 Idar-Oberstein",
         "hash": "3c6bdfe9",
-        "league": "",
-        "sizes": {
-          "64": "e7ab0c5b",
-          "128": "a05718bb",
-          "256": "1f5b8902",
-          "700": "04357ef6",
-          "1500": "7ffa7f3f",
-          "3000": "5a521d60"
-        }
+        "league": ""
       },
       "sc-condor-hamburg": {
         "slug": "sc-condor-hamburg",
         "name": "SC Condor Hamburg",
         "hash": "5f90b253",
-        "league": "",
-        "sizes": {
-          "64": "8edd07be",
-          "128": "a5d4b026",
-          "256": "e81202c3",
-          "700": "0eb589b1",
-          "1500": "d0cf2518",
-          "3000": "4ae583d8"
-        }
+        "league": ""
       },
       "sc-union-nettetal": {
         "slug": "sc-union-nettetal",
         "name": "SC Union Nettetal",
         "hash": "92b7d5e6",
-        "league": "",
-        "sizes": {
-          "64": "89375f03",
-          "128": "d7b5513e",
-          "256": "2e1e8a4e",
-          "700": "5706fb29",
-          "1500": "b4ce179a",
-          "3000": "9577f316"
-        }
+        "league": ""
       },
       "schwarz-weiss-essen": {
         "slug": "schwarz-weiss-essen",
         "name": "Schwarz-Weiß Essen",
         "hash": "eac45173",
-        "league": "",
-        "sizes": {
-          "64": "04dab0bc",
-          "128": "b239f003",
-          "256": "d8730d0a",
-          "700": "012be11b",
-          "1500": "72d4d434",
-          "3000": "58c52e9f"
-        }
+        "league": ""
       },
       "sd-croatia-berlin": {
         "slug": "sd-croatia-berlin",
         "name": "SD Croatia Berlin",
         "hash": "2a8de3c6",
-        "league": "",
-        "sizes": {
-          "64": "f429358e",
-          "128": "86410424",
-          "256": "fdf4f20e",
-          "700": "85c4da91",
-          "1500": "8c065163",
-          "3000": "367a7beb"
-        }
+        "league": ""
       },
       "sgs-essen": {
         "slug": "sgs-essen",
         "name": "SGS Essen",
         "hash": "d6c1a428",
-        "league": "",
-        "sizes": {
-          "64": "91927a56",
-          "128": "a119e9d2",
-          "256": "96e53aec",
-          "700": "ae30b2b7",
-          "1500": "6285aaa3",
-          "3000": "9ba65d58"
-        }
+        "league": ""
       },
       "sportfreunde-ricklingen": {
         "slug": "sportfreunde-ricklingen",
         "name": "Sportfreunde Ricklingen",
         "hash": "d74718a2",
-        "league": "",
-        "sizes": {
-          "64": "71341432",
-          "128": "4b20e233",
-          "256": "f29df204",
-          "700": "dc7e2639",
-          "1500": "54cde955",
-          "3000": "d79a43c8"
-        }
+        "league": ""
       },
       "spvgg-burgbrohl": {
         "slug": "spvgg-burgbrohl",
         "name": "SpVgg Burgbrohl",
         "hash": "a5dc6dfb",
-        "league": "",
-        "sizes": {
-          "64": "109616d2",
-          "128": "b2e64169",
-          "256": "7a722f73",
-          "700": "25381d22",
-          "1500": "a1e694f5",
-          "3000": "384b82ad"
-        }
+        "league": ""
       },
       "spvgg-egc-wirges": {
         "slug": "spvgg-egc-wirges",
         "name": "SpVgg EGC Wirges",
         "hash": "f4003878",
-        "league": "",
-        "sizes": {
-          "64": "c78177b8",
-          "128": "8055bf5c",
-          "256": "40af1d54",
-          "700": "4c111432",
-          "1500": "caecf846",
-          "3000": "9167335f"
-        }
+        "league": ""
       },
       "spvgg-vreden": {
         "slug": "spvgg-vreden",
         "name": "SpVgg Vreden",
         "hash": "87e1b320",
-        "league": "",
-        "sizes": {
-          "64": "690230f7",
-          "128": "df2db00c",
-          "256": "4108a8ef",
-          "700": "6f5cf44f",
-          "1500": "9b1f8232",
-          "3000": "88f5675e"
-        }
+        "league": ""
       },
       "spvgg-weiden": {
         "slug": "spvgg-weiden",
         "name": "SpVgg Weiden",
         "hash": "312dd12c",
-        "league": "",
-        "sizes": {
-          "64": "49153243",
-          "128": "c79bcb17",
-          "256": "f1c055f8",
-          "700": "9e50a529",
-          "1500": "fc3143bc",
-          "3000": "9cab5727"
-        }
+        "league": ""
       },
       "stuttgarter-sc": {
         "slug": "stuttgarter-sc",
         "name": "Stuttgarter SC",
         "hash": "8959e218",
-        "league": "",
-        "sizes": {
-          "64": "312f797d",
-          "128": "06aeb11a",
-          "256": "3d723334",
-          "700": "690aaa9f",
-          "1500": "d1a73905",
-          "3000": "e49a43eb"
-        }
+        "league": ""
       },
       "sus-stadtlohn": {
         "slug": "sus-stadtlohn",
         "name": "SuS Stadtlohn",
         "hash": "d1e01059",
-        "league": "",
-        "sizes": {
-          "64": "5a44e1b7",
-          "128": "87988523",
-          "256": "e1038a6f",
-          "700": "64604d69",
-          "1500": "df8e3152",
-          "3000": "f87194b2"
-        }
+        "league": ""
       },
       "sv-bevern": {
         "slug": "sv-bevern",
         "name": "SV Bevern",
         "hash": "b561c281",
-        "league": "",
-        "sizes": {
-          "64": "e533086b",
-          "128": "b82e0886",
-          "256": "013f98c5",
-          "700": "72859721",
-          "1500": "4fb39e8b",
-          "3000": "d9e70337"
-        }
+        "league": ""
       },
       "sv-blau-weiss-zorbau": {
         "slug": "sv-blau-weiss-zorbau",
         "name": "SV Blau-Weiß Zorbau",
         "hash": "67114af4",
-        "league": "",
-        "sizes": {
-          "64": "18c7e8da",
-          "128": "0b618e76",
-          "256": "00d0286a",
-          "700": "936ac0eb",
-          "1500": "8f00440a",
-          "3000": "f9cd1ff6"
-        }
+        "league": ""
       },
       "sv-bohlen": {
         "slug": "sv-bohlen",
         "name": "SV Böhlen",
         "hash": "a40168c3",
-        "league": "",
-        "sizes": {
-          "64": "7f6e8e40",
-          "128": "9b7cc23f",
-          "256": "8781125c",
-          "700": "0a7ac572",
-          "1500": "069c1f7b",
-          "3000": "f5e50088"
-        }
+        "league": ""
       },
       "sv-curslack-neuengamme": {
         "slug": "sv-curslack-neuengamme",
         "name": "SV Curslack-Neuengamme",
         "hash": "2d04be73",
-        "league": "",
-        "sizes": {
-          "64": "cf1ecb53",
-          "128": "195c7575",
-          "256": "c1d90890",
-          "700": "6f5421ab",
-          "1500": "f0616671",
-          "3000": "524da184"
-        }
+        "league": ""
       },
       "sv-eintracht-hohkeppel": {
         "slug": "sv-eintracht-hohkeppel",
         "name": "SV Eintracht Hohkeppel",
         "hash": "acd7d642",
-        "league": "",
-        "sizes": {
-          "64": "a87e057d",
-          "128": "cbe2babb",
-          "256": "faadbb3f",
-          "700": "1b25a56d",
-          "1500": "585222d0",
-          "3000": "a390df51"
-        }
+        "league": ""
       },
       "sv-fellbach": {
         "slug": "sv-fellbach",
         "name": "SV Fellbach",
         "hash": "2694e27c",
-        "league": "",
-        "sizes": {
-          "64": "78d0e7b3",
-          "128": "1bc9ad40",
-          "256": "53cdfae8",
-          "700": "0ef695e3",
-          "1500": "d567d518",
-          "3000": "68e9cecc"
-        }
+        "league": ""
       },
       "sv-gonsenheim": {
         "slug": "sv-gonsenheim",
         "name": "SV Gonsenheim",
         "hash": "5d8798e9",
-        "league": "",
-        "sizes": {
-          "64": "8a2d972a",
-          "128": "dd0a5aef",
-          "256": "d421e0f5",
-          "700": "e4110210",
-          "1500": "3b93f6ae",
-          "3000": "e2744b06"
-        }
+        "league": ""
       },
       "sv-heimstetten": {
         "slug": "sv-heimstetten",
         "name": "SV Heimstetten",
         "hash": "b3f27fc6",
-        "league": "",
-        "sizes": {
-          "64": "3486c2bb",
-          "128": "1be93c60",
-          "256": "d0d62096",
-          "700": "c43f1e8c",
-          "1500": "4eb2d79e",
-          "3000": "453e984d"
-        }
+        "league": ""
       },
       "sv-linden-07": {
         "slug": "sv-linden-07",
         "name": "SV Linden 07",
         "hash": "5d534d4f",
-        "league": "",
-        "sizes": {
-          "64": "5a54c8b5",
-          "128": "02fe5686",
-          "256": "e1649354",
-          "700": "9e5d2885",
-          "1500": "ac6f0ce3",
-          "3000": "3d6c994d"
-        }
+        "league": ""
       },
       "sv-linx": {
         "slug": "sv-linx",
         "name": "SV Linx",
         "hash": "da109085",
-        "league": "",
-        "sizes": {
-          "64": "78168183",
-          "128": "4826c195",
-          "256": "07464abf",
-          "700": "ec37cfd1",
-          "1500": "b1a96518",
-          "3000": "f22af224"
-        }
+        "league": ""
       },
       "sv-lippstadt-08": {
         "slug": "sv-lippstadt-08",
         "name": "SV Lippstadt 08",
         "hash": "ac9b16c4",
-        "league": "",
-        "sizes": {
-          "64": "a2a61f0c",
-          "128": "f174ebeb",
-          "256": "fc304902",
-          "700": "4016cc57",
-          "1500": "11b93800",
-          "3000": "c9588602"
-        }
+        "league": ""
       },
       "sv-motor-altenburg": {
         "slug": "sv-motor-altenburg",
         "name": "SV Motor Altenburg",
         "hash": "dbb02fab",
-        "league": "",
-        "sizes": {
-          "64": "2a5eff05",
-          "128": "38654c6c",
-          "256": "c0d8616c",
-          "700": "5e3f0dfe",
-          "1500": "8d908064",
-          "3000": "e2cc1d07"
-        }
+        "league": ""
       },
       "sv-wesseling": {
         "slug": "sv-wesseling",
         "name": "SV Wesseling",
         "hash": "45df5076",
-        "league": "",
-        "sizes": {
-          "64": "3c3c1b4a",
-          "128": "f4818632",
-          "256": "7bf55236",
-          "700": "208a66da",
-          "1500": "77c31b32",
-          "3000": "3835fc7f"
-        }
+        "league": ""
       },
       "tsg-concordia-schonkirchen": {
         "slug": "tsg-concordia-schonkirchen",
         "name": "TSG Concordia Schönkirchen",
         "hash": "93c8af8a",
-        "league": "",
-        "sizes": {
-          "64": "371947ee",
-          "128": "34d815cb",
-          "256": "c9681818",
-          "700": "65057173",
-          "1500": "d59fed28",
-          "3000": "041bfed7"
-        }
+        "league": ""
       },
       "tsg-sprockhovel": {
         "slug": "tsg-sprockhovel",
         "name": "TSG Sprockhövel",
         "hash": "5fb4b36a",
-        "league": "",
-        "sizes": {
-          "64": "3942e511",
-          "128": "25884c66",
-          "256": "dfb4b458",
-          "700": "c32b3b04",
-          "1500": "5f6c4167",
-          "3000": "58c7b303"
-        }
+        "league": ""
       },
       "tsg-weinheim": {
         "slug": "tsg-weinheim",
         "name": "TSG Weinheim",
         "hash": "a983b4ec",
-        "league": "",
-        "sizes": {
-          "64": "12296dde",
-          "128": "71cba290",
-          "256": "0e243a9a",
-          "700": "086af348",
-          "1500": "07985481",
-          "3000": "5d864317"
-        }
+        "league": ""
       },
       "tsv-chemie-premnitz": {
         "slug": "tsv-chemie-premnitz",
         "name": "TSV Chemie Premnitz",
         "hash": "6060ccbf",
-        "league": "",
-        "sizes": {
-          "64": "47447988",
-          "128": "b481af6b",
-          "256": "ec0be94d",
-          "700": "bc1329a5",
-          "1500": "bc399486",
-          "3000": "f9ffa85f"
-        }
+        "league": ""
       },
       "tsv-crailsheim": {
         "slug": "tsv-crailsheim",
         "name": "TSV Crailsheim",
         "hash": "f93e0908",
-        "league": "",
-        "sizes": {
-          "64": "bc32d7b1",
-          "128": "e2339756",
-          "256": "feac96c3",
-          "700": "835bb574",
-          "1500": "f2b209e2",
-          "3000": "170d520a"
-        }
+        "league": ""
       },
       "tsv-mannheim": {
         "slug": "tsv-mannheim",
         "name": "TSV Mannheim",
         "hash": "6ea45f41",
-        "league": "",
-        "sizes": {
-          "64": "75d38237",
-          "128": "32e7891f",
-          "256": "de384669",
-          "700": "75d9dc2a",
-          "1500": "10634e54",
-          "3000": "4e1916ec"
-        }
+        "league": ""
       },
       "tsv-reinbek": {
         "slug": "tsv-reinbek",
         "name": "TSV Reinbek",
         "hash": "d3f6b116",
-        "league": "",
-        "sizes": {
-          "64": "eacb13d1",
-          "128": "3d3f81ac",
-          "256": "df2e8c15",
-          "700": "f5c886a7",
-          "1500": "8ce873d5",
-          "3000": "5cb17413"
-        }
+        "league": ""
       },
       "tsv-sasel": {
         "slug": "tsv-sasel",
         "name": "TSV Sasel",
         "hash": "02688454",
-        "league": "",
-        "sizes": {
-          "64": "9fec6673",
-          "128": "54435e25",
-          "256": "83683a77",
-          "700": "18af5efd",
-          "1500": "56a7da22",
-          "3000": "17da5ebb"
-        }
+        "league": ""
       },
       "tsv-verden": {
         "slug": "tsv-verden",
         "name": "TSV Verden",
         "hash": "d0e37202",
-        "league": "",
-        "sizes": {
-          "64": "09d3c84b",
-          "128": "52b7d6dd",
-          "256": "2538995e",
-          "700": "805e09c8",
-          "1500": "6fb206fc",
-          "3000": "5e4e90a5"
-        }
+        "league": ""
       },
       "turkgucu-munchen": {
         "slug": "turkgucu-munchen",
         "name": "Türkgücü München",
         "hash": "e9cc5818",
-        "league": "",
-        "sizes": {
-          "64": "734ea1b6",
-          "128": "595b5b54",
-          "256": "b8e858ae",
-          "700": "daf771ee",
-          "1500": "9e3688bc",
-          "3000": "c6b36318"
-        }
+        "league": ""
       },
       "tus-bersenbruck": {
         "slug": "tus-bersenbruck",
         "name": "TuS Bersenbrück",
         "hash": "62282bdd",
-        "league": "",
-        "sizes": {
-          "64": "aeb360ea",
-          "128": "912ab2e5",
-          "256": "4e25e87f",
-          "700": "aa3d52bd",
-          "1500": "5af66627",
-          "3000": "fdb967df"
-        }
+        "league": ""
       },
       "tus-erndtebruck": {
         "slug": "tus-erndtebruck",
         "name": "TuS Erndtebrück",
         "hash": "f68c90b1",
-        "league": "",
-        "sizes": {
-          "64": "46691eb5",
-          "128": "c24d264c",
-          "256": "3d934cc5",
-          "700": "1621f379",
-          "1500": "3629691b",
-          "3000": "ee991ec3"
-        }
+        "league": ""
       },
       "tus-hohenhaus": {
         "slug": "tus-hohenhaus",
         "name": "TuS Höhenhaus",
         "hash": "913abe7c",
-        "league": "",
-        "sizes": {
-          "64": "6ab79a9e",
-          "128": "a5f8ad40",
-          "256": "4cf814b0",
-          "700": "eb9ef8ad",
-          "1500": "ce78eedb",
-          "3000": "f409b55f"
-        }
+        "league": ""
       },
       "tus-jollenbeck": {
         "slug": "tus-jollenbeck",
         "name": "TuS Jöllenbeck",
         "hash": "8594427f",
-        "league": "",
-        "sizes": {
-          "64": "597bb9fe",
-          "128": "98983ef4",
-          "256": "b257f872",
-          "700": "68d1f672",
-          "1500": "779c64ed",
-          "3000": "adb92534"
-        }
+        "league": ""
       },
       "tvd-velbert": {
         "slug": "tvd-velbert",
         "name": "TVD Velbert",
         "hash": "9e626bbf",
-        "league": "",
-        "sizes": {
-          "64": "6801bac9",
-          "128": "0db48533",
-          "256": "259a44ad",
-          "700": "1036a074",
-          "1500": "45406002",
-          "3000": "42b9cf80"
-        }
+        "league": ""
       },
       "union-1861-schonebeck": {
         "slug": "union-1861-schonebeck",
         "name": "Union 1861 Schönebeck",
         "hash": "f18feaf4",
-        "league": "",
-        "sizes": {
-          "64": "d5e26566",
-          "128": "4ef4f092",
-          "256": "b659f85d",
-          "700": "756f7ba6",
-          "1500": "037b506f",
-          "3000": "e4d31561"
-        }
+        "league": ""
       },
       "vfb-auerbach": {
         "slug": "vfb-auerbach",
         "name": "VfB Auerbach",
         "hash": "113675e8",
-        "league": "",
-        "sizes": {
-          "64": "56bd91a1",
-          "128": "293a4d60",
-          "256": "12de6b92",
-          "700": "f762a729",
-          "1500": "1ce0bf89",
-          "3000": "0d1707e3"
-        }
+        "league": ""
       },
       "vfb-hermsdorf": {
         "slug": "vfb-hermsdorf",
         "name": "VfB Hermsdorf",
         "hash": "2d5a203b",
-        "league": "",
-        "sizes": {
-          "64": "96656dc2",
-          "128": "9590907d",
-          "256": "7ae1a952",
-          "700": "16c26092",
-          "1500": "c663e6c0",
-          "3000": "05b3ada8"
-        }
+        "league": ""
       },
       "vfl-frohnlach": {
         "slug": "vfl-frohnlach",
         "name": "VfL Frohnlach",
         "hash": "0e0193a6",
-        "league": "",
-        "sizes": {
-          "64": "34108c7f",
-          "128": "22194e96",
-          "256": "682de3d0",
-          "700": "2f272a4d",
-          "1500": "6fe3ec70",
-          "3000": "7d1498d1"
-        }
+        "league": ""
       },
       "vfl-oldenburg": {
         "slug": "vfl-oldenburg",
         "name": "VfL Oldenburg",
         "hash": "da8f13d9",
-        "league": "",
-        "sizes": {
-          "64": "c3d44495",
-          "128": "d47e47cf",
-          "256": "750c6ea3",
-          "700": "29dedd25",
-          "1500": "de4d9a6b",
-          "3000": "1ab46a3f"
-        }
+        "league": ""
       },
       "vorwarts-spoho-koln": {
         "slug": "vorwarts-spoho-koln",
         "name": "Vorwärts Spoho Köln",
         "hash": "cd2203d6",
-        "league": "",
-        "sizes": {
-          "64": "39a7e8f0",
-          "128": "ff7114df",
-          "256": "549476b3",
-          "700": "275d5af1",
-          "1500": "ee8ae31c",
-          "3000": "d00b843a"
-        }
+        "league": ""
       },
       "hebc": {
         "slug": "hebc",
         "name": "HEBC",
         "hash": "b009d344",
-        "league": "",
-        "sizes": {
-          "64": "435a686a",
-          "128": "633b292d",
-          "256": "ccaa6d3f",
-          "700": "db64b59e",
-          "1500": "59ae00fc",
-          "3000": "8c0332ef"
-        }
+        "league": ""
       },
       "blankenburger-fv": {
         "slug": "blankenburger-fv",
         "league": "bundesliga",
         "name": "Blankenburger FV",
-        "hash": "880ee497",
-        "sizes": {
-          "64": "1aed2e6a",
-          "128": "aff2f65b",
-          "256": "3abf57c5",
-          "700": "a3472334",
-          "1500": "eb077b67",
-          "3000": "081547ff"
-        }
+        "hash": "880ee497"
       },
       "sc-alemannia-lendersdorf": {
         "slug": "sc-alemannia-lendersdorf",
         "league": "bundesliga",
         "name": "SC Alemannia Lendersdorf",
-        "hash": "f31eb948",
-        "sizes": {
-          "64": "4a7af6bf",
-          "128": "cd74abfe",
-          "256": "0a42e660",
-          "700": "518bd18d",
-          "1500": "96c3fc56",
-          "3000": "7a54c0fb"
-        }
+        "hash": "f31eb948"
       },
       "grunauer-bc-1917": {
         "slug": "grunauer-bc-1917",
         "league": "bundesliga",
         "name": "Grünauer BC 1917",
-        "hash": "f1f90df3",
-        "sizes": {
-          "64": "da623dc0",
-          "128": "a7be6074",
-          "256": "8f89a279",
-          "700": "05c6fd9d",
-          "1500": "f2a50bcb",
-          "3000": "eebf2f84"
-        }
+        "hash": "f1f90df3"
       },
       "sg-dynamo-schwerin": {
         "slug": "sg-dynamo-schwerin",
         "league": "bundesliga",
         "name": "SG Dynamo Schwerin",
-        "hash": "83484cd4",
-        "sizes": {
-          "64": "ef07bc0e",
-          "128": "1a3dce9f",
-          "256": "250ca1d6",
-          "700": "e4363cb3",
-          "1500": "c6c65aeb",
-          "3000": "7b65ce61"
-        }
+        "hash": "83484cd4"
       },
       "sc-koln-bruck-07": {
         "slug": "sc-koln-bruck-07",
         "league": "bundesliga",
         "name": "SC Köln-Brück 07",
-        "hash": "1fbe44f3",
-        "sizes": {
-          "64": "589813da",
-          "128": "dd1433ea",
-          "256": "d71da459",
-          "700": "e633eadb",
-          "1500": "fefb53d6",
-          "3000": "2a0b2ed4"
-        }
+        "hash": "1fbe44f3"
       },
       "sv-1914-eilendorf": {
         "slug": "sv-1914-eilendorf",
         "league": "bundesliga",
         "name": "SV 1914 Eilendorf",
-        "hash": "2f483c20",
-        "sizes": {
-          "64": "0a2daeb5",
-          "128": "9338fb7f",
-          "256": "a20154d7",
-          "700": "d850795c",
-          "1500": "8d8fa65c",
-          "3000": "826e0776"
-        }
+        "hash": "2f483c20"
       },
       "sfc-stern-1900": {
         "slug": "sfc-stern-1900",
         "league": "bundesliga",
         "name": "SFC Stern 1900",
-        "hash": "70c042dc",
-        "sizes": {
-          "64": "fb814e97",
-          "128": "b739522f",
-          "256": "3f1ca138",
-          "700": "7cd7ecff",
-          "1500": "0bca4563",
-          "3000": "3a69e8ea"
-        }
+        "hash": "70c042dc"
       },
       "sv-hermsdorf": {
         "slug": "sv-hermsdorf",
         "league": "bundesliga",
         "name": "SV Hermsdorf",
-        "hash": "8b462dfe",
-        "sizes": {
-          "64": "f76115ae",
-          "128": "e2b2bdb7",
-          "256": "a9dc0757",
-          "700": "5855ef31",
-          "1500": "3ff48630",
-          "3000": "dc706a3c"
-        }
+        "hash": "8b462dfe"
       },
       "sv-breinig": {
         "slug": "sv-breinig",
         "league": "bundesliga",
         "name": "SV Breinig",
-        "hash": "3a5943f6",
-        "sizes": {
-          "64": "7c4d579c",
-          "128": "8a23b120",
-          "256": "8a7ab2ae",
-          "700": "6cbd90fc",
-          "1500": "45ee53f6",
-          "3000": "9e72f996"
-        }
+        "hash": "3a5943f6"
       },
       "turkiyemspor-berlin": {
         "slug": "turkiyemspor-berlin",
         "league": "bundesliga",
         "name": "Türkiyemspor Berlin",
-        "hash": "2534614d",
-        "sizes": {
-          "64": "00fb1757",
-          "128": "5eb138d3",
-          "256": "3801e6a2",
-          "700": "93499ecf",
-          "1500": "bd8cfe4e",
-          "3000": "677bd9ff"
-        }
+        "hash": "2534614d"
       },
       "asc-09-dortmund": {
         "slug": "asc-09-dortmund",
         "league": "bundesliga",
         "name": "ASC 09 Dortmund",
-        "hash": "aaa8bb22",
-        "sizes": {
-          "64": "89ae1f45",
-          "128": "71883f3d",
-          "256": "348191e9",
-          "700": "dfd96486",
-          "1500": "3ea08066",
-          "3000": "84e76dbd"
-        }
+        "hash": "aaa8bb22"
       },
       "tsv-1860-rosenheim": {
         "slug": "tsv-1860-rosenheim",
         "league": "bundesliga",
         "name": "TSV 1860 Rosenheim",
-        "hash": "fd86104a",
-        "sizes": {
-          "64": "6bf2890c",
-          "128": "89f3a13c",
-          "256": "7ff15857",
-          "700": "8875fc3b",
-          "1500": "a44aae86",
-          "3000": "e94fd80f"
-        }
+        "hash": "fd86104a"
       },
       "tsv-grossbardorf": {
         "slug": "tsv-grossbardorf",
         "league": "bundesliga",
         "name": "TSV Großbardorf",
-        "hash": "3550a8d3",
-        "sizes": {
-          "64": "8240e679",
-          "128": "2efe4ed1",
-          "256": "1d84cc15",
-          "700": "7ff9aee8",
-          "1500": "04233f7e",
-          "3000": "8aa3290d"
-        }
+        "hash": "3550a8d3"
       },
       "fv-bad-vilbel": {
         "slug": "fv-bad-vilbel",
         "league": "bundesliga",
         "name": "FV Bad Vilbel",
-        "hash": "aa83cb4e",
-        "sizes": {
-          "64": "16652d34",
-          "128": "b293171c",
-          "256": "f9e09b00",
-          "700": "5f9536b7",
-          "1500": "babebca7",
-          "3000": "b58b6157"
-        }
+        "hash": "aa83cb4e"
       },
       "vfr-07-limburg": {
         "slug": "vfr-07-limburg",
         "league": "bundesliga",
         "name": "VfR 07 Limburg",
-        "hash": "755bccd0",
-        "sizes": {
-          "64": "f7b38163",
-          "128": "f5c33d28",
-          "256": "8e2bed17",
-          "700": "d1b54b79",
-          "1500": "f7d9e991",
-          "3000": "f148a58b"
-        }
+        "hash": "755bccd0"
       },
       "freiburger-fc": {
         "slug": "freiburger-fc",
         "league": "bundesliga",
         "name": "Freiburger FC",
-        "hash": "0062acd2",
-        "sizes": {
-          "64": "2ce27783",
-          "128": "c0b0ce51",
-          "256": "b4ca806e",
-          "700": "38cdb67f",
-          "1500": "dab017d5",
-          "3000": "71e29627"
-        }
+        "hash": "0062acd2"
       },
       "vfl-rheinbach": {
         "slug": "vfl-rheinbach",
         "league": "bundesliga",
         "name": "VfL Rheinbach",
-        "hash": "393b7f81",
-        "sizes": {
-          "64": "26a8ee4c",
-          "128": "2e968f6b",
-          "256": "0af32b8c",
-          "700": "f868489c",
-          "1500": "16e5b3f3",
-          "3000": "cb3f65ca"
-        }
+        "hash": "393b7f81"
       },
       "sv-fortuna-magdeburg": {
         "slug": "sv-fortuna-magdeburg",
         "league": "bundesliga",
         "name": "SV Fortuna Magdeburg",
-        "hash": "494c3bc4",
-        "sizes": {
-          "64": "f4bf52dc",
-          "128": "a9603a0b",
-          "256": "162001f4",
-          "700": "2e815e5d",
-          "1500": "a92a50f2",
-          "3000": "4f3649df"
-        }
+        "hash": "494c3bc4"
       },
       "rot-weiss-ahlen": {
         "slug": "rot-weiss-ahlen",
         "league": "bundesliga",
         "name": "Rot Weiss Ahlen",
-        "hash": "bc0a1ae9",
-        "sizes": {
-          "64": "588a32cf",
-          "128": "870ce8ef",
-          "256": "c9a671e7",
-          "700": "95065f14",
-          "1500": "05468c7b",
-          "3000": "684b2dd8"
-        }
+        "hash": "bc0a1ae9"
       },
       "fc-epe": {
         "slug": "fc-epe",
         "league": "bundesliga",
         "name": "FC Epe",
-        "hash": "17a6275c",
-        "sizes": {
-          "64": "e7ebc3c8",
-          "128": "81a89dd1",
-          "256": "a99f03ce",
-          "700": "e7aeb791",
-          "1500": "66b0e40d",
-          "3000": "a8e5c067"
-        }
+        "hash": "17a6275c"
       },
       "tus-dassendorf": {
         "slug": "tus-dassendorf",
         "league": "bundesliga",
         "name": "TuS Dassendorf",
-        "hash": "b4955c28",
-        "sizes": {
-          "64": "d860485e",
-          "128": "e8cc30ca",
-          "256": "d48b22d4",
-          "700": "ad4f97e6",
-          "1500": "27c4444f",
-          "3000": "825e0da8"
-        }
+        "hash": "b4955c28"
       },
       "fc-08-villingen": {
         "slug": "fc-08-villingen",
         "league": "bundesliga",
         "name": "FC 08 Villingen",
-        "hash": "819b37e4",
-        "sizes": {
-          "64": "46a1a0ba",
-          "128": "dba44091",
-          "256": "c8e5aa3c",
-          "700": "b7435866",
-          "1500": "6278d292",
-          "3000": "0aeb7f62"
-        }
+        "hash": "819b37e4"
       },
       "vfb-gaggenau": {
         "slug": "vfb-gaggenau",
         "league": "bundesliga",
         "name": "VfB Gaggenau",
-        "hash": "f58d802f",
-        "sizes": {
-          "64": "70264106",
-          "128": "0197181e",
-          "256": "a35002c8",
-          "700": "b94af82a",
-          "1500": "76e415ae",
-          "3000": "d1229b44"
-        }
+        "hash": "f58d802f"
       },
       "leher-turnerschaft": {
         "slug": "leher-turnerschaft",
         "league": "bundesliga",
         "name": "Leher Turnerschaft",
-        "hash": "f8a33338",
-        "sizes": {
-          "64": "b12224df",
-          "128": "6347f5ed",
-          "256": "76227c11",
-          "700": "638992ac",
-          "1500": "282cb193",
-          "3000": "9037cfaf"
-        }
+        "hash": "f8a33338"
       },
       "sv-schalding-heining": {
         "slug": "sv-schalding-heining",
         "league": "bundesliga",
         "name": "SV Schalding-Heining",
-        "hash": "def821fe",
-        "sizes": {
-          "64": "52817df6",
-          "128": "111cf18a",
-          "256": "4c353db6",
-          "700": "f1738b09",
-          "1500": "190e6f67",
-          "3000": "c090b148"
-        }
+        "hash": "def821fe"
       },
       "sv-buchonia-flieden": {
         "slug": "sv-buchonia-flieden",
         "league": "bundesliga",
         "name": "SV Buchonia Flieden",
-        "hash": "6d7c793e",
-        "sizes": {
-          "64": "81eb85be",
-          "128": "4d2e3b3a",
-          "256": "dedf6e7e",
-          "700": "b7c0b634",
-          "1500": "ab49c1ee",
-          "3000": "cc98cb81"
-        }
+        "hash": "6d7c793e"
       },
       "hamborn-07": {
         "slug": "hamborn-07",
         "league": "bundesliga",
         "name": "Hamborn 07",
-        "hash": "d547cb5e",
-        "sizes": {
-          "64": "09622c01",
-          "128": "7eab69a7",
-          "256": "d3e06300",
-          "700": "9c33b3ff",
-          "1500": "1648145c",
-          "3000": "5ac93f24"
-        }
+        "hash": "d547cb5e"
       },
       "karlsruher-fv": {
         "slug": "karlsruher-fv",
         "league": "bundesliga",
         "name": "Karlsruher FV",
-        "hash": "7664297e",
-        "sizes": {
-          "64": "214aeccf",
-          "128": "3249add4",
-          "256": "70097c5c",
-          "700": "ba292ce9",
-          "1500": "4b13dd11",
-          "3000": "b9b083c2"
-        }
+        "hash": "7664297e"
       },
       "tsv-milbertshofen": {
         "slug": "tsv-milbertshofen",
         "league": "bundesliga",
         "name": "TSV Milbertshofen",
-        "hash": "b957c29c",
-        "sizes": {
-          "64": "32302f18",
-          "128": "b7e8f46c",
-          "256": "6bb9c650",
-          "700": "9ec9ca84",
-          "1500": "5fb33d8a",
-          "3000": "9bf87fbb"
-        }
+        "hash": "b957c29c"
       },
       "sv-rugenbergen": {
         "slug": "sv-rugenbergen",
         "league": "bundesliga",
         "name": "SV Rugenbergen",
-        "hash": "b5b3cb65",
-        "sizes": {
-          "64": "d05a8e29",
-          "128": "f3af8cac",
-          "256": "3d8e8a2c",
-          "700": "f10157ef",
-          "1500": "9beca674",
-          "3000": "01796385"
-        }
+        "hash": "b5b3cb65"
       },
       "sv-lichtenberg-47": {
         "slug": "sv-lichtenberg-47",
         "league": "bundesliga",
         "name": "SV Lichtenberg 47",
-        "hash": "87a982b7",
-        "sizes": {
-          "64": "805724b4",
-          "128": "91a181b7",
-          "256": "776eb934",
-          "700": "66b3ba08",
-          "1500": "ee4b9c81",
-          "3000": "d7049b9d"
-        }
+        "hash": "87a982b7"
       },
       "sv-wehen-wiesbaden": {
         "slug": "sv-wehen-wiesbaden",
         "league": "bundesliga",
         "name": "SV Wehen Wiesbaden",
-        "hash": "4db48149",
-        "sizes": {
-          "64": "25428388",
-          "128": "f28825ca",
-          "256": "079c092a",
-          "700": "bf698665",
-          "1500": "bec48bf7",
-          "3000": "42e9ae79"
-        }
+        "hash": "4db48149"
       },
       "1-fc-greiz": {
         "slug": "1-fc-greiz",
         "league": "bundesliga",
         "name": "1. FC Greiz",
-        "hash": "49acc817",
-        "sizes": {
-          "64": "e4b673b2",
-          "128": "d2f1f7ac",
-          "256": "fd1f80c1",
-          "700": "a4085528",
-          "1500": "864eb075",
-          "3000": "39b7b0e8"
-        }
+        "hash": "49acc817"
       },
       "vfb-possneck": {
         "slug": "vfb-possneck",
         "league": "bundesliga",
         "name": "VfB Pößneck",
-        "hash": "0e642f1e",
-        "sizes": {
-          "64": "179c6bc7",
-          "128": "1a7d0b79",
-          "256": "6b1ed69a",
-          "700": "d5a63bc1",
-          "1500": "11022d45",
-          "3000": "b72386c7"
-        }
+        "hash": "0e642f1e"
       },
       "fc-eintracht-bamberg": {
         "slug": "fc-eintracht-bamberg",
         "league": "bundesliga",
         "name": "FC Eintracht Bamberg",
-        "hash": "75605035",
-        "sizes": {
-          "64": "d470f38c",
-          "128": "f21f0f61",
-          "256": "56c11bfa",
-          "700": "dd995acf",
-          "1500": "f681f691",
-          "3000": "60ec6b45"
-        }
+        "hash": "75605035"
       },
       "sv-seligenporten": {
         "slug": "sv-seligenporten",
         "league": "bundesliga",
         "name": "SV Seligenporten",
-        "hash": "856ad27c",
-        "sizes": {
-          "64": "83468be7",
-          "128": "9086153b",
-          "256": "3ebc80b3",
-          "700": "68d40a8a",
-          "1500": "44ef0f0a",
-          "3000": "fbf5d171"
-        }
+        "hash": "856ad27c"
       },
       "svn-zweibrucken": {
         "slug": "svn-zweibrucken",
         "league": "bundesliga",
         "name": "SVN Zweibrücken",
-        "hash": "30af56d4",
-        "sizes": {
-          "64": "7ca6e89c",
-          "128": "a733d81a",
-          "256": "19ae483c",
-          "700": "9c8dd25f",
-          "1500": "be9542d9",
-          "3000": "8262a4a7"
-        }
+        "hash": "30af56d4"
       },
       "hassia-bingen": {
         "slug": "hassia-bingen",
         "league": "bundesliga",
         "name": "Hassia Bingen",
-        "hash": "31d8d5a1",
-        "sizes": {
-          "64": "497fa298",
-          "128": "3445b915",
-          "256": "da3fedc1",
-          "700": "4ea72064",
-          "1500": "32391e71",
-          "3000": "e6a40eec"
-        }
+        "hash": "31d8d5a1"
       },
       "mulheimer-sv-06": {
         "slug": "mulheimer-sv-06",
         "league": "bundesliga",
         "name": "Mülheimer SV 06",
-        "hash": "464460d3",
-        "sizes": {
-          "64": "3fbf01ed",
-          "128": "dc89f598",
-          "256": "38f09ca0",
-          "700": "569b759a",
-          "1500": "a0e82b84",
-          "3000": "15ed13c8"
-        }
+        "hash": "464460d3"
       },
       "sc-siemensstadt": {
         "slug": "sc-siemensstadt",
         "league": "bundesliga",
         "name": "SC Siemensstadt",
-        "hash": "1b72306a",
-        "sizes": {
-          "64": "26cd0f75",
-          "128": "9d552e59",
-          "256": "e2e5706c",
-          "700": "cdeb927b",
-          "1500": "7003b594",
-          "3000": "2d053027"
-        }
+        "hash": "1b72306a"
       },
       "djk-germania-gladbeck": {
         "slug": "djk-germania-gladbeck",
         "league": "bundesliga",
         "name": "DJK Germania Gladbeck",
-        "hash": "7f814ee6",
-        "sizes": {
-          "64": "09fa44e2",
-          "128": "c6f891e4",
-          "256": "7c748c0a",
-          "700": "87f04152",
-          "1500": "bfb2b59c",
-          "3000": "1c35a3ad"
-        }
+        "hash": "7f814ee6"
       },
       "hammer-spvg": {
         "slug": "hammer-spvg",
         "league": "bundesliga",
         "name": "Hammer SpVg",
-        "hash": "0c7a32dd",
-        "sizes": {
-          "64": "3c20b8a6",
-          "128": "41ac580a",
-          "256": "20ab65c0",
-          "700": "87fb481d",
-          "1500": "41ea3d34",
-          "3000": "92d1584e"
-        }
+        "hash": "0c7a32dd"
       },
       "sc-pfullendorf": {
         "slug": "sc-pfullendorf",
         "league": "bundesliga",
         "name": "SC Pfullendorf",
-        "hash": "5ab8935e",
-        "sizes": {
-          "64": "c766d9e2",
-          "128": "f08f2399",
-          "256": "72b3bda1",
-          "700": "5f81d485",
-          "1500": "1814af4a",
-          "3000": "878dd81d"
-        }
+        "hash": "5ab8935e"
       },
       "fv-ravensburg": {
         "slug": "fv-ravensburg",
         "league": "bundesliga",
         "name": "FV Ravensburg",
-        "hash": "22a9e26d",
-        "sizes": {
-          "64": "f4ed8cf1",
-          "128": "3f38ae8d",
-          "256": "231f683c",
-          "700": "729ca23e",
-          "1500": "4cd19ce5",
-          "3000": "9bfb6243"
-        }
+        "hash": "22a9e26d"
       },
       "magdeburger-ffc": {
         "slug": "magdeburger-ffc",
         "league": "bundesliga",
         "name": "Magdeburger FFC",
-        "hash": "c18e7ec7",
-        "sizes": {
-          "64": "d4e947dc",
-          "128": "6afda227",
-          "256": "9873b8b1",
-          "700": "02774190",
-          "1500": "1d21956e",
-          "3000": "957a47e4"
-        }
+        "hash": "c18e7ec7"
       },
       "turu-dusseldorf": {
         "slug": "turu-dusseldorf",
         "league": "bundesliga",
         "name": "TuRU Düsseldorf",
-        "hash": "029763bf",
-        "sizes": {
-          "64": "e22bc495",
-          "128": "e8ca61b0",
-          "256": "bde01ed8",
-          "700": "2428d804",
-          "1500": "ab61684f",
-          "3000": "f4d0044b"
-        }
+        "hash": "029763bf"
       },
       "1-fc-trogen": {
         "slug": "1-fc-trogen",
         "league": "bundesliga",
         "name": "1. FC Trogen",
-        "hash": "77cc6861",
-        "sizes": {
-          "64": "b7175c8d",
-          "128": "4fbd804e",
-          "256": "1e5c0ce4",
-          "700": "1dc2731d",
-          "1500": "eafbaf40",
-          "3000": "2491d901"
-        }
+        "hash": "77cc6861"
       },
       "fv-daxlanden": {
         "slug": "fv-daxlanden",
         "league": "bundesliga",
         "name": "FV Daxlanden",
-        "hash": "b358176c",
-        "sizes": {
-          "64": "293b0f4c",
-          "128": "6ff35cd5",
-          "256": "b4a0d490",
-          "700": "3c88cdb6",
-          "1500": "7b0333e0",
-          "3000": "48991b60"
-        }
+        "hash": "b358176c"
       },
       "sv-oberachern": {
         "slug": "sv-oberachern",
         "league": "bundesliga",
         "name": "SV Oberachern",
-        "hash": "3cac0a14",
-        "sizes": {
-          "64": "8df4455e",
-          "128": "24cd76f3",
-          "256": "81fc1682",
-          "700": "74fae8ba",
-          "1500": "e8426c59",
-          "3000": "802549e8"
-        }
+        "hash": "3cac0a14"
       },
       "fsc-lohfelden": {
         "slug": "fsc-lohfelden",
         "league": "bundesliga",
         "name": "FSC Lohfelden",
-        "hash": "0295344f",
-        "sizes": {
-          "64": "b2ffa80b",
-          "128": "f028571b",
-          "256": "a393a494",
-          "700": "1f78c1f1",
-          "1500": "434fad3a",
-          "3000": "b7402e31"
-        }
+        "hash": "0295344f"
       },
       "fc-teutonia-05-ottensen": {
         "slug": "fc-teutonia-05-ottensen",
         "league": "bundesliga",
         "name": "FC Teutonia 05 Ottensen",
-        "hash": "715eea63",
-        "sizes": {
-          "64": "05961c01",
-          "128": "8124994b",
-          "256": "01c5ed13",
-          "700": "52c50b25",
-          "1500": "0fe653c6",
-          "3000": "fe1df33d"
-        }
+        "hash": "715eea63"
       },
       "fv-lorrach-brombach": {
         "slug": "fv-lorrach-brombach",
         "league": "bundesliga",
         "name": "FV Lörrach-Brombach",
-        "hash": "92118cf6",
-        "sizes": {
-          "64": "17211ff0",
-          "128": "ae151f7f",
-          "256": "0a05fa68",
-          "700": "2ba89acf",
-          "1500": "83b0d0eb",
-          "3000": "54d5bb5b"
-        }
+        "hash": "92118cf6"
       },
       "hunfelder-sv": {
         "slug": "hunfelder-sv",
         "league": "bundesliga",
         "name": "Hünfelder SV",
-        "hash": "a5073d98",
-        "sizes": {
-          "64": "93103783",
-          "128": "94e7c22f",
-          "256": "097673d7",
-          "700": "f1abc778",
-          "1500": "a810c0f3",
-          "3000": "f8d174c3"
-        }
+        "hash": "a5073d98"
       },
       "ssv-markranstadt": {
         "slug": "ssv-markranstadt",
         "league": "bundesliga",
         "name": "SSV Markranstädt",
-        "hash": "2634e8af",
-        "sizes": {
-          "64": "77223164",
-          "128": "07548843",
-          "256": "7c1e8c64",
-          "700": "54059af6",
-          "1500": "e29ef7bf",
-          "3000": "12316a16"
-        }
+        "hash": "2634e8af"
       },
       "fsv-07-lauscha": {
         "slug": "fsv-07-lauscha",
         "league": "bundesliga",
         "name": "FSV 07 Lauscha",
-        "hash": "0f2f4d67",
-        "sizes": {
-          "64": "46e9b362",
-          "128": "78406c07",
-          "256": "587803f6",
-          "700": "8d007e57",
-          "1500": "1834e2eb",
-          "3000": "6ea58911"
-        }
+        "hash": "0f2f4d67"
       },
       "1-fc-langen": {
         "slug": "1-fc-langen",
         "league": "bundesliga",
         "name": "1. FC Langen",
-        "hash": "883e0c1c",
-        "sizes": {
-          "64": "38b8b7de",
-          "128": "8099d065",
-          "256": "f9860ebb",
-          "700": "a77dbca3",
-          "1500": "259c2981",
-          "3000": "908273b9"
-        }
+        "hash": "883e0c1c"
       },
       "1-fc-pforzheim": {
         "slug": "1-fc-pforzheim",
         "league": "bundesliga",
         "name": "1. FC Pforzheim",
-        "hash": "03146be8",
-        "sizes": {
-          "64": "a21cc668",
-          "128": "7cca8fa6",
-          "256": "a044ef34",
-          "700": "000e910b",
-          "1500": "c5768331",
-          "3000": "f409d010"
-        }
+        "hash": "03146be8"
       },
       "borussia-freialdenhoven": {
         "slug": "borussia-freialdenhoven",
         "league": "bundesliga",
         "name": "Borussia Freialdenhoven",
-        "hash": "ecf7ed20",
-        "sizes": {
-          "64": "fc3fc57a",
-          "128": "b0512c21",
-          "256": "81804396",
-          "700": "705da6b3",
-          "1500": "7e3d98ee",
-          "3000": "a289e74b"
-        }
+        "hash": "ecf7ed20"
       },
       "fc-buderich": {
         "slug": "fc-buderich",
         "league": "bundesliga",
         "name": "FC Büderich",
-        "hash": "70d0acec",
-        "sizes": {
-          "64": "0b990faa",
-          "128": "fb102ddb",
-          "256": "b61ec41f",
-          "700": "728f8a31",
-          "1500": "0892430c",
-          "3000": "d19a6db6"
-        }
+        "hash": "70d0acec"
       },
       "sc-victoria-hamburg": {
         "slug": "sc-victoria-hamburg",
         "league": "bundesliga",
         "name": "SC Victoria Hamburg",
-        "hash": "968d693d",
-        "sizes": {
-          "64": "430a4413",
-          "128": "d32f561b",
-          "256": "dfd982d7",
-          "700": "66425ab2",
-          "1500": "32191db7",
-          "3000": "4ce48d24"
-        }
+        "hash": "968d693d"
       },
       "1-fc-duren": {
         "slug": "1-fc-duren",
         "league": "bundesliga",
         "name": "1. FC Düren",
-        "hash": "086ac01d",
-        "sizes": {
-          "64": "2ed2a724",
-          "128": "b5246564",
-          "256": "97b8be19",
-          "700": "2e217ae4",
-          "1500": "37d5174e",
-          "3000": "8b2a6027"
-        }
+        "hash": "086ac01d"
       },
       "1-goppinger-sv": {
         "slug": "1-goppinger-sv",
         "league": "bundesliga",
         "name": "1. Göppinger SV",
-        "hash": "c66f14bd",
-        "sizes": {
-          "64": "d7af15bd",
-          "128": "6f223fab",
-          "256": "7872ac6c",
-          "700": "e76142c8",
-          "1500": "430dd205",
-          "3000": "bbb4060e"
-        }
+        "hash": "c66f14bd"
       },
       "tus-untereschbach": {
         "slug": "tus-untereschbach",
         "league": "bundesliga",
         "name": "TuS Untereschbach",
-        "hash": "f9d1e881",
-        "sizes": {
-          "64": "6c98f435",
-          "128": "8b7dd05c",
-          "256": "397e09d1",
-          "700": "791b067f",
-          "1500": "a9458858",
-          "3000": "0af4ff91"
-        }
+        "hash": "f9d1e881"
       },
       "esv-olympia-koln": {
         "slug": "esv-olympia-koln",
         "league": "bundesliga",
         "name": "ESV Olympia Köln",
-        "hash": "8f77c948",
-        "sizes": {
-          "64": "15529b2e",
-          "128": "d406ac4e",
-          "256": "7167700e",
-          "700": "d77b5670",
-          "1500": "702cfd71",
-          "3000": "c0a2c732"
-        }
+        "hash": "8f77c948"
       },
       "sc-1903-weimar": {
         "slug": "sc-1903-weimar",
         "league": "bundesliga",
         "name": "SC 1903 Weimar",
-        "hash": "fdd697ce",
-        "sizes": {
-          "64": "577beaf2",
-          "128": "1ada9f1f",
-          "256": "9bbd809a",
-          "700": "e04cc907",
-          "1500": "49c71534",
-          "3000": "5362735c"
-        }
+        "hash": "fdd697ce"
       },
       "sv-yesilyurt-berlin": {
         "slug": "sv-yesilyurt-berlin",
         "league": "bundesliga",
         "name": "SV Yeşilyurt Berlin",
-        "hash": "78e4e915",
-        "sizes": {
-          "64": "8a44296d",
-          "128": "00b73986",
-          "256": "9039b6b6",
-          "700": "31bb5fa7",
-          "1500": "93c3494d",
-          "3000": "1b0ac9a8"
-        }
+        "hash": "78e4e915"
       },
       "vfl-germania-leer": {
         "slug": "vfl-germania-leer",
         "league": "bundesliga",
         "name": "VfL Germania Leer",
-        "hash": "2455f524",
-        "sizes": {
-          "64": "db10a997",
-          "128": "63395389",
-          "256": "c4622a38",
-          "700": "eda943a7",
-          "1500": "654c8888",
-          "3000": "13106d9d"
-        }
+        "hash": "2455f524"
       },
       "sc-borea-dresden": {
         "slug": "sc-borea-dresden",
         "league": "bundesliga",
         "name": "SC Borea Dresden",
-        "hash": "c91159fd",
-        "sizes": {
-          "64": "45d1142b",
-          "128": "79109b2a",
-          "256": "6bd21130",
-          "700": "cd6924f3",
-          "1500": "87ad8d8e",
-          "3000": "45c9403f"
-        }
+        "hash": "c91159fd"
       },
       "tsv-gnarrenburg": {
         "slug": "tsv-gnarrenburg",
         "league": "bundesliga",
         "name": "TSV Gnarrenburg",
-        "hash": "9b82e8b3",
-        "sizes": {
-          "64": "c766e2b7",
-          "128": "4da5d401",
-          "256": "4b191bd7",
-          "700": "9922d040",
-          "1500": "3066dc08",
-          "3000": "025a2c11"
-        }
+        "hash": "9b82e8b3"
       },
       "1-fc-eislingen": {
         "slug": "1-fc-eislingen",
         "league": "bundesliga",
         "name": "1. FC Eislingen",
-        "hash": "3b230ccd",
-        "sizes": {
-          "64": "187b734b",
-          "128": "1aa6b220",
-          "256": "d5b9283c",
-          "700": "5edbf317",
-          "1500": "dfe88268",
-          "3000": "fc9bba95"
-        }
+        "hash": "3b230ccd"
       },
       "sv-dessau-05": {
         "slug": "sv-dessau-05",
         "league": "bundesliga",
         "name": "SV Dessau 05",
-        "hash": "1bd667b1",
-        "sizes": {
-          "64": "04e35fc5",
-          "128": "a061f82f",
-          "256": "60716813",
-          "700": "cc2bafc9",
-          "1500": "d69509db",
-          "3000": "0eddc330"
-        }
+        "hash": "1bd667b1"
       },
       "sv-rot-weiss-hadamar": {
         "slug": "sv-rot-weiss-hadamar",
         "league": "bundesliga",
         "name": "SV Rot-Weiß Hadamar",
-        "hash": "08894a8a",
-        "sizes": {
-          "64": "51b0e417",
-          "128": "9102cd12",
-          "256": "a69d280d",
-          "700": "416fb6d3",
-          "1500": "d8b19b6c",
-          "3000": "2f3dac96"
-        }
+        "hash": "08894a8a"
       },
       "bsc-freiberg": {
         "slug": "bsc-freiberg",
         "league": "bundesliga",
         "name": "BSC Freiberg",
-        "hash": "9a09e09d",
-        "sizes": {
-          "64": "ac0afe60",
-          "128": "272b2cdd",
-          "256": "b1dd9827",
-          "700": "5c3e9d99",
-          "1500": "8943bc56",
-          "3000": "2aec2296"
-        }
+        "hash": "9a09e09d"
       },
       "fc-gundelfingen": {
         "slug": "fc-gundelfingen",
         "league": "bundesliga",
         "name": "FC Gundelfingen",
-        "hash": "f8115a1d",
-        "sizes": {
-          "64": "4891b92f",
-          "128": "f0511f58",
-          "256": "e8b59b6a",
-          "700": "e9536b79",
-          "1500": "7398ce88",
-          "3000": "96aac74a"
-        }
+        "hash": "f8115a1d"
       },
       "sg-empor-klein-wanzleben": {
         "slug": "sg-empor-klein-wanzleben",
         "league": "bundesliga",
         "name": "SG Empor Klein Wanzleben",
-        "hash": "c60b834e",
-        "sizes": {
-          "64": "a1d6158f",
-          "128": "ad39ba1b",
-          "256": "173f59f7",
-          "700": "9683d954",
-          "1500": "ed6dcd0a",
-          "3000": "840a5656"
-        }
+        "hash": "c60b834e"
       },
       "vfb-eppingen": {
         "slug": "vfb-eppingen",
         "league": "bundesliga",
         "name": "VfB Eppingen",
-        "hash": "24e4f4d4",
-        "sizes": {
-          "64": "053622a4",
-          "128": "706f8e78",
-          "256": "fe8b4965",
-          "700": "542c6765",
-          "1500": "b54bb459",
-          "3000": "e618f66f"
-        }
+        "hash": "24e4f4d4"
       },
       "1-fc-kaan-marienborn": {
         "slug": "1-fc-kaan-marienborn",
         "league": "bundesliga",
         "name": "1. FC Kaan-Marienborn",
-        "hash": "14c33bde",
-        "sizes": {
-          "64": "084fcc79",
-          "128": "faaeb8ca",
-          "256": "49824f17",
-          "700": "9974110d",
-          "1500": "b3e2950a",
-          "3000": "ef2ec948"
-        }
+        "hash": "14c33bde"
       },
       "asv-cham": {
         "slug": "asv-cham",
         "league": "bundesliga",
         "name": "ASV Cham",
-        "hash": "07859ce2",
-        "sizes": {
-          "64": "1ba12bd1",
-          "128": "ddd97c23",
-          "256": "123d940b",
-          "700": "6af5b3d4",
-          "1500": "0f2f3d41",
-          "3000": "e5590534"
-        }
+        "hash": "07859ce2"
       },
       "csc-03-kassel": {
         "slug": "csc-03-kassel",
         "league": "bundesliga",
         "name": "CSC 03 Kassel",
-        "hash": "12e4170f",
-        "sizes": {
-          "64": "1d619232",
-          "128": "478f4a25",
-          "256": "0efa9760",
-          "700": "f8f29c26",
-          "1500": "ac23f9ce",
-          "3000": "42db833b"
-        }
+        "hash": "12e4170f"
       },
       "inter-turkspor-kiel": {
         "slug": "inter-turkspor-kiel",
         "league": "bundesliga",
         "name": "Inter Türkspor Kiel",
-        "hash": "79fd47ca",
-        "sizes": {
-          "64": "3f19d7c9",
-          "128": "6ec000f8",
-          "256": "dcbcc31d",
-          "700": "0115a63a",
-          "1500": "a09c0015",
-          "3000": "e0f2d5a4"
-        }
+        "hash": "79fd47ca"
       },
       "fsv-eibau": {
         "slug": "fsv-eibau",
         "league": "bundesliga",
         "name": "FSV Eibau",
-        "hash": "28a278a5",
-        "sizes": {
-          "64": "43c2f63f",
-          "128": "f420beb7",
-          "256": "fd530685",
-          "700": "e4db3ab3",
-          "1500": "32698bd2",
-          "3000": "38530797"
-        }
+        "hash": "28a278a5"
       },
       "spvgg-bayern-hof": {
         "slug": "spvgg-bayern-hof",
         "league": "bundesliga",
         "name": "SpVgg Bayern Hof",
-        "hash": "33bf4a89",
-        "sizes": {
-          "64": "4a807072",
-          "128": "6dc743a6",
-          "256": "2107427c",
-          "700": "843a5949",
-          "1500": "c57bb816",
-          "3000": "82fb264f"
-        }
+        "hash": "33bf4a89"
       },
       "sv-alemannia-waldalgesheim": {
         "slug": "sv-alemannia-waldalgesheim",
         "league": "bundesliga",
         "name": "SV Alemannia Waldalgesheim",
-        "hash": "79f2215e",
-        "sizes": {
-          "64": "5226f7ff",
-          "128": "7848ee5a",
-          "256": "e76e61ff",
-          "700": "7699f4d2",
-          "1500": "74c71a9a",
-          "3000": "43460c0c"
-        }
+        "hash": "79f2215e"
       },
       "viktoria-goch": {
         "slug": "viktoria-goch",
         "league": "bundesliga",
         "name": "Viktoria Goch",
-        "hash": "f62d8594",
-        "sizes": {
-          "64": "c9aaf50e",
-          "128": "664717b2",
-          "256": "5c0b96f8",
-          "700": "8d2373b4",
-          "1500": "b931df92",
-          "3000": "71cb2e37"
-        }
+        "hash": "f62d8594"
       },
       "bsc-kickers-1900": {
         "slug": "bsc-kickers-1900",
         "league": "bundesliga",
         "name": "BSC Kickers 1900",
-        "hash": "572377a8",
-        "sizes": {
-          "64": "3377f09b",
-          "128": "4761f418",
-          "256": "33c20517",
-          "700": "9cdecaf1",
-          "1500": "aab166c9",
-          "3000": "b4438db9"
-        }
+        "hash": "572377a8"
       },
       "fsv-wacker-90-nordhausen": {
         "slug": "fsv-wacker-90-nordhausen",
         "league": "bundesliga",
         "name": "FSV Wacker 90 Nordhausen",
-        "hash": "3c7bc76f",
-        "sizes": {
-          "64": "517e15d3",
-          "128": "bc80fbb9",
-          "256": "67777560",
-          "700": "8e461cd6",
-          "1500": "341cd503",
-          "3000": "e5d8e2b4"
-        }
+        "hash": "3c7bc76f"
       },
       "rhenania-wurselen": {
         "slug": "rhenania-wurselen",
         "league": "bundesliga",
         "name": "Rhenania Würselen",
-        "hash": "41747e6f",
-        "sizes": {
-          "64": "3576b9c7",
-          "128": "0ec4ef2f",
-          "256": "bc7f58bd",
-          "700": "c1d50a82",
-          "1500": "7c9e2f23",
-          "3000": "e7977143"
-        }
+        "hash": "41747e6f"
       },
       "asv-botnang": {
         "slug": "asv-botnang",
         "league": "bundesliga",
         "name": "ASV Botnang",
-        "hash": "087aada7",
-        "sizes": {
-          "64": "29d556db",
-          "128": "02e589d2",
-          "256": "18a85701",
-          "700": "a029a697",
-          "1500": "d6e20566",
-          "3000": "64df24d9"
-        }
+        "hash": "087aada7"
       },
       "skv-rutesheim": {
         "slug": "skv-rutesheim",
         "league": "bundesliga",
         "name": "SKV Rutesheim",
-        "hash": "2fb0e59a",
-        "sizes": {
-          "64": "6d24f472",
-          "128": "d19e83fd",
-          "256": "4d998b85",
-          "700": "dabb992a",
-          "1500": "7654eabd",
-          "3000": "a7b037c7"
-        }
+        "hash": "2fb0e59a"
       },
       "vfl-08-vichttal": {
         "slug": "vfl-08-vichttal",
         "league": "bundesliga",
         "name": "VfL 08 Vichttal",
-        "hash": "37ddf16a",
-        "sizes": {
-          "64": "26476a29",
-          "128": "538c7571",
-          "256": "ec5e10a8",
-          "700": "59c0703b",
-          "1500": "209cc621",
-          "3000": "070d9e8f"
-        }
+        "hash": "37ddf16a"
       },
       "fsv-krumhermersdorf": {
         "slug": "fsv-krumhermersdorf",
         "league": "bundesliga",
         "name": "FSV Krumhermersdorf",
-        "hash": "28019962",
-        "sizes": {
-          "64": "b635e1d9",
-          "128": "373cdc10",
-          "256": "adf78069",
-          "700": "ffbecbb9",
-          "1500": "9e8d3cbb",
-          "3000": "74004412"
-        }
+        "hash": "28019962"
       },
       "tus-bovinghausen": {
         "slug": "tus-bovinghausen",
         "league": "bundesliga",
         "name": "TuS Bövinghausen",
-        "hash": "1ceebcf1",
-        "sizes": {
-          "64": "f686d6cb",
-          "128": "04e10c59",
-          "256": "9e8b8985",
-          "700": "06ab0ee2",
-          "1500": "265fff91",
-          "3000": "11e48419"
-        }
+        "hash": "1ceebcf1"
       },
       "fk-pirmasens": {
         "slug": "fk-pirmasens",
         "league": "bundesliga",
         "name": "FK Pirmasens",
-        "hash": "137f4f8a",
-        "sizes": {
-          "64": "90e9d2a5",
-          "128": "60b9a9e8",
-          "256": "c1482379",
-          "700": "e8593172",
-          "1500": "3b75e62f",
-          "3000": "9e1bada6"
-        }
+        "hash": "137f4f8a"
       },
       "sg-rotation-leipzig": {
         "slug": "sg-rotation-leipzig",
         "league": "bundesliga",
         "name": "SG Rotation Leipzig",
-        "hash": "7a6d4829",
-        "sizes": {
-          "64": "a99fc750",
-          "128": "f430e65f",
-          "256": "1c183f5a",
-          "700": "0a87e5ab",
-          "1500": "a3ab33e8",
-          "3000": "d500ca41"
-        }
+        "hash": "7a6d4829"
       },
       "vfr-garching": {
         "slug": "vfr-garching",
         "league": "bundesliga",
         "name": "VfR Garching",
-        "hash": "78749a2e",
-        "sizes": {
-          "64": "e8497a0d",
-          "128": "54cd0155",
-          "256": "c90845e3",
-          "700": "d28edc4e",
-          "1500": "37867915",
-          "3000": "5e0c3656"
-        }
+        "hash": "78749a2e"
       },
       "dgf-flensborg": {
         "slug": "dgf-flensborg",
         "league": "bundesliga",
         "name": "DGF Flensborg",
-        "hash": "e344bb82",
-        "sizes": {
-          "64": "9720e0f8",
-          "128": "c6121385",
-          "256": "e9080a54",
-          "700": "3ae367d1",
-          "1500": "fe13d213",
-          "3000": "c8a6ba02"
-        }
+        "hash": "e344bb82"
       },
       "heider-sv": {
         "slug": "heider-sv",
         "league": "bundesliga",
         "name": "Heider SV",
-        "hash": "26241ff5",
-        "sizes": {
-          "64": "533d8f85",
-          "128": "9617ebd0",
-          "256": "5caef5af",
-          "700": "51e4f6fa",
-          "1500": "b6695372",
-          "3000": "e465d9a8"
-        }
+        "hash": "26241ff5"
       },
       "sc-roland-beckum": {
         "slug": "sc-roland-beckum",
         "league": "bundesliga",
         "name": "SC Roland Beckum",
-        "hash": "1d911b25",
-        "sizes": {
-          "64": "4cbc6f3d",
-          "128": "9efbe417",
-          "256": "24a9aece",
-          "700": "8344b7b0",
-          "1500": "618c33e6",
-          "3000": "7304fdc2"
-        }
+        "hash": "1d911b25"
       },
       "vfb-germania-halberstadt": {
         "slug": "vfb-germania-halberstadt",
         "league": "bundesliga",
         "name": "VfB Germania Halberstadt",
-        "hash": "1d393675",
-        "sizes": {
-          "64": "bc1be74c",
-          "128": "f1cd2ef5",
-          "256": "8c9deb29",
-          "700": "7db6bcba",
-          "1500": "abc3fe74",
-          "3000": "0c81d080"
-        }
+        "hash": "1d393675"
       },
       "1-fc-eschborn": {
         "slug": "1-fc-eschborn",
         "league": "bundesliga",
         "name": "1. FC Eschborn",
-        "hash": "85828819",
-        "sizes": {
-          "64": "ae94b554",
-          "128": "b2e9c9a5",
-          "256": "d505fcd5",
-          "700": "648e6a9e",
-          "1500": "252fa6bd",
-          "3000": "1d6446f5"
-        }
+        "hash": "85828819"
       },
       "buxtehuder-sv": {
         "slug": "buxtehuder-sv",
         "league": "bundesliga",
         "name": "Buxtehuder SV",
-        "hash": "79c6e79b",
-        "sizes": {
-          "64": "e6e7f493",
-          "128": "e1e0c55d",
-          "256": "2c129921",
-          "700": "93bd208d",
-          "1500": "6cd5418c",
-          "3000": "1c2b9198"
-        }
+        "hash": "79c6e79b"
       },
       "frisia-wilhelmshaven": {
         "slug": "frisia-wilhelmshaven",
         "league": "bundesliga",
         "name": "Frisia Wilhelmshaven",
-        "hash": "51566631",
-        "sizes": {
-          "64": "9ca85d0f",
-          "128": "6f622d8d",
-          "256": "b14d01eb",
-          "700": "63acc70d",
-          "1500": "6ceea2e7",
-          "3000": "b6bba056"
-        }
+        "hash": "51566631"
       },
       "spvg-steinhagen": {
         "slug": "spvg-steinhagen",
         "league": "bundesliga",
         "name": "Spvg Steinhagen",
-        "hash": "96c68722",
-        "sizes": {
-          "64": "b96a57d2",
-          "128": "c3afe979",
-          "256": "cfba8230",
-          "700": "be6b924e",
-          "1500": "937b565f",
-          "3000": "9fb7cade"
-        }
+        "hash": "96c68722"
       },
       "sportfreunde-dorfmerkingen": {
         "slug": "sportfreunde-dorfmerkingen",
         "league": "bundesliga",
         "name": "Sportfreunde Dorfmerkingen",
-        "hash": "8590bd73",
-        "sizes": {
-          "64": "6c52bc03",
-          "128": "e0375be3",
-          "256": "f7311300",
-          "700": "fc1b5164",
-          "1500": "c8fa2211",
-          "3000": "8ac4d753"
-        }
+        "hash": "8590bd73"
       },
       "tsv-haunstetten": {
         "slug": "tsv-haunstetten",
         "league": "bundesliga",
         "name": "TSV Haunstetten",
-        "hash": "ce97db8d",
-        "sizes": {
-          "64": "d11e016e",
-          "128": "e414f683",
-          "256": "33ebe19e",
-          "700": "00428031",
-          "1500": "8caff078",
-          "3000": "10c69e04"
-        }
+        "hash": "ce97db8d"
       },
       "tus-sennelager": {
         "slug": "tus-sennelager",
         "league": "bundesliga",
         "name": "TuS Sennelager",
-        "hash": "2f32f20e",
-        "sizes": {
-          "64": "dc35a554",
-          "128": "89994388",
-          "256": "1a6cdb26",
-          "700": "343acbd6",
-          "1500": "5083c27b",
-          "3000": "0b5731ae"
-        }
+        "hash": "2f32f20e"
       },
       "fc-angeln-02": {
         "slug": "fc-angeln-02",
         "league": "bundesliga",
         "name": "FC Angeln 02",
-        "hash": "b6a5083c",
-        "sizes": {
-          "64": "602f0083",
-          "128": "42e83d89",
-          "256": "401d47fa",
-          "700": "971f64bb",
-          "1500": "e0dc40da",
-          "3000": "e970e313"
-        }
+        "hash": "b6a5083c"
       },
       "fc-oberlausitz-neugersdorf": {
         "slug": "fc-oberlausitz-neugersdorf",
         "league": "bundesliga",
         "name": "FC Oberlausitz Neugersdorf",
-        "hash": "6221f7aa",
-        "sizes": {
-          "64": "67765609",
-          "128": "1fa2f0a1",
-          "256": "6532c59b",
-          "700": "f7d87535",
-          "1500": "8ac0cd61",
-          "3000": "af94aa00"
-        }
+        "hash": "6221f7aa"
       },
       "fsv-salmrohr": {
         "slug": "fsv-salmrohr",
         "league": "bundesliga",
         "name": "FSV Salmrohr",
-        "hash": "824f39bd",
-        "sizes": {
-          "64": "3775d71e",
-          "128": "7eb7a7a2",
-          "256": "b44a23d0",
-          "700": "d4fdd8a5",
-          "1500": "da40836f",
-          "3000": "37f7c643"
-        }
+        "hash": "824f39bd"
       },
       "1-fc-frankfurt": {
         "slug": "1-fc-frankfurt",
         "league": "bundesliga",
         "name": "1. FC Frankfurt",
-        "hash": "7553c37c",
-        "sizes": {
-          "64": "fcf532e4",
-          "128": "5c76c056",
-          "256": "6652eb8b",
-          "700": "fe37c3e9",
-          "1500": "d23ec280",
-          "3000": "cee16ac2"
-        }
+        "hash": "7553c37c"
       },
       "tsv-1861-nordlingen": {
         "slug": "tsv-1861-nordlingen",
         "league": "bundesliga",
         "name": "TSV 1861 Nördlingen",
-        "hash": "7600c2d5",
-        "sizes": {
-          "64": "d83f500b",
-          "128": "33728950",
-          "256": "db22d034",
-          "700": "be74ab04",
-          "1500": "0d30f420",
-          "3000": "69e87551"
-        }
+        "hash": "7600c2d5"
       },
       "tsv-schmiden": {
         "slug": "tsv-schmiden",
         "league": "bundesliga",
         "name": "TSV Schmiden",
-        "hash": "dded04ce",
-        "sizes": {
-          "64": "648014cf",
-          "128": "fdfd1804",
-          "256": "53fcfb3a",
-          "700": "61b545f6",
-          "1500": "e53b3571",
-          "3000": "677e4400"
-        }
+        "hash": "dded04ce"
       },
       "vfl-wolbeck": {
         "slug": "vfl-wolbeck",
         "league": "bundesliga",
         "name": "VfL Wolbeck",
-        "hash": "57717d5a",
-        "sizes": {
-          "64": "852dfa17",
-          "128": "f1e80c3d",
-          "256": "c0311821",
-          "700": "b54a0c9a",
-          "1500": "7be46f0b",
-          "3000": "533e6fda"
-        }
+        "hash": "57717d5a"
       },
       "ahrensburger-tsv": {
         "slug": "ahrensburger-tsv",
         "league": "bundesliga",
         "name": "Ahrensburger TSV",
-        "hash": "4c9706b3",
-        "sizes": {
-          "64": "f9e5c81f",
-          "128": "9f7216ca",
-          "256": "35389796",
-          "700": "e6832a49",
-          "1500": "efce8fd5",
-          "3000": "b957990c"
-        }
+        "hash": "4c9706b3"
       },
       "berolina-stralau": {
         "slug": "berolina-stralau",
         "league": "bundesliga",
         "name": "Berolina Stralau",
-        "hash": "2314e366",
-        "sizes": {
-          "64": "49bd8c1d",
-          "128": "fab4903d",
-          "256": "4a24f681",
-          "700": "ab8e47a9",
-          "1500": "03c07536",
-          "3000": "1cde11a4"
-        }
+        "hash": "2314e366"
       },
       "spvg-frechen-20": {
         "slug": "spvg-frechen-20",
         "league": "bundesliga",
         "name": "SpVg Frechen 20",
-        "hash": "46e72fb5",
-        "sizes": {
-          "64": "250e59e2",
-          "128": "c1e33946",
-          "256": "6db63008",
-          "700": "33c42f79",
-          "1500": "19813785",
-          "3000": "679141d3"
-        }
+        "hash": "46e72fb5"
       },
       "sc-halberg-brebach": {
         "slug": "sc-halberg-brebach",
         "league": "bundesliga",
         "name": "SC Halberg Brebach",
-        "hash": "d34d95a1",
-        "sizes": {
-          "64": "143dcdf5",
-          "128": "78bd3f6a",
-          "256": "d3775c73",
-          "700": "3dea276d",
-          "1500": "a6ba27aa",
-          "3000": "d1d7a9e0"
-        }
+        "hash": "d34d95a1"
       },
       "sc-munchen-von-1906": {
         "slug": "sc-munchen-von-1906",
         "league": "bundesliga",
         "name": "SC München von 1906",
-        "hash": "90a75071",
-        "sizes": {
-          "64": "1b1bf2cf",
-          "128": "7a225327",
-          "256": "584398a6",
-          "700": "42099b65",
-          "1500": "f2fc8977",
-          "3000": "2610f38c"
-        }
+        "hash": "90a75071"
       },
       "sv-concordia-plauen": {
         "slug": "sv-concordia-plauen",
         "league": "bundesliga",
         "name": "SV Concordia Plauen",
-        "hash": "7e8fcb1c",
-        "sizes": {
-          "64": "258c91af",
-          "128": "1af271e9",
-          "256": "70259458",
-          "700": "27c24164",
-          "1500": "acc1f62e",
-          "3000": "20d99520"
-        }
+        "hash": "7e8fcb1c"
       },
       "bfc-germania-1888": {
         "slug": "bfc-germania-1888",
         "league": "bundesliga",
         "name": "BFC Germania 1888",
-        "hash": "215a0895",
-        "sizes": {
-          "64": "88b0c17c",
-          "128": "ace21a50",
-          "256": "b6833d8a",
-          "700": "948e7e83",
-          "1500": "9a9c32b8",
-          "3000": "58427faa"
-        }
+        "hash": "215a0895"
       },
       "bsg-stahl-brandenburg": {
         "slug": "bsg-stahl-brandenburg",
         "league": "bundesliga",
         "name": "BSG Stahl Brandenburg",
-        "hash": "1c903b4f",
-        "sizes": {
-          "64": "aa7f43d0",
-          "128": "27c769df",
-          "256": "3f9d23f6",
-          "700": "d34df473",
-          "1500": "df7f6eb5",
-          "3000": "8ed68798"
-        }
+        "hash": "1c903b4f"
       },
       "djk-don-bosco-bamberg": {
         "slug": "djk-don-bosco-bamberg",
         "league": "bundesliga",
         "name": "DJK Don Bosco Bamberg",
-        "hash": "a23026cd",
-        "sizes": {
-          "64": "896fd4a1",
-          "128": "34de09ae",
-          "256": "c6d795e1",
-          "700": "01903ea9",
-          "1500": "7643b966",
-          "3000": "b94cb364"
-        }
+        "hash": "a23026cd"
       },
       "hsv-barmbek-uhlenhorst": {
         "slug": "hsv-barmbek-uhlenhorst",
         "league": "bundesliga",
         "name": "HSV Barmbek-Uhlenhorst",
-        "hash": "9955e37e",
-        "sizes": {
-          "64": "164af35e",
-          "128": "bdbfecda",
-          "256": "81b27fb5",
-          "700": "eff2fcad",
-          "1500": "f4f7dd95",
-          "3000": "c024b7fa"
-        }
+        "hash": "9955e37e"
       },
       "msv-eisleben": {
         "slug": "msv-eisleben",
         "league": "bundesliga",
         "name": "MSV Eisleben",
-        "hash": "be06bf73",
-        "sizes": {
-          "64": "4721b3c2",
-          "128": "ed27e923",
-          "256": "6834b63e",
-          "700": "88c4e46e",
-          "1500": "707ee9ce",
-          "3000": "c175f005"
-        }
+        "hash": "be06bf73"
       },
       "tus-koln-rrh-1874": {
         "slug": "tus-koln-rrh-1874",
         "league": "bundesliga",
         "name": "TuS Köln rrh. 1874",
-        "hash": "8679bde2",
-        "sizes": {
-          "64": "8f659d2d",
-          "128": "1d3a2dd4",
-          "256": "5e02d2a2",
-          "700": "3dfb6895",
-          "1500": "011d225b",
-          "3000": "f6882a26"
-        }
+        "hash": "8679bde2"
       },
       "bv-cloppenburg": {
         "slug": "bv-cloppenburg",
         "league": "bundesliga",
         "name": "BV Cloppenburg",
-        "hash": "e0c3b035",
-        "sizes": {
-          "64": "dbbd3bf8",
-          "128": "a24c7cbb",
-          "256": "b7760fb8",
-          "700": "d8c9a384",
-          "1500": "cc0d7f55",
-          "3000": "0fd6582c"
-        }
+        "hash": "e0c3b035"
       },
       "wandsbeker-tsv-concordia": {
         "slug": "wandsbeker-tsv-concordia",
         "league": "bundesliga",
         "name": "Wandsbeker TSV Concordia",
-        "hash": "b0d99b61",
-        "sizes": {
-          "64": "5d428656",
-          "128": "53404a7a",
-          "256": "e4bd3cce",
-          "700": "cdc17527",
-          "1500": "195003ae",
-          "3000": "f0dbd07a"
-        }
+        "hash": "b0d99b61"
       },
       "1-fc-hassfurt": {
         "slug": "1-fc-hassfurt",
         "league": "bundesliga",
         "name": "1. FC Haßfurt",
-        "hash": "79ea6795",
-        "sizes": {
-          "64": "80a4174b",
-          "128": "f50b076a",
-          "256": "80004be5",
-          "700": "2dd16f63",
-          "1500": "5f8cb4b6",
-          "3000": "5ded1abb"
-        }
+        "hash": "79ea6795"
       },
       "sv-unter-flockenbach": {
         "slug": "sv-unter-flockenbach",
         "league": "bundesliga",
         "name": "SV Unter-Flockenbach",
-        "hash": "bde6f718",
-        "sizes": {
-          "64": "8c198412",
-          "128": "8d6fbd36",
-          "256": "a12f15c1",
-          "700": "36d1d181",
-          "1500": "102d6f3e",
-          "3000": "830c7693"
-        }
+        "hash": "bde6f718"
       },
       "tsv-schwabmunchen": {
         "slug": "tsv-schwabmunchen",
         "league": "bundesliga",
         "name": "TSV Schwabmünchen",
-        "hash": "35e68415",
-        "sizes": {
-          "64": "52b436fe",
-          "128": "5a45e206",
-          "256": "e684ae23",
-          "700": "ff18085b",
-          "1500": "38e5ab44",
-          "3000": "d80e82ca"
-        }
+        "hash": "35e68415"
       },
       "niendorfer-tsv": {
         "slug": "niendorfer-tsv",
         "league": "bundesliga",
         "name": "Niendorfer TSV",
-        "hash": "75d74db5",
-        "sizes": {
-          "64": "323aa88a",
-          "128": "93b49588",
-          "256": "b92cbf79",
-          "700": "5a5a0f3d",
-          "1500": "f359471d",
-          "3000": "2d60a175"
-        }
+        "hash": "75d74db5"
       },
       "fc-schuttorf-09": {
         "slug": "fc-schuttorf-09",
         "league": "bundesliga",
         "name": "FC Schüttorf 09",
-        "hash": "90b393a5",
-        "sizes": {
-          "64": "fda4702d",
-          "128": "4f8368a4",
-          "256": "0ddbd9b2",
-          "700": "032361a0",
-          "1500": "e967f053",
-          "3000": "5b62dd86"
-        }
+        "hash": "90b393a5"
       },
       "tus-koblenz": {
         "slug": "tus-koblenz",
         "league": "bundesliga",
         "name": "TuS Koblenz",
-        "hash": "9f105012",
-        "sizes": {
-          "64": "d90cfc50",
-          "128": "eb72d5e1",
-          "256": "89b13514",
-          "700": "dbaa7b9c",
-          "1500": "4ab1e2e0",
-          "3000": "7db4afe1"
-        }
+        "hash": "9f105012"
       },
       "tv-herkenrath": {
         "slug": "tv-herkenrath",
         "league": "bundesliga",
         "name": "TV Herkenrath",
-        "hash": "210e6160",
-        "sizes": {
-          "64": "dd896b0f",
-          "128": "590b86a4",
-          "256": "f991b5ca",
-          "700": "8009c1c8",
-          "1500": "0148ef83",
-          "3000": "2ee2c567"
-        }
+        "hash": "210e6160"
       },
       "tsv-buchholz-08": {
         "slug": "tsv-buchholz-08",
         "league": "bundesliga",
         "name": "TSV Buchholz 08",
-        "hash": "9196608c",
-        "sizes": {
-          "64": "dbc6bb75",
-          "128": "7a776d97",
-          "256": "c8a3a59c",
-          "700": "a7ce986b",
-          "1500": "1a68d1ed",
-          "3000": "e4a24881"
-        }
+        "hash": "9196608c"
       },
       "eintracht-bad-kreuznach": {
         "slug": "eintracht-bad-kreuznach",
         "league": "bundesliga",
         "name": "Eintracht Bad Kreuznach",
-        "hash": "38f9bdee",
-        "sizes": {
-          "64": "60502e20",
-          "128": "d6647948",
-          "256": "c390050e",
-          "700": "d4975339",
-          "1500": "03d11120",
-          "3000": "8f9e9b9e"
-        }
+        "hash": "38f9bdee"
       },
       "sc-waldgirmes": {
         "slug": "sc-waldgirmes",
         "league": "bundesliga",
         "name": "SC Waldgirmes",
-        "hash": "ad8aa902",
-        "sizes": {
-          "64": "68ae5147",
-          "128": "0067f06e",
-          "256": "fbcf40ec",
-          "700": "17408381",
-          "1500": "e1108c16",
-          "3000": "31ce6265"
-        }
+        "hash": "ad8aa902"
       },
       "ksv-vatan-sport-bremen": {
         "slug": "ksv-vatan-sport-bremen",
         "league": "bundesliga",
         "name": "KSV Vatan Sport Bremen",
-        "hash": "8645e774",
-        "sizes": {
-          "64": "579bac96",
-          "128": "464a4413",
-          "256": "a1559185",
-          "700": "5dea7348",
-          "1500": "6d000986",
-          "3000": "9d08540a"
-        }
+        "hash": "8645e774"
       },
       "eichholzer-sv": {
         "slug": "eichholzer-sv",
         "league": "bundesliga",
         "name": "Eichholzer SV",
-        "hash": "21ffab64",
-        "sizes": {
-          "64": "a90319a0",
-          "128": "092444a3",
-          "256": "418d76e9",
-          "700": "1cdc8832",
-          "1500": "b1b82bf2",
-          "3000": "e51ab18a"
-        }
+        "hash": "21ffab64"
       },
       "sc-koln-mulheim-nord": {
         "slug": "sc-koln-mulheim-nord",
         "league": "bundesliga",
         "name": "SC Köln-Mülheim Nord",
-        "hash": "0c3b6a02",
-        "sizes": {
-          "64": "9af294a5",
-          "128": "a530b871",
-          "256": "4e8cecbd",
-          "700": "c475a84e",
-          "1500": "89848f5a",
-          "3000": "20df0b78"
-        }
+        "hash": "0c3b6a02"
       },
       "tv-nellingen": {
         "slug": "tv-nellingen",
         "league": "bundesliga",
         "name": "TV Nellingen",
-        "hash": "b0d05ccc",
-        "sizes": {
-          "64": "bedf7538",
-          "128": "e41d7057",
-          "256": "39835b7f",
-          "700": "007cc29b",
-          "1500": "529a2aca",
-          "3000": "88d6911b"
-        }
+        "hash": "b0d05ccc"
       },
       "vfb-kirchhellen": {
         "slug": "vfb-kirchhellen",
         "league": "bundesliga",
         "name": "VfB Kirchhellen",
-        "hash": "64a1e8a4",
-        "sizes": {
-          "64": "9e852909",
-          "128": "9ba0b1d1",
-          "256": "939fc94a",
-          "700": "6ff09d11",
-          "1500": "cf78390b",
-          "3000": "95b792f8"
-        }
+        "hash": "64a1e8a4"
       },
       "heidelberger-sc": {
         "slug": "heidelberger-sc",
         "league": "bundesliga",
         "name": "Heidelberger SC",
-        "hash": "252ea5c3",
-        "sizes": {
-          "64": "1f58aff7",
-          "128": "c285a825",
-          "256": "83578e8b",
-          "700": "6d9861e6",
-          "1500": "1ea62308",
-          "3000": "d6e9fc75"
-        }
+        "hash": "252ea5c3"
       },
       "vfl-meiningen-04": {
         "slug": "vfl-meiningen-04",
         "league": "bundesliga",
         "name": "VfL Meiningen 04",
-        "hash": "d0de4d57",
-        "sizes": {
-          "64": "d1595676",
-          "128": "4dfcbc42",
-          "256": "ca3965fd",
-          "700": "d511161b",
-          "1500": "c455fedc",
-          "3000": "2860d00b"
-        }
+        "hash": "d0de4d57"
       },
       "fc-giessen": {
         "slug": "fc-giessen",
         "league": "bundesliga",
         "name": "FC Gießen",
-        "hash": "6124267c",
-        "sizes": {
-          "64": "e0a58885",
-          "128": "bb9bc7c0",
-          "256": "c52184ed",
-          "700": "100cd20d",
-          "1500": "aee0c9a3",
-          "3000": "1b5389ba"
-        }
+        "hash": "6124267c"
       },
       "fv-groditz-1911": {
         "slug": "fv-groditz-1911",
         "league": "bundesliga",
         "name": "FV Gröditz 1911",
-        "hash": "58011f1b",
-        "sizes": {
-          "64": "62713c1c",
-          "128": "4b9bc050",
-          "256": "ec7d7ad2",
-          "700": "bacc2680",
-          "1500": "1b177ad3",
-          "3000": "f1007a52"
-        }
+        "hash": "58011f1b"
       },
       "bfc-nordiska-1913": {
         "slug": "bfc-nordiska-1913",
         "league": "bundesliga",
         "name": "BFC Nordiska 1913",
-        "hash": "f2798858",
-        "sizes": {
-          "64": "ede2e71d",
-          "128": "d55c895b",
-          "256": "b038c500",
-          "700": "222816e6",
-          "1500": "20ba22f4",
-          "3000": "c9139683"
-        }
+        "hash": "f2798858"
       },
       "budelsdorfer-tsv": {
         "slug": "budelsdorfer-tsv",
         "league": "bundesliga",
         "name": "Büdelsdorfer TSV",
-        "hash": "7203f7bb",
-        "sizes": {
-          "64": "08e74399",
-          "128": "43031c7d",
-          "256": "f3d5ec1f",
-          "700": "7bc3d891",
-          "1500": "f0db2e83",
-          "3000": "38747098"
-        }
+        "hash": "7203f7bb"
       },
       "fc-pipinsried": {
         "slug": "fc-pipinsried",
         "league": "bundesliga",
         "name": "FC Pipinsried",
-        "hash": "da64e01d",
-        "sizes": {
-          "64": "42deb4be",
-          "128": "e572afc1",
-          "256": "4115ac5e",
-          "700": "d240eac1",
-          "1500": "baac09d3",
-          "3000": "3271b31f"
-        }
+        "hash": "da64e01d"
       },
       "sv-eintracht-nordhorn": {
         "slug": "sv-eintracht-nordhorn",
         "league": "bundesliga",
         "name": "SV Eintracht Nordhorn",
-        "hash": "2e3822db",
-        "sizes": {
-          "64": "589f4f5c",
-          "128": "031c8072",
-          "256": "3c78acb0",
-          "700": "7b297dd2",
-          "1500": "53aa01af",
-          "3000": "0d850dc0"
-        }
+        "hash": "2e3822db"
       },
       "1-fc-normannia-gmund": {
         "slug": "1-fc-normannia-gmund",
         "league": "bundesliga",
         "name": "1. FC Normannia Gmünd",
-        "hash": "06e18199",
-        "sizes": {
-          "64": "3d007bb7",
-          "128": "64fb54c3",
-          "256": "3e1b821d",
-          "700": "eebd27b0",
-          "1500": "9bcc4e03",
-          "3000": "61194965"
-        }
+        "hash": "06e18199"
       },
       "fc-wangen-05": {
         "slug": "fc-wangen-05",
         "league": "bundesliga",
         "name": "FC Wangen 05",
-        "hash": "71d4addb",
-        "sizes": {
-          "64": "e4362d2c",
-          "128": "48ab2292",
-          "256": "d91e5592",
-          "700": "7b92cb91",
-          "1500": "8965d452",
-          "3000": "d4e3d42b"
-        }
+        "hash": "71d4addb"
       },
       "fc-anker-wismar": {
         "slug": "fc-anker-wismar",
         "league": "bundesliga",
         "name": "FC Anker Wismar",
-        "hash": "d82fa924",
-        "sizes": {
-          "64": "3e0c3a39",
-          "128": "0cc6d97b",
-          "256": "727b8a3f",
-          "700": "2616416d",
-          "1500": "2976a121",
-          "3000": "6b13b408"
-        }
+        "hash": "d82fa924"
       },
       "sv-eichede": {
         "slug": "sv-eichede",
         "league": "bundesliga",
         "name": "SV Eichede",
-        "hash": "173c5c79",
-        "sizes": {
-          "64": "3490572b",
-          "128": "a46c19f2",
-          "256": "cb95cc91",
-          "700": "c4bd9615",
-          "1500": "417e723b",
-          "3000": "7f1ad7dd"
-        }
+        "hash": "173c5c79"
       },
       "tsb-schwabisch-gmund": {
         "slug": "tsb-schwabisch-gmund",
         "league": "bundesliga",
         "name": "TSB Schwäbisch Gmünd",
-        "hash": "e2de6407",
-        "sizes": {
-          "64": "4dda9732",
-          "128": "cb48ddf7",
-          "256": "0447f45e",
-          "700": "d5ce3c28",
-          "1500": "8b7f6e92",
-          "3000": "a539ea1a"
-        }
+        "hash": "e2de6407"
       },
       "blau-weiss-bruhl": {
         "slug": "blau-weiss-bruhl",
         "league": "bundesliga",
         "name": "Blau-Weiß Brühl",
-        "hash": "9d92c0a3",
-        "sizes": {
-          "64": "a7d5034b",
-          "128": "6cd5a978",
-          "256": "6b6a567e",
-          "700": "321940b5",
-          "1500": "ef1b38de",
-          "3000": "8f294570"
-        }
+        "hash": "9d92c0a3"
       },
       "rsv-waltersdorf-09": {
         "slug": "rsv-waltersdorf-09",
         "league": "bundesliga",
         "name": "RSV Waltersdorf 09",
-        "hash": "422620e4",
-        "sizes": {
-          "64": "b77e0637",
-          "128": "a5a697a2",
-          "256": "b9b86875",
-          "700": "feb4e5f8",
-          "1500": "97d13865",
-          "3000": "831241c4"
-        }
+        "hash": "422620e4"
       },
       "sv-deutz-05": {
         "slug": "sv-deutz-05",
         "league": "bundesliga",
         "name": "SV Deutz 05",
-        "hash": "e9c465f7",
-        "sizes": {
-          "64": "32897480",
-          "128": "a2605514",
-          "256": "45b19319",
-          "700": "9f450cd1",
-          "1500": "5e01b014",
-          "3000": "2aa27ed5"
-        }
+        "hash": "e9c465f7"
       },
       "dsc-wanne-eickel": {
         "slug": "dsc-wanne-eickel",
         "league": "bundesliga",
         "name": "DSC Wanne-Eickel",
-        "hash": "77ebca31",
-        "sizes": {
-          "64": "09cc9fc1",
-          "128": "9914d3fd",
-          "256": "ec362fda",
-          "700": "8e0e3737",
-          "1500": "d1d1df38",
-          "3000": "dc958592"
-        }
+        "hash": "77ebca31"
       },
       "fc-eddersheim": {
         "slug": "fc-eddersheim",
         "league": "bundesliga",
         "name": "FC Eddersheim",
-        "hash": "572cdbbd",
-        "sizes": {
-          "64": "8cdf5a54",
-          "128": "d89d20b1",
-          "256": "8c089da6",
-          "700": "66d00c2c",
-          "1500": "64d67703",
-          "3000": "8ed76c39"
-        }
+        "hash": "572cdbbd"
       },
       "schwarz-weiss-sende": {
         "slug": "schwarz-weiss-sende",
         "league": "bundesliga",
         "name": "Schwarz-Weiß Sende",
-        "hash": "4960c0f6",
-        "sizes": {
-          "64": "90a6cee1",
-          "128": "5936821a",
-          "256": "b3f09a47",
-          "700": "a85e794e",
-          "1500": "021fe34a",
-          "3000": "2e0f1d57"
-        }
+        "hash": "4960c0f6"
       },
       "sv-straelen": {
         "slug": "sv-straelen",
         "league": "bundesliga",
         "name": "SV Straelen",
-        "hash": "fd9094ef",
-        "sizes": {
-          "64": "2bd5ff9e",
-          "128": "738c6549",
-          "256": "cbbb7ae9",
-          "700": "13455659",
-          "1500": "65a6a8bb",
-          "3000": "a3020dba"
-        }
+        "hash": "fd9094ef"
       },
       "germania-brotzingen": {
         "slug": "germania-brotzingen",
         "league": "bundesliga",
         "name": "Germania Brötzingen",
-        "hash": "04723db4",
-        "sizes": {
-          "64": "23bb139a",
-          "128": "dd840073",
-          "256": "425e51c8",
-          "700": "206de05e",
-          "1500": "aa9b0194",
-          "3000": "f0b6bb28"
-        }
+        "hash": "04723db4"
       },
       "sv-bavenstedt": {
         "slug": "sv-bavenstedt",
         "league": "bundesliga",
         "name": "SV Bavenstedt",
-        "hash": "41aa1130",
-        "sizes": {
-          "64": "61c09987",
-          "128": "bb1844d1",
-          "256": "ddfe88b8",
-          "700": "eecdad1a",
-          "1500": "12f7bdfa",
-          "3000": "f3e2df0c"
-        }
+        "hash": "41aa1130"
       },
       "tsg-calbe": {
         "slug": "tsg-calbe",
         "league": "bundesliga",
         "name": "TSG Calbe",
-        "hash": "c57b7613",
-        "sizes": {
-          "64": "74f220d7",
-          "128": "b59cabcd",
-          "256": "fb6bae10",
-          "700": "40363fc2",
-          "1500": "a5383232",
-          "3000": "b676ba19"
-        }
+        "hash": "c57b7613"
       },
       "tsg-giengen": {
         "slug": "tsg-giengen",
         "league": "bundesliga",
         "name": "TSG Giengen",
-        "hash": "c65debd0",
-        "sizes": {
-          "64": "4d482b57",
-          "128": "45d5f5c0",
-          "256": "0ab62ceb",
-          "700": "0bc0a226",
-          "1500": "077841a8",
-          "3000": "8c0f142b"
-        }
+        "hash": "c65debd0"
       },
       "tsv-hertha-walheim": {
         "slug": "tsv-hertha-walheim",
         "league": "bundesliga",
         "name": "TSV Hertha Walheim",
-        "hash": "669ee368",
-        "sizes": {
-          "64": "1ff8ebb4",
-          "128": "f836df4c",
-          "256": "80023f8f",
-          "700": "b236c463",
-          "1500": "9234534a",
-          "3000": "c25d5f1d"
-        }
+        "hash": "669ee368"
       },
       "chemnitzer-psv": {
         "slug": "chemnitzer-psv",
         "league": "bundesliga",
         "name": "Chemnitzer PSV",
-        "hash": "65b66fcf",
-        "sizes": {
-          "64": "9183ac57",
-          "128": "ff8d951a",
-          "256": "40a72988",
-          "700": "e332d111",
-          "1500": "b2480198",
-          "3000": "10ce6b95"
-        }
+        "hash": "65b66fcf"
       },
       "spvg-schonnebeck": {
         "slug": "spvg-schonnebeck",
         "league": "bundesliga",
         "name": "SpVg Schonnebeck",
-        "hash": "2c22f59f",
-        "sizes": {
-          "64": "4a870cec",
-          "128": "d3f493fc",
-          "256": "8b73f043",
-          "700": "74749441",
-          "1500": "6f12556e",
-          "3000": "f8212bc2"
-        }
+        "hash": "2c22f59f"
       },
       "tsv-altenholz": {
         "slug": "tsv-altenholz",
         "league": "bundesliga",
         "name": "TSV Altenholz",
-        "hash": "c08cce3e",
-        "sizes": {
-          "64": "a5640ccc",
-          "128": "96830513",
-          "256": "003d2219",
-          "700": "6955b986",
-          "1500": "1bf9acc7",
-          "3000": "2596e8a7"
-        }
+        "hash": "c08cce3e"
       },
       "tsv-kornburg": {
         "slug": "tsv-kornburg",
         "league": "bundesliga",
         "name": "TSV Kornburg",
-        "hash": "4d14d2fb",
-        "sizes": {
-          "64": "63e714ef",
-          "128": "3d9427c8",
-          "256": "6a92b269",
-          "700": "fdc778d9",
-          "1500": "da16b081",
-          "3000": "11eb258b"
-        }
+        "hash": "4d14d2fb"
       },
       "1-ffc-turbine-potsdam": {
         "slug": "1-ffc-turbine-potsdam",
         "league": "bundesliga",
         "name": "1. FFC Turbine Potsdam",
-        "hash": "fc619914",
-        "sizes": {
-          "64": "f42e7fc2",
-          "128": "44599f73",
-          "256": "ebfc7ed3",
-          "700": "5c7d5c76",
-          "1500": "70eb1d3c",
-          "3000": "17e077ce"
-        }
+        "hash": "fc619914"
       },
       "fsv-spandauer-kickers": {
         "slug": "fsv-spandauer-kickers",
         "league": "bundesliga",
         "name": "FSV Spandauer Kickers",
-        "hash": "59171eb5",
-        "sizes": {
-          "64": "cd779191",
-          "128": "c32cc683",
-          "256": "01bb2a04",
-          "700": "7d99938e",
-          "1500": "31b663cf",
-          "3000": "248f1ae2"
-        }
+        "hash": "59171eb5"
       },
       "spvg-olpe": {
         "slug": "spvg-olpe",
         "league": "bundesliga",
         "name": "SpVg Olpe",
-        "hash": "8f90918d",
-        "sizes": {
-          "64": "f4cc3b69",
-          "128": "eca4ea4f",
-          "256": "49156f65",
-          "700": "1862b332",
-          "1500": "5b009069",
-          "3000": "c9525590"
-        }
+        "hash": "8f90918d"
       },
       "sv-stahl-thale": {
         "slug": "sv-stahl-thale",
         "league": "bundesliga",
         "name": "SV Stahl Thale",
-        "hash": "79ae2df1",
-        "sizes": {
-          "64": "c2c0e2b5",
-          "128": "612b94d4",
-          "256": "a7b33ccc",
-          "700": "233947c0",
-          "1500": "5180877e",
-          "3000": "ecfb9ef7"
-        }
+        "hash": "79ae2df1"
       },
       "1-fc-nordenham": {
         "slug": "1-fc-nordenham",
         "league": "bundesliga",
         "name": "1. FC Nordenham",
-        "hash": "25680031",
-        "sizes": {
-          "64": "27419b07",
-          "128": "c191f213",
-          "256": "6958c8de",
-          "700": "780f2ede",
-          "1500": "af47707e",
-          "3000": "63553747"
-        }
+        "hash": "25680031"
       },
       "bielefelder-tg": {
         "slug": "bielefelder-tg",
         "league": "bundesliga",
         "name": "Bielefelder TG",
-        "hash": "f170c09d",
-        "sizes": {
-          "64": "e32dd869",
-          "128": "01422496",
-          "256": "8e807b56",
-          "700": "114c2973",
-          "1500": "0b0f5b1f",
-          "3000": "e87e0a66"
-        }
+        "hash": "f170c09d"
       },
       "sc-poppenbuttel": {
         "slug": "sc-poppenbuttel",
         "league": "bundesliga",
         "name": "SC Poppenbüttel",
-        "hash": "a2f8e4ff",
-        "sizes": {
-          "64": "10b31423",
-          "128": "d30a6126",
-          "256": "5007f010",
-          "700": "e626c354",
-          "1500": "b160b43e",
-          "3000": "68c7dfe0"
-        }
+        "hash": "a2f8e4ff"
       },
       "vfb-friedrichshafen": {
         "slug": "vfb-friedrichshafen",
         "league": "bundesliga",
         "name": "VfB Friedrichshafen",
-        "hash": "c493927f",
-        "sizes": {
-          "64": "d7d1ba15",
-          "128": "dd98c40e",
-          "256": "a99958f6",
-          "700": "6c97f3d2",
-          "1500": "4970c426",
-          "3000": "581aa105"
-        }
+        "hash": "c493927f"
       },
       "sv-polizei-hamburg": {
         "slug": "sv-polizei-hamburg",
         "league": "bundesliga",
         "name": "SV Polizei Hamburg",
-        "hash": "ec28de36",
-        "sizes": {
-          "64": "1e62e633",
-          "128": "d7d0349c",
-          "256": "3e856aff",
-          "700": "f9cb3702",
-          "1500": "471fabca",
-          "3000": "f89221d8"
-        }
+        "hash": "ec28de36"
       },
       "tsv-weisstal": {
         "slug": "tsv-weisstal",
         "league": "bundesliga",
         "name": "TSV Weißtal",
-        "hash": "9b3fbc95",
-        "sizes": {
-          "64": "36fbe4dc",
-          "128": "a4abde37",
-          "256": "cb9239ee",
-          "700": "7efd1572",
-          "1500": "5d0a3cc1",
-          "3000": "8aec2146"
-        }
+        "hash": "9b3fbc95"
       },
       "sc-hessen-dreieich": {
         "slug": "sc-hessen-dreieich",
         "league": "bundesliga",
         "name": "SC Hessen Dreieich",
-        "hash": "43bb1d55",
-        "sizes": {
-          "64": "07236f2b",
-          "128": "e8fdd639",
-          "256": "06265764",
-          "700": "db02b962",
-          "1500": "e723e954",
-          "3000": "392cb1f9"
-        }
+        "hash": "43bb1d55"
       },
       "sc-westend-1901": {
         "slug": "sc-westend-1901",
         "league": "bundesliga",
         "name": "SC Westend 1901",
-        "hash": "fdd818b7",
-        "sizes": {
-          "64": "567bf2ae",
-          "128": "d9e2eb02",
-          "256": "58dbad88",
-          "700": "a2ac4c51",
-          "1500": "c94f8f98",
-          "3000": "9a2218af"
-        }
+        "hash": "fdd818b7"
       },
       "sv-schermbeck": {
         "slug": "sv-schermbeck",
         "league": "bundesliga",
         "name": "SV Schermbeck",
-        "hash": "9c19ec2d",
-        "sizes": {
-          "64": "feef1877",
-          "128": "301485a1",
-          "256": "9aef24a2",
-          "700": "6370db24",
-          "1500": "7bab00e2",
-          "3000": "7c5b6376"
-        }
+        "hash": "9c19ec2d"
       },
       "vfb-speldorf": {
         "slug": "vfb-speldorf",
         "league": "bundesliga",
         "name": "VfB Speldorf",
-        "hash": "458479b2",
-        "sizes": {
-          "64": "ee4c2659",
-          "128": "89462ee2",
-          "256": "0e07615e",
-          "700": "9b9fefad",
-          "1500": "9cc1f5a8",
-          "3000": "40ec63bf"
-        }
+        "hash": "458479b2"
       },
       "fc-oberneuland": {
         "slug": "fc-oberneuland",
         "league": "bundesliga",
         "name": "FC Oberneuland",
-        "hash": "1d90d2f3",
-        "sizes": {
-          "64": "9ab32259",
-          "128": "807ad632",
-          "256": "1a18f379",
-          "700": "f43a9f2b",
-          "1500": "5b223dd0",
-          "3000": "2287926e"
-        }
+        "hash": "1d90d2f3"
       },
       "sc-leichlingen": {
         "slug": "sc-leichlingen",
         "league": "bundesliga",
         "name": "SC Leichlingen",
-        "hash": "ac910267",
-        "sizes": {
-          "64": "3d4a47a1",
-          "128": "68bcf6b1",
-          "256": "5b0406bd",
-          "700": "34528e25",
-          "1500": "21e12219",
-          "3000": "3d27cbe6"
-        }
+        "hash": "ac910267"
       },
       "sv-neuhof": {
         "slug": "sv-neuhof",
         "league": "bundesliga",
         "name": "SV Neuhof",
-        "hash": "320c3110",
-        "sizes": {
-          "64": "f0a9581e",
-          "128": "3487507a",
-          "256": "9d0f6ea4",
-          "700": "94ef82d7",
-          "1500": "c53c73b2",
-          "3000": "000aba13"
-        }
+        "hash": "320c3110"
       },
       "sva-bad-hersfeld": {
         "slug": "sva-bad-hersfeld",
         "league": "bundesliga",
         "name": "SVA Bad Hersfeld",
-        "hash": "37fb57f1",
-        "sizes": {
-          "64": "5a12efc2",
-          "128": "ba993172",
-          "256": "0a4c4359",
-          "700": "b8b6d31e",
-          "1500": "a05a9948",
-          "3000": "4f82b72f"
-        }
+        "hash": "37fb57f1"
       },
       "1-ffv-erfurt": {
         "slug": "1-ffv-erfurt",
         "league": "bundesliga",
         "name": "1. FFV Erfurt",
-        "hash": "57e204d5",
-        "sizes": {
-          "64": "36645b0b",
-          "128": "7e980b9a",
-          "256": "991e0001",
-          "700": "266fbd3e",
-          "1500": "7a74e505",
-          "3000": "d888f59c"
-        }
+        "hash": "57e204d5"
       },
       "fc-ismaning": {
         "slug": "fc-ismaning",
         "league": "bundesliga",
         "name": "FC Ismaning",
-        "hash": "3b8a5f1b",
-        "sizes": {
-          "64": "d6314afe",
-          "128": "c03782c0",
-          "256": "c4446cd8",
-          "700": "3baa058a",
-          "1500": "3fb0cdc7",
-          "3000": "f12c156a"
-        }
+        "hash": "3b8a5f1b"
       },
       "sc-viktoria-griesheim": {
         "slug": "sc-viktoria-griesheim",
         "league": "bundesliga",
         "name": "SC Viktoria Griesheim",
-        "hash": "94f9f84e",
-        "sizes": {
-          "64": "da773c12",
-          "128": "928bfc93",
-          "256": "fd56d032",
-          "700": "0bf2fd8e",
-          "1500": "53d5ce7e",
-          "3000": "2e474dbe"
-        }
+        "hash": "94f9f84e"
       },
       "vfl-06-saalfeld": {
         "slug": "vfl-06-saalfeld",
         "league": "bundesliga",
         "name": "VfL 06 Saalfeld",
-        "hash": "cf968f8b",
-        "sizes": {
-          "64": "0ba5c902",
-          "128": "10932cbc",
-          "256": "d320c78a",
-          "700": "df622773",
-          "1500": "a2b1d9a4",
-          "3000": "a6be3f67"
-        }
+        "hash": "cf968f8b"
       },
       "fc-coburg": {
         "slug": "fc-coburg",
         "league": "bundesliga",
         "name": "FC Coburg",
-        "hash": "d10dc1e2",
-        "sizes": {
-          "64": "6f4ec56a",
-          "128": "842a3d1f",
-          "256": "eefd9aab",
-          "700": "bf0a0eee",
-          "1500": "f9b4468a",
-          "3000": "f7d2e696"
-        }
+        "hash": "d10dc1e2"
       },
       "herforder-sv": {
         "slug": "herforder-sv",
         "league": "bundesliga",
         "name": "Herforder SV",
-        "hash": "df8936b3",
-        "sizes": {
-          "64": "5fdccb85",
-          "128": "e328c7db",
-          "256": "9f9477cd",
-          "700": "395a6c4e",
-          "1500": "3c8ee7e6",
-          "3000": "e24388e6"
-        }
+        "hash": "df8936b3"
       },
       "bsv-cottbus-ost": {
         "slug": "bsv-cottbus-ost",
         "league": "bundesliga",
         "name": "BSV Cottbus-Ost",
-        "hash": "deedd52c",
-        "sizes": {
-          "64": "118c5010",
-          "128": "883aebb0",
-          "256": "96bbc9a3",
-          "700": "3d45b514",
-          "1500": "23c8f1cb",
-          "3000": "62797500"
-        }
+        "hash": "deedd52c"
       },
       "sv-wiesbaden": {
         "slug": "sv-wiesbaden",
         "league": "bundesliga",
         "name": "SV Wiesbaden",
-        "hash": "f2adc1e1",
-        "sizes": {
-          "64": "afda45b6",
-          "128": "98a8e39b",
-          "256": "3e7eda4e",
-          "700": "43abcd18",
-          "1500": "5eb2f24e",
-          "3000": "89d3ef3c"
-        }
+        "hash": "f2adc1e1"
       },
       "vfr-neumunster": {
         "slug": "vfr-neumunster",
         "league": "bundesliga",
         "name": "VfR Neumünster",
-        "hash": "9ffe3f56",
-        "sizes": {
-          "64": "58a7d90d",
-          "128": "5c917ee1",
-          "256": "392c6dd7",
-          "700": "9964a499",
-          "1500": "13dcb0e0",
-          "3000": "ad4b7667"
-        }
+        "hash": "9ffe3f56"
       },
       "sv-viktoria-preussen-07-frankfurt": {
         "slug": "sv-viktoria-preussen-07-frankfurt",
         "league": "bundesliga",
         "name": "SV Viktoria Preußen 07 Frankfurt",
-        "hash": "1b805249",
-        "sizes": {
-          "64": "552a741b",
-          "128": "fe06e0f9",
-          "256": "03f66536",
-          "700": "a50a7f9f",
-          "1500": "0f788805",
-          "3000": "b4ec9af1"
-        }
+        "hash": "1b805249"
       },
       "tsv-victoria-clarholz": {
         "slug": "tsv-victoria-clarholz",
         "league": "bundesliga",
         "name": "TSV Victoria Clarholz",
-        "hash": "6e2859ff",
-        "sizes": {
-          "64": "c00427a9",
-          "128": "d127c732",
-          "256": "0befb48e",
-          "700": "0932c5f2",
-          "1500": "297b587d",
-          "3000": "9546fdb6"
-        }
+        "hash": "6e2859ff"
       },
       "tus-ennepetal": {
         "slug": "tus-ennepetal",
         "league": "bundesliga",
         "name": "TuS Ennepetal",
-        "hash": "91e6f5c3",
-        "sizes": {
-          "64": "ffe4afc7",
-          "128": "8ec8bda5",
-          "256": "e33b6a78",
-          "700": "6d426e57",
-          "1500": "575d769d",
-          "3000": "11cb0f3c"
-        }
+        "hash": "91e6f5c3"
       },
       "sv-09-arnstadt": {
         "slug": "sv-09-arnstadt",
         "league": "bundesliga",
         "name": "SV 09 Arnstadt",
-        "hash": "8c428642",
-        "sizes": {
-          "64": "d013c41c",
-          "128": "f9237b0c",
-          "256": "b841e652",
-          "700": "9fd268ad",
-          "1500": "bacf7dac",
-          "3000": "89b6c841"
-        }
+        "hash": "8c428642"
       },
       "sc-hassel": {
         "slug": "sc-hassel",
         "league": "bundesliga",
         "name": "SC Hassel",
-        "hash": "590d6fa5",
-        "sizes": {
-          "64": "96acb2f1",
-          "128": "4c425a33",
-          "256": "9dd22e97",
-          "700": "7a4a3d2d",
-          "1500": "adecb049",
-          "3000": "2f312c4f"
-        }
+        "hash": "590d6fa5"
       },
       "fsv-neunkirchen-seelscheid": {
         "slug": "fsv-neunkirchen-seelscheid",
         "league": "bundesliga",
         "name": "FSV Neunkirchen-Seelscheid",
-        "hash": "b99068c0",
-        "sizes": {
-          "64": "80787677",
-          "128": "9f46322d",
-          "256": "ac9df535",
-          "700": "3c581acb",
-          "1500": "5e71c010",
-          "3000": "bc4ccd1f"
-        }
+        "hash": "b99068c0"
       },
       "sg-finnentrop-bamenohl": {
         "slug": "sg-finnentrop-bamenohl",
         "league": "bundesliga",
         "name": "SG Finnentrop/Bamenohl",
-        "hash": "42ed2911",
-        "sizes": {
-          "64": "a5ec6f58",
-          "128": "6ef55615",
-          "256": "88c8fa7b",
-          "700": "1bcbdc25",
-          "1500": "1dbc16dd",
-          "3000": "1d9cd17e"
-        }
+        "hash": "42ed2911"
       },
       "tennis-borussia-berlin": {
         "slug": "tennis-borussia-berlin",
         "league": "bundesliga",
         "name": "Tennis Borussia Berlin",
-        "hash": "16a64ba0",
-        "sizes": {
-          "64": "6ed89498",
-          "128": "34c447fc",
-          "256": "7279ee53",
-          "700": "6b7459af",
-          "1500": "c36fc25f",
-          "3000": "55858e95"
-        }
+        "hash": "16a64ba0"
       },
       "sc-klinge-seckach": {
         "slug": "sc-klinge-seckach",
         "league": "bundesliga",
         "name": "SC Klinge Seckach",
-        "hash": "977d9868",
-        "sizes": {
-          "64": "72f8742c",
-          "128": "a28e5550",
-          "256": "01f10e5b",
-          "700": "15090d8c",
-          "1500": "7d3d2a99",
-          "3000": "3c8ef990"
-        }
+        "hash": "977d9868"
       },
       "fc-kray": {
         "slug": "fc-kray",
         "league": "bundesliga",
         "name": "FC Kray",
-        "hash": "bffa3545",
-        "sizes": {
-          "64": "bb5d1958",
-          "128": "0053ed05",
-          "256": "87325b45",
-          "700": "cbc5c3b9",
-          "1500": "f078191c",
-          "3000": "58076dce"
-        }
+        "hash": "bffa3545"
       },
       "msv-normannia-08": {
         "slug": "msv-normannia-08",
         "league": "bundesliga",
         "name": "MSV Normannia 08",
-        "hash": "35c1017f",
-        "sizes": {
-          "64": "45834d47",
-          "128": "2f9aa0b4",
-          "256": "23754d19",
-          "700": "a431ec65",
-          "1500": "22f0eb35",
-          "3000": "d8cc9c75"
-        }
+        "hash": "35c1017f"
       },
       "sc-hauenstein": {
         "slug": "sc-hauenstein",
         "league": "bundesliga",
         "name": "SC Hauenstein",
-        "hash": "adf7c8f2",
-        "sizes": {
-          "64": "832e2bb8",
-          "128": "58c58e63",
-          "256": "16bb2042",
-          "700": "d95ff46f",
-          "1500": "a588e6a6",
-          "3000": "cb14dd58"
-        }
+        "hash": "adf7c8f2"
       },
       "tsv-essingen": {
         "slug": "tsv-essingen",
         "league": "bundesliga",
         "name": "TSV Essingen",
-        "hash": "077c7229",
-        "sizes": {
-          "64": "3c68dc62",
-          "128": "2be082a5",
-          "256": "ba7ba6b0",
-          "700": "3cd3583c",
-          "1500": "4314bfb5",
-          "3000": "0ee09c14"
-        }
+        "hash": "077c7229"
       },
       "fc-teutonia-weiden": {
         "slug": "fc-teutonia-weiden",
         "league": "bundesliga",
         "name": "FC Teutonia Weiden",
-        "hash": "94f26064",
-        "sizes": {
-          "64": "412c0d0e",
-          "128": "1ab9063f",
-          "256": "4fd57ab4",
-          "700": "ff3fab95",
-          "1500": "1cfffe35",
-          "3000": "3860a386"
-        }
+        "hash": "94f26064"
       },
       "hombrucher-sv-09-72": {
         "slug": "hombrucher-sv-09-72",
         "league": "bundesliga",
         "name": "Hombrucher SV 09/72",
-        "hash": "153e39d7",
-        "sizes": {
-          "64": "72668c8f",
-          "128": "acf22ee1",
-          "256": "f39d4198",
-          "700": "7c45a4fe",
-          "1500": "f85e8ea5",
-          "3000": "ca5d0814"
-        }
+        "hash": "153e39d7"
       },
       "sv-lurup": {
         "slug": "sv-lurup",
         "league": "bundesliga",
         "name": "SV Lurup",
-        "hash": "b5e5a3d8",
-        "sizes": {
-          "64": "90069fdb",
-          "128": "96719472",
-          "256": "43472e03",
-          "700": "fde31ff7",
-          "1500": "1a445c4a",
-          "3000": "db875783"
-        }
+        "hash": "b5e5a3d8"
       },
       "tsg-thannhausen": {
         "slug": "tsg-thannhausen",
         "league": "bundesliga",
         "name": "TSG Thannhausen",
-        "hash": "3c568273",
-        "sizes": {
-          "64": "03a056b3",
-          "128": "6cbdb109",
-          "256": "31e18c84",
-          "700": "43767de4",
-          "1500": "c4c0308c",
-          "3000": "3d22104b"
-        }
+        "hash": "3c568273"
       },
       "tsv-emmelshausen": {
         "slug": "tsv-emmelshausen",
         "league": "bundesliga",
         "name": "TSV Emmelshausen",
-        "hash": "2248c3d9",
-        "sizes": {
-          "64": "d5a430e8",
-          "128": "2bf938f2",
-          "256": "df424127",
-          "700": "4ae61c31",
-          "1500": "1c0094c5",
-          "3000": "0ad50cca"
-        }
+        "hash": "2248c3d9"
       },
       "fc-wegberg-beeck": {
         "slug": "fc-wegberg-beeck",
         "league": "bundesliga",
         "name": "FC Wegberg-Beeck",
-        "hash": "96b02d49",
-        "sizes": {
-          "64": "c7f4fc78",
-          "128": "e12dc82e",
-          "256": "294240ba",
-          "700": "3f760dae",
-          "1500": "454f3dfc",
-          "3000": "ee74054d"
-        }
+        "hash": "96b02d49"
       },
       "sc-spelle-venhaus": {
         "slug": "sc-spelle-venhaus",
         "league": "bundesliga",
         "name": "SC Spelle-Venhaus",
-        "hash": "a203130f",
-        "sizes": {
-          "64": "d4d5f8d9",
-          "128": "660f5698",
-          "256": "ee9a45c1",
-          "700": "13609c93",
-          "1500": "5e53cb7d",
-          "3000": "3d8c1a5e"
-        }
+        "hash": "a203130f"
       },
       "fsv-wacker-03-gotha": {
         "slug": "fsv-wacker-03-gotha",
         "league": "bundesliga",
         "name": "FSV Wacker 03 Gotha",
-        "hash": "d29d29f2",
-        "sizes": {
-          "64": "13ef4d65",
-          "128": "bd5201f6",
-          "256": "09bdb3b7",
-          "700": "1c5c2a21",
-          "1500": "7b18a601",
-          "3000": "42dd3d44"
-        }
+        "hash": "d29d29f2"
       }
     }
   }

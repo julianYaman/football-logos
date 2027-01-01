@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-09-20T07:45:35.461Z",
   "country": {
     "slug": "northern-ireland",
     "iso2": "NIR",
@@ -11,41 +11,17 @@
         "slug": "nifl-premiership",
         "name": "NIFL Premiership",
         "hash": "1722d4b0",
-        "code": "NIR",
-        "sizes": {
-          "64": "bd64b381",
-          "128": "1e040df4",
-          "256": "6302e61f",
-          "700": "40e26b1a",
-          "1500": "a8a2d42a",
-          "3000": "63b274e4"
-        }
+        "code": "NIR"
       },
       "northern-ireland-national-team": {
         "slug": "northern-ireland-national-team",
         "name": "Northern Ireland National Team",
-        "hash": "2e78b902",
-        "sizes": {
-          "64": "2e1288f3",
-          "128": "97422809",
-          "256": "f205365e",
-          "700": "754e6417",
-          "1500": "5f4683e9",
-          "3000": "8088cab6"
-        }
+        "hash": "2e78b902"
       },
       "northern-ireland-football-league": {
         "slug": "northern-ireland-football-league",
         "name": "Northern Ireland Football League",
-        "hash": "c5938771",
-        "sizes": {
-          "64": "31623d59",
-          "128": "65d0ddb8",
-          "256": "639d75ab",
-          "700": "f665bb01",
-          "1500": "b23a6bb2",
-          "3000": "2021f8e8"
-        }
+        "hash": "c5938771"
       }
     },
     "clubs": {
@@ -53,239 +29,103 @@
         "slug": "bangor",
         "name": "Bangor",
         "hash": "b936bf53",
-        "league": "nifl-premiership",
-        "sizes": {
-          "64": "3e9c9317",
-          "128": "6ff2d2d7",
-          "256": "2ff3eea0",
-          "700": "4a012bcb",
-          "1500": "c29075e0",
-          "3000": "89305744"
-        }
+        "league": "nifl-premiership"
       },
       "carrick": {
         "slug": "carrick",
         "name": "Carrick Rangers",
         "hash": "e9285799",
-        "league": "nifl-premiership",
-        "sizes": {
-          "64": "29652538",
-          "128": "cc22e7e2",
-          "256": "568c6517",
-          "700": "752c864c",
-          "1500": "3a14289a",
-          "3000": "96ca3cd3"
-        }
+        "league": "nifl-premiership"
       },
       "cliftonville": {
         "slug": "cliftonville",
         "name": "Cliftonville",
         "hash": "5c6a6089",
-        "league": "nifl-premiership",
-        "sizes": {
-          "64": "311b245a",
-          "128": "54ed19c6",
-          "256": "a803879f",
-          "700": "b282c508",
-          "1500": "bd9520ca",
-          "3000": "6016d550"
-        }
+        "league": "nifl-premiership"
       },
       "coleraine": {
         "slug": "coleraine",
         "name": "Coleraine",
         "hash": "5338a5ae",
-        "league": "nifl-premiership",
-        "sizes": {
-          "64": "09068fe2",
-          "128": "1c6077f2",
-          "256": "f3fd1e18",
-          "700": "ac6ed269",
-          "1500": "3afc4799",
-          "3000": "b32d0d89"
-        }
+        "league": "nifl-premiership"
       },
       "crusaders": {
         "slug": "crusaders",
         "name": "Crusaders",
         "hash": "ededfc21",
-        "league": "nifl-premiership",
-        "sizes": {
-          "64": "aa264714",
-          "128": "477b33e2",
-          "256": "884c5a31",
-          "700": "aed8be3f",
-          "1500": "7e5b7ff7",
-          "3000": "2490c110"
-        }
+        "league": "nifl-premiership"
       },
       "dungannon": {
         "slug": "dungannon",
         "name": "Dungannon",
         "hash": "4acb83d9",
-        "league": "nifl-premiership",
-        "sizes": {
-          "64": "31442676",
-          "128": "76d62832",
-          "256": "b5c30ee5",
-          "700": "15050cf9",
-          "1500": "61dd79ba",
-          "3000": "acf1b7c3"
-        }
+        "league": "nifl-premiership"
       },
       "glentoran": {
         "slug": "glentoran",
         "name": "Glentoran",
         "hash": "419dc4b8",
-        "league": "nifl-premiership",
-        "sizes": {
-          "64": "689c274c",
-          "128": "05b6b40d",
-          "256": "14ff9224",
-          "700": "27b51d07",
-          "1500": "dadab6c9",
-          "3000": "d86dc182"
-        }
+        "league": "nifl-premiership"
       },
       "larne": {
         "slug": "larne",
         "name": "Larne",
         "hash": "f44a7339",
-        "league": "nifl-premiership",
-        "sizes": {
-          "64": "9a56bf19",
-          "128": "508357db",
-          "256": "091b06fa",
-          "700": "9006fe67",
-          "1500": "11bf1f3c",
-          "3000": "027f4ea7"
-        }
+        "league": "nifl-premiership"
       },
       "linfield": {
         "slug": "linfield",
         "name": "Linfield",
         "hash": "004cd539",
-        "league": "nifl-premiership",
-        "sizes": {
-          "64": "2ec3e6a2",
-          "128": "09fa682e",
-          "256": "b7eb9c05",
-          "700": "0308d30d",
-          "1500": "1362b0e4",
-          "3000": "2c0ff9f9"
-        }
+        "league": "nifl-premiership"
       },
       "portadown": {
         "slug": "portadown",
         "name": "Portadown",
         "hash": "aeb6dfb7",
-        "league": "nifl-premiership",
-        "sizes": {
-          "64": "001f7d5b",
-          "128": "e97bbec5",
-          "256": "ba62bc75",
-          "700": "a18d4291",
-          "1500": "fb1cc572",
-          "3000": "ce51d304"
-        }
+        "league": "nifl-premiership"
       },
       "ballymena-united": {
         "slug": "ballymena-united",
         "name": "Ballymena United",
         "hash": "bf00aa5d",
-        "league": "nifl-premiership",
-        "sizes": {
-          "64": "6270201c",
-          "128": "00e3cfbf",
-          "256": "a8cc014d",
-          "700": "ce488811",
-          "1500": "9e09e2c5",
-          "3000": "62bc0149"
-        }
+        "league": "nifl-premiership"
       },
       "limavady-united": {
         "slug": "limavady-united",
         "name": "Limavady United",
         "hash": "2afc881a",
-        "league": "nifl-premiership",
-        "sizes": {
-          "64": "0aea7b1b",
-          "128": "d58f70ba",
-          "256": "533be6de",
-          "700": "c0e3b0ba",
-          "1500": "80577929",
-          "3000": "e2280419"
-        }
+        "league": "nifl-premiership"
       },
       "ards": {
         "slug": "ards",
         "name": "Ards",
         "hash": "34bedc11",
-        "league": "",
-        "sizes": {
-          "64": "8e206781",
-          "128": "bbb20205",
-          "256": "5b5b3b1a",
-          "700": "99c04035",
-          "1500": "bf95d6a3",
-          "3000": "9df9eacb"
-        }
+        "league": ""
       },
       "glenavon": {
         "slug": "glenavon",
         "name": "Glenavon",
         "hash": "81cf5114",
-        "league": "",
-        "sizes": {
-          "64": "78b147dd",
-          "128": "46119035",
-          "256": "d18fded5",
-          "700": "e0b25ece",
-          "1500": "3767994e",
-          "3000": "cd40b3fe"
-        }
+        "league": ""
       },
       "institute": {
         "slug": "institute",
         "name": "Institute",
         "hash": "22562f67",
-        "league": "",
-        "sizes": {
-          "64": "0e9f7635",
-          "128": "99e2b3c2",
-          "256": "c52b01e1",
-          "700": "3ccb2fc3",
-          "1500": "f49c7f1f",
-          "3000": "1502bd0b"
-        }
+        "league": ""
       },
       "newry": {
         "slug": "newry",
         "name": "Newry City",
         "hash": "0282ceb9",
-        "league": "",
-        "sizes": {
-          "64": "3d8784c0",
-          "128": "f2e7f564",
-          "256": "643cbf25",
-          "700": "028b60c9",
-          "1500": "9b2c1585",
-          "3000": "8c9c80de"
-        }
+        "league": ""
       },
       "warrenpoint": {
         "slug": "warrenpoint",
         "name": "Warrenpoint Town",
         "hash": "4505a53f",
-        "league": "",
-        "sizes": {
-          "64": "533c8251",
-          "128": "b68e1966",
-          "256": "0ce12468",
-          "700": "702685f5",
-          "1500": "e8ee4fe3",
-          "3000": "a523cde8"
-        }
+        "league": ""
       }
     }
   }

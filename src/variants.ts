@@ -1,4 +1,4 @@
-import type { LogoVariant, LogoStyle, SourceSize } from "./types.js";
+import type { LogoVariant, LogoStyle } from "./types.js";
 import { LogoResolveError } from "./resolve.js";
 
 const styles: LogoStyle[] = [
@@ -19,12 +19,10 @@ export function parseVariants(html: string, pagePath: string, slug: string): Log
       const style = styles.find((key) => item.id === slug + "--" + key);
       if (!style || !Array.isArray(item.png) || typeof item.h !== "string") continue;
       // The detail page packs one eight-character hash per PNG in display order.
-      const sizes: LogoVariant["sizes"] = {};
-      item.png.forEach(({ dimension }: { dimension: SourceSize }, index: number) => {
-        const hash = item.h.slice(index * 8, index * 8 + 8);
-        if (/^[a-f0-9]{8}$/.test(hash)) sizes[dimension] = hash;
-      });
-      if (Object.keys(sizes).length) variants[style] = { pagePath, style, sizes };
+      const index = item.png.findIndex(({ dimension }: { dimension: number }) => dimension === 512);
+      if (index < 0) continue;
+      const hash = item.h.slice(index * 8, index * 8 + 8);
+      if (/^[a-f0-9]{8}$/.test(hash)) variants[style] = { pagePath, style, hash };
     }
     return variants;
   }

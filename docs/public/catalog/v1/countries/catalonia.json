@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-09-20T07:45:35.461Z",
   "country": {
     "slug": "catalonia",
     "iso2": "CAT",
@@ -11,15 +11,7 @@
         "slug": "catalonia-national-team",
         "name": "Catalonia National Team",
         "hash": "9c11d7f2",
-        "code": "CAT",
-        "sizes": {
-          "64": "7efc9db1",
-          "128": "859f11f8",
-          "256": "384ed792",
-          "700": "e498cc18",
-          "1500": "f03b9387",
-          "3000": "e9d0b59f"
-        }
+        "code": "CAT"
       }
     },
     "clubs": {}

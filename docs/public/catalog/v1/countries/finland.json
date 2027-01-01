@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-12-26T12:38:08.596Z",
   "country": {
     "slug": "finland",
     "iso2": "FI",
@@ -11,28 +11,12 @@
         "slug": "veikkausliiga",
         "name": "Veikkausliiga",
         "hash": "8a948f05",
-        "code": "FI",
-        "sizes": {
-          "64": "11fd2001",
-          "128": "6f930cb3",
-          "256": "fa4cab15",
-          "700": "bc38427c",
-          "1500": "e1cfd702",
-          "3000": "f9a991b4"
-        }
+        "code": "FI"
       },
       "finland-national-team": {
         "slug": "finland-national-team",
         "name": "Finland National Team",
-        "hash": "d51cf503",
-        "sizes": {
-          "64": "6d343747",
-          "128": "78d5c969",
-          "256": "2d9af36c",
-          "700": "4888e319",
-          "1500": "cc6ac81c",
-          "3000": "9b7e3a26"
-        }
+        "hash": "d51cf503"
       }
     },
     "clubs": {
@@ -40,435 +24,187 @@
         "slug": "hjk",
         "name": "HJK Helsinki",
         "hash": "816373d2",
-        "league": "veikkausliiga",
-        "sizes": {
-          "64": "d38a0fd0",
-          "128": "87b5d80d",
-          "256": "8e240ee9",
-          "700": "7686581a",
-          "1500": "31c28e19",
-          "3000": "b9634c9a"
-        }
+        "league": "veikkausliiga"
       },
       "gnistan": {
         "slug": "gnistan",
         "name": "IF Gnistan",
         "hash": "027dd962",
-        "league": "veikkausliiga",
-        "sizes": {
-          "64": "93497dc0",
-          "128": "368dd6ab",
-          "256": "ad37f32f",
-          "700": "4773f476",
-          "1500": "e3fd86c0",
-          "3000": "939924a0"
-        }
+        "league": "veikkausliiga"
       },
       "ilves": {
         "slug": "ilves",
         "name": "Ilves",
         "hash": "a9163852",
-        "league": "veikkausliiga",
-        "sizes": {
-          "64": "37f48546",
-          "128": "75dc6013",
-          "256": "b1a20011",
-          "700": "0d9d9c86",
-          "1500": "d17a87e9",
-          "3000": "b8c9562d"
-        }
+        "league": "veikkausliiga"
       },
       "inter-turku": {
         "slug": "inter-turku",
         "name": "Inter Turku",
         "hash": "ddc6380e",
-        "league": "veikkausliiga",
-        "sizes": {
-          "64": "641e4001",
-          "128": "1b2ccaba",
-          "256": "13add21e",
-          "700": "91f6dbf7",
-          "1500": "ed64e00d",
-          "3000": "a784ac14"
-        }
+        "league": "veikkausliiga"
       },
       "jaro": {
         "slug": "jaro",
         "name": "FF Jaro",
         "hash": "45514abc",
-        "league": "veikkausliiga",
-        "sizes": {
-          "64": "b4ed8642",
-          "128": "aef665e4",
-          "256": "abf83a31",
-          "700": "963bfce3",
-          "1500": "191dcfca",
-          "3000": "77a42ec9"
-        }
+        "league": "veikkausliiga"
       },
       "kups": {
         "slug": "kups",
         "name": "KuPS",
         "hash": "8fdea8a0",
-        "league": "veikkausliiga",
-        "sizes": {
-          "64": "6afc0fe8",
-          "128": "6dd0ba68",
-          "256": "dfa74758",
-          "700": "0cb7501c",
-          "1500": "21757560",
-          "3000": "727923d6"
-        }
+        "league": "veikkausliiga"
       },
       "lahti": {
         "slug": "lahti",
         "name": "FC Lahti",
         "hash": "ed57d523",
-        "league": "veikkausliiga",
-        "sizes": {
-          "64": "673915a1",
-          "128": "cc1f4a9f",
-          "256": "df49f97c",
-          "700": "6685ab7a",
-          "1500": "b77592b0",
-          "3000": "64285979"
-        }
+        "league": "veikkausliiga"
       },
       "mariehamn": {
         "slug": "mariehamn",
         "name": "IFK Mariehamn",
         "hash": "aa877663",
-        "league": "veikkausliiga",
-        "sizes": {
-          "64": "77bffbe7",
-          "128": "7b76a672",
-          "256": "5750db88",
-          "700": "ff39cb3d",
-          "1500": "9de7f5ee",
-          "3000": "940abbfe"
-        }
+        "league": "veikkausliiga"
       },
       "oulu": {
         "slug": "oulu",
         "name": "AC Oulu",
         "hash": "3d5685fd",
-        "league": "veikkausliiga",
-        "sizes": {
-          "64": "611bb37d",
-          "128": "1219a0eb",
-          "256": "77e27167",
-          "700": "855e1951",
-          "1500": "0249fb77",
-          "3000": "8af8efaf"
-        }
+        "league": "veikkausliiga"
       },
       "tps": {
         "slug": "tps",
         "name": "TPS",
         "hash": "073e76cd",
-        "league": "veikkausliiga",
-        "sizes": {
-          "64": "8585efe3",
-          "128": "c648ad14",
-          "256": "b6220e2c",
-          "700": "61f68072",
-          "1500": "a9764994",
-          "3000": "54bd7537"
-        }
+        "league": "veikkausliiga"
       },
       "vps": {
         "slug": "vps",
         "name": "VPS",
         "hash": "0e6eaf11",
-        "league": "veikkausliiga",
-        "sizes": {
-          "64": "46ff5890",
-          "128": "ef7b80f4",
-          "256": "0c66da3e",
-          "700": "398340b7",
-          "1500": "a36e3a5a",
-          "3000": "01e50527"
-        }
+        "league": "veikkausliiga"
       },
       "haka": {
         "slug": "haka",
         "name": "FC Haka Valkeakoski",
         "hash": "61afba3e",
-        "league": "",
-        "sizes": {
-          "64": "b64450ca",
-          "128": "4d8d75ba",
-          "256": "1f64aefe",
-          "700": "6350569a",
-          "1500": "6cb1ddee",
-          "3000": "57a30a06"
-        }
+        "league": ""
       },
       "honka": {
         "slug": "honka",
         "name": "FC Honka",
         "hash": "f2457858",
-        "league": "",
-        "sizes": {
-          "64": "9e5776ed",
-          "128": "bd6a812d",
-          "256": "754e265d",
-          "700": "ea1d9d0c",
-          "1500": "7c487948",
-          "3000": "3a89ec84"
-        }
+        "league": ""
       },
       "jazz": {
         "slug": "jazz",
         "name": "FC Jazz",
         "hash": "808fc5de",
-        "league": "",
-        "sizes": {
-          "64": "a5698050",
-          "128": "241238a4",
-          "256": "b53fdb1b",
-          "700": "8a182792",
-          "1500": "d29de0a6",
-          "3000": "1b581786"
-        }
+        "league": ""
       },
       "jjk": {
         "slug": "jjk",
         "name": "JJK",
         "hash": "1cee33bd",
-        "league": "",
-        "sizes": {
-          "64": "13960282",
-          "128": "8da3e97b",
-          "256": "fe1efd13",
-          "700": "2fa2a84d",
-          "1500": "e4aa5f44",
-          "3000": "e2c12a2f"
-        }
+        "league": ""
       },
       "kpv": {
         "slug": "kpv",
         "name": "KPV Kokkola",
         "hash": "c3ac2a57",
-        "league": "",
-        "sizes": {
-          "64": "1598db5c",
-          "128": "dcc8fef4",
-          "256": "764f8ab6",
-          "700": "a505e3be",
-          "1500": "574d3e12",
-          "3000": "3bc82de4"
-        }
+        "league": ""
       },
       "ktp": {
         "slug": "ktp",
         "name": "Kotkan Työväen Palloilijat",
         "hash": "8f02560e",
-        "league": "",
-        "sizes": {
-          "64": "5dea3684",
-          "128": "4146b8d5",
-          "256": "b6580e41",
-          "700": "6b4ab8c1",
-          "1500": "b3977334",
-          "3000": "8cee71fb"
-        }
+        "league": ""
       },
       "mp": {
         "slug": "mp",
         "name": "MP",
         "hash": "96c481b8",
-        "league": "",
-        "sizes": {
-          "64": "92274d38",
-          "128": "1e45589d",
-          "256": "861993e4",
-          "700": "4904ee6b",
-          "1500": "85e62976",
-          "3000": "81ff2ded"
-        }
+        "league": ""
       },
       "mypa": {
         "slug": "mypa",
         "name": "MyPa",
         "hash": "f1228d09",
-        "league": "",
-        "sizes": {
-          "64": "50c64b95",
-          "128": "ce54ac52",
-          "256": "5f20dff7",
-          "700": "e05e5699",
-          "1500": "75917126",
-          "3000": "258d0d69"
-        }
+        "league": ""
       },
       "sjk": {
         "slug": "sjk",
         "name": "SJK Seinäjoki",
         "hash": "350da84e",
-        "league": "",
-        "sizes": {
-          "64": "c46f5814",
-          "128": "cdcbcdfd",
-          "256": "c5b6878e",
-          "700": "bd037c9a",
-          "1500": "a748f66d",
-          "3000": "f0b770c5"
-        }
+        "league": ""
       },
       "tampere-united": {
         "slug": "tampere-united",
         "name": "Tampere United",
         "hash": "e65f70ed",
-        "league": "",
-        "sizes": {
-          "64": "4a4a4fd1",
-          "128": "289fb715",
-          "256": "186c1661",
-          "700": "07d44774",
-          "1500": "c21dd54d",
-          "3000": "892bfca0"
-        }
+        "league": ""
       },
       "tpv": {
         "slug": "tpv",
         "name": "TPV",
         "hash": "880dff53",
-        "league": "",
-        "sizes": {
-          "64": "f972421c",
-          "128": "ad8e1d04",
-          "256": "f3edbeb6",
-          "700": "a3e28a10",
-          "1500": "45b30da3",
-          "3000": "75246bbe"
-        }
+        "league": ""
       },
       "atlantis-fc": {
         "slug": "atlantis-fc",
         "name": "Atlantis FC",
         "hash": "4014f7af",
-        "league": "",
-        "sizes": {
-          "64": "098df299",
-          "128": "6fac699a",
-          "256": "eabc3882",
-          "700": "304dfdea",
-          "1500": "6acec467",
-          "3000": "b8f6f68f"
-        }
+        "league": ""
       },
       "fc-vaajakoski": {
         "slug": "fc-vaajakoski",
         "name": "FC Vaajakoski",
         "hash": "9c0222e6",
-        "league": "",
-        "sizes": {
-          "64": "349471fd",
-          "128": "64f352ad",
-          "256": "c5fd7714",
-          "700": "c0d5364e",
-          "1500": "26e6f79f",
-          "3000": "fd9dffd0"
-        }
+        "league": ""
       },
       "gbk-kokkola": {
         "slug": "gbk-kokkola",
         "name": "GBK Kokkola",
         "hash": "45f7fbbf",
-        "league": "",
-        "sizes": {
-          "64": "f69f021d",
-          "128": "65020850",
-          "256": "afab4c41",
-          "700": "05c55314",
-          "1500": "5dae0746",
-          "3000": "f7516a30"
-        }
+        "league": ""
       },
       "helsingin-ponnistus": {
         "slug": "helsingin-ponnistus",
         "name": "Helsingin Ponnistus",
         "hash": "845bc5f1",
-        "league": "",
-        "sizes": {
-          "64": "2988fdd2",
-          "128": "edd0bcb6",
-          "256": "95d85ed2",
-          "700": "125e4dfe",
-          "1500": "d0deb887",
-          "3000": "110ecd6b"
-        }
+        "league": ""
       },
       "hifk-fotboll": {
         "slug": "hifk-fotboll",
         "name": "HIFK Fotboll",
         "hash": "d44b1f03",
-        "league": "",
-        "sizes": {
-          "64": "d947f8fc",
-          "128": "30b6547f",
-          "256": "12260eed",
-          "700": "6fdf3e84",
-          "1500": "dc53ef36",
-          "3000": "243b1156"
-        }
+        "league": ""
       },
       "ols-oulu": {
         "slug": "ols-oulu",
         "name": "OLS Oulu",
         "hash": "c35d6d65",
-        "league": "",
-        "sizes": {
-          "64": "09eb8933",
-          "128": "8b4123b6",
-          "256": "cd7f8534",
-          "700": "ed717a7a",
-          "1500": "a66def50",
-          "3000": "e1600b04"
-        }
+        "league": ""
       },
       "otp-oulu": {
         "slug": "otp-oulu",
         "name": "OTP Oulu",
         "hash": "6c04d781",
-        "league": "",
-        "sizes": {
-          "64": "51951447",
-          "128": "f1389196",
-          "256": "7e71082a",
-          "700": "f275465c",
-          "1500": "210607d4",
-          "3000": "f5e856aa"
-        }
+        "league": ""
       },
       "jippo": {
         "slug": "jippo",
         "league": "veikkausliiga",
         "name": "JIPPO",
-        "hash": "7e898776",
-        "sizes": {
-          "64": "0d007cc3",
-          "128": "7b00e727",
-          "256": "74f3ddef",
-          "700": "0b32e19a",
-          "1500": "e6536f01",
-          "3000": "58db6a6d"
-        }
+        "hash": "7e898776"
       },
       "fc-santa-claus": {
         "slug": "fc-santa-claus",
         "league": "veikkausliiga",
         "name": "FC Santa Claus",
-        "hash": "68b8356b",
-        "sizes": {
-          "64": "c70e91bc",
-          "128": "622a0200",
-          "256": "5b37d1c7",
-          "700": "751e623b",
-          "1500": "1898b028",
-          "3000": "af942d3d"
-        }
+        "hash": "68b8356b"
       }
     }
   }

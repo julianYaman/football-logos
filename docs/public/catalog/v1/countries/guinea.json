@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-11-16T15:09:50.342Z",
   "country": {
     "slug": "guinea",
     "iso2": "GN",
@@ -11,15 +11,7 @@
         "slug": "guinea-national-team",
         "name": "Guinea National Team",
         "hash": "59e7e8cb",
-        "code": "GN",
-        "sizes": {
-          "64": "133c4d51",
-          "128": "10d4c3ce",
-          "256": "7b623a9c",
-          "700": "98b34af6",
-          "1500": "db34edc9",
-          "3000": "59153331"
-        }
+        "code": "GN"
       }
     },
     "clubs": {
@@ -27,15 +19,7 @@
         "slug": "horoya-ac",
         "league": "guinea-national-team",
         "name": "Horoya AC",
-        "hash": "81e879b2",
-        "sizes": {
-          "64": "81ad533e",
-          "128": "f05fafec",
-          "256": "a8bf1976",
-          "700": "e72f8e6c",
-          "1500": "5e7bea91",
-          "3000": "51244dec"
-        }
+        "hash": "81e879b2"
       }
     }
   }

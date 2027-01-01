@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-09-25T11:25:28.915Z",
   "country": {
     "slug": "luxembourg",
     "iso2": "LU",
@@ -11,15 +11,7 @@
         "slug": "luxembourg-national-team",
         "name": "Luxembourg National Team",
         "hash": "ed5aeb57",
-        "code": "LU",
-        "sizes": {
-          "64": "0b99e857",
-          "128": "d2bff311",
-          "256": "ea1f5181",
-          "700": "30daed58",
-          "1500": "ca2703c4",
-          "3000": "65715d66"
-        }
+        "code": "LU"
       }
     },
     "clubs": {
@@ -135,71 +127,31 @@
         "slug": "fc-erpeldange-72",
         "name": "FC Erpeldange 72",
         "hash": "da228eab",
-        "league": "",
-        "sizes": {
-          "64": "c7a4b10a",
-          "128": "020cefc6",
-          "256": "e7a3230f",
-          "700": "24ebadd6",
-          "1500": "735e5886",
-          "3000": "a46b28ae"
-        }
+        "league": ""
       },
       "fc-koeppchen-wormeldange": {
         "slug": "fc-koeppchen-wormeldange",
         "name": "FC Koeppchen Wormeldange",
         "hash": "291e4f47",
-        "league": "",
-        "sizes": {
-          "64": "61838098",
-          "128": "e8bf7117",
-          "256": "09f5362b",
-          "700": "dd0cfb21",
-          "1500": "3534a8e0",
-          "3000": "7c81e673"
-        }
+        "league": ""
       },
       "fc-schifflange-95": {
         "slug": "fc-schifflange-95",
         "name": "FC Schifflange 95",
         "hash": "3cd360ee",
-        "league": "",
-        "sizes": {
-          "64": "f15448f4",
-          "128": "e614a8dd",
-          "256": "f69fc22d",
-          "700": "38cfb413",
-          "1500": "a500aea7",
-          "3000": "2dcd6f59"
-        }
+        "league": ""
       },
       "sc-bettembourg": {
         "slug": "sc-bettembourg",
         "name": "SC Bettembourg",
         "hash": "8018e6dc",
-        "league": "",
-        "sizes": {
-          "64": "6b5e5165",
-          "128": "77d356e1",
-          "256": "3875dff7",
-          "700": "d6bce1be",
-          "1500": "ae057700",
-          "3000": "b3a46942"
-        }
+        "league": ""
       },
       "fc-alisontia-steinsel": {
         "slug": "fc-alisontia-steinsel",
         "league": "luxembourg-national-team",
         "name": "FC Alisontia Steinsel",
-        "hash": "5822d86b",
-        "sizes": {
-          "64": "ce9d648b",
-          "128": "8cfa12c6",
-          "256": "e26004c2",
-          "700": "2c6f9658",
-          "1500": "e835d105",
-          "3000": "1c5107fe"
-        }
+        "hash": "5822d86b"
       }
     }
   }

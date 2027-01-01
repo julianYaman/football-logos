@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-10-18T10:35:42.942Z",
   "country": {
     "slug": "maldives",
     "iso2": "MV",
@@ -11,15 +11,7 @@
         "slug": "maldives-national-team",
         "name": "Maldives National Team",
         "hash": "295cc405",
-        "code": "MV",
-        "sizes": {
-          "64": "22c0bbf7",
-          "128": "a2804f9d",
-          "256": "774cdf12",
-          "700": "b816aead",
-          "1500": "043e10be",
-          "3000": "3f38ac42"
-        }
+        "code": "MV"
       }
     },
     "clubs": {
@@ -27,15 +19,7 @@
         "slug": "maziya",
         "league": "maldives-national-team",
         "name": "Maziya S&amp;RC",
-        "hash": "344434c8",
-        "sizes": {
-          "64": "310b4e40",
-          "128": "64da0933",
-          "256": "efc1c656",
-          "700": "b902cd80",
-          "1500": "7b7c1cf4",
-          "3000": "fe1bd23d"
-        }
+        "hash": "344434c8"
       }
     }
   }

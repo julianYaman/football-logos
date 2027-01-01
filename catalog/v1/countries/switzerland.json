@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-12-26T12:38:08.596Z",
   "country": {
     "slug": "switzerland",
     "iso2": "CH",
@@ -11,67 +11,27 @@
         "slug": "swiss-football-league",
         "name": "Swiss Super League",
         "hash": "1d8f9f9d",
-        "code": "CH",
-        "sizes": {
-          "64": "fc906913",
-          "128": "f6623c01",
-          "256": "dfd6c3e1",
-          "700": "1dd47392",
-          "1500": "f59fc2dc",
-          "3000": "a2f1653e"
-        }
+        "code": "CH"
       },
       "swiss-challenge-league": {
         "slug": "swiss-challenge-league",
         "name": "Swiss Challenge League",
-        "hash": "9e0822e9",
-        "sizes": {
-          "64": "1a9d7d9b",
-          "128": "3c7522c3",
-          "256": "c6b20a58",
-          "700": "6a9e6029",
-          "1500": "db488e3c",
-          "3000": "27a3a96a"
-        }
+        "hash": "9e0822e9"
       },
       "switzerland-national-team": {
         "slug": "switzerland-national-team",
         "name": "Switzerland National Team",
-        "hash": "3f12a8c9",
-        "sizes": {
-          "64": "199cf7f7",
-          "128": "09c703c8",
-          "256": "4c74693e",
-          "700": "2bff4e73",
-          "1500": "c50f88e5",
-          "3000": "d01056d3"
-        }
+        "hash": "3f12a8c9"
       },
       "swiss-football-association": {
         "slug": "swiss-football-association",
         "name": "Swiss Football Association",
-        "hash": "7996d790",
-        "sizes": {
-          "64": "0e9d1c63",
-          "128": "b3be379e",
-          "256": "ff0a306a",
-          "700": "087751f7",
-          "1500": "e83add1f",
-          "3000": "0165fd72"
-        }
+        "hash": "7996d790"
       },
       "1-liga-classic": {
         "slug": "1-liga-classic",
         "name": "1. Liga Classic",
-        "hash": "f3a70c1c",
-        "sizes": {
-          "64": "b9730455",
-          "128": "6852bff3",
-          "256": "821802ad",
-          "700": "090eeeab",
-          "1500": "c97148bc",
-          "3000": "580be4b2"
-        }
+        "hash": "f3a70c1c"
       }
     },
     "clubs": {
@@ -79,1135 +39,487 @@
         "slug": "basel",
         "name": "Basel",
         "hash": "99b798f8",
-        "league": "swiss-football-league",
-        "sizes": {
-          "64": "ccd56f6b",
-          "128": "af5acd99",
-          "256": "0de31951",
-          "700": "b8f6b64d",
-          "1500": "3c60cfda",
-          "3000": "cd7af0bd"
-        }
+        "league": "swiss-football-league"
       },
       "grasshoppers": {
         "slug": "grasshoppers",
         "name": "Grasshoppers",
         "hash": "c6a4f69c",
-        "league": "swiss-football-league",
-        "sizes": {
-          "64": "cbac245e",
-          "128": "11e1b0ab",
-          "256": "748fcf69",
-          "700": "3a5297cf",
-          "1500": "b89906d8",
-          "3000": "c0102940"
-        }
+        "league": "swiss-football-league"
       },
       "lausanne-sport": {
         "slug": "lausanne-sport",
         "name": "Lausanne-Sport",
         "hash": "cf5ab94b",
-        "league": "swiss-football-league",
-        "sizes": {
-          "64": "94621913",
-          "128": "68cf6748",
-          "256": "bdc8a8bc",
-          "700": "5ea7e9e1",
-          "1500": "36a1d911",
-          "3000": "0d2a4878"
-        }
+        "league": "swiss-football-league"
       },
       "lugano": {
         "slug": "lugano",
         "name": "Lugano",
         "hash": "52be62f2",
-        "league": "swiss-football-league",
-        "sizes": {
-          "64": "3d05b3b6",
-          "128": "f9e1dea3",
-          "256": "5da46b7e",
-          "700": "8da368a1",
-          "1500": "34f4e608",
-          "3000": "1429c9c2"
-        }
+        "league": "swiss-football-league"
       },
       "luzern": {
         "slug": "luzern",
         "name": "Luzern",
         "hash": "c5c17994",
-        "league": "swiss-football-league",
-        "sizes": {
-          "64": "48fd812f",
-          "128": "2ec316c8",
-          "256": "9b20878e",
-          "700": "e4277684",
-          "1500": "3aff4d6a",
-          "3000": "6e6a31aa"
-        }
+        "league": "swiss-football-league"
       },
       "servette": {
         "slug": "servette",
         "name": "Servette",
         "hash": "b887bd40",
-        "league": "swiss-football-league",
-        "sizes": {
-          "64": "0be8884e",
-          "128": "92ddf059",
-          "256": "4260364a",
-          "700": "caf3fdfd",
-          "1500": "747d25a0",
-          "3000": "a139edf6"
-        }
+        "league": "swiss-football-league"
       },
       "sion": {
         "slug": "sion",
         "name": "Sion",
         "hash": "484c1bc5",
-        "league": "swiss-football-league",
-        "sizes": {
-          "64": "941932f3",
-          "128": "1c332720",
-          "256": "962a72c2",
-          "700": "850a581b",
-          "1500": "e21651c8",
-          "3000": "8f098af6"
-        }
+        "league": "swiss-football-league"
       },
       "st-gallen": {
         "slug": "st-gallen",
         "name": "St. Gallen",
         "hash": "558aaf7a",
-        "league": "swiss-football-league",
-        "sizes": {
-          "64": "deb64fa5",
-          "128": "1ede8b83",
-          "256": "8b777fa5",
-          "700": "a8315cc8",
-          "1500": "c4644616",
-          "3000": "afb40a19"
-        }
+        "league": "swiss-football-league"
       },
       "thun": {
         "slug": "thun",
         "name": "Thun",
         "hash": "5710e301",
-        "league": "swiss-football-league",
-        "sizes": {
-          "64": "6356590c",
-          "128": "4bb0f987",
-          "256": "c68e130a",
-          "700": "7faed3d8",
-          "1500": "27756fb8",
-          "3000": "05449ebf"
-        }
+        "league": "swiss-football-league"
       },
       "young-boys": {
         "slug": "young-boys",
         "name": "Young Boys",
         "hash": "973a42d9",
-        "league": "swiss-football-league",
-        "sizes": {
-          "64": "4aadc488",
-          "128": "03869f3d",
-          "256": "313bb944",
-          "700": "66617fc6",
-          "1500": "d5b49142",
-          "3000": "6f453ee3"
-        }
+        "league": "swiss-football-league"
       },
       "zurich": {
         "slug": "zurich",
         "name": "Zürich",
         "hash": "2873849f",
-        "league": "swiss-football-league",
-        "sizes": {
-          "64": "965ff93d",
-          "128": "ee357ec2",
-          "256": "957e941c",
-          "700": "6793741b",
-          "1500": "9501b096",
-          "3000": "43c3333c"
-        }
+        "league": "swiss-football-league"
       },
       "aarau": {
         "slug": "aarau",
         "name": "Aarau",
         "hash": "72bf6e4e",
-        "league": "swiss-challenge-league",
-        "sizes": {
-          "64": "3262553a",
-          "128": "9a7238ad",
-          "256": "e31144c6",
-          "700": "b606de75",
-          "1500": "9297aeb6",
-          "3000": "c5d7847e"
-        }
+        "league": "swiss-challenge-league"
       },
       "wil": {
         "slug": "wil",
         "name": "Wil",
         "hash": "82a0a7dc",
-        "league": "swiss-challenge-league",
-        "sizes": {
-          "64": "f5a676a4",
-          "128": "02789e0d",
-          "256": "c409a82e",
-          "700": "c4d3f165",
-          "1500": "906d1323",
-          "3000": "d8047bc0"
-        }
+        "league": "swiss-challenge-league"
       },
       "winterthur": {
         "slug": "winterthur",
         "name": "Winterthur",
         "hash": "839d6b33",
-        "league": "swiss-challenge-league",
-        "sizes": {
-          "64": "82eb8b72",
-          "128": "64668e25",
-          "256": "f8cf9656",
-          "700": "ad39fc57",
-          "1500": "c47e65f9",
-          "3000": "75ab4445"
-        }
+        "league": "swiss-challenge-league"
       },
       "xamax": {
         "slug": "xamax",
         "name": "Xamax",
         "hash": "904b406d",
-        "league": "swiss-challenge-league",
-        "sizes": {
-          "64": "36bba266",
-          "128": "4909bf85",
-          "256": "878f1512",
-          "700": "b26097aa",
-          "1500": "54b87a37",
-          "3000": "900122b4"
-        }
+        "league": "swiss-challenge-league"
       },
       "sc-kriens": {
         "slug": "sc-kriens",
         "name": "SC Kriens",
         "hash": "77c630e4",
-        "league": "swiss-challenge-league",
-        "sizes": {
-          "64": "0e4b6dcb",
-          "128": "fb4572cc",
-          "256": "8bd11735",
-          "700": "c9d1f6ea",
-          "1500": "6e57a6ae",
-          "3000": "0af742e5"
-        }
+        "league": "swiss-challenge-league"
       },
       "etoile-carouge-fc": {
         "slug": "etoile-carouge-fc",
         "name": "Étoile Carouge FC",
         "hash": "d76c062a",
-        "league": "swiss-challenge-league",
-        "sizes": {
-          "64": "b8902ddf",
-          "128": "3944f705",
-          "256": "829dbc31",
-          "700": "9e6c448e",
-          "1500": "db600f5d",
-          "3000": "4a0bf822"
-        }
+        "league": "swiss-challenge-league"
       },
       "fc-stade-nyonnais": {
         "slug": "fc-stade-nyonnais",
         "name": "FC Stade Nyonnais",
         "hash": "810e3627",
-        "league": "swiss-challenge-league",
-        "sizes": {
-          "64": "d4ad2b1b",
-          "128": "1511c7af",
-          "256": "b1401712",
-          "700": "1aa980ec",
-          "1500": "7515582a",
-          "3000": "4f4c9826"
-        }
+        "league": "swiss-challenge-league"
       },
       "yverdon-sport-fc": {
         "slug": "yverdon-sport-fc",
         "name": "Yverdon-Sport FC",
         "hash": "98620894",
-        "league": "swiss-challenge-league",
-        "sizes": {
-          "64": "f5876592",
-          "128": "f8033d9f",
-          "256": "3a2d46c4",
-          "700": "cce0e554",
-          "1500": "2f891b3b",
-          "3000": "effb12e4"
-        }
+        "league": "swiss-challenge-league"
       },
       "fc-rapperswil-jona": {
         "slug": "fc-rapperswil-jona",
         "name": "FC Rapperswil-Jona",
         "hash": "9a8de1b1",
-        "league": "swiss-challenge-league",
-        "sizes": {
-          "64": "18db015c",
-          "128": "1f2f39e0",
-          "256": "675fe67a",
-          "700": "a94579a6",
-          "1500": "488d10b6",
-          "3000": "4516d068"
-        }
+        "league": "swiss-challenge-league"
       },
       "fc-stade-lausanne-ouchy": {
         "slug": "fc-stade-lausanne-ouchy",
         "name": "FC Stade Lausanne Ouchy",
         "hash": "a8e44a1e",
-        "league": "swiss-challenge-league",
-        "sizes": {
-          "64": "b5134bb9",
-          "128": "5ed3f6f2",
-          "256": "f05d278b",
-          "700": "e29dd29e",
-          "1500": "e1d59eff",
-          "3000": "05ff1541"
-        }
+        "league": "swiss-challenge-league"
       },
       "bellinzona": {
         "slug": "bellinzona",
         "name": "Bellinzona",
         "hash": "817f07c0",
-        "league": "",
-        "sizes": {
-          "64": "000b71bc",
-          "128": "88a5f599",
-          "256": "9ea08f9a",
-          "700": "703f4b92",
-          "1500": "51de4295",
-          "3000": "530d11f6"
-        }
+        "league": ""
       },
       "vevey-sports": {
         "slug": "vevey-sports",
         "league": "swiss-football-league",
         "name": "Vevey-Sports",
-        "hash": "5a1b710b",
-        "sizes": {
-          "64": "fa7c6d97",
-          "128": "488bf0cd",
-          "256": "93681bff",
-          "700": "f7a72503",
-          "1500": "ad4f435f",
-          "3000": "ca1329f2"
-        }
+        "hash": "5a1b710b"
       },
       "sc-cham": {
         "slug": "sc-cham",
         "league": "swiss-football-league",
         "name": "SC Cham",
-        "hash": "dc277847",
-        "sizes": {
-          "64": "d72b3f21",
-          "128": "cd543025",
-          "256": "59cb966c",
-          "700": "076d383d",
-          "1500": "17c8b38f",
-          "3000": "170d686a"
-        }
+        "hash": "dc277847"
       },
       "fc-amical-saint-prex": {
         "slug": "fc-amical-saint-prex",
         "league": "swiss-football-league",
         "name": "FC Amical Saint-Prex",
-        "hash": "b0685cc8",
-        "sizes": {
-          "64": "2670f2b7",
-          "128": "95832274",
-          "256": "5015d462",
-          "700": "55493782",
-          "1500": "dd2339cf",
-          "3000": "a5c98493"
-        }
+        "hash": "b0685cc8"
       },
       "fc-bavois": {
         "slug": "fc-bavois",
         "league": "swiss-football-league",
         "name": "FC Bavois",
-        "hash": "3adefaff",
-        "sizes": {
-          "64": "0fb4eba3",
-          "128": "827667a3",
-          "256": "1fb54af8",
-          "700": "1186c701",
-          "1500": "45144fde",
-          "3000": "f2f6c4a7"
-        }
+        "hash": "3adefaff"
       },
       "fc-biel-bienne": {
         "slug": "fc-biel-bienne",
         "league": "swiss-football-league",
         "name": "FC Biel-Bienne",
-        "hash": "26232921",
-        "sizes": {
-          "64": "be466a4a",
-          "128": "11902bec",
-          "256": "0ed0ef28",
-          "700": "8d3e7659",
-          "1500": "fe1b894f",
-          "3000": "e1cbddf5"
-        }
+        "hash": "26232921"
       },
       "fc-grand-saconnex": {
         "slug": "fc-grand-saconnex",
         "league": "swiss-football-league",
         "name": "FC Grand-Saconnex",
-        "hash": "01f2a945",
-        "sizes": {
-          "64": "537265cb",
-          "128": "d4408f4a",
-          "256": "d7c4c6ac",
-          "700": "4e3b712d",
-          "1500": "845d5883",
-          "3000": "f2caf032"
-        }
+        "hash": "01f2a945"
       },
       "fc-kreuzlingen": {
         "slug": "fc-kreuzlingen",
         "league": "swiss-football-league",
         "name": "FC Kreuzlingen",
-        "hash": "b10bab63",
-        "sizes": {
-          "64": "77797302",
-          "128": "53ec17b1",
-          "256": "b648bee2",
-          "700": "4adf5ffd",
-          "1500": "c6842fd3",
-          "3000": "f33bbe4b"
-        }
+        "hash": "b10bab63"
       },
       "fc-paradiso": {
         "slug": "fc-paradiso",
         "league": "swiss-football-league",
         "name": "FC Paradiso",
-        "hash": "a06b59dd",
-        "sizes": {
-          "64": "42e9116a",
-          "128": "d94688d9",
-          "256": "0dccd399",
-          "700": "6a148029",
-          "1500": "596f0aa9",
-          "3000": "652cfc65"
-        }
+        "hash": "a06b59dd"
       },
       "fc-kosova-zurich": {
         "slug": "fc-kosova-zurich",
         "league": "swiss-football-league",
         "name": "FC Kosova Zürich",
-        "hash": "3c64a564",
-        "sizes": {
-          "64": "e6fdbbfe",
-          "128": "a0862fc1",
-          "256": "76d7f242",
-          "700": "5f0d2e8e",
-          "1500": "b5b5898e",
-          "3000": "78513303"
-        }
+        "hash": "3c64a564"
       },
       "fc-naters-oberwallis": {
         "slug": "fc-naters-oberwallis",
         "league": "swiss-football-league",
         "name": "FC Naters Oberwallis",
-        "hash": "2c9c8e6c",
-        "sizes": {
-          "64": "f69556a3",
-          "128": "4dc28aab",
-          "256": "65ca2f1f",
-          "700": "42b901ab",
-          "1500": "2d1cdd11",
-          "3000": "82398e5e"
-        }
+        "hash": "2c9c8e6c"
       },
       "lancy-fc": {
         "slug": "lancy-fc",
         "league": "swiss-football-league",
         "name": "Lancy FC",
-        "hash": "dbf7c4a8",
-        "sizes": {
-          "64": "4d0612c0",
-          "128": "98563edc",
-          "256": "95f0d3d5",
-          "700": "86c4dd8a",
-          "1500": "15e9272f",
-          "3000": "a6db583c"
-        }
+        "hash": "dbf7c4a8"
       },
       "meyrin-fc": {
         "slug": "meyrin-fc",
         "league": "swiss-football-league",
         "name": "Meyrin FC",
-        "hash": "eed64f06",
-        "sizes": {
-          "64": "85865a0e",
-          "128": "63827430",
-          "256": "c4df845b",
-          "700": "4e4ec080",
-          "1500": "e25a8efa",
-          "3000": "fc1d46ab"
-        }
+        "hash": "eed64f06"
       },
       "fc-solothurn": {
         "slug": "fc-solothurn",
         "league": "swiss-football-league",
         "name": "FC Solothurn",
-        "hash": "8d57bed9",
-        "sizes": {
-          "64": "de96d161",
-          "128": "922809de",
-          "256": "a013f99a",
-          "700": "44bfbf40",
-          "1500": "5a8d7a1f",
-          "3000": "77f17935"
-        }
+        "hash": "8d57bed9"
       },
       "fc-munsingen": {
         "slug": "fc-munsingen",
         "league": "swiss-football-league",
         "name": "FC Münsingen",
-        "hash": "a3c473b2",
-        "sizes": {
-          "64": "9a93032f",
-          "128": "bcf18e08",
-          "256": "47995836",
-          "700": "49c317ee",
-          "1500": "b576093b",
-          "3000": "ef2ae482"
-        }
+        "hash": "a3c473b2"
       },
       "fc-monthey": {
         "slug": "fc-monthey",
         "league": "swiss-football-league",
         "name": "FC Monthey",
-        "hash": "d58e80a5",
-        "sizes": {
-          "64": "024e1881",
-          "128": "8577354c",
-          "256": "e4bd8c7e",
-          "700": "2a2a8664",
-          "1500": "c659e653",
-          "3000": "f89f7faa"
-        }
+        "hash": "d58e80a5"
       },
       "fc-black-stars-basel": {
         "slug": "fc-black-stars-basel",
         "league": "swiss-football-league",
         "name": "FC Black Stars Basel",
-        "hash": "d916d65d",
-        "sizes": {
-          "64": "1e39f179",
-          "128": "f7fae485",
-          "256": "fe61a6d0",
-          "700": "9148e201",
-          "1500": "26782e68",
-          "3000": "9a196cf0"
-        }
+        "hash": "d916d65d"
       },
       "fc-echallens-region": {
         "slug": "fc-echallens-region",
         "league": "swiss-football-league",
         "name": "FC Echallens Région",
-        "hash": "d55c6d85",
-        "sizes": {
-          "64": "454aea71",
-          "128": "45b14350",
-          "256": "32e08b3c",
-          "700": "acf0c7b3",
-          "1500": "b7c31e88",
-          "3000": "45ce4b29"
-        }
+        "hash": "d55c6d85"
       },
       "fc-muri-gumligen": {
         "slug": "fc-muri-gumligen",
         "league": "swiss-football-league",
         "name": "FC Muri-Gümligen",
-        "hash": "ee8ce978",
-        "sizes": {
-          "64": "31a02025",
-          "128": "d2335b61",
-          "256": "0184eaaf",
-          "700": "7c73541f",
-          "1500": "62b96040",
-          "3000": "31c3f6e2"
-        }
+        "hash": "ee8ce978"
       },
       "fc-bassecourt": {
         "slug": "fc-bassecourt",
         "league": "swiss-football-league",
         "name": "FC Bassecourt",
-        "hash": "5c490ea2",
-        "sizes": {
-          "64": "62c6a792",
-          "128": "b46f3d7e",
-          "256": "0e3fa1b1",
-          "700": "42dc23bf",
-          "1500": "fb427752",
-          "3000": "173a92d5"
-        }
+        "hash": "5c490ea2"
       },
       "sr-delemont": {
         "slug": "sr-delemont",
         "league": "swiss-football-league",
         "name": "SR Delémont",
-        "hash": "49816451",
-        "sizes": {
-          "64": "da079191",
-          "128": "bc12c5da",
-          "256": "08dc4b45",
-          "700": "494f901e",
-          "1500": "24adf3ab",
-          "3000": "2839bbcd"
-        }
+        "hash": "49816451"
       },
       "zug-94": {
         "slug": "zug-94",
         "league": "swiss-football-league",
         "name": "Zug 94",
-        "hash": "2d3c3867",
-        "sizes": {
-          "64": "484b8ad3",
-          "128": "f7a30c7f",
-          "256": "a4945a7b",
-          "700": "3bc5b201",
-          "1500": "37c7b358",
-          "3000": "83f9952e"
-        }
+        "hash": "2d3c3867"
       },
       "sc-buochs": {
         "slug": "sc-buochs",
         "league": "swiss-football-league",
         "name": "SC Buochs",
-        "hash": "5837a89f",
-        "sizes": {
-          "64": "d2fd6aab",
-          "128": "26c4ea47",
-          "256": "1a25c97a",
-          "700": "6d3c665f",
-          "1500": "88f7c8fa",
-          "3000": "797c4e9e"
-        }
+        "hash": "5837a89f"
       },
       "fc-breitenrain": {
         "slug": "fc-breitenrain",
         "league": "swiss-football-league",
         "name": "FC Breitenrain",
-        "hash": "0d67a53a",
-        "sizes": {
-          "64": "8be6b426",
-          "128": "d0806b26",
-          "256": "e160a786",
-          "700": "835ce784",
-          "1500": "9ea412f6",
-          "3000": "7fc8c4fc"
-        }
+        "hash": "0d67a53a"
       },
       "fc-schaffhausen": {
         "slug": "fc-schaffhausen",
         "league": "swiss-football-league",
         "name": "FC Schaffhausen",
-        "hash": "ce3cf60a",
-        "sizes": {
-          "64": "d023c876",
-          "128": "a868940f",
-          "256": "533c1ee1",
-          "700": "cbc8e568",
-          "1500": "b1a9b934",
-          "3000": "9032d885"
-        }
+        "hash": "ce3cf60a"
       },
       "sc-bruhl": {
         "slug": "sc-bruhl",
         "league": "swiss-football-league",
         "name": "SC Brühl",
-        "hash": "70d6c7d1",
-        "sizes": {
-          "64": "32a06965",
-          "128": "b3607386",
-          "256": "3f95569d",
-          "700": "26a3a92d",
-          "1500": "38ba165b",
-          "3000": "75ccbca8"
-        }
+        "hash": "70d6c7d1"
       },
       "fc-bulle": {
         "slug": "fc-bulle",
         "league": "swiss-football-league",
         "name": "FC Bulle",
-        "hash": "0b3ec172",
-        "sizes": {
-          "64": "50894865",
-          "128": "a57007b9",
-          "256": "766e4aa2",
-          "700": "56e9fe4a",
-          "1500": "9a51017b",
-          "3000": "2a50a0ae"
-        }
+        "hash": "0b3ec172"
       },
       "sv-muttenz": {
         "slug": "sv-muttenz",
         "league": "swiss-football-league",
         "name": "SV Muttenz",
-        "hash": "ba4fdc6e",
-        "sizes": {
-          "64": "598c213d",
-          "128": "6acf6949",
-          "256": "e808013e",
-          "700": "ce9a9170",
-          "1500": "f490ccb1",
-          "3000": "18d131ce"
-        }
+        "hash": "ba4fdc6e"
       },
       "fc-freienbach": {
         "slug": "fc-freienbach",
         "league": "swiss-football-league",
         "name": "FC Freienbach",
-        "hash": "e50b3c83",
-        "sizes": {
-          "64": "88ebbb65",
-          "128": "6ae85f2f",
-          "256": "2415d8b5",
-          "700": "136164f5",
-          "1500": "ad0ee905",
-          "3000": "aea9e756"
-        }
+        "hash": "e50b3c83"
       },
       "fc-wettswil-bonstetten": {
         "slug": "fc-wettswil-bonstetten",
         "league": "swiss-football-league",
         "name": "FC Wettswil-Bonstetten",
-        "hash": "259de8f5",
-        "sizes": {
-          "64": "0ae1275b",
-          "128": "ad1b8a23",
-          "256": "8be27371",
-          "700": "15a4167e",
-          "1500": "607134f2",
-          "3000": "01d08de4"
-        }
+        "hash": "259de8f5"
       },
       "fc-dietikon": {
         "slug": "fc-dietikon",
         "league": "swiss-football-league",
         "name": "FC Dietikon",
-        "hash": "70a6c486",
-        "sizes": {
-          "64": "3f035a08",
-          "128": "9778ba12",
-          "256": "80d673c7",
-          "700": "4c85c583",
-          "1500": "bbdc380c",
-          "3000": "902f2fe1"
-        }
+        "hash": "70a6c486"
       },
       "fc-baden-1897": {
         "slug": "fc-baden-1897",
         "league": "swiss-football-league",
         "name": "FC Baden 1897",
-        "hash": "8992ab15",
-        "sizes": {
-          "64": "c0cd078f",
-          "128": "cf337145",
-          "256": "61aa2231",
-          "700": "c502bf9d",
-          "1500": "ac9dfccd",
-          "3000": "fedf92b7"
-        }
+        "hash": "8992ab15"
       },
       "fc-locarno": {
         "slug": "fc-locarno",
         "league": "swiss-football-league",
         "name": "FC Locarno",
-        "hash": "990e3478",
-        "sizes": {
-          "64": "dc44aa01",
-          "128": "9537157e",
-          "256": "783437a6",
-          "700": "136435ea",
-          "1500": "30658cdd",
-          "3000": "8fbc42c7"
-        }
+        "hash": "990e3478"
       },
       "fc-thalwil": {
         "slug": "fc-thalwil",
         "league": "swiss-football-league",
         "name": "FC Thalwil",
-        "hash": "1adaf773",
-        "sizes": {
-          "64": "1ba2798b",
-          "128": "d8c7f94b",
-          "256": "de756767",
-          "700": "42f99cda",
-          "1500": "157c998c",
-          "3000": "4e773de1"
-        }
+        "hash": "1adaf773"
       },
       "fc-mendrisio": {
         "slug": "fc-mendrisio",
         "league": "swiss-football-league",
         "name": "FC Mendrisio",
-        "hash": "29cbbbf1",
-        "sizes": {
-          "64": "791dd388",
-          "128": "4c65c7ca",
-          "256": "4ee0e8dd",
-          "700": "84f003db",
-          "1500": "12145251",
-          "3000": "33710731"
-        }
+        "hash": "29cbbbf1"
       },
       "fc-wohlen": {
         "slug": "fc-wohlen",
         "league": "swiss-football-league",
         "name": "FC Wohlen",
-        "hash": "76a0e533",
-        "sizes": {
-          "64": "e374d042",
-          "128": "c125e3d9",
-          "256": "7e04f991",
-          "700": "5a9f18fc",
-          "1500": "dee5993a",
-          "3000": "c70c30fa"
-        }
+        "hash": "76a0e533"
       },
       "fc-chiasso": {
         "slug": "fc-chiasso",
         "league": "swiss-football-league",
         "name": "FC Chiasso",
-        "hash": "aada4925",
-        "sizes": {
-          "64": "98843090",
-          "128": "4d28bbae",
-          "256": "df64d9ea",
-          "700": "2b00c4fb",
-          "1500": "1ca32b4a",
-          "3000": "0ef2416a"
-        }
+        "hash": "aada4925"
       },
       "fc-ibach": {
         "slug": "fc-ibach",
         "league": "swiss-football-league",
         "name": "FC Ibach",
-        "hash": "0e9738b1",
-        "sizes": {
-          "64": "40277674",
-          "128": "9df935a4",
-          "256": "d627b25c",
-          "700": "1b3dbd16",
-          "1500": "546df3c0",
-          "3000": "4be0948e"
-        }
+        "hash": "0e9738b1"
       },
       "fc-malcantone": {
         "slug": "fc-malcantone",
         "league": "swiss-football-league",
         "name": "FC Malcantone",
-        "hash": "7fbb2b2b",
-        "sizes": {
-          "64": "e0ccce67",
-          "128": "48474e8c",
-          "256": "767538aa",
-          "700": "b6ec3b61",
-          "1500": "0c5af67d",
-          "3000": "49af5698"
-        }
+        "hash": "7fbb2b2b"
       },
       "sc-goldau": {
         "slug": "sc-goldau",
         "league": "swiss-football-league",
         "name": "SC Goldau",
-        "hash": "113370ca",
-        "sizes": {
-          "64": "0b056183",
-          "128": "c104417c",
-          "256": "81475667",
-          "700": "b7b309ef",
-          "1500": "6c6a8884",
-          "3000": "2ff38788"
-        }
+        "hash": "113370ca"
       },
       "bsc-old-boys": {
         "slug": "bsc-old-boys",
         "league": "swiss-football-league",
         "name": "BSC Old Boys",
-        "hash": "fbb33f5e",
-        "sizes": {
-          "64": "16977189",
-          "128": "6075227a",
-          "256": "f319c44a",
-          "700": "32c6d2ec",
-          "1500": "6f06e2c7",
-          "3000": "e696c215"
-        }
+        "hash": "fbb33f5e"
       },
       "fc-liestal": {
         "slug": "fc-liestal",
         "league": "swiss-football-league",
         "name": "FC Liestal",
-        "hash": "e3f0f0b2",
-        "sizes": {
-          "64": "108c20b0",
-          "128": "49c38b55",
-          "256": "01398401",
-          "700": "96684ffe",
-          "1500": "98d4366e",
-          "3000": "707df6db"
-        }
+        "hash": "e3f0f0b2"
       },
       "fc-allschwil": {
         "slug": "fc-allschwil",
         "league": "swiss-football-league",
         "name": "FC Allschwil",
-        "hash": "4f859e4a",
-        "sizes": {
-          "64": "ebc6a63a",
-          "128": "844620b3",
-          "256": "5d33359a",
-          "700": "7b6e6e08",
-          "1500": "ea8d3f8f",
-          "3000": "73edbc63"
-        }
+        "hash": "4f859e4a"
       },
       "fc-rothrist": {
         "slug": "fc-rothrist",
         "league": "swiss-football-league",
         "name": "FC Rothrist",
-        "hash": "d06c8808",
-        "sizes": {
-          "64": "809b0bf3",
-          "128": "373f65fc",
-          "256": "cf84df84",
-          "700": "cb73ec37",
-          "1500": "42d69c7c",
-          "3000": "0c8d2bab"
-        }
+        "hash": "d06c8808"
       },
       "fc-bern-1894": {
         "slug": "fc-bern-1894",
         "league": "swiss-football-league",
         "name": "FC Bern 1894",
-        "hash": "22426551",
-        "sizes": {
-          "64": "d6fb0e74",
-          "128": "898edcba",
-          "256": "541faf69",
-          "700": "50986008",
-          "1500": "55f23723",
-          "3000": "a8e72081"
-        }
+        "hash": "22426551"
       },
       "fc-koniz": {
         "slug": "fc-koniz",
         "league": "swiss-football-league",
         "name": "FC Köniz",
-        "hash": "e2a5f68b",
-        "sizes": {
-          "64": "b69606e0",
-          "128": "2faac76e",
-          "256": "e20648a3",
-          "700": "2b9e363e",
-          "1500": "c1310f22",
-          "3000": "a88f688a"
-        }
+        "hash": "e2a5f68b"
       },
       "fc-seuzach": {
         "slug": "fc-seuzach",
         "league": "swiss-football-league",
         "name": "FC Seuzach",
-        "hash": "6da61c21",
-        "sizes": {
-          "64": "926e4782",
-          "128": "a1129510",
-          "256": "2e5903f8",
-          "700": "ccd70ce8",
-          "1500": "6fd05619",
-          "3000": "9fc04e17"
-        }
+        "hash": "6da61c21"
       },
       "sc-yf-juventus": {
         "slug": "sc-yf-juventus",
         "league": "swiss-football-league",
         "name": "SC YF Juventus",
-        "hash": "64a3ce92",
-        "sizes": {
-          "64": "3ee41363",
-          "128": "ac81135a",
-          "256": "5c65c5c1",
-          "700": "5b1a4bed",
-          "1500": "c1cb85c0",
-          "3000": "3592b6c3"
-        }
+        "hash": "64a3ce92"
       },
       "fc-seefeld-zurich": {
         "slug": "fc-seefeld-zurich",
         "league": "swiss-football-league",
         "name": "FC Seefeld Zürich",
-        "hash": "818115b1",
-        "sizes": {
-          "64": "a1ab9e58",
-          "128": "1be9f3d3",
-          "256": "5630bbcf",
-          "700": "fd532f7b",
-          "1500": "f9228d11",
-          "3000": "d92ce93d"
-        }
+        "hash": "818115b1"
       },
       "fc-stafa": {
         "slug": "fc-stafa",
         "league": "swiss-football-league",
         "name": "FC Stäfa",
-        "hash": "5edafaa0",
-        "sizes": {
-          "64": "d1f36b95",
-          "128": "aa62307d",
-          "256": "b5c90bbe",
-          "700": "865271c5",
-          "1500": "c35fe02c",
-          "3000": "b8099053"
-        }
+        "hash": "5edafaa0"
       },
       "fc-rorschach-goldach-17": {
         "slug": "fc-rorschach-goldach-17",
         "league": "swiss-football-league",
         "name": "FC Rorschach-Goldach 17",
-        "hash": "c96ff6ce",
-        "sizes": {
-          "64": "65eafadd",
-          "128": "9ecb1aef",
-          "256": "208fa94a",
-          "700": "d0b5b640",
-          "1500": "e0bca276",
-          "3000": "8c9be784"
-        }
+        "hash": "c96ff6ce"
       },
       "fc-altstatten": {
         "slug": "fc-altstatten",
         "league": "swiss-football-league",
         "name": "FC Altstätten",
-        "hash": "7e2072cd",
-        "sizes": {
-          "64": "ffee0646",
-          "128": "6c29989c",
-          "256": "2c80006f",
-          "700": "649c8da0",
-          "1500": "7564488c",
-          "3000": "016f066b"
-        }
+        "hash": "7e2072cd"
       },
       "fc-linth-04": {
         "slug": "fc-linth-04",
         "league": "swiss-football-league",
         "name": "FC Linth 04",
-        "hash": "453a6fa8",
-        "sizes": {
-          "64": "a8933429",
-          "128": "e35e05f4",
-          "256": "bac6c951",
-          "700": "9cebc182",
-          "1500": "9933d0ae",
-          "3000": "c59a4605"
-        }
+        "hash": "453a6fa8"
       },
       "fc-uzwil": {
         "slug": "fc-uzwil",
         "league": "swiss-football-league",
         "name": "FC Uzwil",
-        "hash": "8e9707bb",
-        "sizes": {
-          "64": "ec6dcaea",
-          "128": "7b9502f5",
-          "256": "10b5556a",
-          "700": "922114d6",
-          "1500": "aba53f25",
-          "3000": "a8649096"
-        }
+        "hash": "8e9707bb"
       },
       "fc-frauenfeld": {
         "slug": "fc-frauenfeld",
         "league": "swiss-football-league",
         "name": "FC Frauenfeld",
-        "hash": "dd6ead4f",
-        "sizes": {
-          "64": "f352f9d2",
-          "128": "7ad7b237",
-          "256": "e2805303",
-          "700": "f1df3b79",
-          "1500": "0613623a",
-          "3000": "192ca294"
-        }
+        "hash": "dd6ead4f"
       },
       "fc-concordia-basel": {
         "slug": "fc-concordia-basel",
         "league": "swiss-football-league",
         "name": "FC Concordia Basel",
-        "hash": "d7d2757f",
-        "sizes": {
-          "64": "01bd3a66",
-          "128": "95a26662",
-          "256": "012abb33",
-          "700": "4a0322c4",
-          "1500": "8978155f",
-          "3000": "7b5374f5"
-        }
+        "hash": "d7d2757f"
       },
       "fc-schotz": {
         "slug": "fc-schotz",
         "league": "swiss-football-league",
         "name": "FC Schötz",
-        "hash": "66b78c3b",
-        "sizes": {
-          "64": "8f35fd90",
-          "128": "f22584c3",
-          "256": "8b0f671a",
-          "700": "9fc4578f",
-          "1500": "ba76f8e6",
-          "3000": "b1f41415"
-        }
+        "hash": "66b78c3b"
       },
       "fc-grenchen-15": {
         "slug": "fc-grenchen-15",
         "league": "swiss-football-league",
         "name": "FC Grenchen 15",
-        "hash": "1e1e7c9e",
-        "sizes": {
-          "64": "78222d21",
-          "128": "e49e16e0",
-          "256": "6e091444",
-          "700": "bc77b61c",
-          "1500": "1e3e767c",
-          "3000": "78a83d11"
-        }
+        "hash": "1e1e7c9e"
       },
       "sc-binningen": {
         "slug": "sc-binningen",
         "league": "swiss-football-league",
         "name": "SC Binningen",
-        "hash": "36113362",
-        "sizes": {
-          "64": "7723de78",
-          "128": "9d9a4d11",
-          "256": "5d4d2ce5",
-          "700": "08b52beb",
-          "1500": "6d129b4a",
-          "3000": "572f860e"
-        }
+        "hash": "36113362"
       },
       "sc-dudingen": {
         "slug": "sc-dudingen",
         "league": "swiss-football-league",
         "name": "SC Düdingen",
-        "hash": "ba103614",
-        "sizes": {
-          "64": "85a256b4",
-          "128": "24d7ccc4",
-          "256": "d834bb81",
-          "700": "c8aee5f3",
-          "1500": "db88ccac",
-          "3000": "b02ff435"
-        }
+        "hash": "ba103614"
       }
     }
   }

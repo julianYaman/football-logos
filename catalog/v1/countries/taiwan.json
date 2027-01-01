@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-09-20T07:45:35.461Z",
   "country": {
     "slug": "taiwan",
     "iso2": "TW",
@@ -10,29 +10,13 @@
       "taiwan-national-team": {
         "slug": "taiwan-national-team",
         "name": "Taiwan National Team",
-        "hash": "986fbc5d",
-        "sizes": {
-          "64": "4e494f18",
-          "128": "accd5f05",
-          "256": "dd85d7c2",
-          "700": "1b49bb6b",
-          "1500": "543f2241",
-          "3000": "4ee86df8"
-        }
+        "hash": "986fbc5d"
       },
       "taiwan-football-premier-league": {
         "slug": "taiwan-football-premier-league",
         "name": "Taiwan Football Premier League",
         "hash": "f68c8638",
-        "code": "TW",
-        "sizes": {
-          "64": "cd84ff13",
-          "128": "5ffedb6c",
-          "256": "c5a9f51b",
-          "700": "2dbc6498",
-          "1500": "e3e22940",
-          "3000": "6572b9f4"
-        }
+        "code": "TW"
       }
     },
     "clubs": {
@@ -40,113 +24,49 @@
         "slug": "taiwan-city",
         "name": "Taiwan City",
         "hash": "266fe7a5",
-        "league": "",
-        "sizes": {
-          "64": "a3fa7e53",
-          "128": "ab9c0d01",
-          "256": "2d77b396",
-          "700": "8e156196",
-          "1500": "84abf88a",
-          "3000": "f6a46b21"
-        }
+        "league": ""
       },
       "hang-yuan": {
         "slug": "hang-yuan",
         "name": "Hang Yuan",
         "hash": "cb6699e3",
-        "league": "",
-        "sizes": {
-          "64": "a3fb33b0",
-          "128": "fc2c984a",
-          "256": "a5cc3aac",
-          "700": "32724978",
-          "1500": "6003eb7d",
-          "3000": "2cf7b694"
-        }
+        "league": ""
       },
       "sunny-bank-ac-taipei": {
         "slug": "sunny-bank-ac-taipei",
         "name": "Sunny Bank AC Taipei",
         "hash": "ff629f9f",
-        "league": "",
-        "sizes": {
-          "64": "2a88a913",
-          "128": "2e56122f",
-          "256": "e35e2c0c",
-          "700": "2ddc023c",
-          "1500": "775f65ef",
-          "3000": "ef4167ca"
-        }
+        "league": ""
       },
       "taichung-rock": {
         "slug": "taichung-rock",
         "name": "Taichung Rock",
         "hash": "651f67b0",
-        "league": "",
-        "sizes": {
-          "64": "215bbc9e",
-          "128": "fa1483f6",
-          "256": "585335fb",
-          "700": "936d37ef",
-          "1500": "478c5fdb",
-          "3000": "f1071dc1"
-        }
+        "league": ""
       },
       "taichung-futuro": {
         "slug": "taichung-futuro",
         "name": "Taichung Futuro",
         "hash": "b877f3f8",
-        "league": "",
-        "sizes": {
-          "64": "c9c99b92",
-          "128": "0e4ac253",
-          "256": "7a87def9",
-          "700": "a0dd6d4a",
-          "1500": "55cc001c",
-          "3000": "21aad6ab"
-        }
+        "league": ""
       },
       "tatung": {
         "slug": "tatung",
         "name": "Tatung FC",
         "hash": "e90437db",
-        "league": "",
-        "sizes": {
-          "64": "afc53605",
-          "128": "fb1d3e36",
-          "256": "f2b71c41",
-          "700": "9477e07d",
-          "1500": "27dd9b56",
-          "3000": "d02eaede"
-        }
+        "league": ""
       },
       "taipower": {
         "slug": "taipower",
         "name": "Taipower FC",
         "hash": "bfbc7769",
-        "league": "",
-        "sizes": {
-          "64": "934aecfe",
-          "128": "72f271c6",
-          "256": "6c6b7642",
-          "700": "add803df",
-          "1500": "c7a43a87",
-          "3000": "3f2a9997"
-        }
+        "league": ""
       },
       "ming-chuan-university": {
         "slug": "ming-chuan-university",
         "name": "Ming Chuan University",
         "hash": "34d04241",
-        "league": "",
-        "sizes": {
-          "64": "85e1007d",
-          "128": "0c3de8c3",
-          "256": "b5899f58",
-          "700": "31bc0759",
-          "1500": "9dd8cdf8",
-          "3000": "f524ec2e"
-        }
+        "league": ""
       }
     }
   }

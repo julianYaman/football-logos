@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-09-20T07:45:35.461Z",
   "country": {
     "slug": "pakistan",
     "iso2": "PK",
@@ -11,15 +11,7 @@
         "slug": "pakistan-national-team",
         "name": "Pakistan National Team",
         "hash": "c81375eb",
-        "code": "PK",
-        "sizes": {
-          "64": "68e703b0",
-          "128": "9fc85d39",
-          "256": "669488fd",
-          "700": "a0bb32eb",
-          "1500": "4d1d6cd7",
-          "3000": "ce8416a5"
-        }
+        "code": "PK"
       }
     },
     "clubs": {}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-11-23T17:39:20.607Z",
   "country": {
     "slug": "andorra",
     "iso2": "AD",
@@ -11,15 +11,7 @@
         "slug": "andorra-national-team",
         "name": "Andorra National Team",
         "hash": "929205ce",
-        "code": "AD",
-        "sizes": {
-          "64": "0cca0f6f",
-          "128": "be1eecb9",
-          "256": "489073f3",
-          "700": "8ca6e05b",
-          "1500": "a6b33475",
-          "3000": "473afa0f"
-        }
+        "code": "AD"
       }
     },
     "clubs": {
@@ -27,137 +19,61 @@
         "slug": "atletic-escaldes",
         "name": "Atlètic Escaldes",
         "hash": "49f22b58",
-        "league": "",
-        "sizes": {
-          "64": "dcff7115",
-          "128": "16ac5ce4",
-          "256": "5893f757",
-          "700": "2c57e927"
-        }
+        "league": ""
       },
       "ce-carroi": {
         "slug": "ce-carroi",
         "name": "CE Carroi",
         "hash": "a517a1a9",
-        "league": "",
-        "sizes": {
-          "64": "dfce6160",
-          "128": "2373907b",
-          "256": "4260e817",
-          "700": "75c2d932",
-          "1500": "088e6865",
-          "3000": "cbffdca5"
-        }
+        "league": ""
       },
       "fc-santa-coloma": {
         "slug": "fc-santa-coloma",
         "name": "FC Santa Coloma",
         "hash": "27c03494",
-        "league": "",
-        "sizes": {
-          "64": "d5f9bcba",
-          "128": "512e333f",
-          "256": "7d7f5dfe",
-          "700": "dfc52265",
-          "1500": "3851efec",
-          "3000": "8185664a"
-        }
+        "league": ""
       },
       "inter-escaldes": {
         "slug": "inter-escaldes",
         "name": "Inter Escaldes",
         "hash": "7c078c8c",
-        "league": "",
-        "sizes": {
-          "64": "0b3aa01f",
-          "128": "41289c15",
-          "256": "28803240",
-          "700": "eadeced8",
-          "1500": "f6492059",
-          "3000": "003aeea0"
-        }
+        "league": ""
       },
       "ordino": {
         "slug": "ordino",
         "name": "Ordino",
         "hash": "5a84c98e",
-        "league": "",
-        "sizes": {
-          "64": "f6fdf471",
-          "128": "6c8f2872",
-          "256": "db5d51b3",
-          "700": "136ea4f5",
-          "1500": "61cd1c69",
-          "3000": "5142c07b"
-        }
+        "league": ""
       },
       "penya-encarnada": {
         "slug": "penya-encarnada",
         "name": "Penya Encarnada",
         "hash": "c04f1d64",
-        "league": "",
-        "sizes": {
-          "64": "60fbd707",
-          "128": "810ebff1",
-          "256": "ea2dbbbc",
-          "700": "7b1b3595"
-        }
+        "league": ""
       },
       "ranger-s": {
         "slug": "ranger-s",
         "name": "Rànger&#39;s",
         "hash": "902f9e60",
-        "league": "",
-        "sizes": {
-          "64": "a7af8fe7",
-          "128": "22e0ee86",
-          "256": "95858ff8",
-          "700": "fe078471",
-          "1500": "6bda03e9",
-          "3000": "400f4c8a"
-        }
+        "league": ""
       },
       "ue-santa-coloma": {
         "slug": "ue-santa-coloma",
         "name": "UE Santa Coloma",
         "hash": "31ac6eb2",
-        "league": "",
-        "sizes": {
-          "64": "966cb614",
-          "128": "b22401cd",
-          "256": "5494defb",
-          "700": "55badd1d",
-          "1500": "aa2786eb",
-          "3000": "7843f426"
-        }
+        "league": ""
       },
       "fc-pas-de-la-casa": {
         "slug": "fc-pas-de-la-casa",
         "league": "andorra-national-team",
         "name": "FC Pas de la Casa",
-        "hash": "711ffef4",
-        "sizes": {
-          "64": "52dd513b",
-          "128": "36c8a7c5",
-          "256": "577f0d64",
-          "700": "5ebfa4b0",
-          "1500": "f78c7234",
-          "3000": "f4f02920"
-        }
+        "hash": "711ffef4"
       },
       "cf-esperanca-d-andorra": {
         "slug": "cf-esperanca-d-andorra",
         "league": "andorra-national-team",
         "name": "CF Esperança d'Andorra",
-        "hash": "350401dc",
-        "sizes": {
-          "64": "6e1d0da4",
-          "128": "53044583",
-          "256": "9549d856",
-          "700": "73fe4eb6",
-          "1500": "25b95f58",
-          "3000": "771d75f4"
-        }
+        "hash": "350401dc"
       }
     }
   }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-11-30T18:41:08.246Z",
   "country": {
     "slug": "nicaragua",
     "iso2": "NI",
@@ -11,15 +11,7 @@
         "slug": "nicaragua-national-team",
         "name": "Nicaragua National Team",
         "hash": "46eb8d5e",
-        "code": "NI",
-        "sizes": {
-          "64": "cdfe585a",
-          "128": "46b8f8ac",
-          "256": "12b70900",
-          "700": "02adcee3",
-          "1500": "c337e160",
-          "3000": "24ff7dc8"
-        }
+        "code": "NI"
       }
     },
     "clubs": {
@@ -27,29 +19,13 @@
         "slug": "real-esteli",
         "league": "nicaragua-national-team",
         "name": "Real Estelí FC",
-        "hash": "df1f2f5c",
-        "sizes": {
-          "64": "eca51bfe",
-          "128": "1e6b7509",
-          "256": "1ae4791f",
-          "700": "cbb38bc3",
-          "1500": "9ffbd55d",
-          "3000": "4d3ec3be"
-        }
+        "hash": "df1f2f5c"
       },
       "diriangen-fc": {
         "slug": "diriangen-fc",
         "league": "nicaragua-national-team",
         "name": "Diriangén FC",
-        "hash": "056d86b2",
-        "sizes": {
-          "64": "ecba6f8a",
-          "128": "87aeb109",
-          "256": "473ddd61",
-          "700": "07419f22",
-          "1500": "bac053c1",
-          "3000": "03039b44"
-        }
+        "hash": "056d86b2"
       }
     }
   }

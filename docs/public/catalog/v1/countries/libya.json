@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-11-16T15:09:50.342Z",
   "country": {
     "slug": "libya",
     "iso2": "LY",
@@ -11,15 +11,7 @@
         "slug": "libya-national-team",
         "name": "Libya National Team",
         "hash": "328d19c2",
-        "code": "LY",
-        "sizes": {
-          "64": "9b3e784b",
-          "128": "a9714eac",
-          "256": "0824ea8f",
-          "700": "e4bdf198",
-          "1500": "19b2af34",
-          "3000": "a3451244"
-        }
+        "code": "LY"
       }
     },
     "clubs": {
@@ -27,57 +19,25 @@
         "slug": "al-ahli-tripoli",
         "league": "libya-national-team",
         "name": "Al-Ahli Tripoli",
-        "hash": "b16f3207",
-        "sizes": {
-          "64": "d0ab5735",
-          "128": "5afb4b5b",
-          "256": "1ca5e258",
-          "700": "8e003b8e",
-          "1500": "8b3520ce",
-          "3000": "4e2b82a1"
-        }
+        "hash": "b16f3207"
       },
       "al-akhdar": {
         "slug": "al-akhdar",
         "league": "libya-national-team",
         "name": "Al-Akhdar SC",
-        "hash": "7720b650",
-        "sizes": {
-          "64": "897eb243",
-          "128": "36f4f712",
-          "256": "321632e8",
-          "700": "1206e618",
-          "1500": "ec8316c8",
-          "3000": "bbcb3487"
-        }
+        "hash": "7720b650"
       },
       "al-ittihad-tripoli": {
         "slug": "al-ittihad-tripoli",
         "league": "libya-national-team",
         "name": "Al-Ittihad Tripoli",
-        "hash": "11600d36",
-        "sizes": {
-          "64": "bd7e1510",
-          "128": "c3d4945a",
-          "256": "07610bc5",
-          "700": "ff989c0e",
-          "1500": "da225228",
-          "3000": "b2ab79a3"
-        }
+        "hash": "11600d36"
       },
       "al-nasr-benghazi": {
         "slug": "al-nasr-benghazi",
         "league": "libya-national-team",
         "name": "Al-Nasr Benghazi",
-        "hash": "d9d50e9a",
-        "sizes": {
-          "64": "0fa8b34f",
-          "128": "e4717706",
-          "256": "b0424170",
-          "700": "71186abf",
-          "1500": "c0b88ff0",
-          "3000": "18e35696"
-        }
+        "hash": "d9d50e9a"
       }
     }
   }

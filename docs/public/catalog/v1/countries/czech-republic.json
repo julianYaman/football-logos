@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-09-20T07:45:35.461Z",
   "country": {
     "slug": "czech-republic",
     "iso2": "CZ",
@@ -11,54 +11,22 @@
         "slug": "chance-liga",
         "name": "Chance Liga",
         "hash": "8511af91",
-        "code": "CZ",
-        "sizes": {
-          "64": "6517e7d6",
-          "128": "ac1159dc",
-          "256": "e3b47004",
-          "700": "6b13494d",
-          "1500": "d1fda7ad",
-          "3000": "de761f0e"
-        }
+        "code": "CZ"
       },
       "chance-narodni-liga": {
         "slug": "chance-narodni-liga",
         "name": "Chance Narodní Liga",
-        "hash": "2bd970c0",
-        "sizes": {
-          "64": "c9d29dc4",
-          "128": "c4b4f4bf",
-          "256": "5d419fd7",
-          "700": "bd6168fe",
-          "1500": "7f9e4cb6",
-          "3000": "8601dab2"
-        }
+        "hash": "2bd970c0"
       },
       "czech-republic-national-team": {
         "slug": "czech-republic-national-team",
         "name": "Czech Republic National Team",
-        "hash": "17b57caa",
-        "sizes": {
-          "64": "147726b5",
-          "128": "525b99f9",
-          "256": "22a2a846",
-          "700": "73ca646b",
-          "1500": "885f7471",
-          "3000": "21fba22b"
-        }
+        "hash": "17b57caa"
       },
       "czech-republic-football-association": {
         "slug": "czech-republic-football-association",
         "name": "Czech Republic Football Association",
-        "hash": "89b7b43a",
-        "sizes": {
-          "64": "bad8e0b1",
-          "128": "0b777e87",
-          "256": "cffeefc0",
-          "700": "6aedb5ab",
-          "1500": "3c325f06",
-          "3000": "70e07a2a"
-        }
+        "hash": "89b7b43a"
       }
     },
     "clubs": {
@@ -66,533 +34,229 @@
         "slug": "banik",
         "name": "Baník Ostrava",
         "hash": "83c65d9c",
-        "league": "chance-liga",
-        "sizes": {
-          "64": "387c97c1",
-          "128": "50776882",
-          "256": "44e0d4b6",
-          "700": "914ccfbe",
-          "1500": "22fe6b7e",
-          "3000": "c3e2832b"
-        }
+        "league": "chance-liga"
       },
       "bohemians-praha": {
         "slug": "bohemians-praha",
         "name": "Bohemians Praha",
         "hash": "855c1c3e",
-        "league": "chance-liga",
-        "sizes": {
-          "64": "b1989c01",
-          "128": "4b0fc1c4",
-          "256": "85597f2e",
-          "700": "6514d986",
-          "1500": "a0307e7f",
-          "3000": "938a66ae"
-        }
+        "league": "chance-liga"
       },
       "zbrojovka-brno": {
         "slug": "zbrojovka-brno",
         "name": "FC Zbrojovka Brno",
         "hash": "4763423f",
-        "league": "chance-liga",
-        "sizes": {
-          "64": "00324242",
-          "128": "4aab8b12",
-          "256": "4aeac435",
-          "700": "7adb3c7d",
-          "1500": "b8863064",
-          "3000": "6b5a2547"
-        }
+        "league": "chance-liga"
       },
       "hradec-kralove": {
         "slug": "hradec-kralove",
         "name": "Hradec Králové",
         "hash": "2ec203ca",
-        "league": "chance-liga",
-        "sizes": {
-          "64": "b4ee9aa7",
-          "128": "57f96547",
-          "256": "71ef7064",
-          "700": "431f945b",
-          "1500": "ad98d5e8",
-          "3000": "dc205812"
-        }
+        "league": "chance-liga"
       },
       "jablonec": {
         "slug": "jablonec",
         "name": "Jablonec",
         "hash": "c1989678",
-        "league": "chance-liga",
-        "sizes": {
-          "64": "d7e2ed88",
-          "128": "f4f68663",
-          "256": "5cd4f1da",
-          "700": "78566e74",
-          "1500": "984b98b9",
-          "3000": "4377eae8"
-        }
+        "league": "chance-liga"
       },
       "liberec": {
         "slug": "liberec",
         "name": "Slovan Liberec",
         "hash": "b24e8adf",
-        "league": "chance-liga",
-        "sizes": {
-          "64": "21d3700e",
-          "128": "c4948a30",
-          "256": "b5b226c7",
-          "700": "65a53d57",
-          "1500": "3262c251",
-          "3000": "4b503567"
-        }
+        "league": "chance-liga"
       },
       "mlada-boleslav": {
         "slug": "mlada-boleslav",
         "name": "Mladá Boleslav",
         "hash": "a05af1ed",
-        "league": "chance-liga",
-        "sizes": {
-          "64": "1bd70f62",
-          "128": "f43c4ad4",
-          "256": "7a933325",
-          "700": "91cb1a0b",
-          "1500": "c76687f3",
-          "3000": "8520cf58"
-        }
+        "league": "chance-liga"
       },
       "olomouc": {
         "slug": "olomouc",
         "name": "Sigma Olomouc",
         "hash": "075b786b",
-        "league": "chance-liga",
-        "sizes": {
-          "64": "ba8bf0e5",
-          "128": "3ce124c0",
-          "256": "ba71a4d6",
-          "700": "08755586",
-          "1500": "bf6011fa",
-          "3000": "9d12df6e"
-        }
+        "league": "chance-liga"
       },
       "pardubice": {
         "slug": "pardubice",
         "name": "Pardubice",
         "hash": "81aec12a",
-        "league": "chance-liga",
-        "sizes": {
-          "64": "8dccf5f1",
-          "128": "7b623678",
-          "256": "5d529dd7",
-          "700": "80f87a54",
-          "1500": "4cef66c0",
-          "3000": "4eb5e870"
-        }
+        "league": "chance-liga"
       },
       "slavia-praha": {
         "slug": "slavia-praha",
         "name": "SK Slavia Praha",
         "hash": "ba481ad8",
-        "league": "chance-liga",
-        "sizes": {
-          "64": "a3d47401",
-          "128": "e0cd2fd2",
-          "256": "7051a566",
-          "700": "87069829",
-          "1500": "8b22b81e",
-          "3000": "d965cb90"
-        }
+        "league": "chance-liga"
       },
       "slovacko": {
         "slug": "slovacko",
         "name": "1. FC Slovácko",
         "hash": "ab6eeb3a",
-        "league": "chance-liga",
-        "sizes": {
-          "64": "8713f2a0",
-          "128": "5b0561a5",
-          "256": "da56b351",
-          "700": "ed7acfe7",
-          "1500": "24bc026c",
-          "3000": "bf3a09a2"
-        }
+        "league": "chance-liga"
       },
       "sparta-praha": {
         "slug": "sparta-praha",
         "name": "AC Sparta Praha",
         "hash": "51a20df9",
-        "league": "chance-liga",
-        "sizes": {
-          "64": "ea3f7974",
-          "128": "7fba26d9",
-          "256": "b68bbc80",
-          "700": "51d33be1",
-          "1500": "47c5f852",
-          "3000": "73467250"
-        }
+        "league": "chance-liga"
       },
       "teplice": {
         "slug": "teplice",
         "name": "Teplice",
         "hash": "bad60089",
-        "league": "chance-liga",
-        "sizes": {
-          "64": "119fab8a",
-          "128": "67cef4dd",
-          "256": "f2a683c0",
-          "700": "21e520fd",
-          "1500": "9b63527f",
-          "3000": "1ed06616"
-        }
+        "league": "chance-liga"
       },
       "viktoria-plzen": {
         "slug": "viktoria-plzen",
         "name": "Viktoria Plzeň",
         "hash": "f5748744",
-        "league": "chance-liga",
-        "sizes": {
-          "64": "16bd1786",
-          "128": "bcfb4e55",
-          "256": "11c30031",
-          "700": "d2b3c70b",
-          "1500": "05eafdc2",
-          "3000": "fb517986"
-        }
+        "league": "chance-liga"
       },
       "zlin": {
         "slug": "zlin",
         "name": "Zlín",
         "hash": "38a63fd7",
-        "league": "chance-liga",
-        "sizes": {
-          "64": "d1dd040a",
-          "128": "84729ff1",
-          "256": "7f9cf645",
-          "700": "ff81a7e0",
-          "1500": "21fed338",
-          "3000": "8b1eaeb1"
-        }
+        "league": "chance-liga"
       },
       "artis-brno": {
         "slug": "artis-brno",
         "name": "SK Artis Brno",
         "hash": "a10ebf6c",
-        "league": "chance-liga",
-        "sizes": {
-          "64": "f27b6d6e",
-          "128": "a233d245",
-          "256": "5a2ef6c8",
-          "700": "b503c6f2",
-          "1500": "da87bda7",
-          "3000": "2b32faed"
-        }
+        "league": "chance-liga"
       },
       "dukla": {
         "slug": "dukla",
         "name": "Dukla Prague",
         "hash": "61a1ea02",
-        "league": "chance-narodni-liga",
-        "sizes": {
-          "64": "0579e1e6",
-          "128": "d3a77921",
-          "256": "22d2d1c1",
-          "700": "fa5b80f5",
-          "1500": "264bce79",
-          "3000": "ac0f8732"
-        }
+        "league": "chance-narodni-liga"
       },
       "fotbal-trinec": {
         "slug": "fotbal-trinec",
         "name": "Fotbal Třinec",
         "hash": "1792fa97",
-        "league": "chance-narodni-liga",
-        "sizes": {
-          "64": "f82933a2",
-          "128": "3afe86c4",
-          "256": "3d7adfb7",
-          "700": "4e93daf0",
-          "1500": "af2e7e80",
-          "3000": "029ede20"
-        }
+        "league": "chance-narodni-liga"
       },
       "jihlava": {
         "slug": "jihlava",
         "name": "FC Vysočina Jihlava",
         "hash": "1fb72461",
-        "league": "chance-narodni-liga",
-        "sizes": {
-          "64": "d64eeab9",
-          "128": "f9e4734c",
-          "256": "bcff99c7",
-          "700": "94870b19",
-          "1500": "07de2cc5",
-          "3000": "c873bf78"
-        }
+        "league": "chance-narodni-liga"
       },
       "karvina": {
         "slug": "karvina",
         "name": "Karviná",
         "hash": "549642ca",
-        "league": "chance-narodni-liga",
-        "sizes": {
-          "64": "e47f45fc",
-          "128": "599f8d66",
-          "256": "306f99ae",
-          "700": "749c26e7",
-          "1500": "cbf728a5",
-          "3000": "2bfc0126"
-        }
+        "league": "chance-narodni-liga"
       },
       "opava": {
         "slug": "opava",
         "name": "SFC Opava",
         "hash": "d9459807",
-        "league": "chance-narodni-liga",
-        "sizes": {
-          "64": "a5cf649a",
-          "128": "49db6e85",
-          "256": "dddb5fa6",
-          "700": "e03efc36",
-          "1500": "396577d8",
-          "3000": "08783693"
-        }
+        "league": "chance-narodni-liga"
       },
       "pribram": {
         "slug": "pribram",
         "name": "Příbram",
         "hash": "dac33e49",
-        "league": "chance-narodni-liga",
-        "sizes": {
-          "64": "f78628be",
-          "128": "29c55649",
-          "256": "b9fd99b2",
-          "700": "15ae494a",
-          "1500": "c2366226",
-          "3000": "7113a33a"
-        }
+        "league": "chance-narodni-liga"
       },
       "prostejov": {
         "slug": "prostejov",
         "name": "1. SK Prostějov",
         "hash": "606e8415",
-        "league": "chance-narodni-liga",
-        "sizes": {
-          "64": "72555bfd",
-          "128": "2d3e2ec8",
-          "256": "bb0510d6",
-          "700": "a16e56d4",
-          "1500": "99901b55",
-          "3000": "d522deee"
-        }
+        "league": "chance-narodni-liga"
       },
       "zizkov": {
         "slug": "zizkov",
         "name": "Viktoria Žižkov",
         "hash": "483833d8",
-        "league": "chance-narodni-liga",
-        "sizes": {
-          "64": "fa00c105",
-          "128": "a003af08",
-          "256": "e12e1e76",
-          "700": "7fc2d2ac",
-          "1500": "bdf484cc",
-          "3000": "89d341ec"
-        }
+        "league": "chance-narodni-liga"
       },
       "usti-nad-labem": {
         "slug": "usti-nad-labem",
         "name": "Ústí nad Labem",
         "hash": "bb83a29a",
-        "league": "chance-narodni-liga",
-        "sizes": {
-          "64": "de5ec975",
-          "128": "b1c62e0e",
-          "256": "9c56f3c4",
-          "700": "abaaf92b",
-          "1500": "4864153c",
-          "3000": "856c65b2"
-        }
+        "league": "chance-narodni-liga"
       },
       "sk-kladno": {
         "slug": "sk-kladno",
         "name": "SK Kladno",
         "hash": "03e2f2b8",
-        "league": "chance-narodni-liga",
-        "sizes": {
-          "64": "2e5d5863",
-          "128": "5aa833d6",
-          "256": "082f5039",
-          "700": "df3dc932",
-          "1500": "f59cce88",
-          "3000": "d0d846d2"
-        }
+        "league": "chance-narodni-liga"
       },
       "sellier-bellot-vlasim": {
         "slug": "sellier-bellot-vlasim",
         "name": "FC Sellier &amp; Bellot Vlašim",
         "hash": "3904e090",
-        "league": "chance-narodni-liga",
-        "sizes": {
-          "64": "eb17b1eb",
-          "128": "20c179f6",
-          "256": "ca086a3d",
-          "700": "c0c657ec",
-          "1500": "31c8a068",
-          "3000": "70bf8c65"
-        }
+        "league": "chance-narodni-liga"
       },
       "arsenal-ceska-lipa": {
         "slug": "arsenal-ceska-lipa",
         "name": "Arsenal Česká Lípa",
         "hash": "054d8ac7",
-        "league": "chance-narodni-liga",
-        "sizes": {
-          "64": "52681328",
-          "128": "a4a4a5e4",
-          "256": "77e86fe2",
-          "700": "f2ec99bc",
-          "1500": "5fe6e1b9",
-          "3000": "1884ad74"
-        }
+        "league": "chance-narodni-liga"
       },
       "hanacka-slavia-kromeriz": {
         "slug": "hanacka-slavia-kromeriz",
         "name": "Hanácká Slavia Kroměříž",
         "hash": "602435f8",
-        "league": "chance-narodni-liga",
-        "sizes": {
-          "64": "94381d4f",
-          "128": "d0ff5d70",
-          "256": "7abb074a",
-          "700": "1d63d916",
-          "1500": "d267c3d6",
-          "3000": "a9fd02eb"
-        }
+        "league": "chance-narodni-liga"
       },
       "taborsko": {
         "slug": "taborsko",
         "name": "Táborsko",
         "hash": "30057415",
-        "league": "chance-narodni-liga",
-        "sizes": {
-          "64": "66f4af9c",
-          "128": "b1bb1838",
-          "256": "20cbaa02",
-          "700": "3fe4938e",
-          "1500": "d1490c42",
-          "3000": "9f9f8fb7"
-        }
+        "league": "chance-narodni-liga"
       },
       "ceske-budejovice": {
         "slug": "ceske-budejovice",
         "name": "SK Dynamo České Budějovice",
         "hash": "8e2b12e2",
-        "league": "",
-        "sizes": {
-          "64": "127f75bd",
-          "128": "5a294b26",
-          "256": "cb9a7369",
-          "700": "31f2a1f7",
-          "1500": "3aa71230",
-          "3000": "41f060be"
-        }
+        "league": ""
       },
       "chrudim": {
         "slug": "chrudim",
         "name": "MFK Chrudim",
         "hash": "ae1b0902",
-        "league": "",
-        "sizes": {
-          "64": "808b3a52",
-          "128": "69fb041e",
-          "256": "579c06d6",
-          "700": "cb943735",
-          "1500": "0267b440",
-          "3000": "136d0713"
-        }
+        "league": ""
       },
       "jiskra-domazlice": {
         "slug": "jiskra-domazlice",
         "name": "Jiskra Domazlice",
         "hash": "3b721371",
-        "league": "",
-        "sizes": {
-          "64": "82cf7454",
-          "128": "059cc3d0",
-          "256": "78361a92",
-          "700": "81c01491",
-          "1500": "60af80ff",
-          "3000": "42f2801e"
-        }
+        "league": ""
       },
       "pisek": {
         "slug": "pisek",
         "name": "Písek",
         "hash": "3a895757",
-        "league": "",
-        "sizes": {
-          "64": "a6b32fbb",
-          "128": "f1d40724",
-          "256": "3dc2565f",
-          "700": "5a35978f",
-          "1500": "3c296204",
-          "3000": "2d329ce3"
-        }
+        "league": ""
       },
       "rosice": {
         "slug": "rosice",
         "name": "Slovan Rosice",
         "hash": "26648ad8",
-        "league": "",
-        "sizes": {
-          "64": "d4922715",
-          "128": "02790324",
-          "256": "16c9487f",
-          "700": "950f881b",
-          "1500": "98d89417",
-          "3000": "a2c99ba9"
-        }
+        "league": ""
       },
       "varnsdorf": {
         "slug": "varnsdorf",
         "name": "FK Varnsdorf",
         "hash": "ab0a35b4",
-        "league": "",
-        "sizes": {
-          "64": "85470609",
-          "128": "df6fcbed",
-          "256": "57736e6c",
-          "700": "64375216",
-          "1500": "6932e833",
-          "3000": "cc811fca"
-        }
+        "league": ""
       },
       "unicov": {
         "slug": "unicov",
         "name": "SK Unicov",
         "hash": "1f900b0a",
-        "league": "",
-        "sizes": {
-          "64": "c93b282a",
-          "128": "6e602b09",
-          "256": "99299282",
-          "700": "705bfb0f",
-          "1500": "22b025d6",
-          "3000": "779c1639"
-        }
+        "league": ""
       },
       "fk-frydek-mistek": {
         "slug": "fk-frydek-mistek",
         "name": "FK Frýdek-Místek",
         "hash": "306f26fd",
-        "league": "",
-        "sizes": {
-          "64": "cd0bc119",
-          "128": "ea71f144",
-          "256": "ea26b7ad",
-          "700": "8c8a74af",
-          "1500": "e53f4c4f",
-          "3000": "7b42c279"
-        }
+        "league": ""
       }
     }
   }

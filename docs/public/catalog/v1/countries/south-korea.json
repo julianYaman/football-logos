@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-09-20T07:45:35.461Z",
   "country": {
     "slug": "south-korea",
     "iso2": "KR",
@@ -11,41 +11,17 @@
         "slug": "k-league-1",
         "name": "K League 1",
         "hash": "0ffd4f72",
-        "code": "KR",
-        "sizes": {
-          "64": "34cdf633",
-          "128": "0943b7f0",
-          "256": "6b3b98fe",
-          "700": "e050e629",
-          "1500": "bd90f26f",
-          "3000": "4ec263ee"
-        }
+        "code": "KR"
       },
       "k-league-2": {
         "slug": "k-league-2",
         "name": "K League 2",
-        "hash": "09590cd6",
-        "sizes": {
-          "64": "d29087d2",
-          "128": "484c2e52",
-          "256": "ed3e428d",
-          "700": "013c6bc3",
-          "1500": "0f07293c",
-          "3000": "e5236ef2"
-        }
+        "hash": "09590cd6"
       },
       "south-korea-national-team": {
         "slug": "south-korea-national-team",
         "name": "South Korea National Team",
-        "hash": "e9b844d9",
-        "sizes": {
-          "64": "6696bb1b",
-          "128": "454e8626",
-          "256": "df45204a",
-          "700": "222b8234",
-          "1500": "2081e769",
-          "3000": "9aeae43d"
-        }
+        "hash": "e9b844d9"
       }
     },
     "clubs": {
@@ -53,407 +29,175 @@
         "slug": "jeonbuk",
         "name": "Jeonbuk",
         "hash": "e6d60f00",
-        "league": "k-league-1",
-        "sizes": {
-          "64": "d91ae367",
-          "128": "c45e25ea",
-          "256": "46d178e1",
-          "700": "44ed7d2b",
-          "1500": "7149d680",
-          "3000": "50567bcc"
-        }
+        "league": "k-league-1"
       },
       "daejeon-hana-citizen": {
         "slug": "daejeon-hana-citizen",
         "name": "Daejeon Hana Citizen",
         "hash": "155dfe71",
-        "league": "k-league-1",
-        "sizes": {
-          "64": "04c90e04",
-          "128": "5b22f87f",
-          "256": "b679f304",
-          "700": "6f8881b0",
-          "1500": "5938d422",
-          "3000": "ce5f039a"
-        }
+        "league": "k-league-1"
       },
       "gimcheon-sangmu-fc": {
         "slug": "gimcheon-sangmu-fc",
         "name": "Gimcheon Sangmu FC",
         "hash": "e8a5ee3d",
-        "league": "k-league-1",
-        "sizes": {
-          "64": "14665a55",
-          "128": "0718d2c4",
-          "256": "37b97c7f",
-          "700": "a6852237",
-          "1500": "f8d39249",
-          "3000": "7ff6d378"
-        }
+        "league": "k-league-1"
       },
       "pohang-steelers": {
         "slug": "pohang-steelers",
         "name": "Pohang Steelers",
         "hash": "359b8705",
-        "league": "k-league-1",
-        "sizes": {
-          "64": "453d9771",
-          "128": "d9c6fdf4",
-          "256": "07721753",
-          "700": "056e81ff",
-          "1500": "f84f42cd",
-          "3000": "71d95252"
-        }
+        "league": "k-league-1"
       },
       "gwangju-fc": {
         "slug": "gwangju-fc",
         "name": "Gwangju FC",
         "hash": "5ceec87c",
-        "league": "k-league-1",
-        "sizes": {
-          "64": "722cfea6",
-          "128": "181a5c3b",
-          "256": "abfa4999",
-          "700": "3bff9832",
-          "1500": "a9c82e07",
-          "3000": "0dd16076"
-        }
+        "league": "k-league-1"
       },
       "fc-seoul": {
         "slug": "fc-seoul",
         "name": "FC Seoul",
         "hash": "65d538d3",
-        "league": "k-league-1",
-        "sizes": {
-          "64": "ff09b37d",
-          "128": "611c57f1",
-          "256": "80454f22",
-          "700": "70158eb1",
-          "1500": "823a8e04",
-          "3000": "e2843429"
-        }
+        "league": "k-league-1"
       },
       "ulsan-hd-fc": {
         "slug": "ulsan-hd-fc",
         "name": "Ulsan HD FC",
         "hash": "56df4035",
-        "league": "k-league-1",
-        "sizes": {
-          "64": "ac9782f9",
-          "128": "885dd4ee",
-          "256": "5bd36e8f",
-          "700": "a661a096",
-          "1500": "7b2b1696",
-          "3000": "8fe1e854"
-        }
+        "league": "k-league-1"
       },
       "gangwon-fc": {
         "slug": "gangwon-fc",
         "name": "Gangwon FC",
         "hash": "b052bd44",
-        "league": "k-league-1",
-        "sizes": {
-          "64": "15815494",
-          "128": "8148e452",
-          "256": "e54434e2",
-          "700": "56804032",
-          "1500": "9eae55a9",
-          "3000": "bd23a78f"
-        }
+        "league": "k-league-1"
       },
       "fc-anyang": {
         "slug": "fc-anyang",
         "name": "FC Anyang",
         "hash": "09872672",
-        "league": "k-league-1",
-        "sizes": {
-          "64": "4db898b4",
-          "128": "fc3648af",
-          "256": "135b0bd3",
-          "700": "78b5b276",
-          "1500": "0d8f9cd2",
-          "3000": "369ffc1e"
-        }
+        "league": "k-league-1"
       },
       "jeju-sk-fc": {
         "slug": "jeju-sk-fc",
         "name": "Jeju SK FC",
         "hash": "2d49c85c",
-        "league": "k-league-1",
-        "sizes": {
-          "64": "61976119",
-          "128": "051fbe9f",
-          "256": "4df50cff",
-          "700": "c5bb565b",
-          "1500": "32efcae4",
-          "3000": "01d26578"
-        }
+        "league": "k-league-1"
       },
       "bucheon-fc-1995": {
         "slug": "bucheon-fc-1995",
         "name": "Bucheon FC 1995",
         "hash": "1e8f3326",
-        "league": "k-league-1",
-        "sizes": {
-          "64": "99b430bc",
-          "128": "85dc8d48",
-          "256": "2485339c",
-          "700": "0c97b137",
-          "1500": "bfb38fc4",
-          "3000": "fc375625"
-        }
+        "league": "k-league-1"
       },
       "incheon-united": {
         "slug": "incheon-united",
         "name": "Incheon United",
         "hash": "8acb75bc",
-        "league": "k-league-1",
-        "sizes": {
-          "64": "9db2b7b4",
-          "128": "50cdf8d3",
-          "256": "be6a7649",
-          "700": "879c3d99",
-          "1500": "f81e13ae",
-          "3000": "6bbc164e"
-        }
+        "league": "k-league-1"
       },
       "suwon-fc": {
         "slug": "suwon-fc",
         "name": "Suwon FC",
         "hash": "c104d52f",
-        "league": "k-league-2",
-        "sizes": {
-          "64": "c4ab003d",
-          "128": "825bf511",
-          "256": "5c655e7d",
-          "700": "d0a0188d",
-          "1500": "b866b766",
-          "3000": "15559462"
-        }
+        "league": "k-league-2"
       },
       "daegu-fc": {
         "slug": "daegu-fc",
         "name": "Daegu FC",
         "hash": "fd2129b7",
-        "league": "k-league-2",
-        "sizes": {
-          "64": "c7871ce1",
-          "128": "ec26b9b2",
-          "256": "7f150244",
-          "700": "dac85929",
-          "1500": "b5fd8d55",
-          "3000": "3976402e"
-        }
+        "league": "k-league-2"
       },
       "busan-ipark": {
         "slug": "busan-ipark",
         "name": "Busan IPark",
         "hash": "96c85f47",
-        "league": "k-league-2",
-        "sizes": {
-          "64": "2cfda0f6",
-          "128": "71d60cb2",
-          "256": "c8acfad7",
-          "700": "42b2b1aa",
-          "1500": "efff3ee5",
-          "3000": "68510644"
-        }
+        "league": "k-league-2"
       },
       "suwon-bluewings": {
         "slug": "suwon-bluewings",
         "name": "Suwon Samsung Bluewings",
         "hash": "5a50d66e",
-        "league": "k-league-2",
-        "sizes": {
-          "64": "6cdf837f",
-          "128": "e6342870",
-          "256": "e70d9bde",
-          "700": "b9dbf553",
-          "1500": "199a3f23",
-          "3000": "88a4c593"
-        }
+        "league": "k-league-2"
       },
       "seoul-e-land": {
         "slug": "seoul-e-land",
         "name": "Seoul E-Land FC",
         "hash": "d21cf8f6",
-        "league": "k-league-2",
-        "sizes": {
-          "64": "e1dac3ab",
-          "128": "3f514f32",
-          "256": "1e06a96e",
-          "700": "fb643e30",
-          "1500": "236fd595",
-          "3000": "17ca499c"
-        }
+        "league": "k-league-2"
       },
       "hwaseong": {
         "slug": "hwaseong",
         "name": "Hwaseong FC",
         "hash": "6876f820",
-        "league": "k-league-2",
-        "sizes": {
-          "64": "9376083c",
-          "128": "666d3a80",
-          "256": "23063d0f",
-          "700": "49b503cf",
-          "1500": "6f80d203",
-          "3000": "7f3df0f9"
-        }
+        "league": "k-league-2"
       },
       "gimpo": {
         "slug": "gimpo",
         "name": "Gimpo FC",
         "hash": "45bd6fc7",
-        "league": "k-league-2",
-        "sizes": {
-          "64": "ca9b14e6",
-          "128": "f34e5acb",
-          "256": "909fa292",
-          "700": "26d09d71",
-          "1500": "00541887",
-          "3000": "8b39c73b"
-        }
+        "league": "k-league-2"
       },
       "chungnam-asan": {
         "slug": "chungnam-asan",
         "name": "Chungnam Asan FC",
         "hash": "7281735c",
-        "league": "k-league-2",
-        "sizes": {
-          "64": "7c2c0c6d",
-          "128": "d5a98e90",
-          "256": "b359e589",
-          "700": "8fc1b041",
-          "1500": "4ca0802a",
-          "3000": "f38a2ebb"
-        }
+        "league": "k-league-2"
       },
       "cheonan-city": {
         "slug": "cheonan-city",
         "name": "Cheonan City FC",
         "hash": "d49c3c89",
-        "league": "k-league-2",
-        "sizes": {
-          "64": "e21a99e2",
-          "128": "1f208570",
-          "256": "f30c1a9e",
-          "700": "49cbeb96",
-          "1500": "b826a0f8",
-          "3000": "767c7cfc"
-        }
+        "league": "k-league-2"
       },
       "seongnam": {
         "slug": "seongnam",
         "name": "Seongnam FC",
         "hash": "132bde45",
-        "league": "k-league-2",
-        "sizes": {
-          "64": "e7fec521",
-          "128": "3ed07056",
-          "256": "a65d2964",
-          "700": "0eded1cf",
-          "1500": "2bf4fd2e",
-          "3000": "f799b077"
-        }
+        "league": "k-league-2"
       },
       "gyeongnam": {
         "slug": "gyeongnam",
         "name": "Gyeongnam FC",
         "hash": "cb987d6a",
-        "league": "k-league-2",
-        "sizes": {
-          "64": "014c1e04",
-          "128": "3ec909bf",
-          "256": "4fd712f2",
-          "700": "ee7c70ab",
-          "1500": "85a20be2",
-          "3000": "af25ac38"
-        }
+        "league": "k-league-2"
       },
       "paju-frontier": {
         "slug": "paju-frontier",
         "name": "Paju Frontier FC",
         "hash": "a3475a2a",
-        "league": "k-league-2",
-        "sizes": {
-          "64": "f461e6bd",
-          "128": "2ff64486",
-          "256": "b906334e",
-          "700": "2a97bab2",
-          "1500": "ceb142a6",
-          "3000": "ee046564"
-        }
+        "league": "k-league-2"
       },
       "yongin": {
         "slug": "yongin",
         "name": "Yongin FC",
         "hash": "581ea3d2",
-        "league": "k-league-2",
-        "sizes": {
-          "64": "fc8d909d",
-          "128": "23656736",
-          "256": "7d5954e8",
-          "700": "9fb28a35",
-          "1500": "20bb4a9c",
-          "3000": "2edffcbd"
-        }
+        "league": "k-league-2"
       },
       "chungbuk-cheongju": {
         "slug": "chungbuk-cheongju",
         "name": "Chungbuk Cheongju FC",
         "hash": "74b98321",
-        "league": "k-league-2",
-        "sizes": {
-          "64": "651a50b4",
-          "128": "aaa3445b",
-          "256": "b365ce6e",
-          "700": "ea4cb31a",
-          "1500": "a3d603ee",
-          "3000": "312ce049"
-        }
+        "league": "k-league-2"
       },
       "ansan-greeners": {
         "slug": "ansan-greeners",
         "name": "Ansan Greeners FC",
         "hash": "50034995",
-        "league": "k-league-2",
-        "sizes": {
-          "64": "50e16c9b",
-          "128": "74794e3c",
-          "256": "9ef8dbde",
-          "700": "f8fa6f05",
-          "1500": "cba10aae",
-          "3000": "96d82331"
-        }
+        "league": "k-league-2"
       },
       "jeonnam-dragons": {
         "slug": "jeonnam-dragons",
         "name": "Jeonnam Dragons",
         "hash": "5a6ba995",
-        "league": "k-league-2",
-        "sizes": {
-          "64": "a66597b7",
-          "128": "4d081dca",
-          "256": "ba184635",
-          "700": "d5c783ad",
-          "1500": "34466c5a",
-          "3000": "3ca4515c"
-        }
+        "league": "k-league-2"
       },
       "gimhae": {
         "slug": "gimhae",
         "name": "Gimhae FC 2008",
         "hash": "bcccff84",
-        "league": "k-league-2",
-        "sizes": {
-          "64": "96b090e8",
-          "128": "407e9037",
-          "256": "ace7dc12",
-          "700": "542f2857",
-          "1500": "1561a89e",
-          "3000": "610429d5"
-        }
+        "league": "k-league-2"
       }
     }
   }

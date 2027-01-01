@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-12-28T15:50:46.677Z",
   "country": {
     "slug": "hungary",
     "iso2": "HU",
@@ -11,54 +11,22 @@
         "slug": "nemzeti-bajnoksag",
         "name": "Nemzeti Bajnokság I",
         "hash": "78ab7c27",
-        "code": "HU",
-        "sizes": {
-          "64": "df7238bd",
-          "128": "b2bf18ef",
-          "256": "8d8b259e",
-          "700": "8bca1c5f",
-          "1500": "bd684103",
-          "3000": "82fce59e"
-        }
+        "code": "HU"
       },
       "nemzeti-bajnoksag-2": {
         "slug": "nemzeti-bajnoksag-2",
         "name": "Nemzeti Bajnokság II",
-        "hash": "13293d56",
-        "sizes": {
-          "64": "ed744136",
-          "128": "ea67329d",
-          "256": "7e63cd4a",
-          "700": "5d81776c",
-          "1500": "1ce1fda6",
-          "3000": "ae202504"
-        }
+        "hash": "13293d56"
       },
       "hungary-national-team": {
         "slug": "hungary-national-team",
         "name": "Hungary National Team",
-        "hash": "4e837a59",
-        "sizes": {
-          "64": "cf5b52af",
-          "128": "e8c9cd1c",
-          "256": "ae5854d7",
-          "700": "e67b975d",
-          "1500": "59a1598b",
-          "3000": "e8adad55"
-        }
+        "hash": "4e837a59"
       },
       "hungarian-football-federation": {
         "slug": "hungarian-football-federation",
         "name": "Hungarian Football Federation",
-        "hash": "f570e900",
-        "sizes": {
-          "64": "bdd7588d",
-          "128": "8cf482ee",
-          "256": "3a3548c4",
-          "700": "e49931d2",
-          "1500": "63792d30",
-          "3000": "cccf96be"
-        }
+        "hash": "f570e900"
       }
     },
     "clubs": {
@@ -66,421 +34,181 @@
         "slug": "debrecen",
         "name": "Debrecen",
         "hash": "bfdbd9f8",
-        "league": "nemzeti-bajnoksag",
-        "sizes": {
-          "64": "e13d5bfd",
-          "128": "63f42aed",
-          "256": "a67cd602",
-          "700": "941df103",
-          "1500": "517ef33a",
-          "3000": "98a575df"
-        }
+        "league": "nemzeti-bajnoksag"
       },
       "ferencvaros": {
         "slug": "ferencvaros",
         "name": "Ferencváros",
         "hash": "590de551",
-        "league": "nemzeti-bajnoksag",
-        "sizes": {
-          "64": "43f25633",
-          "128": "517b0979",
-          "256": "750030f0",
-          "700": "05a0fd53",
-          "1500": "9964e366",
-          "3000": "606f4776"
-        }
+        "league": "nemzeti-bajnoksag"
       },
       "gyor": {
         "slug": "gyor",
         "name": "Győr",
         "hash": "2dacc270",
-        "league": "nemzeti-bajnoksag",
-        "sizes": {
-          "64": "75a5a099",
-          "128": "bd6f3671",
-          "256": "39a7da58",
-          "700": "cb752bc2",
-          "1500": "93d4e04b",
-          "3000": "0ebfb7e7"
-        }
+        "league": "nemzeti-bajnoksag"
       },
       "honved": {
         "slug": "honved",
         "name": "Honvéd",
         "hash": "0146bf47",
-        "league": "nemzeti-bajnoksag",
-        "sizes": {
-          "64": "c54b7818",
-          "128": "d1faf13b",
-          "256": "acfb57f0",
-          "700": "a29dd66d",
-          "1500": "266d8eca",
-          "3000": "a70fbb06"
-        }
+        "league": "nemzeti-bajnoksag"
       },
       "kisvarda": {
         "slug": "kisvarda",
         "name": "Kisvárda",
         "hash": "8a8de73e",
-        "league": "nemzeti-bajnoksag",
-        "sizes": {
-          "64": "7779a26c",
-          "128": "189da71b",
-          "256": "87abf999",
-          "700": "b89ce4f9",
-          "1500": "c8d0123c",
-          "3000": "5c1d65bb"
-        }
+        "league": "nemzeti-bajnoksag"
       },
       "mtk": {
         "slug": "mtk",
         "name": "MTK",
         "hash": "e3670d80",
-        "league": "nemzeti-bajnoksag",
-        "sizes": {
-          "64": "e9456ea2",
-          "128": "c33fd5c8",
-          "256": "c04c74d4",
-          "700": "ce672b1c",
-          "1500": "0d202450",
-          "3000": "c3c8e4d8"
-        }
+        "league": "nemzeti-bajnoksag"
       },
       "nyiregyhaza-spartacus": {
         "slug": "nyiregyhaza-spartacus",
         "name": "Nyíregyháza Spartacus",
         "hash": "b3e61f4b",
-        "league": "nemzeti-bajnoksag",
-        "sizes": {
-          "64": "626f0c6a",
-          "128": "0afe0547",
-          "256": "091a0d9f",
-          "700": "9424d5a0",
-          "1500": "40b51bf6",
-          "3000": "3194a7d3"
-        }
+        "league": "nemzeti-bajnoksag"
       },
       "paksi": {
         "slug": "paksi",
         "name": "Paksi",
         "hash": "48546c81",
-        "league": "nemzeti-bajnoksag",
-        "sizes": {
-          "64": "fec479c6",
-          "128": "f526aa42",
-          "256": "90664e14",
-          "700": "e785317e",
-          "1500": "d2aaa05f",
-          "3000": "3fe673ca"
-        }
+        "league": "nemzeti-bajnoksag"
       },
       "puskas-akademia": {
         "slug": "puskas-akademia",
         "name": "Puskás Akadémia",
         "hash": "9e98bc49",
-        "league": "nemzeti-bajnoksag",
-        "sizes": {
-          "64": "d70c476e",
-          "128": "02d0f93e",
-          "256": "08359df8",
-          "700": "a57fad92",
-          "1500": "cc957a1a",
-          "3000": "6dcba653"
-        }
+        "league": "nemzeti-bajnoksag"
       },
       "ujpest": {
         "slug": "ujpest",
         "name": "Újpest",
         "hash": "7d82e832",
-        "league": "nemzeti-bajnoksag",
-        "sizes": {
-          "64": "a5523292",
-          "128": "98e35c5f",
-          "256": "af6dab44",
-          "700": "50b2f736",
-          "1500": "f0ed99ef",
-          "3000": "17dd9f35"
-        }
+        "league": "nemzeti-bajnoksag"
       },
       "vasas": {
         "slug": "vasas",
         "name": "Vasas",
         "hash": "b0e7d0bd",
-        "league": "nemzeti-bajnoksag",
-        "sizes": {
-          "64": "4410e9f3",
-          "128": "c76c3f27",
-          "256": "912ebf3b",
-          "700": "98fccbb4",
-          "1500": "e546cdc9",
-          "3000": "83855ea4"
-        }
+        "league": "nemzeti-bajnoksag"
       },
       "zte": {
         "slug": "zte",
         "name": "ZTE",
         "hash": "99afe719",
-        "league": "nemzeti-bajnoksag",
-        "sizes": {
-          "64": "7b853be4",
-          "128": "17d70847",
-          "256": "c4c723f0",
-          "700": "19e79466",
-          "1500": "7a40bb7c",
-          "3000": "8a4e4ada"
-        }
+        "league": "nemzeti-bajnoksag"
       },
       "ajka-fc": {
         "slug": "ajka-fc",
         "name": "Ajka FC",
         "hash": "5fc08d25",
-        "league": "nemzeti-bajnoksag-2",
-        "sizes": {
-          "64": "6cc41e2c",
-          "128": "302a1707",
-          "256": "07a5b0c7",
-          "700": "4b63a71b",
-          "1500": "49485bbc",
-          "3000": "19fd4037"
-        }
+        "league": "nemzeti-bajnoksag-2"
       },
       "bekescsaba": {
         "slug": "bekescsaba",
         "name": "Békéscsaba",
         "hash": "f18fc2ec",
-        "league": "nemzeti-bajnoksag-2",
-        "sizes": {
-          "64": "070ce6be",
-          "128": "903aceff",
-          "256": "adacd0c4",
-          "700": "b2ee8b7c",
-          "1500": "d757739a",
-          "3000": "677ffd9e"
-        }
+        "league": "nemzeti-bajnoksag-2"
       },
       "budafoki": {
         "slug": "budafoki",
         "name": "Budafoki",
         "hash": "c60e3dab",
-        "league": "nemzeti-bajnoksag-2",
-        "sizes": {
-          "64": "04bd0ba2",
-          "128": "71012826",
-          "256": "c1dca0c7",
-          "700": "8b9c0fe3",
-          "1500": "c2fe8efd",
-          "3000": "37fff475"
-        }
+        "league": "nemzeti-bajnoksag-2"
       },
       "gyirmot": {
         "slug": "gyirmot",
         "name": "Gyirmót",
         "hash": "ec4e5172",
-        "league": "nemzeti-bajnoksag-2",
-        "sizes": {
-          "64": "7db0573f",
-          "128": "47e9d19e",
-          "256": "eff18224",
-          "700": "14f380c2",
-          "1500": "5b2a37f4",
-          "3000": "dfd6c73e"
-        }
+        "league": "nemzeti-bajnoksag-2"
       },
       "kazincbarcikai": {
         "slug": "kazincbarcikai",
         "name": "Kazincbarcikai",
         "hash": "27e2e533",
-        "league": "nemzeti-bajnoksag-2",
-        "sizes": {
-          "64": "10eb7ff3",
-          "128": "17504467",
-          "256": "c3f0bb10",
-          "700": "8f10e109",
-          "1500": "30861a49",
-          "3000": "80db471f"
-        }
+        "league": "nemzeti-bajnoksag-2"
       },
       "mezokovesd": {
         "slug": "mezokovesd",
         "name": "Mezőkövesd",
         "hash": "bb6a7282",
-        "league": "nemzeti-bajnoksag-2",
-        "sizes": {
-          "64": "64e1a8a1",
-          "128": "4a4abe90",
-          "256": "e1220be9",
-          "700": "f92cd9f3",
-          "1500": "2a2afa02",
-          "3000": "d6677e07"
-        }
+        "league": "nemzeti-bajnoksag-2"
       },
       "soroksar-sc": {
         "slug": "soroksar-sc",
         "name": "Soroksár SC",
         "hash": "34c42a1c",
-        "league": "nemzeti-bajnoksag-2",
-        "sizes": {
-          "64": "eabd0002",
-          "128": "c112f291",
-          "256": "d8fed875",
-          "700": "578f0a8c",
-          "1500": "e231dd7c",
-          "3000": "530332c4"
-        }
+        "league": "nemzeti-bajnoksag-2"
       },
       "szentlorinc-se": {
         "slug": "szentlorinc-se",
         "name": "Szentlőrinc SE",
         "hash": "34ee4b57",
-        "league": "nemzeti-bajnoksag-2",
-        "sizes": {
-          "64": "c3d58e4a",
-          "128": "6aa6c383",
-          "256": "bb715e58",
-          "700": "0a618086",
-          "1500": "601a1d22",
-          "3000": "5be46c14"
-        }
+        "league": "nemzeti-bajnoksag-2"
       },
       "szeged-csanad-grosics-akademia": {
         "slug": "szeged-csanad-grosics-akademia",
         "name": "Szeged-Csanád Grosics Akadémia",
         "hash": "9e51f24d",
-        "league": "nemzeti-bajnoksag-2",
-        "sizes": {
-          "64": "30776b3d",
-          "128": "a6bf5dbd",
-          "256": "755df15d",
-          "700": "0b438778",
-          "1500": "ad7f9491",
-          "3000": "c2baff48"
-        }
+        "league": "nemzeti-bajnoksag-2"
       },
       "bvsc-zuglo": {
         "slug": "bvsc-zuglo",
         "name": "BVSC-Zugló",
         "hash": "9bd3a373",
-        "league": "nemzeti-bajnoksag-2",
-        "sizes": {
-          "64": "82341591",
-          "128": "3f3b49d1",
-          "256": "880cf54a",
-          "700": "74690103",
-          "1500": "260ab034",
-          "3000": "8c648432"
-        }
+        "league": "nemzeti-bajnoksag-2"
       },
       "aqvital-fc-csakvar": {
         "slug": "aqvital-fc-csakvar",
         "name": "Aqvital FC Csákvár",
         "hash": "baf23825",
-        "league": "nemzeti-bajnoksag-2",
-        "sizes": {
-          "64": "ba677fa8",
-          "128": "cd6299b5",
-          "256": "8e1c18f1",
-          "700": "e5312152",
-          "1500": "f8f7eb0b",
-          "3000": "2a1a3331"
-        }
+        "league": "nemzeti-bajnoksag-2"
       },
       "kozarmisleny-fc": {
         "slug": "kozarmisleny-fc",
         "name": "Kozármisleny FC",
         "hash": "c779690e",
-        "league": "nemzeti-bajnoksag-2",
-        "sizes": {
-          "64": "a00e7eee",
-          "128": "351ce4fb",
-          "256": "39fb917b",
-          "700": "96b5facb",
-          "1500": "0eb670c7",
-          "3000": "a8c19b0e"
-        }
+        "league": "nemzeti-bajnoksag-2"
       },
       "tatabanya": {
         "slug": "tatabanya",
         "name": "Tatabánya",
         "hash": "7268d7a3",
-        "league": "nemzeti-bajnoksag-2",
-        "sizes": {
-          "64": "c34a0f2e",
-          "128": "41af0d82",
-          "256": "214a6bf4",
-          "700": "7c3f51fd",
-          "1500": "e14f302a",
-          "3000": "777231ee"
-        }
+        "league": "nemzeti-bajnoksag-2"
       },
       "budaors": {
         "slug": "budaors",
         "name": "Budaors",
         "hash": "d42b01d5",
-        "league": "",
-        "sizes": {
-          "64": "88483595",
-          "128": "07a20e31",
-          "256": "9c205e8d",
-          "700": "f42a655c",
-          "1500": "7a1a20b2",
-          "3000": "df168e2d"
-        }
+        "league": ""
       },
       "diosgyor": {
         "slug": "diosgyor",
         "name": "Diósgyőr VTK",
         "hash": "c39c43f3",
-        "league": "",
-        "sizes": {
-          "64": "a4b205a1",
-          "128": "43f5aa09",
-          "256": "f2a59b2a",
-          "700": "88131a3e",
-          "1500": "46e36107",
-          "3000": "918c4ec7"
-        }
+        "league": ""
       },
       "dorogi-fc": {
         "slug": "dorogi-fc",
         "name": "Dorogi FC",
         "hash": "d1135031",
-        "league": "",
-        "sizes": {
-          "64": "861d163b",
-          "128": "4fac486e",
-          "256": "ca4ec3d7",
-          "700": "c3dc0a01",
-          "1500": "a574f519",
-          "3000": "3ca9af58"
-        }
+        "league": ""
       },
       "eger": {
         "slug": "eger",
         "name": "Eger",
         "hash": "0b090429",
-        "league": "",
-        "sizes": {
-          "64": "a8fd23ae",
-          "128": "de431ec3",
-          "256": "e5be282f",
-          "700": "796f28d6",
-          "1500": "f587d483",
-          "3000": "fcb3f157"
-        }
+        "league": ""
       },
       "elore": {
         "slug": "elore",
         "name": "BKV Előre SC",
         "hash": "0a829fc3",
-        "league": "",
-        "sizes": {
-          "64": "b455b1af",
-          "128": "5e053292",
-          "256": "a5f6ec6c",
-          "700": "23e2011a",
-          "1500": "a862e8e4",
-          "3000": "7b712c5f"
-        }
+        "league": ""
       },
       "fehervar": {
         "slug": "fehervar",
@@ -492,141 +220,61 @@
         "slug": "haladas",
         "name": "Haladás",
         "hash": "32969cf6",
-        "league": "",
-        "sizes": {
-          "64": "7ee3222f",
-          "128": "df941f36",
-          "256": "a8b74423",
-          "700": "6f7dbafe",
-          "1500": "efba5cf9",
-          "3000": "f519891f"
-        }
+        "league": ""
       },
       "kecskemet": {
         "slug": "kecskemet",
         "name": "Kecskemét",
         "hash": "bed3e31e",
-        "league": "",
-        "sizes": {
-          "64": "3d8ef70c",
-          "128": "241ff1c1",
-          "256": "53504bc9",
-          "700": "b9c4002c",
-          "1500": "fe3d2c88",
-          "3000": "1a9e3c4c"
-        }
+        "league": ""
       },
       "pecsi": {
         "slug": "pecsi",
         "name": "Pécsi MFC",
         "hash": "b6789309",
-        "league": "",
-        "sizes": {
-          "64": "f6844664",
-          "128": "a830447e",
-          "256": "f3c36171",
-          "700": "bd69c8f2",
-          "1500": "b15c71a4",
-          "3000": "6854a410"
-        }
+        "league": ""
       },
       "rakoczi": {
         "slug": "rakoczi",
         "name": "Rákóczi",
         "hash": "73a0f1eb",
-        "league": "",
-        "sizes": {
-          "64": "10bf7f5d",
-          "128": "65fc4c87",
-          "256": "b6103be2",
-          "700": "f4c332df",
-          "1500": "4f8c5172",
-          "3000": "a5ae9807"
-        }
+        "league": ""
       },
       "salgotarjan": {
         "slug": "salgotarjan",
         "name": "Salgótarján",
         "hash": "c71f04a8",
-        "league": "",
-        "sizes": {
-          "64": "b30450d2",
-          "128": "3bb22c96",
-          "256": "8f090107",
-          "700": "6b84129b",
-          "1500": "c48cea94",
-          "3000": "b7793e9f"
-        }
+        "league": ""
       },
       "tiszakecskei-lc": {
         "slug": "tiszakecskei-lc",
         "name": "Tiszakécskei LC",
         "hash": "21b7d669",
-        "league": "",
-        "sizes": {
-          "64": "2701c827",
-          "128": "831d026c",
-          "256": "ee44e3cf",
-          "700": "f54e4773",
-          "1500": "86eb757f",
-          "3000": "fcadedb7"
-        }
+        "league": ""
       },
       "fc-nagykanizsa": {
         "slug": "fc-nagykanizsa",
         "name": "FC Nagykanizsa",
         "hash": "62b22931",
-        "league": "",
-        "sizes": {
-          "64": "53d8b819",
-          "128": "99149594",
-          "256": "106c55c5",
-          "700": "e9890170",
-          "1500": "7ea5f1bc",
-          "3000": "4a07fb92"
-        }
+        "league": ""
       },
       "karcagi-sc": {
         "slug": "karcagi-sc",
         "name": "Karcagi SC",
         "hash": "e3edd2d7",
-        "league": "",
-        "sizes": {
-          "64": "7e7018df",
-          "128": "658caf76",
-          "256": "dad52e0f",
-          "700": "1ef09f1f",
-          "1500": "5ba287a0",
-          "3000": "8c4db1b9"
-        }
+        "league": ""
       },
       "fc-dunafoldvar": {
         "slug": "fc-dunafoldvar",
         "league": "nemzeti-bajnoksag",
         "name": "FC Dunaföldvár",
-        "hash": "a8f403c6",
-        "sizes": {
-          "64": "48770c0f",
-          "128": "f73a51a6",
-          "256": "5b9eb7b6",
-          "700": "5ebe6778",
-          "1500": "b86afe6b",
-          "3000": "5c67f412"
-        }
+        "hash": "a8f403c6"
       },
       "bicskei-tc": {
         "slug": "bicskei-tc",
         "league": "nemzeti-bajnoksag",
         "name": "Bicskei TC",
-        "hash": "706d17ea",
-        "sizes": {
-          "64": "ce137936",
-          "128": "a8fe8a10",
-          "256": "36a7136d",
-          "700": "9c0c7d04",
-          "1500": "742e2c04",
-          "3000": "9ab595e0"
-        }
+        "hash": "706d17ea"
       }
     }
   }

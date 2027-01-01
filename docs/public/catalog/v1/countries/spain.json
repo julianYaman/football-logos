@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-12-31T14:02:48.372Z",
   "country": {
     "slug": "spain",
     "iso2": "ES",
@@ -11,80 +11,32 @@
         "slug": "la-liga",
         "name": "La Liga logo",
         "hash": "0ea0b0c5",
-        "code": "ES",
-        "sizes": {
-          "64": "f11b235d",
-          "128": "048d2a5b",
-          "256": "f431b6b0",
-          "700": "362cd1ca",
-          "1500": "07ed875e",
-          "3000": "720e3325"
-        }
+        "code": "ES"
       },
       "la-liga-2": {
         "slug": "la-liga-2",
         "name": "La Liga 2 logo",
-        "hash": "c56096b7",
-        "sizes": {
-          "64": "5f47d94a",
-          "128": "7b303adf",
-          "256": "f153481e",
-          "700": "e0084660",
-          "1500": "128b1558",
-          "3000": "85eeb38d"
-        }
+        "hash": "c56096b7"
       },
       "primera-federacion": {
         "slug": "primera-federacion",
         "name": "Primera Federación logo",
-        "hash": "8fd8615f",
-        "sizes": {
-          "64": "bf29d766",
-          "128": "d8d437a0",
-          "256": "ae2136c0",
-          "700": "92782079",
-          "1500": "94e80cb8",
-          "3000": "8053ba79"
-        }
+        "hash": "8fd8615f"
       },
       "segunda-federacion": {
         "slug": "segunda-federacion",
         "name": "Segunda Federación",
-        "hash": "4885e0a8",
-        "sizes": {
-          "64": "fe8e83ec",
-          "128": "9f4263a6",
-          "256": "eba1bb5c",
-          "700": "ecf24d4f",
-          "1500": "6e418e89",
-          "3000": "c8fa91f9"
-        }
+        "hash": "4885e0a8"
       },
       "spain-national-team": {
         "slug": "spain-national-team",
         "name": "Spain National Team",
-        "hash": "4ad85efc",
-        "sizes": {
-          "64": "d19e05c5",
-          "128": "2881ea89",
-          "256": "a42d399e",
-          "700": "baae80f0",
-          "1500": "87198e3f",
-          "3000": "f9f82fe9"
-        }
+        "hash": "4ad85efc"
       },
       "tercera-federacion": {
         "slug": "tercera-federacion",
         "name": "Tercera Federación",
-        "hash": "db8e4bd2",
-        "sizes": {
-          "64": "233addce",
-          "128": "f2a12e6a",
-          "256": "a233fd6e",
-          "700": "33328baa",
-          "1500": "13aacbc8",
-          "3000": "3e2613d2"
-        }
+        "hash": "db8e4bd2"
       }
     },
     "clubs": {
@@ -92,771 +44,331 @@
         "slug": "barcelona",
         "name": "Barcelona",
         "hash": "9ee7ed85",
-        "league": "la-liga",
-        "sizes": {
-          "64": "d7afdc9c",
-          "128": "96371539",
-          "256": "481f5fb3",
-          "700": "470254ee",
-          "1500": "8e8b43a3",
-          "3000": "8adb226c"
-        }
+        "league": "la-liga"
       },
       "real-madrid": {
         "slug": "real-madrid",
         "name": "Real Madrid",
         "hash": "c97a476c",
-        "league": "la-liga",
-        "sizes": {
-          "64": "2ced5248",
-          "128": "01543084",
-          "256": "5ce15611",
-          "700": "81d3d699",
-          "1500": "e34f5ba5",
-          "3000": "d7fa4c0d"
-        }
+        "league": "la-liga"
       },
       "atletico-madrid": {
         "slug": "atletico-madrid",
         "name": "Atletico Madrid",
         "hash": "0e6714cc",
-        "league": "la-liga",
-        "sizes": {
-          "64": "4054aebd",
-          "128": "3303e043",
-          "256": "ba72e2cf",
-          "700": "2bb560a3",
-          "1500": "1acb70ea",
-          "3000": "3f57c980"
-        }
+        "league": "la-liga"
       },
       "sevilla": {
         "slug": "sevilla",
         "name": "Sevilla",
         "hash": "19d97463",
-        "league": "la-liga",
-        "sizes": {
-          "64": "5bf9b9af",
-          "128": "490bb7f1",
-          "256": "b741a6ce",
-          "700": "1e74eafa",
-          "1500": "f1a10bfd",
-          "3000": "7f1a16ee"
-        }
+        "league": "la-liga"
       },
       "valencia": {
         "slug": "valencia",
         "name": "Valencia",
         "hash": "e7b59fb6",
-        "league": "la-liga",
-        "sizes": {
-          "64": "eb0ef5ae",
-          "128": "ccd0a611",
-          "256": "f9d9eee2",
-          "700": "b55bb96d",
-          "1500": "410c19ea",
-          "3000": "847c8092"
-        }
+        "league": "la-liga"
       },
       "villarreal": {
         "slug": "villarreal",
         "name": "Villarreal",
         "hash": "dca647c8",
-        "league": "la-liga",
-        "sizes": {
-          "64": "db083e58",
-          "128": "97590bb0",
-          "256": "b0313369",
-          "700": "f47fae64",
-          "1500": "6ced8346",
-          "3000": "bd1fbaf8"
-        }
+        "league": "la-liga"
       },
       "real-betis": {
         "slug": "real-betis",
         "name": "Real Betis",
         "hash": "ff95aa03",
-        "league": "la-liga",
-        "sizes": {
-          "64": "10101b2a",
-          "128": "817bd93a",
-          "256": "96fdee2c",
-          "700": "ef36b590",
-          "1500": "ed508c3f",
-          "3000": "708981d1"
-        }
+        "league": "la-liga"
       },
       "real-sociedad": {
         "slug": "real-sociedad",
         "name": "Real Sociedad",
         "hash": "1fc4678b",
-        "league": "la-liga",
-        "sizes": {
-          "64": "fc5f4f2b",
-          "128": "9ea5ee9e",
-          "256": "501e3b1e",
-          "700": "ea69a441",
-          "1500": "7d3dbc7c",
-          "3000": "4688f60a"
-        }
+        "league": "la-liga"
       },
       "athletic-club": {
         "slug": "athletic-club",
         "name": "Athletic Club Bilbao",
         "hash": "7902b314",
-        "league": "la-liga",
-        "sizes": {
-          "64": "a232fcdb",
-          "128": "e63278cf",
-          "256": "e1bfba0c",
-          "700": "deef9dbe",
-          "1500": "ec38af57",
-          "3000": "1a766092"
-        }
+        "league": "la-liga"
       },
       "espanyol": {
         "slug": "espanyol",
         "name": "Espanyol",
         "hash": "4b49196a",
-        "league": "la-liga",
-        "sizes": {
-          "64": "3c923236",
-          "128": "a32b7693",
-          "256": "813c5e9a",
-          "700": "7c679962",
-          "1500": "f31c1354",
-          "3000": "687fd3df"
-        }
+        "league": "la-liga"
       },
       "celta": {
         "slug": "celta",
         "name": "Celta",
         "hash": "6e3dfd7a",
-        "league": "la-liga",
-        "sizes": {
-          "64": "c6be7917",
-          "128": "449958db",
-          "256": "37e88c80",
-          "700": "7c11481f",
-          "1500": "06769d38",
-          "3000": "241c983c"
-        }
+        "league": "la-liga"
       },
       "deportivo": {
         "slug": "deportivo",
         "name": "Deportivo Alavés",
         "hash": "3159aed6",
-        "league": "la-liga",
-        "sizes": {
-          "64": "8efae456",
-          "128": "0bb5f72b",
-          "256": "0a00d5ef",
-          "700": "91e07e66",
-          "1500": "b5f18973",
-          "3000": "998c98f3"
-        }
+        "league": "la-liga"
       },
       "deportivo-la-coruna": {
         "slug": "deportivo-la-coruna",
         "name": "Deportivo La Coruña",
         "hash": "2a147b0c",
-        "league": "la-liga",
-        "sizes": {
-          "64": "204da11c",
-          "128": "e357ed80",
-          "256": "dc2b61ed",
-          "700": "f221c9cc",
-          "1500": "ce79f115",
-          "3000": "838f067f"
-        }
+        "league": "la-liga"
       },
       "elche": {
         "slug": "elche",
         "name": "Elche",
         "hash": "544fba10",
-        "league": "la-liga",
-        "sizes": {
-          "64": "30c2c806",
-          "128": "b62a0fbb",
-          "256": "027b16d8",
-          "700": "991f1992",
-          "1500": "d494b9b9",
-          "3000": "6530d5b2"
-        }
+        "league": "la-liga"
       },
       "getafe": {
         "slug": "getafe",
         "name": "Getafe",
         "hash": "8b79883e",
-        "league": "la-liga",
-        "sizes": {
-          "64": "c9ab9614",
-          "128": "030b8f4e",
-          "256": "edd42c3d",
-          "700": "666dc9cd",
-          "1500": "5aed3f74",
-          "3000": "79cf974f"
-        }
+        "league": "la-liga"
       },
       "levante": {
         "slug": "levante",
         "name": "Levante",
         "hash": "1732f29f",
-        "league": "la-liga",
-        "sizes": {
-          "64": "f3c56ab5",
-          "128": "e4d141af",
-          "256": "f0f15e76",
-          "700": "6db495dc",
-          "1500": "55058f42",
-          "3000": "ee5dce71"
-        }
+        "league": "la-liga"
       },
       "malaga": {
         "slug": "malaga",
         "name": "Málaga",
         "hash": "b2a849e1",
-        "league": "la-liga",
-        "sizes": {
-          "64": "ffcfe6c7",
-          "128": "c61fb228",
-          "256": "87c4eb85",
-          "700": "4a2e3e7e",
-          "1500": "97c04d99",
-          "3000": "10daaab0"
-        }
+        "league": "la-liga"
       },
       "osasuna": {
         "slug": "osasuna",
         "name": "Osasuna",
         "hash": "44c61200",
-        "league": "la-liga",
-        "sizes": {
-          "64": "3bf45731",
-          "128": "6d3ce0bf",
-          "256": "c82eefd4",
-          "700": "393874cc",
-          "1500": "7f404bef",
-          "3000": "33b73a8e"
-        }
+        "league": "la-liga"
       },
       "racing": {
         "slug": "racing",
         "name": "Racing Santander",
         "hash": "0dcda955",
-        "league": "la-liga",
-        "sizes": {
-          "64": "eb40faa8",
-          "128": "c134762d",
-          "256": "0307d989",
-          "700": "0efdb15f",
-          "1500": "0672ac12",
-          "3000": "f17d2fce"
-        }
+        "league": "la-liga"
       },
       "rayo-vallecano": {
         "slug": "rayo-vallecano",
         "name": "Rayo Vallecano",
         "hash": "81658ded",
-        "league": "la-liga",
-        "sizes": {
-          "64": "ea807b80",
-          "128": "7dd31082",
-          "256": "01403ff8",
-          "700": "784b244d",
-          "1500": "4699fa09",
-          "3000": "3f6b2a1a"
-        }
+        "league": "la-liga"
       },
       "albacete": {
         "slug": "albacete",
         "name": "Albacete",
         "hash": "335c5ae5",
-        "league": "la-liga-2",
-        "sizes": {
-          "64": "1a09bd20",
-          "128": "2d970abe",
-          "256": "9db2efa8",
-          "700": "cecf177b",
-          "1500": "6a43625c",
-          "3000": "cc10d929"
-        }
+        "league": "la-liga-2"
       },
       "almeria": {
         "slug": "almeria",
         "name": "Almería",
         "hash": "e5122b03",
-        "league": "la-liga-2",
-        "sizes": {
-          "64": "eb8ea452",
-          "128": "33cea190",
-          "256": "035789c9",
-          "700": "52de5c43",
-          "1500": "dba31246",
-          "3000": "a40d1b68"
-        }
+        "league": "la-liga-2"
       },
       "burgos": {
         "slug": "burgos",
         "name": "Burgos CF",
         "hash": "64e32f72",
-        "league": "la-liga-2",
-        "sizes": {
-          "64": "511bd91a",
-          "128": "3bf7ccca",
-          "256": "3c76e85e",
-          "700": "7ba4a05c",
-          "1500": "652f6c7f",
-          "3000": "9cd0235e"
-        }
+        "league": "la-liga-2"
       },
       "cadiz": {
         "slug": "cadiz",
         "name": "Cádiz CF",
         "hash": "cb405cb2",
-        "league": "la-liga-2",
-        "sizes": {
-          "64": "fdf257af",
-          "128": "728d67cb",
-          "256": "7a92622e",
-          "700": "301f5df2",
-          "1500": "a6a140a3",
-          "3000": "6ccf636d"
-        }
+        "league": "la-liga-2"
       },
       "castellon": {
         "slug": "castellon",
         "name": "Castellón",
         "hash": "f3b2d32f",
-        "league": "la-liga-2",
-        "sizes": {
-          "64": "eb62f4ca",
-          "128": "4bf7aef0",
-          "256": "1255e5c9",
-          "700": "79bbac13",
-          "1500": "2b2ad15d",
-          "3000": "0b715f65"
-        }
+        "league": "la-liga-2"
       },
       "ceuta": {
         "slug": "ceuta",
         "name": "Ceuta",
         "hash": "f3027f8d",
-        "league": "la-liga-2",
-        "sizes": {
-          "64": "20a6c69a",
-          "128": "f44c576e",
-          "256": "8d6d19eb",
-          "700": "a195364b",
-          "1500": "06861107",
-          "3000": "3fae0aee"
-        }
+        "league": "la-liga-2"
       },
       "cordoba": {
         "slug": "cordoba",
         "name": "Córdoba",
         "hash": "33ef49b8",
-        "league": "la-liga-2",
-        "sizes": {
-          "64": "68fc7744",
-          "128": "ead1400e",
-          "256": "669c976a",
-          "700": "5f96fa9d",
-          "1500": "d6851ced",
-          "3000": "c53eca48"
-        }
+        "league": "la-liga-2"
       },
       "eibar": {
         "slug": "eibar",
         "name": "Eibar",
         "hash": "a2adb79a",
-        "league": "la-liga-2",
-        "sizes": {
-          "64": "334990c3",
-          "128": "32cbda00",
-          "256": "fb420260",
-          "700": "991c5ffa",
-          "1500": "174ec159",
-          "3000": "36f2bbff"
-        }
+        "league": "la-liga-2"
       },
       "fc-andorra": {
         "slug": "fc-andorra",
         "name": "FC Andorra",
         "hash": "ad6f34ea",
-        "league": "la-liga-2",
-        "sizes": {
-          "64": "2d86d24c",
-          "128": "457a456c",
-          "256": "51701a2f",
-          "700": "76cc0487",
-          "1500": "19d884cd",
-          "3000": "61f0331b"
-        }
+        "league": "la-liga-2"
       },
       "girona": {
         "slug": "girona",
         "name": "Girona",
         "hash": "b8c3c83a",
-        "league": "la-liga-2",
-        "sizes": {
-          "64": "80722f14",
-          "128": "3c4f8d68",
-          "256": "14b919ce",
-          "700": "bd4a7faa",
-          "1500": "c049a8f9",
-          "3000": "90339187"
-        }
+        "league": "la-liga-2"
       },
       "granada": {
         "slug": "granada",
         "name": "Granada",
         "hash": "68131c14",
-        "league": "la-liga-2",
-        "sizes": {
-          "64": "9b7128d3",
-          "128": "56677879",
-          "256": "041e574a",
-          "700": "d3a66ec5",
-          "1500": "a7f767e8",
-          "3000": "086f4c2c"
-        }
+        "league": "la-liga-2"
       },
       "las-palmas": {
         "slug": "las-palmas",
         "name": "Las Palmas",
         "hash": "4dc6ab53",
-        "league": "la-liga-2",
-        "sizes": {
-          "64": "ff8a71a8",
-          "128": "f56ee790",
-          "256": "61c92246",
-          "700": "1772a616",
-          "1500": "bb08f33f",
-          "3000": "3756dc7b"
-        }
+        "league": "la-liga-2"
       },
       "leganes": {
         "slug": "leganes",
         "name": "Leganés",
         "hash": "994c6e1e",
-        "league": "la-liga-2",
-        "sizes": {
-          "64": "c159ec72",
-          "128": "4a410a57",
-          "256": "8892e6af",
-          "700": "4cbb7429",
-          "1500": "c9dbb630",
-          "3000": "20c555c8"
-        }
+        "league": "la-liga-2"
       },
       "mallorca": {
         "slug": "mallorca",
         "name": "Mallorca",
         "hash": "0dc0d2c6",
-        "league": "la-liga-2",
-        "sizes": {
-          "64": "9aed64ef",
-          "128": "b58cef25",
-          "256": "d244a18a",
-          "700": "5c8d8dfe",
-          "1500": "1a826f5a",
-          "3000": "1168bc16"
-        }
+        "league": "la-liga-2"
       },
       "oviedo": {
         "slug": "oviedo",
         "name": "Oviedo",
         "hash": "201fb999",
-        "league": "la-liga-2",
-        "sizes": {
-          "64": "165a9747",
-          "128": "a262172c",
-          "256": "d7b26c52",
-          "700": "f158f5bd",
-          "1500": "46d87170",
-          "3000": "fc44dea4"
-        }
+        "league": "la-liga-2"
       },
       "sporting-gijon": {
         "slug": "sporting-gijon",
         "name": "Sporting Gijón",
         "hash": "f20304c6",
-        "league": "la-liga-2",
-        "sizes": {
-          "64": "23aa5612",
-          "128": "c3814eb7",
-          "256": "c5cea7ea",
-          "700": "0f1df40f",
-          "1500": "9a56af7b",
-          "3000": "a6a0c77f"
-        }
+        "league": "la-liga-2"
       },
       "tenerife": {
         "slug": "tenerife",
         "name": "Tenerife",
         "hash": "21185f77",
-        "league": "la-liga-2",
-        "sizes": {
-          "64": "ab50f66a",
-          "128": "0d4e4939",
-          "256": "37049330",
-          "700": "a8c9cf24",
-          "1500": "552a1382",
-          "3000": "018c7f2c"
-        }
+        "league": "la-liga-2"
       },
       "valladolid": {
         "slug": "valladolid",
         "name": "Real Valladolid",
         "hash": "9953d522",
-        "league": "la-liga-2",
-        "sizes": {
-          "64": "a6c3eb01",
-          "128": "afccd08b",
-          "256": "077e0c97",
-          "700": "1aca82aa",
-          "1500": "7faaf1d5",
-          "3000": "5bb13a4c"
-        }
+        "league": "la-liga-2"
       },
       "sabadell": {
         "slug": "sabadell",
         "name": "Sabadell",
         "hash": "7d6c0d34",
-        "league": "la-liga-2",
-        "sizes": {
-          "64": "bf421e53",
-          "128": "1acf29ee",
-          "256": "3358f905",
-          "700": "a42318da",
-          "1500": "be212728",
-          "3000": "f2eae556"
-        }
+        "league": "la-liga-2"
       },
       "eldense": {
         "slug": "eldense",
         "name": "CD Eldense",
         "hash": "4806e787",
-        "league": "la-liga-2",
-        "sizes": {
-          "64": "70f4e1e3",
-          "128": "30430120",
-          "256": "705cd0a6",
-          "700": "2505968b",
-          "1500": "258a6227",
-          "3000": "e4a6bcad"
-        }
+        "league": "la-liga-2"
       },
       "alcorcon": {
         "slug": "alcorcon",
         "name": "Alcorcón",
         "hash": "f216ddad",
-        "league": "primera-federacion",
-        "sizes": {
-          "64": "10c15602",
-          "128": "758ab247",
-          "256": "b211eb76",
-          "700": "d89012ea",
-          "1500": "aaa014bc",
-          "3000": "9e0a87fa"
-        }
+        "league": "primera-federacion"
       },
       "barakaldo": {
         "slug": "barakaldo",
         "name": "Barakaldo",
         "hash": "6dde9afa",
-        "league": "primera-federacion",
-        "sizes": {
-          "64": "139df34d",
-          "128": "bebce9db",
-          "256": "e8ff63cc",
-          "700": "24ef1f1f",
-          "1500": "5a5e29a8",
-          "3000": "91452c9d"
-        }
+        "league": "primera-federacion"
       },
       "cacereno": {
         "slug": "cacereno",
         "name": "Cacereño",
         "hash": "63027a75",
-        "league": "primera-federacion",
-        "sizes": {
-          "64": "85dad86f",
-          "128": "e826ec3c",
-          "256": "8a1b801f",
-          "700": "7aaeb792",
-          "1500": "a040f086",
-          "3000": "b42d407a"
-        }
+        "league": "primera-federacion"
       },
       "cultural-leonesa": {
         "slug": "cultural-leonesa",
         "name": "Cultural Leonesa",
         "hash": "1d712ee5",
-        "league": "primera-federacion",
-        "sizes": {
-          "64": "c4db1054",
-          "128": "0f228bcf",
-          "256": "81a5e9c3",
-          "700": "1c457059",
-          "1500": "c9a74f80",
-          "3000": "5998e178"
-        }
+        "league": "primera-federacion"
       },
       "hercules": {
         "slug": "hercules",
         "name": "Hércules",
         "hash": "70820446",
-        "league": "primera-federacion",
-        "sizes": {
-          "64": "3e29e896",
-          "128": "f81ab6c8",
-          "256": "47caae48",
-          "700": "ecddde13",
-          "1500": "2142afb4",
-          "3000": "9f273bea"
-        }
+        "league": "primera-federacion"
       },
       "huesca": {
         "slug": "huesca",
         "name": "Huesca",
         "hash": "24001649",
-        "league": "primera-federacion",
-        "sizes": {
-          "64": "e9e151fc",
-          "128": "34817f2a",
-          "256": "df527cba",
-          "700": "7fa36b5d",
-          "1500": "3c6bafbc",
-          "3000": "4bb1d908"
-        }
+        "league": "primera-federacion"
       },
       "lugo": {
         "slug": "lugo",
         "name": "Lugo",
         "hash": "2825f6dd",
-        "league": "primera-federacion",
-        "sizes": {
-          "64": "6584d9e4",
-          "128": "3b8a7b14",
-          "256": "8f24f66e",
-          "700": "bd39375c",
-          "1500": "cc696e6b",
-          "3000": "5e5dd035"
-        }
+        "league": "primera-federacion"
       },
       "mirandes": {
         "slug": "mirandes",
         "name": "Mirandés",
         "hash": "4ee1f0f3",
-        "league": "primera-federacion",
-        "sizes": {
-          "64": "188cf11c",
-          "128": "63ecdddf",
-          "256": "18fc2133",
-          "700": "4e0f57bf",
-          "1500": "40b91a76",
-          "3000": "d90d5ed7"
-        }
+        "league": "primera-federacion"
       },
       "ponferradina": {
         "slug": "ponferradina",
         "name": "Ponferradina",
         "hash": "6b49fa83",
-        "league": "primera-federacion",
-        "sizes": {
-          "64": "1796086c",
-          "128": "6d8c39c0",
-          "256": "918e7be3",
-          "700": "070deb5c",
-          "1500": "3217df9c",
-          "3000": "1d1afdf4"
-        }
+        "league": "primera-federacion"
       },
       "pontevedra-cf": {
         "slug": "pontevedra-cf",
         "name": "Pontevedra CF",
         "hash": "c9ed0335",
-        "league": "primera-federacion",
-        "sizes": {
-          "64": "9ca84b92",
-          "128": "a1063c2f",
-          "256": "93ad5804",
-          "700": "34bde7a8",
-          "1500": "a8e6b5d4",
-          "3000": "fa24ba7c"
-        }
+        "league": "primera-federacion"
       },
       "racing-club-ferrol": {
         "slug": "racing-club-ferrol",
         "name": "Racing Club Ferrol",
         "hash": "2fd51ace",
-        "league": "primera-federacion",
-        "sizes": {
-          "64": "1a791d07",
-          "128": "fabe9a23",
-          "256": "6d69e693",
-          "700": "11f10111",
-          "1500": "87219a25",
-          "3000": "47a3e075"
-        }
+        "league": "primera-federacion"
       },
       "real-aviles-industrial": {
         "slug": "real-aviles-industrial",
         "name": "Real Avilés Industrial",
         "hash": "d3368032",
-        "league": "primera-federacion",
-        "sizes": {
-          "64": "5cd3829f",
-          "128": "1cae1820",
-          "256": "efa099b7",
-          "700": "fa011712",
-          "1500": "14f51557",
-          "3000": "484c348b"
-        }
+        "league": "primera-federacion"
       },
       "ad-merida": {
         "slug": "ad-merida",
         "name": "AD Mérida",
         "hash": "2fa2c784",
-        "league": "primera-federacion",
-        "sizes": {
-          "64": "1dd9288b",
-          "128": "a27ba4b2",
-          "256": "532cd53e",
-          "700": "acefc1f6",
-          "1500": "5a400571",
-          "3000": "7b082567"
-        }
+        "league": "primera-federacion"
       },
       "arenas-club": {
         "slug": "arenas-club",
         "name": "Arenas Club",
         "hash": "41e8daa8",
-        "league": "primera-federacion",
-        "sizes": {
-          "64": "a84542f3",
-          "128": "656b17ef",
-          "256": "d6f03a69",
-          "700": "ee378b36",
-          "1500": "f01ddcd3",
-          "3000": "353b54c9"
-        }
+        "league": "primera-federacion"
       },
       "unionistas-de-salamanca": {
         "slug": "unionistas-de-salamanca",
         "name": "Unionistas de Salamanca CF",
         "hash": "b5046006",
-        "league": "primera-federacion",
-        "sizes": {
-          "64": "a80d6758",
-          "128": "ffc814e5",
-          "256": "a1ed3c4a",
-          "700": "01ec9b69",
-          "1500": "7edfbbc9",
-          "3000": "82fcbd65"
-        }
+        "league": "primera-federacion"
       },
       "real-jaen-cf": {
         "slug": "real-jaen-cf",
@@ -868,1135 +380,487 @@
         "slug": "zamora",
         "name": "Zamora",
         "hash": "b13494e3",
-        "league": "primera-federacion",
-        "sizes": {
-          "64": "f590be06",
-          "128": "658a6578",
-          "256": "89077dfb",
-          "700": "f4d98fba",
-          "1500": "02aa68f4",
-          "3000": "ab36c2f1"
-        }
+        "league": "primera-federacion"
       },
       "zaragoza": {
         "slug": "zaragoza",
         "name": "Real Zaragoza",
         "hash": "966d5396",
-        "league": "primera-federacion",
-        "sizes": {
-          "64": "bb1348d7",
-          "128": "0bdfd320",
-          "256": "9f833698",
-          "700": "e5f827cd",
-          "1500": "2221edb0",
-          "3000": "7098a027"
-        }
+        "league": "primera-federacion"
       },
       "ce-europa": {
         "slug": "ce-europa",
         "name": "CE Europa",
         "hash": "0cd7fddd",
-        "league": "primera-federacion",
-        "sizes": {
-          "64": "83c79448",
-          "128": "99293c4e",
-          "256": "356a77f0",
-          "700": "9e82674a",
-          "1500": "0c4e1108",
-          "3000": "764d292d"
-        }
+        "league": "primera-federacion"
       },
       "murcia": {
         "slug": "murcia",
         "name": "Real Murcia",
         "hash": "3adcc9f0",
-        "league": "primera-federacion",
-        "sizes": {
-          "64": "93787447",
-          "128": "ca09c2d7",
-          "256": "e3e0d247",
-          "700": "278b6def",
-          "1500": "86d5b1eb",
-          "3000": "b7304df2"
-        }
+        "league": "primera-federacion"
       },
       "teruel": {
         "slug": "teruel",
         "name": "Teruel",
         "hash": "37ed2893",
-        "league": "primera-federacion",
-        "sizes": {
-          "64": "94f14a9b",
-          "128": "200d4032",
-          "256": "5fde5f6a",
-          "700": "a036ab4b",
-          "1500": "a76ebde7",
-          "3000": "a9531a33"
-        }
+        "league": "primera-federacion"
       },
       "fc-cartagena": {
         "slug": "fc-cartagena",
         "name": "FC Cartagena",
         "hash": "55c34435",
-        "league": "primera-federacion",
-        "sizes": {
-          "64": "38aede85",
-          "128": "44f5798e",
-          "256": "d6c0324b",
-          "700": "bae00491",
-          "1500": "44e546e4",
-          "3000": "52154e79"
-        }
+        "league": "primera-federacion"
       },
       "algeciras": {
         "slug": "algeciras",
         "name": "Algeciras",
         "hash": "9bb2744d",
-        "league": "primera-federacion",
-        "sizes": {
-          "64": "ff831d2f",
-          "128": "b26e1d0e",
-          "256": "6b0ae9db",
-          "700": "763447a1",
-          "1500": "e2785085",
-          "3000": "ad5ea24e"
-        }
+        "league": "primera-federacion"
       },
       "antequera": {
         "slug": "antequera",
         "name": "Antequera",
         "hash": "7983c299",
-        "league": "primera-federacion",
-        "sizes": {
-          "64": "8fe7adbd",
-          "128": "e669065d",
-          "256": "fffd27e7",
-          "700": "32456f70",
-          "1500": "0d4017f0",
-          "3000": "e9014ed1"
-        }
+        "league": "primera-federacion"
       },
       "gimnastic-de-tarragona": {
         "slug": "gimnastic-de-tarragona",
         "name": "Gimnàstic de Tarragona",
         "hash": "678219bf",
-        "league": "primera-federacion",
-        "sizes": {
-          "64": "3a2717e4",
-          "128": "2a06a47f",
-          "256": "9039cd65",
-          "700": "0fbd4ac3",
-          "1500": "c8656296",
-          "3000": "e3249355"
-        }
+        "league": "primera-federacion"
       },
       "ud-ibiza": {
         "slug": "ud-ibiza",
         "name": "UD Ibiza",
         "hash": "00658e46",
-        "league": "primera-federacion",
-        "sizes": {
-          "64": "a1e42698",
-          "128": "d7429b19",
-          "256": "c6881fd7",
-          "700": "f334a6de",
-          "1500": "79f0292d",
-          "3000": "1db8dfbb"
-        }
+        "league": "primera-federacion"
       },
       "juventud-torremolinos": {
         "slug": "juventud-torremolinos",
         "name": "Juventud Torremolinos",
         "hash": "dce27490",
-        "league": "primera-federacion",
-        "sizes": {
-          "64": "eef025f9",
-          "128": "3892eb21",
-          "256": "b491759d",
-          "700": "927d582a",
-          "1500": "13df461e",
-          "3000": "d23e4d64"
-        }
+        "league": "primera-federacion"
       },
       "ud-ourense": {
         "slug": "ud-ourense",
         "name": "UD Ourense",
         "hash": "d7044740",
-        "league": "primera-federacion",
-        "sizes": {
-          "64": "6445b652",
-          "128": "54afb519",
-          "256": "9487d8b6",
-          "700": "81d4ce0d",
-          "1500": "415467ed",
-          "3000": "13fd61d7"
-        }
+        "league": "primera-federacion"
       },
       "real-union": {
         "slug": "real-union",
         "name": "Real Unión",
         "hash": "acbfb81d",
-        "league": "primera-federacion",
-        "sizes": {
-          "64": "d3cb72ad",
-          "128": "868069de",
-          "256": "b80acaf7",
-          "700": "b1d534d0",
-          "1500": "aa9b8d71",
-          "3000": "661a9089"
-        }
+        "league": "primera-federacion"
       },
       "ud-logrones": {
         "slug": "ud-logrones",
         "name": "UD Logroñés",
         "hash": "3a7b958c",
-        "league": "primera-federacion",
-        "sizes": {
-          "64": "f13f7653",
-          "128": "cae8f553",
-          "256": "f0f36d8b",
-          "700": "4a563327",
-          "1500": "073af726",
-          "3000": "3f282138"
-        }
+        "league": "primera-federacion"
       },
       "cd-coria": {
         "slug": "cd-coria",
         "name": "CD Coria",
         "hash": "f0ad828d",
-        "league": "primera-federacion",
-        "sizes": {
-          "64": "23f0c115",
-          "128": "c8319045",
-          "256": "8ce3a7aa",
-          "700": "9df72c8b",
-          "1500": "34130ef7",
-          "3000": "ec13a1e4"
-        }
+        "league": "primera-federacion"
       },
       "cd-extremadura": {
         "slug": "cd-extremadura",
         "name": "CD Extremadura",
         "hash": "acfdc3e0",
-        "league": "primera-federacion",
-        "sizes": {
-          "64": "b6536f1b",
-          "128": "29629d6c",
-          "256": "b6c91dda",
-          "700": "c811e1a0",
-          "1500": "73f45838",
-          "3000": "b586bde7"
-        }
+        "league": "primera-federacion"
       },
       "aguilas-fc": {
         "slug": "aguilas-fc",
         "name": "Águilas FC",
         "hash": "1a2727aa",
-        "league": "primera-federacion",
-        "sizes": {
-          "64": "3ea3538a",
-          "128": "ba80b8dd",
-          "256": "e24bf9e0",
-          "700": "6f6cef43",
-          "1500": "b358b769",
-          "3000": "07e65fc2"
-        }
+        "league": "primera-federacion"
       },
       "rayo-majadahonda": {
         "slug": "rayo-majadahonda",
         "name": "Rayo Majadahonda",
         "hash": "d26fb41f",
-        "league": "primera-federacion",
-        "sizes": {
-          "64": "166cb88b",
-          "128": "13bfd4f8",
-          "256": "ab6ea3df",
-          "700": "87affbbc",
-          "1500": "785afc75",
-          "3000": "3bd26626"
-        }
+        "league": "primera-federacion"
       },
       "sant-andreu": {
         "slug": "sant-andreu",
         "name": "UE Sant Andreu",
         "hash": "53cb0765",
-        "league": "primera-federacion",
-        "sizes": {
-          "64": "68e10e84",
-          "128": "23c282d1",
-          "256": "2d022d57",
-          "700": "ba13ec4e",
-          "1500": "44409994",
-          "3000": "9f05e5b6"
-        }
+        "league": "primera-federacion"
       },
       "sevilla-atletico": {
         "slug": "sevilla-atletico",
         "name": "Sevilla Atletico",
         "hash": "b963afff",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "cf8e8668",
-          "128": "8151297f",
-          "256": "2951a1f5",
-          "700": "ad9bf13e",
-          "1500": "8053e410",
-          "3000": "923bd905"
-        }
+        "league": "segunda-federacion"
       },
       "amorebieta": {
         "slug": "amorebieta",
         "name": "Amorebieta",
         "hash": "aed6d36b",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "775b357f",
-          "128": "4277d7d3",
-          "256": "9dd7089a",
-          "700": "16f2aa0f",
-          "1500": "5dafab40",
-          "3000": "2a92ebe6"
-        }
+        "league": "segunda-federacion"
       },
       "cd-tudelano": {
         "slug": "cd-tudelano",
         "name": "CD Tudelano",
         "hash": "daf4d92c",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "0d94224a",
-          "128": "0d160988",
-          "256": "38c24d26",
-          "700": "67f84c5c",
-          "1500": "9ac90d47",
-          "3000": "d99ef6fe"
-        }
+        "league": "segunda-federacion"
       },
       "logrones": {
         "slug": "logrones",
         "name": "SD Logroñés",
         "hash": "e5808368",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "d3b1d41f",
-          "128": "99c51c5b",
-          "256": "0508be30",
-          "700": "55dd72db",
-          "1500": "1649833d",
-          "3000": "46e8f007"
-        }
+        "league": "segunda-federacion"
       },
       "numancia": {
         "slug": "numancia",
         "name": "Numancia",
         "hash": "9a2bb2ce",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "6164be87",
-          "128": "0b89d892",
-          "256": "b6caf9e0",
-          "700": "b09a1e2c",
-          "1500": "0e8901fa",
-          "3000": "13170398"
-        }
+        "league": "segunda-federacion"
       },
       "orihuela-cf": {
         "slug": "orihuela-cf",
         "name": "Orihuela CF",
         "hash": "1284206c",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "de51b93b",
-          "128": "c39eaabe",
-          "256": "9b5b33da",
-          "700": "2b4c2399",
-          "1500": "2f897b3d",
-          "3000": "477dafe9"
-        }
+        "league": "segunda-federacion"
       },
       "ourense-cf": {
         "slug": "ourense-cf",
         "name": "Ourense CF",
         "hash": "e6bf824a",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "c0b0e8a6",
-          "128": "05dd6d20",
-          "256": "ad853db4",
-          "700": "919f946a",
-          "1500": "f5a10986",
-          "3000": "8861f5c3"
-        }
+        "league": "segunda-federacion"
       },
       "cf-talavera-de-la-reina": {
         "slug": "cf-talavera-de-la-reina",
         "name": "CF Talavera de la Reina",
         "hash": "b645a4b5",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "ba1295bc",
-          "128": "c046369f",
-          "256": "30769e50",
-          "700": "0d33a0b4",
-          "1500": "e3f94bcc",
-          "3000": "6575b7bf"
-        }
+        "league": "segunda-federacion"
       },
       "cd-arenteiro": {
         "slug": "cd-arenteiro",
         "name": "CD Arenteiro",
         "hash": "76a45c80",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "fd8b4e8b",
-          "128": "5e41aea0",
-          "256": "af537779",
-          "700": "dd665256",
-          "1500": "a4f4293b",
-          "3000": "a8c38e3c"
-        }
+        "league": "segunda-federacion"
       },
       "cd-guadalajara": {
         "slug": "cd-guadalajara",
         "name": "CD Guadalajara",
         "hash": "80eeccc8",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "f5fc6eff",
-          "128": "4a81d31b",
-          "256": "f9cb2f3e",
-          "700": "4791ba19",
-          "1500": "f33bddad",
-          "3000": "7ed9f09c"
-        }
+        "league": "segunda-federacion"
       },
       "ud-marbella": {
         "slug": "ud-marbella",
         "name": "UD Marbella",
         "hash": "913560fa",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "6717e1e2",
-          "128": "b9d7db37",
-          "256": "3b630e25",
-          "700": "584996d8",
-          "1500": "e261582c",
-          "3000": "da4f9782"
-        }
+        "league": "segunda-federacion"
       },
       "yeclano": {
         "slug": "yeclano",
         "name": "Yeclano",
         "hash": "50a2a087",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "c7fed189",
-          "128": "7e11e5c2",
-          "256": "58c4c36f",
-          "700": "70e9aa84",
-          "1500": "70da3584",
-          "3000": "ff0df858"
-        }
+        "league": "segunda-federacion"
       },
       "tarazona": {
         "slug": "tarazona",
         "name": "Tarazona",
         "hash": "c3dd6668",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "1bb2a8c2",
-          "128": "7ebb6795",
-          "256": "5dcfb1bc",
-          "700": "5574b1ff",
-          "1500": "363d5954",
-          "3000": "5e719e05"
-        }
+        "league": "segunda-federacion"
       },
       "atletico-sanluqueno": {
         "slug": "atletico-sanluqueno",
         "name": "Atlético Sanluqueño",
         "hash": "9ecaf593",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "303a5a27",
-          "128": "12b34c34",
-          "256": "35b325a4",
-          "700": "1a1530ac",
-          "1500": "aea67955",
-          "3000": "cc40ca56"
-        }
+        "league": "segunda-federacion"
       },
       "coruxo": {
         "slug": "coruxo",
         "name": "Coruxo",
         "hash": "1623b26a",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "4a8714a6",
-          "128": "bbe7b37b",
-          "256": "035f56c7",
-          "700": "36883d2f",
-          "1500": "747e554f",
-          "3000": "b625e0c9"
-        }
+        "league": "segunda-federacion"
       },
       "atletico-astorga": {
         "slug": "atletico-astorga",
         "name": "Atlético Astorga",
         "hash": "033adf6d",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "9410dbc6",
-          "128": "4b86392c",
-          "256": "f0f97aa3",
-          "700": "e47af6fa",
-          "1500": "e5e75815",
-          "3000": "1b681206"
-        }
+        "league": "segunda-federacion"
       },
       "gimnastica-segoviana": {
         "slug": "gimnastica-segoviana",
         "name": "Gimnástica Segoviana",
         "hash": "4c082921",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "f5fb7079",
-          "128": "a9884cc5",
-          "256": "a4b78495",
-          "700": "08bfd2df",
-          "1500": "7e23be74",
-          "3000": "b606d274"
-        }
+        "league": "segunda-federacion"
       },
       "marino-de-luanco": {
         "slug": "marino-de-luanco",
         "name": "Marino de Luanco",
         "hash": "5f8e23f8",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "1c1c74ff",
-          "128": "7dc6b343",
-          "256": "9a9d6f03",
-          "700": "adfef24d",
-          "1500": "d5fc9c67",
-          "3000": "8bb82240"
-        }
+        "league": "segunda-federacion"
       },
       "real-avila": {
         "slug": "real-avila",
         "name": "Real Ávila",
         "hash": "04db9a53",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "db8fd68e",
-          "128": "085d903f",
-          "256": "ca8aa322",
-          "700": "b7d21464",
-          "1500": "37ef485c",
-          "3000": "92b52666"
-        }
+        "league": "segunda-federacion"
       },
       "bergantinos-cf": {
         "slug": "bergantinos-cf",
         "name": "Bergantiños CF",
         "hash": "ac8e868d",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "fabbf0da",
-          "128": "f7b24f78",
-          "256": "8022aaf0",
-          "700": "65c4cd00",
-          "1500": "3261aea0",
-          "3000": "b871ddd4"
-        }
+        "league": "segunda-federacion"
       },
       "cd-basconia": {
         "slug": "cd-basconia",
         "name": "CD Basconia",
         "hash": "c4e55ccc",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "d4ac29ce",
-          "128": "3ba16c33",
-          "256": "5213fcbd",
-          "700": "d2c5979d",
-          "1500": "4df60b4d",
-          "3000": "9b850b8e"
-        }
+        "league": "segunda-federacion"
       },
       "utebo": {
         "slug": "utebo",
         "name": "Utebo",
         "hash": "628e054d",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "b1781b26",
-          "128": "51988ae0",
-          "256": "caa9205a",
-          "700": "75babcfb",
-          "1500": "5753e3f2",
-          "3000": "c1df6c54"
-        }
+        "league": "segunda-federacion"
       },
       "sd-gernika": {
         "slug": "sd-gernika",
         "name": "SD Gernika",
         "hash": "0b35b83f",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "2ff6a7c1",
-          "128": "1b0ed07c",
-          "256": "f6e8065d",
-          "700": "c85ef97b",
-          "1500": "2f8540db",
-          "3000": "4a47fd14"
-        }
+        "league": "segunda-federacion"
       },
       "cd-ebro": {
         "slug": "cd-ebro",
         "name": "CD Ebro",
         "hash": "0409453d",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "a13b6fd8",
-          "128": "98549684",
-          "256": "af42983c",
-          "700": "344b5d12",
-          "1500": "360b81a1",
-          "3000": "8ae12275"
-        }
+        "league": "segunda-federacion"
       },
       "naxara": {
         "slug": "naxara",
         "name": "Náxara CD",
         "hash": "2fc99758",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "d633cdd2",
-          "128": "e06e2820",
-          "256": "b91b0e8e",
-          "700": "98d31e59",
-          "1500": "2fe657b2",
-          "3000": "3816f88c"
-        }
+        "league": "segunda-federacion"
       },
       "sestao-river": {
         "slug": "sestao-river",
         "name": "Sestao River",
         "hash": "b15bc703",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "8a7a0591",
-          "128": "fd7b5bf0",
-          "256": "18ece8ec",
-          "700": "caa0c470",
-          "1500": "8e9bb5d1",
-          "3000": "0457c448"
-        }
+        "league": "segunda-federacion"
       },
       "portugalete": {
         "slug": "portugalete",
         "name": "Portugalete",
         "hash": "d5af92a3",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "f2e54a46",
-          "128": "c8c96fb6",
-          "256": "68490ec0",
-          "700": "d008e7ea",
-          "1500": "92836832",
-          "3000": "18c54fa9"
-        }
+        "league": "segunda-federacion"
       },
       "sd-compostela": {
         "slug": "sd-compostela",
         "name": "SD Compostela",
         "hash": "1cdca830",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "59a4e878",
-          "128": "3788dcad",
-          "256": "ce17fab8",
-          "700": "b8facbc1",
-          "1500": "99c1ced3",
-          "3000": "5ed35cad"
-        }
+        "league": "segunda-federacion"
       },
       "gimnastica-torrelavega": {
         "slug": "gimnastica-torrelavega",
         "name": "Gimnástica Torrelavega",
         "hash": "afb2254e",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "4321840a",
-          "128": "81dec16e",
-          "256": "f6005633",
-          "700": "daae303b",
-          "1500": "db4294c5",
-          "3000": "1c39f0ee"
-        }
+        "league": "segunda-federacion"
       },
       "arosa-sc": {
         "slug": "arosa-sc",
         "name": "Arosa SC",
         "hash": "b926a628",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "84d723d7",
-          "128": "2c4d2eb6",
-          "256": "4475d221",
-          "700": "bd702af5",
-          "1500": "5d508402",
-          "3000": "5b218efe"
-        }
+        "league": "segunda-federacion"
       },
       "ud-llanera": {
         "slug": "ud-llanera",
         "name": "UD Llanera",
         "hash": "4671031e",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "b8d12bb5",
-          "128": "878342d8",
-          "256": "a7cf5f1c",
-          "700": "d0b70a00",
-          "1500": "2f62e248",
-          "3000": "c461b0bc"
-        }
+        "league": "segunda-federacion"
       },
       "terrassa": {
         "slug": "terrassa",
         "name": "Terrassa",
         "hash": "642f729c",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "6d5ed016",
-          "128": "cc6fdf79",
-          "256": "d25d97ff",
-          "700": "54d4a67c",
-          "1500": "934e1d77",
-          "3000": "c4eab584"
-        }
+        "league": "segunda-federacion"
       },
       "reus-fc-reddis": {
         "slug": "reus-fc-reddis",
         "name": "Reus FC Reddis",
         "hash": "0310e42f",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "43e7977b",
-          "128": "0da30201",
-          "256": "00fc784e",
-          "700": "ddf3bc7c",
-          "1500": "892b32d9",
-          "3000": "75ab7443"
-        }
+        "league": "segunda-federacion"
       },
       "pena-sport": {
         "slug": "pena-sport",
         "name": "Peña Sport",
         "hash": "568b3cbe",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "ef31036a",
-          "128": "3e1121ff",
-          "256": "7ebc5f91",
-          "700": "6e1e869b",
-          "1500": "52198763",
-          "3000": "7e172ea9"
-        }
+        "league": "segunda-federacion"
       },
       "barbastro": {
         "slug": "barbastro",
         "name": "Barbastro",
         "hash": "5b183fdd",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "6c624721",
-          "128": "8d365a11",
-          "256": "b20a4369",
-          "700": "de25eb05",
-          "1500": "b5b424a8",
-          "3000": "64a76c65"
-        }
+        "league": "segunda-federacion"
       },
       "olot": {
         "slug": "olot",
         "name": "Olot",
         "hash": "5d487ea0",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "10e45c55",
-          "128": "6bd518a5",
-          "256": "4d038d41",
-          "700": "885ed475",
-          "1500": "03c2ec03",
-          "3000": "6a004223"
-        }
+        "league": "segunda-federacion"
       },
       "arnedo": {
         "slug": "arnedo",
         "name": "Arnedo",
         "hash": "36c4df66",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "c86fed0d",
-          "128": "b403ddb5",
-          "256": "8fde7bc1",
-          "700": "0d5ff131",
-          "1500": "ef51d6f9",
-          "3000": "08a6af6f"
-        }
+        "league": "segunda-federacion"
       },
       "manresa": {
         "slug": "manresa",
         "name": "Manresa",
         "hash": "9304d111",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "6c92878e",
-          "128": "e4a646ea",
-          "256": "f83f62b8",
-          "700": "a4097aeb",
-          "1500": "d5ab9877",
-          "3000": "4650456c"
-        }
+        "league": "segunda-federacion"
       },
       "alcoyano": {
         "slug": "alcoyano",
         "name": "Alcoyano",
         "hash": "bd440fdf",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "27646aca",
-          "128": "2d2c3dff",
-          "256": "8aad060a",
-          "700": "93f581ae",
-          "1500": "a85f9660",
-          "3000": "5e41f33d"
-        }
+        "league": "segunda-federacion"
       },
       "atletico-baleares": {
         "slug": "atletico-baleares",
         "name": "Atlético Baleares",
         "hash": "117ab4e5",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "0fb4511b",
-          "128": "a15f7577",
-          "256": "ec8ff34d",
-          "700": "51ab17f4",
-          "1500": "9c221b81",
-          "3000": "6797e44f"
-        }
+        "league": "segunda-federacion"
       },
       "cf-intercity": {
         "slug": "cf-intercity",
         "name": "CF Intercity",
         "hash": "abb3cdc0",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "df89911b",
-          "128": "b2c9eeff",
-          "256": "796a6447",
-          "700": "1b710da8",
-          "1500": "42d62160",
-          "3000": "c9ae2e48"
-        }
+        "league": "segunda-federacion"
       },
       "castellonense": {
         "slug": "castellonense",
         "name": "Castellonense",
         "hash": "f79df499",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "262a38f6",
-          "128": "3db87aba",
-          "256": "8df5f610",
-          "700": "43b4056c",
-          "1500": "259206fd",
-          "3000": "2e8b3975"
-        }
+        "league": "segunda-federacion"
       },
       "cd-cieza": {
         "slug": "cd-cieza",
         "name": "CD Cieza",
         "hash": "d6605b83",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "e24e6448",
-          "128": "6926e603",
-          "256": "c0d4bf46",
-          "700": "8168fd26",
-          "1500": "742c9e04",
-          "3000": "212ac990"
-        }
+        "league": "segunda-federacion"
       },
       "deportiva-minera": {
         "slug": "deportiva-minera",
         "name": "Deportiva Minera",
         "hash": "d89f147c",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "38613636",
-          "128": "d69032ae",
-          "256": "4e533204",
-          "700": "7e58e407",
-          "1500": "04683bea",
-          "3000": "80561ad7"
-        }
+        "league": "segunda-federacion"
       },
       "la-nucia": {
         "slug": "la-nucia",
         "name": "La Nucía",
         "hash": "0f3b146f",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "d62e2c63",
-          "128": "34edf0d2",
-          "256": "7090529a",
-          "700": "ada29236",
-          "1500": "36d86101",
-          "3000": "8d45c9e7"
-        }
+        "league": "segunda-federacion"
       },
       "la-union": {
         "slug": "la-union",
         "name": "La Unión",
         "hash": "57111ef0",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "d012b47e",
-          "128": "da7ee09d",
-          "256": "0ff7aa15",
-          "700": "00f3cb98",
-          "1500": "565cb008",
-          "3000": "4fe6133f"
-        }
+        "league": "segunda-federacion"
       },
       "lorca-deportiva": {
         "slug": "lorca-deportiva",
         "name": "Lorca Deportiva",
         "hash": "11f63c18",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "b24e02d0",
-          "128": "b1d220af",
-          "256": "80e744c6",
-          "700": "78a40024",
-          "1500": "5e4589d8",
-          "3000": "a7d97784"
-        }
+        "league": "segunda-federacion"
       },
       "pena-deportiva": {
         "slug": "pena-deportiva",
         "name": "Peña Deportiva",
         "hash": "b574baf9",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "b9a4b145",
-          "128": "b7c472db",
-          "256": "774b81d3",
-          "700": "4a860100",
-          "1500": "849179ea",
-          "3000": "d3947744"
-        }
+        "league": "segunda-federacion"
       },
       "poblense": {
         "slug": "poblense",
         "name": "Poblense",
         "hash": "57ac760b",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "77e34c87",
-          "128": "7878feca",
-          "256": "5a85f1bf",
-          "700": "fb9e823e",
-          "1500": "378a9377",
-          "3000": "345345e2"
-        }
+        "league": "segunda-federacion"
       },
       "ucam-murcia": {
         "slug": "ucam-murcia",
         "name": "UCAM Murcia",
         "hash": "1dfa5923",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "ebd076e7",
-          "128": "344391ab",
-          "256": "75e7dbbc",
-          "700": "888f567c",
-          "1500": "058841b4",
-          "3000": "cf8529bf"
-        }
+        "league": "segunda-federacion"
       },
       "atletico-central": {
         "slug": "atletico-central",
         "name": "Atlético Central",
         "hash": "2ae274ca",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "958ac6cd",
-          "128": "4bb043b9",
-          "256": "9cb22e6b",
-          "700": "549b521b",
-          "1500": "88faabee",
-          "3000": "fee5a4bc"
-        }
+        "league": "segunda-federacion"
       },
       "atletico-antoniano": {
         "slug": "atletico-antoniano",
         "name": "Atlético Antoniano",
         "hash": "3421e493",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "f90d35c8",
-          "128": "f826044f",
-          "256": "81a63847",
-          "700": "7b846aa7",
-          "1500": "e3d62a2b",
-          "3000": "95899419"
-        }
+        "league": "segunda-federacion"
       },
       "cd-atletico-paso": {
         "slug": "cd-atletico-paso",
         "name": "CD Atlético Paso",
         "hash": "0151909e",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "7a1f2ef3",
-          "128": "2feb6923",
-          "256": "1f40f918",
-          "700": "94b3d15b",
-          "1500": "dbe66cdc",
-          "3000": "ec10cdeb"
-        }
+        "league": "segunda-federacion"
       },
       "cd-badajoz": {
         "slug": "cd-badajoz",
         "name": "CD Badajoz",
         "hash": "a05dbc8b",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "3c622e57",
-          "128": "0b1d0920",
-          "256": "31f11221",
-          "700": "72b9e02b",
-          "1500": "3a3093e9",
-          "3000": "eddb4db2"
-        }
+        "league": "segunda-federacion"
       },
       "cd-estepona": {
         "slug": "cd-estepona",
         "name": "CD Estepona",
         "hash": "a7dc7d72",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "85a46704",
-          "128": "7859051b",
-          "256": "89be20d5",
-          "700": "60eea20f",
-          "1500": "5416835e",
-          "3000": "b5ccbd28"
-        }
+        "league": "segunda-federacion"
       },
       "cd-ciudad-de-lucena": {
         "slug": "cd-ciudad-de-lucena",
         "name": "CD Ciudad de Lucena",
         "hash": "b461b002",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "03b71053",
-          "128": "94388398",
-          "256": "8b4a61a1",
-          "700": "e0132440",
-          "1500": "b0c39b2a",
-          "3000": "9e3710d6"
-        }
+        "league": "segunda-federacion"
       },
       "cd-don-benito": {
         "slug": "cd-don-benito",
         "name": "CD Don Benito",
         "hash": "367329d6",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "1a5d083b",
-          "128": "93bf3ebd",
-          "256": "aadfd233",
-          "700": "018d6b9d",
-          "1500": "de48ca25",
-          "3000": "f72b8897"
-        }
+        "league": "segunda-federacion"
       },
       "linares-deportivo": {
         "slug": "linares-deportivo",
         "name": "Linares Deportivo",
         "hash": "f50950e7",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "d306b3db",
-          "128": "49fb6bdc",
-          "256": "783afd0f",
-          "700": "682097b4",
-          "1500": "4069a91a",
-          "3000": "02cfe1f3"
-        }
+        "league": "segunda-federacion"
       },
       "mijas-las-lagunas": {
         "slug": "mijas-las-lagunas",
         "name": "Mijas-Las Lagunas",
         "hash": "6f5489e7",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "50733e14",
-          "128": "6724f6c0",
-          "256": "7c1308bc",
-          "700": "49540783",
-          "1500": "f84c03ad",
-          "3000": "9fe27afd"
-        }
+        "league": "segunda-federacion"
       },
       "recreativo-huelva": {
         "slug": "recreativo-huelva",
         "name": "Recreativo de Huelva",
         "hash": "809e29b3",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "5f9e8a87",
-          "128": "a090dbd8",
-          "256": "49b14ec6",
-          "700": "aa5a989e",
-          "1500": "7f018ab5",
-          "3000": "a195630d"
-        }
+        "league": "segunda-federacion"
       },
       "ud-tamaraceite": {
         "slug": "ud-tamaraceite",
         "name": "UD Tamaraceite",
         "hash": "ed55cf49",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "0d0f088e",
-          "128": "e51b7815",
-          "256": "340df3d9",
-          "700": "a123cc1e",
-          "1500": "9e653884",
-          "3000": "5531c2d3"
-        }
+        "league": "segunda-federacion"
       },
       "xerez-cd": {
         "slug": "xerez-cd",
         "name": "Xerez CD",
         "hash": "d2280e86",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "aa06e6ba",
-          "128": "c3250c43",
-          "256": "8e3b2dda",
-          "700": "49be6c18",
-          "1500": "dbcac2bb",
-          "3000": "de3712d5"
-        }
+        "league": "segunda-federacion"
       },
       "atletico-tordesillas": {
         "slug": "atletico-tordesillas",
@@ -2008,491 +872,211 @@
         "slug": "cf-calamocha",
         "name": "CF Calamocha",
         "hash": "1a6c22f7",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "dddb1fe6",
-          "128": "3bebe4df",
-          "256": "19fd3347",
-          "700": "ca47f737",
-          "1500": "0961c660",
-          "3000": "5c10d69e"
-        }
+        "league": "segunda-federacion"
       },
       "calvo-sotelo-puertollano-cf": {
         "slug": "calvo-sotelo-puertollano-cf",
         "name": "Calvo Sotelo Puertollano CF",
         "hash": "0f0db5a5",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "140facae",
-          "128": "ecc73484",
-          "256": "17852937",
-          "700": "fe81ae1b",
-          "1500": "5b9ee8fa",
-          "3000": "525c8797"
-        }
+        "league": "segunda-federacion"
       },
       "ub-conquense": {
         "slug": "ub-conquense",
         "name": "UB Conquense",
         "hash": "2b7d4882",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "1bce581e",
-          "128": "9b5bf564",
-          "256": "a0dc8290",
-          "700": "c14c0d63",
-          "1500": "6939d942",
-          "3000": "10ecc131"
-        }
+        "league": "segunda-federacion"
       },
       "cda-navalcarnero": {
         "slug": "cda-navalcarnero",
         "name": "CDA Navalcarnero",
         "hash": "2569f699",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "c7deefc0",
-          "128": "beb7067b",
-          "256": "3bd5a0f7",
-          "700": "221bb323",
-          "1500": "a3fc3e82",
-          "3000": "ff05832e"
-        }
+        "league": "segunda-federacion"
       },
       "rsd-alcala": {
         "slug": "rsd-alcala",
         "name": "RSD Alcalá",
         "hash": "7dec50ea",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "10ad70a4",
-          "128": "b6ee2198",
-          "256": "7b4e5acc",
-          "700": "d094d1c4",
-          "1500": "6ed4ae67",
-          "3000": "6eec27e2"
-        }
+        "league": "segunda-federacion"
       },
       "ud-san-sebastian-de-los-reyes": {
         "slug": "ud-san-sebastian-de-los-reyes",
         "name": "UD San Sebastián de los Reyes",
         "hash": "79a394b4",
-        "league": "segunda-federacion",
-        "sizes": {
-          "64": "19cc7c29",
-          "128": "e1067233",
-          "256": "95fe0e90",
-          "700": "04376673",
-          "1500": "0e6959b3",
-          "3000": "16a49cfd"
-        }
+        "league": "segunda-federacion"
       },
       "copa-del-rey": {
         "slug": "copa-del-rey",
         "name": "Copa del Rey",
         "hash": "d48736b4",
-        "league": "",
-        "sizes": {
-          "64": "8304ab29",
-          "128": "f4159e1f",
-          "256": "1bc6178d",
-          "700": "a3ebbbe0",
-          "1500": "3a672b46",
-          "3000": "7c0f75d8"
-        }
+        "league": ""
       },
       "supercopa-de-espana": {
         "slug": "supercopa-de-espana",
         "name": "Supercopa de España",
         "hash": "1b9709b2",
-        "league": "",
-        "sizes": {
-          "64": "64556a99",
-          "128": "fc237706",
-          "256": "ff9ece6d",
-          "700": "9dd7781a",
-          "1500": "c434e515",
-          "3000": "7b34cc4e"
-        }
+        "league": ""
       },
       "badalona": {
         "slug": "badalona",
         "name": "Badalona",
         "hash": "09866a8a",
-        "league": "",
-        "sizes": {
-          "64": "6d26c452",
-          "128": "12cdd8dd",
-          "256": "a2518e05",
-          "700": "d3d93c41",
-          "1500": "f9556877",
-          "3000": "1f869779"
-        }
+        "league": ""
       },
       "club-lleida-esportiu": {
         "slug": "club-lleida-esportiu",
         "name": "Club Lleida Esportiu",
         "hash": "27fd891c",
-        "league": "",
-        "sizes": {
-          "64": "dcafaaa9",
-          "128": "e0363159",
-          "256": "bf0ee409",
-          "700": "b8b8fcc9",
-          "1500": "d45ec6df",
-          "3000": "529dc638"
-        }
+        "league": ""
       },
       "guijuelo": {
         "slug": "guijuelo",
         "name": "Guijuelo",
         "hash": "28c2de4a",
-        "league": "",
-        "sizes": {
-          "64": "f65f17db",
-          "128": "b8c369b1",
-          "256": "18b7e716",
-          "700": "9d93f7af",
-          "1500": "f31cfd3d",
-          "3000": "0d277628"
-        }
+        "league": ""
       },
       "l-hospitalet": {
         "slug": "l-hospitalet",
         "name": "L&#39;Hospitalet",
         "hash": "57ce2606",
-        "league": "",
-        "sizes": {
-          "64": "3b298476",
-          "128": "88b2c6ce",
-          "256": "30be7fcb",
-          "700": "7f35f262",
-          "1500": "eb504fcd",
-          "3000": "9904af25"
-        }
+        "league": ""
       },
       "salamanca-cf-uds-b": {
         "slug": "salamanca-cf-uds-b",
         "name": "Salamanca CF UDS B",
         "hash": "f0ee8c8f",
-        "league": "",
-        "sizes": {
-          "64": "d061d0af",
-          "128": "d8238513",
-          "256": "db010a52",
-          "700": "a0bd631c",
-          "1500": "c1aac725",
-          "3000": "51b6585e"
-        }
+        "league": ""
       },
       "cd-lealtad": {
         "slug": "cd-lealtad",
         "name": "CD Lealtad",
         "hash": "6b4b19f7",
-        "league": "",
-        "sizes": {
-          "64": "2e93c848",
-          "128": "0bb3b35a",
-          "256": "d2b18556",
-          "700": "849bbefc",
-          "1500": "52398f33",
-          "3000": "610bd753"
-        }
+        "league": ""
       },
       "up-langreo": {
         "slug": "up-langreo",
         "name": "UP Langreo",
         "hash": "fbe6188c",
-        "league": "",
-        "sizes": {
-          "64": "6f670a08",
-          "128": "2140e122",
-          "256": "f6402c6a",
-          "700": "a1544a72",
-          "1500": "dd775f9b",
-          "3000": "9e9d1c16"
-        }
+        "league": ""
       },
       "sd-sarriana": {
         "slug": "sd-sarriana",
         "name": "SD Sarriana",
         "hash": "5d31030c",
-        "league": "",
-        "sizes": {
-          "64": "173c4704",
-          "128": "640237f9",
-          "256": "8a0d1fb6",
-          "700": "67b544b2",
-          "1500": "bc5a9a70",
-          "3000": "75295ccf"
-        }
+        "league": ""
       },
       "ud-samano": {
         "slug": "ud-samano",
         "name": "UD Sámano",
         "hash": "523e2b6e",
-        "league": "",
-        "sizes": {
-          "64": "3f6540e3",
-          "128": "471e758b",
-          "256": "0ee4a88d",
-          "700": "73c8ff2b",
-          "1500": "4ff6625a",
-          "3000": "f53868f4"
-        }
+        "league": ""
       },
       "beasain": {
         "slug": "beasain",
         "name": "Beasain",
         "hash": "cf87475a",
-        "league": "",
-        "sizes": {
-          "64": "c75b49e6",
-          "128": "6fb8488d",
-          "256": "f5cd2f8b",
-          "700": "175155e6",
-          "1500": "51695fe1",
-          "3000": "4d6f8036"
-        }
+        "league": ""
       },
       "sd-ejea": {
         "slug": "sd-ejea",
         "name": "SD Ejea",
         "hash": "f051a0aa",
-        "league": "",
-        "sizes": {
-          "64": "02b3cc9a",
-          "128": "9c3e08f7",
-          "256": "8a37eb97",
-          "700": "33cf4410",
-          "1500": "9420707b",
-          "3000": "aba6f528"
-        }
+        "league": ""
       },
       "u-mutilvera": {
         "slug": "u-mutilvera",
         "name": "U. Mutilvera",
         "hash": "04b7ab1c",
-        "league": "",
-        "sizes": {
-          "64": "f3484c90",
-          "128": "909280ec",
-          "256": "edc16b44",
-          "700": "b863a7e5",
-          "1500": "db816345",
-          "3000": "ff2d8400"
-        }
+        "league": ""
       },
       "cd-alfaro": {
         "slug": "cd-alfaro",
         "name": "CD Alfaro",
         "hash": "efaa92f4",
-        "league": "",
-        "sizes": {
-          "64": "33fed789",
-          "128": "6ac22ad4",
-          "256": "844bfe01",
-          "700": "a7882f33",
-          "1500": "8eaafc83",
-          "3000": "628dafb3"
-        }
+        "league": ""
       },
       "cf-fuenlabrada": {
         "slug": "cf-fuenlabrada",
         "name": "CF Fuenlabrada",
         "hash": "8fce6faf",
-        "league": "",
-        "sizes": {
-          "64": "5e2f3d5f",
-          "128": "900c58ea",
-          "256": "b2ee00d9",
-          "700": "2d1d5397",
-          "1500": "a944e98a",
-          "3000": "3e302507"
-        }
+        "league": ""
       },
       "sd-erandio-club": {
         "slug": "sd-erandio-club",
         "name": "SD Erandio Club",
         "hash": "c555667a",
-        "league": "",
-        "sizes": {
-          "64": "88bd127b",
-          "128": "36507c29",
-          "256": "58178470",
-          "700": "5c6f074b",
-          "1500": "d29f357f",
-          "3000": "6c46dbbe"
-        }
+        "league": ""
       },
       "ue-cornella": {
         "slug": "ue-cornella",
         "name": "UE Cornellà",
         "hash": "a6d3a541",
-        "league": "",
-        "sizes": {
-          "64": "bdc45855",
-          "128": "0cb9c613",
-          "256": "5cd39a5f",
-          "700": "f23bad70",
-          "1500": "5548f694",
-          "3000": "23631ff3"
-        }
+        "league": ""
       },
       "puente-genil": {
         "slug": "puente-genil",
         "name": "Puente Genil",
         "hash": "2128815b",
-        "league": "",
-        "sizes": {
-          "64": "8fcc8d56",
-          "128": "5d777596",
-          "256": "4948ba58",
-          "700": "f3f4fb7e",
-          "1500": "bd3e775b",
-          "3000": "3e4c84a4"
-        }
+        "league": ""
       },
       "extremadura-ud": {
         "slug": "extremadura-ud",
         "league": "la-liga",
         "name": "Extremadura UD",
-        "hash": "c1dd156c",
-        "sizes": {
-          "64": "ddb6cd56",
-          "128": "5429bce9",
-          "256": "5b3353b8",
-          "700": "6d634844",
-          "1500": "22b05d85",
-          "3000": "ef285d94"
-        }
+        "hash": "c1dd156c"
       },
       "cf-vilanova": {
         "slug": "cf-vilanova",
         "league": "la-liga",
         "name": "CF Vilanova",
-        "hash": "530abd69",
-        "sizes": {
-          "64": "af4c0218",
-          "128": "ce2219d8",
-          "256": "c7330049",
-          "700": "a6626034",
-          "1500": "78c77f6c",
-          "3000": "137375c2"
-        }
+        "hash": "530abd69"
       },
       "cf-villanovense": {
         "slug": "cf-villanovense",
         "league": "la-liga",
         "name": "CF Villanovense",
-        "hash": "4e79456c",
-        "sizes": {
-          "64": "69f1fce6",
-          "128": "0611fe7d",
-          "256": "02af83e8",
-          "700": "86308e23",
-          "1500": "fa55a179",
-          "3000": "735bbee6"
-        }
+        "hash": "4e79456c"
       },
       "san-fernando-cd": {
         "slug": "san-fernando-cd",
         "league": "la-liga",
         "name": "San Fernando CD",
-        "hash": "a2f79890",
-        "sizes": {
-          "64": "927de9be",
-          "128": "93ceea96",
-          "256": "119157da",
-          "700": "1c498565",
-          "1500": "34f591a7",
-          "3000": "7343a23c"
-        }
+        "hash": "a2f79890"
       },
       "cp-el-ejido": {
         "slug": "cp-el-ejido",
         "league": "la-liga",
         "name": "CP El Ejido",
-        "hash": "48607b6b",
-        "sizes": {
-          "64": "54540fd5",
-          "128": "6f89fdcd",
-          "256": "6ed6b032",
-          "700": "a6bf5f59",
-          "1500": "dcf62523",
-          "3000": "12d784b5"
-        }
+        "hash": "48607b6b"
       },
       "caudal-deportivo": {
         "slug": "caudal-deportivo",
         "league": "la-liga",
         "name": "Caudal Deportivo",
-        "hash": "65aaaac5",
-        "sizes": {
-          "64": "cc54afc4",
-          "128": "1e064a54",
-          "256": "31881279",
-          "700": "ca80f2a8",
-          "1500": "767b4529",
-          "3000": "184147e0"
-        }
+        "hash": "65aaaac5"
       },
       "cf-reus-deportiu": {
         "slug": "cf-reus-deportiu",
         "league": "la-liga",
         "name": "CF Reus Deportiu",
-        "hash": "10750711",
-        "sizes": {
-          "64": "340fdaa8",
-          "128": "222c69a3",
-          "256": "2974b958",
-          "700": "da62aa42",
-          "1500": "563cfe74",
-          "3000": "1aeb2a4a"
-        }
+        "hash": "10750711"
       },
       "ue-figueres": {
         "slug": "ue-figueres",
         "league": "la-liga",
         "name": "UE Figueres",
-        "hash": "20ae8f07",
-        "sizes": {
-          "64": "3eb47906",
-          "128": "6370d85b",
-          "256": "3b53fcbe",
-          "700": "68cd6ae7",
-          "1500": "ecdbbee6",
-          "3000": "12e50cfa"
-        }
+        "hash": "20ae8f07"
       },
       "scd-durango": {
         "slug": "scd-durango",
         "league": "la-liga",
         "name": "SCD Durango",
-        "hash": "b227a0e8",
-        "sizes": {
-          "64": "c81f1fdb",
-          "128": "a731224c",
-          "256": "b891a151",
-          "700": "df8e2b54",
-          "1500": "d810a7a9",
-          "3000": "95150366"
-        }
+        "hash": "b227a0e8"
       },
       "salamandra-fc": {
         "slug": "salamandra-fc",
         "league": "la-liga",
         "name": "Salamandra FC",
-        "hash": "0e9010ef",
-        "sizes": {
-          "64": "db981a0b",
-          "128": "df4b186f",
-          "256": "a8f5ed99",
-          "700": "b143d3c3",
-          "1500": "2c8f7215",
-          "3000": "cde02b3c"
-        }
+        "hash": "0e9010ef"
       }
     }
   }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-11-23T17:39:20.607Z",
   "country": {
     "slug": "philippines",
     "iso2": "PH",
@@ -11,28 +11,12 @@
         "slug": "philippines-national-team",
         "name": "Philippines National Team",
         "hash": "17ad18c8",
-        "code": "PH",
-        "sizes": {
-          "64": "19a3f811",
-          "128": "47f6e057",
-          "256": "9190aa61",
-          "700": "7dcf71a6",
-          "1500": "e7da1228",
-          "3000": "844430ef"
-        }
+        "code": "PH"
       },
       "philippines-football-league": {
         "slug": "philippines-football-league",
         "name": "Philippines Football League",
-        "hash": "963b70b6",
-        "sizes": {
-          "64": "b37d5bee",
-          "128": "f83a23b0",
-          "256": "fe7ebbb5",
-          "700": "40fc9031",
-          "1500": "24f6f172",
-          "3000": "075f4a1b"
-        }
+        "hash": "963b70b6"
       }
     },
     "clubs": {
@@ -40,85 +24,37 @@
         "slug": "aguilas-umak",
         "league": "philippines-national-team",
         "name": "Aguilas-UMak",
-        "hash": "ef278a18",
-        "sizes": {
-          "64": "a2bd8956",
-          "128": "38abc042",
-          "256": "78be2f2c",
-          "700": "4b60c1d1",
-          "1500": "de2de413",
-          "3000": "da1a1320"
-        }
+        "hash": "ef278a18"
       },
       "manila-digger": {
         "slug": "manila-digger",
         "league": "philippines-national-team",
         "name": "Manila Digger",
-        "hash": "fd21b596",
-        "sizes": {
-          "64": "b8ac18f6",
-          "128": "19e2ff0e",
-          "256": "24f1bf14",
-          "700": "ffd58f90",
-          "1500": "856425ae",
-          "3000": "e8640752"
-        }
+        "hash": "fd21b596"
       },
       "kaya-iloilo": {
         "slug": "kaya-iloilo",
         "league": "philippines-national-team",
         "name": "Kaya-Iloilo",
-        "hash": "5d09f176",
-        "sizes": {
-          "64": "974e0f01",
-          "128": "038a5e81",
-          "256": "0f23dca7",
-          "700": "3da521f2",
-          "1500": "6490371e",
-          "3000": "8edcb43f"
-        }
+        "hash": "5d09f176"
       },
       "stallion-laguna": {
         "slug": "stallion-laguna",
         "league": "philippines-national-team",
         "name": "Stallion Laguna",
-        "hash": "cad5d9b4",
-        "sizes": {
-          "64": "f980edec",
-          "128": "72535929",
-          "256": "3d408722",
-          "700": "9da48387",
-          "1500": "60c5b0bd",
-          "3000": "906e39d1"
-        }
+        "hash": "cad5d9b4"
       },
       "dynamic-herb-cebu": {
         "slug": "dynamic-herb-cebu",
         "league": "philippines-national-team",
         "name": "Dynamic Herb Cebu",
-        "hash": "1f4fc145",
-        "sizes": {
-          "64": "6716dde9",
-          "128": "8de8e049",
-          "256": "28a14c94",
-          "700": "5ae7cd58",
-          "1500": "8823efd4",
-          "3000": "17c1f3fb"
-        }
+        "hash": "1f4fc145"
       },
       "philippine-army": {
         "slug": "philippine-army",
         "league": "philippines-national-team",
         "name": "Philippine Army",
-        "hash": "e2fcd2c7",
-        "sizes": {
-          "64": "c1527d44",
-          "128": "917bc983",
-          "256": "d5b40da7",
-          "700": "e828adf0",
-          "1500": "1d97e96c",
-          "3000": "37a3bbc5"
-        }
+        "hash": "e2fcd2c7"
       }
     }
   }

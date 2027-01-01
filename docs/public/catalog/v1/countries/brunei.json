@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-09-20T07:45:35.461Z",
   "country": {
     "slug": "brunei",
     "iso2": "BN",
@@ -11,15 +11,7 @@
         "slug": "brunei-national-team",
         "name": "Brunei National Team",
         "hash": "99adb16f",
-        "code": "BN",
-        "sizes": {
-          "64": "71dcaa67",
-          "128": "75479d28",
-          "256": "f6119a93",
-          "700": "cf1d2ce6",
-          "1500": "775fba01",
-          "3000": "acab3a61"
-        }
+        "code": "BN"
       }
     },
     "clubs": {}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-11-09T15:32:16.058Z",
   "country": {
     "slug": "bahrain",
     "iso2": "BH",
@@ -11,15 +11,7 @@
         "slug": "bahrain-national-team",
         "name": "Bahrain National Team",
         "hash": "b6c0e7ab",
-        "code": "BH",
-        "sizes": {
-          "64": "be5653e6",
-          "128": "6691dbeb",
-          "256": "11047431",
-          "700": "6e913aa4",
-          "1500": "9c472054",
-          "3000": "3b5491c4"
-        }
+        "code": "BH"
       }
     },
     "clubs": {
@@ -27,15 +19,7 @@
         "slug": "al-najma",
         "league": "bahrain-national-team",
         "name": "Al Najma",
-        "hash": "6d4a5177",
-        "sizes": {
-          "64": "2b687221",
-          "128": "31de4ee9",
-          "256": "167e98ca",
-          "700": "bbef3da5",
-          "1500": "8b6c8e08",
-          "3000": "b6c0fea3"
-        }
+        "hash": "6d4a5177"
       }
     }
   }

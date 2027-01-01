@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-09-20T07:45:35.461Z",
   "country": {
     "slug": "solomon-islands",
     "iso2": "SB",
@@ -11,15 +11,7 @@
         "slug": "solomon-islands-national-team",
         "name": "Solomon Islands National Team",
         "hash": "ff8abf6a",
-        "code": "SB",
-        "sizes": {
-          "64": "3205c536",
-          "128": "7c723075",
-          "256": "869a9a25",
-          "700": "20201cd9",
-          "1500": "aa6a832a",
-          "3000": "0292a4c3"
-        }
+        "code": "SB"
       }
     },
     "clubs": {}

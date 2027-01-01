@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-12-25T13:17:11.984Z",
   "country": {
     "slug": "uzbekistan",
     "iso2": "UZ",
@@ -11,28 +11,12 @@
         "slug": "uzbekistan-super-league",
         "name": "Uzbekistan Super League",
         "hash": "2258142f",
-        "code": "UZ",
-        "sizes": {
-          "64": "eda1c258",
-          "128": "e649c55b",
-          "256": "78bf9ef2",
-          "700": "6d09e29d",
-          "1500": "d56222d2",
-          "3000": "a9cb3db7"
-        }
+        "code": "UZ"
       },
       "uzbekistan-national-team": {
         "slug": "uzbekistan-national-team",
         "name": "Uzbekistan National Team",
-        "hash": "08cee166",
-        "sizes": {
-          "64": "ab8fb8c1",
-          "128": "a2720373",
-          "256": "690dbe77",
-          "700": "bc0802cf",
-          "1500": "2eb400a4",
-          "3000": "101d8263"
-        }
+        "hash": "08cee166"
       }
     },
     "clubs": {
@@ -40,309 +24,133 @@
         "slug": "neftchi-fergana",
         "name": "Neftchi Fergana",
         "hash": "c9c1f6c4",
-        "league": "uzbekistan-super-league",
-        "sizes": {
-          "64": "4894013b",
-          "128": "51992de1",
-          "256": "4cb93298",
-          "700": "18a556bd",
-          "1500": "03ad3ebe",
-          "3000": "082c8d45"
-        }
+        "league": "uzbekistan-super-league"
       },
       "pakhtakor": {
         "slug": "pakhtakor",
         "name": "Pakhtakor",
         "hash": "faed2f54",
-        "league": "uzbekistan-super-league",
-        "sizes": {
-          "64": "b3ced515",
-          "128": "9b15f75e",
-          "256": "164780f3",
-          "700": "ed5f9897",
-          "1500": "c25c33b6",
-          "3000": "7ca09d6f"
-        }
+        "league": "uzbekistan-super-league"
       },
       "nasaf": {
         "slug": "nasaf",
         "name": "Nasaf",
         "hash": "e5213b9e",
-        "league": "uzbekistan-super-league",
-        "sizes": {
-          "64": "2c6fa989",
-          "128": "e1974429",
-          "256": "b885a4b8",
-          "700": "288017d6",
-          "1500": "887423ed",
-          "3000": "86305256"
-        }
+        "league": "uzbekistan-super-league"
       },
       "dinamo-samarkand": {
         "slug": "dinamo-samarkand",
         "name": "Dinamo Samarqand",
         "hash": "a951d215",
-        "league": "uzbekistan-super-league",
-        "sizes": {
-          "64": "5446ddd6",
-          "128": "9cd82281",
-          "256": "ff9c8cfa",
-          "700": "dd77a938",
-          "1500": "75b08449",
-          "3000": "e2266852"
-        }
+        "league": "uzbekistan-super-league"
       },
       "bunyodkor": {
         "slug": "bunyodkor",
         "name": "Bunyodkor",
         "hash": "74ad928d",
-        "league": "uzbekistan-super-league",
-        "sizes": {
-          "64": "42cea27b",
-          "128": "e6e4ccb3",
-          "256": "9c958a1b",
-          "700": "92621a0a",
-          "1500": "0f78af5c",
-          "3000": "59c019ac"
-        }
+        "league": "uzbekistan-super-league"
       },
       "agmk": {
         "slug": "agmk",
         "name": "AGMK",
         "hash": "26cd74bd",
-        "league": "uzbekistan-super-league",
-        "sizes": {
-          "64": "925a23d4",
-          "128": "7baa2f3e",
-          "256": "5e2c042a",
-          "700": "beb45d32",
-          "1500": "b35996f3",
-          "3000": "6b65da13"
-        }
+        "league": "uzbekistan-super-league"
       },
       "navbahor-namangan": {
         "slug": "navbahor-namangan",
         "name": "Navbahor Namangan",
         "hash": "2900b406",
-        "league": "uzbekistan-super-league",
-        "sizes": {
-          "64": "1b99eacb",
-          "128": "45e3c3d8",
-          "256": "97d63a08",
-          "700": "0308d011",
-          "1500": "1b73d8fe",
-          "3000": "3dae5112"
-        }
+        "league": "uzbekistan-super-league"
       },
       "qizilqum": {
         "slug": "qizilqum",
         "name": "Qizilqum",
         "hash": "d8000778",
-        "league": "uzbekistan-super-league",
-        "sizes": {
-          "64": "dca46c7a",
-          "128": "17595276",
-          "256": "2cf5aa24",
-          "700": "d13950dc",
-          "1500": "42666e6a",
-          "3000": "7a3f37ef"
-        }
+        "league": "uzbekistan-super-league"
       },
       "surkhon-termiz": {
         "slug": "surkhon-termiz",
         "name": "Surkhon Termiz",
         "hash": "a3aca338",
-        "league": "uzbekistan-super-league",
-        "sizes": {
-          "64": "95fe9cc8",
-          "128": "a97528c4",
-          "256": "1dd541f1",
-          "700": "40473025",
-          "1500": "8c088aee",
-          "3000": "505adee7"
-        }
+        "league": "uzbekistan-super-league"
       },
       "andijon": {
         "slug": "andijon",
         "name": "Andijon",
         "hash": "80279633",
-        "league": "uzbekistan-super-league",
-        "sizes": {
-          "64": "f9a91da9",
-          "128": "b109daff",
-          "256": "c7c31d46",
-          "700": "7a9663ce",
-          "1500": "89ad8ff0",
-          "3000": "4adf25d0"
-        }
+        "league": "uzbekistan-super-league"
       },
       "kokand-1912": {
         "slug": "kokand-1912",
         "name": "Kokand 1912",
         "hash": "22dbfc43",
-        "league": "uzbekistan-super-league",
-        "sizes": {
-          "64": "8d74bae3",
-          "128": "87ed420e",
-          "256": "98e7918e",
-          "700": "66dffaa4",
-          "1500": "b9881726",
-          "3000": "da17e26f"
-        }
+        "league": "uzbekistan-super-league"
       },
       "mashal": {
         "slug": "mashal",
         "name": "Mash&#39;al Mubarek",
         "hash": "a59f3d83",
-        "league": "uzbekistan-super-league",
-        "sizes": {
-          "64": "dd844813",
-          "128": "73b2a473",
-          "256": "9336b689",
-          "700": "39160df2",
-          "1500": "fd8751e8",
-          "3000": "26ef00bf"
-        }
+        "league": "uzbekistan-super-league"
       },
       "buxoro": {
         "slug": "buxoro",
         "name": "FK Buxoro",
         "hash": "41521a22",
-        "league": "uzbekistan-super-league",
-        "sizes": {
-          "64": "e44665f1",
-          "128": "9c3067ad",
-          "256": "87027705",
-          "700": "301f224b",
-          "1500": "8f0c4576",
-          "3000": "4f26d501"
-        }
+        "league": "uzbekistan-super-league"
       },
       "lokomotiv-tashkent": {
         "slug": "lokomotiv-tashkent",
         "name": "Lokomotiv Tashkent",
         "hash": "d0bb27dc",
-        "league": "uzbekistan-super-league",
-        "sizes": {
-          "64": "10840fac",
-          "128": "d852533c",
-          "256": "ee3ff40a",
-          "700": "c639373e",
-          "1500": "de810c75",
-          "3000": "aba2f5e4"
-        }
+        "league": "uzbekistan-super-league"
       },
       "xorazm-urgench": {
         "slug": "xorazm-urgench",
         "name": "FK Xorazm Urgench",
         "hash": "7ead86ee",
-        "league": "uzbekistan-super-league",
-        "sizes": {
-          "64": "69447821",
-          "128": "7a2e5e86",
-          "256": "dc0e6695",
-          "700": "80aa8995",
-          "1500": "18ec34f3",
-          "3000": "63a5a6a2"
-        }
+        "league": "uzbekistan-super-league"
       },
       "sogdiyona-jizzakh": {
         "slug": "sogdiyona-jizzakh",
         "name": "PFC Sogdiana Jizzakh",
         "hash": "a43baf5e",
-        "league": "uzbekistan-super-league",
-        "sizes": {
-          "64": "808a99ad",
-          "128": "9a29e3cb",
-          "256": "53f54af0",
-          "700": "b3a03949",
-          "1500": "0e924c17",
-          "3000": "9e410d6d"
-        }
+        "league": "uzbekistan-super-league"
       },
       "shurtan-guzor": {
         "slug": "shurtan-guzor",
         "name": "Shurtan Guzor",
         "hash": "4ea76926",
-        "league": "",
-        "sizes": {
-          "64": "ea06df07",
-          "128": "66331024",
-          "256": "a92bb684",
-          "700": "e9432289",
-          "1500": "7b6643ba",
-          "3000": "eade81aa"
-        }
+        "league": ""
       },
       "turon": {
         "slug": "turon",
         "name": "Turon",
         "hash": "8123e699",
-        "league": "",
-        "sizes": {
-          "64": "027678e6",
-          "128": "bd371df8",
-          "256": "1d0ee282",
-          "700": "ab6d858c",
-          "1500": "2e5928fa",
-          "3000": "6f9427ea"
-        }
+        "league": ""
       },
       "metallurg-bekabad": {
         "slug": "metallurg-bekabad",
         "name": "Metallurg Bekabad",
         "hash": "af484018",
-        "league": "",
-        "sizes": {
-          "64": "c7ead642",
-          "128": "616b00f4",
-          "256": "bee24a94",
-          "700": "2caf35e7",
-          "1500": "b41025d4",
-          "3000": "14b41ab2"
-        }
+        "league": ""
       },
       "kattakurgan": {
         "slug": "kattakurgan",
         "league": "uzbekistan-super-league",
         "name": "Kattakurgan",
-        "hash": "1037e6d5",
-        "sizes": {
-          "64": "1a91bcfb",
-          "128": "e7192e2a",
-          "256": "07a4710a",
-          "700": "eff543d8",
-          "1500": "29ef01fe",
-          "3000": "4ca6176c"
-        }
+        "hash": "1037e6d5"
       },
       "gazalkent": {
         "slug": "gazalkent",
         "league": "uzbekistan-super-league",
         "name": "Gazalkent",
-        "hash": "e47a1ef4",
-        "sizes": {
-          "64": "ab751b54",
-          "128": "bd76353f",
-          "256": "616c5af2",
-          "700": "e386e570",
-          "1500": "f23d51d4",
-          "3000": "2ceede5b"
-        }
+        "hash": "e47a1ef4"
       },
       "akfa": {
         "slug": "akfa",
         "league": "uzbekistan-super-league",
         "name": "AKFA",
-        "hash": "e005c665",
-        "sizes": {
-          "64": "509c0968",
-          "128": "3cac3301",
-          "256": "2f8cfb19",
-          "700": "c986b3c1",
-          "1500": "08cf2218",
-          "3000": "30c46308"
-        }
+        "hash": "e005c665"
       }
     }
   }

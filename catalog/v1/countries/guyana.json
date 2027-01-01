@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-09-20T07:45:35.461Z",
   "country": {
     "slug": "guyana",
     "iso2": "GY",
@@ -11,15 +11,7 @@
         "slug": "guyana-national-team",
         "name": "Guyana National Team",
         "hash": "eaf3e1f2",
-        "code": "GY",
-        "sizes": {
-          "64": "eb0fd6b4",
-          "128": "2119ea4f",
-          "256": "da125888",
-          "700": "8e8db7bb",
-          "1500": "062b305b",
-          "3000": "c6902f5e"
-        }
+        "code": "GY"
       }
     },
     "clubs": {}

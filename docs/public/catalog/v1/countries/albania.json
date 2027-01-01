@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-10-17T10:19:50.422Z",
   "country": {
     "slug": "albania",
     "iso2": "AL",
@@ -11,15 +11,7 @@
         "slug": "albania-national-team",
         "name": "Albania National Team",
         "hash": "0aed17bb",
-        "code": "AL",
-        "sizes": {
-          "64": "128e3740",
-          "128": "813e3609",
-          "256": "89856a7e",
-          "700": "4f2891f3",
-          "1500": "5fbd700f",
-          "3000": "8db4590d"
-        }
+        "code": "AL"
       }
     },
     "clubs": {
@@ -27,295 +19,127 @@
         "slug": "apolonia",
         "name": "Apolonia",
         "hash": "f11ac32d",
-        "league": "",
-        "sizes": {
-          "64": "487faf38",
-          "128": "1d4654e8",
-          "256": "fd59481d",
-          "700": "9579dd7b",
-          "1500": "77a6c20e",
-          "3000": "a975da45"
-        }
+        "league": ""
       },
       "besa": {
         "slug": "besa",
         "name": "Besa",
         "hash": "6752ba30",
-        "league": "",
-        "sizes": {
-          "64": "7908c619",
-          "128": "f05ba754",
-          "256": "6a71a894",
-          "700": "3adc0dac",
-          "1500": "26ac5641",
-          "3000": "c9fc8fce"
-        }
+        "league": ""
       },
       "besa-peja": {
         "slug": "besa-peja",
         "name": "Besa Peja",
         "hash": "273175f4",
-        "league": "",
-        "sizes": {
-          "64": "02029c27",
-          "128": "b23e8361",
-          "256": "35602078",
-          "700": "0c1fee7f",
-          "1500": "f55fdd41",
-          "3000": "62af810c"
-        }
+        "league": ""
       },
       "bylis": {
         "slug": "bylis",
         "name": "Bylis",
         "hash": "6bcff5a5",
-        "league": "",
-        "sizes": {
-          "64": "bcd06b76",
-          "128": "1457ae5f",
-          "256": "e3635dda",
-          "700": "365c51d0",
-          "1500": "b1bc167b",
-          "3000": "7970245a"
-        }
+        "league": ""
       },
       "dinamo-city": {
         "slug": "dinamo-city",
         "name": "Dinamo City",
         "hash": "fb145b02",
-        "league": "",
-        "sizes": {
-          "64": "551a11a8",
-          "128": "638d3bb1",
-          "256": "6823fd3a",
-          "700": "98336806",
-          "1500": "6d0fe501",
-          "3000": "7c431105"
-        }
+        "league": ""
       },
       "egnatia": {
         "slug": "egnatia",
         "name": "Egnatia",
         "hash": "3962044b",
-        "league": "",
-        "sizes": {
-          "64": "0d6ff8c9",
-          "128": "ccd94218",
-          "256": "7be27322",
-          "700": "16b70223",
-          "1500": "daa88724",
-          "3000": "bf6d82a4"
-        }
+        "league": ""
       },
       "flamurtari": {
         "slug": "flamurtari",
         "name": "Flamurtari",
         "hash": "702bac7c",
-        "league": "",
-        "sizes": {
-          "64": "2701375e",
-          "128": "93b94945",
-          "256": "a4598b1a",
-          "700": "07babc09",
-          "1500": "143630e9",
-          "3000": "de963def"
-        }
+        "league": ""
       },
       "kastrioti": {
         "slug": "kastrioti",
         "name": "Kastrioti",
         "hash": "15f31d2e",
-        "league": "",
-        "sizes": {
-          "64": "3a866a51",
-          "128": "801f8ea3",
-          "256": "15cc8459",
-          "700": "bdb8022b",
-          "1500": "9bf99778",
-          "3000": "e40f9899"
-        }
+        "league": ""
       },
       "kukes": {
         "slug": "kukes",
         "name": "Kukës",
         "hash": "8ee916d3",
-        "league": "",
-        "sizes": {
-          "64": "172533f8",
-          "128": "df7d1d13",
-          "256": "a3bd3d57",
-          "700": "b0fe9926",
-          "1500": "1e5424d9",
-          "3000": "fb961b50"
-        }
+        "league": ""
       },
       "lac": {
         "slug": "lac",
         "name": "Laç",
         "hash": "61df6aa7",
-        "league": "",
-        "sizes": {
-          "64": "9be4e742",
-          "128": "1e83f62e",
-          "256": "d71893b1",
-          "700": "b80bac4f",
-          "1500": "633cbf7f",
-          "3000": "9b39e627"
-        }
+        "league": ""
       },
       "lushnja": {
         "slug": "lushnja",
         "name": "Lushnja",
         "hash": "787f0fea",
-        "league": "",
-        "sizes": {
-          "64": "465ca0c1",
-          "128": "fa79b99c",
-          "256": "39a9f89c",
-          "700": "6ed1335a",
-          "1500": "32f8e6bb",
-          "3000": "6bf841a5"
-        }
+        "league": ""
       },
       "partizani": {
         "slug": "partizani",
         "name": "Partizani",
         "hash": "ad56fc14",
-        "league": "",
-        "sizes": {
-          "64": "1819b70f",
-          "128": "5cec7c36",
-          "256": "a542e901",
-          "700": "07d3d22c",
-          "1500": "f3196ecb",
-          "3000": "2446cfcb"
-        }
+        "league": ""
       },
       "pogradec": {
         "slug": "pogradec",
         "name": "Pogradec",
         "hash": "c8bdbe0d",
-        "league": "",
-        "sizes": {
-          "64": "e234ecb5",
-          "128": "af66dd01",
-          "256": "5b968435",
-          "700": "18599c95",
-          "1500": "fd738f93",
-          "3000": "2bc1211e"
-        }
+        "league": ""
       },
       "shkumbini": {
         "slug": "shkumbini",
         "name": "Shkumbini",
         "hash": "106c7647",
-        "league": "",
-        "sizes": {
-          "64": "c0411860",
-          "128": "ba981e89",
-          "256": "d67f2b8f",
-          "700": "936423de",
-          "1500": "b982f271",
-          "3000": "062f9482"
-        }
+        "league": ""
       },
       "skenderbeu": {
         "slug": "skenderbeu",
         "name": "Skënderbeu",
         "hash": "b75b7ae0",
-        "league": "",
-        "sizes": {
-          "64": "cc62f5ab",
-          "128": "08e09526",
-          "256": "f29a3f75",
-          "700": "2196640b",
-          "1500": "470520b4",
-          "3000": "9c66c447"
-        }
+        "league": ""
       },
       "terbuni": {
         "slug": "terbuni",
         "name": "Tërbuni",
         "hash": "358298df",
-        "league": "",
-        "sizes": {
-          "64": "a3d30929",
-          "128": "0a12f0d8",
-          "256": "2cf3ee5c",
-          "700": "a96b96b2",
-          "1500": "0fd67a04",
-          "3000": "2520cde0"
-        }
+        "league": ""
       },
       "teuta": {
         "slug": "teuta",
         "name": "Teuta",
         "hash": "1d26a8f1",
-        "league": "",
-        "sizes": {
-          "64": "3a8b78a7",
-          "128": "1b8346a5",
-          "256": "3eaf278b",
-          "700": "c5a135f3",
-          "1500": "ba522aab",
-          "3000": "20c416e4"
-        }
+        "league": ""
       },
       "tirana": {
         "slug": "tirana",
         "name": "Tirana",
         "hash": "dc66840c",
-        "league": "",
-        "sizes": {
-          "64": "11951a8e",
-          "128": "47f054d6",
-          "256": "df3d04f5",
-          "700": "fd6b0983",
-          "1500": "20c7f09c",
-          "3000": "8412266e"
-        }
+        "league": ""
       },
       "tomori": {
         "slug": "tomori",
         "name": "Tomori",
         "hash": "aac00cd5",
-        "league": "",
-        "sizes": {
-          "64": "6c0e4774",
-          "128": "e6afb348",
-          "256": "2811aa7a",
-          "700": "829ed4aa",
-          "1500": "3ca211c1",
-          "3000": "b0d77b72"
-        }
+        "league": ""
       },
       "vllaznia": {
         "slug": "vllaznia",
         "name": "Vllaznia",
         "hash": "fbb88fc2",
-        "league": "",
-        "sizes": {
-          "64": "5bd76f8d",
-          "128": "6242c92f",
-          "256": "ed3683c8",
-          "700": "5fcc481a",
-          "1500": "0a58812a",
-          "3000": "9e2b3b84"
-        }
+        "league": ""
       },
       "af-elbasani": {
         "slug": "af-elbasani",
         "league": "albania-national-team",
         "name": "AF Elbasani",
-        "hash": "90076790",
-        "sizes": {
-          "64": "700b0ed4",
-          "128": "0213b805",
-          "256": "9c5ba071",
-          "700": "4e9f6caf",
-          "1500": "e937be23",
-          "3000": "21ee745b"
-        }
+        "hash": "90076790"
       }
     }
   }

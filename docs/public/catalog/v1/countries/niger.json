@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-09-20T07:45:35.461Z",
   "country": {
     "slug": "niger",
     "iso2": "NE",
@@ -11,15 +11,7 @@
         "slug": "niger-national-team",
         "name": "Niger National Team",
         "hash": "95e4c959",
-        "code": "NE",
-        "sizes": {
-          "64": "93c329a5",
-          "128": "4647f941",
-          "256": "7d4aa97d",
-          "700": "7d91cfea",
-          "1500": "94b123f1",
-          "3000": "527f8dab"
-        }
+        "code": "NE"
       }
     },
     "clubs": {}

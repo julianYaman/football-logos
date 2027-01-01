@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-09-20T07:45:35.461Z",
   "country": {
     "slug": "bosnia-and-herzegovina",
     "iso2": "BA",
@@ -11,28 +11,12 @@
         "slug": "premier-league",
         "name": "Premijer liga",
         "hash": "98edb27e",
-        "code": "BA",
-        "sizes": {
-          "64": "826d9ff5",
-          "128": "b73333b1",
-          "256": "f2a0b8b5",
-          "700": "e6d9111f",
-          "1500": "b1aa837c",
-          "3000": "7da0363b"
-        }
+        "code": "BA"
       },
       "bosnia-and-herzegovina-national-team": {
         "slug": "bosnia-and-herzegovina-national-team",
         "name": "Bosnia and Herzegovina National Team",
-        "hash": "409e347c",
-        "sizes": {
-          "64": "3dc6c8be",
-          "128": "73327527",
-          "256": "f9849b15",
-          "700": "28bbde58",
-          "1500": "e7d1965c",
-          "3000": "f9d9c3d6"
-        }
+        "hash": "409e347c"
       }
     },
     "clubs": {
@@ -40,253 +24,109 @@
         "slug": "borac",
         "name": "Borac Banja Luka",
         "hash": "2db9c333",
-        "league": "premier-league",
-        "sizes": {
-          "64": "99fcf3e3",
-          "128": "d746f8cf",
-          "256": "897a63b7",
-          "700": "dc3527c9",
-          "1500": "c5a06044",
-          "3000": "02385170"
-        }
+        "league": "premier-league"
       },
       "zrinjski": {
         "slug": "zrinjski",
         "name": "Zrinjski Mostar",
         "hash": "630e67db",
-        "league": "premier-league",
-        "sizes": {
-          "64": "3db04e89",
-          "128": "8156e834",
-          "256": "7742c7e6",
-          "700": "72e71246",
-          "1500": "14fe94bc",
-          "3000": "398dce58"
-        }
+        "league": "premier-league"
       },
       "sarajevo": {
         "slug": "sarajevo",
         "name": "Sarajevo",
         "hash": "8452d0fa",
-        "league": "premier-league",
-        "sizes": {
-          "64": "c364da06",
-          "128": "ed0f1cc6",
-          "256": "6448959d",
-          "700": "7204fec2",
-          "1500": "e7494cdb",
-          "3000": "e675f50b"
-        }
+        "league": "premier-league"
       },
       "velez": {
         "slug": "velez",
         "name": "Velež Mostar",
         "hash": "23ab6b7b",
-        "league": "premier-league",
-        "sizes": {
-          "64": "51c68308",
-          "128": "b394c377",
-          "256": "ffa2407b",
-          "700": "cb725e73",
-          "1500": "45957b88",
-          "3000": "1f0c23ac"
-        }
+        "league": "premier-league"
       },
       "zeljeznicar": {
         "slug": "zeljeznicar",
         "name": "Željezničar",
         "hash": "f1144728",
-        "league": "premier-league",
-        "sizes": {
-          "64": "1b3aa383",
-          "128": "dcd3fa82",
-          "256": "51771a8d",
-          "700": "ad9c20dd",
-          "1500": "72ad4c3c",
-          "3000": "07c50ec4"
-        }
+        "league": "premier-league"
       },
       "siroki-brijeg": {
         "slug": "siroki-brijeg",
         "name": "Široki Brijeg",
         "hash": "65b992c6",
-        "league": "premier-league",
-        "sizes": {
-          "64": "0184f4f6",
-          "128": "3b395ca9",
-          "256": "af325f52",
-          "700": "81660189",
-          "1500": "7b2e3771",
-          "3000": "064614bd"
-        }
+        "league": "premier-league"
       },
       "radnik-bijeljina": {
         "slug": "radnik-bijeljina",
         "name": "Radnik Bijeljina",
         "hash": "81b284bb",
-        "league": "premier-league",
-        "sizes": {
-          "64": "43b1fa91",
-          "128": "ddc9d0f6",
-          "256": "6059c5ae",
-          "700": "4944ce46",
-          "1500": "3aca3ffe",
-          "3000": "740ee95b"
-        }
+        "league": "premier-league"
       },
       "sloga": {
         "slug": "sloga",
         "name": "Sloga Doboj",
         "hash": "40540c65",
-        "league": "premier-league",
-        "sizes": {
-          "64": "6478385e",
-          "128": "bf29bb86",
-          "256": "c635c373",
-          "700": "88d8959b",
-          "1500": "d2b66c44",
-          "3000": "17de3ca8"
-        }
+        "league": "premier-league"
       },
       "posusje": {
         "slug": "posusje",
         "name": "Posušje",
         "hash": "d459fcc1",
-        "league": "premier-league",
-        "sizes": {
-          "64": "57bd2056",
-          "128": "d70066af",
-          "256": "6b7534f4",
-          "700": "4330d2b6",
-          "1500": "ac60bc50",
-          "3000": "8273c3fc"
-        }
+        "league": "premier-league"
       },
       "rudar-prijedor": {
         "slug": "rudar-prijedor",
         "name": "Rudar Prijedor",
         "hash": "55019aff",
-        "league": "premier-league",
-        "sizes": {
-          "64": "4cce9ecd",
-          "128": "2a5d3a9a",
-          "256": "356c1061",
-          "700": "8c9a1be8",
-          "1500": "8849cdcf",
-          "3000": "6125d346"
-        }
+        "league": "premier-league"
       },
       "celik": {
         "slug": "celik",
         "name": "Čelik Zenica",
         "hash": "01fa9348",
-        "league": "",
-        "sizes": {
-          "64": "32645064",
-          "128": "e76efdda",
-          "256": "62e145d5",
-          "700": "a6daec45",
-          "1500": "2e03cdfc",
-          "3000": "5e2899b6"
-        }
+        "league": ""
       },
       "gosk": {
         "slug": "gosk",
         "name": "GOŠK Gabela",
         "hash": "30d68ad1",
-        "league": "",
-        "sizes": {
-          "64": "1804db97",
-          "128": "b5faafd7",
-          "256": "a4bfd667",
-          "700": "c62da238",
-          "1500": "01c0b3ff",
-          "3000": "c80a5dd8"
-        }
+        "league": ""
       },
       "igman": {
         "slug": "igman",
         "name": "Igman Konjic",
         "hash": "ca3000d9",
-        "league": "",
-        "sizes": {
-          "64": "2acd092e",
-          "128": "0a572955",
-          "256": "e778b0d8",
-          "700": "a6d11bd2",
-          "1500": "a31e4883",
-          "3000": "2bca3b7f"
-        }
+        "league": ""
       },
       "kozara": {
         "slug": "kozara",
         "name": "Kozara Gradiška",
         "hash": "bc59ce37",
-        "league": "",
-        "sizes": {
-          "64": "bb66f00c",
-          "128": "b2b477ae",
-          "256": "c9a16a6f",
-          "700": "5874b875",
-          "1500": "3095a217",
-          "3000": "ebd97ff0"
-        }
+        "league": ""
       },
       "leotar": {
         "slug": "leotar",
         "name": "Leotar Trebinje",
         "hash": "954561d1",
-        "league": "",
-        "sizes": {
-          "64": "db97b17f",
-          "128": "4bd4bbde",
-          "256": "c753adbf",
-          "700": "54623740",
-          "1500": "feeec9f7",
-          "3000": "51fb8084"
-        }
+        "league": ""
       },
       "tuzla-city": {
         "slug": "tuzla-city",
         "name": "Tuzla City",
         "hash": "9069cd3f",
-        "league": "",
-        "sizes": {
-          "64": "85aa43a6",
-          "128": "ba2c447e",
-          "256": "811053bf",
-          "700": "44fdbcc5",
-          "1500": "d427f8c9",
-          "3000": "dcf196de"
-        }
+        "league": ""
       },
       "zvijezda": {
         "slug": "zvijezda",
         "name": "Zvijezda Gradačac",
         "hash": "5a6bb327",
-        "league": "",
-        "sizes": {
-          "64": "49d29bd6",
-          "128": "0739eeba",
-          "256": "170719a6",
-          "700": "3ce57385",
-          "1500": "200cc7b3",
-          "3000": "6302ee09"
-        }
+        "league": ""
       },
       "zvijezda-09": {
         "slug": "zvijezda-09",
         "name": "Zvijezda 09",
         "hash": "327bcee9",
-        "league": "",
-        "sizes": {
-          "64": "77a392eb",
-          "128": "8ca2c4d9",
-          "256": "3d15794a",
-          "700": "cbe5cc6e",
-          "1500": "56d4f6a2",
-          "3000": "30b77296"
-        }
+        "league": ""
       }
     }
   }

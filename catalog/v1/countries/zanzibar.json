@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-09-20T07:45:35.461Z",
   "country": {
     "slug": "zanzibar",
     "iso2": "ZAN",
@@ -11,15 +11,7 @@
         "slug": "zanzibar-national-team",
         "name": "Zanzibar National Team",
         "hash": "7071b7e9",
-        "code": "ZAN",
-        "sizes": {
-          "64": "850dd7d4",
-          "128": "5a196780",
-          "256": "32cda260",
-          "700": "a193bd0f",
-          "1500": "d19460ae",
-          "3000": "8680a9d8"
-        }
+        "code": "ZAN"
       }
     },
     "clubs": {}

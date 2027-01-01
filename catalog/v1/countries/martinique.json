@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-09-20T07:45:35.461Z",
   "country": {
     "slug": "martinique",
     "iso2": "MQ",
@@ -11,15 +11,7 @@
         "slug": "martinique-national-team",
         "name": "Martinique National Team",
         "hash": "c5690114",
-        "code": "MQ",
-        "sizes": {
-          "64": "7999398b",
-          "128": "1f6e2ea1",
-          "256": "e87d0868",
-          "700": "a617bfc4",
-          "1500": "57439fdc",
-          "3000": "1bbd68db"
-        }
+        "code": "MQ"
       }
     },
     "clubs": {}

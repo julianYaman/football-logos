@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-12-07T18:48:37.429Z",
   "country": {
     "slug": "togo",
     "iso2": "TG",
@@ -11,15 +11,7 @@
         "slug": "togo-national-team",
         "name": "Togo National Team",
         "hash": "63128923",
-        "code": "TG",
-        "sizes": {
-          "64": "f09bc5eb",
-          "128": "e4df9432",
-          "256": "243ccf11",
-          "700": "32ee1fc6",
-          "1500": "5b97f19e",
-          "3000": "536522aa"
-        }
+        "code": "TG"
       }
     },
     "clubs": {
@@ -27,15 +19,7 @@
         "slug": "asko-kara",
         "league": "togo-national-team",
         "name": "ASKO Kara",
-        "hash": "2617dd5d",
-        "sizes": {
-          "64": "79b201fc",
-          "128": "a3f6d8f5",
-          "256": "1424b3eb",
-          "700": "77593153",
-          "1500": "7ba933d7",
-          "3000": "568c6457"
-        }
+        "hash": "2617dd5d"
       }
     }
   }

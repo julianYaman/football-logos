@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-09-20T07:45:35.461Z",
   "country": {
     "slug": "turks-and-caicos-islands",
     "iso2": "TC",
@@ -11,15 +11,7 @@
         "slug": "turks-and-caicos-islands-national-team",
         "name": "Turks and Caicos Islands National Team",
         "hash": "602b172f",
-        "code": "TC",
-        "sizes": {
-          "64": "f8620444",
-          "128": "c1acdb5c",
-          "256": "e84140f3",
-          "700": "649c22c9",
-          "1500": "b265edb7",
-          "3000": "1f4dadb2"
-        }
+        "code": "TC"
       }
     },
     "clubs": {}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-11-30T18:41:08.246Z",
   "country": {
     "slug": "honduras",
     "iso2": "HN",
@@ -11,28 +11,12 @@
         "slug": "honduras-national-team",
         "name": "Honduras National Team",
         "hash": "d3f2108b",
-        "code": "HN",
-        "sizes": {
-          "64": "14156c30",
-          "128": "1068d28e",
-          "256": "1a1e3c23",
-          "700": "11334e2b",
-          "1500": "9c34a077",
-          "3000": "2e94ec29"
-        }
+        "code": "HN"
       },
       "liga-nacional-de-futbol-de-honduras": {
         "slug": "liga-nacional-de-futbol-de-honduras",
         "name": "Liga Hondubet",
-        "hash": "874f3ce1",
-        "sizes": {
-          "64": "9d221749",
-          "128": "43e0f40e",
-          "256": "c3293f8a",
-          "700": "50600643",
-          "1500": "e568b804",
-          "3000": "a74af858"
-        }
+        "hash": "874f3ce1"
       }
     },
     "clubs": {
@@ -40,15 +24,7 @@
         "slug": "atletico-independiente",
         "league": "honduras-national-team",
         "name": "Atlético Independiente",
-        "hash": "54d64691",
-        "sizes": {
-          "64": "c127ed31",
-          "128": "cc3e79d9",
-          "256": "dd14a66d",
-          "700": "6d2468d9",
-          "1500": "ebb2108a",
-          "3000": "113805b6"
-        }
+        "hash": "54d64691"
       },
       "estrella-roja": {
         "slug": "estrella-roja",
@@ -66,99 +42,43 @@
         "slug": "juticalpa-fc",
         "league": "honduras-national-team",
         "name": "Juticalpa FC",
-        "hash": "6393a0ba",
-        "sizes": {
-          "64": "da914ff5",
-          "128": "80af44c9",
-          "256": "80910d62",
-          "700": "d5953a29",
-          "1500": "bb662ee4",
-          "3000": "e03ea822"
-        }
+        "hash": "6393a0ba"
       },
       "lobos-upnfm": {
         "slug": "lobos-upnfm",
         "league": "honduras-national-team",
         "name": "Lobos UPNFM",
-        "hash": "2b50851f",
-        "sizes": {
-          "64": "8037a1bd",
-          "128": "691de49d",
-          "256": "252166f3",
-          "700": "e35c031c",
-          "1500": "ad8eb07c",
-          "3000": "add5aa76"
-        }
+        "hash": "2b50851f"
       },
       "marathon": {
         "slug": "marathon",
         "league": "honduras-national-team",
         "name": "CD Marathón",
-        "hash": "d3dfbf8e",
-        "sizes": {
-          "64": "5ae6d4e0",
-          "128": "4b56a25a",
-          "256": "bef342ef",
-          "700": "322f7674",
-          "1500": "e0487afa",
-          "3000": "0c2287c4"
-        }
+        "hash": "d3dfbf8e"
       },
       "motagua": {
         "slug": "motagua",
         "league": "honduras-national-team",
         "name": "FC Motagua",
-        "hash": "e86aad94",
-        "sizes": {
-          "64": "03665acd",
-          "128": "d19ace0b",
-          "256": "4fd94c65",
-          "700": "8cb0b4c9",
-          "1500": "fe3aeff5",
-          "3000": "b243ffde"
-        }
+        "hash": "e86aad94"
       },
       "olimpia": {
         "slug": "olimpia",
         "league": "honduras-national-team",
         "name": "CD Olimpia",
-        "hash": "b31732da",
-        "sizes": {
-          "64": "bb6dc246",
-          "128": "bb034bde",
-          "256": "300cb2f1",
-          "700": "58a13564",
-          "1500": "403eaaac",
-          "3000": "a454a72c"
-        }
+        "hash": "b31732da"
       },
       "real-espana": {
         "slug": "real-espana",
         "league": "honduras-national-team",
         "name": "Real España",
-        "hash": "7c362f92",
-        "sizes": {
-          "64": "a82e1b60",
-          "128": "7dd25960",
-          "256": "f538665a",
-          "700": "339d01f9",
-          "1500": "0f23ff40",
-          "3000": "ed9437fc"
-        }
+        "hash": "7c362f92"
       },
       "olancho-fc": {
         "slug": "olancho-fc",
         "league": "honduras-national-team",
         "name": "Olancho FC",
-        "hash": "11f4260e",
-        "sizes": {
-          "64": "3efbca6d",
-          "128": "e5eb1fa6",
-          "256": "8d44f39e",
-          "700": "b5e27329",
-          "1500": "55e4b3c8",
-          "3000": "6ff36e1b"
-        }
+        "hash": "11f4260e"
       }
     }
   }

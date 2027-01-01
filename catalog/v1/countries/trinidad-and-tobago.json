@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-09-20T07:45:35.461Z",
   "country": {
     "slug": "trinidad-and-tobago",
     "iso2": "TT",
@@ -11,15 +11,7 @@
         "slug": "trinidad-and-tobago-national-team",
         "name": "Trinidad and Tobago National Team",
         "hash": "4749b082",
-        "code": "TT",
-        "sizes": {
-          "64": "0e5bb1df",
-          "128": "9d87b231",
-          "256": "16d5d069",
-          "700": "5ca338e4",
-          "1500": "667fe72b",
-          "3000": "1a0ce27c"
-        }
+        "code": "TT"
       }
     },
     "clubs": {}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-09-20T07:45:35.461Z",
   "country": {
     "slug": "afghanistan",
     "iso2": "AF",
@@ -11,15 +11,7 @@
         "slug": "afghanistan-national-team",
         "name": "Afghanistan National Team",
         "hash": "32399539",
-        "code": "AF",
-        "sizes": {
-          "64": "bbe2e631",
-          "128": "c6668a05",
-          "256": "9a61d125",
-          "700": "1905b0ed",
-          "1500": "c11a950b",
-          "3000": "a22fc70f"
-        }
+        "code": "AF"
       }
     },
     "clubs": {}

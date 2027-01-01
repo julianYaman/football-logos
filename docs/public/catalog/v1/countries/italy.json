@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-12-31T14:02:48.372Z",
   "country": {
     "slug": "italy",
     "iso2": "IT",
@@ -11,80 +11,32 @@
         "slug": "serie-a",
         "name": "Serie A logo",
         "hash": "1289b16a",
-        "code": "IT",
-        "sizes": {
-          "64": "17993e8d",
-          "128": "62253723",
-          "256": "0f13bb03",
-          "700": "15e58b67",
-          "1500": "0e7a37ed",
-          "3000": "b9241cb3"
-        }
+        "code": "IT"
       },
       "serie-b": {
         "slug": "serie-b",
         "name": "Serie B logo",
-        "hash": "bb0c0fde",
-        "sizes": {
-          "64": "fad1c540",
-          "128": "3098dfd2",
-          "256": "37fa14c9",
-          "700": "d27003ee",
-          "1500": "646138c8",
-          "3000": "ddaa3c59"
-        }
+        "hash": "bb0c0fde"
       },
       "serie-c": {
         "slug": "serie-c",
         "name": "Serie C logo",
-        "hash": "62cc6092",
-        "sizes": {
-          "64": "db579894",
-          "128": "9ebd7701",
-          "256": "090243be",
-          "700": "d2666270",
-          "1500": "9ff5e21f",
-          "3000": "2e9282d9"
-        }
+        "hash": "62cc6092"
       },
       "serie-d": {
         "slug": "serie-d",
         "name": "Serie D logo",
-        "hash": "d175a24e",
-        "sizes": {
-          "64": "d06af1dc",
-          "128": "c545aeab",
-          "256": "2c98c8c1",
-          "700": "76772c13",
-          "1500": "808ac030",
-          "3000": "1f3865f6"
-        }
+        "hash": "d175a24e"
       },
       "italy-national-team": {
         "slug": "italy-national-team",
         "name": "Italy National Team",
-        "hash": "2d467c1f",
-        "sizes": {
-          "64": "1cb8ce81",
-          "128": "fcc59f69",
-          "256": "e86a120c",
-          "700": "b7765860",
-          "1500": "d5e3eef1",
-          "3000": "e0ffe4d2"
-        }
+        "hash": "2d467c1f"
       },
       "italian-super-cup": {
         "slug": "italian-super-cup",
         "name": "Italian Super Cup",
-        "hash": "81cbc2b3",
-        "sizes": {
-          "64": "dd760f33",
-          "128": "dae1bf90",
-          "256": "8d89b2dd",
-          "700": "4364d07a",
-          "1500": "16bbf3b9",
-          "3000": "1617efde"
-        }
+        "hash": "81cbc2b3"
       }
     },
     "clubs": {
@@ -92,211 +44,91 @@
         "slug": "juventus",
         "name": "Juventus",
         "hash": "4efced70",
-        "league": "serie-a",
-        "sizes": {
-          "64": "9de11bb2",
-          "128": "792b5a21",
-          "256": "a8baf848",
-          "700": "35f443cb",
-          "1500": "309408e0",
-          "3000": "a8f3e0e7"
-        }
+        "league": "serie-a"
       },
       "milan": {
         "slug": "milan",
         "name": "Milan",
         "hash": "73b83ace",
-        "league": "serie-a",
-        "sizes": {
-          "64": "c6319636",
-          "128": "6234a904",
-          "256": "75d56f90",
-          "700": "23ad6174",
-          "1500": "6b4c62be",
-          "3000": "8086191d"
-        }
+        "league": "serie-a"
       },
       "inter": {
         "slug": "inter",
         "name": "Inter",
         "hash": "ba4c3469",
-        "league": "serie-a",
-        "sizes": {
-          "64": "fb7bc9a9",
-          "128": "8346f7f3",
-          "256": "3a7ce90c",
-          "700": "305ef900",
-          "1500": "d4ebfb95",
-          "3000": "1dae7536"
-        }
+        "league": "serie-a"
       },
       "napoli": {
         "slug": "napoli",
         "name": "Napoli",
         "hash": "cbf9f0a6",
-        "league": "serie-a",
-        "sizes": {
-          "64": "3e62faee",
-          "128": "fadfb492",
-          "256": "ee47a50b",
-          "700": "8b5410b2",
-          "1500": "3e57a185",
-          "3000": "4ebad88c"
-        }
+        "league": "serie-a"
       },
       "roma": {
         "slug": "roma",
         "name": "AS Roma",
         "hash": "8dfa8968",
-        "league": "serie-a",
-        "sizes": {
-          "64": "03805141",
-          "128": "2602f4be",
-          "256": "034a933e",
-          "700": "00288a7d",
-          "1500": "90753835",
-          "3000": "c0050729"
-        }
+        "league": "serie-a"
       },
       "lazio": {
         "slug": "lazio",
         "name": "Lazio",
         "hash": "db9df500",
-        "league": "serie-a",
-        "sizes": {
-          "64": "ff9c2e7a",
-          "128": "8c0a207d",
-          "256": "2386d28d",
-          "700": "0926bd10",
-          "1500": "b6301260",
-          "3000": "94ec0682"
-        }
+        "league": "serie-a"
       },
       "fiorentina": {
         "slug": "fiorentina",
         "name": "Fiorentina",
         "hash": "cae55547",
-        "league": "serie-a",
-        "sizes": {
-          "64": "fd395ec0",
-          "128": "312dfbcd",
-          "256": "7ba101c2",
-          "700": "a4632b82",
-          "1500": "3a19a902",
-          "3000": "d83994ad"
-        }
+        "league": "serie-a"
       },
       "atalanta": {
         "slug": "atalanta",
         "name": "Atalanta",
         "hash": "941be90e",
-        "league": "serie-a",
-        "sizes": {
-          "64": "0ed7bde3",
-          "128": "8e9eb860",
-          "256": "45225436",
-          "700": "55d9b635",
-          "1500": "fff93c78",
-          "3000": "8c6aa95c"
-        }
+        "league": "serie-a"
       },
       "bologna": {
         "slug": "bologna",
         "name": "Bologna",
         "hash": "a91a07cf",
-        "league": "serie-a",
-        "sizes": {
-          "64": "3d3b8498",
-          "128": "5ccee9b7",
-          "256": "a78d435f",
-          "700": "577e3847",
-          "1500": "92dd0e4c",
-          "3000": "553a502d"
-        }
+        "league": "serie-a"
       },
       "cagliari": {
         "slug": "cagliari",
         "name": "Cagliari",
         "hash": "8ff1c9e6",
-        "league": "serie-a",
-        "sizes": {
-          "64": "f51a6d39",
-          "128": "be0d30d2",
-          "256": "1c3353f1",
-          "700": "36b537b2",
-          "1500": "040c0e0d",
-          "3000": "ad141491"
-        }
+        "league": "serie-a"
       },
       "como-1907": {
         "slug": "como-1907",
         "name": "Como 1907",
         "hash": "a4178b8a",
-        "league": "serie-a",
-        "sizes": {
-          "64": "d8c8acba",
-          "128": "b9c19b65",
-          "256": "1a1430cd",
-          "700": "9113270a",
-          "1500": "2337f58e",
-          "3000": "a0ffc8de"
-        }
+        "league": "serie-a"
       },
       "frosinone": {
         "slug": "frosinone",
         "name": "Frosinone Calcio",
         "hash": "7c7fa08c",
-        "league": "serie-a",
-        "sizes": {
-          "64": "2ec7ffe1",
-          "128": "7ef40f74",
-          "256": "8cc89626",
-          "700": "c62d1243",
-          "1500": "d9a68220",
-          "3000": "dd51dca1"
-        }
+        "league": "serie-a"
       },
       "genoa": {
         "slug": "genoa",
         "name": "Genoa",
         "hash": "521ea31d",
-        "league": "serie-a",
-        "sizes": {
-          "64": "954026e8",
-          "128": "88413402",
-          "256": "a5ec9be4",
-          "700": "e9e4cc28",
-          "1500": "d0ba6ce4",
-          "3000": "3beec74c"
-        }
+        "league": "serie-a"
       },
       "lecce": {
         "slug": "lecce",
         "name": "Lecce",
         "hash": "7d6b74f5",
-        "league": "serie-a",
-        "sizes": {
-          "64": "3973266f",
-          "128": "8ab06c40",
-          "256": "18baee06",
-          "700": "fa3a5ff0",
-          "1500": "ee2489c4",
-          "3000": "117eff2d"
-        }
+        "league": "serie-a"
       },
       "monza": {
         "slug": "monza",
         "name": "AC Monza",
         "hash": "1a8203de",
-        "league": "serie-a",
-        "sizes": {
-          "64": "7f6f413d",
-          "128": "1f9aff69",
-          "256": "a0b0c166",
-          "700": "6ecda2cb",
-          "1500": "7f5ff4da",
-          "3000": "2f65bf04"
-        }
+        "league": "serie-a"
       },
       "parma": {
         "slug": "parma",
@@ -308,169 +140,73 @@
         "slug": "sassuolo",
         "name": "Sassuolo",
         "hash": "b1b99656",
-        "league": "serie-a",
-        "sizes": {
-          "64": "78a3e8a3",
-          "128": "9465a3aa",
-          "256": "1b38db1d",
-          "700": "9531e689",
-          "1500": "53f70920",
-          "3000": "5fbcb606"
-        }
+        "league": "serie-a"
       },
       "torino": {
         "slug": "torino",
         "name": "Torino",
         "hash": "4a08b344",
-        "league": "serie-a",
-        "sizes": {
-          "64": "275ff1ca",
-          "128": "970d0e20",
-          "256": "a6c78dd6",
-          "700": "ce70f82c",
-          "1500": "9469ee1c",
-          "3000": "edc6e13d"
-        }
+        "league": "serie-a"
       },
       "udinese": {
         "slug": "udinese",
         "name": "Udinese",
         "hash": "599d202b",
-        "league": "serie-a",
-        "sizes": {
-          "64": "4523f3a2",
-          "128": "cf6a82f4",
-          "256": "a69e0bef",
-          "700": "dc92d43c",
-          "1500": "e0c63894",
-          "3000": "220abe2f"
-        }
+        "league": "serie-a"
       },
       "venezia": {
         "slug": "venezia",
         "name": "Venezia",
         "hash": "c127a0a3",
-        "league": "serie-a",
-        "sizes": {
-          "64": "65aa8dbe",
-          "128": "57074ac8",
-          "256": "b006ee57",
-          "700": "3fe6664e",
-          "1500": "2d3706e2",
-          "3000": "b9002328"
-        }
+        "league": "serie-a"
       },
       "carrarese": {
         "slug": "carrarese",
         "name": "Carrarese Calcio",
         "hash": "d5428b8d",
-        "league": "serie-b",
-        "sizes": {
-          "64": "7124f579",
-          "128": "a6b7c83d",
-          "256": "512584be",
-          "700": "2ff21bf0",
-          "1500": "d41c2be7",
-          "3000": "eb1e7bbe"
-        }
+        "league": "serie-b"
       },
       "catanzaro": {
         "slug": "catanzaro",
         "name": "Catanzaro",
         "hash": "e56ee508",
-        "league": "serie-b",
-        "sizes": {
-          "64": "1ac7deb6",
-          "128": "51eb9a0a",
-          "256": "2deb6417",
-          "700": "9c9a9d57",
-          "1500": "16896255",
-          "3000": "65db4be5"
-        }
+        "league": "serie-b"
       },
       "cesena": {
         "slug": "cesena",
         "name": "Cesena FC",
         "hash": "ff0b9df5",
-        "league": "serie-b",
-        "sizes": {
-          "64": "3592708b",
-          "128": "7c538476",
-          "256": "f6a73bf8",
-          "700": "117c648d",
-          "1500": "7ec6e76c",
-          "3000": "349196ac"
-        }
+        "league": "serie-b"
       },
       "cremonese": {
         "slug": "cremonese",
         "name": "Cremonese",
         "hash": "d8849076",
-        "league": "serie-b",
-        "sizes": {
-          "64": "84709685",
-          "128": "a8cbcf13",
-          "256": "4021eef2",
-          "700": "d1134526",
-          "1500": "dccb1bd2",
-          "3000": "998e66c0"
-        }
+        "league": "serie-b"
       },
       "empoli": {
         "slug": "empoli",
         "name": "Empoli",
         "hash": "7b5c9047",
-        "league": "serie-b",
-        "sizes": {
-          "64": "13f47bee",
-          "128": "e0c47318",
-          "256": "1eeeb2b4",
-          "700": "46305e41",
-          "1500": "ba34c4ff",
-          "3000": "2ed5b552"
-        }
+        "league": "serie-b"
       },
       "juve-stabia": {
         "slug": "juve-stabia",
         "name": "Juve Stabia",
         "hash": "1a3bf91e",
-        "league": "serie-b",
-        "sizes": {
-          "64": "7e63e67e",
-          "128": "7a590f53",
-          "256": "d44cbe92",
-          "700": "f1e3d87d",
-          "1500": "5507070f",
-          "3000": "77d1fa69"
-        }
+        "league": "serie-b"
       },
       "mantova-1911": {
         "slug": "mantova-1911",
         "name": "Mantova 1911",
         "hash": "f0c9b5b4",
-        "league": "serie-b",
-        "sizes": {
-          "64": "cf180a97",
-          "128": "bc6595ba",
-          "256": "4835421d",
-          "700": "334841e8",
-          "1500": "bd5a1590",
-          "3000": "58a117a7"
-        }
+        "league": "serie-b"
       },
       "modena": {
         "slug": "modena",
         "name": "Modena",
         "hash": "91ad3089",
-        "league": "serie-b",
-        "sizes": {
-          "64": "78212456",
-          "128": "f9d8ed9b",
-          "256": "13041e43",
-          "700": "be3ead74",
-          "1500": "d76ef820",
-          "3000": "23a256f4"
-        }
+        "league": "serie-b"
       },
       "padova": {
         "slug": "padova",
@@ -488,4355 +224,1867 @@
         "slug": "pisa",
         "name": "Pisa",
         "hash": "991ce4f3",
-        "league": "serie-b",
-        "sizes": {
-          "64": "53a7734c",
-          "128": "6900f7e1",
-          "256": "390b80ab",
-          "700": "04d5b7d0",
-          "1500": "f6f656f1",
-          "3000": "e9f234b8"
-        }
+        "league": "serie-b"
       },
       "sampdoria": {
         "slug": "sampdoria",
         "name": "Sampdoria",
         "hash": "ab64a60a",
-        "league": "serie-b",
-        "sizes": {
-          "64": "0420ea9a",
-          "128": "d9ead494",
-          "256": "61ff2cf7",
-          "700": "ec919bdb",
-          "1500": "82421bf6",
-          "3000": "7c309871"
-        }
+        "league": "serie-b"
       },
       "suditrol": {
         "slug": "suditrol",
         "name": "Suditrol",
         "hash": "50b698e8",
-        "league": "serie-b",
-        "sizes": {
-          "64": "5df78d89",
-          "128": "18e29ac5",
-          "256": "9cfa3c20",
-          "700": "a2ed73e7",
-          "1500": "e8cbaa6d",
-          "3000": "21bdbaad"
-        }
+        "league": "serie-b"
       },
       "verona": {
         "slug": "verona",
         "name": "Hellas Verona",
         "hash": "9baa3d76",
-        "league": "serie-b",
-        "sizes": {
-          "64": "620cba94",
-          "128": "ebe7a1c1",
-          "256": "1da2d2b7",
-          "700": "c7fac3dd",
-          "1500": "9b0f2bae",
-          "3000": "cb0032f5"
-        }
+        "league": "serie-b"
       },
       "vicenza": {
         "slug": "vicenza",
         "name": "Vicenza",
         "hash": "1165834e",
-        "league": "serie-b",
-        "sizes": {
-          "64": "68adffb9",
-          "128": "f82658c8",
-          "256": "7df775fd",
-          "700": "f256a311",
-          "1500": "064ba40b",
-          "3000": "c645015c"
-        }
+        "league": "serie-b"
       },
       "us-avellino-1912": {
         "slug": "us-avellino-1912",
         "name": "US Avellino 1912",
         "hash": "8b089b88",
-        "league": "serie-b",
-        "sizes": {
-          "64": "1c1452fc",
-          "128": "0c61c084",
-          "256": "bdef85e5",
-          "700": "8f0f489f",
-          "1500": "f4ba0f4d",
-          "3000": "6d4634ec"
-        }
+        "league": "serie-b"
       },
       "virtus-entella": {
         "slug": "virtus-entella",
         "name": "Virtus Entella",
         "hash": "a5312c88",
-        "league": "serie-b",
-        "sizes": {
-          "64": "c0da688c",
-          "128": "adff8c65",
-          "256": "0a884c1d",
-          "700": "a5eed5f2",
-          "1500": "66f075eb",
-          "3000": "ea3a3e1d"
-        }
+        "league": "serie-b"
       },
       "arezzo": {
         "slug": "arezzo",
         "name": "Arezzo",
         "hash": "b8412f09",
-        "league": "serie-b",
-        "sizes": {
-          "64": "64a289cd",
-          "128": "4a58b62e",
-          "256": "9858d5d3",
-          "700": "973545fa",
-          "1500": "fa2e58cf",
-          "3000": "db2142dc"
-        }
+        "league": "serie-b"
       },
       "ascoli": {
         "slug": "ascoli",
         "name": "Ascoli",
         "hash": "bff7c602",
-        "league": "serie-b",
-        "sizes": {
-          "64": "6ea376d9",
-          "128": "48921d5d",
-          "256": "b80b3939",
-          "700": "8dfea86e",
-          "1500": "daac7192",
-          "3000": "2f244ade"
-        }
+        "league": "serie-b"
       },
       "benevento": {
         "slug": "benevento",
         "name": "Benevento",
         "hash": "1c994611",
-        "league": "serie-b",
-        "sizes": {
-          "64": "cf40995f",
-          "128": "aff00b89",
-          "256": "ecdcc981",
-          "700": "69d830d1",
-          "1500": "240b95cb",
-          "3000": "d8ecc63b"
-        }
+        "league": "serie-b"
       },
       "juventus-next-gen": {
         "slug": "juventus-next-gen",
         "name": "Juventus Next Gen",
         "hash": "c1401f87",
-        "league": "serie-c",
-        "sizes": {
-          "64": "ef592170",
-          "128": "11f8dcb6",
-          "256": "931853ed",
-          "700": "36c2e9c8",
-          "1500": "6842d912",
-          "3000": "b6928c0e"
-        }
+        "league": "serie-c"
       },
       "bari": {
         "slug": "bari",
         "name": "Bari",
         "hash": "1470b7ae",
-        "league": "serie-c",
-        "sizes": {
-          "64": "792cdc7e",
-          "128": "4a2e432a",
-          "256": "e31ae6fd",
-          "700": "2d0935eb",
-          "1500": "44fd477c",
-          "3000": "d9833ff8"
-        }
+        "league": "serie-c"
       },
       "carpi": {
         "slug": "carpi",
         "name": "AC Carpi",
         "hash": "c6bfb97d",
-        "league": "serie-c",
-        "sizes": {
-          "64": "e136f35f",
-          "128": "cbec7813",
-          "256": "6890cac6",
-          "700": "7cc30e7f",
-          "1500": "fb7497bb",
-          "3000": "ac881ed9"
-        }
+        "league": "serie-c"
       },
       "latina": {
         "slug": "latina",
         "name": "Latina Calcio 1932",
         "hash": "95ea811f",
-        "league": "serie-c",
-        "sizes": {
-          "64": "cae54d78",
-          "128": "b50d7af3",
-          "256": "1ba333a3",
-          "700": "34437fdb",
-          "1500": "fc27ac05",
-          "3000": "fc8e512c"
-        }
+        "league": "serie-c"
       },
       "lecco": {
         "slug": "lecco",
         "name": "Lecco",
         "hash": "4812392a",
-        "league": "serie-c",
-        "sizes": {
-          "64": "c45cc747",
-          "128": "d6e740db",
-          "256": "0be7acd5",
-          "700": "4db3c0de",
-          "1500": "daa755da",
-          "3000": "847a9d9c"
-        }
+        "league": "serie-c"
       },
       "cittadella": {
         "slug": "cittadella",
         "name": "Cittadella",
         "hash": "07635d9c",
-        "league": "serie-c",
-        "sizes": {
-          "64": "f1be210e",
-          "128": "99e04484",
-          "256": "669924de",
-          "700": "3a30ac5f",
-          "1500": "954a9cc7",
-          "3000": "cb612318"
-        }
+        "league": "serie-c"
       },
       "alcione": {
         "slug": "alcione",
         "name": "Alcione",
         "hash": "c2c3132d",
-        "league": "serie-c",
-        "sizes": {
-          "64": "07cef886",
-          "128": "29ae776f",
-          "256": "3418f621",
-          "700": "f8625d85",
-          "1500": "25ca887b",
-          "3000": "cfe96638"
-        }
+        "league": "serie-c"
       },
       "trento": {
         "slug": "trento",
         "name": "Trento",
         "hash": "c752c22f",
-        "league": "serie-c",
-        "sizes": {
-          "64": "ca708416",
-          "128": "0ffe30e7",
-          "256": "415eb28b",
-          "700": "da51efa5",
-          "1500": "5a699f07",
-          "3000": "e3030e74"
-        }
+        "league": "serie-c"
       },
       "renate": {
         "slug": "renate",
         "name": "Renate",
         "hash": "3aadca3a",
-        "league": "serie-c",
-        "sizes": {
-          "64": "7345c628",
-          "128": "9c123ce1",
-          "256": "17083c13",
-          "700": "c96253c7",
-          "1500": "ae383d21",
-          "3000": "f7c6861e"
-        }
+        "league": "serie-c"
       },
       "pro-vercelli": {
         "slug": "pro-vercelli",
         "name": "FC Pro Vercelli 1892",
         "hash": "45439111",
-        "league": "serie-c",
-        "sizes": {
-          "64": "ee1085ed",
-          "128": "10c1ae59",
-          "256": "807018c8",
-          "700": "18dee487",
-          "1500": "2cf122f4",
-          "3000": "278a77f8"
-        }
+        "league": "serie-c"
       },
       "giana-erminio": {
         "slug": "giana-erminio",
         "name": "Giana Erminio",
         "hash": "28e1be45",
-        "league": "serie-c",
-        "sizes": {
-          "64": "05592a4d",
-          "128": "4ca6cc95",
-          "256": "9a1e1b4f",
-          "700": "58797bbe",
-          "1500": "d242f213",
-          "3000": "2a8e659a"
-        }
+        "league": "serie-c"
       },
       "arzignano-valchiampo": {
         "slug": "arzignano-valchiampo",
         "name": "FC Arzignano Valchiampo",
         "hash": "15a30df8",
-        "league": "serie-c",
-        "sizes": {
-          "64": "991b3c61",
-          "128": "a3df273a",
-          "256": "a9e9fae8",
-          "700": "18685802",
-          "1500": "9cc1727e",
-          "3000": "7ffbe13a"
-        }
+        "league": "serie-c"
       },
       "dolomiti-bellunesi": {
         "slug": "dolomiti-bellunesi",
         "name": "Dolomiti Bellunesi",
         "hash": "f4a901ec",
-        "league": "serie-c",
-        "sizes": {
-          "64": "a4bd49c0",
-          "128": "8a204131",
-          "256": "45572dce",
-          "700": "7e511823",
-          "1500": "f8347916",
-          "3000": "f518c48e"
-        }
+        "league": "serie-c"
       },
       "lumezzane": {
         "slug": "lumezzane",
         "name": "Lumezzane",
         "hash": "16d724e9",
-        "league": "serie-c",
-        "sizes": {
-          "64": "ec19ba6e",
-          "128": "c66875d0",
-          "256": "bb122539",
-          "700": "4fb0e39e",
-          "1500": "0b151216",
-          "3000": "d9556c96"
-        }
+        "league": "serie-c"
       },
       "ospitaletto": {
         "slug": "ospitaletto",
         "name": "Ospitaletto",
         "hash": "b07144c7",
-        "league": "serie-c",
-        "sizes": {
-          "64": "57c905ec",
-          "128": "452e6598",
-          "256": "7309e7a4",
-          "700": "9b5dd2c4",
-          "1500": "f9520a11",
-          "3000": "8cc68d1b"
-        }
+        "league": "serie-c"
       },
       "novara": {
         "slug": "novara",
         "name": "Novara",
         "hash": "091d80ba",
-        "league": "serie-c",
-        "sizes": {
-          "64": "2a920358",
-          "128": "12b0d799",
-          "256": "8de5c42d",
-          "700": "31766eea",
-          "1500": "f9a6a3c3",
-          "3000": "44f23243"
-        }
+        "league": "serie-c"
       },
       "albinoleffe": {
         "slug": "albinoleffe",
         "name": "AlbinoLeffe",
         "hash": "06854d07",
-        "league": "serie-c",
-        "sizes": {
-          "64": "2d793d92",
-          "128": "f42426a8",
-          "256": "6f56548e",
-          "700": "05507391",
-          "1500": "c67933e7",
-          "3000": "0d7ad81a"
-        }
+        "league": "serie-c"
       },
       "pergolettese": {
         "slug": "pergolettese",
         "name": "Pergolettese",
         "hash": "54268a5b",
-        "league": "serie-c",
-        "sizes": {
-          "64": "af336db1",
-          "128": "9148a6c5",
-          "256": "229c712f",
-          "700": "21528424",
-          "1500": "570e2227",
-          "3000": "ee2dd7f2"
-        }
+        "league": "serie-c"
       },
       "pescara": {
         "slug": "pescara",
         "name": "Pescara",
         "hash": "c58977bd",
-        "league": "serie-c",
-        "sizes": {
-          "64": "c1d9175d",
-          "128": "c1d71c63",
-          "256": "c27dbb0b",
-          "700": "e6e7e25e",
-          "1500": "989a9fe7",
-          "3000": "281e7831"
-        }
+        "league": "serie-c"
       },
       "reggiana": {
         "slug": "reggiana",
         "name": "Reggiana",
         "hash": "0bb421e7",
-        "league": "serie-c",
-        "sizes": {
-          "64": "418b3ec5",
-          "128": "96b4dfac",
-          "256": "faa04ed1",
-          "700": "37225726",
-          "1500": "a4612e65",
-          "3000": "a2471859"
-        }
+        "league": "serie-c"
       },
       "spezia": {
         "slug": "spezia",
         "name": "Spezia",
         "hash": "8a0e5aee",
-        "league": "serie-c",
-        "sizes": {
-          "64": "c4e09646",
-          "128": "4c04fc0a",
-          "256": "25f9276f",
-          "700": "781ba53b",
-          "1500": "b208b1a6",
-          "3000": "6d6e4669"
-        }
+        "league": "serie-c"
       },
       "union-brescia": {
         "slug": "union-brescia",
         "name": "Union Brescia",
         "hash": "c34f4a88",
-        "league": "serie-c",
-        "sizes": {
-          "64": "cd6b6e09",
-          "128": "97eaa368",
-          "256": "14bc62b2",
-          "700": "88902452",
-          "1500": "0b3ccc89",
-          "3000": "4aa68baf"
-        }
+        "league": "serie-c"
       },
       "ravenna": {
         "slug": "ravenna",
         "name": "Ravenna",
         "hash": "a31a7829",
-        "league": "serie-c",
-        "sizes": {
-          "64": "4d183fac",
-          "128": "ad99ad08",
-          "256": "40473d3c",
-          "700": "2c84a78b",
-          "1500": "bbca8893",
-          "3000": "6f291e6c"
-        }
+        "league": "serie-c"
       },
       "pineto": {
         "slug": "pineto",
         "name": "Pineto",
         "hash": "434971de",
-        "league": "serie-c",
-        "sizes": {
-          "64": "e6229a99",
-          "128": "fb8e0b70",
-          "256": "6d166fc2",
-          "700": "f3cf5a9c",
-          "1500": "513f33ab",
-          "3000": "33ac9f88"
-        }
+        "league": "serie-c"
       },
       "guidonia-montecelio": {
         "slug": "guidonia-montecelio",
         "name": "Guidonia Montecelio",
         "hash": "988a3efd",
-        "league": "serie-c",
-        "sizes": {
-          "64": "5a138483",
-          "128": "f9ce3dae",
-          "256": "ee2170bd",
-          "700": "e1764e20",
-          "1500": "d3548ea9",
-          "3000": "4059e841"
-        }
+        "league": "serie-c"
       },
       "campobasso": {
         "slug": "campobasso",
         "name": "Campobasso",
         "hash": "dbb702d1",
-        "league": "serie-c",
-        "sizes": {
-          "64": "571443df",
-          "128": "788b3402",
-          "256": "38ca265d",
-          "700": "14087d70",
-          "1500": "a37ef622",
-          "3000": "47900a45"
-        }
+        "league": "serie-c"
       },
       "vis-pesaro": {
         "slug": "vis-pesaro",
         "name": "Vis Pesaro",
         "hash": "7b11bb2a",
-        "league": "serie-c",
-        "sizes": {
-          "64": "11e49fe7",
-          "128": "f505e9f8",
-          "256": "3b83f609",
-          "700": "57b2b7b7",
-          "1500": "1ac57d2a",
-          "3000": "47867386"
-        }
+        "league": "serie-c"
       },
       "pianese": {
         "slug": "pianese",
         "name": "Pianese",
         "hash": "578b907e",
-        "league": "serie-c",
-        "sizes": {
-          "64": "4a78c483",
-          "128": "7aad0712",
-          "256": "d2736f3c",
-          "700": "bb3117af",
-          "1500": "8f75d44b",
-          "3000": "b860726d"
-        }
+        "league": "serie-c"
       },
       "forli-fc": {
         "slug": "forli-fc",
         "name": "Forlì FC",
         "hash": "8cbd0608",
-        "league": "serie-c",
-        "sizes": {
-          "64": "bf63a986",
-          "128": "a3d72d5a",
-          "256": "7bfc4cd8",
-          "700": "3f9becb5",
-          "1500": "98977160",
-          "3000": "0c6e01d9"
-        }
+        "league": "serie-c"
       },
       "gubbio": {
         "slug": "gubbio",
         "name": "Gubbio",
         "hash": "db042b84",
-        "league": "serie-c",
-        "sizes": {
-          "64": "fbc1cf9c",
-          "128": "f795cf8a",
-          "256": "add241fc",
-          "700": "93abdf45",
-          "1500": "4c92f61d",
-          "3000": "ebe8861d"
-        }
+        "league": "serie-c"
       },
       "sambenedettese": {
         "slug": "sambenedettese",
         "name": "Sambenedettese",
         "hash": "6054f3d0",
-        "league": "serie-c",
-        "sizes": {
-          "64": "831c6c14",
-          "128": "217d7479",
-          "256": "3469d794",
-          "700": "963f2924",
-          "1500": "dcc3f744",
-          "3000": "d1448fc7"
-        }
+        "league": "serie-c"
       },
       "perugia": {
         "slug": "perugia",
         "name": "Perugia",
         "hash": "72367752",
-        "league": "serie-c",
-        "sizes": {
-          "64": "03ebbe80",
-          "128": "d17f60df",
-          "256": "cbe48eda",
-          "700": "76020a07",
-          "1500": "3afc76a9",
-          "3000": "05370593"
-        }
+        "league": "serie-c"
       },
       "livorno": {
         "slug": "livorno",
         "name": "Livorno",
         "hash": "f8ccce99",
-        "league": "serie-c",
-        "sizes": {
-          "64": "1626b301",
-          "128": "3e8c1984",
-          "256": "f30dcf0f",
-          "700": "e0f00eec",
-          "1500": "40b7b570",
-          "3000": "18b55185"
-        }
+        "league": "serie-c"
       },
       "torres": {
         "slug": "torres",
         "name": "Torres",
         "hash": "e6bce807",
-        "league": "serie-c",
-        "sizes": {
-          "64": "c45449ca",
-          "128": "fa267347",
-          "256": "712ed362",
-          "700": "009a89fd",
-          "1500": "c8823498",
-          "3000": "13baad3b"
-        }
+        "league": "serie-c"
       },
       "catania": {
         "slug": "catania",
         "name": "Catania",
         "hash": "760b0b09",
-        "league": "serie-c",
-        "sizes": {
-          "64": "dc22c29b",
-          "128": "2968ed26",
-          "256": "a99af832",
-          "700": "f24f1987",
-          "1500": "a82ed206",
-          "3000": "178380fc"
-        }
+        "league": "serie-c"
       },
       "casertana": {
         "slug": "casertana",
         "name": "Casertana",
         "hash": "58b18156",
-        "league": "serie-c",
-        "sizes": {
-          "64": "e0abe38c",
-          "128": "004b7478",
-          "256": "a53c2f45",
-          "700": "9dc01802",
-          "1500": "50443e9d",
-          "3000": "6097fa9a"
-        }
+        "league": "serie-c"
       },
       "salernitana": {
         "slug": "salernitana",
         "name": "Salernitana",
         "hash": "d8c67a4f",
-        "league": "serie-c",
-        "sizes": {
-          "64": "cf6b226d",
-          "128": "8a0e989c",
-          "256": "8ad5f9b1",
-          "700": "08f0c4cc",
-          "1500": "b1b01ff6",
-          "3000": "4b5d9686"
-        }
+        "league": "serie-c"
       },
       "cosenza": {
         "slug": "cosenza",
         "name": "Cosenza",
         "hash": "420f4c03",
-        "league": "serie-c",
-        "sizes": {
-          "64": "3c713c7a",
-          "128": "b8230168",
-          "256": "4f273bab",
-          "700": "4a7360bd",
-          "1500": "e2d7aad1",
-          "3000": "d21e3e2d"
-        }
+        "league": "serie-c"
       },
       "monopoli": {
         "slug": "monopoli",
         "name": "Monopoli",
         "hash": "dd44a059",
-        "league": "serie-c",
-        "sizes": {
-          "64": "e222107f",
-          "128": "50047bd5",
-          "256": "b668312b",
-          "700": "b1cef692",
-          "1500": "5f494fb2",
-          "3000": "eb6e3f79"
-        }
+        "league": "serie-c"
       },
       "crotone": {
         "slug": "crotone",
         "name": "Crotone",
         "hash": "a2aa5d36",
-        "league": "serie-c",
-        "sizes": {
-          "64": "47ac97e6",
-          "128": "6ac8fc53",
-          "256": "5396979d",
-          "700": "67ee1d92",
-          "1500": "b0550807",
-          "3000": "5d387e5c"
-        }
+        "league": "serie-c"
       },
       "audace-cerignola": {
         "slug": "audace-cerignola",
         "name": "Audace Cerignola",
         "hash": "03111d43",
-        "league": "serie-c",
-        "sizes": {
-          "64": "a6396b99",
-          "128": "4cc883db",
-          "256": "3778b58d",
-          "700": "c57a2490",
-          "1500": "73ac4a90",
-          "3000": "28134c0c"
-        }
+        "league": "serie-c"
       },
       "casarano": {
         "slug": "casarano",
         "name": "Casarano",
         "hash": "84720863",
-        "league": "serie-c",
-        "sizes": {
-          "64": "4eab7626",
-          "128": "e689db2a",
-          "256": "db1d4899",
-          "700": "2447c450",
-          "1500": "01fac158",
-          "3000": "f4427bfe"
-        }
+        "league": "serie-c"
       },
       "potenza": {
         "slug": "potenza",
         "name": "Potenza",
         "hash": "d54ca888",
-        "league": "serie-c",
-        "sizes": {
-          "64": "1dbe5666",
-          "128": "0e3faca8",
-          "256": "226a9303",
-          "700": "3f2de5d5",
-          "1500": "0515a006",
-          "3000": "e2905cb7"
-        }
+        "league": "serie-c"
       },
       "sorrento": {
         "slug": "sorrento",
         "name": "Sorrento",
         "hash": "0bf61b81",
-        "league": "serie-c",
-        "sizes": {
-          "64": "7416952d",
-          "128": "9e783598",
-          "256": "d2c7b3ad",
-          "700": "ba8cb8a0",
-          "1500": "ca4b2a74",
-          "3000": "387024b6"
-        }
+        "league": "serie-c"
       },
       "team-altamura": {
         "slug": "team-altamura",
         "name": "Team Altamura",
         "hash": "c13509e3",
-        "league": "serie-c",
-        "sizes": {
-          "64": "14e7f3f3",
-          "128": "c4efb43d",
-          "256": "f301ab21",
-          "700": "2d454408",
-          "1500": "981b176f",
-          "3000": "1b7c3183"
-        }
+        "league": "serie-c"
       },
       "cavese": {
         "slug": "cavese",
         "name": "Cavese",
         "hash": "e3f34370",
-        "league": "serie-c",
-        "sizes": {
-          "64": "8293557b",
-          "128": "4392ed9b",
-          "256": "cddff08e",
-          "700": "478f1fe4",
-          "1500": "fda2738b",
-          "3000": "228666b3"
-        }
+        "league": "serie-c"
       },
       "foggia": {
         "slug": "foggia",
         "name": "Foggia",
         "hash": "fe4e0abc",
-        "league": "serie-c",
-        "sizes": {
-          "64": "57c3c28c",
-          "128": "b82c816c",
-          "256": "5884d7e2",
-          "700": "5b4f6113",
-          "1500": "cde7d43a",
-          "3000": "1069d19d"
-        }
+        "league": "serie-c"
       },
       "az-picerno": {
         "slug": "az-picerno",
         "name": "AZ Picerno",
         "hash": "84c9e925",
-        "league": "serie-c",
-        "sizes": {
-          "64": "0397f7d7",
-          "128": "d2ca35a6",
-          "256": "be9cf297",
-          "700": "0d00a858",
-          "1500": "eb7c7fec",
-          "3000": "5ecb72f3"
-        }
+        "league": "serie-c"
       },
       "giugliano": {
         "slug": "giugliano",
         "name": "Giugliano",
         "hash": "af7b3c8d",
-        "league": "serie-c",
-        "sizes": {
-          "64": "f42dee69",
-          "128": "dec7dbd6",
-          "256": "33cc9dcd",
-          "700": "434a67f4",
-          "1500": "aa7c617a",
-          "3000": "b3e4de30"
-        }
+        "league": "serie-c"
       },
       "vado": {
         "slug": "vado",
         "name": "Vado",
         "hash": "c4057b10",
-        "league": "serie-c",
-        "sizes": {
-          "64": "3fd034d5",
-          "128": "1dcc24af",
-          "256": "e878c195",
-          "700": "a15c32bc",
-          "1500": "663ac33b",
-          "3000": "b67563b9"
-        }
+        "league": "serie-c"
       },
       "folgore-caratese": {
         "slug": "folgore-caratese",
         "name": "Folgore Caratese",
         "hash": "753fe7b7",
-        "league": "serie-c",
-        "sizes": {
-          "64": "b13e4432",
-          "128": "c35ac125",
-          "256": "cb78e3cf",
-          "700": "2acd0966",
-          "1500": "8b5b21a7",
-          "3000": "58fde2e1"
-        }
+        "league": "serie-c"
       },
       "treviso": {
         "slug": "treviso",
         "name": "Treviso FBC 1993",
         "hash": "1abb3e01",
-        "league": "serie-c",
-        "sizes": {
-          "64": "bdadab16",
-          "128": "54b52e41",
-          "256": "7f6c3df8",
-          "700": "a33b8f22",
-          "1500": "2f252926",
-          "3000": "ccca3cbb"
-        }
+        "league": "serie-c"
       },
       "desenzano": {
         "slug": "desenzano",
         "name": "Calcio Desenzano",
         "hash": "1deb2035",
-        "league": "serie-c",
-        "sizes": {
-          "64": "994f320e",
-          "128": "0b2d6282",
-          "256": "b418bab9",
-          "700": "17228cad",
-          "1500": "2fb1749d",
-          "3000": "1503fc3b"
-        }
+        "league": "serie-c"
       },
       "grosseto": {
         "slug": "grosseto",
         "name": "US Grosseto 1912",
         "hash": "87f00bf3",
-        "league": "serie-c",
-        "sizes": {
-          "64": "299d171a",
-          "128": "1236f765",
-          "256": "fa06f98a",
-          "700": "3b53fb51",
-          "1500": "afc5686f",
-          "3000": "018cef90"
-        }
+        "league": "serie-c"
       },
       "ostiamare": {
         "slug": "ostiamare",
         "name": "Ostiamare",
         "hash": "57894e75",
-        "league": "serie-c",
-        "sizes": {
-          "64": "139940b6",
-          "128": "f1ea9a89",
-          "256": "61322bc3",
-          "700": "9e790e8d",
-          "1500": "f5885cc2",
-          "3000": "85527dc9"
-        }
+        "league": "serie-c"
       },
       "scafatese-calcio-1922": {
         "slug": "scafatese-calcio-1922",
         "name": "Scafatese Calcio 1922",
         "hash": "cdaf1075",
-        "league": "serie-c",
-        "sizes": {
-          "64": "95bf1140",
-          "128": "aca19f7c",
-          "256": "3e01e699",
-          "700": "87f00473",
-          "1500": "361666e5",
-          "3000": "fe177eed"
-        }
+        "league": "serie-c"
       },
       "barletta-1922": {
         "slug": "barletta-1922",
         "name": "Barletta 1922",
         "hash": "9ed53cfe",
-        "league": "serie-c",
-        "sizes": {
-          "64": "750ae0b8",
-          "128": "a16490e2",
-          "256": "38479c99",
-          "700": "9fc84d19",
-          "1500": "97b92fff",
-          "3000": "b4d9310c"
-        }
+        "league": "serie-c"
       },
       "savoia-1908": {
         "slug": "savoia-1908",
         "name": "Savoia 1908",
         "hash": "f3b858a5",
-        "league": "serie-c",
-        "sizes": {
-          "64": "935e5802",
-          "128": "e0be4ddb",
-          "256": "73c7ffca",
-          "700": "ad04f6b8",
-          "1500": "9698c2f2",
-          "3000": "062f5146"
-        }
+        "league": "serie-c"
       },
       "chievo": {
         "slug": "chievo",
         "name": "AC ChievoVerona",
         "hash": "ce2eb29a",
-        "league": "serie-d",
-        "sizes": {
-          "64": "2167116a",
-          "128": "408e005b",
-          "256": "9d42b146",
-          "700": "b82cdebd",
-          "1500": "4102b2a8",
-          "3000": "19137280"
-        }
+        "league": "serie-d"
       },
       "siena": {
         "slug": "siena",
         "name": "Siena",
         "hash": "1f263afc",
-        "league": "serie-d",
-        "sizes": {
-          "64": "806f7aa5",
-          "128": "73c722f5",
-          "256": "1dd414a7",
-          "700": "6cf44e2d",
-          "1500": "11295f80",
-          "3000": "75587c1e"
-        }
+        "league": "serie-d"
       },
       "ligorna": {
         "slug": "ligorna",
         "name": "Ligorna",
         "hash": "2e9529e5",
-        "league": "serie-d",
-        "sizes": {
-          "64": "571615d1",
-          "128": "36e995ee",
-          "256": "7692c9fb",
-          "700": "a75be0cb",
-          "1500": "9d3bc137",
-          "3000": "589002fe"
-        }
+        "league": "serie-d"
       },
       "sestri-levante": {
         "slug": "sestri-levante",
         "name": "Sestri Levante",
         "hash": "59d5605c",
-        "league": "serie-d",
-        "sizes": {
-          "64": "6850d4d3",
-          "128": "ffe2a054",
-          "256": "df93d5c4",
-          "700": "b607b1e0",
-          "1500": "ffaace48",
-          "3000": "b5fba94d"
-        }
+        "league": "serie-d"
       },
       "biellese": {
         "slug": "biellese",
         "name": "Biellese",
         "hash": "5e313059",
-        "league": "serie-d",
-        "sizes": {
-          "64": "56e3e606",
-          "128": "28a23d77",
-          "256": "cb306db7",
-          "700": "a3ee647c",
-          "1500": "c98a3af1",
-          "3000": "504e1d2c"
-        }
+        "league": "serie-d"
       },
       "chisola": {
         "slug": "chisola",
         "name": "Chisola",
         "hash": "292d7f18",
-        "league": "serie-d",
-        "sizes": {
-          "64": "160dab49",
-          "128": "2810b5a1",
-          "256": "b2a737a3",
-          "700": "7c2cdf16",
-          "1500": "22590b88",
-          "3000": "a4d8d9c6"
-        }
+        "league": "serie-d"
       },
       "varese": {
         "slug": "varese",
         "name": "Varese",
         "hash": "cf704b0f",
-        "league": "serie-d",
-        "sizes": {
-          "64": "54cb6798",
-          "128": "adc9c5eb",
-          "256": "5d9f53c3",
-          "700": "7200bd5e",
-          "1500": "89fdb0fa",
-          "3000": "4dbd0eb8"
-        }
+        "league": "serie-d"
       },
       "sanremese": {
         "slug": "sanremese",
         "name": "Sanremese",
         "hash": "7d166d90",
-        "league": "serie-d",
-        "sizes": {
-          "64": "7e197e82",
-          "128": "b83b492b",
-          "256": "73aac9c3",
-          "700": "ce7d14b2",
-          "1500": "b4595242",
-          "3000": "b64e2a39"
-        }
+        "league": "serie-d"
       },
       "saluzzo": {
         "slug": "saluzzo",
         "name": "Saluzzo",
         "hash": "810facfe",
-        "league": "serie-d",
-        "sizes": {
-          "64": "2e9707e6",
-          "128": "e4bd8f48",
-          "256": "add6466c",
-          "700": "f4e35ed6",
-          "1500": "6c8615b3",
-          "3000": "06cd56b0"
-        }
+        "league": "serie-d"
       },
       "valenzana-mado": {
         "slug": "valenzana-mado",
         "name": "Valenzana Mado",
         "hash": "c10c9994",
-        "league": "serie-d",
-        "sizes": {
-          "64": "b0607346",
-          "128": "91fa0201",
-          "256": "77765286",
-          "700": "c00b1d58",
-          "1500": "6771ccf5",
-          "3000": "4e464e3e"
-        }
+        "league": "serie-d"
       },
       "cairese": {
         "slug": "cairese",
         "name": "Cairese",
         "hash": "af6dd24d",
-        "league": "serie-d",
-        "sizes": {
-          "64": "27d81ab0",
-          "128": "cf812459",
-          "256": "7d2d6a46",
-          "700": "e63730ed",
-          "1500": "dad8fd14",
-          "3000": "febf0cc2"
-        }
+        "league": "serie-d"
       },
       "imperia": {
         "slug": "imperia",
         "name": "Imperia",
         "hash": "1f033351",
-        "league": "serie-d",
-        "sizes": {
-          "64": "7b155a50",
-          "128": "039b42ac",
-          "256": "16102f6c",
-          "700": "fab58087",
-          "1500": "3e9dcc7c",
-          "3000": "d665a753"
-        }
+        "league": "serie-d"
       },
       "derthona": {
         "slug": "derthona",
         "name": "Derthona",
         "hash": "8d8a3067",
-        "league": "serie-d",
-        "sizes": {
-          "64": "949b8d24",
-          "128": "b32997e3",
-          "256": "41eb792e",
-          "700": "79eec39a",
-          "1500": "6521f294",
-          "3000": "a57c197d"
-        }
+        "league": "serie-d"
       },
       "club-milano": {
         "slug": "club-milano",
         "name": "Club Milano",
         "hash": "c6b3fc92",
-        "league": "serie-d",
-        "sizes": {
-          "64": "4442ebe8",
-          "128": "3e12ecec",
-          "256": "ab2683b8",
-          "700": "baa35d73",
-          "1500": "0c1bd47c",
-          "3000": "24f7d328"
-        }
+        "league": "serie-d"
       },
       "celle-varazze": {
         "slug": "celle-varazze",
         "name": "Celle Varazze",
         "hash": "52df5225",
-        "league": "serie-d",
-        "sizes": {
-          "64": "9ec80339",
-          "128": "4cbdc88a",
-          "256": "dbadef12",
-          "700": "d2d63fe9",
-          "1500": "fb7980dc",
-          "3000": "9c9bd83f"
-        }
+        "league": "serie-d"
       },
       "gozzano": {
         "slug": "gozzano",
         "name": "Gozzano",
         "hash": "37665067",
-        "league": "serie-d",
-        "sizes": {
-          "64": "36e63931",
-          "128": "1b462bb1",
-          "256": "7ad08716",
-          "700": "c8928037",
-          "1500": "f25f4463",
-          "3000": "e399ebdd"
-        }
+        "league": "serie-d"
       },
       "asti": {
         "slug": "asti",
         "name": "Asti",
         "hash": "37048199",
-        "league": "serie-d",
-        "sizes": {
-          "64": "5f94f135",
-          "128": "5e6e7734",
-          "256": "84d39856",
-          "700": "0da2c88c",
-          "1500": "044cf411",
-          "3000": "0bd8692c"
-        }
+        "league": "serie-d"
       },
       "lavagnese": {
         "slug": "lavagnese",
         "name": "Lavagnese",
         "hash": "ae5b833e",
-        "league": "serie-d",
-        "sizes": {
-          "64": "b414f5cf",
-          "128": "ede9a1a1",
-          "256": "5386775c",
-          "700": "2e3c2855",
-          "1500": "d4f60a9b",
-          "3000": "7f83496b"
-        }
+        "league": "serie-d"
       },
       "novaromentin": {
         "slug": "novaromentin",
         "name": "NovaRomentin",
         "hash": "23fa449b",
-        "league": "serie-d",
-        "sizes": {
-          "64": "7ad11db4",
-          "128": "1065c25a",
-          "256": "017609bf",
-          "700": "f3b2acd5",
-          "1500": "534b32e5",
-          "3000": "654ad2d0"
-        }
+        "league": "serie-d"
       },
       "casatese-merate": {
         "slug": "casatese-merate",
         "name": "USD Casatese Merate",
         "hash": "882fab51",
-        "league": "serie-d",
-        "sizes": {
-          "64": "ed7088e6",
-          "128": "b1b46d54",
-          "256": "c2056f9a",
-          "700": "3c144178",
-          "1500": "06562367",
-          "3000": "7fb9c173"
-        }
+        "league": "serie-d"
       },
       "ac-leon": {
         "slug": "ac-leon",
         "name": "AC Leon",
         "hash": "42b524dc",
-        "league": "serie-d",
-        "sizes": {
-          "64": "ff60e73c",
-          "128": "a7a13b1b",
-          "256": "9e63af72",
-          "700": "02d6d9f4",
-          "1500": "ab87f906",
-          "3000": "057e12fc"
-        }
+        "league": "serie-d"
       },
       "brusaporto": {
         "slug": "brusaporto",
         "name": "Calcio Brusaporto",
         "hash": "b6d6429b",
-        "league": "serie-d",
-        "sizes": {
-          "64": "e7fb1d0e",
-          "128": "d4bb35dc",
-          "256": "280e032d",
-          "700": "d9e799a6",
-          "1500": "5f9efad2",
-          "3000": "a543f2bc"
-        }
+        "league": "serie-d"
       },
       "oltrepo-fbc": {
         "slug": "oltrepo-fbc",
         "name": "Oltrepò FBC",
         "hash": "8e73f9e7",
-        "league": "serie-d",
-        "sizes": {
-          "64": "b5f59462",
-          "128": "6e4f2f40",
-          "256": "56c8ed21",
-          "700": "b3aa4f93",
-          "1500": "6ba1d5b8",
-          "3000": "dab5ef90"
-        }
+        "league": "serie-d"
       },
       "villa-valle": {
         "slug": "villa-valle",
         "name": "Villa Valle",
         "hash": "3bb87272",
-        "league": "serie-d",
-        "sizes": {
-          "64": "79d09007",
-          "128": "003743fb",
-          "256": "fc23b3e7",
-          "700": "a09cbce1",
-          "1500": "ac322389",
-          "3000": "e81d25b3"
-        }
+        "league": "serie-d"
       },
       "scanzorosciate": {
         "slug": "scanzorosciate",
         "name": "USD Scanzorosciate Calcio",
         "hash": "adb7474c",
-        "league": "serie-d",
-        "sizes": {
-          "64": "e7240594",
-          "128": "56f78e2e",
-          "256": "95124194",
-          "700": "412e59b7",
-          "1500": "25980cb8",
-          "3000": "7c5ad1da"
-        }
+        "league": "serie-d"
       },
       "virtus-ciserano-bergamo-1909": {
         "slug": "virtus-ciserano-bergamo-1909",
         "name": "Virtus CiseranoBergamo 1909",
         "hash": "ea361df3",
-        "league": "serie-d",
-        "sizes": {
-          "64": "e3439349",
-          "128": "37e7fc5a",
-          "256": "95e44332",
-          "700": "37951dc5",
-          "1500": "ab3d28b9",
-          "3000": "d4a74db2"
-        }
+        "league": "serie-d"
       },
       "caldiero-terme": {
         "slug": "caldiero-terme",
         "name": "Calcio Caldiero Terme",
         "hash": "b995b2da",
-        "league": "serie-d",
-        "sizes": {
-          "64": "1aae1964",
-          "128": "1f6d122c",
-          "256": "88561400",
-          "700": "0f42648b",
-          "1500": "1bbe56c2",
-          "3000": "68925005"
-        }
+        "league": "serie-d"
       },
       "real-calepina": {
         "slug": "real-calepina",
         "name": "Real Calepina",
         "hash": "13618b0e",
-        "league": "serie-d",
-        "sizes": {
-          "64": "89ed9878",
-          "128": "0c04e041",
-          "256": "57178cd9",
-          "700": "49575e75",
-          "1500": "22655d72",
-          "3000": "022fdd97"
-        }
+        "league": "serie-d"
       },
       "castellanzese": {
         "slug": "castellanzese",
         "name": "USD Castellanzese 1921",
         "hash": "0ad9acfe",
-        "league": "serie-d",
-        "sizes": {
-          "64": "1822f2da",
-          "128": "87ac2816",
-          "256": "7893ffdf",
-          "700": "775ced14",
-          "1500": "517ad907",
-          "3000": "fc75c1a2"
-        }
+        "league": "serie-d"
       },
       "pavia-calcio-1911": {
         "slug": "pavia-calcio-1911",
         "name": "Pavia Calcio 1911",
         "hash": "4fd7ecab",
-        "league": "serie-d",
-        "sizes": {
-          "64": "4ebf7453",
-          "128": "a495ef5d",
-          "256": "ef434eb9",
-          "700": "17fe157c",
-          "1500": "0818f089",
-          "3000": "ed708f2f"
-        }
+        "league": "serie-d"
       },
       "breno": {
         "slug": "breno",
         "name": "USD Breno",
         "hash": "fe99b346",
-        "league": "serie-d",
-        "sizes": {
-          "64": "95ad3d67",
-          "128": "b14b3428",
-          "256": "0fe4487f",
-          "700": "c6929e6b",
-          "1500": "693d1556",
-          "3000": "9a4b0e8e"
-        }
+        "league": "serie-d"
       },
       "varesina": {
         "slug": "varesina",
         "name": "Varesina Calcio",
         "hash": "fd8340c3",
-        "league": "serie-d",
-        "sizes": {
-          "64": "2fc71fcc",
-          "128": "ce0a7948",
-          "256": "1d734be2",
-          "700": "a172cec4",
-          "1500": "0e58286e",
-          "3000": "2639e710"
-        }
+        "league": "serie-d"
       },
       "sondrio-calcio": {
         "slug": "sondrio-calcio",
         "name": "Nuova Sondrio Calcio",
         "hash": "f8543e03",
-        "league": "serie-d",
-        "sizes": {
-          "64": "00a65387",
-          "128": "77fe8af9",
-          "256": "4c99c4a2",
-          "700": "1d4cffbb",
-          "1500": "90e042ae",
-          "3000": "9fcb110c"
-        }
+        "league": "serie-d"
       },
       "avc-vogherese-1919": {
         "slug": "avc-vogherese-1919",
         "name": "AVC Vogherese 1919",
         "hash": "dbcb4934",
-        "league": "serie-d",
-        "sizes": {
-          "64": "44757b1f",
-          "128": "08c2b0ff",
-          "256": "e022e83f",
-          "700": "48d04500",
-          "1500": "2000eb77",
-          "3000": "ba2c2dd1"
-        }
+        "league": "serie-d"
       },
       "legnago-salus": {
         "slug": "legnago-salus",
         "name": "FC Legnago Salus",
         "hash": "1decf2ba",
-        "league": "serie-d",
-        "sizes": {
-          "64": "0f5d8997",
-          "128": "251879c3",
-          "256": "5412f7bf",
-          "700": "86229f11",
-          "1500": "6369ac8e",
-          "3000": "520f5817"
-        }
+        "league": "serie-d"
       },
       "union-clodiense-chioggia": {
         "slug": "union-clodiense-chioggia",
         "name": "Union Clodiense Chioggia FC",
         "hash": "12543c6e",
-        "league": "serie-d",
-        "sizes": {
-          "64": "27bdddc1",
-          "128": "848341bd",
-          "256": "b76a7c36",
-          "700": "f202f549",
-          "1500": "57434cfb",
-          "3000": "eb3cb691"
-        }
+        "league": "serie-d"
       },
       "brian-lignano": {
         "slug": "brian-lignano",
         "name": "Brian Lignano Calcio",
         "hash": "8ea5dc81",
-        "league": "serie-d",
-        "sizes": {
-          "64": "597a4139",
-          "128": "fcbc1545",
-          "256": "5c94368f",
-          "700": "794c4f3a",
-          "1500": "c04ac545",
-          "3000": "bf21291a"
-        }
+        "league": "serie-d"
       },
       "este": {
         "slug": "este",
         "name": "AC Este",
         "hash": "d77f7691",
-        "league": "serie-d",
-        "sizes": {
-          "64": "08abb735",
-          "128": "97169b57",
-          "256": "1e4d3b55",
-          "700": "145f1af3",
-          "1500": "32b90ac1",
-          "3000": "53dd2ceb"
-        }
+        "league": "serie-d"
       },
       "mestre": {
         "slug": "mestre",
         "name": "AC Mestre",
         "hash": "5f02d651",
-        "league": "serie-d",
-        "sizes": {
-          "64": "bccc3dfd",
-          "128": "0924baff",
-          "256": "3d80e2a8",
-          "700": "16392550",
-          "1500": "7ea33dbb",
-          "3000": "cdc43590"
-        }
+        "league": "serie-d"
       },
       "cjarlins-muzane": {
         "slug": "cjarlins-muzane",
         "name": "ASD Cjarlins Muzane",
         "hash": "c8f4c00d",
-        "league": "serie-d",
-        "sizes": {
-          "64": "3a3ece8d",
-          "128": "e44259cf",
-          "256": "85a2c2c7",
-          "700": "5d6446d6",
-          "1500": "a9806238",
-          "3000": "fc6b21b1"
-        }
+        "league": "serie-d"
       },
       "bassano": {
         "slug": "bassano",
         "name": "FC Bassano",
         "hash": "1f72a644",
-        "league": "serie-d",
-        "sizes": {
-          "64": "79c147b8",
-          "128": "1c6f389c",
-          "256": "85c61e8b",
-          "700": "3f9c5a19",
-          "1500": "bb3f76e2",
-          "3000": "3014989c"
-        }
+        "league": "serie-d"
       },
       "conegliano": {
         "slug": "conegliano",
         "name": "FCD Conegliano 1907",
         "hash": "a191bc4e",
-        "league": "serie-d",
-        "sizes": {
-          "64": "a318ab60",
-          "128": "b10fc8bc",
-          "256": "018415ca",
-          "700": "0a4ea463",
-          "1500": "07510d0e",
-          "3000": "c03304be"
-        }
+        "league": "serie-d"
       },
       "campodarsego": {
         "slug": "campodarsego",
         "name": "ACD Campodarsego Calcio",
         "hash": "7083a45f",
-        "league": "serie-d",
-        "sizes": {
-          "64": "68b3d9b1",
-          "128": "604730e6",
-          "256": "2cfd83f0",
-          "700": "f4b23aed",
-          "1500": "b53fde41",
-          "3000": "99c0bbe1"
-        }
+        "league": "serie-d"
       },
       "unione-la-rocca-altavilla": {
         "slug": "unione-la-rocca-altavilla",
         "name": "Unione La Rocca Altavilla",
         "hash": "9a30f4d8",
-        "league": "serie-d",
-        "sizes": {
-          "64": "b87c8998",
-          "128": "37b81b8f",
-          "256": "0f8ad794",
-          "700": "7d30570f",
-          "1500": "09f9fce3",
-          "3000": "d0a0edc2"
-        }
+        "league": "serie-d"
       },
       "luparense": {
         "slug": "luparense",
         "name": "Luparense FC",
         "hash": "f1489905",
-        "league": "serie-d",
-        "sizes": {
-          "64": "b35a4740",
-          "128": "564f0352",
-          "256": "3b1e3b51",
-          "700": "1b4f4770",
-          "1500": "ea6fd761",
-          "3000": "0077a3c6"
-        }
+        "league": "serie-d"
       },
       "calvi-noale": {
         "slug": "calvi-noale",
         "name": "FC Calvi Noale",
         "hash": "081c4e44",
-        "league": "serie-d",
-        "sizes": {
-          "64": "7c1b2198",
-          "128": "59a43aa3",
-          "256": "c9d53a9e",
-          "700": "ffb5b499",
-          "1500": "f762d4f4",
-          "3000": "ed52e2fb"
-        }
+        "league": "serie-d"
       },
       "vigasio": {
         "slug": "vigasio",
         "name": "AC Vigasio",
         "hash": "cdb09969",
-        "league": "serie-d",
-        "sizes": {
-          "64": "e90e0bce",
-          "128": "c7c64d52",
-          "256": "d12f12d5",
-          "700": "f6282dad",
-          "1500": "30708c1f",
-          "3000": "8d411738"
-        }
+        "league": "serie-d"
       },
       "san-luigi": {
         "slug": "san-luigi",
         "name": "ASD San Luigi Calcio",
         "hash": "ce834e19",
-        "league": "serie-d",
-        "sizes": {
-          "64": "7d08b7ab",
-          "128": "91d61cc1",
-          "256": "91ac5e61",
-          "700": "407c59ff",
-          "1500": "62b3d512",
-          "3000": "44f3edff"
-        }
+        "league": "serie-d"
       },
       "fc-obermais": {
         "slug": "fc-obermais",
         "name": "FC Obermais",
         "hash": "791d7dd3",
-        "league": "serie-d",
-        "sizes": {
-          "64": "77ee922e",
-          "128": "4421be51",
-          "256": "05c820ad",
-          "700": "fc73501b",
-          "1500": "67c3eff6",
-          "3000": "6c9cd31b"
-        }
+        "league": "serie-d"
       },
       "adriese": {
         "slug": "adriese",
         "name": "USD Adriese 1906",
         "hash": "713c6c36",
-        "league": "serie-d",
-        "sizes": {
-          "64": "5b2ab08a",
-          "128": "30fe7e33",
-          "256": "40ea2caf",
-          "700": "9c63757e",
-          "1500": "386f6904",
-          "3000": "56beaf1e"
-        }
+        "league": "serie-d"
       },
       "portogruaro": {
         "slug": "portogruaro",
         "name": "Portogruaro Calcio",
         "hash": "2eaf630e",
-        "league": "serie-d",
-        "sizes": {
-          "64": "d6e2c278",
-          "128": "6bb3ae32",
-          "256": "e45fc85e",
-          "700": "2836b4d5",
-          "1500": "7e5f6fdb",
-          "3000": "e545ca3d"
-        }
+        "league": "serie-d"
       },
       "lentigione": {
         "slug": "lentigione",
         "name": "Lentigione Calcio",
         "hash": "82a17ced",
-        "league": "serie-d",
-        "sizes": {
-          "64": "35577e9f",
-          "128": "20f5e28f",
-          "256": "c6bb2672",
-          "700": "bcd18285",
-          "1500": "df1f9f93",
-          "3000": "237b8b9a"
-        }
+        "league": "serie-d"
       },
       "pistoiese": {
         "slug": "pistoiese",
         "name": "FC Pistoiese 1921",
         "hash": "07c9358e",
-        "league": "serie-d",
-        "sizes": {
-          "64": "aa3ce95a",
-          "128": "591d1fcf",
-          "256": "bdf66c28",
-          "700": "b5bd7bd9",
-          "1500": "ec007f0a",
-          "3000": "998b41fb"
-        }
+        "league": "serie-d"
       },
       "piacenza": {
         "slug": "piacenza",
         "name": "Piacenza Calcio 1919",
         "hash": "2b96acb0",
-        "league": "serie-d",
-        "sizes": {
-          "64": "1487f097",
-          "128": "c11c797d",
-          "256": "dd818b44",
-          "700": "ac7f678d",
-          "1500": "2e45c9d5",
-          "3000": "e752ce2c"
-        }
+        "league": "serie-d"
       },
       "pro-palazzolo": {
         "slug": "pro-palazzolo",
         "name": "FC Pro Palazzolo",
         "hash": "c5f2aa75",
-        "league": "serie-d",
-        "sizes": {
-          "64": "5bbfc770",
-          "128": "31898b2b",
-          "256": "7b9b0941",
-          "700": "7c06de93",
-          "1500": "65600e86",
-          "3000": "a5f5178a"
-        }
+        "league": "serie-d"
       },
       "pro-sesto": {
         "slug": "pro-sesto",
         "name": "Pro Sesto 1913",
         "hash": "48bf505a",
-        "league": "serie-d",
-        "sizes": {
-          "64": "dc267abd",
-          "128": "e9591cb3",
-          "256": "f258c041",
-          "700": "08decfc6",
-          "1500": "bba4c174",
-          "3000": "8d5d9179"
-        }
+        "league": "serie-d"
       },
       "cittadella-vis-modena": {
         "slug": "cittadella-vis-modena",
         "name": "Cittadella Vis Modena",
         "hash": "ab0697a2",
-        "league": "serie-d",
-        "sizes": {
-          "64": "093f4b5c",
-          "128": "3299be58",
-          "256": "632da826",
-          "700": "322e8b48",
-          "1500": "e0e7841f",
-          "3000": "17579034"
-        }
+        "league": "serie-d"
       },
       "rovato-vertovese": {
         "slug": "rovato-vertovese",
         "name": "Rovato Vertovese",
         "hash": "be33e852",
-        "league": "serie-d",
-        "sizes": {
-          "64": "30158c15",
-          "128": "943af2c3",
-          "256": "9fd35be8",
-          "700": "a2e3da06",
-          "1500": "0ec88f63",
-          "3000": "22fb8278"
-        }
+        "league": "serie-d"
       },
       "sangiuliano-city-nova": {
         "slug": "sangiuliano-city-nova",
         "name": "FC Sangiuliano City Nova",
         "hash": "503808ec",
-        "league": "serie-d",
-        "sizes": {
-          "64": "30d21c2a",
-          "128": "36484092",
-          "256": "b72c2712",
-          "700": "25c0ceb7",
-          "1500": "aef8ffee",
-          "3000": "6ac56db6"
-        }
+        "league": "serie-d"
       },
       "crema": {
         "slug": "crema",
         "name": "AC Crema 1908",
         "hash": "3a59c348",
-        "league": "serie-d",
-        "sizes": {
-          "64": "c1e52bb0",
-          "128": "d6d5ed5d",
-          "256": "56bf5421",
-          "700": "733d86dc",
-          "1500": "91cab555",
-          "3000": "e059eccb"
-        }
+        "league": "serie-d"
       },
       "sant-angelo": {
         "slug": "sant-angelo",
         "name": "AC Sant&#39;Angelo 1907",
         "hash": "f60eb4ab",
-        "league": "serie-d",
-        "sizes": {
-          "64": "c3e1d74a",
-          "128": "6b1d4872",
-          "256": "b84ff520",
-          "700": "b5533abc",
-          "1500": "f5e2ec19",
-          "3000": "137c3537"
-        }
+        "league": "serie-d"
       },
       "progresso": {
         "slug": "progresso",
         "name": "SCD Progresso Calcio",
         "hash": "cd0c6a87",
-        "league": "serie-d",
-        "sizes": {
-          "64": "3881f31a",
-          "128": "cebe2898",
-          "256": "054d8384",
-          "700": "a7b0b0c4",
-          "1500": "6163205f",
-          "3000": "d44d2ec6"
-        }
+        "league": "serie-d"
       },
       "correggese": {
         "slug": "correggese",
         "name": "Correggese Calcio 1948",
         "hash": "ec2de34b",
-        "league": "serie-d",
-        "sizes": {
-          "64": "043235b2",
-          "128": "6a103164",
-          "256": "32c1aa6d",
-          "700": "f422afa1",
-          "1500": "1a73aacc",
-          "3000": "45723a90"
-        }
+        "league": "serie-d"
       },
       "sasso-marconi": {
         "slug": "sasso-marconi",
         "name": "ASD Sasso Marconi 1924",
         "hash": "a588e1fe",
-        "league": "serie-d",
-        "sizes": {
-          "64": "1a744bc0",
-          "128": "2b952219",
-          "256": "6b09eac0",
-          "700": "dcbc2a1a",
-          "1500": "f53675ed",
-          "3000": "b835ef97"
-        }
+        "league": "serie-d"
       },
       "imolese": {
         "slug": "imolese",
         "name": "Imolese Calcio 1919",
         "hash": "a8473e4c",
-        "league": "serie-d",
-        "sizes": {
-          "64": "c4f1453a",
-          "128": "5d18ae1f",
-          "256": "4d9fba5a",
-          "700": "c77d79e4",
-          "1500": "1c3eeba8",
-          "3000": "3bb69034"
-        }
+        "league": "serie-d"
       },
       "tropical-coriano": {
         "slug": "tropical-coriano",
         "name": "ASD Tropical Coriano",
         "hash": "50a73870",
-        "league": "serie-d",
-        "sizes": {
-          "64": "27b2be07",
-          "128": "920d0eae",
-          "256": "e3cc5e61",
-          "700": "cb9b9d56",
-          "1500": "527306a4",
-          "3000": "b16e6d4c"
-        }
+        "league": "serie-d"
       },
       "trevigliese": {
         "slug": "trevigliese",
         "name": "CS Trevigliese",
         "hash": "179d67bd",
-        "league": "serie-d",
-        "sizes": {
-          "64": "b434cf41",
-          "128": "c8f14d45",
-          "256": "822f8368",
-          "700": "ca9294a2",
-          "1500": "2c4df1d2",
-          "3000": "2747d157"
-        }
+        "league": "serie-d"
       },
       "tuttocuoio": {
         "slug": "tuttocuoio",
         "name": "AC Tuttocuoio 1957 San Miniato",
         "hash": "87bf9247",
-        "league": "serie-d",
-        "sizes": {
-          "64": "67ea93ba",
-          "128": "5c1dd482",
-          "256": "c5dab8a4",
-          "700": "d4827432",
-          "1500": "24e2e67f",
-          "3000": "3b088ca1"
-        }
+        "league": "serie-d"
       },
       "tau-calcio-altopascio": {
         "slug": "tau-calcio-altopascio",
         "name": "Tau Calcio Altopascio",
         "hash": "65441ce3",
-        "league": "serie-d",
-        "sizes": {
-          "64": "546cf736",
-          "128": "3e3118ec",
-          "256": "7795c267",
-          "700": "2c953499",
-          "1500": "94efd6c3",
-          "3000": "8ae2ea4c"
-        }
+        "league": "serie-d"
       },
       "prato": {
         "slug": "prato",
         "name": "AC Prato",
         "hash": "11814ab1",
-        "league": "serie-d",
-        "sizes": {
-          "64": "16efc788",
-          "128": "5cc1d219",
-          "256": "3699be83",
-          "700": "313ec6e1",
-          "1500": "f301c2e3",
-          "3000": "d57d5d69"
-        }
+        "league": "serie-d"
       },
       "seravezza-pozzi": {
         "slug": "seravezza-pozzi",
         "name": "Seravezza Pozzi Calcio",
         "hash": "9f8fb7f0",
-        "league": "serie-d",
-        "sizes": {
-          "64": "f627027b",
-          "128": "48d993aa",
-          "256": "6ff93be8",
-          "700": "7e5c7ab4",
-          "1500": "12f88fe2",
-          "3000": "43a0855b"
-        }
+        "league": "serie-d"
       },
       "terranuova-traiana": {
         "slug": "terranuova-traiana",
         "name": "Terranuova Traiana",
         "hash": "e66f0682",
-        "league": "serie-d",
-        "sizes": {
-          "64": "5d941449",
-          "128": "a2a143e7",
-          "256": "6ba66056",
-          "700": "0c842396",
-          "1500": "b962a500",
-          "3000": "863a23c2"
-        }
+        "league": "serie-d"
       },
       "foligno": {
         "slug": "foligno",
         "name": "Foligno Calcio 1928",
         "hash": "d79481a2",
-        "league": "serie-d",
-        "sizes": {
-          "64": "5522087e",
-          "128": "668cd5dc",
-          "256": "96e05f22",
-          "700": "b9f4d57b",
-          "1500": "caebf8ec",
-          "3000": "de742891"
-        }
+        "league": "serie-d"
       },
       "scandicci": {
         "slug": "scandicci",
         "name": "FC Scandicci 1908",
         "hash": "8e83926c",
-        "league": "serie-d",
-        "sizes": {
-          "64": "f2c65e7d",
-          "128": "5f4389c3",
-          "256": "dc746f16",
-          "700": "526a5b7e",
-          "1500": "b5ff4ecb",
-          "3000": "a0ff453f"
-        }
+        "league": "serie-d"
       },
       "aquila-montevarchi": {
         "slug": "aquila-montevarchi",
         "name": "Aquila Montevarchi 1902",
         "hash": "f69cceec",
-        "league": "serie-d",
-        "sizes": {
-          "64": "eed9e062",
-          "128": "24b01787",
-          "256": "ad824fc2",
-          "700": "72d0e8e8",
-          "1500": "8fa1ec3f",
-          "3000": "b397bfad"
-        }
+        "league": "serie-d"
       },
       "trestina": {
         "slug": "trestina",
         "name": "Sporting Club Trestina",
         "hash": "8d026514",
-        "league": "serie-d",
-        "sizes": {
-          "64": "8b564ce1",
-          "128": "4f364c4c",
-          "256": "eca5c788",
-          "700": "8620b04f",
-          "1500": "1f516cfb",
-          "3000": "b748e899"
-        }
+        "league": "serie-d"
       },
       "ghiviborgo": {
         "slug": "ghiviborgo",
         "name": "Ghiviborgo",
         "hash": "eea81161",
-        "league": "serie-d",
-        "sizes": {
-          "64": "076c53e6",
-          "128": "a59ddb63",
-          "256": "664cc286",
-          "700": "9ba21912",
-          "1500": "1e6d5b02",
-          "3000": "23325b96"
-        }
+        "league": "serie-d"
       },
       "san-donato-tavarnelle": {
         "slug": "san-donato-tavarnelle",
         "name": "San Donato Tavarnelle",
         "hash": "fe9ad6ad",
-        "league": "serie-d",
-        "sizes": {
-          "64": "cc4f6001",
-          "128": "4696b8a9",
-          "256": "7692ecb0",
-          "700": "a65c83f3",
-          "1500": "b8fb669b",
-          "3000": "758bb8f1"
-        }
+        "league": "serie-d"
       },
       "orvietana": {
         "slug": "orvietana",
         "name": "Orvietana Calcio",
         "hash": "91c13e6f",
-        "league": "serie-d",
-        "sizes": {
-          "64": "4d9ba60d",
-          "128": "a9f060af",
-          "256": "61778620",
-          "700": "fe9d8f9d",
-          "1500": "99a6e302",
-          "3000": "5dd08859"
-        }
+        "league": "serie-d"
       },
       "follonica-gavorrano": {
         "slug": "follonica-gavorrano",
         "name": "US Follonica Gavorrano",
         "hash": "19517f29",
-        "league": "serie-d",
-        "sizes": {
-          "64": "3e2abd9d",
-          "128": "71b087e0",
-          "256": "bfd8903f",
-          "700": "4d85299e",
-          "1500": "14230abd",
-          "3000": "563310f1"
-        }
+        "league": "serie-d"
       },
       "camaiore": {
         "slug": "camaiore",
         "name": "Camaiore Calcio",
         "hash": "7d5864d8",
-        "league": "serie-d",
-        "sizes": {
-          "64": "831b2afb",
-          "128": "c50a16ab",
-          "256": "d2018346",
-          "700": "568a4b59",
-          "1500": "b23449c6",
-          "3000": "8d6cde79"
-        }
+        "league": "serie-d"
       },
       "poggibonsi": {
         "slug": "poggibonsi",
         "name": "US Poggibonsi",
         "hash": "ba2733e6",
-        "league": "serie-d",
-        "sizes": {
-          "64": "405bd8b9",
-          "128": "400097c9",
-          "256": "8e469102",
-          "700": "54532248",
-          "1500": "019c2c1e",
-          "3000": "fc76a539"
-        }
+        "league": "serie-d"
       },
       "cannara": {
         "slug": "cannara",
         "name": "ASD Cannara",
         "hash": "00251978",
-        "league": "serie-d",
-        "sizes": {
-          "64": "5157f7d4",
-          "128": "e099472f",
-          "256": "713c7c9e",
-          "700": "32abd017",
-          "1500": "29181ecb",
-          "3000": "24f6ba04"
-        }
+        "league": "serie-d"
       },
       "vivi-altotevere-sansepolcro": {
         "slug": "vivi-altotevere-sansepolcro",
         "name": "Vivi Altotevere Sansepolcro",
         "hash": "66b975f0",
-        "league": "serie-d",
-        "sizes": {
-          "64": "1bd8b62c",
-          "128": "0ca7a0af",
-          "256": "d3fc1285",
-          "700": "db0bef3c",
-          "1500": "f73de229",
-          "3000": "a3f9c508"
-        }
+        "league": "serie-d"
       },
       "ancona": {
         "slug": "ancona",
         "name": "Ancona",
         "hash": "90a6f096",
-        "league": "serie-d",
-        "sizes": {
-          "64": "59a08604",
-          "128": "e6332cae",
-          "256": "f88c53cf",
-          "700": "6dc243b1",
-          "1500": "74f01afc",
-          "3000": "108457bf"
-        }
+        "league": "serie-d"
       },
       "teramo-calcio-1913": {
         "slug": "teramo-calcio-1913",
         "name": "Teramo Calcio 1913",
         "hash": "fddb4798",
-        "league": "serie-d",
-        "sizes": {
-          "64": "9f4bf8fd",
-          "128": "b43bad27",
-          "256": "f1d5d4c6",
-          "700": "edc903ac",
-          "1500": "e3824e6b",
-          "3000": "98217ac2"
-        }
+        "league": "serie-d"
       },
       "atletico-ascoli": {
         "slug": "atletico-ascoli",
         "name": "Atletico Ascoli",
         "hash": "ddb8030c",
-        "league": "serie-d",
-        "sizes": {
-          "64": "9e7c9857",
-          "128": "d9efe237",
-          "256": "658bf437",
-          "700": "4c997b29",
-          "1500": "0801a9fc",
-          "3000": "84741ec7"
-        }
+        "league": "serie-d"
       },
       "notaresco-calcio-1924": {
         "slug": "notaresco-calcio-1924",
         "name": "Notaresco Calcio 1924",
         "hash": "c26fa6ae",
-        "league": "serie-d",
-        "sizes": {
-          "64": "dea8ec75",
-          "128": "2a264ecc",
-          "256": "e1d98bd4",
-          "700": "dc1dbb44",
-          "1500": "adee3f7e",
-          "3000": "e29b58ca"
-        }
+        "league": "serie-d"
       },
       "laquila-1927": {
         "slug": "laquila-1927",
         "name": "L&#39;Aquila 1927",
         "hash": "f449874e",
-        "league": "serie-d",
-        "sizes": {
-          "64": "80e3bcec",
-          "128": "d9060b4c",
-          "256": "23eee5b5",
-          "700": "daa90711",
-          "1500": "8956f010",
-          "3000": "28168461"
-        }
+        "league": "serie-d"
       },
       "vigor-senigallia": {
         "slug": "vigor-senigallia",
         "name": "Vigor Senigallia",
         "hash": "8434153d",
-        "league": "serie-d",
-        "sizes": {
-          "64": "c965d331",
-          "128": "574966c4",
-          "256": "8c6ad159",
-          "700": "383e16b0",
-          "1500": "ca546a3c",
-          "3000": "2d6d7077"
-        }
+        "league": "serie-d"
       },
       "giulianova-calcio-1924": {
         "slug": "giulianova-calcio-1924",
         "name": "Giulianova Calcio 1924",
         "hash": "4169c05a",
-        "league": "serie-d",
-        "sizes": {
-          "64": "f6c8e44f",
-          "128": "018e6068",
-          "256": "22398f72",
-          "700": "bef60f9d",
-          "1500": "786916ef",
-          "3000": "6a10d886"
-        }
+        "league": "serie-d"
       },
       "fossombrone-calcio": {
         "slug": "fossombrone-calcio",
         "name": "Fossombrone Calcio",
         "hash": "e43a570e",
-        "league": "serie-d",
-        "sizes": {
-          "64": "2b9469c1",
-          "128": "d6ee0ff0",
-          "256": "39859e9f",
-          "700": "ba4aa07d",
-          "1500": "6e5f57f3",
-          "3000": "2b57b536"
-        }
+        "league": "serie-d"
       },
       "unipomezia-1938": {
         "slug": "unipomezia-1938",
         "name": "UniPomezia 1938",
         "hash": "64640eb3",
-        "league": "serie-d",
-        "sizes": {
-          "64": "72ff802d",
-          "128": "cf9cc08f",
-          "256": "fc5d7e25",
-          "700": "ea37c269",
-          "1500": "54261891",
-          "3000": "24dbe742"
-        }
+        "league": "serie-d"
       },
       "termoli-calcio-1920": {
         "slug": "termoli-calcio-1920",
         "name": "Termoli Calcio 1920",
         "hash": "15b34c6d",
-        "league": "serie-d",
-        "sizes": {
-          "64": "b37d09ba",
-          "128": "9da46bf5",
-          "256": "ca6ebeba",
-          "700": "f51d657a",
-          "1500": "eeb0b3b6",
-          "3000": "adee7561"
-        }
+        "league": "serie-d"
       },
       "maceratese-1922": {
         "slug": "maceratese-1922",
         "name": "Maceratese 1922",
         "hash": "86335092",
-        "league": "serie-d",
-        "sizes": {
-          "64": "8ad0ed87",
-          "128": "69eeff37",
-          "256": "98d0baea",
-          "700": "0542e90a",
-          "1500": "138c4e89",
-          "3000": "69da5d83"
-        }
+        "league": "serie-d"
       },
       "sora-calcio-1907": {
         "slug": "sora-calcio-1907",
         "name": "Sora Calcio 1907",
         "hash": "444deb75",
-        "league": "serie-d",
-        "sizes": {
-          "64": "c05dd2cd",
-          "128": "7c6fc759",
-          "256": "6c632ead",
-          "700": "821dacec",
-          "1500": "c8678435",
-          "3000": "6e362f36"
-        }
+        "league": "serie-d"
       },
       "chieti-fc-1922": {
         "slug": "chieti-fc-1922",
         "name": "Chieti FC 1922",
         "hash": "fb1211dd",
-        "league": "serie-d",
-        "sizes": {
-          "64": "48c9fa6e",
-          "128": "0f2eb8c2",
-          "256": "21767c1c",
-          "700": "2d98ef73",
-          "1500": "ea68ebbd",
-          "3000": "1b5844e8"
-        }
+        "league": "serie-d"
       },
       "recanatese": {
         "slug": "recanatese",
         "name": "US Recanatese",
         "hash": "3aed2e73",
-        "league": "serie-d",
-        "sizes": {
-          "64": "a1c5c0f3",
-          "128": "b5219744",
-          "256": "e2fd669d",
-          "700": "2e133354",
-          "1500": "a802fba5",
-          "3000": "6a3cb8b9"
-        }
+        "league": "serie-d"
       },
       "san-marino-calcio": {
         "slug": "san-marino-calcio",
         "name": "San Marino Calcio",
         "hash": "12091cd4",
-        "league": "serie-d",
-        "sizes": {
-          "64": "44e2a93b",
-          "128": "7683b74b",
-          "256": "75252ecc",
-          "700": "32360c82",
-          "1500": "b2d9e88f",
-          "3000": "d463186d"
-        }
+        "league": "serie-d"
       },
       "castelfidardo-calcio": {
         "slug": "castelfidardo-calcio",
         "name": "Castelfidardo Calcio",
         "hash": "2d446634",
-        "league": "serie-d",
-        "sizes": {
-          "64": "83e80cb9",
-          "128": "82aa05cc",
-          "256": "03a9a0ab",
-          "700": "3046fdb8",
-          "1500": "dcf26640",
-          "3000": "c17b79be"
-        }
+        "league": "serie-d"
       },
       "sammaurese": {
         "slug": "sammaurese",
         "name": "Sammaurese Calcio",
         "hash": "e3b459c8",
-        "league": "serie-d",
-        "sizes": {
-          "64": "c0fd9e79",
-          "128": "10a52618",
-          "256": "d014e19f",
-          "700": "635a9dc2",
-          "1500": "4a260f43",
-          "3000": "d828acfc"
-        }
+        "league": "serie-d"
       },
       "trastevere-calcio": {
         "slug": "trastevere-calcio",
         "name": "Trastevere Calcio",
         "hash": "508ca04c",
-        "league": "serie-d",
-        "sizes": {
-          "64": "58e9c4b8",
-          "128": "54bca366",
-          "256": "2a63fd4e",
-          "700": "c468e1f1",
-          "1500": "45ba09ad",
-          "3000": "956c9d5c"
-        }
+        "league": "serie-d"
       },
       "monastir-1983": {
         "slug": "monastir-1983",
         "name": "ASD Monastir 1983",
         "hash": "fa774fa0",
-        "league": "serie-d",
-        "sizes": {
-          "64": "7b3e053a",
-          "128": "6c574638",
-          "256": "407f0d68",
-          "700": "d5098f95",
-          "1500": "7e1b8dc1",
-          "3000": "23608618"
-        }
+        "league": "serie-d"
       },
       "flaminia-civita-castellana": {
         "slug": "flaminia-civita-castellana",
         "name": "Flaminia Civita Castellana",
         "hash": "2d089d11",
-        "league": "serie-d",
-        "sizes": {
-          "64": "e9ffa358",
-          "128": "82ea7e1f",
-          "256": "664d44cf",
-          "700": "a3c8a45e",
-          "1500": "2f87fc93",
-          "3000": "9e691d9a"
-        }
+        "league": "serie-d"
       },
       "cynthialbalonga": {
         "slug": "cynthialbalonga",
         "name": "Cynthialbalonga Calcio",
         "hash": "14763f89",
-        "league": "serie-d",
-        "sizes": {
-          "64": "c7f7f72f",
-          "128": "696d9f35",
-          "256": "cf00c2d2",
-          "700": "72e7ad4c",
-          "1500": "aba4a48e",
-          "3000": "82575ff9"
-        }
+        "league": "serie-d"
       },
       "sassari-calcio-latte-dolce": {
         "slug": "sassari-calcio-latte-dolce",
         "name": "Sassari Calcio Latte Dolce",
         "hash": "b29ef309",
-        "league": "serie-d",
-        "sizes": {
-          "64": "3ad9f07d",
-          "128": "ef791acb",
-          "256": "46f44e02",
-          "700": "80605fee",
-          "1500": "a791d020",
-          "3000": "2a36f95c"
-        }
+        "league": "serie-d"
       },
       "valmontone-1921": {
         "slug": "valmontone-1921",
         "name": "Valmontone 1921",
         "hash": "b3636c3c",
-        "league": "serie-d",
-        "sizes": {
-          "64": "79c6e30c",
-          "128": "5fe87246",
-          "256": "3b1f749d",
-          "700": "98ab364e",
-          "1500": "5e7910ac",
-          "3000": "c6b91c9f"
-        }
+        "league": "serie-d"
       },
       "nocerina-1910": {
         "slug": "nocerina-1910",
         "name": "Nocerina 1910",
         "hash": "57fcea06",
-        "league": "serie-d",
-        "sizes": {
-          "64": "06008d0f",
-          "128": "c2856aed",
-          "256": "28591387",
-          "700": "f469f9b7",
-          "1500": "7b48413e",
-          "3000": "c95732ef"
-        }
+        "league": "serie-d"
       },
       "cos-sarrabus-ogliastra": {
         "slug": "cos-sarrabus-ogliastra",
         "name": "COS Sarrabus Ogliastra",
         "hash": "c3d806d0",
-        "league": "serie-d",
-        "sizes": {
-          "64": "68757feb",
-          "128": "f4e3bdbb",
-          "256": "93cfe532",
-          "700": "a0bfac81",
-          "1500": "6a71aaec",
-          "3000": "c45b946e"
-        }
+        "league": "serie-d"
       },
       "budoni-calcio": {
         "slug": "budoni-calcio",
         "name": "Budoni Calcio",
         "hash": "20f1fa1b",
-        "league": "serie-d",
-        "sizes": {
-          "64": "e7b2ceb8",
-          "128": "1b5b9778",
-          "256": "7078574c",
-          "700": "d2dfd502",
-          "1500": "6d338d8b",
-          "3000": "81d74407"
-        }
+        "league": "serie-d"
       },
       "us-palmese-1912": {
         "slug": "us-palmese-1912",
         "name": "US Palmese 1912",
         "hash": "fab218b0",
-        "league": "serie-d",
-        "sizes": {
-          "64": "0e97c7ef",
-          "128": "9cea300e",
-          "256": "cf900a88",
-          "700": "c26f7b51",
-          "1500": "f3520313",
-          "3000": "0b2739f3"
-        }
+        "league": "serie-d"
       },
       "atletico-lodigiani": {
         "slug": "atletico-lodigiani",
         "name": "Atletico Lodigiani",
         "hash": "0cc1217d",
-        "league": "serie-d",
-        "sizes": {
-          "64": "72148dfb",
-          "128": "cded75c1",
-          "256": "744fc861",
-          "700": "667062a7",
-          "1500": "c26d6b4d",
-          "3000": "72962e6f"
-        }
+        "league": "serie-d"
       },
       "ischia-calcio": {
         "slug": "ischia-calcio",
         "name": "Ischia Calcio",
         "hash": "bf6a633c",
-        "league": "serie-d",
-        "sizes": {
-          "64": "f9d479b6",
-          "128": "79950a13",
-          "256": "835df8e3",
-          "700": "fdd14174",
-          "1500": "efb3bb52",
-          "3000": "fd80583b"
-        }
+        "league": "serie-d"
       },
       "anzio-calcio-1924": {
         "slug": "anzio-calcio-1924",
         "name": "Anzio Calcio 1924",
         "hash": "c4bed218",
-        "league": "serie-d",
-        "sizes": {
-          "64": "3f27e03b",
-          "128": "76e8b162",
-          "256": "510f3c69",
-          "700": "9c7b083a",
-          "1500": "35520b82",
-          "3000": "d2a8cf6c"
-        }
+        "league": "serie-d"
       },
       "real-monterotondo": {
         "slug": "real-monterotondo",
         "name": "ASD Real Monterotondo",
         "hash": "b9af7fdb",
-        "league": "serie-d",
-        "sizes": {
-          "64": "782326a8",
-          "128": "ff6cd216",
-          "256": "8aa86553",
-          "700": "f590a816",
-          "1500": "7ab8537c",
-          "3000": "14242191"
-        }
+        "league": "serie-d"
       },
       "olbia-calcio-1905": {
         "slug": "olbia-calcio-1905",
         "name": "Olbia Calcio 1905",
         "hash": "bd8bb2df",
-        "league": "serie-d",
-        "sizes": {
-          "64": "e835d4bf",
-          "128": "e9367096",
-          "256": "d47110a5",
-          "700": "d9463c09",
-          "1500": "918df844",
-          "3000": "0fc19587"
-        }
+        "league": "serie-d"
       },
       "montespaccato-calcio": {
         "slug": "montespaccato-calcio",
         "name": "Montespaccato Calcio",
         "hash": "12fe0148",
-        "league": "serie-d",
-        "sizes": {
-          "64": "da8739f2",
-          "128": "f7f966e2",
-          "256": "b01256ae",
-          "700": "a34ea874",
-          "1500": "473fcf5c",
-          "3000": "980dc0ed"
-        }
+        "league": "serie-d"
       },
       "cassino-calcio-1924": {
         "slug": "cassino-calcio-1924",
         "name": "Cassino Calcio 1924",
         "hash": "14248736",
-        "league": "serie-d",
-        "sizes": {
-          "64": "d85e7c57",
-          "128": "2544e531",
-          "256": "1d126556",
-          "700": "e236be6d",
-          "1500": "9f951b1a",
-          "3000": "dfafb16b"
-        }
+        "league": "serie-d"
       },
       "citta-di-fasano": {
         "slug": "citta-di-fasano",
         "name": "Città di Fasano",
         "hash": "832b769f",
-        "league": "serie-d",
-        "sizes": {
-          "64": "82a08dd5",
-          "128": "76f0eed7",
-          "256": "997a11bb",
-          "700": "0bc5eb9a",
-          "1500": "57ac8370",
-          "3000": "a6b49d94"
-        }
+        "league": "serie-d"
       },
       "martina-calcio-1947": {
         "slug": "martina-calcio-1947",
         "name": "Martina Calcio 1947",
         "hash": "59bc0d6e",
-        "league": "serie-d",
-        "sizes": {
-          "64": "6e785404",
-          "128": "73d1569e",
-          "256": "e172ba05",
-          "700": "8a13f78a",
-          "1500": "1393eba0",
-          "3000": "20adfbd2"
-        }
+        "league": "serie-d"
       },
       "paganese-calcio-1926": {
         "slug": "paganese-calcio-1926",
         "name": "Paganese Calcio 1926",
         "hash": "055fd405",
-        "league": "serie-d",
-        "sizes": {
-          "64": "5c2dd288",
-          "128": "7fbc8ed9",
-          "256": "3507adef",
-          "700": "72fc8bc2",
-          "1500": "c68e9de6",
-          "3000": "5438ccab"
-        }
+        "league": "serie-d"
       },
       "nardo": {
         "slug": "nardo",
         "name": "AC Nardò",
         "hash": "75545713",
-        "league": "serie-d",
-        "sizes": {
-          "64": "7b057794",
-          "128": "2d30c36e",
-          "256": "a671a11b",
-          "700": "76645a27",
-          "1500": "cf4bbdf2",
-          "3000": "b24234c7"
-        }
+        "league": "serie-d"
       },
       "fbc-gravina": {
         "slug": "fbc-gravina",
         "name": "FBC Gravina",
         "hash": "60206264",
-        "league": "serie-d",
-        "sizes": {
-          "64": "456c79c4",
-          "128": "83bac247",
-          "256": "c0f5625f",
-          "700": "dddad6a6",
-          "1500": "c324f983",
-          "3000": "a0ecbc9c"
-        }
+        "league": "serie-d"
       },
       "afragolese-1944": {
         "slug": "afragolese-1944",
         "name": "Afragolese 1944",
         "hash": "8cc94964",
-        "league": "serie-d",
-        "sizes": {
-          "64": "ad67b42e",
-          "128": "811883ad",
-          "256": "b817a44e",
-          "700": "07ba210b",
-          "1500": "b7b6c2ec",
-          "3000": "56d05d7c"
-        }
+        "league": "serie-d"
       },
       "fidelis-andria": {
         "slug": "fidelis-andria",
         "name": "Fidelis Andria",
         "hash": "a2802f01",
-        "league": "serie-d",
-        "sizes": {
-          "64": "d36c33b0",
-          "128": "bc2d3e53",
-          "256": "c2ecdcdd",
-          "700": "3f454101",
-          "1500": "1597f08c",
-          "3000": "a9663b2b"
-        }
+        "league": "serie-d"
       },
       "virtus-francavilla": {
         "slug": "virtus-francavilla",
         "name": "Virtus Francavilla",
         "hash": "73653f91",
-        "league": "serie-d",
-        "sizes": {
-          "64": "78c04a20",
-          "128": "5fde1496",
-          "256": "af3b2edb",
-          "700": "e9b18117",
-          "1500": "259e5f02",
-          "3000": "937057f4"
-        }
+        "league": "serie-d"
       },
       "real-normanna": {
         "slug": "real-normanna",
         "name": "Real Normanna",
         "hash": "4053c7e5",
-        "league": "serie-d",
-        "sizes": {
-          "64": "93a9737e",
-          "128": "962c4617",
-          "256": "5d1eab2b",
-          "700": "ecd36570",
-          "1500": "31e7b0c2",
-          "3000": "01096b75"
-        }
+        "league": "serie-d"
       },
       "fc-francavilla": {
         "slug": "fc-francavilla",
         "name": "FC Francavilla",
         "hash": "addc50ea",
-        "league": "serie-d",
-        "sizes": {
-          "64": "0a3c0b9a",
-          "128": "0a0750c2",
-          "256": "e16f3ea7",
-          "700": "4a75fa61",
-          "1500": "643aa47d",
-          "3000": "3046055d"
-        }
+        "league": "serie-d"
       },
       "manfredonia-calcio": {
         "slug": "manfredonia-calcio",
         "name": "Manfredonia Calcio",
         "hash": "09fa94e7",
-        "league": "serie-d",
-        "sizes": {
-          "64": "821432f9",
-          "128": "e95c67cb",
-          "256": "801e8594",
-          "700": "9bb5d933",
-          "1500": "f71e0bac",
-          "3000": "4d413ae1"
-        }
+        "league": "serie-d"
       },
       "sarnese-1926": {
         "slug": "sarnese-1926",
         "name": "Sarnese 1926",
         "hash": "8d886392",
-        "league": "serie-d",
-        "sizes": {
-          "64": "ae18e9d3",
-          "128": "d0c47e35",
-          "256": "80a16681",
-          "700": "dc543864",
-          "1500": "b4c239db",
-          "3000": "b971acfa"
-        }
+        "league": "serie-d"
       },
       "nola-1925": {
         "slug": "nola-1925",
         "name": "Nola 1925",
         "hash": "f3536e00",
-        "league": "serie-d",
-        "sizes": {
-          "64": "1045a786",
-          "128": "e4b25cf7",
-          "256": "15367082",
-          "700": "68e78c41",
-          "1500": "a2acbad7",
-          "3000": "c9e8538a"
-        }
+        "league": "serie-d"
       },
       "heraclea-calcio": {
         "slug": "heraclea-calcio",
         "name": "Heraclea Calcio",
         "hash": "09a6d6c8",
-        "league": "serie-d",
-        "sizes": {
-          "64": "e1157318",
-          "128": "7a43055a",
-          "256": "7d9dc045",
-          "700": "ae5e9bf9",
-          "1500": "63356cbf",
-          "3000": "155f2fd3"
-        }
+        "league": "serie-d"
       },
       "fc-pompei": {
         "slug": "fc-pompei",
         "name": "FC Pompei",
         "hash": "ce2450ed",
-        "league": "serie-d",
-        "sizes": {
-          "64": "1dcd7319",
-          "128": "51e58ab5",
-          "256": "33201d74",
-          "700": "ad1d571e",
-          "1500": "638fb3d7",
-          "3000": "f348bca5"
-        }
+        "league": "serie-d"
       },
       "ferrandina-17890": {
         "slug": "ferrandina-17890",
         "name": "Asd Ferrandina 17890",
         "hash": "319f12a1",
-        "league": "serie-d",
-        "sizes": {
-          "64": "377938bb",
-          "128": "11ccf728",
-          "256": "23de3126",
-          "700": "09748b2f",
-          "1500": "816c1741",
-          "3000": "a1beea06"
-        }
+        "league": "serie-d"
       },
       "acerrana-1926": {
         "slug": "acerrana-1926",
         "name": "Acerrana 1926",
         "hash": "4a4c0233",
-        "league": "serie-d",
-        "sizes": {
-          "64": "5f9f6a3b",
-          "128": "591a96bf",
-          "256": "005ad4e0",
-          "700": "32fe4cf5",
-          "1500": "4a27094c",
-          "3000": "23086206"
-        }
+        "league": "serie-d"
       },
       "nissa-fc": {
         "slug": "nissa-fc",
         "name": "Nissa FC",
         "hash": "f192b04c",
-        "league": "serie-d",
-        "sizes": {
-          "64": "b81977fb",
-          "128": "eb2c3277",
-          "256": "4b2e101d",
-          "700": "95eaf83c",
-          "1500": "95159fd9",
-          "3000": "7bd53eb3"
-        }
+        "league": "serie-d"
       },
       "reggina": {
         "slug": "reggina",
         "name": "Reggina 1914",
         "hash": "e67c892e",
-        "league": "serie-d",
-        "sizes": {
-          "64": "1e790e47",
-          "128": "2a5a72ea",
-          "256": "282047b6",
-          "700": "edd9138d",
-          "1500": "149029f0",
-          "3000": "5d19e836"
-        }
+        "league": "serie-d"
       },
       "athletic-club-palermo": {
         "slug": "athletic-club-palermo",
         "name": "Athletic Club Palermo",
         "hash": "318943d7",
-        "league": "serie-d",
-        "sizes": {
-          "64": "d75fbf26",
-          "128": "a3d9e431",
-          "256": "98904f3e",
-          "700": "a1a10727",
-          "1500": "f4416dd6",
-          "3000": "746db60e"
-        }
+        "league": "serie-d"
       },
       "gelbison-cilento": {
         "slug": "gelbison-cilento",
         "name": "Gelbison Cilento",
         "hash": "66866531",
-        "league": "serie-d",
-        "sizes": {
-          "64": "7d1c5611",
-          "128": "950a1965",
-          "256": "e0f25b76",
-          "700": "2b569b78",
-          "1500": "caa915ca",
-          "3000": "62438c17"
-        }
+        "league": "serie-d"
       },
       "sambiase-calcio": {
         "slug": "sambiase-calcio",
         "name": "Sambiase Calcio",
         "hash": "da96bfc8",
-        "league": "serie-d",
-        "sizes": {
-          "64": "40331656",
-          "128": "809ee39c",
-          "256": "08a00cee",
-          "700": "b244d934",
-          "1500": "79a9d1d3",
-          "3000": "3c6eb523"
-        }
+        "league": "serie-d"
       },
       "igea-virtus-barcellona": {
         "slug": "igea-virtus-barcellona",
         "name": "Igea Virtus Barcellona",
         "hash": "1e094cf9",
-        "league": "serie-d",
-        "sizes": {
-          "64": "0c856a37",
-          "128": "953d4142",
-          "256": "19cc2878",
-          "700": "6e860503",
-          "1500": "286ba548",
-          "3000": "7317b0c8"
-        }
+        "league": "serie-d"
       },
       "milazzo": {
         "slug": "milazzo",
         "name": "SS Milazzo",
         "hash": "9a492259",
-        "league": "serie-d",
-        "sizes": {
-          "64": "cc3b3e76",
-          "128": "6dad5f9b",
-          "256": "cd6fa7b1",
-          "700": "7a0a387f",
-          "1500": "68f5559c",
-          "3000": "1b898b88"
-        }
+        "league": "serie-d"
       },
       "gela-calcio": {
         "slug": "gela-calcio",
         "name": "Gela Calcio",
         "hash": "57973818",
-        "league": "serie-d",
-        "sizes": {
-          "64": "60284d4e",
-          "128": "f6aeae43",
-          "256": "3931c8db",
-          "700": "46be0927",
-          "1500": "e86f33aa",
-          "3000": "3497b427"
-        }
+        "league": "serie-d"
       },
       "vigor-lamezia": {
         "slug": "vigor-lamezia",
         "name": "Vigor Lamezia",
         "hash": "5d9c2408",
-        "league": "serie-d",
-        "sizes": {
-          "64": "ca795012",
-          "128": "bb5d78ca",
-          "256": "18ca6c79",
-          "700": "400e4637",
-          "1500": "59b944ee",
-          "3000": "36d57f20"
-        }
+        "league": "serie-d"
       },
       "castrum-favara": {
         "slug": "castrum-favara",
         "name": "Castrum Favara",
         "hash": "c37c687c",
-        "league": "serie-d",
-        "sizes": {
-          "64": "a0158ac7",
-          "128": "480709f4",
-          "256": "4fb86334",
-          "700": "b8644aff",
-          "1500": "e8569688",
-          "3000": "206dae77"
-        }
+        "league": "serie-d"
       },
       "enna-calcio": {
         "slug": "enna-calcio",
         "name": "Enna Calcio",
         "hash": "b4142743",
-        "league": "serie-d",
-        "sizes": {
-          "64": "525d982d",
-          "128": "73431c67",
-          "256": "a0e1869c",
-          "700": "95fb74b1",
-          "1500": "ad5ff07e",
-          "3000": "3675749a"
-        }
+        "league": "serie-d"
       },
       "vibonese": {
         "slug": "vibonese",
         "name": "Vibonese",
         "hash": "51444b38",
-        "league": "serie-d",
-        "sizes": {
-          "64": "31ba1552",
-          "128": "a6dcf068",
-          "256": "13ba8f3e",
-          "700": "5fc5f13b",
-          "1500": "765cfd25",
-          "3000": "36a2a4a1"
-        }
+        "league": "serie-d"
       },
       "ragusa-calcio": {
         "slug": "ragusa-calcio",
         "name": "Ragusa Calcio",
         "hash": "ed85a583",
-        "league": "serie-d",
-        "sizes": {
-          "64": "4ba7e971",
-          "128": "aa9fa555",
-          "256": "b6109034",
-          "700": "cb00af11",
-          "1500": "1f9eaa44",
-          "3000": "379818fe"
-        }
+        "league": "serie-d"
       },
       "acr-messina": {
         "slug": "acr-messina",
         "name": "ACR Messina",
         "hash": "12710ae0",
-        "league": "serie-d",
-        "sizes": {
-          "64": "a86c30c8",
-          "128": "abb49ac9",
-          "256": "9bad42d4",
-          "700": "591d7d5e",
-          "1500": "26875d39",
-          "3000": "99e25259"
-        }
+        "league": "serie-d"
       },
       "acireale-calcio": {
         "slug": "acireale-calcio",
         "name": "Acireale Calcio",
         "hash": "1296ac25",
-        "league": "serie-d",
-        "sizes": {
-          "64": "f9d3b466",
-          "128": "b12b32de",
-          "256": "d0bc1235",
-          "700": "5f80b95a",
-          "1500": "64df64c9",
-          "3000": "81800604"
-        }
+        "league": "serie-d"
       },
       "sancataldese": {
         "slug": "sancataldese",
         "name": "Sancataldese",
         "hash": "0d0ec9a6",
-        "league": "serie-d",
-        "sizes": {
-          "64": "3a303fdc",
-          "128": "39f512b0",
-          "256": "1eecf6b0",
-          "700": "8f969525",
-          "1500": "7b1b896f",
-          "3000": "f1bca63c"
-        }
+        "league": "serie-d"
       },
       "paterno-calcio": {
         "slug": "paterno-calcio",
         "name": "Paternò Calcio",
         "hash": "4d5e9c15",
-        "league": "serie-d",
-        "sizes": {
-          "64": "b4cede01",
-          "128": "95fa9b2a",
-          "256": "cbc30d9a",
-          "700": "27f0cc37",
-          "1500": "0b1deda8",
-          "3000": "a3feb90d"
-        }
+        "league": "serie-d"
       },
       "coppa-italia": {
         "slug": "coppa-italia",
         "name": "Coppa Italia",
         "hash": "c154e4b2",
-        "league": "",
-        "sizes": {
-          "64": "b0d1c6f5",
-          "128": "191d0f05",
-          "256": "ef86d7e0",
-          "700": "a62c208e",
-          "1500": "5448be3f",
-          "3000": "19f1e613"
-        }
+        "league": ""
       },
       "brescia": {
         "slug": "brescia",
         "name": "Brescia",
         "hash": "872788c8",
-        "league": "",
-        "sizes": {
-          "64": "e21e3287",
-          "128": "89df91a8",
-          "256": "10b956d5",
-          "700": "5bca74a6",
-          "1500": "a843159e",
-          "3000": "556a306d"
-        }
+        "league": ""
       },
       "feralpisalo": {
         "slug": "feralpisalo",
         "name": "Feralpisalò",
         "hash": "5abe33ae",
-        "league": "",
-        "sizes": {
-          "64": "d62ce66e",
-          "128": "9729fd7b",
-          "256": "4f0aceec",
-          "700": "c5159b11",
-          "1500": "5dfae731",
-          "3000": "68c15d76"
-        }
+        "league": ""
       },
       "virtus-verona": {
         "slug": "virtus-verona",
         "name": "Virtus Verona",
         "hash": "a6e478c1",
-        "league": "",
-        "sizes": {
-          "64": "a93f769a",
-          "128": "865141c7",
-          "256": "041b5f53",
-          "700": "debf3ba0",
-          "1500": "7290a6f1",
-          "3000": "8f7ed90c"
-        }
+        "league": ""
       },
       "pro-patria": {
         "slug": "pro-patria",
         "name": "Pro Patria",
         "hash": "c787daa1",
-        "league": "",
-        "sizes": {
-          "64": "873c90c5",
-          "128": "740e405d",
-          "256": "1547d240",
-          "700": "b8142a6c",
-          "1500": "d527dcd5",
-          "3000": "fcac4b7a"
-        }
+        "league": ""
       },
       "triestina": {
         "slug": "triestina",
         "name": "Triestina",
         "hash": "cdc36372",
-        "league": "",
-        "sizes": {
-          "64": "4815c349",
-          "128": "a0264fb1",
-          "256": "d1330684",
-          "700": "702182f7",
-          "1500": "40cd6b55",
-          "3000": "6d3f64c3"
-        }
+        "league": ""
       },
       "ternana": {
         "slug": "ternana",
         "name": "Ternana",
         "hash": "9c748c15",
-        "league": "",
-        "sizes": {
-          "64": "fd3f6dbf",
-          "128": "3f452ed1",
-          "256": "b3cf4e50",
-          "700": "dadc1049",
-          "1500": "4022bb03",
-          "3000": "b6f2aa4d"
-        }
+        "league": ""
       },
       "bra": {
         "slug": "bra",
         "name": "Bra",
         "hash": "ba47019f",
-        "league": "",
-        "sizes": {
-          "64": "2fd7bdde",
-          "128": "30108800",
-          "256": "e1dcbcd3",
-          "700": "86af31fa",
-          "1500": "15e31575",
-          "3000": "11afbf8c"
-        }
+        "league": ""
       },
       "pontedera": {
         "slug": "pontedera",
         "name": "Pontedera",
         "hash": "e20e85d0",
-        "league": "",
-        "sizes": {
-          "64": "32e5c57c",
-          "128": "f8a4b11e",
-          "256": "dda8b9ef",
-          "700": "a3729690",
-          "1500": "44147a73",
-          "3000": "538baafd"
-        }
+        "league": ""
       },
       "siracusa": {
         "slug": "siracusa",
         "name": "Siracusa",
         "hash": "07f98fdf",
-        "league": "",
-        "sizes": {
-          "64": "c53ba3a6",
-          "128": "ee6e612b",
-          "256": "b97ed457",
-          "700": "67096bbf",
-          "1500": "69cef14c",
-          "3000": "123792a9"
-        }
+        "league": ""
       },
       "trapani": {
         "slug": "trapani",
         "name": "Trapani",
         "hash": "76446331",
-        "league": "",
-        "sizes": {
-          "64": "7f83a9ae",
-          "128": "cec4a7b0",
-          "256": "d6020577",
-          "700": "05b49a8c",
-          "1500": "b15f0f37",
-          "3000": "106e124d"
-        }
+        "league": ""
       },
       "spal": {
         "slug": "spal",
         "name": "SPAL",
         "hash": "baffc41c",
-        "league": "",
-        "sizes": {
-          "64": "3a48adc2",
-          "128": "e3cc0a5a",
-          "256": "82610c4a",
-          "700": "5725b76b",
-          "1500": "423e880d",
-          "3000": "d232cf82"
-        }
+        "league": ""
       },
       "ars-et-labor-ferrara-calcio": {
         "slug": "ars-et-labor-ferrara-calcio",
         "name": "Ars et Labor Ferrara Calcio",
         "hash": "7d0ddb7c",
-        "league": "",
-        "sizes": {
-          "64": "44e6d49a",
-          "128": "23b5f550",
-          "256": "865a080e",
-          "700": "f636de9a",
-          "1500": "b8cce14f",
-          "3000": "02eb0c01"
-        }
+        "league": ""
       },
       "as-melfi": {
         "slug": "as-melfi",
         "name": "AS Melfi",
         "hash": "ead565e6",
-        "league": "",
-        "sizes": {
-          "64": "7f6df150",
-          "128": "d0f559a1",
-          "256": "5b69152d",
-          "700": "54425f16",
-          "1500": "39bd63b2",
-          "3000": "f392a3ba"
-        }
+        "league": ""
       },
       "lucchese-1905": {
         "slug": "lucchese-1905",
         "name": "Lucchese 1905",
         "hash": "edebad3a",
-        "league": "",
-        "sizes": {
-          "64": "02f7958e",
-          "128": "0bd031f1",
-          "256": "ba077e49",
-          "700": "b2b69aa4",
-          "1500": "6803fdba",
-          "3000": "6739c4d3"
-        }
+        "league": ""
       },
       "calcio-avola-1949": {
         "slug": "calcio-avola-1949",
         "league": "serie-a",
         "name": "Calcio Avola 1949",
-        "hash": "70a7c26e",
-        "sizes": {
-          "64": "36ee58bc",
-          "128": "517d078f",
-          "256": "7af398cb",
-          "700": "6f7d7f91",
-          "1500": "9988301c",
-          "3000": "587cb851"
-        }
+        "hash": "70a7c26e"
       },
       "pordenone-fc": {
         "slug": "pordenone-fc",
         "league": "serie-a",
         "name": "Pordenone FC",
-        "hash": "4a355649",
-        "sizes": {
-          "64": "1ebf3f13",
-          "128": "a2ec569f",
-          "256": "ab768de0",
-          "700": "d11c6687",
-          "1500": "ed7d0ad0",
-          "3000": "74b5061f"
-        }
+        "hash": "4a355649"
       },
       "agerola": {
         "slug": "agerola",
         "league": "serie-a",
         "name": "SSD Agerola",
-        "hash": "b77eec01",
-        "sizes": {
-          "64": "e7158658",
-          "128": "7eaa51c1",
-          "256": "a92dc8c0",
-          "700": "6959cb7d",
-          "1500": "ce691203",
-          "3000": "15a415c4"
-        }
+        "hash": "b77eec01"
       },
       "galatina": {
         "slug": "galatina",
         "league": "serie-a",
         "name": "ASD Galatina Calcio",
-        "hash": "c22374c0",
-        "sizes": {
-          "64": "88d5becb",
-          "128": "8ec9bbdb",
-          "256": "1665f501",
-          "700": "96c521b2",
-          "1500": "5dea1fa6",
-          "3000": "23faf51e"
-        }
+        "hash": "c22374c0"
       },
       "real-forio": {
         "slug": "real-forio",
         "league": "serie-a",
         "name": "ASD Real Forio 2014",
-        "hash": "8bfe54d8",
-        "sizes": {
-          "64": "b35827a0",
-          "128": "bdea1f8d",
-          "256": "8061c45d",
-          "700": "db5fa8ab",
-          "1500": "15ac8443",
-          "3000": "7c3a34d7"
-        }
+        "hash": "8bfe54d8"
       },
       "toma-maglie": {
         "slug": "toma-maglie",
         "league": "serie-a",
         "name": "ASD Toma Maglie",
-        "hash": "bd9c5d23",
-        "sizes": {
-          "64": "166e9966",
-          "128": "39f110e4",
-          "256": "1d47c879",
-          "700": "c5d32cef",
-          "1500": "668ab2b6",
-          "3000": "44cf4b88"
-        }
+        "hash": "bd9c5d23"
       },
       "bisceglie": {
         "slug": "bisceglie",
         "league": "serie-a",
         "name": "AS Bisceglie",
-        "hash": "2d5080ec",
-        "sizes": {
-          "64": "8eed0853",
-          "128": "84197ebc",
-          "256": "9bd92894",
-          "700": "cfc28e2f",
-          "1500": "e1c72672",
-          "3000": "4e53caae"
-        }
+        "hash": "2d5080ec"
       },
       "brindisi": {
         "slug": "brindisi",
         "league": "serie-a",
         "name": "Brindisi FC",
-        "hash": "cd629248",
-        "sizes": {
-          "64": "fe5937af",
-          "128": "d0b40eb6",
-          "256": "868c3e01",
-          "700": "ff0c78cc",
-          "1500": "10184497",
-          "3000": "e3c0ea6c"
-        }
+        "hash": "cd629248"
       },
       "canosa": {
         "slug": "canosa",
         "league": "serie-a",
         "name": "Canosa Calcio 1948",
-        "hash": "ce96d22d",
-        "sizes": {
-          "64": "443f8871",
-          "128": "888eb8dd",
-          "256": "4b66aff3",
-          "700": "756351f4",
-          "1500": "0e93e6f7",
-          "3000": "951a7a37"
-        }
+        "hash": "ce96d22d"
       },
       "costa-d-amalfi": {
         "slug": "costa-d-amalfi",
         "league": "serie-a",
         "name": "Costa d'Amalfi FC",
-        "hash": "69018ef7",
-        "sizes": {
-          "64": "79a04d92",
-          "128": "dc7d7749",
-          "256": "0f2dc597",
-          "700": "bb9841a8",
-          "1500": "f45ae8a4",
-          "3000": "e2b3c590"
-        }
+        "hash": "69018ef7"
       },
       "pimonte": {
         "slug": "pimonte",
         "league": "serie-a",
         "name": "Pimonte 1970",
-        "hash": "12b9e0cd",
-        "sizes": {
-          "64": "cde8e544",
-          "128": "19270bb5",
-          "256": "6d341ff9",
-          "700": "e33d43ad",
-          "1500": "576da0ac",
-          "3000": "e4649287"
-        }
+        "hash": "12b9e0cd"
       },
       "soccer-trani": {
         "slug": "soccer-trani",
         "league": "serie-a",
         "name": "Soccer Trani",
-        "hash": "9d476c55",
-        "sizes": {
-          "64": "0de6b5a5",
-          "128": "b0e6287e",
-          "256": "8af3c642",
-          "700": "fabac480",
-          "1500": "254f6d0c",
-          "3000": "7fe95828"
-        }
+        "hash": "9d476c55"
       },
       "taranto": {
         "slug": "taranto",
         "league": "serie-a",
         "name": "SS Taranto",
-        "hash": "40dab093",
-        "sizes": {
-          "64": "15aab7cd",
-          "128": "0d85d255",
-          "256": "5eb4255a",
-          "700": "91266295",
-          "1500": "1eb921bf",
-          "3000": "0060d5a6"
-        }
+        "hash": "40dab093"
       },
       "alghero": {
         "slug": "alghero",
         "league": "serie-a",
         "name": "Alghero Calcio",
-        "hash": "9268773f",
-        "sizes": {
-          "64": "66d150e0",
-          "128": "900ce18a",
-          "256": "12d0a71e",
-          "700": "8a0622c9",
-          "1500": "bab358cd",
-          "3000": "92b4affb"
-        }
+        "hash": "9268773f"
       },
       "battipagliese": {
         "slug": "battipagliese",
         "league": "serie-a",
         "name": "Battipagliese Calcio",
-        "hash": "270d741f",
-        "sizes": {
-          "64": "8625c5b8",
-          "128": "5c5ab4df",
-          "256": "ef07a862",
-          "700": "a17cbe4b",
-          "1500": "f54ec0fd",
-          "3000": "4b3ca8bb"
-        }
+        "hash": "270d741f"
       },
       "molfetta": {
         "slug": "molfetta",
         "league": "serie-a",
         "name": "Molfetta Calcio",
-        "hash": "a10fddde",
-        "sizes": {
-          "64": "287ce409",
-          "128": "e2c625f0",
-          "256": "62d03ac5",
-          "700": "4bc69e78",
-          "1500": "df0e00d2",
-          "3000": "edb7881e"
-        }
+        "hash": "a10fddde"
       },
       "ilvamaddalena": {
         "slug": "ilvamaddalena",
         "league": "serie-a",
         "name": "Ilvamaddalena",
-        "hash": "2b534941",
-        "sizes": {
-          "64": "0b750a74",
-          "128": "b8bd72a7",
-          "256": "0a9a8ce0",
-          "700": "81df854a",
-          "1500": "134717b2",
-          "3000": "ae93abcf"
-        }
+        "hash": "2b534941"
       },
       "san-vito-positano": {
         "slug": "san-vito-positano",
         "league": "serie-a",
         "name": "San Vito Positano",
-        "hash": "1680e96e",
-        "sizes": {
-          "64": "ccdb3bf7",
-          "128": "7e22a751",
-          "256": "59a8c03c",
-          "700": "a92590a1",
-          "1500": "388f09a2",
-          "3000": "eee6021d"
-        }
+        "hash": "1680e96e"
       },
       "bitonto": {
         "slug": "bitonto",
         "league": "serie-a",
         "name": "US Bitonto",
-        "hash": "49bb604d",
-        "sizes": {
-          "64": "735209ab",
-          "128": "2cddff81",
-          "256": "0bf5bcd3",
-          "700": "0cfbdd51",
-          "1500": "7abef764",
-          "3000": "b3f6b5c7"
-        }
+        "hash": "49bb604d"
       },
       "squinzano": {
         "slug": "squinzano",
         "league": "serie-a",
         "name": "Squinzano Calcio",
-        "hash": "999f1f50",
-        "sizes": {
-          "64": "4f790c16",
-          "128": "ef9a4cfb",
-          "256": "2a4867ae",
-          "700": "5cfe5d86",
-          "1500": "b19fc1be",
-          "3000": "4bc137b3"
-        }
+        "hash": "999f1f50"
       },
       "taurisano": {
         "slug": "taurisano",
         "league": "serie-a",
         "name": "Taurisano 1939",
-        "hash": "48b2e3da",
-        "sizes": {
-          "64": "1e7e77a9",
-          "128": "0ec0f503",
-          "256": "4bb7e41f",
-          "700": "223d67c0",
-          "1500": "4ee61add",
-          "3000": "023ed8ae"
-        }
+        "hash": "48b2e3da"
       },
       "turris": {
         "slug": "turris",
         "league": "serie-a",
         "name": "Turris",
-        "hash": "42bad5e9",
-        "sizes": {
-          "64": "e1180013",
-          "128": "7a98391d",
-          "256": "daa42956",
-          "700": "72246979",
-          "1500": "8831e412",
-          "3000": "fce1e5e0"
-        }
+        "hash": "42bad5e9"
       },
       "ercolanese": {
         "slug": "ercolanese",
         "league": "serie-a",
         "name": "Ercolanese",
-        "hash": "429d62e1",
-        "sizes": {
-          "64": "1eb42700",
-          "128": "208a1648",
-          "256": "baf2845f",
-          "700": "1715482d",
-          "1500": "758cad10",
-          "3000": "13db6632"
-        }
+        "hash": "429d62e1"
       },
       "matera": {
         "slug": "matera",
         "league": "serie-a",
         "name": "Matera 1933",
-        "hash": "75327fcf",
-        "sizes": {
-          "64": "f5c5cca8",
-          "128": "c0ba9240",
-          "256": "8ab56661",
-          "700": "2c4566b1",
-          "1500": "b587dccd",
-          "3000": "1ade9343"
-        }
+        "hash": "75327fcf"
       },
       "portici": {
         "slug": "portici",
         "league": "serie-a",
         "name": "Portici 1906",
-        "hash": "993eb6b2",
-        "sizes": {
-          "64": "26db73ce",
-          "128": "91eaf97a",
-          "256": "83ea3796",
-          "700": "1e8abaf4",
-          "1500": "44c2d86c",
-          "3000": "af876009"
-        }
+        "hash": "993eb6b2"
       },
       "sanseverinese": {
         "slug": "sanseverinese",
         "league": "serie-a",
         "name": "Sanseverinese",
-        "hash": "a05eb200",
-        "sizes": {
-          "64": "1963fd15",
-          "128": "ebc47ee5",
-          "256": "04044812",
-          "700": "14dcbb4e",
-          "1500": "1998f637",
-          "3000": "65f81dbf"
-        }
+        "hash": "a05eb200"
       },
       "angri": {
         "slug": "angri",
         "league": "serie-a",
         "name": "US Angri",
-        "hash": "4cc9e29c",
-        "sizes": {
-          "64": "a071d1e7",
-          "128": "52b356d8",
-          "256": "90adc443",
-          "700": "e140e976",
-          "1500": "84b351d9",
-          "3000": "6951f1a9"
-        }
+        "hash": "4cc9e29c"
       },
       "arzachena": {
         "slug": "arzachena",
         "league": "serie-a",
         "name": "Arzachena Costa Smeralda",
-        "hash": "3f7abca4",
-        "sizes": {
-          "64": "253dc09f",
-          "128": "73c0f958",
-          "256": "12c2f5c0",
-          "700": "d10f2e70",
-          "1500": "9d8027ca",
-          "3000": "21dd51b6"
-        }
+        "hash": "3f7abca4"
       },
       "ebolitana": {
         "slug": "ebolitana",
         "league": "serie-a",
         "name": "Ebolitana",
-        "hash": "16733489",
-        "sizes": {
-          "64": "54aac165",
-          "128": "e4d54858",
-          "256": "953d6c76",
-          "700": "836e93db",
-          "1500": "851bf2f3",
-          "3000": "0e597a3b"
-        }
+        "hash": "16733489"
       },
       "campagna": {
         "slug": "campagna",
         "league": "serie-a",
         "name": "Città di Campagna",
-        "hash": "6b98f09e",
-        "sizes": {
-          "64": "82508ab2",
-          "128": "16654514",
-          "256": "154381a6",
-          "700": "132b0be6",
-          "1500": "4926a972",
-          "3000": "5379544b"
-        }
+        "hash": "6b98f09e"
       },
       "polimnia": {
         "slug": "polimnia",
         "league": "serie-a",
         "name": "Polimnia Calcio",
-        "hash": "6e4b38c3",
-        "sizes": {
-          "64": "ccf64103",
-          "128": "128d2540",
-          "256": "011b391e",
-          "700": "57debe1a",
-          "1500": "e5fbd09e",
-          "3000": "660622c9"
-        }
+        "hash": "6e4b38c3"
       },
       "ugento": {
         "slug": "ugento",
         "league": "serie-a",
         "name": "ASD Ugento",
-        "hash": "8bb812b4",
-        "sizes": {
-          "64": "2086cb04",
-          "128": "a078f88d",
-          "256": "ec5348b3",
-          "700": "673158d7",
-          "1500": "c4ea0b38",
-          "3000": "04428471"
-        }
+        "hash": "8bb812b4"
       },
       "pomigliano": {
         "slug": "pomigliano",
         "league": "serie-a",
         "name": "Pomigliano",
-        "hash": "e44d2430",
-        "sizes": {
-          "64": "cbf61323",
-          "128": "11879b16",
-          "256": "4df6ceec",
-          "700": "56313a04",
-          "1500": "97911739",
-          "3000": "737aa1a2"
-        }
+        "hash": "e44d2430"
       },
       "real-bacoli-sibilla": {
         "slug": "real-bacoli-sibilla",
         "league": "serie-a",
         "name": "Real Bacoli Sibilla",
-        "hash": "6d1e661b",
-        "sizes": {
-          "64": "edb66e59",
-          "128": "fcde154d",
-          "256": "9663de2c",
-          "700": "0d87afa5",
-          "1500": "6967d38c",
-          "3000": "f4a06554"
-        }
+        "hash": "6d1e661b"
       },
       "atletico-uri": {
         "slug": "atletico-uri",
         "league": "serie-a",
         "name": "Atletico Uri",
-        "hash": "d70600fa",
-        "sizes": {
-          "64": "311a8177",
-          "128": "c7c5156a",
-          "256": "8010c469",
-          "700": "540cddb8",
-          "1500": "20deaf59",
-          "3000": "1cf4306b"
-        }
+        "hash": "d70600fa"
       },
       "iglesias-calcio": {
         "slug": "iglesias-calcio",
         "league": "serie-a",
         "name": "Iglesias Calcio",
-        "hash": "3dc5d156",
-        "sizes": {
-          "64": "801c189f",
-          "128": "3abac53a",
-          "256": "14510fc7",
-          "700": "e9daac26",
-          "1500": "8c96cf7f",
-          "3000": "bd93ff77"
-        }
+        "hash": "3dc5d156"
       },
       "ossese": {
         "slug": "ossese",
         "league": "serie-a",
         "name": "Ossese",
-        "hash": "dc798a29",
-        "sizes": {
-          "64": "e5a256a2",
-          "128": "4d8f79e1",
-          "256": "be9918a5",
-          "700": "3ef8b943",
-          "1500": "b6a9ca23",
-          "3000": "baec11e8"
-        }
+        "hash": "dc798a29"
       },
       "polisportiva-gricignano": {
         "slug": "polisportiva-gricignano",
         "league": "serie-a",
         "name": "Polisportiva Gricignano",
-        "hash": "945caca9",
-        "sizes": {
-          "64": "9285658b",
-          "128": "51eda8d1",
-          "256": "93f6f633",
-          "700": "1499b04d",
-          "1500": "eba76aa0",
-          "3000": "ba1ab79e"
-        }
+        "hash": "945caca9"
       },
       "puteolana-1902": {
         "slug": "puteolana-1902",
         "league": "serie-a",
         "name": "Puteolana 1902",
-        "hash": "44427b36",
-        "sizes": {
-          "64": "5a4caba5",
-          "128": "26d701cb",
-          "256": "80068717",
-          "700": "89bb2951",
-          "1500": "6b211cb3",
-          "3000": "137d4283"
-        }
+        "hash": "44427b36"
       },
       "casoria-calcio": {
         "slug": "casoria-calcio",
         "league": "serie-a",
         "name": "Casoria Calcio",
-        "hash": "8a906768",
-        "sizes": {
-          "64": "b251373e",
-          "128": "e8cb493a",
-          "256": "8d0492c0",
-          "700": "97f7ee05",
-          "1500": "058b961d",
-          "3000": "8267bd37"
-        }
+        "hash": "8a906768"
       },
       "salernum-baronissi": {
         "slug": "salernum-baronissi",
         "league": "serie-a",
         "name": "Salernum Baronissi",
-        "hash": "dc251b8d",
-        "sizes": {
-          "64": "a83730c8",
-          "128": "14744bb0",
-          "256": "c3c0902e",
-          "700": "8202d455",
-          "1500": "b22ad669",
-          "3000": "ef47aab0"
-        }
+        "hash": "dc251b8d"
       },
       "nuorese-calcio": {
         "slug": "nuorese-calcio",
         "league": "serie-a",
         "name": "Nuorese Calcio",
-        "hash": "71dd6f9c",
-        "sizes": {
-          "64": "4f95dff7",
-          "128": "e318c9f8",
-          "256": "e807f756",
-          "700": "840b2a6d",
-          "1500": "7c5db256",
-          "3000": "6030933d"
-        }
+        "hash": "71dd6f9c"
       },
       "brilla-campi": {
         "slug": "brilla-campi",
         "league": "serie-a",
         "name": "Brilla Campi",
-        "hash": "3cac0694",
-        "sizes": {
-          "64": "f2f68ef8",
-          "128": "ea0dff1b",
-          "256": "5d4548cb",
-          "700": "b2444048",
-          "1500": "006c72af",
-          "3000": "ca60e9eb"
-        }
+        "hash": "3cac0694"
       },
       "us-tempio": {
         "slug": "us-tempio",
         "league": "serie-a",
         "name": "US Tempio",
-        "hash": "0610c6f9",
-        "sizes": {
-          "64": "8a0bc7aa",
-          "128": "a5c05d62",
-          "256": "df851f41",
-          "700": "4967626c",
-          "1500": "2a32bff2",
-          "3000": "7715d586"
-        }
+        "hash": "0610c6f9"
       },
       "atletico-acquaviva": {
         "slug": "atletico-acquaviva",
         "league": "serie-a",
         "name": "Atletico Acquaviva",
-        "hash": "1fb5b9b4",
-        "sizes": {
-          "64": "0c1f47a2",
-          "128": "b5011bec",
-          "256": "e3b5da0a",
-          "700": "6eb697b8",
-          "1500": "894d2186",
-          "3000": "4c7f2446"
-        }
+        "hash": "1fb5b9b4"
       },
       "santa-maria-la-carita": {
         "slug": "santa-maria-la-carita",
         "league": "serie-a",
         "name": "Santa Maria la Carità",
-        "hash": "440fd2d7",
-        "sizes": {
-          "64": "e27a214c",
-          "128": "51623406",
-          "256": "b142c4a2",
-          "700": "5e247b9f",
-          "1500": "cf44886e",
-          "3000": "2176d64b"
-        }
+        "hash": "440fd2d7"
       },
       "eccellenza": {
         "slug": "eccellenza",
         "league": "serie-a",
         "name": "Eccellenza",
-        "hash": "91510c2b",
-        "sizes": {
-          "64": "8a54e162",
-          "128": "dc2147ea",
-          "256": "ca1b7be0",
-          "700": "2bfeb120",
-          "1500": "97ce3220",
-          "3000": "80cfe4a4"
-        }
+        "hash": "91510c2b"
       },
       "promozione": {
         "slug": "promozione",
         "league": "serie-a",
         "name": "Promozione",
-        "hash": "4d57d337",
-        "sizes": {
-          "64": "4b05b9b7",
-          "128": "a02a2e37",
-          "256": "d7733f6e",
-          "700": "86ce9b53",
-          "1500": "89049a36",
-          "3000": "79b73f9a"
-        }
+        "hash": "4d57d337"
       },
       "us-agropoli": {
         "slug": "us-agropoli",
         "league": "serie-a",
         "name": "US Agropoli",
-        "hash": "c4907074",
-        "sizes": {
-          "64": "13707975",
-          "128": "296cb6c2",
-          "256": "f82e47c7",
-          "700": "9cb6bda3",
-          "1500": "0a0c4777",
-          "3000": "bbea8636"
-        }
+        "hash": "c4907074"
       },
       "polisportiva-santa-maria": {
         "slug": "polisportiva-santa-maria",
         "league": "serie-a",
         "name": "Polisportiva Santa Maria",
-        "hash": "002790d9",
-        "sizes": {
-          "64": "f201f18a",
-          "128": "34b58d08",
-          "256": "837ed03c",
-          "700": "cb76304b",
-          "1500": "c35f0e8d",
-          "3000": "eb58b858"
-        }
+        "hash": "002790d9"
       },
       "telese-terme": {
         "slug": "telese-terme",
         "league": "serie-a",
         "name": "Telese Terme",
-        "hash": "56f394d9",
-        "sizes": {
-          "64": "83d6752a",
-          "128": "81ca9dca",
-          "256": "a6f9e8c0",
-          "700": "c4196db4",
-          "1500": "794f45a8",
-          "3000": "28097960"
-        }
+        "hash": "56f394d9"
       },
       "citta-di-pontecagnano-faiano": {
         "slug": "citta-di-pontecagnano-faiano",
         "league": "serie-a",
         "name": "Città di Pontecagnano Faiano",
-        "hash": "f6936cb2",
-        "sizes": {
-          "64": "f2083d14",
-          "128": "57ea57af",
-          "256": "13b407c3",
-          "700": "d1e317a7",
-          "1500": "e6931070",
-          "3000": "e46c3570"
-        }
+        "hash": "f6936cb2"
       },
       "sant-antonio-abate": {
         "slug": "sant-antonio-abate",
         "league": "serie-a",
         "name": "Sant'Antonio Abate",
-        "hash": "bad4e0b7",
-        "sizes": {
-          "64": "dd6c8cd3",
-          "128": "c3f5627b",
-          "256": "e02b6cf7",
-          "700": "75b837c3",
-          "1500": "c35c4811",
-          "3000": "5bca43cc"
-        }
+        "hash": "bad4e0b7"
       },
       "marsala": {
         "slug": "marsala",
         "league": "serie-a",
         "name": "Marsala",
-        "hash": "0735123e",
-        "sizes": {
-          "64": "20fffd0a",
-          "128": "489db0c1",
-          "256": "c70069b7",
-          "700": "c7626846",
-          "1500": "c47f2c6e",
-          "3000": "f6baf0df"
-        }
+        "hash": "0735123e"
       },
       "niscemi-calcio": {
         "slug": "niscemi-calcio",
         "league": "serie-a",
         "name": "Niscemi Calcio",
-        "hash": "fa074f32",
-        "sizes": {
-          "64": "2c22b3ef",
-          "128": "64437d1c",
-          "256": "a40e5172",
-          "700": "0bdc2376",
-          "1500": "302a9af3",
-          "3000": "374e3062"
-        }
+        "hash": "fa074f32"
       },
       "kamarat": {
         "slug": "kamarat",
         "league": "serie-a",
         "name": "Kamarat",
-        "hash": "c67681bd",
-        "sizes": {
-          "64": "c5c32dd8",
-          "128": "a6f125e1",
-          "256": "5a1cca24",
-          "700": "c47787da",
-          "1500": "ff1f3ff8",
-          "3000": "64e0ad8c"
-        }
+        "hash": "c67681bd"
       },
       "bitetto": {
         "slug": "bitetto",
         "league": "serie-a",
         "name": "Bitetto",
-        "hash": "cc9faa60",
-        "sizes": {
-          "64": "c24a68a2",
-          "128": "f4787185",
-          "256": "bf7e7314",
-          "700": "4ef70de9",
-          "1500": "ba96e381",
-          "3000": "05409d7f"
-        }
+        "hash": "cc9faa60"
       },
       "modica": {
         "slug": "modica",
         "league": "serie-a",
         "name": "Modica",
-        "hash": "71d73d37",
-        "sizes": {
-          "64": "cec522d4",
-          "128": "ca70cf22",
-          "256": "f2687395",
-          "700": "0c2c007d",
-          "1500": "fc99af4e",
-          "3000": "d46015b7"
-        }
+        "hash": "71d73d37"
       },
       "arboris-belli": {
         "slug": "arboris-belli",
         "league": "serie-a",
         "name": "Arboris Belli",
-        "hash": "40ce8dd3",
-        "sizes": {
-          "64": "8d6b81e9",
-          "128": "252f603e",
-          "256": "bf11c919",
-          "700": "677b0d7e",
-          "1500": "dc34893e",
-          "3000": "bc24d24d"
-        }
+        "hash": "40ce8dd3"
       },
       "marianella": {
         "slug": "marianella",
         "league": "serie-a",
         "name": "Marianella",
-        "hash": "4527104f",
-        "sizes": {
-          "64": "a2047dfa",
-          "128": "6bbafe30",
-          "256": "d4297297",
-          "700": "34d8fe74",
-          "1500": "d887eb1a",
-          "3000": "aeb58b1c"
-        }
+        "hash": "4527104f"
       },
       "citta-di-anagni": {
         "slug": "citta-di-anagni",
         "league": "serie-a",
         "name": "Città di Anagni",
-        "hash": "eac81f62",
-        "sizes": {
-          "64": "dfc3ec1f",
-          "128": "6be79a7f",
-          "256": "7a2bb3f1",
-          "700": "6b39f23b",
-          "1500": "5a047438",
-          "3000": "4f379bd9"
-        }
+        "hash": "eac81f62"
       },
       "akragas": {
         "slug": "akragas",
         "league": "serie-a",
         "name": "Akragas",
-        "hash": "769a5c46",
-        "sizes": {
-          "64": "693da888",
-          "128": "fbba5824",
-          "256": "412a711d",
-          "700": "203bbb19",
-          "1500": "60596597",
-          "3000": "7d04fe39"
-        }
+        "hash": "769a5c46"
       },
       "albanova": {
         "slug": "albanova",
         "league": "serie-a",
         "name": "Albanova",
-        "hash": "f482f82e",
-        "sizes": {
-          "64": "1ff1cb3a",
-          "128": "53120213",
-          "256": "b1c59b5a",
-          "700": "0a061a00",
-          "1500": "e6b9fa09",
-          "3000": "31f55964"
-        }
+        "hash": "f482f82e"
       },
       "antiochense": {
         "slug": "antiochense",
         "league": "serie-a",
         "name": "Antiochense",
-        "hash": "00d0a241",
-        "sizes": {
-          "64": "489cc85e",
-          "128": "bbcd42da",
-          "256": "bd66b94f",
-          "700": "65158381",
-          "1500": "bcc1ea95",
-          "3000": "f0afb9dd"
-        }
+        "hash": "00d0a241"
       },
       "calcio-schio": {
         "slug": "calcio-schio",
         "league": "serie-a",
         "name": "Calcio Schio",
-        "hash": "381f33be",
-        "sizes": {
-          "64": "d25f35d1",
-          "128": "9b1e4972",
-          "256": "6ecb6091",
-          "700": "dd2a8ca5",
-          "1500": "16e0c142",
-          "3000": "b955474c"
-        }
+        "hash": "381f33be"
       },
       "lavarian-mortean-esperia": {
         "slug": "lavarian-mortean-esperia",
         "league": "serie-a",
         "name": "Lavarian Mortean Esperia",
-        "hash": "95649638",
-        "sizes": {
-          "64": "df1e8d95",
-          "128": "18c7d262",
-          "256": "09df0cca",
-          "700": "59468ad4",
-          "1500": "8a66c61b",
-          "3000": "35a70094"
-        }
+        "hash": "95649638"
       },
       "sedriano": {
         "slug": "sedriano",
         "league": "serie-a",
         "name": "Sedriano",
-        "hash": "a3b383e8",
-        "sizes": {
-          "64": "1cc7e0fa",
-          "128": "d4aaa089",
-          "256": "5aedb0e3",
-          "700": "0da97f85",
-          "1500": "d541265b",
-          "3000": "1a33c8bd"
-        }
+        "hash": "a3b383e8"
       },
       "ideale-bari": {
         "slug": "ideale-bari",
         "league": "serie-a",
         "name": "Ideale Bari",
-        "hash": "34908186",
-        "sizes": {
-          "64": "423b109b",
-          "128": "39692d45",
-          "256": "5ed2997c",
-          "700": "27d098e9",
-          "1500": "8082fe2f",
-          "3000": "d6e70735"
-        }
+        "hash": "34908186"
       },
       "sant-elena-quartu": {
         "slug": "sant-elena-quartu",
         "league": "serie-a",
         "name": "Sant'Elena Quartu",
-        "hash": "2b0106d6",
-        "sizes": {
-          "64": "22729731",
-          "128": "12fa37ae",
-          "256": "32fed3a4",
-          "700": "db253e5e",
-          "1500": "d2aae3dd",
-          "3000": "2382dc5c"
-        }
+        "hash": "2b0106d6"
       },
       "zeta-milano": {
         "slug": "zeta-milano",
         "league": "serie-a",
         "name": "Zeta Milano",
-        "hash": "aeabdd03",
-        "sizes": {
-          "64": "6cb536fa",
-          "128": "f46f3850",
-          "256": "e033f74f",
-          "700": "ae6dd030",
-          "1500": "fa739445",
-          "3000": "829d1562"
-        }
+        "hash": "aeabdd03"
       },
       "zeta-napoli": {
         "slug": "zeta-napoli",
         "league": "serie-a",
         "name": "Zeta Napoli",
-        "hash": "313a21e6",
-        "sizes": {
-          "64": "c46f81f3",
-          "128": "16902c4d",
-          "256": "9d1b6916",
-          "700": "12dfd054",
-          "1500": "833da6c8",
-          "3000": "df9c5f2b"
-        }
+        "hash": "313a21e6"
       },
       "alessandria": {
         "slug": "alessandria",
         "league": "serie-a",
         "name": "Alessandria",
-        "hash": "47d8bc8c",
-        "sizes": {
-          "64": "e43d6b39",
-          "128": "cb549aea",
-          "256": "74b2d837",
-          "700": "0812b885",
-          "1500": "b6dca475",
-          "3000": "7fdaeda6"
-        }
+        "hash": "47d8bc8c"
       },
       "casale-1909": {
         "slug": "casale-1909",
         "league": "serie-a",
         "name": "Casale 1909",
-        "hash": "722f64e1",
-        "sizes": {
-          "64": "01fe76b1",
-          "128": "54c18b95",
-          "256": "df9e1aef",
-          "700": "8d5d1489",
-          "1500": "444fea81",
-          "3000": "a3a548f2"
-        }
+        "hash": "722f64e1"
       },
       "uc-bisceglie": {
         "slug": "uc-bisceglie",
         "league": "serie-a",
         "name": "UC Bisceglie",
-        "hash": "a45a1521",
-        "sizes": {
-          "64": "794c7af3",
-          "128": "6af3d72c",
-          "256": "d34cdf3b",
-          "700": "228f9cf4",
-          "1500": "86356265",
-          "3000": "7772782f"
-        }
+        "hash": "a45a1521"
       },
       "montesilvano": {
         "slug": "montesilvano",
         "league": "serie-a",
         "name": "Montesilvano",
-        "hash": "8fd8bb7d",
-        "sizes": {
-          "64": "68243b06",
-          "128": "fd37f55f",
-          "256": "105e1600",
-          "700": "7185777a",
-          "1500": "671d63da",
-          "3000": "9113da68"
-        }
+        "hash": "8fd8bb7d"
       },
       "santegidiese": {
         "slug": "santegidiese",
         "league": "serie-a",
         "name": "Santegidiese",
-        "hash": "6ba88421",
-        "sizes": {
-          "64": "24a5dff7",
-          "128": "16091234",
-          "256": "13bdb5a3",
-          "700": "04c633cf",
-          "1500": "2df5c102",
-          "3000": "9e03c7d0"
-        }
+        "hash": "6ba88421"
       }
     }
   }

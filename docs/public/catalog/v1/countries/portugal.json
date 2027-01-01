@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-12-31T14:02:48.372Z",
   "country": {
     "slug": "portugal",
     "iso2": "PT",
@@ -11,54 +11,22 @@
         "slug": "primeira-liga",
         "name": "Primeira Liga logo",
         "hash": "0c7575ca",
-        "code": "PT",
-        "sizes": {
-          "64": "d92ff0a8",
-          "128": "cc544fa5",
-          "256": "c57025c6",
-          "700": "bedff667",
-          "1500": "ed56678a",
-          "3000": "4a41d5a0"
-        }
+        "code": "PT"
       },
       "liga-portugal-2": {
         "slug": "liga-portugal-2",
         "name": "Liga 2 logo",
-        "hash": "90a1494e",
-        "sizes": {
-          "64": "732873b3",
-          "128": "3c20be51",
-          "256": "35df4681",
-          "700": "1ef19ad5",
-          "1500": "3ba67292",
-          "3000": "1aebcb50"
-        }
+        "hash": "90a1494e"
       },
       "liga-3": {
         "slug": "liga-3",
         "name": "Liga 3",
-        "hash": "d4aef233",
-        "sizes": {
-          "64": "9596090f",
-          "128": "624e16df",
-          "256": "a4d4cd3d",
-          "700": "c969f820",
-          "1500": "93855d09",
-          "3000": "a290327c"
-        }
+        "hash": "d4aef233"
       },
       "campeonato-de-portugal": {
         "slug": "campeonato-de-portugal",
         "name": "Campeonato de Portugal",
-        "hash": "0ecf8213",
-        "sizes": {
-          "64": "9ab2f1d2",
-          "128": "62e0bdb5",
-          "256": "c002479a",
-          "700": "b1580aef",
-          "1500": "61c854ad",
-          "3000": "a4713ad8"
-        }
+        "hash": "0ecf8213"
       },
       "portuguese-football-federation": {
         "slug": "portuguese-football-federation",
@@ -68,15 +36,7 @@
       "taca-da-liga": {
         "slug": "taca-da-liga",
         "name": "Taça da Liga",
-        "hash": "7f77b59c",
-        "sizes": {
-          "64": "4aa64ba4",
-          "128": "60ebbc07",
-          "256": "fb9754a8",
-          "700": "76659f8a",
-          "1500": "a4cd8e64",
-          "3000": "8d8fd16c"
-        }
+        "hash": "7f77b59c"
       }
     },
     "clubs": {
@@ -90,57 +50,25 @@
         "slug": "benfica",
         "name": "Benfica",
         "hash": "03d905e8",
-        "league": "primeira-liga",
-        "sizes": {
-          "64": "5b4ec0a8",
-          "128": "1b72cd2e",
-          "256": "3e4d3034",
-          "700": "373a95ac",
-          "1500": "0e20d1a2",
-          "3000": "26c35da1"
-        }
+        "league": "primeira-liga"
       },
       "fc-porto": {
         "slug": "fc-porto",
         "name": "FC Porto",
         "hash": "d0c18ed8",
-        "league": "primeira-liga",
-        "sizes": {
-          "64": "3207c1a7",
-          "128": "0e167045",
-          "256": "b58f31f6",
-          "700": "67cd9d9f",
-          "1500": "bef0a887",
-          "3000": "527cb0ad"
-        }
+        "league": "primeira-liga"
       },
       "academico-de-viseu": {
         "slug": "academico-de-viseu",
         "name": "Académico de Viseu",
         "hash": "c305b659",
-        "league": "primeira-liga",
-        "sizes": {
-          "64": "a81d9464",
-          "128": "a0a100c0",
-          "256": "474a481b",
-          "700": "0f5337dd",
-          "1500": "75885fc3",
-          "3000": "18ce2728"
-        }
+        "league": "primeira-liga"
       },
       "alverca": {
         "slug": "alverca",
         "name": "Alverca",
         "hash": "c3276bbf",
-        "league": "primeira-liga",
-        "sizes": {
-          "64": "d0393a93",
-          "128": "1deecd93",
-          "256": "56d58075",
-          "700": "9116860c",
-          "1500": "3a8c4cad",
-          "3000": "93a827b8"
-        }
+        "league": "primeira-liga"
       },
       "arouca": {
         "slug": "arouca",
@@ -158,71 +86,31 @@
         "slug": "estrela-da-amadora",
         "name": "Estrela da Amadora",
         "hash": "617ad3e7",
-        "league": "primeira-liga",
-        "sizes": {
-          "64": "2205119b",
-          "128": "f1876e98",
-          "256": "adcd4744",
-          "700": "e7e0aba9",
-          "1500": "32b5649a",
-          "3000": "94464852"
-        }
+        "league": "primeira-liga"
       },
       "estoril": {
         "slug": "estoril",
         "name": "Estoril",
         "hash": "505ee106",
-        "league": "primeira-liga",
-        "sizes": {
-          "64": "3788c948",
-          "128": "16902f52",
-          "256": "d82142b7",
-          "700": "a2b7ee22",
-          "1500": "72c556cd",
-          "3000": "119a9daf"
-        }
+        "league": "primeira-liga"
       },
       "famalicao": {
         "slug": "famalicao",
         "name": "Famalicao",
         "hash": "d3b734ab",
-        "league": "primeira-liga",
-        "sizes": {
-          "64": "37c63ccb",
-          "128": "4cd2478e",
-          "256": "98d6893a",
-          "700": "7f6f8d77",
-          "1500": "1dec14df",
-          "3000": "70910e61"
-        }
+        "league": "primeira-liga"
       },
       "gil-vicente": {
         "slug": "gil-vicente",
         "name": "Gil Vicente",
         "hash": "5ffd6f71",
-        "league": "primeira-liga",
-        "sizes": {
-          "64": "0d34f9a4",
-          "128": "b16c8c71",
-          "256": "d1a5cb58",
-          "700": "11411b19",
-          "1500": "00888246",
-          "3000": "8b10bda9"
-        }
+        "league": "primeira-liga"
       },
       "maritimo": {
         "slug": "maritimo",
         "name": "Marítimo",
         "hash": "819ee072",
-        "league": "primeira-liga",
-        "sizes": {
-          "64": "9e7f1666",
-          "128": "033856c7",
-          "256": "b5b1d5e8",
-          "700": "9143b3fc",
-          "1500": "d3707b06",
-          "3000": "d7d5f5f8"
-        }
+        "league": "primeira-liga"
       },
       "moreirense": {
         "slug": "moreirense",
@@ -234,43 +122,19 @@
         "slug": "nacional-da-madeira",
         "name": "Nacional da Madeira",
         "hash": "d753dfcd",
-        "league": "primeira-liga",
-        "sizes": {
-          "64": "015d10c0",
-          "128": "3a0a7ac8",
-          "256": "de01d6d6",
-          "700": "ec293910",
-          "1500": "dc86b182",
-          "3000": "e28caf70"
-        }
+        "league": "primeira-liga"
       },
       "rio-ave": {
         "slug": "rio-ave",
         "name": "Rio Ave",
         "hash": "1a085e63",
-        "league": "primeira-liga",
-        "sizes": {
-          "64": "7132586c",
-          "128": "63ed592d",
-          "256": "0818d764",
-          "700": "d5fb0948",
-          "1500": "a1044fdb",
-          "3000": "fc47beb4"
-        }
+        "league": "primeira-liga"
       },
       "santa-clara": {
         "slug": "santa-clara",
         "name": "Santa Clara",
         "hash": "759fee1e",
-        "league": "primeira-liga",
-        "sizes": {
-          "64": "e3d8af18",
-          "128": "c174fdae",
-          "256": "8e386186",
-          "700": "6db87169",
-          "1500": "fae04370",
-          "3000": "2ff45200"
-        }
+        "league": "primeira-liga"
       },
       "sc-braga": {
         "slug": "sc-braga",
@@ -282,141 +146,61 @@
         "slug": "vitoria-de-guimaraes",
         "name": "Vitória de Guimarães",
         "hash": "eaa63361",
-        "league": "primeira-liga",
-        "sizes": {
-          "64": "94af668d",
-          "128": "c25ab874",
-          "256": "6e889363",
-          "700": "f031ef13",
-          "1500": "68114d60",
-          "3000": "7809e073"
-        }
+        "league": "primeira-liga"
       },
       "academica-de-coimbra": {
         "slug": "academica-de-coimbra",
         "name": "Académica de Coimbra",
         "hash": "ec457901",
-        "league": "liga-portugal-2",
-        "sizes": {
-          "64": "a2c6210d",
-          "128": "5970405b",
-          "256": "1a1f510e",
-          "700": "79c63690",
-          "1500": "e7db2072",
-          "3000": "59ee5a81"
-        }
+        "league": "liga-portugal-2"
       },
       "amarante": {
         "slug": "amarante",
         "name": "Amarante",
         "hash": "513dc84a",
-        "league": "liga-portugal-2",
-        "sizes": {
-          "64": "4cd86220",
-          "128": "5d505ecc",
-          "256": "cd293730",
-          "700": "5573811d",
-          "1500": "57b2d1c1",
-          "3000": "dfafc862"
-        }
+        "league": "liga-portugal-2"
       },
       "avs-futebol-sad": {
         "slug": "avs-futebol-sad",
         "name": "AVS Futebol SAD",
         "hash": "85fade6a",
-        "league": "liga-portugal-2",
-        "sizes": {
-          "64": "3d3446bb",
-          "128": "6bac3fb2",
-          "256": "7ac45a37",
-          "700": "5e6c87f3",
-          "1500": "43098666",
-          "3000": "d8a7e5f2"
-        }
+        "league": "liga-portugal-2"
       },
       "chaves": {
         "slug": "chaves",
         "name": "Grupo Desportivo de Chaves",
         "hash": "e26e1200",
-        "league": "liga-portugal-2",
-        "sizes": {
-          "64": "62408461",
-          "128": "797ad5cf",
-          "256": "b508c67f",
-          "700": "5ebce304",
-          "1500": "8e29dc40",
-          "3000": "dfc65fb9"
-        }
+        "league": "liga-portugal-2"
       },
       "farense": {
         "slug": "farense",
         "name": "Farense",
         "hash": "435971af",
-        "league": "liga-portugal-2",
-        "sizes": {
-          "64": "5170bdc8",
-          "128": "8cb6b793",
-          "256": "200d9079",
-          "700": "2ce63044",
-          "1500": "d7a69a5c",
-          "3000": "41f0d341"
-        }
+        "league": "liga-portugal-2"
       },
       "feirense": {
         "slug": "feirense",
         "name": "Feirense",
         "hash": "ebb76786",
-        "league": "liga-portugal-2",
-        "sizes": {
-          "64": "a050b6d8",
-          "128": "6c17dadc",
-          "256": "f77f7b94",
-          "700": "3e6f27d3",
-          "1500": "9b617a27",
-          "3000": "af381e77"
-        }
+        "league": "liga-portugal-2"
       },
       "felgueiras": {
         "slug": "felgueiras",
         "name": "Felgueiras",
         "hash": "1c8a7ea3",
-        "league": "liga-portugal-2",
-        "sizes": {
-          "64": "c5b16e62",
-          "128": "e7fd37b0",
-          "256": "44c68f01",
-          "700": "5a2b0739",
-          "1500": "d30b9c5f",
-          "3000": "e88bf7a1"
-        }
+        "league": "liga-portugal-2"
       },
       "leiria": {
         "slug": "leiria",
         "name": "União de Leiria",
         "hash": "b1713c87",
-        "league": "liga-portugal-2",
-        "sizes": {
-          "64": "947effe8",
-          "128": "2cfcfc2f",
-          "256": "d4ec7bf6",
-          "700": "438640a3",
-          "1500": "43d0c2c8",
-          "3000": "b27813bf"
-        }
+        "league": "liga-portugal-2"
       },
       "leixoes": {
         "slug": "leixoes",
         "name": "Leixões",
         "hash": "f73ab5b7",
-        "league": "liga-portugal-2",
-        "sizes": {
-          "64": "ab602fe8",
-          "128": "9ed0ea48",
-          "256": "18cc3c7e",
-          "700": "804ca808",
-          "1500": "9494c28c",
-          "3000": "61cec7d2"
-        }
+        "league": "liga-portugal-2"
       },
       "lusitania": {
         "slug": "lusitania",
@@ -428,43 +212,19 @@
         "slug": "penafiel",
         "name": "Penafiel",
         "hash": "7a28d902",
-        "league": "liga-portugal-2",
-        "sizes": {
-          "64": "8f2991ea",
-          "128": "2ca83ad5",
-          "256": "98894281",
-          "700": "5004c82d",
-          "1500": "410403b0",
-          "3000": "ba1a8649"
-        }
+        "league": "liga-portugal-2"
       },
       "portimonense": {
         "slug": "portimonense",
         "name": "Portimonense",
         "hash": "ea48aec4",
-        "league": "liga-portugal-2",
-        "sizes": {
-          "64": "54255de3",
-          "128": "dc513430",
-          "256": "3ea08680",
-          "700": "32b7e47e",
-          "1500": "3e02cf38",
-          "3000": "a6015f4f"
-        }
+        "league": "liga-portugal-2"
       },
       "tondela": {
         "slug": "tondela",
         "name": "Tondela",
         "hash": "bf99e6f5",
-        "league": "liga-portugal-2",
-        "sizes": {
-          "64": "356b5498",
-          "128": "5e204001",
-          "256": "e08b9ef4",
-          "700": "720efb50",
-          "1500": "95f8f2d1",
-          "3000": "4f54c75e"
-        }
+        "league": "liga-portugal-2"
       },
       "torreense": {
         "slug": "torreense",
@@ -476,1793 +236,769 @@
         "slug": "vizela",
         "name": "Vizela",
         "hash": "619563e8",
-        "league": "liga-portugal-2",
-        "sizes": {
-          "64": "6ce30eed",
-          "128": "56df51c9",
-          "256": "fe9a9919",
-          "700": "8d6a0b25",
-          "1500": "5a1a1cc5",
-          "3000": "763c24ba"
-        }
+        "league": "liga-portugal-2"
       },
       "ad-fafe": {
         "slug": "ad-fafe",
         "name": "AD Fafe",
         "hash": "48a470b7",
-        "league": "liga-3",
-        "sizes": {
-          "64": "8d20be6c",
-          "128": "6889c1e4",
-          "256": "84dce5aa",
-          "700": "fd93f687",
-          "1500": "f8ee1c0f",
-          "3000": "6efc8329"
-        }
+        "league": "liga-3"
       },
       "atletico-clube-de-portugal": {
         "slug": "atletico-clube-de-portugal",
         "name": "Atlético Clube de Portugal",
         "hash": "4a72f8ea",
-        "league": "liga-3",
-        "sizes": {
-          "64": "ddee3325",
-          "128": "34a2bd0b",
-          "256": "2f9e49d1",
-          "700": "f38759e4",
-          "1500": "11fd979f",
-          "3000": "8b6bf997"
-        }
+        "league": "liga-3"
       },
       "caldas": {
         "slug": "caldas",
         "name": "Caldas",
         "hash": "6c403ab3",
-        "league": "liga-3",
-        "sizes": {
-          "64": "7926a15c",
-          "128": "1d5340f8",
-          "256": "6de692eb",
-          "700": "de5e58ac",
-          "1500": "530a6087",
-          "3000": "c29b4a91"
-        }
+        "league": "liga-3"
       },
       "covilha": {
         "slug": "covilha",
         "name": "Covilha",
         "hash": "a2df38d3",
-        "league": "liga-3",
-        "sizes": {
-          "64": "d4081fd4",
-          "128": "c3a9b694",
-          "256": "96246e1d",
-          "700": "2e9401eb",
-          "1500": "9d6d94cb",
-          "3000": "d9bd95a0"
-        }
+        "league": "liga-3"
       },
       "lusitano-ginasio-clube": {
         "slug": "lusitano-ginasio-clube",
         "name": "Lusitano Ginásio Clube",
         "hash": "bf104e35",
-        "league": "liga-3",
-        "sizes": {
-          "64": "9fa90cf8",
-          "128": "95082515",
-          "256": "9764b03e",
-          "700": "42cc02a9",
-          "1500": "43de1160",
-          "3000": "0c659d40"
-        }
+        "league": "liga-3"
       },
       "mafra": {
         "slug": "mafra",
         "name": "Mafra",
         "hash": "a33eb282",
-        "league": "liga-3",
-        "sizes": {
-          "64": "ea647693",
-          "128": "40a88257",
-          "256": "b961afbf",
-          "700": "fdb76cf2",
-          "1500": "28d169b6",
-          "3000": "c80d63d8"
-        }
+        "league": "liga-3"
       },
       "oliveirense": {
         "slug": "oliveirense",
         "name": "Oliveirense",
         "hash": "df4eede6",
-        "league": "liga-3",
-        "sizes": {
-          "64": "a572a570",
-          "128": "68e94e0e",
-          "256": "acfa47cd",
-          "700": "e3b495a7",
-          "1500": "569f0de5",
-          "3000": "da802c47"
-        }
+        "league": "liga-3"
       },
       "os-belenenses": {
         "slug": "os-belenenses",
         "name": "Os Belenenses",
         "hash": "6995528b",
-        "league": "liga-3",
-        "sizes": {
-          "64": "68823169",
-          "128": "de2acd98",
-          "256": "84d70d9d",
-          "700": "9217a97f",
-          "1500": "7335fc2d",
-          "3000": "7fa350de"
-        }
+        "league": "liga-3"
       },
       "pacos-ferreira": {
         "slug": "pacos-ferreira",
         "name": "Paços Ferreira",
         "hash": "85d4df6c",
-        "league": "liga-3",
-        "sizes": {
-          "64": "f2a0ec68",
-          "128": "3c56afdd",
-          "256": "15976b1d",
-          "700": "669f511c",
-          "1500": "229ddc43",
-          "3000": "3892d2a0"
-        }
+        "league": "liga-3"
       },
       "paredes": {
         "slug": "paredes",
         "name": "Paredes",
         "hash": "e25c76a8",
-        "league": "liga-3",
-        "sizes": {
-          "64": "8b81d302",
-          "128": "387c5344",
-          "256": "0294721e",
-          "700": "4a4ce247",
-          "1500": "81ca42af",
-          "3000": "14230942"
-        }
+        "league": "liga-3"
       },
       "leca": {
         "slug": "leca",
         "name": "Leça FC",
         "hash": "90c32a62",
-        "league": "liga-3",
-        "sizes": {
-          "64": "ca884dff",
-          "128": "2e15b569",
-          "256": "ae74f5fd",
-          "700": "87dd2538",
-          "1500": "bb85fc44",
-          "3000": "adf1eba2"
-        }
+        "league": "liga-3"
       },
       "santarem": {
         "slug": "santarem",
         "name": "Santarém",
         "hash": "e6a654c1",
-        "league": "liga-3",
-        "sizes": {
-          "64": "d3abf275",
-          "128": "a8ef11ef",
-          "256": "fd5dde5c",
-          "700": "9b130a53",
-          "1500": "87972394",
-          "3000": "2caad201"
-        }
+        "league": "liga-3"
       },
       "sao-joao-ver": {
         "slug": "sao-joao-ver",
         "name": "São João Ver",
         "hash": "7ab01384",
-        "league": "liga-3",
-        "sizes": {
-          "64": "e8d55dd5",
-          "128": "fa32588c",
-          "256": "6083ad49",
-          "700": "74aa4be3",
-          "1500": "6c461ede",
-          "3000": "d8e49ca3"
-        }
+        "league": "liga-3"
       },
       "trofense": {
         "slug": "trofense",
         "name": "Trofense",
         "hash": "766405cc",
-        "league": "liga-3",
-        "sizes": {
-          "64": "7f8cfddc",
-          "128": "58882db3",
-          "256": "e5bc4d9b",
-          "700": "bc7789a5",
-          "1500": "feb8235b",
-          "3000": "0f4fe7be"
-        }
+        "league": "liga-3"
       },
       "varzim": {
         "slug": "varzim",
         "name": "Varzim",
         "hash": "35d63a02",
-        "league": "liga-3",
-        "sizes": {
-          "64": "84b9722e",
-          "128": "f75fe8e1",
-          "256": "0474d8a1",
-          "700": "79a71fea",
-          "1500": "1ff0ca1e",
-          "3000": "efc890bb"
-        }
+        "league": "liga-3"
       },
       "sc-vianense": {
         "slug": "sc-vianense",
         "name": "SC Vianense",
         "hash": "769b2b59",
-        "league": "liga-3",
-        "sizes": {
-          "64": "57f53cba",
-          "128": "18a83ab8",
-          "256": "7824520d",
-          "700": "4683294b",
-          "1500": "86eb7559",
-          "3000": "4fa1ca27"
-        }
+        "league": "liga-3"
       },
       "louletano-dc": {
         "slug": "louletano-dc",
         "name": "Louletano DC",
         "hash": "0c2c3b65",
-        "league": "liga-3",
-        "sizes": {
-          "64": "5227cd06",
-          "128": "13177f2d",
-          "256": "6778127e",
-          "700": "1032b34d",
-          "1500": "79e6156b",
-          "3000": "06070e03"
-        }
+        "league": "liga-3"
       },
       "ad-marco-09": {
         "slug": "ad-marco-09",
         "name": "AD Marco 09",
         "hash": "15dac64f",
-        "league": "liga-3",
-        "sizes": {
-          "64": "258e28ba",
-          "128": "555eb1b3",
-          "256": "82c1c93b",
-          "700": "3e432aa0",
-          "1500": "d3073587",
-          "3000": "814b8099"
-        }
+        "league": "liga-3"
       },
       "vitoria-de-sernache": {
         "slug": "vitoria-de-sernache",
         "name": "Grupo Desportivo Vitória de Sernache",
         "hash": "1d2a27c4",
-        "league": "liga-3",
-        "sizes": {
-          "64": "f64c1758",
-          "128": "4cdfd140",
-          "256": "2a71d4e4",
-          "700": "bdb00aa9",
-          "1500": "88835154",
-          "3000": "ecbf8588"
-        }
+        "league": "liga-3"
       },
       "alcochetense": {
         "slug": "alcochetense",
         "name": "Alcochetense",
         "hash": "d2bad7c9",
-        "league": "campeonato-de-portugal",
-        "sizes": {
-          "64": "f7a3d0d2",
-          "128": "03baa9d0",
-          "256": "0216f23e",
-          "700": "f0ea959e",
-          "1500": "e14f32af",
-          "3000": "32b46be2"
-        }
+        "league": "campeonato-de-portugal"
       },
       "beira-mar": {
         "slug": "beira-mar",
         "name": "Beira-Mar",
         "hash": "bf4c1dab",
-        "league": "campeonato-de-portugal",
-        "sizes": {
-          "64": "ea79d817",
-          "128": "e115aed7",
-          "256": "aa0fed68",
-          "700": "7c128660",
-          "1500": "ac00a55f",
-          "3000": "6550a5ec"
-        }
+        "league": "campeonato-de-portugal"
       },
       "cd-gouveia": {
         "slug": "cd-gouveia",
         "name": "CD Gouveia",
         "hash": "471ee092",
-        "league": "campeonato-de-portugal",
-        "sizes": {
-          "64": "f3cb9844",
-          "128": "7756d693",
-          "256": "2d8204aa",
-          "700": "0b71cae5",
-          "1500": "5224d71e",
-          "3000": "e1614f7a"
-        }
+        "league": "campeonato-de-portugal"
       },
       "cf-os-marialvas": {
         "slug": "cf-os-marialvas",
         "name": "C.F. Os Marialvas",
         "hash": "648caae2",
-        "league": "campeonato-de-portugal",
-        "sizes": {
-          "64": "d1709ce5",
-          "128": "55e1ea54",
-          "256": "47c85609",
-          "700": "685ede00",
-          "1500": "15154457",
-          "3000": "b3d571bd"
-        }
+        "league": "campeonato-de-portugal"
       },
       "rebordosa-ac": {
         "slug": "rebordosa-ac",
         "name": "Rebordosa AC",
         "hash": "3112a7f2",
-        "league": "campeonato-de-portugal",
-        "sizes": {
-          "64": "2267eb16",
-          "128": "42e7ee51",
-          "256": "59f416f1",
-          "700": "9996ef19",
-          "1500": "fbd8ca0e",
-          "3000": "ba1ea203"
-        }
+        "league": "campeonato-de-portugal"
       },
       "alpendorada": {
         "slug": "alpendorada",
         "name": "FC Alpendorada",
         "hash": "d07fe8a5",
-        "league": "campeonato-de-portugal",
-        "sizes": {
-          "64": "426a6d13",
-          "128": "1190c7f4",
-          "256": "f00d20e2",
-          "700": "0516ef88",
-          "1500": "60bf76b7",
-          "3000": "81733156"
-        }
+        "league": "campeonato-de-portugal"
       },
       "florgrade": {
         "slug": "florgrade",
         "name": "Florgrade FC",
         "hash": "922c1038",
-        "league": "campeonato-de-portugal",
-        "sizes": {
-          "64": "6bc6f03b",
-          "128": "1d0d97bc",
-          "256": "c51739a8",
-          "700": "e3ed42a6",
-          "1500": "b8730d17",
-          "3000": "114719e1"
-        }
+        "league": "campeonato-de-portugal"
       },
       "uniao-de-lamas": {
         "slug": "uniao-de-lamas",
         "name": "CF União de Lamas",
         "hash": "a95c6d7b",
-        "league": "campeonato-de-portugal",
-        "sizes": {
-          "64": "1ce1273c",
-          "128": "9f8e8ae9",
-          "256": "aa75ff99",
-          "700": "7b0a4c34",
-          "1500": "328fafd3",
-          "3000": "f8e38abf"
-        }
+        "league": "campeonato-de-portugal"
       },
       "cd-cinfaes": {
         "slug": "cd-cinfaes",
         "name": "CD Cinfães",
         "hash": "d5c70b09",
-        "league": "campeonato-de-portugal",
-        "sizes": {
-          "64": "17faa5d4",
-          "128": "5d523e38",
-          "256": "4ae0e7b7",
-          "700": "9c053e4d",
-          "1500": "8ac514ef",
-          "3000": "d8796232"
-        }
+        "league": "campeonato-de-portugal"
       },
       "sc-vila-real": {
         "slug": "sc-vila-real",
         "name": "SC Vila Real",
         "hash": "f2128f58",
-        "league": "campeonato-de-portugal",
-        "sizes": {
-          "64": "cf691c1b",
-          "128": "7aa5ac7e",
-          "256": "9f4b5ea7",
-          "700": "122af3cd",
-          "1500": "eea3efc4",
-          "3000": "8d82cbb3"
-        }
+        "league": "campeonato-de-portugal"
       },
       "anadia": {
         "slug": "anadia",
         "name": "Anadia FC",
         "hash": "2777a989",
-        "league": "campeonato-de-portugal",
-        "sizes": {
-          "64": "01ab1e94",
-          "128": "e79e00f8",
-          "256": "ddfcb209",
-          "700": "2da8078a",
-          "1500": "ca79b2b8",
-          "3000": "4935596f"
-        }
+        "league": "campeonato-de-portugal"
       },
       "aparecida": {
         "slug": "aparecida",
         "name": "Aparecida FC",
         "hash": "9ef18a1f",
-        "league": "campeonato-de-portugal",
-        "sizes": {
-          "64": "4d83dfec",
-          "128": "6af073bf",
-          "256": "d54af538",
-          "700": "95271859",
-          "1500": "23ab5e6c",
-          "3000": "d037d9d2"
-        }
+        "league": "campeonato-de-portugal"
       },
       "gd-resende": {
         "slug": "gd-resende",
         "name": "GD Resende",
         "hash": "11cc66da",
-        "league": "campeonato-de-portugal",
-        "sizes": {
-          "64": "92ba3205",
-          "128": "558da7dc",
-          "256": "fa7bc1a8",
-          "700": "c31b45ab",
-          "1500": "58627424",
-          "3000": "50eb3c04"
-        }
+        "league": "campeonato-de-portugal"
       },
       "salgueiros": {
         "slug": "salgueiros",
         "name": "Salgueiros",
         "hash": "b3404eef",
-        "league": "campeonato-de-portugal",
-        "sizes": {
-          "64": "96cbe364",
-          "128": "8152236f",
-          "256": "291cb2ff",
-          "700": "b425d002",
-          "1500": "cd8d9247",
-          "3000": "dc1d82ba"
-        }
+        "league": "campeonato-de-portugal"
       },
       "vila-mea": {
         "slug": "vila-mea",
         "name": "Vila Meã",
         "hash": "981c28a8",
-        "league": "campeonato-de-portugal",
-        "sizes": {
-          "64": "a442aac8",
-          "128": "e42c8730",
-          "256": "8151ff61",
-          "700": "667b6933",
-          "1500": "55b1e04e",
-          "3000": "a93316e7"
-        }
+        "league": "campeonato-de-portugal"
       },
       "ad-limianos": {
         "slug": "ad-limianos",
         "name": "AD Limianos",
         "hash": "5b13553b",
-        "league": "campeonato-de-portugal",
-        "sizes": {
-          "64": "df539d03",
-          "128": "ae29d81f",
-          "256": "01ea388f",
-          "700": "5622b6f7",
-          "1500": "4f3f8260",
-          "3000": "7df35bb0"
-        }
+        "league": "campeonato-de-portugal"
       },
       "braganca": {
         "slug": "braganca",
         "name": "Bragança",
         "hash": "8254d5fe",
-        "league": "campeonato-de-portugal",
-        "sizes": {
-          "64": "b7e5e27d",
-          "128": "2bf780cc",
-          "256": "43590771",
-          "700": "61155f58",
-          "1500": "c864263c",
-          "3000": "5070453b"
-        }
+        "league": "campeonato-de-portugal"
       },
       "tirsense": {
         "slug": "tirsense",
         "name": "Tirsense",
         "hash": "546466e1",
-        "league": "campeonato-de-portugal",
-        "sizes": {
-          "64": "f29173fb",
-          "128": "1d9ab4a7",
-          "256": "3e05ccd2",
-          "700": "4970cd6c",
-          "1500": "8747dc43",
-          "3000": "a8cadf0e"
-        }
+        "league": "campeonato-de-portugal"
       },
       "sc-mirandela": {
         "slug": "sc-mirandela",
         "name": "SC Mirandela",
         "hash": "9fe28786",
-        "league": "campeonato-de-portugal",
-        "sizes": {
-          "64": "e966d8d2",
-          "128": "4376fd0d",
-          "256": "4521bbb8",
-          "700": "f472219d",
-          "1500": "9d10dc15",
-          "3000": "aff29e4e"
-        }
+        "league": "campeonato-de-portugal"
       },
       "celoricense": {
         "slug": "celoricense",
         "name": "Celoricense",
         "hash": "8702f531",
-        "league": "campeonato-de-portugal",
-        "sizes": {
-          "64": "b9cbe60e",
-          "128": "6e4f7d3f",
-          "256": "e9dc65b2",
-          "700": "a92a4709",
-          "1500": "e091e64b",
-          "3000": "1c54503e"
-        }
+        "league": "campeonato-de-portugal"
       },
       "camacha": {
         "slug": "camacha",
         "name": "Camacha",
         "hash": "51b432cd",
-        "league": "campeonato-de-portugal",
-        "sizes": {
-          "64": "81dad902",
-          "128": "bff0387e",
-          "256": "840a467a",
-          "700": "8a9eaacf",
-          "1500": "c8164194",
-          "3000": "8b77c880"
-        }
+        "league": "campeonato-de-portugal"
       },
       "ars-martinho": {
         "slug": "ars-martinho",
         "name": "ARS Martinho",
         "hash": "972a9b62",
-        "league": "campeonato-de-portugal",
-        "sizes": {
-          "64": "b3c1ba53",
-          "128": "a61dab56",
-          "256": "83bcb87f",
-          "700": "97a4e74c",
-          "1500": "caa35c79",
-          "3000": "3218c374"
-        }
+        "league": "campeonato-de-portugal"
       },
       "brito-fc": {
         "slug": "brito-fc",
         "name": "Brito FC",
         "hash": "51bdd693",
-        "league": "campeonato-de-portugal",
-        "sizes": {
-          "64": "02454b61",
-          "128": "a458342e",
-          "256": "02833d91",
-          "700": "364b84ad",
-          "1500": "2440dee6",
-          "3000": "a4e7bd47"
-        }
+        "league": "campeonato-de-portugal"
       },
       "cd-ribeira-brava": {
         "slug": "cd-ribeira-brava",
         "name": "CD Ribeira Brava",
         "hash": "90de788d",
-        "league": "campeonato-de-portugal",
-        "sizes": {
-          "64": "29a8c850",
-          "128": "947de51c",
-          "256": "29078e03",
-          "700": "a157683e",
-          "1500": "43c36d62",
-          "3000": "aaa49410"
-        }
+        "league": "campeonato-de-portugal"
       },
       "vilaverdense-fc": {
         "slug": "vilaverdense-fc",
         "name": "Vilaverdense FC",
         "hash": "c2a1cbeb",
-        "league": "campeonato-de-portugal",
-        "sizes": {
-          "64": "c1d47b5d",
-          "128": "4b835e2b",
-          "256": "d03d456b",
-          "700": "eecdf050",
-          "1500": "ee414bb6",
-          "3000": "9d8c89c2"
-        }
+        "league": "campeonato-de-portugal"
       },
       "ad-machico": {
         "slug": "ad-machico",
         "name": "AD Machico",
         "hash": "56e94058",
-        "league": "campeonato-de-portugal",
-        "sizes": {
-          "64": "69ac9062",
-          "128": "9acc0cf6",
-          "256": "03574530",
-          "700": "5dd5afc2",
-          "1500": "5ff0c79f",
-          "3000": "78c37b9a"
-        }
+        "league": "campeonato-de-portugal"
       },
       "moncao": {
         "slug": "moncao",
         "name": "Monção",
         "hash": "4857f06a",
-        "league": "campeonato-de-portugal",
-        "sizes": {
-          "64": "a99fe1e5",
-          "128": "f46cda23",
-          "256": "8e55a9d2",
-          "700": "afd993a0",
-          "1500": "c898b12f",
-          "3000": "dc8d0403"
-        }
+        "league": "campeonato-de-portugal"
       },
       "naval-1893": {
         "slug": "naval-1893",
         "name": "Associação Naval 1893",
         "hash": "46d2860e",
-        "league": "campeonato-de-portugal",
-        "sizes": {
-          "64": "8b21ba4f",
-          "128": "9ed94714",
-          "256": "437428c9",
-          "700": "64a8b6f0",
-          "1500": "33d86686",
-          "3000": "36b505ef"
-        }
+        "league": "campeonato-de-portugal"
       },
       "serpa": {
         "slug": "serpa",
         "name": "FC Serpa",
         "hash": "f93e1d70",
-        "league": "campeonato-de-portugal",
-        "sizes": {
-          "64": "58279549",
-          "128": "25193c97",
-          "256": "57bfff63",
-          "700": "f36240c3",
-          "1500": "fb572238",
-          "3000": "a64a29a0"
-        }
+        "league": "campeonato-de-portugal"
       },
       "sc-lusitania-acores": {
         "slug": "sc-lusitania-acores",
         "name": "SC Lusitânia",
         "hash": "1e302ded",
-        "league": "campeonato-de-portugal",
-        "sizes": {
-          "64": "a7c53c49",
-          "128": "aba3ce3a",
-          "256": "0a2a45f6",
-          "700": "20ce8d5d",
-          "1500": "26f2e0cd",
-          "3000": "83d1bdfb"
-        }
+        "league": "campeonato-de-portugal"
       },
       "mortagua": {
         "slug": "mortagua",
         "name": "Mortágua",
         "hash": "b1996fbb",
-        "league": "campeonato-de-portugal",
-        "sizes": {
-          "64": "9840c947",
-          "128": "c6e1b079",
-          "256": "bbc5689b",
-          "700": "7a989c2e",
-          "1500": "c2943fd9",
-          "3000": "a315d380"
-        }
+        "league": "campeonato-de-portugal"
       },
       "ac-marinhense": {
         "slug": "ac-marinhense",
         "name": "AC Marinhense",
         "hash": "8b1e52f4",
-        "league": "campeonato-de-portugal",
-        "sizes": {
-          "64": "b7ebde58",
-          "128": "eb7a6fb5",
-          "256": "0177e766",
-          "700": "6918fbf5",
-          "1500": "4f095a0d",
-          "3000": "6066a56c"
-        }
+        "league": "campeonato-de-portugal"
       },
       "gd-lagoa": {
         "slug": "gd-lagoa",
         "name": "GD Lagoa",
         "hash": "4271a1ce",
-        "league": "campeonato-de-portugal",
-        "sizes": {
-          "64": "c3938e20",
-          "128": "b969817d",
-          "256": "df74f37a",
-          "700": "058251a7",
-          "1500": "a4ba558c",
-          "3000": "94e23fc9"
-        }
+        "league": "campeonato-de-portugal"
       },
       "gd-peniche": {
         "slug": "gd-peniche",
         "name": "GD Peniche",
         "hash": "92bb7029",
-        "league": "campeonato-de-portugal",
-        "sizes": {
-          "64": "9f6bd803",
-          "128": "98f1e261",
-          "256": "8b2d3f75",
-          "700": "101cb3a7",
-          "1500": "8e367499",
-          "3000": "afa10b09"
-        }
+        "league": "campeonato-de-portugal"
       },
       "oriental-de-lisboa": {
         "slug": "oriental-de-lisboa",
         "name": "Clube Oriental de Lisboa",
         "hash": "42ad3781",
-        "league": "campeonato-de-portugal",
-        "sizes": {
-          "64": "e6a19eae",
-          "128": "98bd0c3a",
-          "256": "126b3d72",
-          "700": "4adabaad",
-          "1500": "427105d1",
-          "3000": "ceeca4ab"
-        }
+        "league": "campeonato-de-portugal"
       },
       "benfica-castelo-branco": {
         "slug": "benfica-castelo-branco",
         "name": "Sport Benfica e Castelo Branco",
         "hash": "f4bd550a",
-        "league": "campeonato-de-portugal",
-        "sizes": {
-          "64": "5ee2c005",
-          "128": "46582213",
-          "256": "fcc6178f",
-          "700": "b6d7cb20",
-          "1500": "c168c95b",
-          "3000": "95ca5a6a"
-        }
+        "league": "campeonato-de-portugal"
       },
       "uniao-da-serra": {
         "slug": "uniao-da-serra",
         "name": "União Desportiva da Serra",
         "hash": "68193909",
-        "league": "campeonato-de-portugal",
-        "sizes": {
-          "64": "02bd07fd",
-          "128": "a54d7e06",
-          "256": "67043f30",
-          "700": "d47553ab",
-          "1500": "de1f0542",
-          "3000": "f2e97788"
-        }
+        "league": "campeonato-de-portugal"
       },
       "oliveira-hospital": {
         "slug": "oliveira-hospital",
         "name": "Futebol Clube de Oliveira do Hospital",
         "hash": "622a6b34",
-        "league": "campeonato-de-portugal",
-        "sizes": {
-          "64": "d09af569",
-          "128": "d48574fa",
-          "256": "04d9b492",
-          "700": "b817a741",
-          "1500": "8e5c1023",
-          "3000": "e8921287"
-        }
+        "league": "campeonato-de-portugal"
       },
       "jd-lajense": {
         "slug": "jd-lajense",
         "name": "Juventude Desportiva Lajense",
         "hash": "454c6c11",
-        "league": "campeonato-de-portugal",
-        "sizes": {
-          "64": "116d9b1e",
-          "128": "165c04f1",
-          "256": "5c47aeec",
-          "700": "bacf99e3",
-          "1500": "e56ac723",
-          "3000": "e6fb7925"
-        }
+        "league": "campeonato-de-portugal"
       },
       "fatima": {
         "slug": "fatima",
         "name": "Centro Desportivo de Fátima",
         "hash": "5a766c11",
-        "league": "campeonato-de-portugal",
-        "sizes": {
-          "64": "f51b52eb",
-          "128": "86a4ec87",
-          "256": "3383c41a",
-          "700": "34350946",
-          "1500": "fe12934e",
-          "3000": "37406944"
-        }
+        "league": "campeonato-de-portugal"
       },
       "samora-correia": {
         "slug": "samora-correia",
         "name": "Grupo Desportivo Samora Correia",
         "hash": "f999d659",
-        "league": "campeonato-de-portugal",
-        "sizes": {
-          "64": "598a6081",
-          "128": "2b5ca719",
-          "256": "ee9fd819",
-          "700": "db140d4f",
-          "1500": "f53de7be",
-          "3000": "fe9a559e"
-        }
+        "league": "campeonato-de-portugal"
       },
       "electrico-fc": {
         "slug": "electrico-fc",
         "name": "Eléctrico Futebol Clube",
         "hash": "3e8cce99",
-        "league": "campeonato-de-portugal",
-        "sizes": {
-          "64": "202ab9b8",
-          "128": "189a1db6",
-          "256": "879e6820",
-          "700": "3ab298c9",
-          "1500": "b307c1f9",
-          "3000": "7e66e7d2"
-        }
+        "league": "campeonato-de-portugal"
       },
       "atletico-malveira": {
         "slug": "atletico-malveira",
         "name": "Atlético Clube da Malveira",
         "hash": "715473ed",
-        "league": "campeonato-de-portugal",
-        "sizes": {
-          "64": "9a71f096",
-          "128": "2a6717bc",
-          "256": "8e130aaf",
-          "700": "f3de7dbc",
-          "1500": "643a64c1",
-          "3000": "fce22ded"
-        }
+        "league": "campeonato-de-portugal"
       },
       "juventude-evora": {
         "slug": "juventude-evora",
         "name": "Juventude de Évora",
         "hash": "5fb4374a",
-        "league": "campeonato-de-portugal",
-        "sizes": {
-          "64": "0bca7040",
-          "128": "0ec007ee",
-          "256": "91458639",
-          "700": "3744df92",
-          "1500": "a80746a1",
-          "3000": "db238c2e"
-        }
+        "league": "campeonato-de-portugal"
       },
       "sintrense": {
         "slug": "sintrense",
         "name": "Sport União Sintrense",
         "hash": "0e33272f",
-        "league": "campeonato-de-portugal",
-        "sizes": {
-          "64": "94ec9c98",
-          "128": "c5d0e7c5",
-          "256": "3e3f1040",
-          "700": "bfbabba7",
-          "1500": "8593a110",
-          "3000": "4ff5818b"
-        }
+        "league": "campeonato-de-portugal"
       },
       "o-elvas": {
         "slug": "o-elvas",
         "name": "O Elvas CAD",
         "hash": "916cd552",
-        "league": "campeonato-de-portugal",
-        "sizes": {
-          "64": "3bbbb059",
-          "128": "6c8132d8",
-          "256": "ef9a3197",
-          "700": "6846e83c",
-          "1500": "feca4bcc",
-          "3000": "834e346c"
-        }
+        "league": "campeonato-de-portugal"
       },
       "moncarapachense": {
         "slug": "moncarapachense",
         "name": "Moncarapachense",
         "hash": "0664bbf3",
-        "league": "campeonato-de-portugal",
-        "sizes": {
-          "64": "6545d08c",
-          "128": "b455e634",
-          "256": "5b309c4d",
-          "700": "329e4cb6",
-          "1500": "f905a192",
-          "3000": "dc5fccfb"
-        }
+        "league": "campeonato-de-portugal"
       },
       "vasco-da-gama-vidigueira": {
         "slug": "vasco-da-gama-vidigueira",
         "name": "Vasco da Gama Vidigueira",
         "hash": "c0890c87",
-        "league": "campeonato-de-portugal",
-        "sizes": {
-          "64": "7d685271",
-          "128": "dfd514d1",
-          "256": "db9f0e58",
-          "700": "fc35584a",
-          "1500": "9afe5b6b",
-          "3000": "9dacf996"
-        }
+        "league": "campeonato-de-portugal"
       },
       "uniao-futebol-comercio-e-industria": {
         "slug": "uniao-futebol-comercio-e-industria",
         "name": "União Futebol Comércio e Indústria",
         "hash": "0fab0579",
-        "league": "campeonato-de-portugal",
-        "sizes": {
-          "64": "5b53cce3",
-          "128": "7351f85c",
-          "256": "012cdd64",
-          "700": "436107cb",
-          "1500": "ec2cee05",
-          "3000": "948eefc7"
-        }
+        "league": "campeonato-de-portugal"
       },
       "taca-de-portugal": {
         "slug": "taca-de-portugal",
         "name": "Taça de Portugal",
         "hash": "7a663fe9",
-        "league": "",
-        "sizes": {
-          "64": "6dd43944",
-          "128": "bab0b24f",
-          "256": "723a5baf",
-          "700": "5ace9934",
-          "1500": "7de58926",
-          "3000": "1db4d3a3"
-        }
+        "league": ""
       },
       "academico-do-fundao": {
         "slug": "academico-do-fundao",
         "name": "Académico do Fundão",
         "hash": "f55b0fbc",
-        "league": "",
-        "sizes": {
-          "64": "3125a753",
-          "128": "9646a38b",
-          "256": "3d62b27a",
-          "700": "1aa3ea06",
-          "1500": "d9036242",
-          "3000": "5197c116"
-        }
+        "league": ""
       },
       "aliados-lordelo": {
         "slug": "aliados-lordelo",
         "name": "Aliados Lordelo",
         "hash": "734e6f3f",
-        "league": "",
-        "sizes": {
-          "64": "a5590306",
-          "128": "3cf8c104",
-          "256": "27fd2858",
-          "700": "9eb4d9f4",
-          "1500": "2d67bc49",
-          "3000": "8c8f0649"
-        }
+        "league": ""
       },
       "amora": {
         "slug": "amora",
         "name": "Amora",
         "hash": "fd3b9abb",
-        "league": "",
-        "sizes": {
-          "64": "ebf8b642",
-          "128": "0d23979d",
-          "256": "1b7e7a84",
-          "700": "9bc65db5",
-          "1500": "fe1bef02",
-          "3000": "13f5c475"
-        }
+        "league": ""
       },
       "boavista": {
         "slug": "boavista",
         "name": "Boavista",
         "hash": "988b84fa",
-        "league": "",
-        "sizes": {
-          "64": "e49b6e7e",
-          "128": "cf321278",
-          "256": "11230510",
-          "700": "fdc38923",
-          "1500": "6ebfc08e",
-          "3000": "00547dcf"
-        }
+        "league": ""
       },
       "olhanense": {
         "slug": "olhanense",
         "name": "Olhanense",
         "hash": "9ae01761",
-        "league": "",
-        "sizes": {
-          "64": "75f65302",
-          "128": "52dd823b",
-          "256": "40adac48",
-          "700": "60a12d3f",
-          "1500": "75c189ee",
-          "3000": "4f89898f"
-        }
+        "league": ""
       },
       "sanjoanense": {
         "slug": "sanjoanense",
         "name": "Sanjoanense",
         "hash": "71663f37",
-        "league": "",
-        "sizes": {
-          "64": "cdd19f60",
-          "128": "bbff0f8c",
-          "256": "96028540",
-          "700": "0cc697d7",
-          "1500": "05546d8a",
-          "3000": "ce69af13"
-        }
+        "league": ""
       },
       "sc-regua": {
         "slug": "sc-regua",
         "name": "SC Régua",
         "hash": "3eadb206",
-        "league": "",
-        "sizes": {
-          "64": "d5e48a43",
-          "128": "c3b682aa",
-          "256": "bbae498b",
-          "700": "3526b019",
-          "1500": "cb9b88ce",
-          "3000": "e6eb2a04"
-        }
+        "league": ""
       },
       "su-1o-dezembro": {
         "slug": "su-1o-dezembro",
         "name": "S.U. 1º Dezembro",
         "hash": "915bb864",
-        "league": "",
-        "sizes": {
-          "64": "3857d0c6",
-          "128": "bc73fe65",
-          "256": "a7c5dc09",
-          "700": "c5010d46",
-          "1500": "9471599e",
-          "3000": "1b2db82b"
-        }
+        "league": ""
       },
       "vitoria-de-setubal": {
         "slug": "vitoria-de-setubal",
         "name": "Vitória de Setúbal",
         "hash": "edadc572",
-        "league": "",
-        "sizes": {
-          "64": "eca13b68",
-          "128": "506723c7",
-          "256": "39c6aeb8",
-          "700": "23ddad31",
-          "1500": "96fa53dc",
-          "3000": "08485a7d"
-        }
+        "league": ""
       },
       "pescadores": {
         "slug": "pescadores",
         "name": "GD Pescadores Costa da Caparica",
         "hash": "0380fb18",
-        "league": "",
-        "sizes": {
-          "64": "7812f4c9",
-          "128": "41b5cb77",
-          "256": "84b23cd9",
-          "700": "f2561952",
-          "1500": "c828fbb8",
-          "3000": "6a2be320"
-        }
+        "league": ""
       },
       "barreirense": {
         "slug": "barreirense",
         "name": "Barreirense",
         "hash": "e972735b",
-        "league": "",
-        "sizes": {
-          "64": "a995007e",
-          "128": "495749e7",
-          "256": "d26b9a90",
-          "700": "26ece624",
-          "1500": "787d8a53",
-          "3000": "df9cefa7"
-        }
+        "league": ""
       },
       "gondomar-sc": {
         "slug": "gondomar-sc",
         "name": "Gondomar SC",
         "hash": "0ebcce66",
-        "league": "",
-        "sizes": {
-          "64": "47e8e6a6",
-          "128": "4c37eaf6",
-          "256": "fbe024b9",
-          "700": "f056ae9b",
-          "1500": "3896d10c",
-          "3000": "7e537241"
-        }
+        "league": ""
       },
       "sc-espinho": {
         "slug": "sc-espinho",
         "name": "SC Espinho",
         "hash": "ed9f04ab",
-        "league": "",
-        "sizes": {
-          "64": "c95502c2",
-          "128": "2298d9e3",
-          "256": "6cc2227f",
-          "700": "9de3cbe5",
-          "1500": "6b381a72",
-          "3000": "b7c24430"
-        }
+        "league": ""
       },
       "cova-da-piedade": {
         "slug": "cova-da-piedade",
         "name": "Cova da Piedade",
         "hash": "00cad99b",
-        "league": "",
-        "sizes": {
-          "64": "b0b11ffa",
-          "128": "e4e1652d",
-          "256": "876cc8b9",
-          "700": "a613214e",
-          "1500": "ebc99fad",
-          "3000": "b9c23dd7"
-        }
+        "league": ""
       },
       "fabril-barreiro": {
         "slug": "fabril-barreiro",
         "name": "Fabril Barreiro",
         "hash": "a961cdcf",
-        "league": "",
-        "sizes": {
-          "64": "9edbc3e0",
-          "128": "8b22463d",
-          "256": "8e063dd4",
-          "700": "08044878",
-          "1500": "ae325d94",
-          "3000": "7e3ea18e"
-        }
+        "league": ""
       },
       "sertanense": {
         "slug": "sertanense",
         "name": "Sertanense",
         "hash": "bf655d09",
-        "league": "",
-        "sizes": {
-          "64": "731e2f49",
-          "128": "9c8122e8",
-          "256": "6522e4aa",
-          "700": "294c200e",
-          "1500": "7cf981d8",
-          "3000": "33d89d9c"
-        }
+        "league": ""
       },
       "olimpico-do-montijo": {
         "slug": "olimpico-do-montijo",
         "name": "Clube Olímpico do Montijo",
         "hash": "ee695079",
-        "league": "",
-        "sizes": {
-          "64": "c67fc604",
-          "128": "8db9fb0a",
-          "256": "2e256df3",
-          "700": "6285d907",
-          "1500": "19d9cd40",
-          "3000": "f80b6619"
-        }
+        "league": ""
       },
       "uniao-1919": {
         "slug": "uniao-1919",
         "name": "Clube União 1919",
         "hash": "0b950d7d",
-        "league": "",
-        "sizes": {
-          "64": "c3150a5c",
-          "128": "ddcb1dde",
-          "256": "2555766d",
-          "700": "c3ebdc47",
-          "1500": "3cb4aee0",
-          "3000": "0598125e"
-        }
+        "league": ""
       },
       "atletico-dos-arcos": {
         "slug": "atletico-dos-arcos",
         "name": "Atlético dos Arcos",
         "hash": "b8915a60",
-        "league": "",
-        "sizes": {
-          "64": "5ef65f88",
-          "128": "db7bc7e0",
-          "256": "0e109a8b",
-          "700": "1e67368e",
-          "1500": "4cf6594d",
-          "3000": "8c22db6d"
-        }
+        "league": ""
       },
       "ad-esposende": {
         "slug": "ad-esposende",
         "name": "AD Esposende",
         "hash": "2993f4ef",
-        "league": "",
-        "sizes": {
-          "64": "cbc5929f",
-          "128": "0fe02b57",
-          "256": "b70715c7",
-          "700": "80cb406a",
-          "1500": "96d2905e",
-          "3000": "d675a276"
-        }
+        "league": ""
       },
       "cd-estarreja": {
         "slug": "cd-estarreja",
         "name": "CD Estarreja",
         "hash": "4af891b5",
-        "league": "",
-        "sizes": {
-          "64": "7a26972d",
-          "128": "d6c409a8",
-          "256": "e54d49ae",
-          "700": "ca0d6333",
-          "1500": "594945d8",
-          "3000": "95225a73"
-        }
+        "league": ""
       },
       "vilar-de-perdizes": {
         "slug": "vilar-de-perdizes",
         "name": "Vilar de Perdizes",
         "hash": "ae58a19c",
-        "league": "",
-        "sizes": {
-          "64": "3f3b0b64",
-          "128": "e34449a9",
-          "256": "7eec5d89",
-          "700": "bcac7e15",
-          "1500": "53cf3779",
-          "3000": "215b6be7"
-        }
+        "league": ""
       },
       "sc-rio-tinto": {
         "slug": "sc-rio-tinto",
         "name": "SC Rio Tinto",
         "hash": "91218e0f",
-        "league": "",
-        "sizes": {
-          "64": "72874606",
-          "128": "84dc418f",
-          "256": "aab78a76",
-          "700": "c6efc833",
-          "1500": "55ae84a9",
-          "3000": "e9ccb3eb"
-        }
+        "league": ""
       },
       "seixal-1925": {
         "slug": "seixal-1925",
         "name": "Seixal Clube 1925",
         "hash": "e4e7f4be",
-        "league": "",
-        "sizes": {
-          "64": "ed9691d1",
-          "128": "9d0878a2",
-          "256": "d5ec595c",
-          "700": "70d0826b",
-          "1500": "45d391ed",
-          "3000": "37f5ef99"
-        }
+        "league": ""
       },
       "pevidem-sc": {
         "slug": "pevidem-sc",
         "name": "Pevidém SC",
         "hash": "2c339a99",
-        "league": "",
-        "sizes": {
-          "64": "aec477a4",
-          "128": "22adfbce",
-          "256": "30cab176",
-          "700": "6c6a6b06",
-          "1500": "2c33f8b5",
-          "3000": "712c59d2"
-        }
+        "league": ""
       },
       "real-sc": {
         "slug": "real-sc",
         "name": "Real SC",
         "hash": "3ab53d85",
-        "league": "",
-        "sizes": {
-          "64": "9a254de9",
-          "128": "8d9b78b6",
-          "256": "ff05d8e4",
-          "700": "51c14487",
-          "1500": "03a15210",
-          "3000": "af1f33d7"
-        }
+        "league": ""
       },
       "ar-porto-alto": {
         "slug": "ar-porto-alto",
         "name": "AR Porto Alto",
         "hash": "c0e9f440",
-        "league": "",
-        "sizes": {
-          "64": "5e6d57a0",
-          "128": "a2eae2dc",
-          "256": "504c2bb0",
-          "700": "e9d13c91",
-          "1500": "ce6f60fa",
-          "3000": "6b952708"
-        }
+        "league": ""
       },
       "gs-loures": {
         "slug": "gs-loures",
         "name": "GS Loures",
         "hash": "49f7148c",
-        "league": "",
-        "sizes": {
-          "64": "f1c184f0",
-          "128": "5faefe5b",
-          "256": "dcd9b686",
-          "700": "17f9c1b8",
-          "1500": "65b7dd9f",
-          "3000": "be7689a8"
-        }
+        "league": ""
       },
       "maia-lidador": {
         "slug": "maia-lidador",
         "name": "FC Maia Lidador",
         "hash": "665a5f88",
-        "league": "",
-        "sizes": {
-          "64": "05767db0",
-          "128": "a68bd636",
-          "256": "983d50bc",
-          "700": "03e9ff7d",
-          "1500": "ac896285",
-          "3000": "a53b4b24"
-        }
+        "league": ""
       },
       "ermesinde-sc-1936": {
         "slug": "ermesinde-sc-1936",
         "name": "Ermesinde SC 1936",
         "hash": "b9942e42",
-        "league": "",
-        "sizes": {
-          "64": "db6f1a3a",
-          "128": "02d7bc38",
-          "256": "4a63c352",
-          "700": "d2f7d42a",
-          "1500": "35c327fe",
-          "3000": "8922ee57"
-        }
+        "league": ""
       },
       "arronches-e-benfica": {
         "slug": "arronches-e-benfica",
         "name": "Sport Arronches e Benfica",
         "hash": "6a39ab16",
-        "league": "",
-        "sizes": {
-          "64": "7e9da2aa",
-          "128": "6e2ebe24",
-          "256": "e9394dfc",
-          "700": "d5914eba",
-          "1500": "70e67a88",
-          "3000": "5eca794d"
-        }
+        "league": ""
       },
       "abrantes-e-benfica": {
         "slug": "abrantes-e-benfica",
         "name": "Sport Abrantes e Benfica",
         "hash": "4f00e578",
-        "league": "",
-        "sizes": {
-          "64": "96e88ce9",
-          "128": "8e815bed",
-          "256": "5b73c42b",
-          "700": "36e95d60",
-          "1500": "eb1d16c8",
-          "3000": "42eeed0f"
-        }
+        "league": ""
       },
       "nisa-e-benfica": {
         "slug": "nisa-e-benfica",
         "name": "Sport Nisa e Benfica",
         "hash": "699dcbf7",
-        "league": "",
-        "sizes": {
-          "64": "6b7fc667",
-          "128": "ef6c3d6a",
-          "256": "40c772f2",
-          "700": "64918ae5",
-          "1500": "ffb3e461",
-          "3000": "b941c382"
-        }
+        "league": ""
       },
       "afc-santa-marta-penaguiao": {
         "slug": "afc-santa-marta-penaguiao",
         "name": "AFC Santa Marta de Penaguião",
         "hash": "cac4aa6b",
-        "league": "",
-        "sizes": {
-          "64": "eea2b8fd",
-          "128": "681f2fff",
-          "256": "42bf14c8",
-          "700": "a20ce362",
-          "1500": "93b99c0c",
-          "3000": "8e8a80ca"
-        }
+        "league": ""
       },
       "gd-renascente-sao-teotonio": {
         "slug": "gd-renascente-sao-teotonio",
         "name": "GD Renascente São Teotónio",
         "hash": "021f81a5",
-        "league": "",
-        "sizes": {
-          "64": "d6f8f715",
-          "128": "d2883888",
-          "256": "aca5007e",
-          "700": "762a11c8",
-          "1500": "d4cbd245",
-          "3000": "3e634ef6"
-        }
+        "league": ""
       },
       "relampago-nogueirense": {
         "slug": "relampago-nogueirense",
         "name": "Relâmpago Nogueirense",
         "hash": "6bb18145",
-        "league": "",
-        "sizes": {
-          "64": "6a290e46",
-          "128": "6916701c",
-          "256": "243124b9",
-          "700": "d88cb8c9",
-          "1500": "61b9d0cd",
-          "3000": "a363dd60"
-        }
+        "league": ""
       },
       "fc-carrazeda-de-ansiaes": {
         "slug": "fc-carrazeda-de-ansiaes",
         "name": "FC Carrazeda de Ansiães",
         "hash": "2d759f2d",
-        "league": "",
-        "sizes": {
-          "64": "a91716b2",
-          "128": "60fad286",
-          "256": "f9ffc5e4",
-          "700": "2c0054c2",
-          "1500": "e032c2f5",
-          "3000": "60a58cf7"
-        }
+        "league": ""
       },
       "figueiro-dos-vinhos": {
         "slug": "figueiro-dos-vinhos",
         "name": "AD Figueiró dos Vinhos",
         "hash": "8a84d119",
-        "league": "",
-        "sizes": {
-          "64": "6d4c1818",
-          "128": "51a1230b",
-          "256": "51049a80",
-          "700": "b2961957",
-          "1500": "1a49e6e3",
-          "3000": "b928a832"
-        }
+        "league": ""
       },
       "olivais-e-moscavide": {
         "slug": "olivais-e-moscavide",
         "name": "CD Olivais e Moscavide",
         "hash": "e00b4db5",
-        "league": "",
-        "sizes": {
-          "64": "58e1e66d",
-          "128": "fe3d8441",
-          "256": "d2304547",
-          "700": "77db11f8",
-          "1500": "36963d60",
-          "3000": "91640048"
-        }
+        "league": ""
       },
       "santiago-mascotelos": {
         "slug": "santiago-mascotelos",
         "name": "Santiago Mascotelos FC",
         "hash": "b4ab75a6",
-        "league": "",
-        "sizes": {
-          "64": "ab24c125",
-          "128": "205d68d7",
-          "256": "cb03f9dd",
-          "700": "52abcdc9",
-          "1500": "b918686d",
-          "3000": "7f65b1ba"
-        }
+        "league": ""
       },
       "cd-aves": {
         "slug": "cd-aves",
         "name": "CD Aves",
         "hash": "95400c47",
-        "league": "",
-        "sizes": {
-          "64": "64116fec",
-          "128": "1679689c",
-          "256": "06f47552",
-          "700": "bb4f31b2",
-          "1500": "9b66d604",
-          "3000": "9e1e8737"
-        }
+        "league": ""
       },
       "gd-sesimbra": {
         "slug": "gd-sesimbra",
         "name": "GD Sesimbra",
         "hash": "cfdbc406",
-        "league": "",
-        "sizes": {
-          "64": "544719e7",
-          "128": "8aaf5a48",
-          "256": "11c73b07",
-          "700": "7d57cfc2",
-          "1500": "7b0f15db",
-          "3000": "33ca4cd6"
-        }
+        "league": ""
       },
       "ud-sousense": {
         "slug": "ud-sousense",
         "name": "UD Sousense",
         "hash": "f5c7c57a",
-        "league": "",
-        "sizes": {
-          "64": "537fa5f8",
-          "128": "1a915bdb",
-          "256": "f430a57a",
-          "700": "80b53bf2",
-          "1500": "a0250eb7",
-          "3000": "90f15d75"
-        }
+        "league": ""
       },
       "pacos-de-brandao": {
         "slug": "pacos-de-brandao",
         "name": "CD Paços de Brandão",
         "hash": "f7909758",
-        "league": "",
-        "sizes": {
-          "64": "25fdf258",
-          "128": "bf30cc18",
-          "256": "4a6df7ce",
-          "700": "f37d2aac",
-          "1500": "066b8ffc",
-          "3000": "ebc24ff7"
-        }
+        "league": ""
       },
       "ad-argoncilhe": {
         "slug": "ad-argoncilhe",
         "name": "AD Argoncilhe",
         "hash": "6c34d50c",
-        "league": "",
-        "sizes": {
-          "64": "d4dbb68a",
-          "128": "6ca8b221",
-          "256": "4218bb9a",
-          "700": "a55419fd",
-          "1500": "a8cc50ff",
-          "3000": "b80259a5"
-        }
+        "league": ""
       },
       "carregosense": {
         "slug": "carregosense",
         "name": "Carregosense",
         "hash": "24de70c3",
-        "league": "",
-        "sizes": {
-          "64": "25ae7f12",
-          "128": "79f8d9c8",
-          "256": "fe4f568b",
-          "700": "a5024ef7",
-          "1500": "5eca8bff",
-          "3000": "2e52108d"
-        }
+        "league": ""
       },
       "sc-coimbroes": {
         "slug": "sc-coimbroes",
         "name": "SC Coimbrões",
         "hash": "cabee8a7",
-        "league": "",
-        "sizes": {
-          "64": "23a38775",
-          "128": "d35b54df",
-          "256": "9fdc52b7",
-          "700": "8f9e2a04",
-          "1500": "ccfffbc4",
-          "3000": "5a93cc60"
-        }
+        "league": ""
       },
       "folgosa-da-maia": {
         "slug": "folgosa-da-maia",
         "name": "Folgosa da Maia FC",
         "hash": "7c39c1df",
-        "league": "",
-        "sizes": {
-          "64": "32ebeaaf",
-          "128": "10d902d9",
-          "256": "c37ca843",
-          "700": "77ad7f64",
-          "1500": "186e24c9",
-          "3000": "f13551cc"
-        }
+        "league": ""
       },
       "fc-foz": {
         "slug": "fc-foz",
         "name": "FC Foz",
         "hash": "e7c53535",
-        "league": "",
-        "sizes": {
-          "64": "30cc048a",
-          "128": "2b8d38eb",
-          "256": "459786cb",
-          "700": "fa952581",
-          "1500": "b68e2e74",
-          "3000": "814d4b91"
-        }
+        "league": ""
       },
       "adc-lobao": {
         "slug": "adc-lobao",
         "name": "ADC Lobão",
         "hash": "90c8c0b8",
-        "league": "",
-        "sizes": {
-          "64": "2b1cd976",
-          "128": "ecb44990",
-          "256": "9e029c2d",
-          "700": "9db26596",
-          "1500": "97dc7476",
-          "3000": "bea913aa"
-        }
+        "league": ""
       },
       "real-clube-nogueirense": {
         "slug": "real-clube-nogueirense",
         "league": "primeira-liga",
         "name": "Real Clube Nogueirense",
-        "hash": "37e177e0",
-        "sizes": {
-          "64": "33584796",
-          "128": "fd35c074",
-          "256": "6f24d7f6",
-          "700": "fb573f3f",
-          "1500": "9a807edc",
-          "3000": "890a4978"
-        }
+        "hash": "37e177e0"
       },
       "supertaca-candido-de-oliveira": {
         "slug": "supertaca-candido-de-oliveira",
         "league": "primeira-liga",
         "name": "Supertaça Cândido de Oliveira",
-        "hash": "f93b3d75",
-        "sizes": {
-          "64": "fcd6883b",
-          "128": "22b053fb",
-          "256": "5ce471e2",
-          "700": "849ef28a",
-          "1500": "36a5a9c8",
-          "3000": "c3b0aa60"
-        }
+        "hash": "f93b3d75"
       },
       "aguias-da-musgueira": {
         "slug": "aguias-da-musgueira",
         "league": "primeira-liga",
         "name": "Águias da Musgueira",
-        "hash": "4b261731",
-        "sizes": {
-          "64": "641c0f3b",
-          "128": "8d318c75",
-          "256": "9a47db62",
-          "700": "80108204",
-          "1500": "2ba84123",
-          "3000": "08d8ea64"
-        }
+        "hash": "4b261731"
       },
       "guarda-fc": {
         "slug": "guarda-fc",
         "league": "primeira-liga",
         "name": "Guarda FC",
-        "hash": "b0462ee4",
-        "sizes": {
-          "64": "c14279ef",
-          "128": "84f796a5",
-          "256": "508e8b1d",
-          "700": "af48fdf5",
-          "1500": "e625ae3b",
-          "3000": "6bb38561"
-        }
+        "hash": "b0462ee4"
       },
       "maria-da-fonte": {
         "slug": "maria-da-fonte",
         "league": "primeira-liga",
         "name": "Maria da Fonte",
-        "hash": "55fff4d4",
-        "sizes": {
-          "64": "f0260875",
-          "128": "c5207751",
-          "256": "119c43cb",
-          "700": "c5ad082a",
-          "1500": "c1dc5f59",
-          "3000": "995177e2"
-        }
+        "hash": "55fff4d4"
       },
       "estrela-da-calheta": {
         "slug": "estrela-da-calheta",
         "league": "primeira-liga",
         "name": "Estrela da Calheta",
-        "hash": "0aec1fcb",
-        "sizes": {
-          "64": "169a2364",
-          "128": "b3a6878b",
-          "256": "d9a2ffd2",
-          "700": "52bd4bd9",
-          "1500": "ca83fc69",
-          "3000": "6cb9ba58"
-        }
+        "hash": "0aec1fcb"
       },
       "ad-nogueirense": {
         "slug": "ad-nogueirense",
         "league": "primeira-liga",
         "name": "AD Nogueirense",
-        "hash": "8cd2f774",
-        "sizes": {
-          "64": "99d4cada",
-          "128": "f0a7aec9",
-          "256": "bf6467f1",
-          "700": "df58657e",
-          "1500": "4a3ff3b7",
-          "3000": "fd4c1d0d"
-        }
+        "hash": "8cd2f774"
       },
       "b-sad": {
         "slug": "b-sad",
         "league": "primeira-liga",
         "name": "B-SAD",
-        "hash": "6a7d9fa5",
-        "sizes": {
-          "64": "e2391df3",
-          "128": "2cd5d596",
-          "256": "5d9ed519",
-          "700": "a52716c4",
-          "1500": "24a1d410",
-          "3000": "9c4d1c35"
-        }
+        "hash": "6a7d9fa5"
       }
     }
   }

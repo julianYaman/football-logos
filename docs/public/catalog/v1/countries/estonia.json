@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-12-27T12:50:19.034Z",
   "country": {
     "slug": "estonia",
     "iso2": "EE",
@@ -11,28 +11,12 @@
         "slug": "premium-liiga",
         "name": "Premium Liiga",
         "hash": "997e80f8",
-        "code": "EE",
-        "sizes": {
-          "64": "221e312a",
-          "128": "2375736a",
-          "256": "22dda9d8",
-          "700": "26aa543d",
-          "1500": "1d77d75b",
-          "3000": "90136232"
-        }
+        "code": "EE"
       },
       "estonia-national-team": {
         "slug": "estonia-national-team",
         "name": "Estonia National Team",
-        "hash": "f5e3e2a7",
-        "sizes": {
-          "64": "fde8e7f9",
-          "128": "1838a32a",
-          "256": "8b6d44d3",
-          "700": "a64454c3",
-          "1500": "785d6fb6",
-          "3000": "5c82452b"
-        }
+        "hash": "f5e3e2a7"
       }
     },
     "clubs": {
@@ -40,267 +24,115 @@
         "slug": "flora-tallinn",
         "name": "Flora Tallinn",
         "hash": "0b818983",
-        "league": "premium-liiga",
-        "sizes": {
-          "64": "43455409",
-          "128": "31d423f2",
-          "256": "e2378b1e",
-          "700": "ee669746",
-          "1500": "6278cdc0",
-          "3000": "4585743f"
-        }
+        "league": "premium-liiga"
       },
       "kalju": {
         "slug": "kalju",
         "name": "Nõmme Kalju",
         "hash": "130a6de4",
-        "league": "premium-liiga",
-        "sizes": {
-          "64": "aa689594",
-          "128": "0f6a0f80",
-          "256": "a7b5837a",
-          "700": "c6513017",
-          "1500": "78ff21ec",
-          "3000": "325abd55"
-        }
+        "league": "premium-liiga"
       },
       "kuressaare": {
         "slug": "kuressaare",
         "name": "Kuressaare",
         "hash": "d77da0e0",
-        "league": "premium-liiga",
-        "sizes": {
-          "64": "5066e05f",
-          "128": "4d5f2448",
-          "256": "4fb5b6ba",
-          "700": "78c6765f",
-          "1500": "988ae7bb",
-          "3000": "e4ebbb8a"
-        }
+        "league": "premium-liiga"
       },
       "levadia": {
         "slug": "levadia",
         "name": "Levadia",
         "hash": "c6d99b2b",
-        "league": "premium-liiga",
-        "sizes": {
-          "64": "18ebc060",
-          "128": "71aecfe2",
-          "256": "fe7a9fa6",
-          "700": "824bbd9f",
-          "1500": "00bc2019",
-          "3000": "74d4a39d"
-        }
+        "league": "premium-liiga"
       },
       "paide": {
         "slug": "paide",
         "name": "Paide",
         "hash": "6e3717e2",
-        "league": "premium-liiga",
-        "sizes": {
-          "64": "de17edaa",
-          "128": "951bc210",
-          "256": "b43dbba0",
-          "700": "2e75bc07",
-          "1500": "969e2f1b",
-          "3000": "00fa11e1"
-        }
+        "league": "premium-liiga"
       },
       "tammeka": {
         "slug": "tammeka",
         "name": "Tammeka",
         "hash": "229539e1",
-        "league": "premium-liiga",
-        "sizes": {
-          "64": "eb8c6045",
-          "128": "af0b7de0",
-          "256": "58a66f92",
-          "700": "0cb8dd95",
-          "1500": "51a43009",
-          "3000": "36825e93"
-        }
+        "league": "premium-liiga"
       },
       "narva-trans": {
         "slug": "narva-trans",
         "name": "Narva Trans",
         "hash": "2b3991f8",
-        "league": "premium-liiga",
-        "sizes": {
-          "64": "65fba251",
-          "128": "85988021",
-          "256": "52141914",
-          "700": "eb6ced12",
-          "1500": "97a32b9d",
-          "3000": "76c96837"
-        }
+        "league": "premium-liiga"
       },
       "vaprus": {
         "slug": "vaprus",
         "name": "Pärnu JK Vaprus",
         "hash": "7c23db81",
-        "league": "premium-liiga",
-        "sizes": {
-          "64": "41570ac2",
-          "128": "5be22956",
-          "256": "2b33e55d",
-          "700": "3bdfe924",
-          "1500": "ec6fff47",
-          "3000": "204562c1"
-        }
+        "league": "premium-liiga"
       },
       "harju": {
         "slug": "harju",
         "name": "Harju JK",
         "hash": "bfbdb232",
-        "league": "premium-liiga",
-        "sizes": {
-          "64": "3f6c062d",
-          "128": "f7baa15f",
-          "256": "9df2eaec",
-          "700": "3fecfed9",
-          "1500": "6990e06b",
-          "3000": "00e0603c"
-        }
+        "league": "premium-liiga"
       },
       "nomme-united": {
         "slug": "nomme-united",
         "name": "FC Nõmme United",
         "hash": "db3dc878",
-        "league": "premium-liiga",
-        "sizes": {
-          "64": "39bc590b",
-          "128": "6f9e8575",
-          "256": "bd0c108b",
-          "700": "9c3d6cc3",
-          "1500": "fadf4678",
-          "3000": "d86569d1"
-        }
+        "league": "premium-liiga"
       },
       "kalev": {
         "slug": "kalev",
         "name": "Kalev",
         "hash": "f97f7239",
-        "league": "",
-        "sizes": {
-          "64": "b7950dfd",
-          "128": "a3901d8f",
-          "256": "03a03080",
-          "700": "6badf161",
-          "1500": "519b2b9c",
-          "3000": "651af5c5"
-        }
+        "league": ""
       },
       "legion": {
         "slug": "legion",
         "name": "TJK Legion",
         "hash": "48548668",
-        "league": "",
-        "sizes": {
-          "64": "fdfc14fc",
-          "128": "1575897b",
-          "256": "1b18e062",
-          "700": "f39ed3a3",
-          "1500": "5b4d1f8d",
-          "3000": "dbcc4e59"
-        }
+        "league": ""
       },
       "tulevik": {
         "slug": "tulevik",
         "name": "Tulevik",
         "hash": "aaf1326a",
-        "league": "",
-        "sizes": {
-          "64": "42a5e84a",
-          "128": "55482533",
-          "256": "6ee646c5",
-          "700": "0f741c78",
-          "1500": "6420192c",
-          "3000": "54597621"
-        }
+        "league": ""
       },
       "tartu-jk-welco": {
         "slug": "tartu-jk-welco",
         "league": "premium-liiga",
         "name": "Tartu JK Welco",
-        "hash": "9ba28ea9",
-        "sizes": {
-          "64": "fc4b49a7",
-          "128": "50a7af01",
-          "256": "f963373e",
-          "700": "2b87ddd1",
-          "1500": "8cc2b5a0",
-          "3000": "9c1adcaf"
-        }
+        "hash": "9ba28ea9"
       },
       "johvi-fc-phoenix": {
         "slug": "johvi-fc-phoenix",
         "league": "premium-liiga",
         "name": "Jõhvi FC Phoenix",
-        "hash": "c482c1f9",
-        "sizes": {
-          "64": "6e8930c9",
-          "128": "c2c564c3",
-          "256": "e5689569",
-          "700": "c5037397",
-          "1500": "74ea691e",
-          "3000": "3ef1d014"
-        }
+        "hash": "c482c1f9"
       },
       "raasiku-fc-joker": {
         "slug": "raasiku-fc-joker",
         "league": "premium-liiga",
         "name": "Raasiku FC Joker",
-        "hash": "319b760b",
-        "sizes": {
-          "64": "66aae64a",
-          "128": "ebd34518",
-          "256": "aec18214",
-          "700": "21cb54b2",
-          "1500": "4d66ef15",
-          "3000": "5613e341"
-        }
+        "hash": "319b760b"
       },
       "raplamaa-jk": {
         "slug": "raplamaa-jk",
         "league": "premium-liiga",
         "name": "Raplamaa JK",
-        "hash": "8c1bdd30",
-        "sizes": {
-          "64": "ca452739",
-          "128": "22f2f570",
-          "256": "8e62bc6c",
-          "700": "4bb7f876",
-          "1500": "83c86216",
-          "3000": "3e686dc4"
-        }
+        "hash": "8c1bdd30"
       },
       "rumori-calcio": {
         "slug": "rumori-calcio",
         "league": "premium-liiga",
         "name": "Rumori Calcio Tallinn",
-        "hash": "522610da",
-        "sizes": {
-          "64": "50263604",
-          "128": "01248b0e",
-          "256": "4f47adf2",
-          "700": "47568221",
-          "1500": "c260b736",
-          "3000": "a9a859ab"
-        }
+        "hash": "522610da"
       },
       "merkuur-juunior": {
         "slug": "merkuur-juunior",
         "league": "premium-liiga",
         "name": "Tartu JK Merkuur-Juunior",
-        "hash": "6d5087d8",
-        "sizes": {
-          "64": "083ab1c4",
-          "128": "cbad3781",
-          "256": "981ed12e",
-          "700": "9886abe7",
-          "1500": "dd7a773a",
-          "3000": "8d7dc638"
-        }
+        "hash": "6d5087d8"
       }
     }
   }

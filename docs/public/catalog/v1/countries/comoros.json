@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-09-20T07:45:35.461Z",
   "country": {
     "slug": "comoros",
     "iso2": "KM",
@@ -11,15 +11,7 @@
         "slug": "comoros-national-team",
         "name": "Comoros National Team",
         "hash": "586747a2",
-        "code": "KM",
-        "sizes": {
-          "64": "abfe670b",
-          "128": "1a5a7d49",
-          "256": "e951a01e",
-          "700": "28963846",
-          "1500": "2b153587",
-          "3000": "bd62b310"
-        }
+        "code": "KM"
       }
     },
     "clubs": {}

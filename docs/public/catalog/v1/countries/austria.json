@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-10-23T11:13:37.253Z",
   "country": {
     "slug": "austria",
     "iso2": "AT",
@@ -11,41 +11,17 @@
         "slug": "austrian-football-bundesliga",
         "name": "Austrian Football Bundesliga",
         "hash": "bdc8c58e",
-        "code": "AT",
-        "sizes": {
-          "64": "d2d62513",
-          "128": "e25e9941",
-          "256": "be0b6a69",
-          "700": "91fe2840",
-          "1500": "018870a7",
-          "3000": "002585a3"
-        }
+        "code": "AT"
       },
       "2-liga": {
         "slug": "2-liga",
         "name": "2. Liga",
-        "hash": "6386f2aa",
-        "sizes": {
-          "64": "3010b404",
-          "128": "bcada4be",
-          "256": "8a423cea",
-          "700": "74d63ce2",
-          "1500": "936286d8",
-          "3000": "8bfc71d4"
-        }
+        "hash": "6386f2aa"
       },
       "austria-national-team": {
         "slug": "austria-national-team",
         "name": "Austria National Team",
-        "hash": "f42ec863",
-        "sizes": {
-          "64": "b801239b",
-          "128": "f3113cc2",
-          "256": "b0823a90",
-          "700": "b6833989",
-          "1500": "2fadbe4e",
-          "3000": "d4a026b8"
-        }
+        "hash": "f42ec863"
       }
     },
     "clubs": {
@@ -53,491 +29,211 @@
         "slug": "altach",
         "name": "Rheindorf Altach",
         "hash": "6a574014",
-        "league": "austrian-football-bundesliga",
-        "sizes": {
-          "64": "d8937cef",
-          "128": "2e14ba9e",
-          "256": "812b857e",
-          "700": "9939d54b",
-          "1500": "3d6b4e1a",
-          "3000": "4bd84cf5"
-        }
+        "league": "austrian-football-bundesliga"
       },
       "austria-wien": {
         "slug": "austria-wien",
         "name": "Austria Wien",
         "hash": "24f7ffd5",
-        "league": "austrian-football-bundesliga",
-        "sizes": {
-          "64": "3f8cfbed",
-          "128": "438e0618",
-          "256": "1f9f9507",
-          "700": "0ae6d659",
-          "1500": "32c22479",
-          "3000": "0b8da789"
-        }
+        "league": "austrian-football-bundesliga"
       },
       "grazer-ak": {
         "slug": "grazer-ak",
         "name": "Grazer AK",
         "hash": "10a00445",
-        "league": "austrian-football-bundesliga",
-        "sizes": {
-          "64": "afe24cb8",
-          "128": "e17b67df",
-          "256": "75756ca7",
-          "700": "e89e65ae",
-          "1500": "785fa61e",
-          "3000": "95b12c13"
-        }
+        "league": "austrian-football-bundesliga"
       },
       "hartberg": {
         "slug": "hartberg",
         "name": "Hartberg",
         "hash": "495b359e",
-        "league": "austrian-football-bundesliga",
-        "sizes": {
-          "64": "d9c8c93d",
-          "128": "27768f6e",
-          "256": "4f4ac2c6",
-          "700": "951e9905",
-          "1500": "315e7e79",
-          "3000": "0ce3406b"
-        }
+        "league": "austrian-football-bundesliga"
       },
       "lask": {
         "slug": "lask",
         "name": "LASK",
         "hash": "79c6d580",
-        "league": "austrian-football-bundesliga",
-        "sizes": {
-          "64": "fd0ba391",
-          "128": "366959ce",
-          "256": "e56b0ffa",
-          "700": "a362c52e",
-          "1500": "31701bc3",
-          "3000": "78f888e6"
-        }
+        "league": "austrian-football-bundesliga"
       },
       "lustenau": {
         "slug": "lustenau",
         "name": "Lustenau",
         "hash": "72a9e517",
-        "league": "austrian-football-bundesliga",
-        "sizes": {
-          "64": "55c21e56",
-          "128": "061d30ad",
-          "256": "a0d8697f",
-          "700": "4c08e0f2",
-          "1500": "94235114",
-          "3000": "a0271395"
-        }
+        "league": "austrian-football-bundesliga"
       },
       "ried": {
         "slug": "ried",
         "name": "Ried",
         "hash": "1582abee",
-        "league": "austrian-football-bundesliga",
-        "sizes": {
-          "64": "f232b8c3",
-          "128": "49d29c02",
-          "256": "8e3ea635",
-          "700": "c226a344",
-          "1500": "77bf2e1a",
-          "3000": "0cb0044a"
-        }
+        "league": "austrian-football-bundesliga"
       },
       "salzburg": {
         "slug": "salzburg",
         "name": "Salzburg",
         "hash": "45a1ca60",
-        "league": "austrian-football-bundesliga",
-        "sizes": {
-          "64": "4104dae3",
-          "128": "0ff85bbd",
-          "256": "6df6fb59",
-          "700": "132f2a54",
-          "1500": "f0af30d9",
-          "3000": "2aa65186"
-        }
+        "league": "austrian-football-bundesliga"
       },
       "rapid-vienna": {
         "slug": "rapid-vienna",
         "name": "Rapid Vienna",
         "hash": "765127d7",
-        "league": "austrian-football-bundesliga",
-        "sizes": {
-          "64": "a0e013b9",
-          "128": "fd8e12d3",
-          "256": "23fdb857",
-          "700": "cf6135e9",
-          "1500": "04ac297b",
-          "3000": "11b4f54f"
-        }
+        "league": "austrian-football-bundesliga"
       },
       "sturm-graz": {
         "slug": "sturm-graz",
         "name": "Sturm Graz",
         "hash": "7b84f400",
-        "league": "austrian-football-bundesliga",
-        "sizes": {
-          "64": "688ada62",
-          "128": "5c38bdb2",
-          "256": "895a28f8",
-          "700": "1fdeeab4",
-          "1500": "a67c9799",
-          "3000": "627b715f"
-        }
+        "league": "austrian-football-bundesliga"
       },
       "tirol": {
         "slug": "tirol",
         "name": "Tirol",
         "hash": "fc401d0e",
-        "league": "austrian-football-bundesliga",
-        "sizes": {
-          "64": "5390587d",
-          "128": "e477c08f",
-          "256": "319449ea",
-          "700": "e7926efb",
-          "1500": "644cc681",
-          "3000": "fc58f6cc"
-        }
+        "league": "austrian-football-bundesliga"
       },
       "wolfsberg": {
         "slug": "wolfsberg",
         "name": "Wolfsberg",
         "hash": "ab6c004f",
-        "league": "austrian-football-bundesliga",
-        "sizes": {
-          "64": "7ee23ab5",
-          "128": "48fe5daa",
-          "256": "cf7800db",
-          "700": "68d40103",
-          "1500": "e6f46320",
-          "3000": "e68d625d"
-        }
+        "league": "austrian-football-bundesliga"
       },
       "admira": {
         "slug": "admira",
         "name": "Admira",
         "hash": "7eda7d59",
-        "league": "2-liga",
-        "sizes": {
-          "64": "53b43069",
-          "128": "5240ef10",
-          "256": "6a1f59fa",
-          "700": "eca5760a",
-          "1500": "3a78539c",
-          "3000": "dde8e88d"
-        }
+        "league": "2-liga"
       },
       "amstetten": {
         "slug": "amstetten",
         "name": "Amstetten",
         "hash": "85d3dba3",
-        "league": "2-liga",
-        "sizes": {
-          "64": "ddd82c25",
-          "128": "d06a1663",
-          "256": "785d6070",
-          "700": "17263c14",
-          "1500": "acc3ab94",
-          "3000": "01c1a059"
-        }
+        "league": "2-liga"
       },
       "bw-linz": {
         "slug": "bw-linz",
         "name": "FC Blau-Weiß Linz",
         "hash": "9bc53c2b",
-        "league": "2-liga",
-        "sizes": {
-          "64": "1d63b6bf",
-          "128": "6c11d3b2",
-          "256": "3ee0ec7d",
-          "700": "17735746",
-          "1500": "4f8f93e9",
-          "3000": "bbf71f93"
-        }
+        "league": "2-liga"
       },
       "first-vienna": {
         "slug": "first-vienna",
         "name": "First Vienna",
         "hash": "8d8ffaea",
-        "league": "2-liga",
-        "sizes": {
-          "64": "b958bca6",
-          "128": "a3d75cd9",
-          "256": "d1964a12",
-          "700": "7a25be70",
-          "1500": "3e236418",
-          "3000": "f344374e"
-        }
+        "league": "2-liga"
       },
       "kapfenberg": {
         "slug": "kapfenberg",
         "name": "Kapfenberg",
         "hash": "1042e612",
-        "league": "2-liga",
-        "sizes": {
-          "64": "3f3934b5",
-          "128": "d728b891",
-          "256": "45d20226",
-          "700": "651693f1",
-          "1500": "90a00a9f",
-          "3000": "1a22ca30"
-        }
+        "league": "2-liga"
       },
       "st-polten": {
         "slug": "st-polten",
         "name": "St Pölten",
         "hash": "b9e4f49b",
-        "league": "2-liga",
-        "sizes": {
-          "64": "9bf3a17e",
-          "128": "c4b3cc8e",
-          "256": "ed060152",
-          "700": "f71c1187",
-          "1500": "890c245c",
-          "3000": "9db186c6"
-        }
+        "league": "2-liga"
       },
       "floridsdorfer-ac": {
         "slug": "floridsdorfer-ac",
         "name": "Floridsdorfer AC",
         "hash": "01caec76",
-        "league": "2-liga",
-        "sizes": {
-          "64": "de71667c",
-          "128": "d2cbf43f",
-          "256": "6fc616c2",
-          "700": "3b176be0",
-          "1500": "206a0340",
-          "3000": "92eb0d8c"
-        }
+        "league": "2-liga"
       },
       "fc-liefering": {
         "slug": "fc-liefering",
         "name": "FC Liefering",
         "hash": "e7b92672",
-        "league": "2-liga",
-        "sizes": {
-          "64": "12dff4ff",
-          "128": "2cb33fc8",
-          "256": "da6be902",
-          "700": "108520c3",
-          "1500": "0ded62da",
-          "3000": "dcf29ecd"
-        }
+        "league": "2-liga"
       },
       "sv-austria-salzburg": {
         "slug": "sv-austria-salzburg",
         "name": "SV Austria Salzburg",
         "hash": "c32633e7",
-        "league": "2-liga",
-        "sizes": {
-          "64": "9e9e6f03",
-          "128": "b79ce20e",
-          "256": "9d8b96eb",
-          "700": "8c82364f",
-          "1500": "e351d7e0",
-          "3000": "2b618315"
-        }
+        "league": "2-liga"
       },
       "fc-hertha-wels": {
         "slug": "fc-hertha-wels",
         "name": "FC Hertha Wels",
         "hash": "ef3298bb",
-        "league": "2-liga",
-        "sizes": {
-          "64": "211ad580",
-          "128": "3ff3dd9e",
-          "256": "1a8f7450",
-          "700": "f6c886e5",
-          "1500": "47470aa4",
-          "3000": "79794950"
-        }
+        "league": "2-liga"
       },
       "sw-bregenz": {
         "slug": "sw-bregenz",
         "name": "SW Bregenz",
         "hash": "ec81ab5a",
-        "league": "2-liga",
-        "sizes": {
-          "64": "22d4c59c",
-          "128": "e499e79d",
-          "256": "f9ff5f66",
-          "700": "dd1c0760",
-          "1500": "e8d9c5d7",
-          "3000": "716c10b5"
-        }
+        "league": "2-liga"
       },
       "fc-wacker-innsbruck": {
         "slug": "fc-wacker-innsbruck",
         "name": "FC Wacker Innsbruck",
         "hash": "5659fb48",
-        "league": "2-liga",
-        "sizes": {
-          "64": "f3fb44f2",
-          "128": "4113f9f4",
-          "256": "bdd735b9",
-          "700": "5b0f4963",
-          "1500": "3e90c3c8",
-          "3000": "d8c0aeda"
-        }
+        "league": "2-liga"
       },
       "ask-voitsberg": {
         "slug": "ask-voitsberg",
         "name": "ASK Voitsberg",
         "hash": "0930e82a",
-        "league": "2-liga",
-        "sizes": {
-          "64": "a0a90bb9",
-          "128": "8b198278",
-          "256": "cbe6fb43",
-          "700": "64f2a2d2",
-          "1500": "08addec5",
-          "3000": "6769722d"
-        }
+        "league": "2-liga"
       },
       "horn": {
         "slug": "horn",
         "name": "Horn",
         "hash": "d3b4738d",
-        "league": "",
-        "sizes": {
-          "64": "dc196afc",
-          "128": "6f078ba9",
-          "256": "b23bf130",
-          "700": "4a19d574",
-          "1500": "313feea3",
-          "3000": "67958418"
-        }
+        "league": ""
       },
       "klagenfurt": {
         "slug": "klagenfurt",
         "name": "Klagenfurt",
         "hash": "fed85d46",
-        "league": "",
-        "sizes": {
-          "64": "f2921453",
-          "128": "3f3550e4",
-          "256": "ec8957f1",
-          "700": "b8077f77",
-          "1500": "a36c274a",
-          "3000": "4db96580"
-        }
+        "league": ""
       },
       "neusiedl": {
         "slug": "neusiedl",
         "name": "Neusiedl",
         "hash": "e557418a",
-        "league": "",
-        "sizes": {
-          "64": "7aebbdf1",
-          "128": "a93f983a",
-          "256": "64b276ad",
-          "700": "d963c093",
-          "1500": "0439b555",
-          "3000": "dfeac26c"
-        }
+        "league": ""
       },
       "schwaz": {
         "slug": "schwaz",
         "name": "Schwaz",
         "hash": "3d48faee",
-        "league": "",
-        "sizes": {
-          "64": "e52f9b82",
-          "128": "ee6e9ccf",
-          "256": "961bfcde",
-          "700": "77967e03",
-          "1500": "a334ae2e",
-          "3000": "b8106116"
-        }
+        "league": ""
       },
       "team-fur-wien": {
         "slug": "team-fur-wien",
         "name": "Team für Wien",
         "hash": "74894c40",
-        "league": "",
-        "sizes": {
-          "64": "93577ea7",
-          "128": "1023f757",
-          "256": "e23eb11d",
-          "700": "09aab28d",
-          "1500": "799ec3c9",
-          "3000": "36e11bfc"
-        }
+        "league": ""
       },
       "union-gurten": {
         "slug": "union-gurten",
         "name": "Union Gurten",
         "hash": "57517e3a",
-        "league": "",
-        "sizes": {
-          "64": "10d94046",
-          "128": "3aaed3ca",
-          "256": "fbf9b039",
-          "700": "464495aa",
-          "1500": "43300552",
-          "3000": "357a5d87"
-        }
+        "league": ""
       },
       "wiener-viktoria": {
         "slug": "wiener-viktoria",
         "name": "Wiener Viktoria",
         "hash": "d0a9b1b3",
-        "league": "",
-        "sizes": {
-          "64": "40eb67a2",
-          "128": "a487982e",
-          "256": "cff28542",
-          "700": "c4b54694",
-          "1500": "b39356c4",
-          "3000": "db4c00e3"
-        }
+        "league": ""
       },
       "sv-stripfing": {
         "slug": "sv-stripfing",
         "name": "SV Stripfing",
         "hash": "ff7212a1",
-        "league": "",
-        "sizes": {
-          "64": "a829d3c7",
-          "128": "23dc9c3f",
-          "256": "d3e8e639",
-          "700": "7faa4f41",
-          "1500": "c2557b70",
-          "3000": "9a3b1fa7"
-        }
+        "league": ""
       },
       "sv-mattersburg": {
         "slug": "sv-mattersburg",
         "name": "SV Mattersburg",
         "hash": "8efdddce",
-        "league": "",
-        "sizes": {
-          "64": "6c8765ed",
-          "128": "2583a736",
-          "256": "3f1377c9",
-          "700": "e727e331",
-          "1500": "7bb6e696",
-          "3000": "8f4a2836"
-        }
+        "league": ""
       },
       "sv-grodig": {
         "slug": "sv-grodig",
         "league": "austrian-football-bundesliga",
         "name": "SV Grödig",
-        "hash": "0a52d9b7",
-        "sizes": {
-          "64": "b36a869f",
-          "128": "a8f6837a",
-          "256": "7ccdae27",
-          "700": "c1484ebd",
-          "1500": "d3539302",
-          "3000": "386643fd"
-        }
+        "hash": "0a52d9b7"
       }
     }
   }

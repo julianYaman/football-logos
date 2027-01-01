@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-11-30T18:41:08.246Z",
   "country": {
     "slug": "el-salvador",
     "iso2": "SV",
@@ -11,28 +11,12 @@
         "slug": "el-salvador-national-team",
         "name": "El Salvador National Team",
         "hash": "338a88f9",
-        "code": "SV",
-        "sizes": {
-          "64": "36b7d157",
-          "128": "1bc526be",
-          "256": "7cbcd49d",
-          "700": "8b750aa5",
-          "1500": "4e71ad14",
-          "3000": "2e1543ce"
-        }
+        "code": "SV"
       },
       "salvadoran-football-federation": {
         "slug": "salvadoran-football-federation",
         "name": "Salvadoran Football Federation",
-        "hash": "e83f7e3c",
-        "sizes": {
-          "64": "d44b6b84",
-          "128": "72ee335f",
-          "256": "f7c9c691",
-          "700": "423a2873",
-          "1500": "4d7d9b26",
-          "3000": "ee77f4af"
-        }
+        "hash": "e83f7e3c"
       }
     },
     "clubs": {
@@ -40,71 +24,31 @@
         "slug": "cd-fas",
         "league": "el-salvador-national-team",
         "name": "CD FAS",
-        "hash": "d91a8ce3",
-        "sizes": {
-          "64": "3a635f4b",
-          "128": "c260b246",
-          "256": "5bd03c81",
-          "700": "51d344fc",
-          "1500": "c211a1ba",
-          "3000": "9619c0a4"
-        }
+        "hash": "d91a8ce3"
       },
       "alianza-fc": {
         "slug": "alianza-fc",
         "league": "el-salvador-national-team",
         "name": "Alianza FC",
-        "hash": "aa237eeb",
-        "sizes": {
-          "64": "0c23baf9",
-          "128": "4784d588",
-          "256": "d5c982d4",
-          "700": "7a674a5d",
-          "1500": "4a886d37",
-          "3000": "bf18cdd9"
-        }
+        "hash": "aa237eeb"
       },
       "cd-aguila": {
         "slug": "cd-aguila",
         "league": "el-salvador-national-team",
         "name": "CD Águila",
-        "hash": "eb614dd3",
-        "sizes": {
-          "64": "1b5adab4",
-          "128": "ac8ca6fc",
-          "256": "999c0ae9",
-          "700": "9a75a5b4",
-          "1500": "9fb4b2cd",
-          "3000": "d11ccbfe"
-        }
+        "hash": "eb614dd3"
       },
       "luis-angel-firpo": {
         "slug": "luis-angel-firpo",
         "league": "el-salvador-national-team",
         "name": "CD Luis Ángel Firpo",
-        "hash": "0964c885",
-        "sizes": {
-          "64": "62f8581d",
-          "128": "578e8d95",
-          "256": "02629f16",
-          "700": "141bfc2a",
-          "1500": "1a0fb38d",
-          "3000": "0d002262"
-        }
+        "hash": "0964c885"
       },
       "isidro-metapan": {
         "slug": "isidro-metapan",
         "league": "el-salvador-national-team",
         "name": "AD Isidro Metapán",
-        "hash": "06037497",
-        "sizes": {
-          "64": "eb4a01e0",
-          "128": "e265d350",
-          "256": "b64ff385",
-          "700": "1ef8f8a2",
-          "1500": "2f642196",
-          "3000": "d6becbdf"
-        }
+        "hash": "06037497"
       }
     }
   }

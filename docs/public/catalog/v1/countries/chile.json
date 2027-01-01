@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-11-19T15:25:49.314Z",
   "country": {
     "slug": "chile",
     "iso2": "CL",
@@ -11,41 +11,17 @@
         "slug": "liga-de-primera",
         "name": "Liga de Primera",
         "hash": "15ab230f",
-        "code": "CL",
-        "sizes": {
-          "64": "03f88bbf",
-          "128": "d321c463",
-          "256": "5589d052",
-          "700": "02cf91d1",
-          "1500": "fd0cc67c",
-          "3000": "eb843fea"
-        }
+        "code": "CL"
       },
       "liga-de-ascenso": {
         "slug": "liga-de-ascenso",
         "name": "Liga de Ascenso",
-        "hash": "a43b2619",
-        "sizes": {
-          "64": "05763a41",
-          "128": "0d63c517",
-          "256": "10173e83",
-          "700": "55959e06",
-          "1500": "0d17c154",
-          "3000": "90ad6fc6"
-        }
+        "hash": "a43b2619"
       },
       "chile-national-team": {
         "slug": "chile-national-team",
         "name": "Chile National Team",
-        "hash": "1bc4c30d",
-        "sizes": {
-          "64": "bffa7c0f",
-          "128": "c4ad1f46",
-          "256": "81862e87",
-          "700": "2025127c",
-          "1500": "be506f25",
-          "3000": "9e06b89e"
-        }
+        "hash": "1bc4c30d"
       }
     },
     "clubs": {
@@ -53,113 +29,49 @@
         "slug": "coquimbo-unido",
         "name": "Coquimbo Unido",
         "hash": "b99ba2fb",
-        "league": "liga-de-primera",
-        "sizes": {
-          "64": "3a5b5f78",
-          "128": "aac6dce2",
-          "256": "20e216cb",
-          "700": "e6a6cd42",
-          "1500": "9d78dd7f",
-          "3000": "d0dde5aa"
-        }
+        "league": "liga-de-primera"
       },
       "audax-italiano": {
         "slug": "audax-italiano",
         "name": "Audax Italiano",
         "hash": "276a7221",
-        "league": "liga-de-primera",
-        "sizes": {
-          "64": "efea2e64",
-          "128": "fddd4f3f",
-          "256": "c8102cac",
-          "700": "67499fd9",
-          "1500": "dd048f9e",
-          "3000": "21eac2aa"
-        }
+        "league": "liga-de-primera"
       },
       "universidad-de-chile": {
         "slug": "universidad-de-chile",
         "name": "Universidad de Chile",
         "hash": "1c27a967",
-        "league": "liga-de-primera",
-        "sizes": {
-          "64": "78264906",
-          "128": "03fa75a7",
-          "256": "636d25b7",
-          "700": "bd4ee916",
-          "1500": "bcafa00a",
-          "3000": "7a20685d"
-        }
+        "league": "liga-de-primera"
       },
       "palestino": {
         "slug": "palestino",
         "name": "Palestino",
         "hash": "c0f2c29d",
-        "league": "liga-de-primera",
-        "sizes": {
-          "64": "92ce2bfa",
-          "128": "4e62e5d1",
-          "256": "5c5a4b35",
-          "700": "b02a2a1c",
-          "1500": "66ebd5ae",
-          "3000": "654ab0fa"
-        }
+        "league": "liga-de-primera"
       },
       "ohiggins": {
         "slug": "ohiggins",
         "name": "O&#39;Higgins",
         "hash": "99dae7df",
-        "league": "liga-de-primera",
-        "sizes": {
-          "64": "32633a1b",
-          "128": "72c667e3",
-          "256": "a2739d7f",
-          "700": "92ccb4bf",
-          "1500": "7371f3b0",
-          "3000": "eaa20e68"
-        }
+        "league": "liga-de-primera"
       },
       "universidad-catolica": {
         "slug": "universidad-catolica",
         "name": "Universidad Católica",
         "hash": "e7ac7e73",
-        "league": "liga-de-primera",
-        "sizes": {
-          "64": "b69761c6",
-          "128": "40443fb6",
-          "256": "e49b192f",
-          "700": "2bb85d83",
-          "1500": "5f82b9c5",
-          "3000": "d14b2808"
-        }
+        "league": "liga-de-primera"
       },
       "cobresal": {
         "slug": "cobresal",
         "name": "Cobresal",
         "hash": "15164d5c",
-        "league": "liga-de-primera",
-        "sizes": {
-          "64": "416850a3",
-          "128": "3af4760a",
-          "256": "3636759b",
-          "700": "6aa8c560",
-          "1500": "b03d9699",
-          "3000": "f1e5cdac"
-        }
+        "league": "liga-de-primera"
       },
       "union-la-calera": {
         "slug": "union-la-calera",
         "name": "Unión La Calera",
         "hash": "53828fe8",
-        "league": "liga-de-primera",
-        "sizes": {
-          "64": "b77c0671",
-          "128": "0727e4f3",
-          "256": "7f320982",
-          "700": "4d36459d",
-          "1500": "fe68eb78",
-          "3000": "f8ad2ba3"
-        }
+        "league": "liga-de-primera"
       },
       "colo-colo": {
         "slug": "colo-colo",
@@ -171,435 +83,187 @@
         "slug": "huachipato",
         "name": "Huachipato",
         "hash": "6192fcff",
-        "league": "liga-de-primera",
-        "sizes": {
-          "64": "bcd0bccd",
-          "128": "a4164eeb",
-          "256": "dd97dd81",
-          "700": "ae172e10",
-          "1500": "72231054",
-          "3000": "13b60176"
-        }
+        "league": "liga-de-primera"
       },
       "la-serena": {
         "slug": "la-serena",
         "name": "La Serena",
         "hash": "f307ab72",
-        "league": "liga-de-primera",
-        "sizes": {
-          "64": "02e5e323",
-          "128": "3ec16acf",
-          "256": "e5476c62",
-          "700": "24d95847",
-          "1500": "8440882c",
-          "3000": "1c96dfe0"
-        }
+        "league": "liga-de-primera"
       },
       "nublense": {
         "slug": "nublense",
         "name": "Ñublense",
         "hash": "cf8bdef6",
-        "league": "liga-de-primera",
-        "sizes": {
-          "64": "b0560f22",
-          "128": "0e4aa700",
-          "256": "f6a1cf1b",
-          "700": "14d335c5",
-          "1500": "4bf4474c",
-          "3000": "a941cfbe"
-        }
+        "league": "liga-de-primera"
       },
       "everton": {
         "slug": "everton",
         "name": "Everton de Viña del Mar",
         "hash": "ddc6305e",
-        "league": "liga-de-primera",
-        "sizes": {
-          "64": "6ec64fac",
-          "128": "f7cce3d0",
-          "256": "9035ba08",
-          "700": "3ea24a71",
-          "1500": "6c574e7e",
-          "3000": "4ad6342f"
-        }
+        "league": "liga-de-primera"
       },
       "deportes-limache": {
         "slug": "deportes-limache",
         "name": "Deportes Limache",
         "hash": "3cf149ba",
-        "league": "liga-de-primera",
-        "sizes": {
-          "64": "6af8bcc3",
-          "128": "b0e5679f",
-          "256": "55da718a",
-          "700": "cd634681",
-          "1500": "11a30c0f",
-          "3000": "6ea77034"
-        }
+        "league": "liga-de-primera"
       },
       "universidad-de-concepcion": {
         "slug": "universidad-de-concepcion",
         "name": "Universidad de Concepción",
         "hash": "2777e4d5",
-        "league": "liga-de-primera",
-        "sizes": {
-          "64": "1fd3fcbd",
-          "128": "880f07be",
-          "256": "6979f8e9",
-          "700": "b663a5e0",
-          "1500": "b1557c75",
-          "3000": "fc1eb7b0"
-        }
+        "league": "liga-de-primera"
       },
       "deportes-concepcion": {
         "slug": "deportes-concepcion",
         "name": "Deportes Concepción",
         "hash": "711ea686",
-        "league": "liga-de-primera",
-        "sizes": {
-          "64": "4f76aeb8",
-          "128": "3b5dfbb5",
-          "256": "afc94a04",
-          "700": "cd3e21b4",
-          "1500": "569d23ad",
-          "3000": "11dc03f1"
-        }
+        "league": "liga-de-primera"
       },
       "union-espanola": {
         "slug": "union-espanola",
         "name": "Unión Española",
         "hash": "97c557d0",
-        "league": "liga-de-ascenso",
-        "sizes": {
-          "64": "64953665",
-          "128": "88b83d05",
-          "256": "e22b2d5b",
-          "700": "8c7ae743",
-          "1500": "626a7c72",
-          "3000": "8acba2b9"
-        }
+        "league": "liga-de-ascenso"
       },
       "deportes-iquique": {
         "slug": "deportes-iquique",
         "name": "Deportes Iquique",
         "hash": "b44f8bb7",
-        "league": "liga-de-ascenso",
-        "sizes": {
-          "64": "faa71f80",
-          "128": "152ebf6b",
-          "256": "a21c2214",
-          "700": "737cb84a",
-          "1500": "21cdcd61",
-          "3000": "73d12c1f"
-        }
+        "league": "liga-de-ascenso"
       },
       "rangers-de-talca": {
         "slug": "rangers-de-talca",
         "name": "Rangers de Talca",
         "hash": "fb5855a2",
-        "league": "liga-de-ascenso",
-        "sizes": {
-          "64": "9e76cb61",
-          "128": "9943291e",
-          "256": "2682c1f2",
-          "700": "49ba31d3",
-          "1500": "0990542d",
-          "3000": "b624a786"
-        }
+        "league": "liga-de-ascenso"
       },
       "cobreloa": {
         "slug": "cobreloa",
         "name": "Cobreloa",
         "hash": "41a684f8",
-        "league": "liga-de-ascenso",
-        "sizes": {
-          "64": "4119b91f",
-          "128": "42bd86ac",
-          "256": "066389ca",
-          "700": "53d065e2",
-          "1500": "bd873fca",
-          "3000": "5cb75674"
-        }
+        "league": "liga-de-ascenso"
       },
       "santiago-wanderers": {
         "slug": "santiago-wanderers",
         "name": "Santiago Wanderers",
         "hash": "84ecc78b",
-        "league": "liga-de-ascenso",
-        "sizes": {
-          "64": "f42097f1",
-          "128": "cdbdfefd",
-          "256": "e6a1b3fb",
-          "700": "e9a9977c",
-          "1500": "f8329cb8",
-          "3000": "30497e84"
-        }
+        "league": "liga-de-ascenso"
       },
       "deportes-antofagasta": {
         "slug": "deportes-antofagasta",
         "name": "Deportes Antofagasta",
         "hash": "00c74d12",
-        "league": "liga-de-ascenso",
-        "sizes": {
-          "64": "e42a7b9d",
-          "128": "b3086987",
-          "256": "5c94684d",
-          "700": "41f4f288",
-          "1500": "f766c5c6",
-          "3000": "19551adb"
-        }
+        "league": "liga-de-ascenso"
       },
       "magallanes": {
         "slug": "magallanes",
         "name": "Magallanes",
         "hash": "a49604a7",
-        "league": "liga-de-ascenso",
-        "sizes": {
-          "64": "318a3097",
-          "128": "f9f81062",
-          "256": "19cdc98e",
-          "700": "6f0cee63",
-          "1500": "b99331d5",
-          "3000": "20dc8d93"
-        }
+        "league": "liga-de-ascenso"
       },
       "san-luis-de-quillota": {
         "slug": "san-luis-de-quillota",
         "name": "San Luis de Quillota",
         "hash": "4f6babba",
-        "league": "liga-de-ascenso",
-        "sizes": {
-          "64": "26d786df",
-          "128": "77dfc56a",
-          "256": "65e041aa",
-          "700": "f7c517cf",
-          "1500": "1b9b9aa6",
-          "3000": "7aa2f542"
-        }
+        "league": "liga-de-ascenso"
       },
       "deportes-puerto-montt": {
         "slug": "deportes-puerto-montt",
         "name": "Deportes Puerto Montt",
         "hash": "2b67fbf9",
-        "league": "liga-de-ascenso",
-        "sizes": {
-          "64": "49c403c9",
-          "128": "139bfe8f",
-          "256": "d1fce6c4",
-          "700": "d554df4a",
-          "1500": "86eaf610",
-          "3000": "f1467b62"
-        }
+        "league": "liga-de-ascenso"
       },
       "deportes-recoleta": {
         "slug": "deportes-recoleta",
         "name": "Deportes Recoleta",
         "hash": "68afb50e",
-        "league": "liga-de-ascenso",
-        "sizes": {
-          "64": "7a5ef5ff",
-          "128": "f0158aa1",
-          "256": "668ceb89",
-          "700": "ebc6c0fa",
-          "1500": "cb2c4285",
-          "3000": "e0cf881b"
-        }
+        "league": "liga-de-ascenso"
       },
       "san-marcos-de-arica": {
         "slug": "san-marcos-de-arica",
         "name": "San Marcos de Arica",
         "hash": "092cdd3a",
-        "league": "liga-de-ascenso",
-        "sizes": {
-          "64": "2bdbeee8",
-          "128": "135d2a41",
-          "256": "1774223c",
-          "700": "b29d349e",
-          "1500": "44e239e2",
-          "3000": "736e4c30"
-        }
+        "league": "liga-de-ascenso"
       },
       "deportes-copiapo": {
         "slug": "deportes-copiapo",
         "name": "Deportes Copiapó",
         "hash": "b9d861fe",
-        "league": "liga-de-ascenso",
-        "sizes": {
-          "64": "2e93a8fd",
-          "128": "58f83675",
-          "256": "2f122dac",
-          "700": "4c2391eb",
-          "1500": "c180d03a",
-          "3000": "c6ed1859"
-        }
+        "league": "liga-de-ascenso"
       },
       "deportes-temuco": {
         "slug": "deportes-temuco",
         "name": "Deportes Temuco",
         "hash": "db20cf8e",
-        "league": "liga-de-ascenso",
-        "sizes": {
-          "64": "8c955fa7",
-          "128": "dff509af",
-          "256": "350a599e",
-          "700": "19530b95",
-          "1500": "81e83ac2",
-          "3000": "fe3e1c78"
-        }
+        "league": "liga-de-ascenso"
       },
       "curico-unido": {
         "slug": "curico-unido",
         "name": "Curicó Unido",
         "hash": "4de2b584",
-        "league": "liga-de-ascenso",
-        "sizes": {
-          "64": "bb315f23",
-          "128": "39c27fa4",
-          "256": "ebd923d0",
-          "700": "2fb2e6f4",
-          "1500": "a889c660",
-          "3000": "10a29825"
-        }
+        "league": "liga-de-ascenso"
       },
       "union-san-felipe": {
         "slug": "union-san-felipe",
         "name": "Unión San Felipe",
         "hash": "740ced38",
-        "league": "liga-de-ascenso",
-        "sizes": {
-          "64": "d475a5b8",
-          "128": "182165e7",
-          "256": "570c1c4b",
-          "700": "c83c383d",
-          "1500": "bb338584",
-          "3000": "c02f184c"
-        }
+        "league": "liga-de-ascenso"
       },
       "deportes-santa-cruz": {
         "slug": "deportes-santa-cruz",
         "name": "Deportes Santa Cruz",
         "hash": "7905631d",
-        "league": "liga-de-ascenso",
-        "sizes": {
-          "64": "a78cd33f",
-          "128": "070dc039",
-          "256": "3ebf4bb5",
-          "700": "f5087ae3",
-          "1500": "7d02706b",
-          "3000": "09c6cbfc"
-        }
+        "league": "liga-de-ascenso"
       },
       "independiente-cauquenes": {
         "slug": "independiente-cauquenes",
         "name": "Independiente de Cauquenes",
         "hash": "2530a481",
-        "league": "",
-        "sizes": {
-          "64": "d32662a0",
-          "128": "0afcb93a",
-          "256": "d451bef7",
-          "700": "83fe732e",
-          "1500": "37fc4571",
-          "3000": "92753af2"
-        }
+        "league": ""
       },
       "colchagua": {
         "slug": "colchagua",
         "name": "Colchagua",
         "hash": "b60a5968",
-        "league": "",
-        "sizes": {
-          "64": "8a1abafa",
-          "128": "e99c5cd0",
-          "256": "478c39b4",
-          "700": "76ec42a5",
-          "1500": "130fc662",
-          "3000": "7ad9a63c"
-        }
+        "league": ""
       },
       "deportes-iberia": {
         "slug": "deportes-iberia",
         "league": "liga-de-primera",
         "name": "Deportes Iberia",
-        "hash": "9a1ae773",
-        "sizes": {
-          "64": "e101a314",
-          "128": "1c9d5285",
-          "256": "47ae28d6",
-          "700": "300ac56a",
-          "1500": "46e97dfe",
-          "3000": "6162d9d2"
-        }
+        "hash": "9a1ae773"
       },
       "deportes-rengo": {
         "slug": "deportes-rengo",
         "league": "liga-de-primera",
         "name": "Deportes Rengo",
-        "hash": "51055596",
-        "sizes": {
-          "64": "166bb660",
-          "128": "3f009050",
-          "256": "19cb51d2",
-          "700": "224c5d03",
-          "1500": "de4226f8",
-          "3000": "aab0350e"
-        }
+        "hash": "51055596"
       },
       "general-velasquez": {
         "slug": "general-velasquez",
         "league": "liga-de-primera",
         "name": "General Velásquez",
-        "hash": "4d603655",
-        "sizes": {
-          "64": "99899888",
-          "128": "ce6ede28",
-          "256": "0c447970",
-          "700": "e0a83059",
-          "1500": "9708660f",
-          "3000": "7b26ec17"
-        }
+        "hash": "4d603655"
       },
       "real-san-joaquin": {
         "slug": "real-san-joaquin",
         "league": "liga-de-primera",
         "name": "Real San Joaquín",
-        "hash": "c7f3f62a",
-        "sizes": {
-          "64": "df538b07",
-          "128": "4559711a",
-          "256": "a1dfc940",
-          "700": "f06d7666",
-          "1500": "dff565d1",
-          "3000": "22672e07"
-        }
+        "hash": "c7f3f62a"
       },
       "santiago-morning": {
         "slug": "santiago-morning",
         "league": "liga-de-primera",
         "name": "Santiago Morning",
-        "hash": "1e4cf1c4",
-        "sizes": {
-          "64": "294a920c",
-          "128": "cc7827ff",
-          "256": "2dd69141",
-          "700": "e29a02c5",
-          "1500": "c42c5a22",
-          "3000": "7f9271fa"
-        }
+        "hash": "1e4cf1c4"
       },
       "copa-chile": {
         "slug": "copa-chile",
         "league": "liga-de-primera",
         "name": "Copa Chile",
-        "hash": "ca4eff19",
-        "sizes": {
-          "64": "6a84f27e",
-          "128": "00e5897e",
-          "256": "f0087c72",
-          "700": "dff5c1d8",
-          "1500": "1d23880b",
-          "3000": "3673196f"
-        }
+        "hash": "ca4eff19"
       }
     }
   }

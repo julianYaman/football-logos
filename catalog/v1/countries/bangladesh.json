@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-09-20T07:45:35.461Z",
   "country": {
     "slug": "bangladesh",
     "iso2": "BD",
@@ -11,28 +11,12 @@
         "slug": "bangladesh-football-league",
         "name": "Bangladesh Football League",
         "hash": "75c40e22",
-        "code": "BD",
-        "sizes": {
-          "64": "0cf4e917",
-          "128": "bd7116a6",
-          "256": "f6c58fa8",
-          "700": "3fb3b7cf",
-          "1500": "53881434",
-          "3000": "034cd917"
-        }
+        "code": "BD"
       },
       "bangladesh-national-team": {
         "slug": "bangladesh-national-team",
         "name": "Bangladesh National Team",
-        "hash": "951c9f7b",
-        "sizes": {
-          "64": "13b0bfca",
-          "128": "0e4c875f",
-          "256": "3fed2811",
-          "700": "c44fc7ff",
-          "1500": "76c0555d",
-          "3000": "5bee96d5"
-        }
+        "hash": "951c9f7b"
       }
     },
     "clubs": {
@@ -40,183 +24,79 @@
         "slug": "brothers-union",
         "name": "Brothers Union",
         "hash": "9789d354",
-        "league": "bangladesh-football-league",
-        "sizes": {
-          "64": "612d6635",
-          "128": "985d9ff9",
-          "256": "9f4f7bca",
-          "700": "b4f2e137",
-          "1500": "5f6a8ea2",
-          "3000": "7e75561b"
-        }
+        "league": "bangladesh-football-league"
       },
       "mohammedan-sc": {
         "slug": "mohammedan-sc",
         "name": "Mohammedan SC",
         "hash": "34f66408",
-        "league": "bangladesh-football-league",
-        "sizes": {
-          "64": "8c4925d1",
-          "128": "147b7485",
-          "256": "83b20666",
-          "700": "946eebcb",
-          "1500": "a4cd4f27",
-          "3000": "5501c904"
-        }
+        "league": "bangladesh-football-league"
       },
       "abahani-limited": {
         "slug": "abahani-limited",
         "name": "Abahani Limited",
         "hash": "3cf1306e",
-        "league": "bangladesh-football-league",
-        "sizes": {
-          "64": "f028cd12",
-          "128": "f71664d2",
-          "256": "2e383b18",
-          "700": "345fb3e8",
-          "1500": "c0b5342c",
-          "3000": "f4b67c6d"
-        }
+        "league": "bangladesh-football-league"
       },
       "arambagh-ks": {
         "slug": "arambagh-ks",
         "name": "Arambagh KS",
         "hash": "69479fd8",
-        "league": "bangladesh-football-league",
-        "sizes": {
-          "64": "baab2956",
-          "128": "20e30744",
-          "256": "aa5b845c",
-          "700": "7b455533",
-          "1500": "6d25823f",
-          "3000": "ff8fb463"
-        }
+        "league": "bangladesh-football-league"
       },
       "rahmatganj-mfs": {
         "slug": "rahmatganj-mfs",
         "name": "Rahmatganj MFS",
         "hash": "231c8bef",
-        "league": "bangladesh-football-league",
-        "sizes": {
-          "64": "2899d57c",
-          "128": "151fb7ce",
-          "256": "ed6315bf",
-          "700": "09c9badc",
-          "1500": "2e0b9f7e",
-          "3000": "a521262b"
-        }
+        "league": "bangladesh-football-league"
       },
       "fakirerpool-ymc": {
         "slug": "fakirerpool-ymc",
         "name": "Fakirerpool YMC",
         "hash": "b66f406f",
-        "league": "bangladesh-football-league",
-        "sizes": {
-          "64": "669d9f00",
-          "128": "992f4e2c",
-          "256": "255c4ba0",
-          "700": "321512bf",
-          "1500": "8aed4cc2",
-          "3000": "7a1f3c8b"
-        }
+        "league": "bangladesh-football-league"
       },
       "bangladesh-police-fc": {
         "slug": "bangladesh-police-fc",
         "name": "Bangladesh Police FC",
         "hash": "cfc64b13",
-        "league": "bangladesh-football-league",
-        "sizes": {
-          "64": "226da1fa",
-          "128": "43e50551",
-          "256": "be127701",
-          "700": "055fb3cf",
-          "1500": "8c9cc236",
-          "3000": "dc840148"
-        }
+        "league": "bangladesh-football-league"
       },
       "bashundhara-kings": {
         "slug": "bashundhara-kings",
         "name": "Bashundhara Kings",
         "hash": "09f60534",
-        "league": "bangladesh-football-league",
-        "sizes": {
-          "64": "dcec8dbd",
-          "128": "589dba95",
-          "256": "473aace2",
-          "700": "3fde8be0",
-          "1500": "4c7a700b",
-          "3000": "43c89276"
-        }
+        "league": "bangladesh-football-league"
       },
       "dhaka-wanderers": {
         "slug": "dhaka-wanderers",
         "name": "Dhaka Wanderers Club",
         "hash": "3fe13d55",
-        "league": "bangladesh-football-league",
-        "sizes": {
-          "64": "ba5fe19e",
-          "128": "59d66399",
-          "256": "ae067462",
-          "700": "021bac56",
-          "1500": "7cfb3397",
-          "3000": "8115087d"
-        }
+        "league": "bangladesh-football-league"
       },
       "fortis-fc": {
         "slug": "fortis-fc",
         "name": "Fortis FC",
         "hash": "1f3f5ae3",
-        "league": "bangladesh-football-league",
-        "sizes": {
-          "64": "1ed3e185",
-          "128": "5b115f08",
-          "256": "66cf34bb",
-          "700": "6a0aaaa6",
-          "1500": "90de943e",
-          "3000": "9018a63b"
-        }
+        "league": "bangladesh-football-league"
       },
       "pwd-sports-club": {
         "slug": "pwd-sports-club",
         "name": "PWD Sports Club",
         "hash": "6a5f4e32",
-        "league": "bangladesh-football-league",
-        "sizes": {
-          "64": "cac2be7d",
-          "128": "36a7d479",
-          "256": "b8bb1a9e",
-          "700": "5ef330c4",
-          "1500": "72c8d307",
-          "3000": "84355397"
-        }
+        "league": "bangladesh-football-league"
       },
       "chattogram-city-fc": {
         "slug": "chattogram-city-fc",
         "name": "Chattogram City FC",
         "hash": "6adb24d1",
-        "league": "bangladesh-football-league",
-        "sizes": {
-          "64": "94b0cb9e",
-          "128": "0ecbbd1f",
-          "256": "c7ccf06f",
-          "700": "266d7e99",
-          "1500": "ed96f955",
-          "3000": "ef970d0a"
-        }
+        "league": "bangladesh-football-league"
       },
       "city-club-dhaka": {
         "slug": "city-club-dhaka",
         "name": "City Club Dhaka",
         "hash": "8baa7e5d",
-        "league": "bangladesh-football-league",
-        "sizes": {
-          "64": "b123a214",
-          "128": "44fb3a98",
-          "256": "9c2fd766",
-          "700": "c48944f7",
-          "1500": "72da04db",
-          "3000": "819b31ad"
-        }
+        "league": "bangladesh-football-league"
       }
     }
   }

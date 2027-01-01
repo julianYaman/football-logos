@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-09-20T07:45:35.461Z",
   "country": {
     "slug": "eritrea",
     "iso2": "ER",
@@ -11,15 +11,7 @@
         "slug": "eritrea-national-team",
         "name": "Eritrea National Team",
         "hash": "a184f112",
-        "code": "ER",
-        "sizes": {
-          "64": "f39afef7",
-          "128": "b8cbeafa",
-          "256": "ac634d1a",
-          "700": "8cb5f20d",
-          "1500": "5fc0ba5f",
-          "3000": "5adb18ca"
-        }
+        "code": "ER"
       }
     },
     "clubs": {}

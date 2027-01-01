@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-09-20T07:45:35.461Z",
   "country": {
     "slug": "venezuela",
     "iso2": "VE",
@@ -11,28 +11,12 @@
         "slug": "primera-division-de-venezuela",
         "name": "Primera División de Venezuela",
         "hash": "343b6a0c",
-        "code": "VE",
-        "sizes": {
-          "64": "91888f41",
-          "128": "26d5f675",
-          "256": "5086b38e",
-          "700": "72d0fc06",
-          "1500": "ee7b48e0",
-          "3000": "6248c6e7"
-        }
+        "code": "VE"
       },
       "venezuela-national-team": {
         "slug": "venezuela-national-team",
         "name": "Venezuela National Team",
-        "hash": "8df14fc6",
-        "sizes": {
-          "64": "1b14b0b2",
-          "128": "5ee057ab",
-          "256": "7fb4b894",
-          "700": "a8247ae6",
-          "1500": "1f6ada23",
-          "3000": "60025c43"
-        }
+        "hash": "8df14fc6"
       }
     },
     "clubs": {
@@ -40,225 +24,97 @@
         "slug": "deportivo-la-guaira",
         "name": "Deportivo La Guaira",
         "hash": "5ac33f81",
-        "league": "primera-division-de-venezuela",
-        "sizes": {
-          "64": "c0aa7873",
-          "128": "b3f13194",
-          "256": "0908a053",
-          "700": "5d0e2b3d",
-          "1500": "7c49271f",
-          "3000": "a8eadbfc"
-        }
+        "league": "primera-division-de-venezuela"
       },
       "deportivo-tachira": {
         "slug": "deportivo-tachira",
         "name": "Deportivo Táchira",
         "hash": "875cf12a",
-        "league": "primera-division-de-venezuela",
-        "sizes": {
-          "64": "a55e2f49",
-          "128": "911bc3e4",
-          "256": "09ba0113",
-          "700": "d7b12939",
-          "1500": "6cd551a4",
-          "3000": "5e73ab35"
-        }
+        "league": "primera-division-de-venezuela"
       },
       "carabobo": {
         "slug": "carabobo",
         "name": "Carabobo FC",
         "hash": "afbd03f4",
-        "league": "primera-division-de-venezuela",
-        "sizes": {
-          "64": "61cef188",
-          "128": "7ec6de2a",
-          "256": "775c6830",
-          "700": "0625ff97",
-          "1500": "9523f7a0",
-          "3000": "eff2c969"
-        }
+        "league": "primera-division-de-venezuela"
       },
       "monagas": {
         "slug": "monagas",
         "name": "Monagas SC",
         "hash": "5a36d16b",
-        "league": "primera-division-de-venezuela",
-        "sizes": {
-          "64": "7705f1b7",
-          "128": "c410f791",
-          "256": "76d70b74",
-          "700": "b2666cac",
-          "1500": "75f6de34",
-          "3000": "cd741b18"
-        }
+        "league": "primera-division-de-venezuela"
       },
       "caracas": {
         "slug": "caracas",
         "name": "Caracas",
         "hash": "0cdab12b",
-        "league": "primera-division-de-venezuela",
-        "sizes": {
-          "64": "2e8331b0",
-          "128": "21feadaf",
-          "256": "1f66ed88",
-          "700": "6d151ea4",
-          "1500": "156fd59f",
-          "3000": "5e2a26b8"
-        }
+        "league": "primera-division-de-venezuela"
       },
       "zamora": {
         "slug": "zamora",
         "name": "Zamora FC",
         "hash": "a92c4827",
-        "league": "primera-division-de-venezuela",
-        "sizes": {
-          "64": "5f719e81",
-          "128": "8cb2ada2",
-          "256": "ae10531e",
-          "700": "a502e08f",
-          "1500": "97ae42a1",
-          "3000": "a078eb59"
-        }
+        "league": "primera-division-de-venezuela"
       },
       "academia-puerto-cabello": {
         "slug": "academia-puerto-cabello",
         "name": "Academia Puerto Cabello",
         "hash": "42baa9bd",
-        "league": "primera-division-de-venezuela",
-        "sizes": {
-          "64": "9d6b2756",
-          "128": "04ccd0d0",
-          "256": "3ce50c73",
-          "700": "3e4ecaa7",
-          "1500": "1aba8ce7",
-          "3000": "3a87709c"
-        }
+        "league": "primera-division-de-venezuela"
       },
       "metropolitanos": {
         "slug": "metropolitanos",
         "name": "Metropolitanos FC",
         "hash": "f8c930fd",
-        "league": "primera-division-de-venezuela",
-        "sizes": {
-          "64": "35a8a1a1",
-          "128": "13aaacf4",
-          "256": "13abb47a",
-          "700": "77590695",
-          "1500": "8885a20d",
-          "3000": "06ab2ce1"
-        }
+        "league": "primera-division-de-venezuela"
       },
       "universidad-central": {
         "slug": "universidad-central",
         "name": "Universidad Central",
         "hash": "da9a3446",
-        "league": "primera-division-de-venezuela",
-        "sizes": {
-          "64": "353c7905",
-          "128": "cff05a6d",
-          "256": "22cc1cb7",
-          "700": "665a2f16",
-          "1500": "dce028a7",
-          "3000": "26d83ff7"
-        }
+        "league": "primera-division-de-venezuela"
       },
       "estudiantes-merida": {
         "slug": "estudiantes-merida",
         "name": "Estudiantes Mérida",
         "hash": "831cdf02",
-        "league": "primera-division-de-venezuela",
-        "sizes": {
-          "64": "447e7652",
-          "128": "0760af89",
-          "256": "4bd1531f",
-          "700": "7cede214",
-          "1500": "93152bc3",
-          "3000": "3e54a89f"
-        }
+        "league": "primera-division-de-venezuela"
       },
       "rayo-zuliano": {
         "slug": "rayo-zuliano",
         "name": "Rayo Zuliano",
         "hash": "b092031c",
-        "league": "primera-division-de-venezuela",
-        "sizes": {
-          "64": "a9cf7cc9",
-          "128": "5c24f557",
-          "256": "427dfdcc",
-          "700": "47dcbb8b",
-          "1500": "e34b5ecc",
-          "3000": "adab605f"
-        }
+        "league": "primera-division-de-venezuela"
       },
       "academia-anzoategui": {
         "slug": "academia-anzoategui",
         "name": "Academia Anzoátegui",
         "hash": "6a8b87c4",
-        "league": "primera-division-de-venezuela",
-        "sizes": {
-          "64": "53e392a8",
-          "128": "a46e511f",
-          "256": "f61af1de",
-          "700": "8e567d24",
-          "1500": "404bb4b3",
-          "3000": "4167668e"
-        }
+        "league": "primera-division-de-venezuela"
       },
       "portuguesa": {
         "slug": "portuguesa",
         "name": "Portuguesa FC",
         "hash": "3ad79760",
-        "league": "primera-division-de-venezuela",
-        "sizes": {
-          "64": "afdf12d5",
-          "128": "58f4946b",
-          "256": "45663718",
-          "700": "3e3dce47",
-          "1500": "886bb734",
-          "3000": "431246a5"
-        }
+        "league": "primera-division-de-venezuela"
       },
       "trujillanos-fc": {
         "slug": "trujillanos-fc",
         "name": "Trujillanos FC",
         "hash": "898294aa",
-        "league": "primera-division-de-venezuela",
-        "sizes": {
-          "64": "1a939281",
-          "128": "5ebc5b5f",
-          "256": "d6ae6385",
-          "700": "23e516b2",
-          "1500": "9dba3de9",
-          "3000": "8a3b5931"
-        }
+        "league": "primera-division-de-venezuela"
       },
       "yaracuyanos": {
         "slug": "yaracuyanos",
         "name": "Yaracuyanos FC",
         "hash": "efe7f179",
-        "league": "",
-        "sizes": {
-          "64": "7ca64e73",
-          "128": "47dae943",
-          "256": "c20d4eea",
-          "700": "aedb44ab",
-          "1500": "94e16e37",
-          "3000": "4ba8d446"
-        }
+        "league": ""
       },
       "mineros-de-guayana": {
         "slug": "mineros-de-guayana",
         "name": "Mineros de Guayana",
         "hash": "228db831",
-        "league": "",
-        "sizes": {
-          "64": "ccb649dd",
-          "128": "c1b5a74c",
-          "256": "cb20e665",
-          "700": "d1cfa7ff",
-          "1500": "a281a1d6",
-          "3000": "4ab7eda4"
-        }
+        "league": ""
       }
     }
   }

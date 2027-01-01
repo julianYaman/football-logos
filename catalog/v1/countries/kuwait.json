@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-09-20T07:45:35.461Z",
   "country": {
     "slug": "kuwait",
     "iso2": "KW",
@@ -11,15 +11,7 @@
         "slug": "kuwait-national-team",
         "name": "Kuwait National Team",
         "hash": "86deab91",
-        "code": "KW",
-        "sizes": {
-          "64": "c0aa056a",
-          "128": "cb9f9e5c",
-          "256": "53cab1eb",
-          "700": "d442eb91",
-          "1500": "d8b14e83",
-          "3000": "d53a1d5c"
-        }
+        "code": "KW"
       }
     },
     "clubs": {}

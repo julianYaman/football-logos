@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-11-27T16:20:25.369Z",
   "country": {
     "slug": "croatia",
     "iso2": "HR",
@@ -11,28 +11,12 @@
         "slug": "croatian-football-league",
         "name": "Croatian Football League",
         "hash": "5e5816b9",
-        "code": "HR",
-        "sizes": {
-          "64": "2894c4ad",
-          "128": "8ee36932",
-          "256": "2f8a23f4",
-          "700": "9da7d14b",
-          "1500": "8cbdaaad",
-          "3000": "8494b60e"
-        }
+        "code": "HR"
       },
       "croatia-national-team": {
         "slug": "croatia-national-team",
         "name": "Croatia National Team",
-        "hash": "7268cb93",
-        "sizes": {
-          "64": "ca2a91f8",
-          "128": "762006dc",
-          "256": "585829ca",
-          "700": "563e9580",
-          "1500": "88f85184",
-          "3000": "f55f7f96"
-        }
+        "hash": "7268cb93"
       }
     },
     "clubs": {
@@ -40,239 +24,103 @@
         "slug": "dinamo-zagreb",
         "name": "GNK Dinamo Zagreb",
         "hash": "e3f432f6",
-        "league": "croatian-football-league",
-        "sizes": {
-          "64": "68cfc5a6",
-          "128": "3aeb1e23",
-          "256": "3e622a37",
-          "700": "75127779",
-          "1500": "b8055cdf",
-          "3000": "a908fb0f"
-        }
+        "league": "croatian-football-league"
       },
       "gorica": {
         "slug": "gorica",
         "name": "HNK Gorica",
         "hash": "8d24947d",
-        "league": "croatian-football-league",
-        "sizes": {
-          "64": "78bce3d3",
-          "128": "7872f9a5",
-          "256": "0bcb61b0",
-          "700": "7f883b15",
-          "1500": "fc209f2a",
-          "3000": "ebc880f4"
-        }
+        "league": "croatian-football-league"
       },
       "hajduk-split": {
         "slug": "hajduk-split",
         "name": "Hajduk Split",
         "hash": "01003ecb",
-        "league": "croatian-football-league",
-        "sizes": {
-          "64": "80ecb45d",
-          "128": "19745def",
-          "256": "90d7fece",
-          "700": "11ccfa0b",
-          "1500": "f1c14870",
-          "3000": "1b7c10e4"
-        }
+        "league": "croatian-football-league"
       },
       "istra-1961": {
         "slug": "istra-1961",
         "name": "Istra 1961",
         "hash": "e05b2ac2",
-        "league": "croatian-football-league",
-        "sizes": {
-          "64": "345f8bc1",
-          "128": "3ba06792",
-          "256": "29814e52",
-          "700": "0719aea9",
-          "1500": "69789a05",
-          "3000": "91e00b55"
-        }
+        "league": "croatian-football-league"
       },
       "lokomotiva-zagreb": {
         "slug": "lokomotiva-zagreb",
         "name": "Lokomotiva Zagreb",
         "hash": "70b150a5",
-        "league": "croatian-football-league",
-        "sizes": {
-          "64": "d619ec97",
-          "128": "3ede61f1",
-          "256": "7ae1bb82",
-          "700": "2d0114e6",
-          "1500": "8d882fec",
-          "3000": "1b88e793"
-        }
+        "league": "croatian-football-league"
       },
       "osijek": {
         "slug": "osijek",
         "name": "Osijek",
         "hash": "a170d519",
-        "league": "croatian-football-league",
-        "sizes": {
-          "64": "63479e3c",
-          "128": "b9e62540",
-          "256": "386760e0",
-          "700": "98cf390e",
-          "1500": "3725868e",
-          "3000": "b1216565"
-        }
+        "league": "croatian-football-league"
       },
       "rijeka": {
         "slug": "rijeka",
         "name": "Rijeka",
         "hash": "094aa3c7",
-        "league": "croatian-football-league",
-        "sizes": {
-          "64": "b741d401",
-          "128": "da9f4e9a",
-          "256": "730e2f1f",
-          "700": "52c67963",
-          "1500": "402a0f69",
-          "3000": "6c36bbf0"
-        }
+        "league": "croatian-football-league"
       },
       "rudes": {
         "slug": "rudes",
         "name": "Rudeš",
         "hash": "ece9111d",
-        "league": "croatian-football-league",
-        "sizes": {
-          "64": "5988cedb",
-          "128": "fe24bb18",
-          "256": "1a946108",
-          "700": "1ff785ff",
-          "1500": "9d1dcb5f",
-          "3000": "ec7f8ede"
-        }
+        "league": "croatian-football-league"
       },
       "slaven": {
         "slug": "slaven",
         "name": "Slaven Belupo",
         "hash": "7d93f913",
-        "league": "croatian-football-league",
-        "sizes": {
-          "64": "56eb11a6",
-          "128": "a6888729",
-          "256": "c87b34e1",
-          "700": "709ac076",
-          "1500": "1fe3ba9c",
-          "3000": "fa7ecfab"
-        }
+        "league": "croatian-football-league"
       },
       "varazdin": {
         "slug": "varazdin",
         "name": "Varaždin",
         "hash": "0c0086ae",
-        "league": "croatian-football-league",
-        "sizes": {
-          "64": "7d7f7f02",
-          "128": "d0b52837",
-          "256": "766fb5df",
-          "700": "eee3d74c",
-          "1500": "047382d2",
-          "3000": "835e6322"
-        }
+        "league": "croatian-football-league"
       },
       "nk-zagora": {
         "slug": "nk-zagora",
         "name": "NK Zagora",
         "hash": "2fc4ac2c",
-        "league": "",
-        "sizes": {
-          "64": "8afc8b23",
-          "128": "543cbe6b",
-          "256": "c283432c",
-          "700": "394760b7",
-          "1500": "b636a472",
-          "3000": "cd85ceca"
-        }
+        "league": ""
       },
       "sibenik": {
         "slug": "sibenik",
         "name": "Šibenik",
         "hash": "9684c40a",
-        "league": "",
-        "sizes": {
-          "64": "383ca83d",
-          "128": "6610c0b5",
-          "256": "06472734",
-          "700": "beaf4525",
-          "1500": "1585976a",
-          "3000": "f1bec973"
-        }
+        "league": ""
       },
       "slavonija-pozega": {
         "slug": "slavonija-pozega",
         "name": "Slavonija Pozega",
         "hash": "892c4f8b",
-        "league": "",
-        "sizes": {
-          "64": "51f26331",
-          "128": "23f8a1fc",
-          "256": "5b5d88d5",
-          "700": "3dc96cc2",
-          "1500": "8041cf9c",
-          "3000": "b789fa9f"
-        }
+        "league": ""
       },
       "vukovar": {
         "slug": "vukovar",
         "name": "HNK Vukovar",
         "hash": "8988d3e9",
-        "league": "",
-        "sizes": {
-          "64": "3a6fcea9",
-          "128": "4dab8c65",
-          "256": "eb51c797",
-          "700": "b8004aea",
-          "1500": "f7a880f3",
-          "3000": "ed8906b3"
-        }
+        "league": ""
       },
       "nk-dugopolje": {
         "slug": "nk-dugopolje",
         "name": "NK Dugopolje",
         "hash": "2e5480f8",
-        "league": "",
-        "sizes": {
-          "64": "32170bde",
-          "128": "9b4424ca",
-          "256": "915640f4",
-          "700": "7b858e55",
-          "1500": "7da81be4",
-          "3000": "677613a4"
-        }
+        "league": ""
       },
       "hnk-segesta-sisak": {
         "slug": "hnk-segesta-sisak",
         "name": "HNK Segesta Sisak",
         "hash": "88e364ba",
-        "league": "",
-        "sizes": {
-          "64": "d67e99c5",
-          "128": "278e315a",
-          "256": "2d182f8e",
-          "700": "1574302e",
-          "1500": "cb0f87fa",
-          "3000": "765290d7"
-        }
+        "league": ""
       },
       "cibalia": {
         "slug": "cibalia",
         "league": "croatian-football-league",
         "name": "Cibalia",
-        "hash": "de2840a0",
-        "sizes": {
-          "64": "264ab23a",
-          "128": "341d99cd",
-          "256": "2a87fc6b",
-          "700": "895cdff4",
-          "1500": "b90a578a",
-          "3000": "b6a4bb8a"
-        }
+        "hash": "de2840a0"
       }
     }
   }

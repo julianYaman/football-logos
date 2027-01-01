@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-09-20T07:45:35.461Z",
   "country": {
     "slug": "mauritius",
     "iso2": "MU",
@@ -11,15 +11,7 @@
         "slug": "mauritius-national-team",
         "name": "Mauritius National Team",
         "hash": "6a9f0407",
-        "code": "MU",
-        "sizes": {
-          "64": "a987b171",
-          "128": "e348063c",
-          "256": "d3cd1ba5",
-          "700": "f585b685",
-          "1500": "f390fde8",
-          "3000": "6367795d"
-        }
+        "code": "MU"
       }
     },
     "clubs": {}

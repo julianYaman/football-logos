@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-09-20T07:45:35.461Z",
   "country": {
     "slug": "cabo-verde",
     "iso2": "CV",
@@ -11,15 +11,7 @@
         "slug": "cabo-verde-national-team",
         "name": "Cabo Verde National Team",
         "hash": "6f0bf21a",
-        "code": "CV",
-        "sizes": {
-          "64": "70f818c5",
-          "128": "0ae3c0c9",
-          "256": "a222fb44",
-          "700": "85151b81",
-          "1500": "47faf891",
-          "3000": "87146476"
-        }
+        "code": "CV"
       }
     },
     "clubs": {}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-09-20T07:45:35.461Z",
   "country": {
     "slug": "kiribati",
     "iso2": "KI",
@@ -11,15 +11,7 @@
         "slug": "kiribati-national-team",
         "name": "Kiribati National Team",
         "hash": "d22badfc",
-        "code": "KI",
-        "sizes": {
-          "64": "3f604162",
-          "128": "835a2123",
-          "256": "03c09f40",
-          "700": "27135b11",
-          "1500": "3eb46cd5",
-          "3000": "625a2e21"
-        }
+        "code": "KI"
       }
     },
     "clubs": {}

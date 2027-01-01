@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-10-01T12:41:16.595Z",
   "country": {
     "slug": "algeria",
     "iso2": "DZ",
@@ -11,28 +11,12 @@
         "slug": "ligue-1",
         "name": "Ligue 1",
         "hash": "61533d7b",
-        "code": "DZ",
-        "sizes": {
-          "64": "e65a4cb2",
-          "128": "6dbbd2a8",
-          "256": "8ba1396d",
-          "700": "e88a00f6",
-          "1500": "920bb844",
-          "3000": "16e1f753"
-        }
+        "code": "DZ"
       },
       "algeria-national-team": {
         "slug": "algeria-national-team",
         "name": "Algeria National Team",
-        "hash": "d40ad9dc",
-        "sizes": {
-          "64": "18a8f653",
-          "128": "05bcb5c9",
-          "256": "91f79918",
-          "700": "4c3d5d41",
-          "1500": "0dd94db2",
-          "3000": "f24f535c"
-        }
+        "hash": "d40ad9dc"
       }
     },
     "clubs": {
@@ -40,281 +24,121 @@
         "slug": "cs-constantine",
         "name": "CS Constantine",
         "hash": "067df25f",
-        "league": "ligue-1",
-        "sizes": {
-          "64": "92a2389f",
-          "128": "aebf8b23",
-          "256": "7736f860",
-          "700": "54ae53fb",
-          "1500": "a0e1386d",
-          "3000": "dd65a82c"
-        }
+        "league": "ligue-1"
       },
       "olympique-akbou": {
         "slug": "olympique-akbou",
         "name": "Olympique Akbou",
         "hash": "f7f9c5d1",
-        "league": "ligue-1",
-        "sizes": {
-          "64": "9c839b86",
-          "128": "8188c62a",
-          "256": "7f3d0fbd",
-          "700": "87a238f1",
-          "1500": "068786fd",
-          "3000": "15bd4f11"
-        }
+        "league": "ligue-1"
       },
       "js-saoura": {
         "slug": "js-saoura",
         "name": "JS Saoura",
         "hash": "2292b57e",
-        "league": "ligue-1",
-        "sizes": {
-          "64": "1a70f3c3",
-          "128": "77d054a3",
-          "256": "a7df9e81",
-          "700": "f6100013",
-          "1500": "ffd15b11",
-          "3000": "66b1c9a2"
-        }
+        "league": "ligue-1"
       },
       "mc-oran": {
         "slug": "mc-oran",
         "name": "MC Oran",
         "hash": "f246d61a",
-        "league": "ligue-1",
-        "sizes": {
-          "64": "5520f784",
-          "128": "26e00c9b",
-          "256": "f1f6aed8",
-          "700": "cab1dd2d",
-          "1500": "703dbc9c",
-          "3000": "735b47e0"
-        }
+        "league": "ligue-1"
       },
       "es-ben-aknoun": {
         "slug": "es-ben-aknoun",
         "name": "ES Ben Aknoun",
         "hash": "a9ad444d",
-        "league": "ligue-1",
-        "sizes": {
-          "64": "f0076b1c",
-          "128": "aeec4306",
-          "256": "5a1078b0",
-          "700": "4d1dd9f8",
-          "1500": "5db9da9c",
-          "3000": "2d0241ff"
-        }
+        "league": "ligue-1"
       },
       "js-kabylie": {
         "slug": "js-kabylie",
         "name": "JS Kabylie",
         "hash": "d06ded10",
-        "league": "ligue-1",
-        "sizes": {
-          "64": "bbe6592b",
-          "128": "ab7fc5d1",
-          "256": "d603dd94",
-          "700": "e0e98850",
-          "1500": "99c39806",
-          "3000": "989c92f7"
-        }
+        "league": "ligue-1"
       },
       "mc-alger": {
         "slug": "mc-alger",
         "name": "MC Alger",
         "hash": "5179fe7a",
-        "league": "ligue-1",
-        "sizes": {
-          "64": "e21dd3be",
-          "128": "ff574378",
-          "256": "07948633",
-          "700": "913480d8",
-          "1500": "173b5097",
-          "3000": "22454cf0"
-        }
+        "league": "ligue-1"
       },
       "cr-belouizdad": {
         "slug": "cr-belouizdad",
         "name": "CR Belouizdad",
         "hash": "0f118857",
-        "league": "ligue-1",
-        "sizes": {
-          "64": "39f9434e",
-          "128": "1f824bbb",
-          "256": "c27becc8",
-          "700": "d684c909",
-          "1500": "e2fed5cd",
-          "3000": "8c42e1ea"
-        }
+        "league": "ligue-1"
       },
       "es-setif": {
         "slug": "es-setif",
         "name": "ES Sétif",
         "hash": "42ee1a9f",
-        "league": "ligue-1",
-        "sizes": {
-          "64": "a29fbeb1",
-          "128": "691079ef",
-          "256": "9dbc0932",
-          "700": "1318b7b9",
-          "1500": "272be5fa",
-          "3000": "5b319c42"
-        }
+        "league": "ligue-1"
       },
       "aso-chlef": {
         "slug": "aso-chlef",
         "name": "ASO Chlef",
         "hash": "f93f1d1b",
-        "league": "ligue-1",
-        "sizes": {
-          "64": "c2ecf494",
-          "128": "50c9b993",
-          "256": "6fd34450",
-          "700": "6c81c7aa",
-          "1500": "60c45c90",
-          "3000": "aa1b15ab"
-        }
+        "league": "ligue-1"
       },
       "usm-alger": {
         "slug": "usm-alger",
         "name": "USM Alger",
         "hash": "8fa7f7e1",
-        "league": "ligue-1",
-        "sizes": {
-          "64": "78b5073b",
-          "128": "5349b224",
-          "256": "557d3522",
-          "700": "62ba5064",
-          "1500": "b0379d5e",
-          "3000": "94aa1b8c"
-        }
+        "league": "ligue-1"
       },
       "mb-rouissat": {
         "slug": "mb-rouissat",
         "name": "MB Rouissat",
         "hash": "de0c19bd",
-        "league": "ligue-1",
-        "sizes": {
-          "64": "35906056",
-          "128": "ab654e2a",
-          "256": "b4ba724f",
-          "700": "781e4154",
-          "1500": "63bbd8db",
-          "3000": "52af405e"
-        }
+        "league": "ligue-1"
       },
       "usm-khenchela": {
         "slug": "usm-khenchela",
         "name": "USM Khenchela",
         "hash": "acda0611",
-        "league": "ligue-1",
-        "sizes": {
-          "64": "34d41d03",
-          "128": "f911eb7a",
-          "256": "86f37b3a",
-          "700": "bfb598b5",
-          "1500": "621a01ec",
-          "3000": "f767e281"
-        }
+        "league": "ligue-1"
       },
       "cr-temouchent": {
         "slug": "cr-temouchent",
         "name": "CR Témouchent",
         "hash": "9e84e9bb",
-        "league": "ligue-1",
-        "sizes": {
-          "64": "c4df2a20",
-          "128": "ded9be71",
-          "256": "8419e42f",
-          "700": "58ed983c",
-          "1500": "0c77585e",
-          "3000": "e3544b58"
-        }
+        "league": "ligue-1"
       },
       "js-el-biar": {
         "slug": "js-el-biar",
         "name": "JS El Biar",
         "hash": "b9faf18d",
-        "league": "ligue-1",
-        "sizes": {
-          "64": "3aadba7e",
-          "128": "53472d21",
-          "256": "6926706b",
-          "700": "9984f1a7",
-          "1500": "14e3bb1e",
-          "3000": "8568f393"
-        }
+        "league": "ligue-1"
       },
       "us-biskra": {
         "slug": "us-biskra",
         "name": "US Biskra",
         "hash": "dc491349",
-        "league": "ligue-1",
-        "sizes": {
-          "64": "77bc240e",
-          "128": "eb08a201",
-          "256": "2e90a5fa",
-          "700": "e64042d2",
-          "1500": "9bf3fec9",
-          "3000": "851c1692"
-        }
+        "league": "ligue-1"
       },
       "mc-el-bayadh": {
         "slug": "mc-el-bayadh",
         "name": "MC El-Bayadh",
         "hash": "48f250ab",
-        "league": "",
-        "sizes": {
-          "64": "f0f04bc5",
-          "128": "7a73d7cb",
-          "256": "7e92e039",
-          "700": "e7692be1",
-          "1500": "3494c537",
-          "3000": "3caca16a"
-        }
+        "league": ""
       },
       "es-mostaganem": {
         "slug": "es-mostaganem",
         "name": "ES Mostaganem",
         "hash": "8de2e479",
-        "league": "",
-        "sizes": {
-          "64": "ca547f25",
-          "128": "31cc4421",
-          "256": "224ea487",
-          "700": "df9cd250",
-          "1500": "ce53bd1f",
-          "3000": "ebb8ef9a"
-        }
+        "league": ""
       },
       "paradou-ac": {
         "slug": "paradou-ac",
         "name": "Paradou AC",
         "hash": "2d652149",
-        "league": "",
-        "sizes": {
-          "64": "7a4bb0a0",
-          "128": "e46171e9",
-          "256": "41100890",
-          "700": "e95888b8",
-          "1500": "af6edde7",
-          "3000": "57099f46"
-        }
+        "league": ""
       },
       "sc-bel-abbes": {
         "slug": "sc-bel-abbes",
         "league": "ligue-1",
         "name": "SC Bel Abbès",
-        "hash": "76abfeb5",
-        "sizes": {
-          "64": "adb97afe",
-          "128": "b358c08a",
-          "256": "b1695939",
-          "700": "746428f2",
-          "1500": "3bdb6865",
-          "3000": "75168e42"
-        }
+        "hash": "76abfeb5"
       }
     }
   }

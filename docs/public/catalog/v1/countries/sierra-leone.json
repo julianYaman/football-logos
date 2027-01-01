@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-09-20T07:45:35.461Z",
   "country": {
     "slug": "sierra-leone",
     "iso2": "SL",
@@ -11,15 +11,7 @@
         "slug": "sierra-leone-national-team",
         "name": "Sierra Leone National Team",
         "hash": "27b8d15f",
-        "code": "SL",
-        "sizes": {
-          "64": "7bff6bc0",
-          "128": "eed4dfaf",
-          "256": "c80c4880",
-          "700": "dc11c54b",
-          "1500": "28510cbf",
-          "3000": "a82bc41f"
-        }
+        "code": "SL"
       }
     },
     "clubs": {}

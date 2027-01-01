@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-09-20T07:45:35.461Z",
   "country": {
     "slug": "colombia",
     "iso2": "CO",
@@ -11,28 +11,12 @@
         "slug": "categoria-primera-a",
         "name": "Categoria Primera A",
         "hash": "7a294f1b",
-        "code": "CO",
-        "sizes": {
-          "64": "b68917ba",
-          "128": "c8eccf5d",
-          "256": "92bae035",
-          "700": "55791b02",
-          "1500": "0ee59ece",
-          "3000": "fa8447c1"
-        }
+        "code": "CO"
       },
       "colombia-national-team": {
         "slug": "colombia-national-team",
         "name": "Colombia National Team",
-        "hash": "32611925",
-        "sizes": {
-          "64": "50f2d378",
-          "128": "0341e6cb",
-          "256": "13fd3fdf",
-          "700": "d2541145",
-          "1500": "c34b0b53",
-          "3000": "db1f2ea5"
-        }
+        "hash": "32611925"
       }
     },
     "clubs": {
@@ -40,43 +24,19 @@
         "slug": "alianza-valledupar",
         "name": "Alianza Valledupar",
         "hash": "41befd4c",
-        "league": "categoria-primera-a",
-        "sizes": {
-          "64": "8325eea0",
-          "128": "b54f0c0b",
-          "256": "f665fd39",
-          "700": "04c3f568",
-          "1500": "e3a713d7",
-          "3000": "cc4fd2fa"
-        }
+        "league": "categoria-primera-a"
       },
       "aguilas-doradas": {
         "slug": "aguilas-doradas",
         "name": "Águilas Doradas",
         "hash": "4a4c9d5b",
-        "league": "categoria-primera-a",
-        "sizes": {
-          "64": "71f800d0",
-          "128": "dbaf1375",
-          "256": "58d7220f",
-          "700": "52417c98",
-          "1500": "8b9c6480",
-          "3000": "5f8e2137"
-        }
+        "league": "categoria-primera-a"
       },
       "america-de-cali": {
         "slug": "america-de-cali",
         "name": "América de Cali",
         "hash": "6f5047b4",
-        "league": "categoria-primera-a",
-        "sizes": {
-          "64": "6f8ba13d",
-          "128": "c37280da",
-          "256": "f3646c89",
-          "700": "dee7c669",
-          "1500": "bff43990",
-          "3000": "d3dbe86f"
-        }
+        "league": "categoria-primera-a"
       },
       "atletico-junior": {
         "slug": "atletico-junior",
@@ -88,15 +48,7 @@
         "slug": "atletico-nacional",
         "name": "Atlético Nacional",
         "hash": "e717dfa0",
-        "league": "categoria-primera-a",
-        "sizes": {
-          "64": "65ae2415",
-          "128": "ad908ad8",
-          "256": "4ddc325f",
-          "700": "b9c08779",
-          "1500": "127fca22",
-          "3000": "b9563a0b"
-        }
+        "league": "categoria-primera-a"
       },
       "boyaca-chico": {
         "slug": "boyaca-chico",
@@ -108,57 +60,25 @@
         "slug": "bucaramanga",
         "name": "Bucaramanga",
         "hash": "c90fbdcd",
-        "league": "categoria-primera-a",
-        "sizes": {
-          "64": "a350687b",
-          "128": "18d318a8",
-          "256": "277d3771",
-          "700": "05e557a0",
-          "1500": "74e87b72",
-          "3000": "093a911b"
-        }
+        "league": "categoria-primera-a"
       },
       "deportes-tolima": {
         "slug": "deportes-tolima",
         "name": "Deportes Tolima",
         "hash": "ab6354c0",
-        "league": "categoria-primera-a",
-        "sizes": {
-          "64": "0da2521e",
-          "128": "3b805e42",
-          "256": "053332de",
-          "700": "89768d6a",
-          "1500": "a8229a1b",
-          "3000": "cd5b1255"
-        }
+        "league": "categoria-primera-a"
       },
       "deportivo-pereira": {
         "slug": "deportivo-pereira",
         "name": "Deportivo Pereira",
         "hash": "51c3d029",
-        "league": "categoria-primera-a",
-        "sizes": {
-          "64": "efdd817a",
-          "128": "f287059d",
-          "256": "3fc6bc22",
-          "700": "1ca1437d",
-          "1500": "bd1b64b3",
-          "3000": "5813a6d4"
-        }
+        "league": "categoria-primera-a"
       },
       "deportivo-pasto": {
         "slug": "deportivo-pasto",
         "name": "Deportivo Pasto",
         "hash": "fb65a36a",
-        "league": "categoria-primera-a",
-        "sizes": {
-          "64": "64c61480",
-          "128": "cd5c92cc",
-          "256": "f3545008",
-          "700": "30beefdc",
-          "1500": "7ec8a274",
-          "3000": "41826047"
-        }
+        "league": "categoria-primera-a"
       },
       "independiente-medellin": {
         "slug": "independiente-medellin",
@@ -176,43 +96,19 @@
         "slug": "millonarios",
         "name": "Millonarios",
         "hash": "29aae381",
-        "league": "categoria-primera-a",
-        "sizes": {
-          "64": "21756e47",
-          "128": "657ed451",
-          "256": "78c9e996",
-          "700": "c28c8aaf",
-          "1500": "e467e825",
-          "3000": "fed9c892"
-        }
+        "league": "categoria-primera-a"
       },
       "llaneros": {
         "slug": "llaneros",
         "name": "Llaneros",
         "hash": "b5fb0815",
-        "league": "categoria-primera-a",
-        "sizes": {
-          "64": "0088216d",
-          "128": "18237147",
-          "256": "004e2376",
-          "700": "3f9f2e55",
-          "1500": "7c664ec7",
-          "3000": "223912e4"
-        }
+        "league": "categoria-primera-a"
       },
       "once-caldas": {
         "slug": "once-caldas",
         "name": "Once Caldas",
         "hash": "f13e8171",
-        "league": "categoria-primera-a",
-        "sizes": {
-          "64": "52ad5fb4",
-          "128": "4b70e82c",
-          "256": "44467c26",
-          "700": "c6bd4fbb",
-          "1500": "bc294e72",
-          "3000": "854a4a13"
-        }
+        "league": "categoria-primera-a"
       },
       "fortaleza-ceif": {
         "slug": "fortaleza-ceif",
@@ -224,113 +120,49 @@
         "slug": "deportivo-cali",
         "name": "Deportivo Cali",
         "hash": "21f1531e",
-        "league": "categoria-primera-a",
-        "sizes": {
-          "64": "b6d6ad56",
-          "128": "3444b10c",
-          "256": "79263f21",
-          "700": "4cba165f",
-          "1500": "7ed6966f",
-          "3000": "30e08181"
-        }
+        "league": "categoria-primera-a"
       },
       "internacional-de-bogota": {
         "slug": "internacional-de-bogota",
         "name": "Internacional de Bogotá",
         "hash": "d891726d",
-        "league": "categoria-primera-a",
-        "sizes": {
-          "64": "5675facf",
-          "128": "d148bbb2",
-          "256": "953d59a9",
-          "700": "64b0e884",
-          "1500": "d99aed42",
-          "3000": "ad00e10b"
-        }
+        "league": "categoria-primera-a"
       },
       "cucuta-deportivo": {
         "slug": "cucuta-deportivo",
         "name": "Cúcuta Deportivo",
         "hash": "d329551a",
-        "league": "categoria-primera-a",
-        "sizes": {
-          "64": "68e2dfb2",
-          "128": "3a14e003",
-          "256": "9ee3c7ce",
-          "700": "f666fca9",
-          "1500": "ad943aff",
-          "3000": "e821940a"
-        }
+        "league": "categoria-primera-a"
       },
       "jaguares-de-cordoba": {
         "slug": "jaguares-de-cordoba",
         "name": "Jaguares de Córdoba",
         "hash": "e8e8458c",
-        "league": "categoria-primera-a",
-        "sizes": {
-          "64": "f56ab90b",
-          "128": "1afe5359",
-          "256": "0200bbc4",
-          "700": "ac4bb854",
-          "1500": "d4309498",
-          "3000": "bf5979eb"
-        }
+        "league": "categoria-primera-a"
       },
       "envigado": {
         "slug": "envigado",
         "name": "Envigado",
         "hash": "7fe75f7b",
-        "league": "",
-        "sizes": {
-          "64": "7e2c7757",
-          "128": "3d2f3cb4",
-          "256": "99e6ed5e",
-          "700": "0b18b128",
-          "1500": "6bd1eefa",
-          "3000": "7fe739f2"
-        }
+        "league": ""
       },
       "la-equidad": {
         "slug": "la-equidad",
         "name": "La Equidad",
         "hash": "2e0906ea",
-        "league": "",
-        "sizes": {
-          "64": "d1d0f0ea",
-          "128": "74fd7f11",
-          "256": "605e6e35",
-          "700": "a518c020",
-          "1500": "328e4de8",
-          "3000": "2ceda159"
-        }
+        "league": ""
       },
       "union-magdalena": {
         "slug": "union-magdalena",
         "name": "Unión Magdalena",
         "hash": "ff6a6cf2",
-        "league": "",
-        "sizes": {
-          "64": "343546ad",
-          "128": "5b457b38",
-          "256": "409dee9b",
-          "700": "95235ec1",
-          "1500": "b5935163",
-          "3000": "ce074cd7"
-        }
+        "league": ""
       },
       "atletico-huila": {
         "slug": "atletico-huila",
         "name": "Atlético Huila",
         "hash": "255c0043",
-        "league": "",
-        "sizes": {
-          "64": "95cbf487",
-          "128": "5e09bdd3",
-          "256": "6a3dbaf0",
-          "700": "40acc265",
-          "1500": "049ff17f",
-          "3000": "9d2d714b"
-        }
+        "league": ""
       }
     }
   }

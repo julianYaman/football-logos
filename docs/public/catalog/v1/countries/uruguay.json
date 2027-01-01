@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-09-26T11:01:26.718Z",
   "country": {
     "slug": "uruguay",
     "iso2": "UY",
@@ -11,41 +11,17 @@
         "slug": "liga-auf-uruguaya",
         "name": "Liga AUF Uruguaya",
         "hash": "619c9202",
-        "code": "UY",
-        "sizes": {
-          "64": "9c2444a3",
-          "128": "94520502",
-          "256": "0ef89fff",
-          "700": "cc5adf5d",
-          "1500": "2b36ada7",
-          "3000": "3ddff585"
-        }
+        "code": "UY"
       },
       "segunda-division": {
         "slug": "segunda-division",
         "name": "Segunda División de Uruguay",
-        "hash": "c1a43d13",
-        "sizes": {
-          "64": "9131f771",
-          "128": "496a0aa4",
-          "256": "0baacc3c",
-          "700": "7ef32e20",
-          "1500": "fdfea6b6",
-          "3000": "67075b7b"
-        }
+        "hash": "c1a43d13"
       },
       "uruguay-national-team": {
         "slug": "uruguay-national-team",
         "name": "Uruguay National Team",
-        "hash": "9ba8eb09",
-        "sizes": {
-          "64": "108f7a49",
-          "128": "9edd6dd4",
-          "256": "f4de4cd6",
-          "700": "d4efefc9",
-          "1500": "cebe78ec",
-          "3000": "61b9c098"
-        }
+        "hash": "9ba8eb09"
       }
     },
     "clubs": {
@@ -53,463 +29,199 @@
         "slug": "penarol",
         "name": "Peñarol",
         "hash": "5842be73",
-        "league": "liga-auf-uruguaya",
-        "sizes": {
-          "64": "2acce41d",
-          "128": "a9af8fc8",
-          "256": "d0602fb6",
-          "700": "54a4e22b",
-          "1500": "fbcfdc22",
-          "3000": "5d6040e0"
-        }
+        "league": "liga-auf-uruguaya"
       },
       "defensor-sporting": {
         "slug": "defensor-sporting",
         "name": "Defensor Sporting",
         "hash": "43780218",
-        "league": "liga-auf-uruguaya",
-        "sizes": {
-          "64": "607c3db0",
-          "128": "8e19e25f",
-          "256": "8acb1824",
-          "700": "0917c4c9",
-          "1500": "29efc4b1",
-          "3000": "169c67dc"
-        }
+        "league": "liga-auf-uruguaya"
       },
       "montevideo-wanderers": {
         "slug": "montevideo-wanderers",
         "name": "Montevideo Wanderers",
         "hash": "28bc9ac8",
-        "league": "liga-auf-uruguaya",
-        "sizes": {
-          "64": "36eb5707",
-          "128": "534b0b85",
-          "256": "b86497e6",
-          "700": "50e2a2d3",
-          "1500": "be9ede9b",
-          "3000": "3ead64e3"
-        }
+        "league": "liga-auf-uruguaya"
       },
       "liverpool": {
         "slug": "liverpool",
         "name": "Liverpool",
         "hash": "97e6323e",
-        "league": "liga-auf-uruguaya",
-        "sizes": {
-          "64": "e2dbbf88",
-          "128": "1c959a39",
-          "256": "63811610",
-          "700": "6496f104",
-          "1500": "5f13754a",
-          "3000": "b80bef35"
-        }
+        "league": "liga-auf-uruguaya"
       },
       "cerro": {
         "slug": "cerro",
         "name": "Cerro",
         "hash": "d53d3ee0",
-        "league": "liga-auf-uruguaya",
-        "sizes": {
-          "64": "d3f7d5af",
-          "128": "73df8878",
-          "256": "8366080e",
-          "700": "dc4d84fb",
-          "1500": "17224d11",
-          "3000": "5557ac4f"
-        }
+        "league": "liga-auf-uruguaya"
       },
       "cerro-largo": {
         "slug": "cerro-largo",
         "name": "Cerro Largo",
         "hash": "c2344142",
-        "league": "liga-auf-uruguaya",
-        "sizes": {
-          "64": "73c3c49f",
-          "128": "5a526977",
-          "256": "959865a2",
-          "700": "5d92c6b8",
-          "1500": "8ddaea36",
-          "3000": "2e0a2b74"
-        }
+        "league": "liga-auf-uruguaya"
       },
       "nacional": {
         "slug": "nacional",
         "name": "Nacional",
         "hash": "923b4999",
-        "league": "liga-auf-uruguaya",
-        "sizes": {
-          "64": "4f3b26d3",
-          "128": "00214019",
-          "256": "31546c88",
-          "700": "5581de6c",
-          "1500": "cb8b210e",
-          "3000": "89f2344d"
-        }
+        "league": "liga-auf-uruguaya"
       },
       "juventud": {
         "slug": "juventud",
         "name": "Juventud",
         "hash": "e067587d",
-        "league": "liga-auf-uruguaya",
-        "sizes": {
-          "64": "8e522be4",
-          "128": "312a396c",
-          "256": "8420fe9e",
-          "700": "09dcf206",
-          "1500": "fbe0d57d",
-          "3000": "0d354701"
-        }
+        "league": "liga-auf-uruguaya"
       },
       "racing-montevideo": {
         "slug": "racing-montevideo",
         "name": "Racing",
         "hash": "fcc0788a",
-        "league": "liga-auf-uruguaya",
-        "sizes": {
-          "64": "bd78d019",
-          "128": "e56859c8",
-          "256": "92286b58",
-          "700": "351219ee",
-          "1500": "d0ba2437",
-          "3000": "b6840017"
-        }
+        "league": "liga-auf-uruguaya"
       },
       "danubio": {
         "slug": "danubio",
         "name": "Danubio",
         "hash": "7a4225da",
-        "league": "liga-auf-uruguaya",
-        "sizes": {
-          "64": "fef2c0a8",
-          "128": "bb1c72ee",
-          "256": "d5622a4f",
-          "700": "a3ca8d7d",
-          "1500": "f8c65628",
-          "3000": "c65c5b30"
-        }
+        "league": "liga-auf-uruguaya"
       },
       "boston-river": {
         "slug": "boston-river",
         "name": "Boston River",
         "hash": "8610eb3f",
-        "league": "liga-auf-uruguaya",
-        "sizes": {
-          "64": "e0067272",
-          "128": "bf601ade",
-          "256": "4e0c5bb7",
-          "700": "4bafe886",
-          "1500": "667a48ac",
-          "3000": "5ffa0e07"
-        }
+        "league": "liga-auf-uruguaya"
       },
       "progreso": {
         "slug": "progreso",
         "name": "Progreso",
         "hash": "5fceb3a1",
-        "league": "liga-auf-uruguaya",
-        "sizes": {
-          "64": "91edc943",
-          "128": "eb23de30",
-          "256": "53ea3a53",
-          "700": "78a76d65",
-          "1500": "58cceae9",
-          "3000": "23f8e5ba"
-        }
+        "league": "liga-auf-uruguaya"
       },
       "montevideo-city-torque": {
         "slug": "montevideo-city-torque",
         "name": "Montevideo City Torque",
         "hash": "8b2ca0dc",
-        "league": "liga-auf-uruguaya",
-        "sizes": {
-          "64": "3f134e2e",
-          "128": "6f916a72",
-          "256": "971e5eab",
-          "700": "cf65ee58",
-          "1500": "ce28fe9b",
-          "3000": "4c63855a"
-        }
+        "league": "liga-auf-uruguaya"
       },
       "deportivo-maldonado": {
         "slug": "deportivo-maldonado",
         "name": "Deportivo Maldonado",
         "hash": "084022a0",
-        "league": "liga-auf-uruguaya",
-        "sizes": {
-          "64": "e3276dad",
-          "128": "abea23e6",
-          "256": "5cfdec8e",
-          "700": "0d40c159",
-          "1500": "c1a90eea",
-          "3000": "c13df69e"
-        }
+        "league": "liga-auf-uruguaya"
       },
       "central-espanol": {
         "slug": "central-espanol",
         "name": "Central Español",
         "hash": "6256f15d",
-        "league": "liga-auf-uruguaya",
-        "sizes": {
-          "64": "a0e7f947",
-          "128": "6be053ff",
-          "256": "bf53fc8a",
-          "700": "3e3105f2",
-          "1500": "d23e9db0",
-          "3000": "a1b805b4"
-        }
+        "league": "liga-auf-uruguaya"
       },
       "albion": {
         "slug": "albion",
         "name": "Albion FC",
         "hash": "e46b9661",
-        "league": "liga-auf-uruguaya",
-        "sizes": {
-          "64": "ec2ac49a",
-          "128": "b5406572",
-          "256": "c564079b",
-          "700": "37894cae",
-          "1500": "7b17f33a",
-          "3000": "3bb1bbee"
-        }
+        "league": "liga-auf-uruguaya"
       },
       "plaza-colonia": {
         "slug": "plaza-colonia",
         "name": "Plaza Colonia",
         "hash": "3d1f443e",
-        "league": "segunda-division",
-        "sizes": {
-          "64": "4a41cd6c",
-          "128": "af0905ac",
-          "256": "18316325",
-          "700": "95ccf282",
-          "1500": "f4104125",
-          "3000": "6aa41d09"
-        }
+        "league": "segunda-division"
       },
       "river-plate": {
         "slug": "river-plate",
         "name": "River Plate",
         "hash": "26a49caa",
-        "league": "segunda-division",
-        "sizes": {
-          "64": "263bc567",
-          "128": "89f20df2",
-          "256": "e2c671c7",
-          "700": "15da3335",
-          "1500": "9827ff14",
-          "3000": "e88fe199"
-        }
+        "league": "segunda-division"
       },
       "miramar-misiones": {
         "slug": "miramar-misiones",
         "name": "Miramar Misiones",
         "hash": "f03300fe",
-        "league": "segunda-division",
-        "sizes": {
-          "64": "4d786544",
-          "128": "eccfa18b",
-          "256": "5a576369",
-          "700": "d3ae6503",
-          "1500": "abbae1b2",
-          "3000": "2d9bf351"
-        }
+        "league": "segunda-division"
       },
       "atenas-de-san-carlos": {
         "slug": "atenas-de-san-carlos",
         "name": "Atenas de San Carlos",
         "hash": "e88c4b9b",
-        "league": "segunda-division",
-        "sizes": {
-          "64": "47eeac56",
-          "128": "31a0610d",
-          "256": "093d7a4a",
-          "700": "96072e3c",
-          "1500": "c078463a",
-          "3000": "1789c615"
-        }
+        "league": "segunda-division"
       },
       "cerrito": {
         "slug": "cerrito",
         "name": "Cerrito",
         "hash": "816fdff2",
-        "league": "segunda-division",
-        "sizes": {
-          "64": "82ca2984",
-          "128": "920478b6",
-          "256": "6c5ebbe4",
-          "700": "aaeb40c7",
-          "1500": "6d907679",
-          "3000": "30f33f01"
-        }
+        "league": "segunda-division"
       },
       "fenix": {
         "slug": "fenix",
         "name": "Fénix",
         "hash": "bf46de7c",
-        "league": "segunda-division",
-        "sizes": {
-          "64": "b9358a9e",
-          "128": "338e061c",
-          "256": "1490c3e7",
-          "700": "6f3d6806",
-          "1500": "ba38ad65",
-          "3000": "3c5c3278"
-        }
+        "league": "segunda-division"
       },
       "oriental-de-la-paz": {
         "slug": "oriental-de-la-paz",
         "name": "Oriental de La Paz",
         "hash": "722a72cc",
-        "league": "segunda-division",
-        "sizes": {
-          "64": "6ca1c45d",
-          "128": "3ffc30bc",
-          "256": "17ecb347",
-          "700": "c0d73ef8",
-          "1500": "d90a226f",
-          "3000": "a29cecc8"
-        }
+        "league": "segunda-division"
       },
       "colon-fc": {
         "slug": "colon-fc",
         "name": "Colón FC",
         "hash": "b9d36e4e",
-        "league": "segunda-division",
-        "sizes": {
-          "64": "2b624160",
-          "128": "f3c09cae",
-          "256": "edc13abf",
-          "700": "2b772ea5",
-          "1500": "e061386e",
-          "3000": "98d204d3"
-        }
+        "league": "segunda-division"
       },
       "rentistas": {
         "slug": "rentistas",
         "name": "Rentistas",
         "hash": "aee1d743",
-        "league": "segunda-division",
-        "sizes": {
-          "64": "035830c4",
-          "128": "fa88884b",
-          "256": "5b83ea4a",
-          "700": "bbb9e307",
-          "1500": "628a701a",
-          "3000": "1113d22b"
-        }
+        "league": "segunda-division"
       },
       "huracan-fc": {
         "slug": "huracan-fc",
         "name": "Huracán FC",
         "hash": "2c8aee7e",
-        "league": "segunda-division",
-        "sizes": {
-          "64": "34746f26",
-          "128": "3f2159dd",
-          "256": "ad9fed1e",
-          "700": "f54bfddd",
-          "1500": "208c5813",
-          "3000": "e05f2f30"
-        }
+        "league": "segunda-division"
       },
       "uruguay-montevideo": {
         "slug": "uruguay-montevideo",
         "name": "Uruguay Montevideo",
         "hash": "a07f7472",
-        "league": "segunda-division",
-        "sizes": {
-          "64": "0233f033",
-          "128": "ded53f45",
-          "256": "4f9cc757",
-          "700": "a9466e4f",
-          "1500": "0e17001a",
-          "3000": "b27b2ffa"
-        }
+        "league": "segunda-division"
       },
       "la-luz": {
         "slug": "la-luz",
         "name": "La Luz",
         "hash": "5a22cbfe",
-        "league": "segunda-division",
-        "sizes": {
-          "64": "ffcdc9d3",
-          "128": "0d1a60f9",
-          "256": "e0f38de4",
-          "700": "9e8ce640",
-          "1500": "13b78f28",
-          "3000": "9e991d63"
-        }
+        "league": "segunda-division"
       },
       "tacuarembo-fc": {
         "slug": "tacuarembo-fc",
         "name": "Tacuarembó FC",
         "hash": "cc635eaf",
-        "league": "segunda-division",
-        "sizes": {
-          "64": "f0b1192b",
-          "128": "08d6fd44",
-          "256": "be61f373",
-          "700": "115c9062",
-          "1500": "110f8dfa",
-          "3000": "adcd24f6"
-        }
+        "league": "segunda-division"
       },
       "paysandu-fc": {
         "slug": "paysandu-fc",
         "name": "Paysandú FC",
         "hash": "906efe61",
-        "league": "segunda-division",
-        "sizes": {
-          "64": "76360ef8",
-          "128": "639a443b",
-          "256": "28cf0439",
-          "700": "bec00a67",
-          "1500": "77f0f1cb",
-          "3000": "aaf5db65"
-        }
+        "league": "segunda-division"
       },
       "canadian-sc": {
         "slug": "canadian-sc",
         "name": "Canadian SC",
         "hash": "26285a79",
-        "league": "",
-        "sizes": {
-          "64": "bfb953fc",
-          "128": "49820527",
-          "256": "68f35ccc",
-          "700": "c150f6cd",
-          "1500": "d6caa095",
-          "3000": "361be312"
-        }
+        "league": ""
       },
       "rampla-juniors": {
         "slug": "rampla-juniors",
         "name": "Rampla Juniors",
         "hash": "301bdbb8",
-        "league": "",
-        "sizes": {
-          "64": "c3d1f954",
-          "128": "ffae3318",
-          "256": "658f1e24",
-          "700": "3942e107",
-          "1500": "2b9795c8",
-          "3000": "170dd6ca"
-        }
+        "league": ""
       },
       "sud-america": {
         "slug": "sud-america",
         "league": "liga-auf-uruguaya",
         "name": "Sud América",
-        "hash": "83b2372b",
-        "sizes": {
-          "64": "f91a5c51",
-          "128": "a7969c0e",
-          "256": "44606cb7",
-          "700": "f93c94b7",
-          "1500": "4bbcc41f",
-          "3000": "b70ab3f7"
-        }
+        "hash": "83b2372b"
       }
     }
   }

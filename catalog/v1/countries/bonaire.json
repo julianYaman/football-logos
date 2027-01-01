@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-09-20T07:45:35.461Z",
   "country": {
     "slug": "bonaire",
     "iso2": "BQ",
@@ -11,15 +11,7 @@
         "slug": "bonaire-national-team",
         "name": "Bonaire National Team",
         "hash": "0518cda8",
-        "code": "BQ",
-        "sizes": {
-          "64": "5788c7ff",
-          "128": "93813bc2",
-          "256": "47fff017",
-          "700": "129cc66e",
-          "1500": "f84b18e0",
-          "3000": "a5329956"
-        }
+        "code": "BQ"
       }
     },
     "clubs": {}

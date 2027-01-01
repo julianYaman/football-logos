@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-11-20T15:02:28.597Z",
   "country": {
     "slug": "cuba",
     "iso2": "CU",
@@ -11,28 +11,12 @@
         "slug": "cuba-national-team",
         "name": "Cuba National Team",
         "hash": "137ca235",
-        "code": "CU",
-        "sizes": {
-          "64": "fb32dd4e",
-          "128": "9fad0505",
-          "256": "9d9af65a",
-          "700": "6dbf9361",
-          "1500": "5cecd7eb",
-          "3000": "f87cf66a"
-        }
+        "code": "CU"
       },
       "liga-nacional-de-futbol-de-cuba": {
         "slug": "liga-nacional-de-futbol-de-cuba",
         "name": "Liga Nacional de Fútbol de Cuba",
-        "hash": "ec82c21f",
-        "sizes": {
-          "64": "c75f77c1",
-          "128": "d12eca64",
-          "256": "a7218e46",
-          "700": "7c1ad330",
-          "1500": "efccb1a4",
-          "3000": "02576345"
-        }
+        "hash": "ec82c21f"
       }
     },
     "clubs": {
@@ -40,43 +24,19 @@
         "slug": "fc-artemisa",
         "league": "cuba-national-team",
         "name": "FC Artemisa",
-        "hash": "6ab85846",
-        "sizes": {
-          "64": "6febd055",
-          "128": "90419605",
-          "256": "835e5c92",
-          "700": "3c83fd39",
-          "1500": "ec31f850",
-          "3000": "06299fd7"
-        }
+        "hash": "6ab85846"
       },
       "fc-camaguey": {
         "slug": "fc-camaguey",
         "league": "cuba-national-team",
         "name": "FC Camagüey",
-        "hash": "c95cc67d",
-        "sizes": {
-          "64": "9a357727",
-          "128": "2e41300e",
-          "256": "9b3e1fbf",
-          "700": "62be76ce",
-          "1500": "38c03c43",
-          "3000": "c784f9f5"
-        }
+        "hash": "c95cc67d"
       },
       "fc-ciego-de-avila": {
         "slug": "fc-ciego-de-avila",
         "league": "cuba-national-team",
         "name": "FC Ciego de Ávila",
-        "hash": "0f90d887",
-        "sizes": {
-          "64": "5c8d5280",
-          "128": "d368b02c",
-          "256": "00d914ba",
-          "700": "d12f3cb9",
-          "1500": "7f947570",
-          "3000": "590afd14"
-        }
+        "hash": "0f90d887"
       },
       "fc-cienfuegos": {
         "slug": "fc-cienfuegos",
@@ -94,15 +54,7 @@
         "slug": "fc-guantanamo",
         "league": "cuba-national-team",
         "name": "FC Guantánamo",
-        "hash": "08e5c990",
-        "sizes": {
-          "64": "a2f82f9d",
-          "128": "973ca8e1",
-          "256": "cd8d1a67",
-          "700": "f9b61272",
-          "1500": "b8d035b1",
-          "3000": "db4e384e"
-        }
+        "hash": "08e5c990"
       },
       "fc-isla-de-la-juventud": {
         "slug": "fc-isla-de-la-juventud",
@@ -114,99 +66,43 @@
         "slug": "fc-la-habana",
         "league": "cuba-national-team",
         "name": "FC La Habana",
-        "hash": "155ef61b",
-        "sizes": {
-          "64": "9dd291f7",
-          "128": "834d3322",
-          "256": "cce910af",
-          "700": "a7f00ed4",
-          "1500": "30bfa03e",
-          "3000": "f5c4950a"
-        }
+        "hash": "155ef61b"
       },
       "fc-matanzas": {
         "slug": "fc-matanzas",
         "league": "cuba-national-team",
         "name": "FC Matanzas",
-        "hash": "e461098f",
-        "sizes": {
-          "64": "821d5731",
-          "128": "09636f61",
-          "256": "1af72bec",
-          "700": "3da613bc",
-          "1500": "9c33d8bc",
-          "3000": "4974d5c8"
-        }
+        "hash": "e461098f"
       },
       "fc-mayabeque": {
         "slug": "fc-mayabeque",
         "league": "cuba-national-team",
         "name": "FC Mayabeque",
-        "hash": "b46cee0a",
-        "sizes": {
-          "64": "568e69e2",
-          "128": "39f465e8",
-          "256": "52a824dd",
-          "700": "f7b50cd0",
-          "1500": "da23530d",
-          "3000": "e0eb9c0c"
-        }
+        "hash": "b46cee0a"
       },
       "fc-pinar-del-rio": {
         "slug": "fc-pinar-del-rio",
         "league": "cuba-national-team",
         "name": "FC Pinar del Río",
-        "hash": "7950eb73",
-        "sizes": {
-          "64": "8a491b14",
-          "128": "aa7a1c4a",
-          "256": "5313854a",
-          "700": "4fa6e7e5",
-          "1500": "5dc46eb3",
-          "3000": "f055e7ab"
-        }
+        "hash": "7950eb73"
       },
       "fc-sancti-spiritus": {
         "slug": "fc-sancti-spiritus",
         "league": "cuba-national-team",
         "name": "FC Sancti Spíritus",
-        "hash": "835d82d8",
-        "sizes": {
-          "64": "32a6c21a",
-          "128": "1b34ec30",
-          "256": "50c68d2b",
-          "700": "8f3a48e8",
-          "1500": "0e78cabc",
-          "3000": "7d237633"
-        }
+        "hash": "835d82d8"
       },
       "fc-santiago-de-cuba": {
         "slug": "fc-santiago-de-cuba",
         "league": "cuba-national-team",
         "name": "FC Santiago de Cuba",
-        "hash": "93bd745f",
-        "sizes": {
-          "64": "e8e41b60",
-          "128": "6d4dee30",
-          "256": "11a993ba",
-          "700": "e134e019",
-          "1500": "bf745408",
-          "3000": "04fca4b2"
-        }
+        "hash": "93bd745f"
       },
       "fc-villa-clara": {
         "slug": "fc-villa-clara",
         "league": "cuba-national-team",
         "name": "FC Villa Clara",
-        "hash": "78a38745",
-        "sizes": {
-          "64": "eaa0ff4a",
-          "128": "5c7955bf",
-          "256": "2c3e15dc",
-          "700": "0f06b86e",
-          "1500": "d7a37332",
-          "3000": "4a5e5b3c"
-        }
+        "hash": "78a38745"
       }
     }
   }

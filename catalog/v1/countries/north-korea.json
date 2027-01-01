@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-09-20T07:45:35.461Z",
   "country": {
     "slug": "north-korea",
     "iso2": "KP",
@@ -11,15 +11,7 @@
         "slug": "north-korea-national-team",
         "name": "North Korea National Team",
         "hash": "3299c157",
-        "code": "KP",
-        "sizes": {
-          "64": "000628d1",
-          "128": "cd599308",
-          "256": "538c7247",
-          "700": "73660438",
-          "1500": "ef7710f5",
-          "3000": "5df94386"
-        }
+        "code": "KP"
       }
     },
     "clubs": {}

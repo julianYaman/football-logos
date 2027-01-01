@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-09-20T07:45:35.461Z",
   "country": {
     "slug": "egypt",
     "iso2": "EG",
@@ -11,28 +11,12 @@
         "slug": "egyptian-premier-league",
         "name": "Egyptian Premier League",
         "hash": "b2e98144",
-        "code": "EG",
-        "sizes": {
-          "64": "1f1e635e",
-          "128": "3eeea753",
-          "256": "a8b3d967",
-          "700": "cceb2972",
-          "1500": "9574aa34",
-          "3000": "34c25882"
-        }
+        "code": "EG"
       },
       "egypt-national-team": {
         "slug": "egypt-national-team",
         "name": "Egypt National Team",
-        "hash": "2ac3f46a",
-        "sizes": {
-          "64": "54929d47",
-          "128": "b5e848a3",
-          "256": "845f244f",
-          "700": "cb1f75a6",
-          "1500": "900bb95c",
-          "3000": "24920ff1"
-        }
+        "hash": "2ac3f46a"
       }
     },
     "clubs": {
@@ -46,323 +30,139 @@
         "slug": "al-masry",
         "name": "Al-Masry SC",
         "hash": "2a53269a",
-        "league": "egyptian-premier-league",
-        "sizes": {
-          "64": "1c071e10",
-          "128": "2d7bfb87",
-          "256": "ff16eddc",
-          "700": "d68ea2a0",
-          "1500": "45732fa0",
-          "3000": "8e6e14e4"
-        }
+        "league": "egyptian-premier-league"
       },
       "pyramids": {
         "slug": "pyramids",
         "name": "Pyramids FC",
         "hash": "ca754973",
-        "league": "egyptian-premier-league",
-        "sizes": {
-          "64": "9dc94a02",
-          "128": "0f90bedd",
-          "256": "ec103532",
-          "700": "6d510392",
-          "1500": "1e218312",
-          "3000": "09fff0c6"
-        }
+        "league": "egyptian-premier-league"
       },
       "wadi-degla": {
         "slug": "wadi-degla",
         "name": "Wadi Degla SC",
         "hash": "a3e27add",
-        "league": "egyptian-premier-league",
-        "sizes": {
-          "64": "4a0ff9d2",
-          "128": "c0cae446",
-          "256": "a53a90a3",
-          "700": "f7c50488",
-          "1500": "c0fc7ffb",
-          "3000": "ae1c2e42"
-        }
+        "league": "egyptian-premier-league"
       },
       "petrojet": {
         "slug": "petrojet",
         "name": "Petrojet FC",
         "hash": "f2878056",
-        "league": "egyptian-premier-league",
-        "sizes": {
-          "64": "b5cbd81d",
-          "128": "2b8d5666",
-          "256": "b0b9d5e9",
-          "700": "246a4a38",
-          "1500": "9cbe214d",
-          "3000": "4f3655dc"
-        }
+        "league": "egyptian-premier-league"
       },
       "enppi": {
         "slug": "enppi",
         "name": "ENPPI SC",
         "hash": "d59a88f3",
-        "league": "egyptian-premier-league",
-        "sizes": {
-          "64": "2ceb1a4d",
-          "128": "972992d9",
-          "256": "3db855b0",
-          "700": "9ca30df0",
-          "1500": "f4d06a7a",
-          "3000": "b41a2ebe"
-        }
+        "league": "egyptian-premier-league"
       },
       "al-ahly": {
         "slug": "al-ahly",
         "name": "Al Ahly SC",
         "hash": "807381aa",
-        "league": "egyptian-premier-league",
-        "sizes": {
-          "64": "7f5de5b3",
-          "128": "d829a928",
-          "256": "479e3cc2",
-          "700": "9b45a9d1",
-          "1500": "d315a46b",
-          "3000": "9d54a164"
-        }
+        "league": "egyptian-premier-league"
       },
       "zed-fc": {
         "slug": "zed-fc",
         "name": "ZED FC",
         "hash": "6cd3fcc1",
-        "league": "egyptian-premier-league",
-        "sizes": {
-          "64": "e1f3d8d1",
-          "128": "705b3870",
-          "256": "6208e99e",
-          "700": "5169d483",
-          "1500": "2f27adb5",
-          "3000": "3aea8706"
-        }
+        "league": "egyptian-premier-league"
       },
       "ghazl-el-mahalla": {
         "slug": "ghazl-el-mahalla",
         "name": "Ghazl El Mahalla",
         "hash": "df5e51d6",
-        "league": "egyptian-premier-league",
-        "sizes": {
-          "64": "a3a7c35d",
-          "128": "c48966c2",
-          "256": "573264db",
-          "700": "1f3dd8a4",
-          "1500": "e5eea82f",
-          "3000": "93400acb"
-        }
+        "league": "egyptian-premier-league"
       },
       "el-gouna": {
         "slug": "el-gouna",
         "name": "El Gouna FC",
         "hash": "d3d34663",
-        "league": "egyptian-premier-league",
-        "sizes": {
-          "64": "f4aa1adc",
-          "128": "9cce5121",
-          "256": "ecc96409",
-          "700": "6fa3f428",
-          "1500": "c02daf58",
-          "3000": "8bf39020"
-        }
+        "league": "egyptian-premier-league"
       },
       "talaea-el-gaish": {
         "slug": "talaea-el-gaish",
         "name": "Tala&#39;ea El Gaish SC",
         "hash": "0ff1284e",
-        "league": "egyptian-premier-league",
-        "sizes": {
-          "64": "bfbc2721",
-          "128": "26ef2022",
-          "256": "b359d4f8",
-          "700": "e8407cfd",
-          "1500": "0527b74f",
-          "3000": "498ac3b5"
-        }
+        "league": "egyptian-premier-league"
       },
       "national-bank": {
         "slug": "national-bank",
         "name": "National Bank of Egypt SC",
         "hash": "470c646e",
-        "league": "egyptian-premier-league",
-        "sizes": {
-          "64": "7df90aee",
-          "128": "8db31eca",
-          "256": "e4e39d9d",
-          "700": "85e97837",
-          "1500": "d7dcf6c7",
-          "3000": "d338c5fe"
-        }
+        "league": "egyptian-premier-league"
       },
       "al-ittihad-alexandria": {
         "slug": "al-ittihad-alexandria",
         "name": "Al Ittihad Alexandria Club",
         "hash": "0010f4a2",
-        "league": "egyptian-premier-league",
-        "sizes": {
-          "64": "fb22e45f",
-          "128": "affdbdf1",
-          "256": "8699c914",
-          "700": "00a8beb3",
-          "1500": "ea109110",
-          "3000": "3fdbee2b"
-        }
+        "league": "egyptian-premier-league"
       },
       "al-mokawloon-al-arab": {
         "slug": "al-mokawloon-al-arab",
         "name": "Al Mokawloon Al Arab SC",
         "hash": "5ec478d0",
-        "league": "egyptian-premier-league",
-        "sizes": {
-          "64": "1ceebc34",
-          "128": "62e546f6",
-          "256": "31079fd8",
-          "700": "f725351c",
-          "1500": "3fdf9b9c",
-          "3000": "f4a28e6a"
-        }
+        "league": "egyptian-premier-league"
       },
       "modern-sport": {
         "slug": "modern-sport",
         "name": "Modern Sport FC",
         "hash": "42a3361c",
-        "league": "egyptian-premier-league",
-        "sizes": {
-          "64": "167cfefc",
-          "128": "d44e40da",
-          "256": "ee8ad234",
-          "700": "c7f3d011",
-          "1500": "18dd1ede",
-          "3000": "efb19697"
-        }
+        "league": "egyptian-premier-league"
       },
       "smouha": {
         "slug": "smouha",
         "name": "Smouha SC",
         "hash": "77b26b9d",
-        "league": "egyptian-premier-league",
-        "sizes": {
-          "64": "135e7c23",
-          "128": "2bddcdbf",
-          "256": "d51dbcc5",
-          "700": "b9169845",
-          "1500": "d57b283f",
-          "3000": "4d851f1a"
-        }
+        "league": "egyptian-premier-league"
       },
       "ceramica-cleopatra": {
         "slug": "ceramica-cleopatra",
         "name": "Ceramica Cleopatra FC",
         "hash": "7e6fd091",
-        "league": "egyptian-premier-league",
-        "sizes": {
-          "64": "af6051e0",
-          "128": "2741b676",
-          "256": "feaed640",
-          "700": "5dabc599",
-          "1500": "f0c2ddd7",
-          "3000": "226f9236"
-        }
+        "league": "egyptian-premier-league"
       },
       "abu-qir-semad": {
         "slug": "abu-qir-semad",
         "name": "Abu Qir Semad",
         "hash": "14740956",
-        "league": "egyptian-premier-league",
-        "sizes": {
-          "64": "a48bcb99",
-          "128": "f78c77dc",
-          "256": "4633c847",
-          "700": "67b140f0",
-          "1500": "ee9dd2bb",
-          "3000": "11330d1e"
-        }
+        "league": "egyptian-premier-league"
       },
       "el-qanah": {
         "slug": "el-qanah",
         "name": "El Qanah FC",
         "hash": "fcaec875",
-        "league": "egyptian-premier-league",
-        "sizes": {
-          "64": "e6579f65",
-          "128": "9fe4bb71",
-          "256": "5aed1b1c",
-          "700": "9e268e88",
-          "1500": "247cc062",
-          "3000": "dda28b01"
-        }
+        "league": "egyptian-premier-league"
       },
       "asyut-petroleum": {
         "slug": "asyut-petroleum",
         "name": "Asyut Petroleum",
         "hash": "1314c5e1",
-        "league": "egyptian-premier-league",
-        "sizes": {
-          "64": "c1386fa3",
-          "128": "34ab0004",
-          "256": "091b404c",
-          "700": "88959dfc",
-          "1500": "dcfa84bb",
-          "3000": "0c0b4838"
-        }
+        "league": "egyptian-premier-league"
       },
       "ismaily": {
         "slug": "ismaily",
         "name": "Ismaily SC",
         "hash": "a1243ea4",
-        "league": "",
-        "sizes": {
-          "64": "d7cab4e1",
-          "128": "b8a5883b",
-          "256": "c10f86e2",
-          "700": "e11e8f1d",
-          "1500": "ca148ddd",
-          "3000": "9f06c9e2"
-        }
+        "league": ""
       },
       "kahrabaa-ismailia": {
         "slug": "kahrabaa-ismailia",
         "name": "Kahrabaa Ismailia SC",
         "hash": "f0304e2d",
-        "league": "",
-        "sizes": {
-          "64": "e588bd74",
-          "128": "93b3f546",
-          "256": "8f29f751",
-          "700": "e7b48039",
-          "1500": "27b6112e",
-          "3000": "78fe12a8"
-        }
+        "league": ""
       },
       "haras-el-hodoud": {
         "slug": "haras-el-hodoud",
         "name": "Haras El Hodoud SC",
         "hash": "b6b3a8d4",
-        "league": "",
-        "sizes": {
-          "64": "b77d4894",
-          "128": "97053bb2",
-          "256": "8512678f",
-          "700": "b0ff115b",
-          "1500": "0d022bc2",
-          "3000": "96110238"
-        }
+        "league": ""
       },
       "pharco": {
         "slug": "pharco",
         "name": "Pharco FC",
         "hash": "49e98d8a",
-        "league": "",
-        "sizes": {
-          "64": "cd13b4fb",
-          "128": "502b0a6d",
-          "256": "ed4566cd",
-          "700": "18116153",
-          "1500": "52a7e3f2",
-          "3000": "8612a336"
-        }
+        "league": ""
       }
     }
   }

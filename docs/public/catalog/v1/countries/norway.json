@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-12-26T12:38:08.596Z",
   "country": {
     "slug": "norway",
     "iso2": "NO",
@@ -11,41 +11,17 @@
         "slug": "eliteserien",
         "name": "Eliteserien",
         "hash": "4ffe28e9",
-        "code": "NO",
-        "sizes": {
-          "64": "b40b4f6c",
-          "128": "8a4a1eed",
-          "256": "ebdd1ad8",
-          "700": "66be932e",
-          "1500": "1c6f7176",
-          "3000": "d7c7361f"
-        }
+        "code": "NO"
       },
       "norwegian-first-division": {
         "slug": "norwegian-first-division",
         "name": "Norwegian First Division",
-        "hash": "d451c55a",
-        "sizes": {
-          "64": "16382efb",
-          "128": "af5855f5",
-          "256": "d2350c9a",
-          "700": "0924cea2",
-          "1500": "305d88f9",
-          "3000": "9601dd0c"
-        }
+        "hash": "d451c55a"
       },
       "norway-national-team": {
         "slug": "norway-national-team",
         "name": "Norway National Team",
-        "hash": "45b68be8",
-        "sizes": {
-          "64": "e5020152",
-          "128": "4c4b16e6",
-          "256": "b6afb6fa",
-          "700": "485c6225",
-          "1500": "28a2f277",
-          "3000": "33b20231"
-        }
+        "hash": "45b68be8"
       }
     },
     "clubs": {
@@ -53,631 +29,271 @@
         "slug": "aalesund",
         "name": "Aalesund",
         "hash": "c06db914",
-        "league": "eliteserien",
-        "sizes": {
-          "64": "e33581cd",
-          "128": "542b217d",
-          "256": "76e1b808",
-          "700": "1588df07",
-          "1500": "1b3ff2f2",
-          "3000": "73d08398"
-        }
+        "league": "eliteserien"
       },
       "bodo-glimt": {
         "slug": "bodo-glimt",
         "name": "Bodø/Glimt",
         "hash": "fe74dab6",
-        "league": "eliteserien",
-        "sizes": {
-          "64": "210a3064",
-          "128": "0446b53a",
-          "256": "5dfc49c2",
-          "700": "e3727ba0",
-          "1500": "1e2d214b",
-          "3000": "a776009b"
-        }
+        "league": "eliteserien"
       },
       "brann": {
         "slug": "brann",
         "name": "Brann",
         "hash": "6de88a92",
-        "league": "eliteserien",
-        "sizes": {
-          "64": "8ca38c39",
-          "128": "cf831481",
-          "256": "ce579b2e",
-          "700": "48aa5213",
-          "1500": "bead92dd",
-          "3000": "64ef06f6"
-        }
+        "league": "eliteserien"
       },
       "fredrikstad": {
         "slug": "fredrikstad",
         "name": "Fredrikstad",
         "hash": "2228d209",
-        "league": "eliteserien",
-        "sizes": {
-          "64": "250253c1",
-          "128": "3f5d9dc2",
-          "256": "1307e08c",
-          "700": "68131dba",
-          "1500": "7671fbd0",
-          "3000": "2ec263c5"
-        }
+        "league": "eliteserien"
       },
       "hamkam": {
         "slug": "hamkam",
         "name": "Hamarkameratene",
         "hash": "49484fdb",
-        "league": "eliteserien",
-        "sizes": {
-          "64": "27b8f3c1",
-          "128": "363b698a",
-          "256": "27e5772e",
-          "700": "2a6aff26",
-          "1500": "89962342",
-          "3000": "dff5f496"
-        }
+        "league": "eliteserien"
       },
       "kfum": {
         "slug": "kfum",
         "name": "KFUM",
         "hash": "43abef20",
-        "league": "eliteserien",
-        "sizes": {
-          "64": "b599c759",
-          "128": "fbca9012",
-          "256": "4df090b5",
-          "700": "1bc60442",
-          "1500": "9f82c65b",
-          "3000": "d43e05f9"
-        }
+        "league": "eliteserien"
       },
       "kristiansund": {
         "slug": "kristiansund",
         "name": "Kristiansund",
         "hash": "c8bcb60e",
-        "league": "eliteserien",
-        "sizes": {
-          "64": "286e3bd4",
-          "128": "cf84ae47",
-          "256": "158579bf",
-          "700": "79e5007d",
-          "1500": "1c17aa07",
-          "3000": "9021c7e5"
-        }
+        "league": "eliteserien"
       },
       "lillestrom": {
         "slug": "lillestrom",
         "name": "Lillestrøm",
         "hash": "2586f8a0",
-        "league": "eliteserien",
-        "sizes": {
-          "64": "045ea2a1",
-          "128": "a734fb3b",
-          "256": "9005813f",
-          "700": "9191a09b",
-          "1500": "e45f157b",
-          "3000": "3b1fc8cc"
-        }
+        "league": "eliteserien"
       },
       "molde": {
         "slug": "molde",
         "name": "Molde",
         "hash": "59cecef1",
-        "league": "eliteserien",
-        "sizes": {
-          "64": "b24bf9fd",
-          "128": "91a84ef5",
-          "256": "72462fc0",
-          "700": "9925c281",
-          "1500": "bbe87c40",
-          "3000": "f54a0631"
-        }
+        "league": "eliteserien"
       },
       "rosenborg": {
         "slug": "rosenborg",
         "name": "Rosenborg",
         "hash": "1e5f8548",
-        "league": "eliteserien",
-        "sizes": {
-          "64": "4096b5e6",
-          "128": "bb85b676",
-          "256": "8d1c5203",
-          "700": "45ef22e0",
-          "1500": "cc3a449a",
-          "3000": "062efa58"
-        }
+        "league": "eliteserien"
       },
       "sandefjord": {
         "slug": "sandefjord",
         "name": "Sandefjord",
         "hash": "dd8b70fc",
-        "league": "eliteserien",
-        "sizes": {
-          "64": "b68bee9b",
-          "128": "e1560834",
-          "256": "39cce258",
-          "700": "849b567c",
-          "1500": "b5942fa5",
-          "3000": "cc5c3505"
-        }
+        "league": "eliteserien"
       },
       "sarpsborg": {
         "slug": "sarpsborg",
         "name": "Sarpsborg 08",
         "hash": "8419b91d",
-        "league": "eliteserien",
-        "sizes": {
-          "64": "1d3f99a8",
-          "128": "fc0c029a",
-          "256": "67260c51",
-          "700": "c5f694de",
-          "1500": "4a3e2122",
-          "3000": "b64f39c9"
-        }
+        "league": "eliteserien"
       },
       "start": {
         "slug": "start",
         "name": "IK Start",
         "hash": "3cee15f2",
-        "league": "eliteserien",
-        "sizes": {
-          "64": "a8354aef",
-          "128": "2fd6d799",
-          "256": "60532c15",
-          "700": "bf9a9046",
-          "1500": "de18d06e",
-          "3000": "401d1764"
-        }
+        "league": "eliteserien"
       },
       "tromso": {
         "slug": "tromso",
         "name": "Tromsø",
         "hash": "f72e1041",
-        "league": "eliteserien",
-        "sizes": {
-          "64": "4c0ba4af",
-          "128": "1092612a",
-          "256": "2cde3ac0",
-          "700": "cc808135",
-          "1500": "4e8c697a",
-          "3000": "2f902891"
-        }
+        "league": "eliteserien"
       },
       "valerenga": {
         "slug": "valerenga",
         "name": "Vålerenga",
         "hash": "211fd731",
-        "league": "eliteserien",
-        "sizes": {
-          "64": "a5112379",
-          "128": "05c89878",
-          "256": "4d61dd7f",
-          "700": "f1fbb7c2",
-          "1500": "a083699b",
-          "3000": "365310d3"
-        }
+        "league": "eliteserien"
       },
       "viking": {
         "slug": "viking",
         "name": "Viking FK",
         "hash": "4ddfedf6",
-        "league": "eliteserien",
-        "sizes": {
-          "64": "057a6e98",
-          "128": "8d83fc41",
-          "256": "6bd46d37",
-          "700": "b9a7b8c7",
-          "1500": "5cde2850",
-          "3000": "8e7a5d70"
-        }
+        "league": "eliteserien"
       },
       "bryne": {
         "slug": "bryne",
         "name": "Bryne",
         "hash": "00bf82e0",
-        "league": "norwegian-first-division",
-        "sizes": {
-          "64": "58f06e32",
-          "128": "00c0bf48",
-          "256": "f435257f",
-          "700": "501d25aa",
-          "1500": "9da33017",
-          "3000": "e182f053"
-        }
+        "league": "norwegian-first-division"
       },
       "hodd": {
         "slug": "hodd",
         "name": "Hødd",
         "hash": "4f6fb409",
-        "league": "norwegian-first-division",
-        "sizes": {
-          "64": "d588246e",
-          "128": "8914670c",
-          "256": "6f1ca542",
-          "700": "d2321828",
-          "1500": "6b1e2fc2",
-          "3000": "cc384b99"
-        }
+        "league": "norwegian-first-division"
       },
       "haugesund": {
         "slug": "haugesund",
         "name": "Haugesund",
         "hash": "5446682c",
-        "league": "norwegian-first-division",
-        "sizes": {
-          "64": "99c339d3",
-          "128": "d9377c37",
-          "256": "33bd1c07",
-          "700": "774846fb",
-          "1500": "ecc2c7ed",
-          "3000": "339cc5ff"
-        }
+        "league": "norwegian-first-division"
       },
       "kongsvinger": {
         "slug": "kongsvinger",
         "name": "Kongsvinger",
         "hash": "5f317e9a",
-        "league": "norwegian-first-division",
-        "sizes": {
-          "64": "a48bba31",
-          "128": "470df03d",
-          "256": "d61038c4",
-          "700": "6c41860c",
-          "1500": "a4ffec07",
-          "3000": "d3dcbf62"
-        }
+        "league": "norwegian-first-division"
       },
       "lyn": {
         "slug": "lyn",
         "name": "Lyn 1896 FK",
         "hash": "b0f058de",
-        "league": "norwegian-first-division",
-        "sizes": {
-          "64": "dcfec4a4",
-          "128": "ece4ab5c",
-          "256": "8629c61e",
-          "700": "e9472793",
-          "1500": "df27df1d",
-          "3000": "dd2a6a69"
-        }
+        "league": "norwegian-first-division"
       },
       "moss": {
         "slug": "moss",
         "name": "Moss FK",
         "hash": "08c43d8c",
-        "league": "norwegian-first-division",
-        "sizes": {
-          "64": "cfb6147b",
-          "128": "85f72c76",
-          "256": "321a313a",
-          "700": "17a823ce",
-          "1500": "7c818808",
-          "3000": "7fa355e3"
-        }
+        "league": "norwegian-first-division"
       },
       "odd": {
         "slug": "odd",
         "name": "Odd",
         "hash": "7c49ce79",
-        "league": "norwegian-first-division",
-        "sizes": {
-          "64": "38837713",
-          "128": "1c69374e",
-          "256": "0122e1b7",
-          "700": "fff9bc65",
-          "1500": "f4ae65d5",
-          "3000": "1681daa0"
-        }
+        "league": "norwegian-first-division"
       },
       "stabaek": {
         "slug": "stabaek",
         "name": "Stabæk",
         "hash": "de73890f",
-        "league": "norwegian-first-division",
-        "sizes": {
-          "64": "7154faee",
-          "128": "acc7958a",
-          "256": "3b6c2642",
-          "700": "cb5a0df5",
-          "1500": "86df50cb",
-          "3000": "f984a959"
-        }
+        "league": "norwegian-first-division"
       },
       "stromsgodset": {
         "slug": "stromsgodset",
         "name": "Strømsgodset",
         "hash": "9986fa52",
-        "league": "norwegian-first-division",
-        "sizes": {
-          "64": "62425754",
-          "128": "2103dac3",
-          "256": "b5bb1025",
-          "700": "6acd5aaf",
-          "1500": "bb07eabf",
-          "3000": "b83abe9b"
-        }
+        "league": "norwegian-first-division"
       },
       "sandnes-ulf": {
         "slug": "sandnes-ulf",
         "name": "Sandnes Ulf",
         "hash": "9b294649",
-        "league": "norwegian-first-division",
-        "sizes": {
-          "64": "e14c469f",
-          "128": "1df8a1ff",
-          "256": "aab00d53",
-          "700": "ba2e2a51",
-          "1500": "3e0a35a8",
-          "3000": "dd9c0a9e"
-        }
+        "league": "norwegian-first-division"
       },
       "ranheim-fotball": {
         "slug": "ranheim-fotball",
         "name": "Ranheim Fotball",
         "hash": "32187e9f",
-        "league": "norwegian-first-division",
-        "sizes": {
-          "64": "adfa3dc8",
-          "128": "ae73513b",
-          "256": "487290a8",
-          "700": "edc6e621",
-          "1500": "99f2df73",
-          "3000": "6837ecea"
-        }
+        "league": "norwegian-first-division"
       },
       "egersunds-ik": {
         "slug": "egersunds-ik",
         "name": "Egersunds IK",
         "hash": "7529d642",
-        "league": "norwegian-first-division",
-        "sizes": {
-          "64": "40fa4d8a",
-          "128": "1c6537a6",
-          "256": "5ba80f0e",
-          "700": "192ca4ef",
-          "1500": "9d6ed2a3",
-          "3000": "82bce735"
-        }
+        "league": "norwegian-first-division"
       },
       "sogndal-fotball": {
         "slug": "sogndal-fotball",
         "name": "Sogndal Fotball",
         "hash": "e676c9b6",
-        "league": "norwegian-first-division",
-        "sizes": {
-          "64": "d92e5499",
-          "128": "2cb06685",
-          "256": "f3a3ea5c",
-          "700": "9a342f12",
-          "1500": "c7f893d8",
-          "3000": "c82c737c"
-        }
+        "league": "norwegian-first-division"
       },
       "raufoss-il": {
         "slug": "raufoss-il",
         "name": "Raufoss IL",
         "hash": "88fbc26a",
-        "league": "norwegian-first-division",
-        "sizes": {
-          "64": "58ae0367",
-          "128": "a0a5914e",
-          "256": "accb107e",
-          "700": "bb2e67b6",
-          "1500": "fb367070",
-          "3000": "a5148ca6"
-        }
+        "league": "norwegian-first-division"
       },
       "asane-fotball": {
         "slug": "asane-fotball",
         "name": "Åsane Fotball",
         "hash": "e09d3c6b",
-        "league": "norwegian-first-division",
-        "sizes": {
-          "64": "a8bd3f66",
-          "128": "7a27d190",
-          "256": "11f474a6",
-          "700": "15f4d1e2",
-          "1500": "413f5791",
-          "3000": "2497f02f"
-        }
+        "league": "norwegian-first-division"
       },
       "strommen-if": {
         "slug": "strommen-if",
         "name": "Strømmen IF",
         "hash": "bb02c088",
-        "league": "norwegian-first-division",
-        "sizes": {
-          "64": "aa1497ec",
-          "128": "f8f27c4a",
-          "256": "f913217d",
-          "700": "0dd8fca5",
-          "1500": "fe83fa1e",
-          "3000": "c80d5fa6"
-        }
+        "league": "norwegian-first-division"
       },
       "jerv": {
         "slug": "jerv",
         "name": "Jerv",
         "hash": "fadd5bf9",
-        "league": "",
-        "sizes": {
-          "64": "60f40f2f",
-          "128": "72c3c921",
-          "256": "6db3a4fe",
-          "700": "21e06141",
-          "1500": "4b15cbf5",
-          "3000": "ef117e4b"
-        }
+        "league": ""
       },
       "mjondalen": {
         "slug": "mjondalen",
         "name": "Mjøndalen",
         "hash": "4b2846eb",
-        "league": "",
-        "sizes": {
-          "64": "d196b7c3",
-          "128": "9d4e5ae8",
-          "256": "6b4f8332",
-          "700": "3193e31e",
-          "1500": "b32ca1ea",
-          "3000": "c19b2da1"
-        }
+        "league": ""
       },
       "skeid": {
         "slug": "skeid",
         "name": "Skeid",
         "hash": "17e9a17e",
-        "league": "",
-        "sizes": {
-          "64": "d81ad596",
-          "128": "36fef8b0",
-          "256": "27543744",
-          "700": "18f4c0e9",
-          "1500": "bef60c7a",
-          "3000": "17ced488"
-        }
+        "league": ""
       },
       "alta-if": {
         "slug": "alta-if",
         "name": "Alta IF",
         "hash": "1b37ae83",
-        "league": "",
-        "sizes": {
-          "64": "52138b07",
-          "128": "33b93139",
-          "256": "e7f92b35",
-          "700": "f8e92172",
-          "1500": "20009f4c",
-          "3000": "698b9276"
-        }
+        "league": ""
       },
       "fagerborg-bk": {
         "slug": "fagerborg-bk",
         "name": "Fagerborg BK",
         "hash": "926e5085",
-        "league": "",
-        "sizes": {
-          "64": "19152669",
-          "128": "dfd3cfc9",
-          "256": "398e256c",
-          "700": "a1972ee6",
-          "1500": "58fe8eb6",
-          "3000": "c4fc098f"
-        }
+        "league": ""
       },
       "follo-fk": {
         "slug": "follo-fk",
         "name": "Follo FK",
         "hash": "9e238a59",
-        "league": "",
-        "sizes": {
-          "64": "24809bd0",
-          "128": "6c5235b4",
-          "256": "fe47fc20",
-          "700": "58622878",
-          "1500": "b90820ec",
-          "3000": "66eaae32"
-        }
+        "league": ""
       },
       "gamle-oslo-fk": {
         "slug": "gamle-oslo-fk",
         "name": "Gamle Oslo FK",
         "hash": "6abee785",
-        "league": "",
-        "sizes": {
-          "64": "a9e7195b",
-          "128": "f9bee4ed",
-          "256": "64c2f5e9",
-          "700": "135e14d4",
-          "1500": "19ea9eab",
-          "3000": "742c6ec0"
-        }
+        "league": ""
       },
       "oslojuvelene-fk": {
         "slug": "oslojuvelene-fk",
         "name": "Oslojuvelene FK",
         "hash": "4e033563",
-        "league": "",
-        "sizes": {
-          "64": "54c54a8a",
-          "128": "f94418aa",
-          "256": "99bdc499",
-          "700": "29ed8aeb",
-          "1500": "e67c015e",
-          "3000": "94c2b168"
-        }
+        "league": ""
       },
       "teisen-if": {
         "slug": "teisen-if",
         "name": "Teisen IF",
         "hash": "e0009c7a",
-        "league": "",
-        "sizes": {
-          "64": "32d3882f",
-          "128": "3d34a1cb",
-          "256": "65ef7692",
-          "700": "710c2099",
-          "1500": "9024a512",
-          "3000": "af4581af"
-        }
+        "league": ""
       },
       "djerv-1919": {
         "slug": "djerv-1919",
         "league": "eliteserien",
         "name": "Djerv 1919",
-        "hash": "25ef01a6",
-        "sizes": {
-          "64": "aaafc72a",
-          "128": "e6049131",
-          "256": "0f84ba63",
-          "700": "6cbbf6be",
-          "1500": "d96b9f54",
-          "3000": "879ef93b"
-        }
+        "hash": "25ef01a6"
       },
       "honefoss-bk": {
         "slug": "honefoss-bk",
         "league": "eliteserien",
         "name": "Hønefoss BK",
-        "hash": "32b660ec",
-        "sizes": {
-          "64": "b53cf49b",
-          "128": "bc2dcc10",
-          "256": "90484848",
-          "700": "c28159c7",
-          "1500": "a23afb95",
-          "3000": "dcae102b"
-        }
+        "hash": "32b660ec"
       },
       "tromsdalen-uil": {
         "slug": "tromsdalen-uil",
         "league": "eliteserien",
         "name": "Tromsdalen UIL",
-        "hash": "50e21997",
-        "sizes": {
-          "64": "69e891d2",
-          "128": "fb905b56",
-          "256": "c9ba3db8",
-          "700": "e97619bb",
-          "1500": "9139f3c9",
-          "3000": "33f4d84d"
-        }
+        "hash": "50e21997"
       },
       "grorud-il": {
         "slug": "grorud-il",
         "league": "eliteserien",
         "name": "Grorud IL",
-        "hash": "85e21b57",
-        "sizes": {
-          "64": "01325ad9",
-          "128": "f56d344e",
-          "256": "d4482de5",
-          "700": "5a4eec18",
-          "1500": "bcf0d5d5",
-          "3000": "32be8fd1"
-        }
+        "hash": "85e21b57"
       }
     }
   }

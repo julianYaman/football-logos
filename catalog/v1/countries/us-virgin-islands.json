@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-09-20T07:45:35.461Z",
   "country": {
     "slug": "us-virgin-islands",
     "iso2": "VI",
@@ -11,15 +11,7 @@
         "slug": "us-virgin-islands-national-team",
         "name": "U.S. Virgin Islands National Team",
         "hash": "4ced882e",
-        "code": "VI",
-        "sizes": {
-          "64": "05b7d513",
-          "128": "6f2c1ff6",
-          "256": "ff4ae6eb",
-          "700": "98eded84",
-          "1500": "e53c0e41",
-          "3000": "8c63c8b1"
-        }
+        "code": "VI"
       }
     },
     "clubs": {}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-12-17T12:36:10.723Z",
   "country": {
     "slug": "senegal",
     "iso2": "SN",
@@ -11,15 +11,7 @@
         "slug": "senegal-national-team",
         "name": "Senegal National Team",
         "hash": "47d196a4",
-        "code": "SN",
-        "sizes": {
-          "64": "3a242340",
-          "128": "5e294b53",
-          "256": "c5a83df2",
-          "700": "9d38991b",
-          "1500": "87192f29",
-          "3000": "073dde4b"
-        }
+        "code": "SN"
       }
     },
     "clubs": {
@@ -27,113 +19,49 @@
         "slug": "as-dakar-sacre-coeur",
         "league": "senegal-national-team",
         "name": "AS Dakar Sacré-Cœur",
-        "hash": "a78f4810",
-        "sizes": {
-          "64": "8aa8c0fb",
-          "128": "20cf6025",
-          "256": "6406f479",
-          "700": "1eb4c2ac",
-          "1500": "3c955da7",
-          "3000": "b5e34058"
-        }
+        "hash": "a78f4810"
       },
       "essamaye-fc": {
         "slug": "essamaye-fc",
         "league": "senegal-national-team",
         "name": "Essamaye FC",
-        "hash": "eb85a133",
-        "sizes": {
-          "64": "2917ab05",
-          "128": "cf17f8a6",
-          "256": "b7bc461d",
-          "700": "f3d3e8f6",
-          "1500": "06c05518",
-          "3000": "998edcd4"
-        }
+        "hash": "eb85a133"
       },
       "ajel-de-rufisque": {
         "slug": "ajel-de-rufisque",
         "league": "senegal-national-team",
         "name": "AJEL de Rufisque",
-        "hash": "20b084d2",
-        "sizes": {
-          "64": "68c24daf",
-          "128": "19189c50",
-          "256": "24581741",
-          "700": "02ccaa7d",
-          "1500": "ca68c82e",
-          "3000": "c0c5b4c9"
-        }
+        "hash": "20b084d2"
       },
       "casa-sports": {
         "slug": "casa-sports",
         "league": "senegal-national-team",
         "name": "Casa Sports",
-        "hash": "d7d74ebc",
-        "sizes": {
-          "64": "87fda597",
-          "128": "f0462713",
-          "256": "4d1e8c3c",
-          "700": "9ce7f7d6",
-          "1500": "18e90323",
-          "3000": "631d9f22"
-        }
+        "hash": "d7d74ebc"
       },
       "generation-foot": {
         "slug": "generation-foot",
         "league": "senegal-national-team",
         "name": "Génération Foot",
-        "hash": "73388705",
-        "sizes": {
-          "64": "31225b71",
-          "128": "0aa26467",
-          "256": "e5b1d187",
-          "700": "34bf8260",
-          "1500": "67e3054e",
-          "3000": "d3ba32cf"
-        }
+        "hash": "73388705"
       },
       "us-ouakam": {
         "slug": "us-ouakam",
         "league": "senegal-national-team",
         "name": "US Ouakam",
-        "hash": "29b583c6",
-        "sizes": {
-          "64": "e66eafb8",
-          "128": "583bfcb2",
-          "256": "13ec5aad",
-          "700": "4a2367e9",
-          "1500": "0a58146a",
-          "3000": "d157a34a"
-        }
+        "hash": "29b583c6"
       },
       "wallydaan-fc": {
         "slug": "wallydaan-fc",
         "league": "senegal-national-team",
         "name": "Wallydaan FC",
-        "hash": "2e0a52ed",
-        "sizes": {
-          "64": "4de3891a",
-          "128": "f8ec108f",
-          "256": "3f87b93d",
-          "700": "0d1bf5d1",
-          "1500": "2ef9fc21",
-          "3000": "63b940b0"
-        }
+        "hash": "2e0a52ed"
       },
       "asc-la-linguere": {
         "slug": "asc-la-linguere",
         "league": "senegal-national-team",
         "name": "ASC La Linguère",
-        "hash": "4dc3071e",
-        "sizes": {
-          "64": "1cbf03dc",
-          "128": "06e99ca7",
-          "256": "545f97a1",
-          "700": "b7db8f55",
-          "1500": "18a16fcb",
-          "3000": "38fe4e02"
-        }
+        "hash": "4dc3071e"
       }
     }
   }

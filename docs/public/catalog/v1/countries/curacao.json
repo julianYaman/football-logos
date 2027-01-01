@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-10-10T12:06:36.552Z",
   "country": {
     "slug": "curacao",
     "iso2": "CW",
@@ -11,15 +11,7 @@
         "slug": "curacao-national-team",
         "name": "Curacao National Team",
         "hash": "9ef90a2e",
-        "code": "CW",
-        "sizes": {
-          "64": "2c364175",
-          "128": "f7003322",
-          "256": "4b718c25",
-          "700": "e9edccb9",
-          "1500": "2798e991",
-          "3000": "5c1237d0"
-        }
+        "code": "CW"
       }
     },
     "clubs": {
@@ -27,29 +19,13 @@
         "slug": "csd-barber",
         "name": "CSD Barber",
         "hash": "2ed44c05",
-        "league": "",
-        "sizes": {
-          "64": "99f4a0aa",
-          "128": "7be64eb2",
-          "256": "b1185b4b",
-          "700": "fe100e29",
-          "1500": "ea7e10b3",
-          "3000": "cf0fe8d9"
-        }
+        "league": ""
       },
       "crksv-jong-holland": {
         "slug": "crksv-jong-holland",
         "league": "curacao-national-team",
         "name": "CRKSV Jong Holland",
-        "hash": "199f1911",
-        "sizes": {
-          "64": "f5178bdc",
-          "128": "b9dd2c53",
-          "256": "5b4ed586",
-          "700": "6a18d628",
-          "1500": "1378132b",
-          "3000": "38dc8aa1"
-        }
+        "hash": "199f1911"
       }
     }
   }

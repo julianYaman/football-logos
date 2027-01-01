@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-11-27T16:20:25.369Z",
   "country": {
     "slug": "new-caledonia",
     "iso2": "NC",
@@ -11,15 +11,7 @@
         "slug": "new-caledonia-national-team",
         "name": "New Caledonia National Team",
         "hash": "af032110",
-        "code": "NC",
-        "sizes": {
-          "64": "807f9a9c",
-          "128": "d735374f",
-          "256": "814f0f0e",
-          "700": "7abb138b",
-          "1500": "a35c1822",
-          "3000": "0c2a69b5"
-        }
+        "code": "NC"
       }
     },
     "clubs": {
@@ -27,15 +19,7 @@
         "slug": "as-magenta",
         "league": "new-caledonia-national-team",
         "name": "AS Magenta",
-        "hash": "683a4ec2",
-        "sizes": {
-          "64": "ebec5ae0",
-          "128": "2499a69d",
-          "256": "65059930",
-          "700": "6a119ba4",
-          "1500": "21aaa649",
-          "3000": "2d6fd675"
-        }
+        "hash": "683a4ec2"
       }
     }
   }

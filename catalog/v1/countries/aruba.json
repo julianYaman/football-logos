@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-09-20T07:45:35.461Z",
   "country": {
     "slug": "aruba",
     "iso2": "AW",
@@ -11,15 +11,7 @@
         "slug": "aruba-national-team",
         "name": "Aruba National Team",
         "hash": "7c7231c6",
-        "code": "AW",
-        "sizes": {
-          "64": "13edd2ee",
-          "128": "58795970",
-          "256": "a2decd6d",
-          "700": "1893010f",
-          "1500": "78cdccf9",
-          "3000": "fee1d182"
-        }
+        "code": "AW"
       }
     },
     "clubs": {}

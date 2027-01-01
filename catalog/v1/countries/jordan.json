@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-12-29T14:42:50.090Z",
   "country": {
     "slug": "jordan",
     "iso2": "JO",
@@ -11,15 +11,7 @@
         "slug": "jordan-national-team",
         "name": "Jordan National Team",
         "hash": "5bd8d6e4",
-        "code": "JO",
-        "sizes": {
-          "64": "af7fcba2",
-          "128": "1278450a",
-          "256": "14aa8b26",
-          "700": "50fc35bc",
-          "1500": "5a2c6689",
-          "3000": "693912bf"
-        }
+        "code": "JO"
       }
     },
     "clubs": {
@@ -27,99 +19,43 @@
         "slug": "al-hussein-irbid",
         "league": "jordan-national-team",
         "name": "Al-Hussein Irbid",
-        "hash": "24049df4",
-        "sizes": {
-          "64": "d5017ef2",
-          "128": "ec6cfcf2",
-          "256": "bc94aa9e",
-          "700": "ac9700a7",
-          "1500": "ca19769b",
-          "3000": "d60b0b91"
-        }
+        "hash": "24049df4"
       },
       "al-faisaly": {
         "slug": "al-faisaly",
         "league": "jordan-national-team",
         "name": "Al-Faisaly",
-        "hash": "cf1ab469",
-        "sizes": {
-          "64": "003c17a6",
-          "128": "d5387ff5",
-          "256": "dfd7e2a9",
-          "700": "1333f6cd",
-          "1500": "971b2f63",
-          "3000": "c2ba723c"
-        }
+        "hash": "cf1ab469"
       },
       "al-wehdat": {
         "slug": "al-wehdat",
         "league": "jordan-national-team",
         "name": "Al-Wehdat",
-        "hash": "d41f9b53",
-        "sizes": {
-          "64": "0892b1c2",
-          "128": "eee9c873",
-          "256": "18f7d3c4",
-          "700": "f6bfe28a",
-          "1500": "7f9ac7aa",
-          "3000": "282d0870"
-        }
+        "hash": "d41f9b53"
       },
       "al-ramtha": {
         "slug": "al-ramtha",
         "league": "jordan-national-team",
         "name": "Al-Ramtha",
-        "hash": "9adbcc81",
-        "sizes": {
-          "64": "5ff16f9a",
-          "128": "270b2008",
-          "256": "db17499a",
-          "700": "58939af9",
-          "1500": "75568337",
-          "3000": "57e2d9a0"
-        }
+        "hash": "9adbcc81"
       },
       "al-salt": {
         "slug": "al-salt",
         "league": "jordan-national-team",
         "name": "Al-Salt",
-        "hash": "e08bd8fb",
-        "sizes": {
-          "64": "1fef6151",
-          "128": "99b709ca",
-          "256": "ba3626cf",
-          "700": "0075cdc3",
-          "1500": "6c8e37f9",
-          "3000": "7257772e"
-        }
+        "hash": "e08bd8fb"
       },
       "shabab-al-ordon": {
         "slug": "shabab-al-ordon",
         "league": "jordan-national-team",
         "name": "Shabab Al-Ordon",
-        "hash": "aaa85b12",
-        "sizes": {
-          "64": "4872b75d",
-          "128": "15b4a4f3",
-          "256": "ca1b6793",
-          "700": "f26d9946",
-          "1500": "5c1564ba",
-          "3000": "0df55cd6"
-        }
+        "hash": "aaa85b12"
       },
       "sama-al-sarhan": {
         "slug": "sama-al-sarhan",
         "league": "jordan-national-team",
         "name": "Sama Al-Sarhan",
-        "hash": "4c31fcfe",
-        "sizes": {
-          "64": "e65d9583",
-          "128": "9883d37b",
-          "256": "2e118b04",
-          "700": "d5b2c3ee",
-          "1500": "2d49df6c",
-          "3000": "e69b6ca3"
-        }
+        "hash": "4c31fcfe"
       }
     }
   }

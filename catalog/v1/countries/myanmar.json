@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-09-20T07:45:35.461Z",
   "country": {
     "slug": "myanmar",
     "iso2": "MM",
@@ -11,15 +11,7 @@
         "slug": "myanmar-national-team",
         "name": "Myanmar National Team",
         "hash": "ee4dc68d",
-        "code": "MM",
-        "sizes": {
-          "64": "17ec8a98",
-          "128": "35ce8830",
-          "256": "797cfc2b",
-          "700": "a164c926",
-          "1500": "a83283bf",
-          "3000": "cca6ceec"
-        }
+        "code": "MM"
       }
     },
     "clubs": {}

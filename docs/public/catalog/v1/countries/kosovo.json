@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-09-20T07:45:35.461Z",
   "country": {
     "slug": "kosovo",
     "iso2": "XK",
@@ -11,15 +11,7 @@
         "slug": "kosovo-national-team",
         "name": "Kosovo National Team",
         "hash": "420a3417",
-        "code": "XK",
-        "sizes": {
-          "64": "221cb8fb",
-          "128": "88cf7f25",
-          "256": "6857bd50",
-          "700": "d29ac2e4",
-          "1500": "ab8ee521",
-          "3000": "25f18ae0"
-        }
+        "code": "XK"
       }
     },
     "clubs": {
@@ -27,209 +19,103 @@
         "slug": "ballkani",
         "name": "Ballkani",
         "hash": "802832ff",
-        "league": "",
-        "sizes": {
-          "64": "2292ba1f",
-          "128": "0111f596",
-          "256": "0aeafe12",
-          "700": "7c325794"
-        }
+        "league": ""
       },
       "drenica": {
         "slug": "drenica",
         "name": "Drenica",
         "hash": "67f56889",
-        "league": "",
-        "sizes": {
-          "64": "c52f4064",
-          "128": "cb8184e1",
-          "256": "23a1ea59",
-          "700": "d7a1c455"
-        }
+        "league": ""
       },
       "drita": {
         "slug": "drita",
         "name": "Drita",
         "hash": "325c6e84",
-        "league": "",
-        "sizes": {
-          "64": "c9e0d39f",
-          "128": "4072789a",
-          "256": "8c91a218",
-          "700": "6c789846",
-          "1500": "61e4fd48",
-          "3000": "12b785da"
-        }
+        "league": ""
       },
       "dukagjini": {
         "slug": "dukagjini",
         "name": "Dukagjini",
         "hash": "996def5e",
-        "league": "",
-        "sizes": {
-          "64": "ad580822",
-          "128": "fa079f71",
-          "256": "b7ef906d",
-          "700": "8d618fe1"
-        }
+        "league": ""
       },
       "ferizaj": {
         "slug": "ferizaj",
         "name": "Ferizaj",
         "hash": "4a6beaba",
-        "league": "",
-        "sizes": {
-          "64": "e5c1f71a",
-          "128": "b1abe46e",
-          "256": "4058eb5c",
-          "700": "9d199552"
-        }
+        "league": ""
       },
       "feronikeli": {
         "slug": "feronikeli",
         "name": "Feronikeli",
         "hash": "1045bcce",
-        "league": "",
-        "sizes": {
-          "64": "455b6d58",
-          "128": "23ccc650",
-          "256": "e37d5fef",
-          "700": "75ae82c0"
-        }
+        "league": ""
       },
       "flamurtari-prishtina": {
         "slug": "flamurtari-prishtina",
         "name": "Flamurtari Prishtina",
         "hash": "6ecb5ae2",
-        "league": "",
-        "sizes": {
-          "64": "7e829e1d",
-          "128": "5552a28d",
-          "256": "c86eb5e5",
-          "700": "e9f18530"
-        }
+        "league": ""
       },
       "gjilani": {
         "slug": "gjilani",
         "name": "Gjilani",
         "hash": "103a815e",
-        "league": "",
-        "sizes": {
-          "64": "89b6859c",
-          "128": "e656031e",
-          "256": "2a4c9235",
-          "700": "eb9ccca4"
-        }
+        "league": ""
       },
       "kek-u": {
         "slug": "kek-u",
         "name": "KEK-u",
         "hash": "0b53fd3c",
-        "league": "",
-        "sizes": {
-          "64": "fcccbbed",
-          "128": "71b7288d",
-          "256": "59b1a1bc",
-          "700": "554a1c90"
-        }
+        "league": ""
       },
       "kf-vellaznimi": {
         "slug": "kf-vellaznimi",
         "name": "KF Vellaznimi",
         "hash": "6b3be5a1",
-        "league": "",
-        "sizes": {
-          "64": "3496f42d",
-          "128": "29862b30",
-          "256": "e65a1a82",
-          "700": "e48a8960"
-        }
+        "league": ""
       },
       "liria": {
         "slug": "liria",
         "name": "Liria",
         "hash": "c2e7d7b2",
-        "league": "",
-        "sizes": {
-          "64": "44c331cd",
-          "128": "6d400851",
-          "256": "e72ec8b7",
-          "700": "52347877"
-        }
+        "league": ""
       },
       "llapi": {
         "slug": "llapi",
         "name": "Llapi",
         "hash": "1a1e903d",
-        "league": "",
-        "sizes": {
-          "64": "d9a552c2",
-          "128": "1de5986c",
-          "256": "99261d8c",
-          "700": "b327f7b7"
-        }
+        "league": ""
       },
       "prishtina": {
         "slug": "prishtina",
         "name": "Prishtina",
         "hash": "9c7e9019",
-        "league": "",
-        "sizes": {
-          "64": "408a5423",
-          "128": "9b9f3f05",
-          "256": "bb16f67b",
-          "700": "9336fc5e"
-        }
+        "league": ""
       },
       "trepca": {
         "slug": "trepca",
         "name": "Trepça",
         "hash": "f48fe8e2",
-        "league": "",
-        "sizes": {
-          "64": "3327729e",
-          "128": "3b96ddb5",
-          "256": "8168a82f",
-          "700": "b5855fe2"
-        }
+        "league": ""
       },
       "trepca-89": {
         "slug": "trepca-89",
         "name": "Trepça&#39;89",
         "hash": "8b0a6e22",
-        "league": "",
-        "sizes": {
-          "64": "724c7dcc",
-          "128": "806b3c6a",
-          "256": "bd4bdbff",
-          "700": "1af49953"
-        }
+        "league": ""
       },
       "vushtrria": {
         "slug": "vushtrria",
         "name": "Vushtrria",
         "hash": "aaa6f8a8",
-        "league": "",
-        "sizes": {
-          "64": "43d13a68",
-          "128": "6608abab",
-          "256": "84cb1f74",
-          "700": "3abd2aa3"
-        }
+        "league": ""
       },
       "kf-malisheva": {
         "slug": "kf-malisheva",
         "name": "KF Malisheva",
         "hash": "bc91abe5",
-        "league": "",
-        "sizes": {
-          "64": "ce7c8b2d",
-          "128": "4d413615",
-          "256": "d9a8ee60",
-          "700": "859c56dd",
-          "1500": "3e3d71df",
-          "3000": "99dd11a8"
-        }
+        "league": ""
       }
     }
   }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-12-29T14:42:50.090Z",
   "country": {
     "slug": "nigeria",
     "iso2": "NG",
@@ -11,15 +11,7 @@
         "slug": "nigeria-premier-football-league",
         "name": "Nigeria Premier Football League",
         "hash": "3dab23c7",
-        "code": "NG",
-        "sizes": {
-          "64": "9213d4a5",
-          "128": "743a35f7",
-          "256": "f085614c",
-          "700": "2d75d589",
-          "1500": "30e7ffec",
-          "3000": "1e3b76a3"
-        }
+        "code": "NG"
       },
       "nigeria-national-team": {
         "slug": "nigeria-national-team",
@@ -32,365 +24,157 @@
         "slug": "rangers-international",
         "name": "Rangers International",
         "hash": "4c54b7f8",
-        "league": "nigeria-premier-football-league",
-        "sizes": {
-          "64": "46b7fb1e",
-          "128": "ef6dfe75",
-          "256": "5d1b5fb0",
-          "700": "1015f149",
-          "1500": "67f33e38",
-          "3000": "d884b5e9"
-        }
+        "league": "nigeria-premier-football-league"
       },
       "rivers-united": {
         "slug": "rivers-united",
         "name": "Rivers United",
         "hash": "da6876b2",
-        "league": "nigeria-premier-football-league",
-        "sizes": {
-          "64": "e7ee4f2f",
-          "128": "631af8a0",
-          "256": "60b9fdb0",
-          "700": "8dbc35ba",
-          "1500": "2c543155",
-          "3000": "894e0aa9"
-        }
+        "league": "nigeria-premier-football-league"
       },
       "shooting-stars": {
         "slug": "shooting-stars",
         "name": "Shooting Stars",
         "hash": "d4a9f8d2",
-        "league": "nigeria-premier-football-league",
-        "sizes": {
-          "64": "149d8799",
-          "128": "58c14642",
-          "256": "665aeb24",
-          "700": "4a5cba38",
-          "1500": "2c44fcd4",
-          "3000": "15f6d636"
-        }
+        "league": "nigeria-premier-football-league"
       },
       "ikorodu-city": {
         "slug": "ikorodu-city",
         "name": "Ikorodu City",
         "hash": "fadab9a8",
-        "league": "nigeria-premier-football-league",
-        "sizes": {
-          "64": "c2b93497",
-          "128": "b9fdcc81",
-          "256": "c5aae006",
-          "700": "54ff8a6f",
-          "1500": "5cf79514",
-          "3000": "274c99d7"
-        }
+        "league": "nigeria-premier-football-league"
       },
       "bendel-insurance": {
         "slug": "bendel-insurance",
         "name": "Bendel Insurance",
         "hash": "3f7c1d48",
-        "league": "nigeria-premier-football-league",
-        "sizes": {
-          "64": "60a095c6",
-          "128": "4aa66185",
-          "256": "f57a2516",
-          "700": "ab66229e",
-          "1500": "91dbb5fa",
-          "3000": "deeb099c"
-        }
+        "league": "nigeria-premier-football-league"
       },
       "nasarawa-united": {
         "slug": "nasarawa-united",
         "name": "Nasarawa United",
         "hash": "68f9690e",
-        "league": "nigeria-premier-football-league",
-        "sizes": {
-          "64": "8ab3e858",
-          "128": "16bfa966",
-          "256": "af82b0ab",
-          "700": "9f58c27c",
-          "1500": "a4351973",
-          "3000": "db8de2ee"
-        }
+        "league": "nigeria-premier-football-league"
       },
       "abia-warriors": {
         "slug": "abia-warriors",
         "name": "Abia Warriors",
         "hash": "bf0dcdb0",
-        "league": "nigeria-premier-football-league",
-        "sizes": {
-          "64": "2745741b",
-          "128": "f6ff5e4d",
-          "256": "5773afdc",
-          "700": "de4af365",
-          "1500": "bbeabba1",
-          "3000": "fe6d96f6"
-        }
+        "league": "nigeria-premier-football-league"
       },
       "barau-fc": {
         "slug": "barau-fc",
         "name": "Barau FC",
         "hash": "cb5625ba",
-        "league": "nigeria-premier-football-league",
-        "sizes": {
-          "64": "6983230e",
-          "128": "c3e36bdb",
-          "256": "101eef49",
-          "700": "f6bf5b2c",
-          "1500": "8f318fad",
-          "3000": "c5b33ff1"
-        }
+        "league": "nigeria-premier-football-league"
       },
       "katsina-united": {
         "slug": "katsina-united",
         "name": "Katsina United",
         "hash": "8c362db6",
-        "league": "nigeria-premier-football-league",
-        "sizes": {
-          "64": "87a71fc3",
-          "128": "b45de208",
-          "256": "62298aa8",
-          "700": "1097c26c",
-          "1500": "bf592062",
-          "3000": "33874fec"
-        }
+        "league": "nigeria-premier-football-league"
       },
       "plateau-united": {
         "slug": "plateau-united",
         "name": "Plateau United",
         "hash": "909b50b6",
-        "league": "nigeria-premier-football-league",
-        "sizes": {
-          "64": "9421fa34",
-          "128": "72d2031b",
-          "256": "1199d335",
-          "700": "52874b19",
-          "1500": "84a6c20c",
-          "3000": "21983a40"
-        }
+        "league": "nigeria-premier-football-league"
       },
       "enyimba": {
         "slug": "enyimba",
         "name": "Enyimba",
         "hash": "a9668b2f",
-        "league": "nigeria-premier-football-league",
-        "sizes": {
-          "64": "15a5f4ec",
-          "128": "214a2a20",
-          "256": "60835ac9",
-          "700": "a765bfe6",
-          "1500": "d304fecf",
-          "3000": "2d28194a"
-        }
+        "league": "nigeria-premier-football-league"
       },
       "kun-khalifat": {
         "slug": "kun-khalifat",
         "name": "Kun Khalifat",
         "hash": "5460b4d5",
-        "league": "nigeria-premier-football-league",
-        "sizes": {
-          "64": "d6a07e30",
-          "128": "aa30ae7d",
-          "256": "a6564638",
-          "700": "21f4c3db",
-          "1500": "619fc8de",
-          "3000": "36651c4c"
-        }
+        "league": "nigeria-premier-football-league"
       },
       "warri-wolves": {
         "slug": "warri-wolves",
         "name": "Warri Wolves",
         "hash": "e6c1c794",
-        "league": "nigeria-premier-football-league",
-        "sizes": {
-          "64": "d56f66c1",
-          "128": "47210c67",
-          "256": "d8464f1e",
-          "700": "d0cec1cb",
-          "1500": "0fc83489",
-          "3000": "2215d6c4"
-        }
+        "league": "nigeria-premier-football-league"
       },
       "niger-tornadoes": {
         "slug": "niger-tornadoes",
         "name": "Niger Tornadoes",
         "hash": "7fd7374e",
-        "league": "nigeria-premier-football-league",
-        "sizes": {
-          "64": "22fe0131",
-          "128": "52243c81",
-          "256": "4d9e5e64",
-          "700": "5076d801",
-          "1500": "999ff88a",
-          "3000": "4b70cf39"
-        }
+        "league": "nigeria-premier-football-league"
       },
       "kano-pillars": {
         "slug": "kano-pillars",
         "name": "Kano Pillars",
         "hash": "db84c625",
-        "league": "nigeria-premier-football-league",
-        "sizes": {
-          "64": "9015899b",
-          "128": "f0982673",
-          "256": "ba78c7c3",
-          "700": "7906a1d8",
-          "1500": "9e1cb818",
-          "3000": "2e17c94d"
-        }
+        "league": "nigeria-premier-football-league"
       },
       "kwara-united": {
         "slug": "kwara-united",
         "name": "Kwara United",
         "hash": "67141c36",
-        "league": "nigeria-premier-football-league",
-        "sizes": {
-          "64": "d849361b",
-          "128": "08865014",
-          "256": "273c4030",
-          "700": "04a35dbc",
-          "1500": "4356c059",
-          "3000": "ac979eb5"
-        }
+        "league": "nigeria-premier-football-league"
       },
       "remo-stars": {
         "slug": "remo-stars",
         "name": "Remo Stars",
         "hash": "d8be8137",
-        "league": "nigeria-premier-football-league",
-        "sizes": {
-          "64": "f77e6999",
-          "128": "f9bcd213",
-          "256": "c85708e5",
-          "700": "e277e074",
-          "1500": "2c6fc4dd",
-          "3000": "3bac8a0d"
-        }
+        "league": "nigeria-premier-football-league"
       },
       "el-kanemi-warriors": {
         "slug": "el-kanemi-warriors",
         "name": "El-Kanemi Warriors",
         "hash": "07553698",
-        "league": "nigeria-premier-football-league",
-        "sizes": {
-          "64": "e8b03620",
-          "128": "fd99686e",
-          "256": "eb730041",
-          "700": "f77a8460",
-          "1500": "9d06f2f5",
-          "3000": "67108c74"
-        }
+        "league": "nigeria-premier-football-league"
       },
       "bayelsa-united": {
         "slug": "bayelsa-united",
         "name": "Bayelsa United",
         "hash": "3f13c4f6",
-        "league": "nigeria-premier-football-league",
-        "sizes": {
-          "64": "b97e421f",
-          "128": "370ac2c7",
-          "256": "54399f19",
-          "700": "9539de54",
-          "1500": "a4207c1a",
-          "3000": "02ffcd81"
-        }
+        "league": "nigeria-premier-football-league"
       },
       "wikki-tourists": {
         "slug": "wikki-tourists",
         "name": "Wikki Tourists",
         "hash": "be5e0cdb",
-        "league": "nigeria-premier-football-league",
-        "sizes": {
-          "64": "7c287037",
-          "128": "606076a7",
-          "256": "79376954",
-          "700": "de1fff54",
-          "1500": "b8192243",
-          "3000": "8b820f1b"
-        }
+        "league": "nigeria-premier-football-league"
       },
       "heartland": {
         "slug": "heartland",
         "league": "nigeria-premier-football-league",
         "name": "Heartland",
-        "hash": "f0d85e73",
-        "sizes": {
-          "64": "7bcc7f1f",
-          "128": "3d33ab19",
-          "256": "87cb1693",
-          "700": "3ebf0b9c",
-          "1500": "518e3c69",
-          "3000": "060999a1"
-        }
+        "hash": "f0d85e73"
       },
       "sunshine-stars": {
         "slug": "sunshine-stars",
         "league": "nigeria-premier-football-league",
         "name": "Sunshine Stars",
-        "hash": "1bb24469",
-        "sizes": {
-          "64": "96700562",
-          "128": "0b6e2d87",
-          "256": "274b7343",
-          "700": "5f4c3a1a",
-          "1500": "ba715f82",
-          "3000": "37f747ae"
-        }
+        "hash": "1bb24469"
       },
       "kada-city": {
         "slug": "kada-city",
         "league": "nigeria-premier-football-league",
         "name": "Kada City",
-        "hash": "bf090365",
-        "sizes": {
-          "64": "b48a1ed4",
-          "128": "10ee9cbb",
-          "256": "7223db44",
-          "700": "41bd0d1e",
-          "1500": "4bd23fde",
-          "3000": "fe8b797c"
-        }
+        "hash": "bf090365"
       },
       "jigawa-golden-stars": {
         "slug": "jigawa-golden-stars",
         "league": "nigeria-premier-football-league",
         "name": "Jigawa Golden Stars",
-        "hash": "9c66aa66",
-        "sizes": {
-          "64": "8ef303bd",
-          "128": "3450f260",
-          "256": "32a7255f",
-          "700": "ff62feef",
-          "1500": "426fa4d7",
-          "3000": "0e608532"
-        }
+        "hash": "9c66aa66"
       },
       "beyond-limits": {
         "slug": "beyond-limits",
         "league": "nigeria-premier-football-league",
         "name": "Beyond Limits",
-        "hash": "99cc4ccc",
-        "sizes": {
-          "64": "5f8aaff4",
-          "128": "8558eeef",
-          "256": "15431ad0",
-          "700": "aed378b5",
-          "1500": "f81b3b52",
-          "3000": "78f32b03"
-        }
+        "hash": "99cc4ccc"
       },
       "calabar-rovers": {
         "slug": "calabar-rovers",
         "league": "nigeria-premier-football-league",
         "name": "Calabar Rovers",
-        "hash": "d0f31f72",
-        "sizes": {
-          "64": "477e971c",
-          "128": "7da6e7ed",
-          "256": "26abe92a",
-          "700": "8ec4b1ef",
-          "1500": "b728e7b3",
-          "3000": "d073b8c8"
-        }
+        "hash": "d0f31f72"
       }
     }
   }

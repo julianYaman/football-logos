@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-09-20T07:45:35.461Z",
   "country": {
     "slug": "san-marino",
     "iso2": "SM",
@@ -11,15 +11,7 @@
         "slug": "san-marino-national-team",
         "name": "San Marino National Team",
         "hash": "7ea72ab8",
-        "code": "SM",
-        "sizes": {
-          "64": "67a757a0",
-          "128": "d1a42456",
-          "256": "a77cfa9c",
-          "700": "f12fe7ad",
-          "1500": "17c671ca",
-          "3000": "2ca38967"
-        }
+        "code": "SM"
       }
     },
     "clubs": {

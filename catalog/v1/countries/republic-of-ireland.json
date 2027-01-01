@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-09-20T07:45:35.461Z",
   "country": {
     "slug": "republic-of-ireland",
     "iso2": "IE",
@@ -11,54 +11,22 @@
         "slug": "league-of-ireland-premier-division",
         "name": "League of Ireland Premier Division",
         "hash": "42e794ca",
-        "code": "IE",
-        "sizes": {
-          "64": "6ddb3f18",
-          "128": "6f439f87",
-          "256": "f65d65a6",
-          "700": "f980fd8a",
-          "1500": "bbd4823a",
-          "3000": "5a450c2e"
-        }
+        "code": "IE"
       },
       "league-of-ireland-first-division": {
         "slug": "league-of-ireland-first-division",
         "name": "League of Ireland First Division",
-        "hash": "20687687",
-        "sizes": {
-          "64": "c8a13ce1",
-          "128": "883a0aeb",
-          "256": "32ee8461",
-          "700": "0414aa86",
-          "1500": "23aa443c",
-          "3000": "a00e6712"
-        }
+        "hash": "20687687"
       },
       "republic-of-ireland-national-team": {
         "slug": "republic-of-ireland-national-team",
         "name": "Republic of Ireland National Team",
-        "hash": "b6a1580e",
-        "sizes": {
-          "64": "4f4c7ba0",
-          "128": "ed79a75a",
-          "256": "6051ab69",
-          "700": "91384398",
-          "1500": "8f71fe62",
-          "3000": "9204e518"
-        }
+        "hash": "b6a1580e"
       },
       "league-of-ireland": {
         "slug": "league-of-ireland",
         "name": "League of Ireland",
-        "hash": "286682f0",
-        "sizes": {
-          "64": "df8f4beb",
-          "128": "38ef11a2",
-          "256": "54b23eb3",
-          "700": "3749c44d",
-          "1500": "4d3d592e",
-          "3000": "701762fc"
-        }
+        "hash": "286682f0"
       }
     },
     "clubs": {
@@ -66,309 +34,133 @@
         "slug": "bohemian",
         "name": "Bohemian",
         "hash": "585bbd1a",
-        "league": "league-of-ireland-premier-division",
-        "sizes": {
-          "64": "9da74c5b",
-          "128": "8f922169",
-          "256": "b484b490",
-          "700": "c47b0c66",
-          "1500": "5fd6756e",
-          "3000": "0bd581a2"
-        }
+        "league": "league-of-ireland-premier-division"
       },
       "derry-city": {
         "slug": "derry-city",
         "name": "Derry City",
         "hash": "0627b965",
-        "league": "league-of-ireland-premier-division",
-        "sizes": {
-          "64": "8b059895",
-          "128": "ffa9294b",
-          "256": "691c8515",
-          "700": "a58f00b1",
-          "1500": "9ffe157f",
-          "3000": "f0229acc"
-        }
+        "league": "league-of-ireland-premier-division"
       },
       "drogheda-united": {
         "slug": "drogheda-united",
         "name": "Drogheda United",
         "hash": "abea9e86",
-        "league": "league-of-ireland-premier-division",
-        "sizes": {
-          "64": "b0175c98",
-          "128": "c696bdc4",
-          "256": "f487372a",
-          "700": "713912de",
-          "1500": "72afd65a",
-          "3000": "65a1724e"
-        }
+        "league": "league-of-ireland-premier-division"
       },
       "dundalk": {
         "slug": "dundalk",
         "name": "Dundalk FC",
         "hash": "20d11de7",
-        "league": "league-of-ireland-premier-division",
-        "sizes": {
-          "64": "73e76979",
-          "128": "64f24bec",
-          "256": "24c29555",
-          "700": "30275438",
-          "1500": "98a6baaf",
-          "3000": "d2f58daa"
-        }
+        "league": "league-of-ireland-premier-division"
       },
       "shamrock-rovers": {
         "slug": "shamrock-rovers",
         "name": "Shamrock Rovers",
         "hash": "d95d3dd9",
-        "league": "league-of-ireland-premier-division",
-        "sizes": {
-          "64": "36cef1fa",
-          "128": "52a6bb65",
-          "256": "15da5bdb",
-          "700": "6e2680e6",
-          "1500": "807932d8",
-          "3000": "c7d7e423"
-        }
+        "league": "league-of-ireland-premier-division"
       },
       "shelbourne": {
         "slug": "shelbourne",
         "name": "Shelbourne",
         "hash": "c00dd816",
-        "league": "league-of-ireland-premier-division",
-        "sizes": {
-          "64": "1e27d25a",
-          "128": "c18f2e00",
-          "256": "f58b84dc",
-          "700": "5bd01772",
-          "1500": "a5d174a6",
-          "3000": "601db430"
-        }
+        "league": "league-of-ireland-premier-division"
       },
       "sligo-rovers": {
         "slug": "sligo-rovers",
         "name": "Sligo Rovers",
         "hash": "7590dd4c",
-        "league": "league-of-ireland-premier-division",
-        "sizes": {
-          "64": "b0e37803",
-          "128": "5b20b3ae",
-          "256": "211ceeff",
-          "700": "67290af5",
-          "1500": "b4fb0aa4",
-          "3000": "1f2abceb"
-        }
+        "league": "league-of-ireland-premier-division"
       },
       "st-patricks-athletic": {
         "slug": "st-patricks-athletic",
         "name": "St Patrick&#39;s Athletic",
         "hash": "010abc0f",
-        "league": "league-of-ireland-premier-division",
-        "sizes": {
-          "64": "0aef5069",
-          "128": "0419f407",
-          "256": "0b4fe3ea",
-          "700": "168302ee",
-          "1500": "56959552",
-          "3000": "d64a84f0"
-        }
+        "league": "league-of-ireland-premier-division"
       },
       "waterford": {
         "slug": "waterford",
         "name": "Waterford",
         "hash": "6276c236",
-        "league": "league-of-ireland-premier-division",
-        "sizes": {
-          "64": "6cdd1add",
-          "128": "2f4be885",
-          "256": "5c29350e",
-          "700": "4979e921",
-          "1500": "629af793",
-          "3000": "c17185c9"
-        }
+        "league": "league-of-ireland-premier-division"
       },
       "galway-united": {
         "slug": "galway-united",
         "name": "Galway United FC",
         "hash": "0a7aee7a",
-        "league": "league-of-ireland-premier-division",
-        "sizes": {
-          "64": "4c1209e0",
-          "128": "5a41a27b",
-          "256": "1a6be65d",
-          "700": "84faa7d8",
-          "1500": "77b6eff4",
-          "3000": "c5375658"
-        }
+        "league": "league-of-ireland-premier-division"
       },
       "athlone-town": {
         "slug": "athlone-town",
         "name": "Athlone Town",
         "hash": "494aa531",
-        "league": "league-of-ireland-first-division",
-        "sizes": {
-          "64": "f9d9caca",
-          "128": "dced8bc7",
-          "256": "aa0e38a1",
-          "700": "9c164451",
-          "1500": "d4528f58",
-          "3000": "1cc6220e"
-        }
+        "league": "league-of-ireland-first-division"
       },
       "cork-city": {
         "slug": "cork-city",
         "name": "Cork City",
         "hash": "99e0400e",
-        "league": "league-of-ireland-first-division",
-        "sizes": {
-          "64": "7f16ff41",
-          "128": "13345432",
-          "256": "bbb0dd46",
-          "700": "16a30e46",
-          "1500": "53aa7cb8",
-          "3000": "56a8ed27"
-        }
+        "league": "league-of-ireland-first-division"
       },
       "finn-harps": {
         "slug": "finn-harps",
         "name": "Finn Harps",
         "hash": "fa01fcac",
-        "league": "league-of-ireland-first-division",
-        "sizes": {
-          "64": "619c152c",
-          "128": "112d9433",
-          "256": "0d9b66a4",
-          "700": "c341d8c1",
-          "1500": "a3fe9b97",
-          "3000": "9ad1dd98"
-        }
+        "league": "league-of-ireland-first-division"
       },
       "longford-town": {
         "slug": "longford-town",
         "name": "Longford Town",
         "hash": "ea79a715",
-        "league": "league-of-ireland-first-division",
-        "sizes": {
-          "64": "940b93c9",
-          "128": "edbfa81a",
-          "256": "e9b02690",
-          "700": "528fcecf",
-          "1500": "4bc18e2c",
-          "3000": "18e900bc"
-        }
+        "league": "league-of-ireland-first-division"
       },
       "ucd": {
         "slug": "ucd",
         "name": "University College Dublin",
         "hash": "53de0d73",
-        "league": "league-of-ireland-first-division",
-        "sizes": {
-          "64": "6bbf66b6",
-          "128": "d4d58a98",
-          "256": "7c9d1519",
-          "700": "e43fdade",
-          "1500": "6bbcbc24",
-          "3000": "b46ae913"
-        }
+        "league": "league-of-ireland-first-division"
       },
       "wexford": {
         "slug": "wexford",
         "name": "Wexford",
         "hash": "70645303",
-        "league": "league-of-ireland-first-division",
-        "sizes": {
-          "64": "eb957651",
-          "128": "960191f5",
-          "256": "dc2e5828",
-          "700": "deac6fed",
-          "1500": "337842ec",
-          "3000": "d8384b6b"
-        }
+        "league": "league-of-ireland-first-division"
       },
       "bray-wanderers": {
         "slug": "bray-wanderers",
         "name": "Bray Wanderers",
         "hash": "7047030e",
-        "league": "league-of-ireland-first-division",
-        "sizes": {
-          "64": "00873589",
-          "128": "10c2d118",
-          "256": "fb31c83a",
-          "700": "52b9195e",
-          "1500": "f7bdb6f3",
-          "3000": "d8d29f7b"
-        }
+        "league": "league-of-ireland-first-division"
       },
       "cobh-ramblers": {
         "slug": "cobh-ramblers",
         "name": "Cobh Ramblers",
         "hash": "87108883",
-        "league": "league-of-ireland-first-division",
-        "sizes": {
-          "64": "c83e97c7",
-          "128": "4bce84b1",
-          "256": "af074316",
-          "700": "2e8d19b1",
-          "1500": "0c1f822d",
-          "3000": "9dff2b12"
-        }
+        "league": "league-of-ireland-first-division"
       },
       "kerry": {
         "slug": "kerry",
         "name": "Kerry",
         "hash": "9919e47d",
-        "league": "league-of-ireland-first-division",
-        "sizes": {
-          "64": "528454af",
-          "128": "df51a93a",
-          "256": "2dcfb19d",
-          "700": "8bb9ba8f",
-          "1500": "ab750670",
-          "3000": "ee6b2663"
-        }
+        "league": "league-of-ireland-first-division"
       },
       "treaty-united": {
         "slug": "treaty-united",
         "name": "Treaty United",
         "hash": "cfa0e3d1",
-        "league": "league-of-ireland-first-division",
-        "sizes": {
-          "64": "7fb06487",
-          "128": "25230ed4",
-          "256": "b0613aff",
-          "700": "17c3045e",
-          "1500": "51a6c62e",
-          "3000": "b17fdbee"
-        }
+        "league": "league-of-ireland-first-division"
       },
       "midleton": {
         "slug": "midleton",
         "name": "Midleton",
         "hash": "9bf5255f",
-        "league": "",
-        "sizes": {
-          "64": "50545b29",
-          "128": "3da828ea",
-          "256": "f25fe4c0",
-          "700": "b9a5b901",
-          "1500": "4d377c8b",
-          "3000": "4ec62d08"
-        }
+        "league": ""
       },
       "pike-rovers": {
         "slug": "pike-rovers",
         "name": "Pike Rovers",
         "hash": "7849d2af",
-        "league": "",
-        "sizes": {
-          "64": "56128448",
-          "128": "4a506502",
-          "256": "0021f9ad",
-          "700": "22ba5e9f",
-          "1500": "1805b8ee",
-          "3000": "cfdb2126"
-        }
+        "league": ""
       }
     }
   }

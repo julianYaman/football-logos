@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-11-16T15:09:50.342Z",
   "country": {
     "slug": "zambia",
     "iso2": "ZM",
@@ -11,15 +11,7 @@
         "slug": "zambia-national-team",
         "name": "Zambia National Team",
         "hash": "c9663e30",
-        "code": "ZM",
-        "sizes": {
-          "64": "998255af",
-          "128": "3407a4ab",
-          "256": "cf2f8440",
-          "700": "ce5286a5",
-          "1500": "cd8c6bda",
-          "3000": "b77f6975"
-        }
+        "code": "ZM"
       }
     },
     "clubs": {
@@ -27,15 +19,7 @@
         "slug": "nkana-fc",
         "league": "zambia-national-team",
         "name": "Nkana FC",
-        "hash": "e73233d5",
-        "sizes": {
-          "64": "0e88ea8f",
-          "128": "23290648",
-          "256": "3c8d4300",
-          "700": "7768adc3",
-          "1500": "5d9c7de0",
-          "3000": "bc43a35d"
-        }
+        "hash": "e73233d5"
       }
     }
   }

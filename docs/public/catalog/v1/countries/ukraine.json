@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-12-04T14:30:15.491Z",
   "country": {
     "slug": "ukraine",
     "iso2": "UA",
@@ -11,41 +11,17 @@
         "slug": "ukrainian-premier-league",
         "name": "Ukrainian Premier League",
         "hash": "eeab3831",
-        "code": "UA",
-        "sizes": {
-          "64": "844eb524",
-          "128": "8d6ecb93",
-          "256": "e23b319b",
-          "700": "e3fde7c3",
-          "1500": "95588702",
-          "3000": "e574c22e"
-        }
+        "code": "UA"
       },
       "persha-liga": {
         "slug": "persha-liga",
         "name": "Persha Liga",
-        "hash": "6a63a70f",
-        "sizes": {
-          "64": "c99a2a7a",
-          "128": "3a1b4ebd",
-          "256": "17ac744a",
-          "700": "79208603",
-          "1500": "5847156a",
-          "3000": "60cdae33"
-        }
+        "hash": "6a63a70f"
       },
       "ukraine-national-team": {
         "slug": "ukraine-national-team",
         "name": "Ukraine National Team",
-        "hash": "efc25066",
-        "sizes": {
-          "64": "80bd133b",
-          "128": "8c4c9d20",
-          "256": "2b3ce76b",
-          "700": "954b8009",
-          "1500": "d5cbedf0",
-          "3000": "8c1836bf"
-        }
+        "hash": "efc25066"
       }
     },
     "clubs": {
@@ -53,519 +29,223 @@
         "slug": "dynamo-kyiv",
         "name": "Dynamo Kyiv",
         "hash": "8f49bacf",
-        "league": "ukrainian-premier-league",
-        "sizes": {
-          "64": "610ad19e",
-          "128": "3d411a1c",
-          "256": "84c73cff",
-          "700": "0e5dacc6",
-          "1500": "ed5b7dde",
-          "3000": "27c00196"
-        }
+        "league": "ukrainian-premier-league"
       },
       "shakhtar": {
         "slug": "shakhtar",
         "name": "Shakhtar",
         "hash": "3256524a",
-        "league": "ukrainian-premier-league",
-        "sizes": {
-          "64": "c2cdebbc",
-          "128": "cce9b101",
-          "256": "0f3c3e0d",
-          "700": "2794b980",
-          "1500": "b3b80aef",
-          "3000": "6e4e3e2e"
-        }
+        "league": "ukrainian-premier-league"
       },
       "karpaty": {
         "slug": "karpaty",
         "name": "Karpaty",
         "hash": "1085a95e",
-        "league": "ukrainian-premier-league",
-        "sizes": {
-          "64": "f2c24fa3",
-          "128": "13c5eadf",
-          "256": "824d9db3",
-          "700": "925c4a39",
-          "1500": "2211e81f",
-          "3000": "64064907"
-        }
+        "league": "ukrainian-premier-league"
       },
       "veres": {
         "slug": "veres",
         "name": "Veres",
         "hash": "5bb4f3ea",
-        "league": "ukrainian-premier-league",
-        "sizes": {
-          "64": "8458aef0",
-          "128": "76404fb8",
-          "256": "3d94b6a8",
-          "700": "2e05ef2b",
-          "1500": "64af1eda",
-          "3000": "4096cf7e"
-        }
+        "league": "ukrainian-premier-league"
       },
       "lnz-cherkasy": {
         "slug": "lnz-cherkasy",
         "name": "LNZ Cherkasy",
         "hash": "773805fe",
-        "league": "ukrainian-premier-league",
-        "sizes": {
-          "64": "b74f9372",
-          "128": "fb32b9ab",
-          "256": "44d661d4",
-          "700": "f2ae2ba0",
-          "1500": "37f04469",
-          "3000": "5524d3c6"
-        }
+        "league": "ukrainian-premier-league"
       },
       "polissya": {
         "slug": "polissya",
         "name": "Polissya Zhytomyr",
         "hash": "c2856ee6",
-        "league": "ukrainian-premier-league",
-        "sizes": {
-          "64": "8fb17d0b",
-          "128": "6d17aa29",
-          "256": "0ee29186",
-          "700": "35e7e5a4",
-          "1500": "878661b8",
-          "3000": "440945af"
-        }
+        "league": "ukrainian-premier-league"
       },
       "kolos-kovalivka": {
         "slug": "kolos-kovalivka",
         "name": "Kolos Kovalivka",
         "hash": "43a7efd8",
-        "league": "ukrainian-premier-league",
-        "sizes": {
-          "64": "288690aa",
-          "128": "01454444",
-          "256": "3d5bb238",
-          "700": "25c371f7",
-          "1500": "4958b8cc",
-          "3000": "d9d8e244"
-        }
+        "league": "ukrainian-premier-league"
       },
       "kudrivka": {
         "slug": "kudrivka",
         "name": "Kudrivka",
         "hash": "397cb05e",
-        "league": "ukrainian-premier-league",
-        "sizes": {
-          "64": "802ebd72",
-          "128": "7a7024a7",
-          "256": "78689a6b",
-          "700": "4ebfd194",
-          "1500": "76ccdb35",
-          "3000": "f60855d7"
-        }
+        "league": "ukrainian-premier-league"
       },
       "epitsentr": {
         "slug": "epitsentr",
         "name": "Epitsentr",
         "hash": "859f0db3",
-        "league": "ukrainian-premier-league",
-        "sizes": {
-          "64": "d0871ffc",
-          "128": "decb7fc5",
-          "256": "a941f348",
-          "700": "03cc39bd",
-          "1500": "0d324f99",
-          "3000": "693c7a25"
-        }
+        "league": "ukrainian-premier-league"
       },
       "zorya-luhansk": {
         "slug": "zorya-luhansk",
         "name": "Zorya Luhansk",
         "hash": "fa015a9e",
-        "league": "ukrainian-premier-league",
-        "sizes": {
-          "64": "52563202",
-          "128": "2d02104b",
-          "256": "d19203f8",
-          "700": "9dfa2e59",
-          "1500": "76edc512",
-          "3000": "1c225ed2"
-        }
+        "league": "ukrainian-premier-league"
       },
       "kryvbas": {
         "slug": "kryvbas",
         "name": "Kryvbas",
         "hash": "c9c2705e",
-        "league": "ukrainian-premier-league",
-        "sizes": {
-          "64": "958bdf98",
-          "128": "c0a537f1",
-          "256": "d3488ff0",
-          "700": "51a02090",
-          "1500": "a98dcc4d",
-          "3000": "9cd2deb9"
-        }
+        "league": "ukrainian-premier-league"
       },
       "obolon": {
         "slug": "obolon",
         "name": "Obolon",
         "hash": "e8b00c4b",
-        "league": "ukrainian-premier-league",
-        "sizes": {
-          "64": "95f84efd",
-          "128": "b63bc1da",
-          "256": "89c60a58",
-          "700": "908e3d45",
-          "1500": "f279e2d4",
-          "3000": "40fecd47"
-        }
+        "league": "ukrainian-premier-league"
       },
       "bukovyna": {
         "slug": "bukovyna",
         "name": "Bukovyna Chernivtsi",
         "hash": "52c4cbef",
-        "league": "ukrainian-premier-league",
-        "sizes": {
-          "64": "0c469aac",
-          "128": "c34a2a98",
-          "256": "eeaae4d0",
-          "700": "d02a55d4",
-          "1500": "a0efbbff",
-          "3000": "5f10032d"
-        }
+        "league": "ukrainian-premier-league"
       },
       "chornomorets": {
         "slug": "chornomorets",
         "name": "Chornomorets Odesa",
         "hash": "b12ad057",
-        "league": "ukrainian-premier-league",
-        "sizes": {
-          "64": "cd48a3d8",
-          "128": "2fc8245b",
-          "256": "f2b7f64d",
-          "700": "3f2605ae",
-          "1500": "87b3963c",
-          "3000": "48015bfe"
-        }
+        "league": "ukrainian-premier-league"
       },
       "livyi-bereh": {
         "slug": "livyi-bereh",
         "name": "Livyi Bereh",
         "hash": "80620c2e",
-        "league": "ukrainian-premier-league",
-        "sizes": {
-          "64": "00331190",
-          "128": "26d03ef9",
-          "256": "669f7dcc",
-          "700": "d06314df",
-          "1500": "e503a2d2",
-          "3000": "42a83b4a"
-        }
+        "league": "ukrainian-premier-league"
       },
       "fc-kharkiv": {
         "slug": "fc-kharkiv",
         "name": "FC Kharkiv",
         "hash": "8ec60e86",
-        "league": "ukrainian-premier-league",
-        "sizes": {
-          "64": "a0ce9cda",
-          "128": "1a224b7c",
-          "256": "d7dadcc6",
-          "700": "9d2895d8",
-          "1500": "079efa7e",
-          "3000": "18fb098d"
-        }
+        "league": "ukrainian-premier-league"
       },
       "inhulets-petrove": {
         "slug": "inhulets-petrove",
         "name": "Inhulets Petrove",
         "hash": "77f7b1ea",
-        "league": "persha-liga",
-        "sizes": {
-          "64": "7399816e",
-          "128": "6660fa60",
-          "256": "1438afc8",
-          "700": "df5d1447",
-          "1500": "39669ed1",
-          "3000": "21518714"
-        }
+        "league": "persha-liga"
       },
       "metalist": {
         "slug": "metalist",
         "name": "Metalist",
         "hash": "28345fb6",
-        "league": "persha-liga",
-        "sizes": {
-          "64": "13fb1208",
-          "128": "2c3e5621",
-          "256": "14cd77da",
-          "700": "9be33045",
-          "1500": "47debf82",
-          "3000": "2072c683"
-        }
+        "league": "persha-liga"
       },
       "vorskla-poltava": {
         "slug": "vorskla-poltava",
         "name": "Vorskla Poltava",
         "hash": "eeb2f2f1",
-        "league": "persha-liga",
-        "sizes": {
-          "64": "f487be62",
-          "128": "51f4b5f7",
-          "256": "4a80c904",
-          "700": "5126af3e",
-          "1500": "0bf21846",
-          "3000": "fc140013"
-        }
+        "league": "persha-liga"
       },
       "ahrobiznes": {
         "slug": "ahrobiznes",
         "name": "Ahrobiznes Volochysk",
         "hash": "be5d9d77",
-        "league": "persha-liga",
-        "sizes": {
-          "64": "a3dc520d",
-          "128": "0aa7bb42",
-          "256": "e920b06c",
-          "700": "1d67ae49",
-          "1500": "aeb26fda",
-          "3000": "94ee3816"
-        }
+        "league": "persha-liga"
       },
       "ucsa": {
         "slug": "ucsa",
         "name": "UCSA Tarasivka",
         "hash": "0920c245",
-        "league": "persha-liga",
-        "sizes": {
-          "64": "a636ba5c",
-          "128": "3fcc44e3",
-          "256": "1c7e5b3f",
-          "700": "d452fd1b",
-          "1500": "a327218c",
-          "3000": "b9e89f8a"
-        }
+        "league": "persha-liga"
       },
       "viktoriya": {
         "slug": "viktoriya",
         "name": "Viktoriya Sumy",
         "hash": "f25d0f73",
-        "league": "persha-liga",
-        "sizes": {
-          "64": "a9b39794",
-          "128": "d1584aed",
-          "256": "1057d655",
-          "700": "076b53e9",
-          "1500": "0e7ebbf6",
-          "3000": "1142399f"
-        }
+        "league": "persha-liga"
       },
       "nyva": {
         "slug": "nyva",
         "name": "Nyva Ternopil",
         "hash": "e5447773",
-        "league": "persha-liga",
-        "sizes": {
-          "64": "3a63fe38",
-          "128": "f2719ddd",
-          "256": "778068bd",
-          "700": "e2dd7ac7",
-          "1500": "9df0970c",
-          "3000": "2ca0b51c"
-        }
+        "league": "persha-liga"
       },
       "fenix-mariupol": {
         "slug": "fenix-mariupol",
         "name": "Fenix Mariupol",
         "hash": "ad99cac2",
-        "league": "persha-liga",
-        "sizes": {
-          "64": "9fcfbdf7",
-          "128": "5310a166",
-          "256": "95154055",
-          "700": "3aeded18",
-          "1500": "4bb5c878",
-          "3000": "c759dd2b"
-        }
+        "league": "persha-liga"
       },
       "podillya-khmelnytskyi": {
         "slug": "podillya-khmelnytskyi",
         "name": "Podillya Khmelnytskyi",
         "hash": "fadbf753",
-        "league": "persha-liga",
-        "sizes": {
-          "64": "a8450bd4",
-          "128": "7b435d7d",
-          "256": "46c85ad0",
-          "700": "4b4ba1ad",
-          "1500": "6b90ea7a",
-          "3000": "2271517e"
-        }
+        "league": "persha-liga"
       },
       "metalurh-zaporizhzhia": {
         "slug": "metalurh-zaporizhzhia",
         "name": "Metalurh Zaporizhzhia",
         "hash": "b65f51a3",
-        "league": "persha-liga",
-        "sizes": {
-          "64": "32c4ae9d",
-          "128": "90dfc2a4",
-          "256": "65823483",
-          "700": "dbc313bc",
-          "1500": "88a91a40",
-          "3000": "f486acd5"
-        }
+        "league": "persha-liga"
       },
       "prykarpattia-blaho": {
         "slug": "prykarpattia-blaho",
         "name": "Prykarpattia-Blaho",
         "hash": "874dc4e3",
-        "league": "persha-liga",
-        "sizes": {
-          "64": "77a7c5d8",
-          "128": "41f66d22",
-          "256": "0639d384",
-          "700": "1b147bf7",
-          "1500": "624bbc83",
-          "3000": "c6fb5cef"
-        }
+        "league": "persha-liga"
       },
       "probiy": {
         "slug": "probiy",
         "name": "Probiy Horodenka",
         "hash": "8e93357f",
-        "league": "persha-liga",
-        "sizes": {
-          "64": "26f22e32",
-          "128": "02067c01",
-          "256": "03b70ae6",
-          "700": "4a8b5390",
-          "1500": "41be275c",
-          "3000": "d18ecf28"
-        }
+        "league": "persha-liga"
       },
       "fc-chernihiv": {
         "slug": "fc-chernihiv",
         "name": "FC Chernihiv",
         "hash": "bbc4092a",
-        "league": "persha-liga",
-        "sizes": {
-          "64": "06173b58",
-          "128": "85631eb7",
-          "256": "4644ae43",
-          "700": "f8483a87",
-          "1500": "fef051d4",
-          "3000": "3ecb8731"
-        }
+        "league": "persha-liga"
       },
       "dnipro": {
         "slug": "dnipro",
         "name": "Dnipro",
         "hash": "47c01c85",
-        "league": "",
-        "sizes": {
-          "64": "90f5c454",
-          "128": "2c019a1e",
-          "256": "732c1d52",
-          "700": "d7183c26",
-          "1500": "e256174c",
-          "3000": "d8767e17"
-        }
+        "league": ""
       },
       "fc-metalist-1925-kharkiv": {
         "slug": "fc-metalist-1925-kharkiv",
         "name": "FC Metalist 1925 Kharkiv",
         "hash": "a82652f8",
-        "league": "",
-        "sizes": {
-          "64": "4df7e0e6",
-          "128": "2b281a55",
-          "256": "57540bfb",
-          "700": "871d5ab4",
-          "1500": "2dab2118",
-          "3000": "9f8a6b2e"
-        }
+        "league": ""
       },
       "olexandriya": {
         "slug": "olexandriya",
         "name": "Olexandriya",
         "hash": "6b0c519d",
-        "league": "",
-        "sizes": {
-          "64": "3bdabbf2",
-          "128": "1194144e",
-          "256": "90bd3a92",
-          "700": "1557abee",
-          "1500": "c5b6f504",
-          "3000": "3f230f57"
-        }
+        "league": ""
       },
       "rukh-lviv": {
         "slug": "rukh-lviv",
         "name": "Rukh Lviv",
         "hash": "60788cf7",
-        "league": "",
-        "sizes": {
-          "64": "f1140821",
-          "128": "d3cc1f57",
-          "256": "d586f9e7",
-          "700": "7e4fe4d0",
-          "1500": "ed734e27",
-          "3000": "aa264845"
-        }
+        "league": ""
       },
       "sk-poltava": {
         "slug": "sk-poltava",
         "name": "SK Poltava",
         "hash": "1cf55800",
-        "league": "",
-        "sizes": {
-          "64": "d213ffc1",
-          "128": "65fa6954",
-          "256": "9cada62b",
-          "700": "51e2a01a",
-          "1500": "656c548a",
-          "3000": "52c067e5"
-        }
+        "league": ""
       },
       "minaj": {
         "slug": "minaj",
         "name": "Minaj",
         "hash": "7a186e97",
-        "league": "",
-        "sizes": {
-          "64": "e337d70e",
-          "128": "a9534bff",
-          "256": "b9b1bd6e",
-          "700": "a6168738",
-          "1500": "ff1d02d2",
-          "3000": "bb1cb11f"
-        }
+        "league": ""
       },
       "skala-1911": {
         "slug": "skala-1911",
         "league": "ukrainian-premier-league",
         "name": "Skala 1911 Stryi",
-        "hash": "8e612e6b",
-        "sizes": {
-          "64": "9704e29d",
-          "128": "9430db41",
-          "256": "7384812b",
-          "700": "f91697c3",
-          "1500": "27d1a856",
-          "3000": "336a4b23"
-        }
+        "hash": "8e612e6b"
       },
       "nyva-vinnytsia": {
         "slug": "nyva-vinnytsia",
         "league": "ukrainian-premier-league",
         "name": "Nyva Vinnytsia",
-        "hash": "f3ecadac",
-        "sizes": {
-          "64": "65a1f046",
-          "128": "5e62dfd7",
-          "256": "33c63c7e",
-          "700": "c5d65cd9",
-          "1500": "6a17f6e1",
-          "3000": "899d0fe6"
-        }
+        "hash": "f3ecadac"
       }
     }
   }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-11-16T15:09:50.342Z",
   "country": {
     "slug": "kenya",
     "iso2": "KE",
@@ -11,15 +11,7 @@
         "slug": "kenya-national-team",
         "name": "Kenya National Team",
         "hash": "e36427d5",
-        "code": "KE",
-        "sizes": {
-          "64": "787bec07",
-          "128": "21b8eb62",
-          "256": "53234131",
-          "700": "fd346d13",
-          "1500": "6d9d1d7d",
-          "3000": "baf63bdd"
-        }
+        "code": "KE"
       }
     },
     "clubs": {
@@ -27,29 +19,13 @@
         "slug": "gor-mahia-fc",
         "name": "Gor Mahia FC",
         "hash": "54812f3b",
-        "league": "",
-        "sizes": {
-          "64": "93d29ce2",
-          "128": "7e3a66be",
-          "256": "5060f18f",
-          "700": "863e24f1",
-          "1500": "bb0bf276",
-          "3000": "adc2214b"
-        }
+        "league": ""
       },
       "afc-leopards": {
         "slug": "afc-leopards",
         "league": "kenya-national-team",
         "name": "AFC Leopards",
-        "hash": "c3ec6f18",
-        "sizes": {
-          "64": "2b082100",
-          "128": "a7ad4351",
-          "256": "e9104e80",
-          "700": "ff7715d6",
-          "1500": "48850bfb",
-          "3000": "04dcab8c"
-        }
+        "hash": "c3ec6f18"
       }
     }
   }

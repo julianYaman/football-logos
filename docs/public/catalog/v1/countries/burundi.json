@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-09-28T13:14:26.551Z",
   "country": {
     "slug": "burundi",
     "iso2": "BI",
@@ -11,15 +11,7 @@
         "slug": "burundi-national-team",
         "name": "Burundi National Team",
         "hash": "b2abfd99",
-        "code": "BI",
-        "sizes": {
-          "64": "1733c437",
-          "128": "9f12e627",
-          "256": "349957f5",
-          "700": "72b6b799",
-          "1500": "70e86e5c",
-          "3000": "2c199071"
-        }
+        "code": "BI"
       }
     },
     "clubs": {
@@ -27,29 +19,13 @@
         "slug": "flambeau-de-l-est",
         "name": "Flambeau de l’Est",
         "hash": "43cedcb2",
-        "league": "",
-        "sizes": {
-          "64": "8d476d5a",
-          "128": "73c1d416",
-          "256": "6e7ec783",
-          "700": "3a879f27",
-          "1500": "4076b96f",
-          "3000": "a800902e"
-        }
+        "league": ""
       },
       "llb-academic": {
         "slug": "llb-academic",
         "league": "burundi-national-team",
         "name": "LLB Académic",
-        "hash": "94b9c9e0",
-        "sizes": {
-          "64": "e7e6b71d",
-          "128": "1b68ac92",
-          "256": "d7722f51",
-          "700": "de99f28a",
-          "1500": "373216ae",
-          "3000": "0c8874e8"
-        }
+        "hash": "94b9c9e0"
       }
     }
   }

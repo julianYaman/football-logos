@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-12-07T18:48:37.429Z",
   "country": {
     "slug": "france",
     "iso2": "FR",
@@ -11,93 +11,37 @@
         "slug": "ligue-1",
         "name": "Ligue 1 logo",
         "hash": "bcb13eb0",
-        "code": "FR",
-        "sizes": {
-          "64": "b25b82e4",
-          "128": "e96f9fb1",
-          "256": "5be98861",
-          "700": "9fc5cb7b",
-          "1500": "0cc44ebd",
-          "3000": "e44ac452"
-        }
+        "code": "FR"
       },
       "ligue-2": {
         "slug": "ligue-2",
         "name": "Ligue 2 logo",
-        "hash": "f12004c1",
-        "sizes": {
-          "64": "c9971d2b",
-          "128": "513e763b",
-          "256": "c49605da",
-          "700": "aef87665",
-          "1500": "1b0a6862",
-          "3000": "596e8005"
-        }
+        "hash": "f12004c1"
       },
       "ligue-3": {
         "slug": "ligue-3",
         "name": "Ligue 3 logo",
-        "hash": "4dabe4bb",
-        "sizes": {
-          "64": "bd50fe5b",
-          "128": "ab9e09ca",
-          "256": "1c4e2b65",
-          "700": "99b142db",
-          "1500": "2fd2e182",
-          "3000": "30254bd5"
-        }
+        "hash": "4dabe4bb"
       },
       "national-1": {
         "slug": "national-1",
         "name": "National 1 logo",
-        "hash": "abaaa6ec",
-        "sizes": {
-          "64": "8c5228a9",
-          "128": "e96776cf",
-          "256": "8efafd28",
-          "700": "5145297e",
-          "1500": "41a4a856",
-          "3000": "3669fbd7"
-        }
+        "hash": "abaaa6ec"
       },
       "france-national-team": {
         "slug": "france-national-team",
         "name": "France National Team",
-        "hash": "a17f83af",
-        "sizes": {
-          "64": "2e60a123",
-          "128": "94f31d85",
-          "256": "cc82cdbf",
-          "700": "92eef864",
-          "1500": "137a1a9c",
-          "3000": "cdd66875"
-        }
+        "hash": "a17f83af"
       },
       "french-football-federation": {
         "slug": "french-football-federation",
         "name": "French Football Federation",
-        "hash": "87cacfde",
-        "sizes": {
-          "64": "4da83b4a",
-          "128": "7c940caa",
-          "256": "bb1ac585",
-          "700": "3b55f839",
-          "1500": "00b04500",
-          "3000": "22f3519f"
-        }
+        "hash": "87cacfde"
       },
       "french-cup": {
         "slug": "french-cup",
         "name": "French Cup",
-        "hash": "10cbf91f",
-        "sizes": {
-          "64": "43fe0645",
-          "128": "b0ce1914",
-          "256": "85b82bda",
-          "700": "2e92a519",
-          "1500": "9c89ddb5",
-          "3000": "c4ff8181"
-        }
+        "hash": "10cbf91f"
       }
     },
     "clubs": {
@@ -105,995 +49,427 @@
         "slug": "paris-saint-germain",
         "name": "PSG",
         "hash": "5329be3c",
-        "league": "ligue-1",
-        "sizes": {
-          "64": "42c39668",
-          "128": "c1659135",
-          "256": "7d591ccb",
-          "700": "a1c91d55",
-          "1500": "976d063a",
-          "3000": "6a95feee"
-        }
+        "league": "ligue-1"
       },
       "angers": {
         "slug": "angers",
         "name": "Angers",
         "hash": "bb65fb9c",
-        "league": "ligue-1",
-        "sizes": {
-          "64": "9aec6d75",
-          "128": "cca60388",
-          "256": "e33bec50",
-          "700": "f3b3d2b9",
-          "1500": "ab05fa15",
-          "3000": "f538ca0f"
-        }
+        "league": "ligue-1"
       },
       "auxerre": {
         "slug": "auxerre",
         "name": "Auxerre",
         "hash": "e475acaa",
-        "league": "ligue-1",
-        "sizes": {
-          "64": "abba5093",
-          "128": "eeb90bcc",
-          "256": "1eaae387",
-          "700": "17dfcd8d",
-          "1500": "6efc07b8",
-          "3000": "9f287cb6"
-        }
+        "league": "ligue-1"
       },
       "brest": {
         "slug": "brest",
         "name": "Brest",
         "hash": "263bb08a",
-        "league": "ligue-1",
-        "sizes": {
-          "64": "0586bbdf",
-          "128": "82089b49",
-          "256": "bdb50f5e",
-          "700": "c2e08828",
-          "1500": "b0b54212",
-          "3000": "18b83e53"
-        }
+        "league": "ligue-1"
       },
       "le-havre-ac": {
         "slug": "le-havre-ac",
         "name": "Le Havre AC",
         "hash": "1950fe12",
-        "league": "ligue-1",
-        "sizes": {
-          "64": "bc6a5353",
-          "128": "d1024b21",
-          "256": "8456f0f4",
-          "700": "a6e1edbd",
-          "1500": "8beb3c76",
-          "3000": "4020652d"
-        }
+        "league": "ligue-1"
       },
       "rc-lens": {
         "slug": "rc-lens",
         "name": "RC Lens",
         "hash": "5370d47c",
-        "league": "ligue-1",
-        "sizes": {
-          "64": "69340fc4",
-          "128": "e3051af3",
-          "256": "efcf2aff",
-          "700": "ae8bb17c",
-          "1500": "05ddeba2",
-          "3000": "987d9ad9"
-        }
+        "league": "ligue-1"
       },
       "le-mans": {
         "slug": "le-mans",
         "name": "Le Mans FC",
         "hash": "103d37a2",
-        "league": "ligue-1",
-        "sizes": {
-          "64": "11abbc97",
-          "128": "0762356d",
-          "256": "11967218",
-          "700": "98e1d785",
-          "1500": "37970c7e",
-          "3000": "602cfe4e"
-        }
+        "league": "ligue-1"
       },
       "lille": {
         "slug": "lille",
         "name": "Lille",
         "hash": "71772c6d",
-        "league": "ligue-1",
-        "sizes": {
-          "64": "8bfa0b08",
-          "128": "344a4d9d",
-          "256": "451f5326",
-          "700": "3695616f",
-          "1500": "682b7a4f",
-          "3000": "ced731bc"
-        }
+        "league": "ligue-1"
       },
       "lorient": {
         "slug": "lorient",
         "name": "Lorient FC",
         "hash": "7dde32cc",
-        "league": "ligue-1",
-        "sizes": {
-          "64": "d1374310",
-          "128": "f17c498d",
-          "256": "4ae29510",
-          "700": "c3bd35bd",
-          "1500": "a67166bb",
-          "3000": "8edd3236"
-        }
+        "league": "ligue-1"
       },
       "lyon": {
         "slug": "lyon",
         "name": "Olympique Lyonnais",
         "hash": "c7612bb5",
-        "league": "ligue-1",
-        "sizes": {
-          "64": "fc1b6010",
-          "128": "1d75b4b6",
-          "256": "b44ff7aa",
-          "700": "7a2d5809",
-          "1500": "05fe1f9a",
-          "3000": "4d280cf2"
-        }
+        "league": "ligue-1"
       },
       "marseille": {
         "slug": "marseille",
         "name": "Marseille",
         "hash": "f89278df",
-        "league": "ligue-1",
-        "sizes": {
-          "64": "d091511c",
-          "128": "721818d6",
-          "256": "92b6437c",
-          "700": "1a8c6990",
-          "1500": "6f770410",
-          "3000": "29cc924c"
-        }
+        "league": "ligue-1"
       },
       "as-monaco": {
         "slug": "as-monaco",
         "name": "AS Monaco",
         "hash": "61229e2f",
-        "league": "ligue-1",
-        "sizes": {
-          "64": "bf2efc73",
-          "128": "0d1405d8",
-          "256": "51dd5065",
-          "700": "b63e9cff",
-          "1500": "1d58091e",
-          "3000": "efeda451"
-        }
+        "league": "ligue-1"
       },
       "nice": {
         "slug": "nice",
         "name": "Nice",
         "hash": "be285080",
-        "league": "ligue-1",
-        "sizes": {
-          "64": "f5246644",
-          "128": "f76ed155",
-          "256": "e1cdc4f3",
-          "700": "683a1782",
-          "1500": "56debe22",
-          "3000": "77e5f6a2"
-        }
+        "league": "ligue-1"
       },
       "paris-fc": {
         "slug": "paris-fc",
         "name": "Paris FC",
         "hash": "63e29830",
-        "league": "ligue-1",
-        "sizes": {
-          "64": "d3c4901c",
-          "128": "22862ef1",
-          "256": "3e31d6c5",
-          "700": "e14a10da",
-          "1500": "761834b9",
-          "3000": "48a6b4a2"
-        }
+        "league": "ligue-1"
       },
       "rennes": {
         "slug": "rennes",
         "name": "Rennes",
         "hash": "a36b45c6",
-        "league": "ligue-1",
-        "sizes": {
-          "64": "90e6164e",
-          "128": "06a00816",
-          "256": "6d90b3c1",
-          "700": "fa29376a",
-          "1500": "f07dde44",
-          "3000": "1be525d4"
-        }
+        "league": "ligue-1"
       },
       "rc-strasbourg-alsace": {
         "slug": "rc-strasbourg-alsace",
         "name": "RC Strasbourg Alsace",
         "hash": "58bd7116",
-        "league": "ligue-1",
-        "sizes": {
-          "64": "71cc6f30",
-          "128": "659053d9",
-          "256": "d91bd009",
-          "700": "a0e7954b",
-          "1500": "fdc28595",
-          "3000": "922c7314"
-        }
+        "league": "ligue-1"
       },
       "toulouse": {
         "slug": "toulouse",
         "name": "Toulouse",
         "hash": "b40bb3e2",
-        "league": "ligue-1",
-        "sizes": {
-          "64": "6a9fb393",
-          "128": "d681330a",
-          "256": "67db8b0f",
-          "700": "18048063",
-          "1500": "c663409c",
-          "3000": "d6cc63cc"
-        }
+        "league": "ligue-1"
       },
       "troyes": {
         "slug": "troyes",
         "name": "Troyes",
         "hash": "04708692",
-        "league": "ligue-1",
-        "sizes": {
-          "64": "9a1bf8b3",
-          "128": "7322161a",
-          "256": "696cfe28",
-          "700": "09840354",
-          "1500": "00182c73",
-          "3000": "10ceccd7"
-        }
+        "league": "ligue-1"
       },
       "annecy": {
         "slug": "annecy",
         "name": "Annecy",
         "hash": "05ddfc7b",
-        "league": "ligue-2",
-        "sizes": {
-          "64": "739841f5",
-          "128": "e9790e45",
-          "256": "7bfb27fe",
-          "700": "ab76c4fd",
-          "1500": "b0632b8e",
-          "3000": "b99b49c9"
-        }
+        "league": "ligue-2"
       },
       "boulogne": {
         "slug": "boulogne",
         "name": "Boulogne",
         "hash": "1cf882eb",
-        "league": "ligue-2",
-        "sizes": {
-          "64": "b28e2dcf",
-          "128": "b42e7a5e",
-          "256": "e46bb539",
-          "700": "7f7c6c66",
-          "1500": "f2aafb2f",
-          "3000": "bb8a2330"
-        }
+        "league": "ligue-2"
       },
       "clermont-foot": {
         "slug": "clermont-foot",
         "name": "Clermont Foot",
         "hash": "e35da842",
-        "league": "ligue-2",
-        "sizes": {
-          "64": "4ae67bb5",
-          "128": "6031af44",
-          "256": "03374383",
-          "700": "1127f5ab",
-          "1500": "734a53ad",
-          "3000": "74f57eb1"
-        }
+        "league": "ligue-2"
       },
       "dunkerque": {
         "slug": "dunkerque",
         "name": "Dunkerque",
         "hash": "211836d1",
-        "league": "ligue-2",
-        "sizes": {
-          "64": "56dc7e9e",
-          "128": "3983149e",
-          "256": "6dc2bb68",
-          "700": "0612c2e9",
-          "1500": "6ea03cfa",
-          "3000": "cdb9525b"
-        }
+        "league": "ligue-2"
       },
       "grenoble-foot-38": {
         "slug": "grenoble-foot-38",
         "name": "Grenoble Foot 38",
         "hash": "9bf44782",
-        "league": "ligue-2",
-        "sizes": {
-          "64": "93f0b73c",
-          "128": "3ee3edd7",
-          "256": "4559d085",
-          "700": "f7fb1255",
-          "1500": "300bff80",
-          "3000": "aab7352e"
-        }
+        "league": "ligue-2"
       },
       "guingamp": {
         "slug": "guingamp",
         "name": "EA Guingamp",
         "hash": "58078315",
-        "league": "ligue-2",
-        "sizes": {
-          "64": "aea1049a",
-          "128": "3b1f6d8f",
-          "256": "40fd0c62",
-          "700": "2a1deabe",
-          "1500": "401f1482",
-          "3000": "ffae8121"
-        }
+        "league": "ligue-2"
       },
       "montpellier": {
         "slug": "montpellier",
         "name": "Montpellier",
         "hash": "13f3c4cd",
-        "league": "ligue-2",
-        "sizes": {
-          "64": "89c9fbc1",
-          "128": "6f456bff",
-          "256": "e048338a",
-          "700": "5ee70e10",
-          "1500": "193ccf1e",
-          "3000": "99be8a48"
-        }
+        "league": "ligue-2"
       },
       "nancy": {
         "slug": "nancy",
         "name": "Nancy Lorraine",
         "hash": "69db3dfb",
-        "league": "ligue-2",
-        "sizes": {
-          "64": "4df6bb90",
-          "128": "cdfc979b",
-          "256": "6821e088",
-          "700": "547eae9f",
-          "1500": "6f7ad022",
-          "3000": "ed0bb7e0"
-        }
+        "league": "ligue-2"
       },
       "nantes": {
         "slug": "nantes",
         "name": "Nantes",
         "hash": "11495901",
-        "league": "ligue-2",
-        "sizes": {
-          "64": "d7d1b556",
-          "128": "708895fc",
-          "256": "92be1c98",
-          "700": "c9ad5637",
-          "1500": "0b1f15bf",
-          "3000": "d0c90e57"
-        }
+        "league": "ligue-2"
       },
       "pau": {
         "slug": "pau",
         "name": "Pau FC",
         "hash": "4c7d716a",
-        "league": "ligue-2",
-        "sizes": {
-          "64": "badf269a",
-          "128": "31a6394e",
-          "256": "6ae1c32f",
-          "700": "c0fccc45",
-          "1500": "66f501ff",
-          "3000": "0be6d61c"
-        }
+        "league": "ligue-2"
       },
       "stade-de-reims": {
         "slug": "stade-de-reims",
         "name": "Stade de Reims",
         "hash": "183c72e3",
-        "league": "ligue-2",
-        "sizes": {
-          "64": "87fad12b",
-          "128": "bbca3c54",
-          "256": "8cae745b",
-          "700": "5276b3bc",
-          "1500": "c7fd4a6a",
-          "3000": "f9cc55a6"
-        }
+        "league": "ligue-2"
       },
       "red-star-fc": {
         "slug": "red-star-fc",
         "name": "Red Star FC",
         "hash": "29d0b954",
-        "league": "ligue-2",
-        "sizes": {
-          "64": "c11dc246",
-          "128": "6683ec96",
-          "256": "73523ab8",
-          "700": "de868140",
-          "1500": "e6f27c46",
-          "3000": "81006484"
-        }
+        "league": "ligue-2"
       },
       "rodez-af": {
         "slug": "rodez-af",
         "name": "Rodez AF",
         "hash": "2c3b5d7c",
-        "league": "ligue-2",
-        "sizes": {
-          "64": "0fe3a7bd",
-          "128": "eebde612",
-          "256": "8b06a0d8",
-          "700": "10add4b3",
-          "1500": "a9ee7782",
-          "3000": "0cfed341"
-        }
+        "league": "ligue-2"
       },
       "stade-lavallois": {
         "slug": "stade-lavallois",
         "name": "Stade Lavallois",
         "hash": "64f428f6",
-        "league": "ligue-2",
-        "sizes": {
-          "64": "7d1ddcec",
-          "128": "f5ca6743",
-          "256": "ec66fc25",
-          "700": "7ffcc68c",
-          "1500": "41b10791",
-          "3000": "b16f638e"
-        }
+        "league": "ligue-2"
       },
       "as-saint-etienne": {
         "slug": "as-saint-etienne",
         "name": "AS Saint-Étienne",
         "hash": "1e1dee7b",
-        "league": "ligue-2",
-        "sizes": {
-          "64": "144deb42",
-          "128": "473b2bb2",
-          "256": "b6d9c83b",
-          "700": "7db0202f",
-          "1500": "e57e912b",
-          "3000": "4e4d8000"
-        }
+        "league": "ligue-2"
       },
       "fc-metz": {
         "slug": "fc-metz",
         "name": "FC Metz",
         "hash": "f7f271f6",
-        "league": "ligue-2",
-        "sizes": {
-          "64": "06656ce1",
-          "128": "2754e0ae",
-          "256": "1a20cbee",
-          "700": "32e4cd92",
-          "1500": "d284830e",
-          "3000": "f50db297"
-        }
+        "league": "ligue-2"
       },
       "dijon": {
         "slug": "dijon",
         "name": "Dijon FCO",
         "hash": "ba492737",
-        "league": "ligue-2",
-        "sizes": {
-          "64": "991edaaf",
-          "128": "2de09a89",
-          "256": "ee6faca4",
-          "700": "85c77ca1",
-          "1500": "7b775c2d",
-          "3000": "8ca3d70f"
-        }
+        "league": "ligue-2"
       },
       "sochaux": {
         "slug": "sochaux",
         "name": "FC Sochaux-Montbéliard",
         "hash": "c7197654",
-        "league": "ligue-2",
-        "sizes": {
-          "64": "7dc755df",
-          "128": "35cf68cb",
-          "256": "db80aa1d",
-          "700": "77786db6",
-          "1500": "8b1ea5d6",
-          "3000": "26e604fd"
-        }
+        "league": "ligue-2"
       },
       "amiens": {
         "slug": "amiens",
         "name": "Amiens SC",
         "hash": "1ebd9607",
-        "league": "ligue-3",
-        "sizes": {
-          "64": "3a4e5e4e",
-          "128": "d14733d7",
-          "256": "76a030b0",
-          "700": "f685afe2",
-          "1500": "78c02090",
-          "3000": "32cf4577"
-        }
+        "league": "ligue-3"
       },
       "bastia": {
         "slug": "bastia",
         "name": "SC Bastia",
         "hash": "fe97c559",
-        "league": "ligue-3",
-        "sizes": {
-          "64": "0a375077",
-          "128": "7afe5ecb",
-          "256": "ef7d8b23",
-          "700": "f9134bdd",
-          "1500": "427733cd",
-          "3000": "691d591b"
-        }
+        "league": "ligue-3"
       },
       "stade-malherbe-caen": {
         "slug": "stade-malherbe-caen",
         "name": "Stade Malherbe Caen",
         "hash": "6d1a7f61",
-        "league": "ligue-3",
-        "sizes": {
-          "64": "b0285ea4",
-          "128": "d500777d",
-          "256": "82994897",
-          "700": "517c2f8f",
-          "1500": "c7880170",
-          "3000": "8d2eaf1f"
-        }
+        "league": "ligue-3"
       },
       "rouen": {
         "slug": "rouen",
         "name": "FC Rouen",
         "hash": "3e1318b0",
-        "league": "ligue-3",
-        "sizes": {
-          "64": "ffaca65f",
-          "128": "47463fd7",
-          "256": "96519de4",
-          "700": "4a64d971",
-          "1500": "551855d5",
-          "3000": "642d7eab"
-        }
+        "league": "ligue-3"
       },
       "versailles": {
         "slug": "versailles",
         "name": "FC Versailles",
         "hash": "6e1d4c3c",
-        "league": "ligue-3",
-        "sizes": {
-          "64": "7f84544b",
-          "128": "366ea9be",
-          "256": "e1cbe443",
-          "700": "6344e0c5",
-          "1500": "6dc4b2a8",
-          "3000": "f068190f"
-        }
+        "league": "ligue-3"
       },
       "le-puy-foot-43": {
         "slug": "le-puy-foot-43",
         "name": "Le Puy Foot 43",
         "hash": "ea49f9d9",
-        "league": "ligue-3",
-        "sizes": {
-          "64": "cc15eb4a",
-          "128": "f5a68a3c",
-          "256": "8255a699",
-          "700": "fc6f898d",
-          "1500": "6eaab32c",
-          "3000": "265d1672"
-        }
+        "league": "ligue-3"
       },
       "orleans": {
         "slug": "orleans",
         "name": "US Orléans",
         "hash": "b0c4dd75",
-        "league": "ligue-3",
-        "sizes": {
-          "64": "ff86da3b",
-          "128": "7468880c",
-          "256": "b2267070",
-          "700": "3c0cae69",
-          "1500": "e15210ad",
-          "3000": "3dfdc501"
-        }
+        "league": "ligue-3"
       },
       "aubagne": {
         "slug": "aubagne",
         "name": "Aubagne FC",
         "hash": "a9274597",
-        "league": "ligue-3",
-        "sizes": {
-          "64": "2959458a",
-          "128": "9cdda619",
-          "256": "8b199cbd",
-          "700": "965135bf",
-          "1500": "1ae8740c",
-          "3000": "0663f409"
-        }
+        "league": "ligue-3"
       },
       "fc-fleury-91": {
         "slug": "fc-fleury-91",
         "name": "FC Fleury 91",
         "hash": "2bb95b95",
-        "league": "ligue-3",
-        "sizes": {
-          "64": "70adb453",
-          "128": "de1c2939",
-          "256": "d388b24c",
-          "700": "382743eb",
-          "1500": "2cba7419",
-          "3000": "cb94fae4"
-        }
+        "league": "ligue-3"
       },
       "concarneau": {
         "slug": "concarneau",
         "name": "US Concarneau",
         "hash": "e9e876a6",
-        "league": "ligue-3",
-        "sizes": {
-          "64": "c1678ca3",
-          "128": "c93751de",
-          "256": "592937f0",
-          "700": "6e95d31e",
-          "1500": "5f1f3f3c",
-          "3000": "57b3ffc5"
-        }
+        "league": "ligue-3"
       },
       "paris-13-atletico": {
         "slug": "paris-13-atletico",
         "name": "Paris 13 Atletico",
         "hash": "7596a174",
-        "league": "ligue-3",
-        "sizes": {
-          "64": "bcb9ac06",
-          "128": "1b49524b",
-          "256": "f47d3966",
-          "700": "0827208e",
-          "1500": "ae417f4b",
-          "3000": "015f88a6"
-        }
+        "league": "ligue-3"
       },
       "valenciennes": {
         "slug": "valenciennes",
         "name": "Valenciennes FC",
         "hash": "93a4ceac",
-        "league": "ligue-3",
-        "sizes": {
-          "64": "7994fb4a",
-          "128": "a0a865b3",
-          "256": "ca2ad148",
-          "700": "38e285e5",
-          "1500": "a46f6daf",
-          "3000": "2d961950"
-        }
+        "league": "ligue-3"
       },
       "villefranche-beaujolais": {
         "slug": "villefranche-beaujolais",
         "name": "Villefranche Beaujolais",
         "hash": "eb6b1086",
-        "league": "ligue-3",
-        "sizes": {
-          "64": "67f17f56",
-          "128": "b98c84c5",
-          "256": "4b39a3c4",
-          "700": "0e1358d9",
-          "1500": "a37a10ee",
-          "3000": "51484ae2"
-        }
+        "league": "ligue-3"
       },
       "quevilly-rouen-metropole": {
         "slug": "quevilly-rouen-metropole",
         "name": "Quevilly Rouen Métropole",
         "hash": "815cf4a0",
-        "league": "ligue-3",
-        "sizes": {
-          "64": "f099c583",
-          "128": "31a0f4f2",
-          "256": "e70f76e9",
-          "700": "f36fce3b",
-          "1500": "64afc286",
-          "3000": "1dc9350e"
-        }
+        "league": "ligue-3"
       },
       "bourg-en-bresse-peronnas": {
         "slug": "bourg-en-bresse-peronnas",
         "name": "Bourg-en-Bresse Péronnas 01",
         "hash": "9970cbcc",
-        "league": "ligue-3",
-        "sizes": {
-          "64": "a210f61e",
-          "128": "ac9224b4",
-          "256": "422bb9e0",
-          "700": "fb3804a7",
-          "1500": "9096bc73",
-          "3000": "8626c22e"
-        }
+        "league": "ligue-3"
       },
       "us-thionville-lusitanos": {
         "slug": "us-thionville-lusitanos",
         "name": "US Thionville Lusitanos",
         "hash": "46e170f7",
-        "league": "ligue-3",
-        "sizes": {
-          "64": "94eb5a47",
-          "128": "f2084d3d",
-          "256": "ebec8594",
-          "700": "9e52a7f5",
-          "1500": "7db7e90d",
-          "3000": "70d8c9bc"
-        }
+        "league": "ligue-3"
       },
       "vendee-fc-la-roche-sur-yon": {
         "slug": "vendee-fc-la-roche-sur-yon",
         "name": "Vendée FC La Roche-sur-Yon",
         "hash": "667346eb",
-        "league": "ligue-3",
-        "sizes": {
-          "64": "64ac952e",
-          "128": "ec9ba2ae",
-          "256": "f1234fa9",
-          "700": "312720c7",
-          "1500": "b319fdcc",
-          "3000": "5090590e"
-        }
+        "league": "ligue-3"
       },
       "as-cannes": {
         "slug": "as-cannes",
         "name": "AS Cannes",
         "hash": "044f7414",
-        "league": "ligue-3",
-        "sizes": {
-          "64": "01d3ecf5",
-          "128": "05017c4c",
-          "256": "25cc5e11",
-          "700": "541c377a",
-          "1500": "907c2bdf",
-          "3000": "7ec9a52b"
-        }
+        "league": "ligue-3"
       },
       "nimes-olympique": {
         "slug": "nimes-olympique",
         "name": "Nîmes Olympique",
         "hash": "64a82365",
-        "league": "national-1",
-        "sizes": {
-          "64": "f2a10085",
-          "128": "a255a905",
-          "256": "90eac889",
-          "700": "92cfc90c",
-          "1500": "5a61c4fb",
-          "3000": "bea9eae3"
-        }
+        "league": "national-1"
       },
       "chateauroux": {
         "slug": "chateauroux",
         "name": "LB Châteauroux",
         "hash": "5fc750aa",
-        "league": "national-1",
-        "sizes": {
-          "64": "8126889b",
-          "128": "b0134d15",
-          "256": "ab8b0079",
-          "700": "489265f4",
-          "1500": "a99996f9",
-          "3000": "dabc451e"
-        }
+        "league": "national-1"
       },
       "stade-briochin": {
         "slug": "stade-briochin",
         "name": "Stade Briochin",
         "hash": "cb0cba0f",
-        "league": "national-1",
-        "sizes": {
-          "64": "0913f3a6",
-          "128": "bc6715fd",
-          "256": "818d0a09",
-          "700": "d95bc347",
-          "1500": "33f6a593",
-          "3000": "84bb36a4"
-        }
+        "league": "national-1"
       },
       "us-creteil": {
         "slug": "us-creteil",
         "name": "US Créteil",
         "hash": "4eebc852",
-        "league": "national-1",
-        "sizes": {
-          "64": "f3686a05",
-          "128": "af84765f",
-          "256": "9ef848d3",
-          "700": "9529308a",
-          "1500": "5f1e130a",
-          "3000": "8664e7c6"
-        }
+        "league": "national-1"
       },
       "fc-dieppe": {
         "slug": "fc-dieppe",
         "name": "FC Dieppe",
         "hash": "1e4c96ff",
-        "league": "national-1",
-        "sizes": {
-          "64": "9076b028",
-          "128": "46f3f24f",
-          "256": "3996b579",
-          "700": "1f03a005",
-          "1500": "13930f04",
-          "3000": "290c9bb5"
-        }
+        "league": "national-1"
       },
       "sas-epinal": {
         "slug": "sas-epinal",
         "name": "SAS Épinal",
         "hash": "06a5a4ca",
-        "league": "national-1",
-        "sizes": {
-          "64": "3c73ee4c",
-          "128": "0eeff14f",
-          "256": "2daa556a",
-          "700": "c7132131",
-          "1500": "30de138d",
-          "3000": "2569c28e"
-        }
+        "league": "national-1"
       },
       "fcsr-haguenau": {
         "slug": "fcsr-haguenau",
         "name": "FCSR Haguenau",
         "hash": "ec8060f5",
-        "league": "national-1",
-        "sizes": {
-          "64": "f0c8c178",
-          "128": "92f5d5a7",
-          "256": "362909eb",
-          "700": "05650ded",
-          "1500": "da890db7",
-          "3000": "bc9b89fb"
-        }
+        "league": "national-1"
       },
       "sr-colmar": {
         "slug": "sr-colmar",
         "name": "SR Colmar",
         "hash": "23daf2d1",
-        "league": "national-1",
-        "sizes": {
-          "64": "f54239a4",
-          "128": "e5f05f9b",
-          "256": "d2355c8b",
-          "700": "032329a4",
-          "1500": "3aa03a56",
-          "3000": "74a42b87"
-        }
+        "league": "national-1"
       },
       "asc-biesheim": {
         "slug": "asc-biesheim",
         "name": "ASC Biesheim",
         "hash": "b38ce3fb",
-        "league": "national-1",
-        "sizes": {
-          "64": "938feadc",
-          "128": "c43437ed",
-          "256": "6d546e71",
-          "700": "25249f9d",
-          "1500": "2b9b8997",
-          "3000": "97c2d14e"
-        }
+        "league": "national-1"
       },
       "fc-chambly-oise": {
         "slug": "fc-chambly-oise",
         "name": "FC Chambly Oise",
         "hash": "20573ba3",
-        "league": "national-1",
-        "sizes": {
-          "64": "33bbd0f2",
-          "128": "77d51442",
-          "256": "a3317b98",
-          "700": "5289e358",
-          "1500": "904dc247",
-          "3000": "41fd2576"
-        }
+        "league": "national-1"
       },
       "racing-club-de-france": {
         "slug": "racing-club-de-france",
         "name": "Racing Club de France",
         "hash": "bb6d3d5c",
-        "league": "national-1",
-        "sizes": {
-          "64": "853b1654",
-          "128": "6143cf71",
-          "256": "d8e05e52",
-          "700": "d6aa8cd8",
-          "1500": "ed9b04c1",
-          "3000": "32e51f6c"
-        }
+        "league": "national-1"
       },
       "us-chantilly": {
         "slug": "us-chantilly",
         "name": "US Chantilly",
         "hash": "a47dd2d3",
-        "league": "national-1",
-        "sizes": {
-          "64": "27b8feb0",
-          "128": "29cf6b4a",
-          "256": "d525f8ed",
-          "700": "ef77ad02",
-          "1500": "6b50cfc8",
-          "3000": "76635c31"
-        }
+        "league": "national-1"
       },
       "fc-borgo": {
         "slug": "fc-borgo",
         "name": "FC Borgo",
         "hash": "fae446f3",
-        "league": "national-1",
-        "sizes": {
-          "64": "6859b821",
-          "128": "dea5d5ac",
-          "256": "7dd6b1aa",
-          "700": "2f543a44",
-          "1500": "0c93448b",
-          "3000": "afa43856"
-        }
+        "league": "national-1"
       },
       "saint-pryve-saint-hilaire": {
         "slug": "saint-pryve-saint-hilaire",
         "name": "Saint-Pryvé Saint-Hilaire FC",
         "hash": "e30135e8",
-        "league": "national-1",
-        "sizes": {
-          "64": "05479ca9",
-          "128": "d232f6ec",
-          "256": "8d882a56",
-          "700": "87a8fe53",
-          "1500": "99c8347c",
-          "3000": "10722642"
-        }
+        "league": "national-1"
       },
       "entente-feignies-aulnoye": {
         "slug": "entente-feignies-aulnoye",
         "name": "Entente Feignies Aulnoye FC",
         "hash": "9f7e667d",
-        "league": "national-1",
-        "sizes": {
-          "64": "0b35c3d5",
-          "128": "d429289c",
-          "256": "5f01fbdb",
-          "700": "28e6768f",
-          "1500": "f0186e98",
-          "3000": "a49a442a"
-        }
+        "league": "national-1"
       },
       "as-furiani-agliani": {
         "slug": "as-furiani-agliani",
         "name": "AS Furiani-Agliani",
         "hash": "a943358e",
-        "league": "national-1",
-        "sizes": {
-          "64": "46c55872",
-          "128": "05fec5ff",
-          "256": "2ec6427e",
-          "700": "1c81d51d",
-          "1500": "9b72b102",
-          "3000": "4bf42769"
-        }
+        "league": "national-1"
       },
       "us-saint-maur-lusitanos": {
         "slug": "us-saint-maur-lusitanos",
         "name": "US Saint-Maur Lusitanos",
         "hash": "a49079f9",
-        "league": "national-1",
-        "sizes": {
-          "64": "be33f4f9",
-          "128": "228dc4f8",
-          "256": "04518f6b",
-          "700": "fdaa625b",
-          "1500": "3986ccc6",
-          "3000": "0547a755"
-        }
+        "league": "national-1"
       },
       "fc-montlouis": {
         "slug": "fc-montlouis",
@@ -1105,2339 +481,1003 @@
         "slug": "uslpv",
         "name": "Union Sportive du Pays du Valois",
         "hash": "365a485c",
-        "league": "national-1",
-        "sizes": {
-          "64": "c62ab2c4",
-          "128": "85e4dfe5",
-          "256": "3dd4335d",
-          "700": "674c4190",
-          "1500": "1a080aed",
-          "3000": "6ccf2f44"
-        }
+        "league": "national-1"
       },
       "us-avranches": {
         "slug": "us-avranches",
         "name": "US Avranches",
         "hash": "554a1c10",
-        "league": "national-1",
-        "sizes": {
-          "64": "fa4322f1",
-          "128": "74a08eaa",
-          "256": "559c842c",
-          "700": "3f6d4144",
-          "1500": "37ef9e97",
-          "3000": "97c005ce"
-        }
+        "league": "national-1"
       },
       "le-poire-sur-vie": {
         "slug": "le-poire-sur-vie",
         "name": "Vendée Poiré-sur-Vie Football",
         "hash": "74d11020",
-        "league": "national-1",
-        "sizes": {
-          "64": "5f7dc43f",
-          "128": "98776d38",
-          "256": "08b2babd",
-          "700": "2804c4a8",
-          "1500": "1a13dd57",
-          "3000": "add81370"
-        }
+        "league": "national-1"
       },
       "les-herbiers-vf": {
         "slug": "les-herbiers-vf",
         "name": "Les Herbiers VF",
         "hash": "1ebbfb7a",
-        "league": "national-1",
-        "sizes": {
-          "64": "9e178d02",
-          "128": "84bf4fef",
-          "256": "c85199e2",
-          "700": "7bffadd2",
-          "1500": "4588e991",
-          "3000": "a1135720"
-        }
+        "league": "national-1"
       },
       "gsi-pontivy": {
         "slug": "gsi-pontivy",
         "name": "GSI Pontivy",
         "hash": "098863da",
-        "league": "national-1",
-        "sizes": {
-          "64": "2fa84bc9",
-          "128": "01826b93",
-          "256": "9c5bd974",
-          "700": "38d35702",
-          "1500": "387b4900",
-          "3000": "96c2431c"
-        }
+        "league": "national-1"
       },
       "aviron-bayonnais-fc": {
         "slug": "aviron-bayonnais-fc",
         "name": "Aviron Bayonnais FC",
         "hash": "152a4fd1",
-        "league": "national-1",
-        "sizes": {
-          "64": "f5f132fc",
-          "128": "9c91d0ef",
-          "256": "b1a06f5c",
-          "700": "a818bdf1",
-          "1500": "28a80de0",
-          "3000": "9008ec60"
-        }
+        "league": "national-1"
       },
       "olympique-saumur": {
         "slug": "olympique-saumur",
         "name": "Olympique Saumur FC",
         "hash": "cb7c3695",
-        "league": "national-1",
-        "sizes": {
-          "64": "ffd40070",
-          "128": "922e7315",
-          "256": "ab77f8da",
-          "700": "487c3ac6",
-          "1500": "5f70bc3a",
-          "3000": "393bfdb6"
-        }
+        "league": "national-1"
       },
       "us-granville": {
         "slug": "us-granville",
         "name": "US Granville",
         "hash": "dfd18325",
-        "league": "national-1",
-        "sizes": {
-          "64": "32fae316",
-          "128": "f1a6d147",
-          "256": "7e92ed9a",
-          "700": "53347fd9",
-          "1500": "9d01771b",
-          "3000": "94a1bb67"
-        }
+        "league": "national-1"
       },
       "voltigeurs-de-chateaubriant": {
         "slug": "voltigeurs-de-chateaubriant",
         "name": "Voltigeurs de Châteaubriant",
         "hash": "c776278d",
-        "league": "national-1",
-        "sizes": {
-          "64": "c9333785",
-          "128": "1a370019",
-          "256": "8b730ea6",
-          "700": "fe421045",
-          "1500": "b83cf914",
-          "3000": "3f3d00a3"
-        }
+        "league": "national-1"
       },
       "fc-chauray": {
         "slug": "fc-chauray",
         "name": "FC Chauray",
         "hash": "6eaa596c",
-        "league": "national-1",
-        "sizes": {
-          "64": "3dc94bdf",
-          "128": "03d90f91",
-          "256": "aab87e0f",
-          "700": "26e41998",
-          "1500": "280619b8",
-          "3000": "a4929819"
-        }
+        "league": "national-1"
       },
       "angouleme-charente-fc": {
         "slug": "angouleme-charente-fc",
         "name": "Angoulême Charente FC",
         "hash": "22c2b30b",
-        "league": "national-1",
-        "sizes": {
-          "64": "8e8557bf",
-          "128": "371ac7b1",
-          "256": "47db1d6d",
-          "700": "5cc27908",
-          "1500": "bfe22bf5",
-          "3000": "460c0ced"
-        }
+        "league": "national-1"
       },
       "dinan-lehon-fc": {
         "slug": "dinan-lehon-fc",
         "name": "Dinan Léhon FC",
         "hash": "f581df22",
-        "league": "national-1",
-        "sizes": {
-          "64": "21d25304",
-          "128": "ab7149f0",
-          "256": "c914281c",
-          "700": "4f7c3b8a",
-          "1500": "57c44eff",
-          "3000": "d278f0e0"
-        }
+        "league": "national-1"
       },
       "tarbes-pyrenees-football": {
         "slug": "tarbes-pyrenees-football",
         "name": "Tarbes Pyrénées Football",
         "hash": "be63c943",
-        "league": "national-1",
-        "sizes": {
-          "64": "db19dc4b",
-          "128": "b2a8a694",
-          "256": "4e897c33",
-          "700": "a0264afd",
-          "1500": "51c931d2",
-          "3000": "fdcfbe37"
-        }
+        "league": "national-1"
       },
       "us-saint-malo": {
         "slug": "us-saint-malo",
         "name": "US Saint-Malo",
         "hash": "ca734de7",
-        "league": "national-1",
-        "sizes": {
-          "64": "e7bf3288",
-          "128": "3bf3f981",
-          "256": "d845caee",
-          "700": "5a0cc0e6",
-          "1500": "1bd75fe1",
-          "3000": "2bd1119e"
-        }
+        "league": "national-1"
       },
       "saint-colomban-locmine": {
         "slug": "saint-colomban-locmine",
         "name": "Saint-Colomban Locminé",
         "hash": "e2bba88a",
-        "league": "national-1",
-        "sizes": {
-          "64": "a99dd7e7",
-          "128": "f1779bbb",
-          "256": "8dae9293",
-          "700": "e34f0b90",
-          "1500": "985c8b85",
-          "3000": "dba5f939"
-        }
+        "league": "national-1"
       },
       "istres-fc": {
         "slug": "istres-fc",
         "name": "Istres FC",
         "hash": "38db6865",
-        "league": "national-1",
-        "sizes": {
-          "64": "26cd562d",
-          "128": "ed3c5bb5",
-          "256": "a635dae7",
-          "700": "6c669129",
-          "1500": "2c59ce76",
-          "3000": "c81248e4"
-        }
+        "league": "national-1"
       },
       "frejus-saint-raphael": {
         "slug": "frejus-saint-raphael",
         "name": "Étoile FC Fréjus Saint-Raphaël",
         "hash": "93011a21",
-        "league": "national-1",
-        "sizes": {
-          "64": "62771a91",
-          "128": "7fb2d81b",
-          "256": "025f842d",
-          "700": "742f508a",
-          "1500": "24abc1a3",
-          "3000": "4b25344d"
-        }
+        "league": "national-1"
       },
       "lyon-la-duchere": {
         "slug": "lyon-la-duchere",
         "name": "Lyon-La Duchère",
         "hash": "f0c87bcb",
-        "league": "national-1",
-        "sizes": {
-          "64": "68467f49",
-          "128": "c01f06d0",
-          "256": "aee91e45",
-          "700": "aa3367c5",
-          "1500": "55ffe379",
-          "3000": "17c865ca"
-        }
+        "league": "national-1"
       },
       "as-saint-priest": {
         "slug": "as-saint-priest",
         "name": "AS Saint-Priest",
         "hash": "f450a0ff",
-        "league": "national-1",
-        "sizes": {
-          "64": "95536f56",
-          "128": "c8ba2440",
-          "256": "fe5e10f0",
-          "700": "d08d745e",
-          "1500": "7fd937d2",
-          "3000": "63fc3d43"
-        }
+        "league": "national-1"
       },
       "andrezieux-boutheon-fc": {
         "slug": "andrezieux-boutheon-fc",
         "name": "Andrézieux-Bouthéon FC",
         "hash": "59765695",
-        "league": "national-1",
-        "sizes": {
-          "64": "59ddd417",
-          "128": "bce70b21",
-          "256": "59aa214d",
-          "700": "3ed08cbf",
-          "1500": "271a76dd",
-          "3000": "039fa4d4"
-        }
+        "league": "national-1"
       },
       "sporting-club-toulon": {
         "slug": "sporting-club-toulon",
         "name": "Sporting Club Toulon",
         "hash": "52813569",
-        "league": "national-1",
-        "sizes": {
-          "64": "6239ab08",
-          "128": "6db771cd",
-          "256": "40bd1609",
-          "700": "be3a1663",
-          "1500": "dddf0ccb",
-          "3000": "1c464bec"
-        }
+        "league": "national-1"
       },
       "hyeres-fc": {
         "slug": "hyeres-fc",
         "name": "Hyères FC",
         "hash": "ecdc3c1d",
-        "league": "national-1",
-        "sizes": {
-          "64": "a01c7855",
-          "128": "4a27d1eb",
-          "256": "6820e8fd",
-          "700": "83fb57a8",
-          "1500": "ec22d7d8",
-          "3000": "68a36e6c"
-        }
+        "league": "national-1"
       },
       "canet-roussillon-fc": {
         "slug": "canet-roussillon-fc",
         "name": "Canet Roussillon FC",
         "hash": "e320a336",
-        "league": "national-1",
-        "sizes": {
-          "64": "139eae87",
-          "128": "893278cc",
-          "256": "625bcec7",
-          "700": "b7ac4e6b",
-          "1500": "e2f2743e",
-          "3000": "bae38ba4"
-        }
+        "league": "national-1"
       },
       "goal-fc": {
         "slug": "goal-fc",
         "name": "GOAL FC",
         "hash": "bf3d40cf",
-        "league": "national-1",
-        "sizes": {
-          "64": "826d0fae",
-          "128": "cdca330a",
-          "256": "5aa5cac0",
-          "700": "2567e6f0",
-          "1500": "28a11a6e",
-          "3000": "8035d967"
-        }
+        "league": "national-1"
       },
       "bourges-fc": {
         "slug": "bourges-fc",
         "name": "Bourges FC",
         "hash": "c5f8ad64",
-        "league": "national-1",
-        "sizes": {
-          "64": "44efb239",
-          "128": "90a45e49",
-          "256": "dc7368b3",
-          "700": "49611b4b",
-          "1500": "40d60a5e",
-          "3000": "f1b4f39e"
-        }
+        "league": "national-1"
       },
       "fc-limonest-dardilly-saint-didier": {
         "slug": "fc-limonest-dardilly-saint-didier",
         "name": "FC Limonest Dardilly Saint-Didier",
         "hash": "893da0a4",
-        "league": "national-1",
-        "sizes": {
-          "64": "844e64fc",
-          "128": "24f8f4eb",
-          "256": "cdec89ae",
-          "700": "5392c353",
-          "1500": "3af81ba1",
-          "3000": "3fb9b2fb"
-        }
+        "league": "national-1"
       },
       "hauts-lyonnais": {
         "slug": "hauts-lyonnais",
         "name": "Hauts Lyonnais",
         "hash": "336c9a96",
-        "league": "national-1",
-        "sizes": {
-          "64": "97690fcf",
-          "128": "a887a4db",
-          "256": "9146aefb",
-          "700": "4c922c3a",
-          "1500": "3172d5f7",
-          "3000": "4e14eff1"
-        }
+        "league": "national-1"
       },
       "gfa-rumilly-vallieres": {
         "slug": "gfa-rumilly-vallieres",
         "name": "GFA Rumilly Vallières",
         "hash": "409aa8b8",
-        "league": "national-1",
-        "sizes": {
-          "64": "9d0979a1",
-          "128": "37d2eeaf",
-          "256": "2a496f8e",
-          "700": "84c54b5b",
-          "1500": "30139c32",
-          "3000": "0c4349d1"
-        }
+        "league": "national-1"
       },
       "championnat-national": {
         "slug": "championnat-national",
         "name": "Championnat National",
         "hash": "d7873b6f",
-        "league": "",
-        "sizes": {
-          "64": "e2ef2d61",
-          "128": "8929e51e",
-          "256": "3be08c65",
-          "700": "1e62fd5d",
-          "1500": "01521267",
-          "3000": "c56c5f48"
-        }
+        "league": ""
       },
       "ajaccio": {
         "slug": "ajaccio",
         "name": "AC Ajaccio",
         "hash": "f402708f",
-        "league": "",
-        "sizes": {
-          "64": "39b57e30",
-          "128": "5fba3387",
-          "256": "4f701b2d",
-          "700": "d5ef6c3c",
-          "1500": "f5bfc759",
-          "3000": "de237a22"
-        }
+        "league": ""
       },
       "bordeaux": {
         "slug": "bordeaux",
         "name": "Bordeaux",
         "hash": "075d79ca",
-        "league": "",
-        "sizes": {
-          "64": "94f98c30",
-          "128": "457a7a99",
-          "256": "6720f0a0",
-          "700": "dfc8c9fe",
-          "1500": "eccdedfc",
-          "3000": "f8e4a074"
-        }
+        "league": ""
       },
       "rc-roubaix": {
         "slug": "rc-roubaix",
         "name": "RC Roubaix",
         "hash": "9eb029a8",
-        "league": "",
-        "sizes": {
-          "64": "afadda71",
-          "128": "98929ab4",
-          "256": "58e41d66",
-          "700": "57d732fa",
-          "1500": "61cd2e49",
-          "3000": "be32ab3b"
-        }
+        "league": ""
       },
       "fc-martigues": {
         "slug": "fc-martigues",
         "name": "FC Martigues",
         "hash": "cf2cf7c3",
-        "league": "",
-        "sizes": {
-          "64": "b9779dd5",
-          "128": "ff870040",
-          "256": "91b72785",
-          "700": "d8269ab8",
-          "1500": "af65235b",
-          "3000": "46bab917"
-        }
+        "league": ""
       },
       "ac-amboise": {
         "slug": "ac-amboise",
         "name": "AC Amboise",
         "hash": "72099fa4",
-        "league": "",
-        "sizes": {
-          "64": "dc338ee8",
-          "128": "05fc57b6",
-          "256": "bec6fc71",
-          "700": "676edffe",
-          "1500": "6f3d6806",
-          "3000": "28db246f"
-        }
+        "league": ""
       },
       "ac-amiens": {
         "slug": "ac-amiens",
         "name": "AC Amiens",
         "hash": "c11d6995",
-        "league": "",
-        "sizes": {
-          "64": "a8dd9a73",
-          "128": "c58580b2",
-          "256": "ee8cae7a",
-          "700": "2d9809f0",
-          "1500": "9694308a",
-          "3000": "18435c2a"
-        }
+        "league": ""
       },
       "ac-avigonnais": {
         "slug": "ac-avigonnais",
         "name": "AC Avigonnais",
         "hash": "26f95368",
-        "league": "",
-        "sizes": {
-          "64": "a1fe8348",
-          "128": "91ea88c6",
-          "256": "8d2a0144",
-          "700": "8889dafa",
-          "1500": "bd182b13",
-          "3000": "503f61ad"
-        }
+        "league": ""
       },
       "albi-marssac-tarn-football-asptt": {
         "slug": "albi-marssac-tarn-football-asptt",
         "name": "Albi Marssac Tarn Football ASPTT",
         "hash": "4149b24c",
-        "league": "",
-        "sizes": {
-          "64": "62e34265",
-          "128": "558464c8",
-          "256": "e66633b1",
-          "700": "cfcf532e",
-          "1500": "2bf95719",
-          "3000": "07ea4c7a"
-        }
+        "league": ""
       },
       "as-aix-en-provence": {
         "slug": "as-aix-en-provence",
         "name": "AS Aix-en-Provence",
         "hash": "d4305c43",
-        "league": "",
-        "sizes": {
-          "64": "3b8b7516",
-          "128": "e24925b8",
-          "256": "e95a958f",
-          "700": "06bf20b2",
-          "1500": "8b6959e1",
-          "3000": "cd244cb5"
-        }
+        "league": ""
       },
       "as-aixoise": {
         "slug": "as-aixoise",
         "name": "AS Aixoise",
         "hash": "ab156d15",
-        "league": "",
-        "sizes": {
-          "64": "4cb4c4ef",
-          "128": "c190b0a2",
-          "256": "eb79291a",
-          "700": "43a88499",
-          "1500": "19a7071c",
-          "3000": "87310ef5"
-        }
+        "league": ""
       },
       "as-baume-les-dames": {
         "slug": "as-baume-les-dames",
         "name": "AS Baume-les-Dames",
         "hash": "23075d10",
-        "league": "",
-        "sizes": {
-          "64": "74cfa86c",
-          "128": "6a969a6d",
-          "256": "bbe22c3a",
-          "700": "0ae2f89c",
-          "1500": "41635bc8",
-          "3000": "a27d9a51"
-        }
+        "league": ""
       },
       "as-beziers": {
         "slug": "as-beziers",
         "name": "AS Béziers",
         "hash": "390cae21",
-        "league": "",
-        "sizes": {
-          "64": "0e233aa8",
-          "128": "2f39a378",
-          "256": "a1115b42",
-          "700": "54ba8265",
-          "1500": "9735057a",
-          "3000": "9ab7dad6"
-        }
+        "league": ""
       },
       "as-brest": {
         "slug": "as-brest",
         "name": "AS Brest",
         "hash": "0f78d10f",
-        "league": "",
-        "sizes": {
-          "64": "12974db0",
-          "128": "d58c8d57",
-          "256": "7c46fa40",
-          "700": "6779e445",
-          "1500": "286e988a",
-          "3000": "537fc4f3"
-        }
+        "league": ""
       },
       "as-gien": {
         "slug": "as-gien",
         "name": "AS Gien",
         "hash": "4cc85aad",
-        "league": "",
-        "sizes": {
-          "64": "9a8a606b",
-          "128": "351f40fa",
-          "256": "cd8a9c2d",
-          "700": "5f723c56",
-          "1500": "69ff382d",
-          "3000": "eaa1c610"
-        }
+        "league": ""
       },
       "as-illzach-modenheim": {
         "slug": "as-illzach-modenheim",
         "name": "AS Illzach Modenheim",
         "hash": "42bf7f00",
-        "league": "",
-        "sizes": {
-          "64": "2a9e1058",
-          "128": "bd5f5dc6",
-          "256": "808d1984",
-          "700": "d801d6ec",
-          "1500": "f3016256",
-          "3000": "5834efd1"
-        }
+        "league": ""
       },
       "as-marck-football": {
         "slug": "as-marck-football",
         "name": "AS Marck Football",
         "hash": "6cead90c",
-        "league": "",
-        "sizes": {
-          "64": "3764c9f2",
-          "128": "465c7436",
-          "256": "bbc8625d",
-          "700": "f72417d4",
-          "1500": "5bd41a3f",
-          "3000": "37f0c016"
-        }
+        "league": ""
       },
       "as-strasbourg": {
         "slug": "as-strasbourg",
         "name": "AS Strasbourg",
         "hash": "09e22f2b",
-        "league": "",
-        "sizes": {
-          "64": "dca89a36",
-          "128": "582538db",
-          "256": "53ebad26",
-          "700": "faaf25db",
-          "1500": "f3ff6940",
-          "3000": "c1180707"
-        }
+        "league": ""
       },
       "as-vitre": {
         "slug": "as-vitre",
         "name": "AS Vitré",
         "hash": "27f4e235",
-        "league": "",
-        "sizes": {
-          "64": "804ed073",
-          "128": "83bd62f7",
-          "256": "228c7a0a",
-          "700": "27d75694",
-          "1500": "c0c89604",
-          "3000": "6f0bc78d"
-        }
+        "league": ""
       },
       "asca-wittelsheim": {
         "slug": "asca-wittelsheim",
         "name": "ASCA Wittelsheim",
         "hash": "aa101b29",
-        "league": "",
-        "sizes": {
-          "64": "9a1d4d89",
-          "128": "b3586f72",
-          "256": "f0ac5b50",
-          "700": "792cc2fb",
-          "1500": "7fa4e272",
-          "3000": "e4a5e2f5"
-        }
+        "league": ""
       },
       "avoine-olympique-chinon-cinais": {
         "slug": "avoine-olympique-chinon-cinais",
         "name": "Avoine Olympique Chinon Cinais",
         "hash": "f4301aeb",
-        "league": "",
-        "sizes": {
-          "64": "ec382dfe",
-          "128": "6ddafe1e",
-          "256": "a66c3fb7",
-          "700": "297ea182",
-          "1500": "7ddc1087",
-          "3000": "55f78f9e"
-        }
+        "league": ""
       },
       "balma-sc": {
         "slug": "balma-sc",
         "name": "Balma SC",
         "hash": "eb91320b",
-        "league": "",
-        "sizes": {
-          "64": "f8874802",
-          "128": "ff1e675a",
-          "256": "aafe956b",
-          "700": "f7d803c7",
-          "1500": "35946b2e",
-          "3000": "2ee669de"
-        }
+        "league": ""
       },
       "bergerac-perigord-fc": {
         "slug": "bergerac-perigord-fc",
         "name": "Bergerac Périgord FC",
         "hash": "fd30957a",
-        "league": "",
-        "sizes": {
-          "64": "69673a79",
-          "128": "98018f73",
-          "256": "fa34b169",
-          "700": "33d46369",
-          "1500": "e21a1368",
-          "3000": "5e701981"
-        }
+        "league": ""
       },
       "blagnac-fc": {
         "slug": "blagnac-fc",
         "name": "Blagnac FC",
         "hash": "579efa49",
-        "league": "",
-        "sizes": {
-          "64": "342dd01e",
-          "128": "e9756c1b",
-          "256": "512403fb",
-          "700": "988c8b25",
-          "1500": "3106fbe3",
-          "3000": "6d35559a"
-        }
+        "league": ""
       },
       "c-chartres-football": {
         "slug": "c-chartres-football",
         "name": "C&#39;Chartres Football",
         "hash": "35a8f536",
-        "league": "",
-        "sizes": {
-          "64": "f2f41650",
-          "128": "c1b65756",
-          "256": "9322be60",
-          "700": "c4805e50",
-          "1500": "256cd8ff",
-          "3000": "8ff50b6d"
-        }
+        "league": ""
       },
       "ca-lisieux-pays-d-auge": {
         "slug": "ca-lisieux-pays-d-auge",
         "name": "CA Lisieux Pays d&#39;Auge",
         "hash": "cf2886f8",
-        "league": "",
-        "sizes": {
-          "64": "837f3437",
-          "128": "b5fa1f42",
-          "256": "d3069fc3",
-          "700": "9410539d",
-          "1500": "577bcc96",
-          "3000": "5945e616"
-        }
+        "league": ""
       },
       "ca-pontarlier": {
         "slug": "ca-pontarlier",
         "name": "CA Pontarlier",
         "hash": "0fce6124",
-        "league": "",
-        "sizes": {
-          "64": "9a839f26",
-          "128": "3aeb3f9e",
-          "256": "68ff6219",
-          "700": "a90f2cdf",
-          "1500": "7932d913",
-          "3000": "d97410cb"
-        }
+        "league": ""
       },
       "chamois-niortais": {
         "slug": "chamois-niortais",
         "name": "Chamois Niortais",
         "hash": "d54c1b01",
-        "league": "",
-        "sizes": {
-          "64": "f098c104",
-          "128": "b3c7c224",
-          "256": "f111c2f1",
-          "700": "421f1c7e",
-          "1500": "4da468be",
-          "3000": "2e1d11e0"
-        }
+        "league": ""
       },
       "cpb-brequigny-football": {
         "slug": "cpb-brequigny-football",
         "name": "CPB Bréquigny Football",
         "hash": "8a2ef43c",
-        "league": "",
-        "sizes": {
-          "64": "66cff7c3",
-          "128": "10b16797",
-          "256": "c1d9c961",
-          "700": "58dd6d56",
-          "1500": "a359c99c",
-          "3000": "db5afcf2"
-        }
+        "league": ""
       },
       "cs-blenod": {
         "slug": "cs-blenod",
         "name": "CS Blénod",
         "hash": "201bc32e",
-        "league": "",
-        "sizes": {
-          "64": "f21f5607",
-          "128": "27d9e9d2",
-          "256": "ad17f7ec",
-          "700": "9530faf6",
-          "1500": "569fecce",
-          "3000": "8ec07f9c"
-        }
+        "league": ""
       },
       "cs-sedan-ardennes": {
         "slug": "cs-sedan-ardennes",
         "name": "CS Sedan Ardennes",
         "hash": "525f191b",
-        "league": "",
-        "sizes": {
-          "64": "52e1cba7",
-          "128": "0e9257e0",
-          "256": "4beb23c6",
-          "700": "b5e3de99",
-          "1500": "2f32f0c5",
-          "3000": "ef6f61c8"
-        }
+        "league": ""
       },
       "ecommoy-fc": {
         "slug": "ecommoy-fc",
         "name": "Écommoy FC",
         "hash": "2fc87634",
-        "league": "",
-        "sizes": {
-          "64": "962a74c9",
-          "128": "5a737765",
-          "256": "e6b10c75",
-          "700": "816db63f",
-          "1500": "0ecd5603",
-          "3000": "7e86cff5"
-        }
+        "league": ""
       },
       "es-cormelles": {
         "slug": "es-cormelles",
         "name": "ES Cormelles",
         "hash": "4de72c14",
-        "league": "",
-        "sizes": {
-          "64": "ac64223d",
-          "128": "0c26bd78",
-          "256": "606d7d5a",
-          "700": "1ba23e93",
-          "1500": "87aae595",
-          "3000": "36c6a37b"
-        }
+        "league": ""
       },
       "es-vitrolles": {
         "slug": "es-vitrolles",
         "name": "ES Vitrolles",
         "hash": "e592442f",
-        "league": "",
-        "sizes": {
-          "64": "b12cee8e",
-          "128": "2d5fcdb7",
-          "256": "65253921",
-          "700": "567765e3",
-          "1500": "bc49599d",
-          "3000": "5410305b"
-        }
+        "league": ""
       },
       "esa-brive": {
         "slug": "esa-brive",
         "name": "ESA Brive",
         "hash": "e723415d",
-        "league": "",
-        "sizes": {
-          "64": "7162ecb6",
-          "128": "723c1db8",
-          "256": "e5f80a53",
-          "700": "f6be8c07",
-          "1500": "6aabfdba",
-          "3000": "38bf1677"
-        }
+        "league": ""
       },
       "esof-vendee-la-roche-sur-yon": {
         "slug": "esof-vendee-la-roche-sur-yon",
         "name": "ESOF Vendée La Roche-sur-Yon",
         "hash": "aaa4b2e2",
-        "league": "",
-        "sizes": {
-          "64": "57986576",
-          "128": "e6c812d4",
-          "256": "f44b3ef9",
-          "700": "0a7a3de4",
-          "1500": "0b90e277",
-          "3000": "d815a84b"
-        }
+        "league": ""
       },
       "evreux-fc-27": {
         "slug": "evreux-fc-27",
         "name": "Évreux FC 27",
         "hash": "23291830",
-        "league": "",
-        "sizes": {
-          "64": "7b36b5d7",
-          "128": "d3c744f4",
-          "256": "1ce0f68d",
-          "700": "980ee7db",
-          "1500": "2ac806d9",
-          "3000": "db4df05e"
-        }
+        "league": ""
       },
       "fa-laval": {
         "slug": "fa-laval",
         "name": "FA Laval",
         "hash": "652e2a87",
-        "league": "",
-        "sizes": {
-          "64": "27f72bc6",
-          "128": "625aef48",
-          "256": "23b904d8",
-          "700": "166ed26f",
-          "1500": "0ce08d5d",
-          "3000": "160348be"
-        }
+        "league": ""
       },
       "fc-alberes-argeles": {
         "slug": "fc-alberes-argeles",
         "name": "FC Albères Argelès",
         "hash": "b073ba2d",
-        "league": "",
-        "sizes": {
-          "64": "b70fc60e",
-          "128": "6e645da6",
-          "256": "eb8d8c45",
-          "700": "c8f1366b",
-          "1500": "46bbd74d",
-          "3000": "1830e43a"
-        }
+        "league": ""
       },
       "fc-antibes": {
         "slug": "fc-antibes",
         "name": "FC Antibes",
         "hash": "3b5def1b",
-        "league": "",
-        "sizes": {
-          "64": "5d56c6be",
-          "128": "a3c7bd6e",
-          "256": "2b08f35c",
-          "700": "bc44c9e1",
-          "1500": "b4b582f2",
-          "3000": "ff395198"
-        }
+        "league": ""
       },
       "fc-argentan": {
         "slug": "fc-argentan",
         "name": "FC Argentan",
         "hash": "4a3e4a5a",
-        "league": "",
-        "sizes": {
-          "64": "6a8877b7",
-          "128": "5df4e77e",
-          "256": "2a281021",
-          "700": "924e495c",
-          "1500": "5a89f188",
-          "3000": "7038c1b1"
-        }
+        "league": ""
       },
       "fc-balagne": {
         "slug": "fc-balagne",
         "name": "FC Balagne",
         "hash": "ceca27b1",
-        "league": "",
-        "sizes": {
-          "64": "515ac363",
-          "128": "3e5c5daf",
-          "256": "2d40ed3e",
-          "700": "75dbc79f",
-          "1500": "ea3a53ff",
-          "3000": "328de2bf"
-        }
+        "league": ""
       },
       "fc-bischwiller": {
         "slug": "fc-bischwiller",
         "name": "FC Bischwiller",
         "hash": "17cac606",
-        "league": "",
-        "sizes": {
-          "64": "34f87da8",
-          "128": "5d57df64",
-          "256": "eb8f6894",
-          "700": "b0e44c82",
-          "1500": "b5d7c7bc",
-          "3000": "cb763b9f"
-        }
+        "league": ""
       },
       "fc-bressuire": {
         "slug": "fc-bressuire",
         "name": "FC Bressuire",
         "hash": "39985219",
-        "league": "",
-        "sizes": {
-          "64": "5efc9f18",
-          "128": "30ac12df",
-          "256": "cff278bf",
-          "700": "597fcc2e",
-          "1500": "2a493e4e",
-          "3000": "c5562b36"
-        }
+        "league": ""
       },
       "fc-challans": {
         "slug": "fc-challans",
         "name": "FC Challans",
         "hash": "4b66ea48",
-        "league": "",
-        "sizes": {
-          "64": "6e55233c",
-          "128": "2d0c2c9e",
-          "256": "55176640",
-          "700": "21262731",
-          "1500": "8d0d749f",
-          "3000": "475bc7c8"
-        }
+        "league": ""
       },
       "fc-gueugnon": {
         "slug": "fc-gueugnon",
         "name": "FC Gueugnon",
         "hash": "b0d50625",
-        "league": "",
-        "sizes": {
-          "64": "2927cc7a",
-          "128": "9731e413",
-          "256": "6ec9d4b6",
-          "700": "5d54bff3",
-          "1500": "cd8232cd",
-          "3000": "77344b95"
-        }
+        "league": ""
       },
       "fc-mantois": {
         "slug": "fc-mantois",
         "name": "FC Mantois",
         "hash": "8383c530",
-        "league": "",
-        "sizes": {
-          "64": "5938fd73",
-          "128": "34350c6a",
-          "256": "ebc0a724",
-          "700": "976ba26b",
-          "1500": "070eeee0",
-          "3000": "802aff0e"
-        }
+        "league": ""
       },
       "fc-marmande-47": {
         "slug": "fc-marmande-47",
         "name": "FC Marmande 47",
         "hash": "1f8331c0",
-        "league": "",
-        "sizes": {
-          "64": "97c36e2e",
-          "128": "243a6a53",
-          "256": "6ba84fa0",
-          "700": "b520f380",
-          "1500": "5ab1f213",
-          "3000": "5d7da89e"
-        }
+        "league": ""
       },
       "fc-mulhouse": {
         "slug": "fc-mulhouse",
         "name": "FC Mulhouse",
         "hash": "5ecf0ee7",
-        "league": "",
-        "sizes": {
-          "64": "406240dd",
-          "128": "332d5134",
-          "256": "c69d173c",
-          "700": "7d7c7652",
-          "1500": "0ad0cca5",
-          "3000": "290b3fe4"
-        }
+        "league": ""
       },
       "fc-nevers": {
         "slug": "fc-nevers",
         "name": "FC Nevers",
         "hash": "34c9e50b",
-        "league": "",
-        "sizes": {
-          "64": "08830b7d",
-          "128": "4bbd7d27",
-          "256": "91f1b1c9",
-          "700": "00e64aae",
-          "1500": "9b2d0dd4",
-          "3000": "529319ce"
-        }
+        "league": ""
       },
       "fc-saint-lo-manche": {
         "slug": "fc-saint-lo-manche",
         "name": "FC Saint-Lô Manche",
         "hash": "9bf7526f",
-        "league": "",
-        "sizes": {
-          "64": "1eba08c0",
-          "128": "eacf4449",
-          "256": "4e557a48",
-          "700": "bc378106",
-          "1500": "856c625a",
-          "3000": "2f6d03c8"
-        }
+        "league": ""
       },
       "fc-saint-medard-en-jalles": {
         "slug": "fc-saint-medard-en-jalles",
         "name": "FC Saint-Médard-en-Jalles",
         "hash": "198cc93f",
-        "league": "",
-        "sizes": {
-          "64": "dc1b9e7f",
-          "128": "11ba4864",
-          "256": "059ff1c8",
-          "700": "1fbf3fd4",
-          "1500": "9697ccd4",
-          "3000": "b2a2010d"
-        }
+        "league": ""
       },
       "fc-vaulx-en-velin": {
         "slug": "fc-vaulx-en-velin",
         "name": "FC Vaulx-en-Velin",
         "hash": "b5101e84",
-        "league": "",
-        "sizes": {
-          "64": "e11af279",
-          "128": "455e1ef5",
-          "256": "b4633c59",
-          "700": "ee4b5988",
-          "1500": "5dd96d77",
-          "3000": "9862e80e"
-        }
+        "league": ""
       },
       "fce-schirrhein-schirrhoffen": {
         "slug": "fce-schirrhein-schirrhoffen",
         "name": "FCE Schirrhein-Schirrhoffen",
         "hash": "d9608aab",
-        "league": "",
-        "sizes": {
-          "64": "079988cc",
-          "128": "16ed111e",
-          "256": "c8e22299",
-          "700": "736c4087",
-          "1500": "c7f0a5d1",
-          "3000": "4735c2e1"
-        }
+        "league": ""
       },
       "fcm-aubervilliers": {
         "slug": "fcm-aubervilliers",
         "name": "FCM Aubervilliers",
         "hash": "22544e21",
-        "league": "",
-        "sizes": {
-          "64": "db6a18b1",
-          "128": "61137bea",
-          "256": "263fa4c7",
-          "700": "5a90e827",
-          "1500": "73f986f1",
-          "3000": "5203c7f1"
-        }
+        "league": ""
       },
       "gazelec-ajaccio": {
         "slug": "gazelec-ajaccio",
         "name": "Gazélec Ajaccio",
         "hash": "82a0bdd2",
-        "league": "",
-        "sizes": {
-          "64": "47e609bc",
-          "128": "ae37b36c",
-          "256": "73884c00",
-          "700": "099a3541",
-          "1500": "7a991b60",
-          "3000": "319ad84e"
-        }
+        "league": ""
       },
       "iris-club-de-croix": {
         "slug": "iris-club-de-croix",
         "name": "Iris Club de Croix",
         "hash": "f859366b",
-        "league": "",
-        "sizes": {
-          "64": "f3fdeffc",
-          "128": "92e60078",
-          "256": "9130c06c",
-          "700": "d5cef16a",
-          "1500": "1a596e10",
-          "3000": "0c4d6c07"
-        }
+        "league": ""
       },
       "ja-isle": {
         "slug": "ja-isle",
         "name": "JA Isle",
         "hash": "498d4ef5",
-        "league": "",
-        "sizes": {
-          "64": "eeaf0489",
-          "128": "0ddd50c4",
-          "256": "d5fc1ca5",
-          "700": "fd819d9c",
-          "1500": "72ee202f",
-          "3000": "1c176137"
-        }
+        "league": ""
       },
       "joue-les-tours-fc-touraine": {
         "slug": "joue-les-tours-fc-touraine",
         "name": "Joué-lès-Tours FC Touraine",
         "hash": "7a84aab8",
-        "league": "",
-        "sizes": {
-          "64": "807236dc",
-          "128": "98552616",
-          "256": "7e405234",
-          "700": "25020627",
-          "1500": "d45bea40",
-          "3000": "a552cb0c"
-        }
+        "league": ""
       },
       "jura-sud-foot": {
         "slug": "jura-sud-foot",
         "name": "Jura Sud Foot",
         "hash": "d1ce6c2f",
-        "league": "",
-        "sizes": {
-          "64": "2f925558",
-          "128": "c2ead002",
-          "256": "e72b29de",
-          "700": "0de5e050",
-          "1500": "cc48933d",
-          "3000": "d6a769a8"
-        }
+        "league": ""
       },
       "lamballe-fc": {
         "slug": "lamballe-fc",
         "name": "Lamballe FC",
         "hash": "ca6b8494",
-        "league": "",
-        "sizes": {
-          "64": "19964581",
-          "128": "43cf6b5f",
-          "256": "432acf86",
-          "700": "81364838",
-          "1500": "3fab8c58",
-          "3000": "16b0e46c"
-        }
+        "league": ""
       },
       "lannion-fc": {
         "slug": "lannion-fc",
         "name": "Lannion FC",
         "hash": "cd3ab0c1",
-        "league": "",
-        "sizes": {
-          "64": "3112ed05",
-          "128": "7849aaf2",
-          "256": "1319d1a9",
-          "700": "7ed7326a",
-          "1500": "3c7c40e5",
-          "3000": "401e9f69"
-        }
+        "league": ""
       },
       "le-touquet-athletic-club": {
         "slug": "le-touquet-athletic-club",
         "name": "Le Touquet Athletic Club",
         "hash": "98e5689f",
-        "league": "",
-        "sizes": {
-          "64": "132cdc11",
-          "128": "76d7512e",
-          "256": "8c33e199",
-          "700": "c91f1ee5",
-          "1500": "bd3d9dd8",
-          "3000": "58aaeeff"
-        }
+        "league": ""
       },
       "libourne-fa": {
         "slug": "libourne-fa",
         "name": "Libourne FA",
         "hash": "b8717973",
-        "league": "",
-        "sizes": {
-          "64": "84233e6d",
-          "128": "142cbe48",
-          "256": "9fbb24bc",
-          "700": "61f52be2",
-          "1500": "d9cbe5a2",
-          "3000": "9080c6ae"
-        }
+        "league": ""
       },
       "louhans-cuiseaux-fc": {
         "slug": "louhans-cuiseaux-fc",
         "name": "Louhans-Cuiseaux FC",
         "hash": "20d03f53",
-        "league": "",
-        "sizes": {
-          "64": "472ceb83",
-          "128": "f5721641",
-          "256": "a760450a",
-          "700": "ddbad956",
-          "1500": "898e4ed1",
-          "3000": "1ff9407d"
-        }
+        "league": ""
       },
       "marignane-gignac-cote-bleue-fc": {
         "slug": "marignane-gignac-cote-bleue-fc",
         "name": "Marignane Gignac Côte Bleue FC",
         "hash": "f83581d1",
-        "league": "",
-        "sizes": {
-          "64": "1a78c195",
-          "128": "69f51423",
-          "256": "8cc5f2fd",
-          "700": "5fc9d0e0",
-          "1500": "24407a0c",
-          "3000": "142705ec"
-        }
+        "league": ""
       },
       "montlucon-football": {
         "slug": "montlucon-football",
         "name": "Montluçon Football",
         "hash": "db22847e",
-        "league": "",
-        "sizes": {
-          "64": "79ca8837",
-          "128": "d52ba009",
-          "256": "d07655b6",
-          "700": "f4f5b5ca",
-          "1500": "91bd23fa",
-          "3000": "8d5448d5"
-        }
+        "league": ""
       },
       "olympique-ales-cevennes": {
         "slug": "olympique-ales-cevennes",
         "name": "Olympique Alès Cévennes",
         "hash": "1f0abb6b",
-        "league": "",
-        "sizes": {
-          "64": "505395c6",
-          "128": "79e947da",
-          "256": "fb348b20",
-          "700": "e188f71f",
-          "1500": "d61d152d",
-          "3000": "54b1233f"
-        }
+        "league": ""
       },
       "olympique-charleville-prix-ardenne-metropole": {
         "slug": "olympique-charleville-prix-ardenne-metropole",
         "name": "Olympique Charleville Prix Ardenne Métropole",
         "hash": "5abc97a0",
-        "league": "",
-        "sizes": {
-          "64": "5d9479a7",
-          "128": "eecc528f",
-          "256": "52a46404",
-          "700": "bf05a866",
-          "1500": "5285d07b",
-          "3000": "6b9ebb35"
-        }
+        "league": ""
       },
       "olympique-saint-quentin": {
         "slug": "olympique-saint-quentin",
         "name": "Olympique Saint-Quentin",
         "hash": "da258d06",
-        "league": "",
-        "sizes": {
-          "64": "e826ef15",
-          "128": "491ed931",
-          "256": "d0c3cb05",
-          "700": "98f825b6",
-          "1500": "f92fa033",
-          "3000": "fc81d017"
-        }
+        "league": ""
       },
       "rapid-omnisports-menton": {
         "slug": "rapid-omnisports-menton",
         "name": "Rapid Omnisports Menton",
         "hash": "e31b66cf",
-        "league": "",
-        "sizes": {
-          "64": "f84a13e3",
-          "128": "a6686d60",
-          "256": "432d08fd",
-          "700": "d4ee4126",
-          "1500": "c68ab20b",
-          "3000": "2f946e44"
-        }
+        "league": ""
       },
       "rc-calais": {
         "slug": "rc-calais",
         "name": "RC Calais",
         "hash": "18893b45",
-        "league": "",
-        "sizes": {
-          "64": "a8666bf5",
-          "128": "dd8b00df",
-          "256": "f2cea4c3",
-          "700": "b8c06514",
-          "1500": "e0db671a",
-          "3000": "68f2dd4f"
-        }
+        "league": ""
       },
       "rc-flechois": {
         "slug": "rc-flechois",
         "name": "RC Fléchois",
         "hash": "09d7f92e",
-        "league": "",
-        "sizes": {
-          "64": "ab6704c9",
-          "128": "52448b61",
-          "256": "9d5f6c1d",
-          "700": "07606dc4",
-          "1500": "a6fbbce9",
-          "3000": "a6dd512d"
-        }
+        "league": ""
       },
       "rc-pays-de-grasse": {
         "slug": "rc-pays-de-grasse",
         "name": "RC Pays de Grasse",
         "hash": "37562159",
-        "league": "",
-        "sizes": {
-          "64": "a9fb16ff",
-          "128": "6f951f2f",
-          "256": "cbfb7555",
-          "700": "04776e81",
-          "1500": "eecaacc5",
-          "3000": "01b0658e"
-        }
+        "league": ""
       },
       "rc-vichy": {
         "slug": "rc-vichy",
         "name": "RC Vichy",
         "hash": "e00f6ace",
-        "league": "",
-        "sizes": {
-          "64": "e663cf06",
-          "128": "2aff9d19",
-          "256": "58cae8fd",
-          "700": "50cbc28e",
-          "1500": "1cec5730",
-          "3000": "82e9d647"
-        }
+        "league": ""
       },
       "rcs-la-chapelle": {
         "slug": "rcs-la-chapelle",
         "name": "RCS La Chapelle",
         "hash": "bdbc5123",
-        "league": "",
-        "sizes": {
-          "64": "1bd178cc",
-          "128": "28d85e7d",
-          "256": "156bbee3",
-          "700": "399614f6",
-          "1500": "8f98519d",
-          "3000": "d604b410"
-        }
+        "league": ""
       },
       "reims-sainte-anne": {
         "slug": "reims-sainte-anne",
         "name": "Reims Sainte-Anne",
         "hash": "bde1cd50",
-        "league": "",
-        "sizes": {
-          "64": "7094cd02",
-          "128": "842f1bcf",
-          "256": "4a06197c",
-          "700": "59a81fec",
-          "1500": "d0c16d08",
-          "3000": "af73bb19"
-        }
+        "league": ""
       },
       "riviera-fc": {
         "slug": "riviera-fc",
         "name": "Riviera FC",
         "hash": "cf580445",
-        "league": "",
-        "sizes": {
-          "64": "4e4018de",
-          "128": "914e226b",
-          "256": "3398794e",
-          "700": "673dbb91",
-          "1500": "1dcf6e2f",
-          "3000": "f2de05c1"
-        }
+        "league": ""
       },
       "saint-nazaire-atlantique-football": {
         "slug": "saint-nazaire-atlantique-football",
         "name": "Saint-Nazaire Atlantique Football",
         "hash": "cfe90c14",
-        "league": "",
-        "sizes": {
-          "64": "77c08a95",
-          "128": "3dde7c94",
-          "256": "377e1754",
-          "700": "21e40961",
-          "1500": "d07c0adf",
-          "3000": "169f2894"
-        }
+        "league": ""
       },
       "saint-pierre-milizac-pays-iroise": {
         "slug": "saint-pierre-milizac-pays-iroise",
         "name": "Saint-Pierre Milizac Pays Iroise",
         "hash": "773a5273",
-        "league": "",
-        "sizes": {
-          "64": "d3a7125a",
-          "128": "db922949",
-          "256": "754363e5",
-          "700": "cc9f2d9f",
-          "1500": "6129a535",
-          "3000": "d22790ae"
-        }
+        "league": ""
       },
       "sainte-genevieve-fc": {
         "slug": "sainte-genevieve-fc",
         "name": "Sainte-Geneviève FC",
         "hash": "fc65f2aa",
-        "league": "",
-        "sizes": {
-          "64": "47175b6d",
-          "128": "69f6fc49",
-          "256": "77b15bc3",
-          "700": "408fe740",
-          "1500": "d6df4388",
-          "3000": "c199b7a2"
-        }
+        "league": ""
       },
       "sarreguemines-fc": {
         "slug": "sarreguemines-fc",
         "name": "Sarreguemines FC",
         "hash": "e01ecbec",
-        "league": "",
-        "sizes": {
-          "64": "3787f998",
-          "128": "06655454",
-          "256": "0c939242",
-          "700": "518be7b5",
-          "1500": "1fc04933",
-          "3000": "956cfd4e"
-        }
+        "league": ""
       },
       "sc-douai": {
         "slug": "sc-douai",
         "name": "SC Douai",
         "hash": "02ed5089",
-        "league": "",
-        "sizes": {
-          "64": "6d5cecb7",
-          "128": "aa83a935",
-          "256": "9f3a0cef",
-          "700": "12704a7f",
-          "1500": "44cab601",
-          "3000": "143fdca5"
-        }
+        "league": ""
       },
       "sc-draguignan": {
         "slug": "sc-draguignan",
         "name": "SC Draguignan",
         "hash": "3f616098",
-        "league": "",
-        "sizes": {
-          "64": "c59cfaa4",
-          "128": "00ec9dde",
-          "256": "2ff307cd",
-          "700": "9b0e74e2",
-          "1500": "2e46e517",
-          "3000": "08732db2"
-        }
+        "league": ""
       },
       "sc-schiltigheim": {
         "slug": "sc-schiltigheim",
         "name": "SC Schiltigheim",
         "hash": "38bf3e20",
-        "league": "",
-        "sizes": {
-          "64": "d3b29f71",
-          "128": "3dbc00a7",
-          "256": "ab6695d9",
-          "700": "2d75cb55",
-          "1500": "5631e693",
-          "3000": "d61217e2"
-        }
+        "league": ""
       },
       "sca-saint-jean-d-angely": {
         "slug": "sca-saint-jean-d-angely",
         "name": "SCA Saint-Jean d&#39;Angély",
         "hash": "70be8ab8",
-        "league": "",
-        "sizes": {
-          "64": "28f080b5",
-          "128": "d513497e",
-          "256": "7f62dcb1",
-          "700": "e66052f0",
-          "1500": "01b64fd7",
-          "3000": "22231708"
-        }
+        "league": ""
       },
       "sco-roubaix-59": {
         "slug": "sco-roubaix-59",
         "name": "SCO Roubaix 59",
         "hash": "2f82c9f9",
-        "league": "",
-        "sizes": {
-          "64": "7ea3a823",
-          "128": "7d5f1487",
-          "256": "b15f971f",
-          "700": "a24c80aa",
-          "1500": "d144ca6b",
-          "3000": "eef0087a"
-        }
+        "league": ""
       },
       "so-chatellerault": {
         "slug": "so-chatellerault",
         "name": "SO Châtellerault",
         "hash": "ee98a718",
-        "league": "",
-        "sizes": {
-          "64": "8ff2f751",
-          "128": "7406045e",
-          "256": "43779ae9",
-          "700": "fc8c2ab4",
-          "1500": "dccda37d",
-          "3000": "c2716443"
-        }
+        "league": ""
       },
       "so-cholet": {
         "slug": "so-cholet",
         "name": "SO Cholet",
         "hash": "c335a0f3",
-        "league": "",
-        "sizes": {
-          "64": "691b8710",
-          "128": "5c67437b",
-          "256": "84e6f6d9",
-          "700": "d520374e",
-          "1500": "15dbf53a",
-          "3000": "e8bbd483"
-        }
+        "league": ""
       },
       "so-merlebach": {
         "slug": "so-merlebach",
         "name": "SO Merlebach",
         "hash": "af88e8ec",
-        "league": "",
-        "sizes": {
-          "64": "7825b84c",
-          "128": "aee220d1",
-          "256": "b3efeaa1",
-          "700": "2964ad5f",
-          "1500": "7af0c2a4",
-          "3000": "34370f4b"
-        }
+        "league": ""
       },
       "so-millau-football": {
         "slug": "so-millau-football",
         "name": "SO Millau Football",
         "hash": "807e0821",
-        "league": "",
-        "sizes": {
-          "64": "eaccda05",
-          "128": "a33c378b",
-          "256": "de3516a1",
-          "700": "dc5d124d",
-          "1500": "e02e8e2b",
-          "3000": "02221a3f"
-        }
+        "league": ""
       },
       "spn-vernon-football": {
         "slug": "spn-vernon-football",
         "name": "SPN Vernon Football",
         "hash": "f7313f21",
-        "league": "",
-        "sizes": {
-          "64": "879f57f4",
-          "128": "863da07f",
-          "256": "79b6d10d",
-          "700": "9569dc7c",
-          "1500": "31f5ec9d",
-          "3000": "7cae8e12"
-        }
+        "league": ""
       },
       "sa-thiers": {
         "slug": "sa-thiers",
         "name": "SA Thiers",
         "hash": "28cb00c3",
-        "league": "",
-        "sizes": {
-          "64": "b238b484",
-          "128": "f245fb78",
-          "256": "2e11b0da",
-          "700": "18f6a95c",
-          "1500": "4462336d",
-          "3000": "15466b29"
-        }
+        "league": ""
       },
       "sr-delle": {
         "slug": "sr-delle",
         "name": "SR Delle",
         "hash": "83562cfa",
-        "league": "",
-        "sizes": {
-          "64": "a6b3c504",
-          "128": "b8ff79fc",
-          "256": "b55bab3b",
-          "700": "c2994916",
-          "1500": "860fb4e7",
-          "3000": "e8ed264a"
-        }
+        "league": ""
       },
       "stade-leonard-kreisker": {
         "slug": "stade-leonard-kreisker",
         "name": "Stade Léonard Kreisker",
         "hash": "5f49b1d3",
-        "league": "",
-        "sizes": {
-          "64": "05b6bf2e",
-          "128": "fdffd162",
-          "256": "3d623c90",
-          "700": "479c8b69",
-          "1500": "2dca8885",
-          "3000": "b17b2f32"
-        }
+        "league": ""
       },
       "su-agen-football": {
         "slug": "su-agen-football",
         "name": "SU Agen Football",
         "hash": "dc919a43",
-        "league": "",
-        "sizes": {
-          "64": "69d4673c",
-          "128": "b17e7300",
-          "256": "22113df8",
-          "700": "4fc2299f",
-          "1500": "ec41bb5e",
-          "3000": "40644b67"
-        }
+        "league": ""
       },
       "su-dives-cabourg": {
         "slug": "su-dives-cabourg",
         "name": "SU Dives Cabourg",
         "hash": "58d9f176",
-        "league": "",
-        "sizes": {
-          "64": "4edd7ee4",
-          "128": "5ef5f63d",
-          "256": "a5037855",
-          "700": "cf12fdbd",
-          "1500": "ec628eae",
-          "3000": "84b7c75e"
-        }
+        "league": ""
       },
       "ta-rennes": {
         "slug": "ta-rennes",
         "name": "TA Rennes",
         "hash": "7d8564aa",
-        "league": "",
-        "sizes": {
-          "64": "376211de",
-          "128": "3faaed8f",
-          "256": "d2a33e03",
-          "700": "92edaa1e",
-          "1500": "3e48d64a",
-          "3000": "789397f8"
-        }
+        "league": ""
       },
       "thonon-evian-grand-geneve-fc": {
         "slug": "thonon-evian-grand-geneve-fc",
         "name": "Thonon Évian Grand Genève FC",
         "hash": "678f67a6",
-        "league": "",
-        "sizes": {
-          "64": "0be4c353",
-          "128": "525039a8",
-          "256": "d3cc25bb",
-          "700": "954a6938",
-          "1500": "b5b9d441",
-          "3000": "a5759faa"
-        }
+        "league": ""
       },
       "thouars-foot-79": {
         "slug": "thouars-foot-79",
         "name": "Thouars Foot 79",
         "hash": "6153c89a",
-        "league": "",
-        "sizes": {
-          "64": "e92aeaea",
-          "128": "85091619",
-          "256": "1853fc06",
-          "700": "ed1f5737",
-          "1500": "74176b3a",
-          "3000": "fd4bfcef"
-        }
+        "league": ""
       },
       "trelissac-fc": {
         "slug": "trelissac-fc",
         "name": "Trélissac FC",
         "hash": "68b7d314",
-        "league": "",
-        "sizes": {
-          "64": "9489e2c8",
-          "128": "f4286ca3",
-          "256": "1dd95589",
-          "700": "78f28936",
-          "1500": "1cc8de64",
-          "3000": "54743857"
-        }
+        "league": ""
       },
       "ua-cognac": {
         "slug": "ua-cognac",
         "name": "UA Cognac",
         "hash": "14e01682",
-        "league": "",
-        "sizes": {
-          "64": "d7b0610a",
-          "128": "ed42626c",
-          "256": "b28b100d",
-          "700": "6bb7ff71",
-          "1500": "7cd79adc",
-          "3000": "025db00a"
-        }
+        "league": ""
       },
       "ues-montmorillon": {
         "slug": "ues-montmorillon",
         "name": "UES Montmorillon",
         "hash": "69054f4c",
-        "league": "",
-        "sizes": {
-          "64": "57b7f8dd",
-          "128": "0def9a5f",
-          "256": "71facc68",
-          "700": "345e00d7",
-          "1500": "63c55965",
-          "3000": "b0151f5b"
-        }
+        "league": ""
       },
       "uf-touraine": {
         "slug": "uf-touraine",
         "name": "UF Touraine",
         "hash": "e51d2c6a",
-        "league": "",
-        "sizes": {
-          "64": "a8eee64c",
-          "128": "0bbf27e5",
-          "256": "655b9e9d",
-          "700": "ecc6a0e1",
-          "1500": "bdb137bd",
-          "3000": "79132709"
-        }
+        "league": ""
       },
       "union-juranconnaise": {
         "slug": "union-juranconnaise",
         "name": "Union Jurançonnaise",
         "hash": "37e888ab",
-        "league": "",
-        "sizes": {
-          "64": "614611f6",
-          "128": "38bd5c90",
-          "256": "a077e67c",
-          "700": "f660c4dc",
-          "1500": "2babf166",
-          "3000": "039c7520"
-        }
+        "league": ""
       },
       "us-bassin-longwy": {
         "slug": "us-bassin-longwy",
         "name": "US Bassin Longwy",
         "hash": "39b20e55",
-        "league": "",
-        "sizes": {
-          "64": "4a309ee9",
-          "128": "ce960a33",
-          "256": "c0cbd1f1",
-          "700": "6cbecfc1",
-          "1500": "ff83bdd7",
-          "3000": "28725af8"
-        }
+        "league": ""
       },
       "us-blanzy": {
         "slug": "us-blanzy",
         "name": "US Blanzy",
         "hash": "e47571fc",
-        "league": "",
-        "sizes": {
-          "64": "48a6ae58",
-          "128": "0fdda0ad",
-          "256": "261e8bbc",
-          "700": "5f88f896",
-          "1500": "d720b473",
-          "3000": "7f6b8c1f"
-        }
+        "league": ""
       },
       "us-chauvigny": {
         "slug": "us-chauvigny",
         "name": "US Chauvigny",
         "hash": "827d3f42",
-        "league": "",
-        "sizes": {
-          "64": "d4e78a3f",
-          "128": "369552c5",
-          "256": "e2423049",
-          "700": "b1486a3d",
-          "1500": "8782f6ee",
-          "3000": "94bc492a"
-        }
+        "league": ""
       },
       "us-colomiers-football": {
         "slug": "us-colomiers-football",
         "name": "US Colomiers Football",
         "hash": "9bac74e4",
-        "league": "",
-        "sizes": {
-          "64": "8edddd36",
-          "128": "a3ed8851",
-          "256": "579746d6",
-          "700": "7306c37a",
-          "1500": "9362f7af",
-          "3000": "c10f427b"
-        }
+        "league": ""
       },
       "us-ivry-football": {
         "slug": "us-ivry-football",
         "name": "US Ivry Football",
         "hash": "56bc8e7a",
-        "league": "",
-        "sizes": {
-          "64": "820582d4",
-          "128": "079502d2",
-          "256": "e690ef0f",
-          "700": "73f5ae6c",
-          "1500": "b4c27630",
-          "3000": "d13802f6"
-        }
+        "league": ""
       },
       "us-laon": {
         "slug": "us-laon",
         "name": "US Laon",
         "hash": "1defd9ce",
-        "league": "",
-        "sizes": {
-          "64": "ee2f6def",
-          "128": "08dfdeb7",
-          "256": "4b23cbdb",
-          "700": "eb5a5ae7",
-          "1500": "587de84f",
-          "3000": "504b8824"
-        }
+        "league": ""
       },
       "us-lesquin": {
         "slug": "us-lesquin",
         "name": "US Lesquin",
         "hash": "b3771386",
-        "league": "",
-        "sizes": {
-          "64": "750a0d6c",
-          "128": "41085fdf",
-          "256": "0eefe086",
-          "700": "0919539d",
-          "1500": "565067af",
-          "3000": "fdce0f05"
-        }
+        "league": ""
       },
       "us-pays-de-cassel": {
         "slug": "us-pays-de-cassel",
         "name": "US Pays de Cassel",
         "hash": "d48ed458",
-        "league": "",
-        "sizes": {
-          "64": "62f69c12",
-          "128": "8eff10b0",
-          "256": "9b8c5910",
-          "700": "f6614e1f",
-          "1500": "44bf62bb",
-          "3000": "c86fc00a"
-        }
+        "league": ""
       },
       "us-philibertine-football": {
         "slug": "us-philibertine-football",
         "name": "US Philibertine Football",
         "hash": "c6243e81",
-        "league": "",
-        "sizes": {
-          "64": "656f888a",
-          "128": "decadc15",
-          "256": "ad616275",
-          "700": "e59c39da",
-          "1500": "90957415",
-          "3000": "fd67e743"
-        }
+        "league": ""
       },
       "us-pont-de-roide-vermondans": {
         "slug": "us-pont-de-roide-vermondans",
         "name": "US Pont-de-Roide Vermondans",
         "hash": "d65b4544",
-        "league": "",
-        "sizes": {
-          "64": "81a8a015",
-          "128": "d7ba5998",
-          "256": "cdabe19d",
-          "700": "cf711ee3",
-          "1500": "925b4473",
-          "3000": "b42dff98"
-        }
+        "league": ""
       },
       "us-saint-pierre-des-corps": {
         "slug": "us-saint-pierre-des-corps",
         "name": "US Saint-Pierre-des-Corps",
         "hash": "78b7510c",
-        "league": "",
-        "sizes": {
-          "64": "9a49e021",
-          "128": "40cfd5f2",
-          "256": "30326ee0",
-          "700": "e10877a7",
-          "1500": "945208a1",
-          "3000": "d0db4173"
-        }
+        "league": ""
       },
       "us-sarre-union": {
         "slug": "us-sarre-union",
         "name": "US Sarre-Union",
         "hash": "fa038014",
-        "league": "",
-        "sizes": {
-          "64": "f7567c5e",
-          "128": "258ca831",
-          "256": "95ab003d",
-          "700": "14ac1a67",
-          "1500": "db82ec1e",
-          "3000": "41238b3e"
-        }
+        "league": ""
       },
       "usf-fecamp": {
         "slug": "usf-fecamp",
         "name": "USF Fécamp",
         "hash": "f9f4ec5a",
-        "league": "",
-        "sizes": {
-          "64": "555ae25e",
-          "128": "e837ab98",
-          "256": "40c4e12f",
-          "700": "1505a41b",
-          "1500": "b48e7001",
-          "3000": "3ee7d049"
-        }
+        "league": ""
       },
       "us-lege-cap-ferret": {
         "slug": "us-lege-cap-ferret",
         "name": "US Lège-Cap-Ferret",
         "hash": "8e633f83",
-        "league": "",
-        "sizes": {
-          "64": "68bd17d8",
-          "128": "f5c5cc1e",
-          "256": "614e3565",
-          "700": "064dd8c4",
-          "1500": "724fa7ce",
-          "3000": "c552bbef"
-        }
+        "league": ""
       },
       "usm-senlis": {
         "slug": "usm-senlis",
         "name": "USM Senlis",
         "hash": "b20a39a6",
-        "league": "",
-        "sizes": {
-          "64": "07497eee",
-          "128": "6cebc712",
-          "256": "a59957aa",
-          "700": "5272e6f1",
-          "1500": "0ab22956",
-          "3000": "dc7c10c8"
-        }
+        "league": ""
       },
       "vendee-fontenay-foot": {
         "slug": "vendee-fontenay-foot",
         "name": "Vendée Fontenay Foot",
         "hash": "e8e16c2d",
-        "league": "",
-        "sizes": {
-          "64": "1749b2ff",
-          "128": "f68bae70",
-          "256": "0d4be5f5",
-          "700": "97451ba2",
-          "1500": "21b24767",
-          "3000": "02eeaaa6"
-        }
+        "league": ""
       },
       "vierzon-fc": {
         "slug": "vierzon-fc",
         "name": "Vierzon FC",
         "hash": "ee32e133",
-        "league": "",
-        "sizes": {
-          "64": "10cd4024",
-          "128": "4e07e31b",
-          "256": "3d23cdfb",
-          "700": "2070970e",
-          "1500": "a15bab3d",
-          "3000": "5b48c3ef"
-        }
+        "league": ""
       },
       "wasquehal-fc": {
         "slug": "wasquehal-fc",
         "name": "Wasquehal FC",
         "hash": "8fd0b921",
-        "league": "",
-        "sizes": {
-          "64": "84e7688c",
-          "128": "ed8bc778",
-          "256": "eeaeb1b4",
-          "700": "483ab031",
-          "1500": "4f837d7e",
-          "3000": "f86fbca4"
-        }
+        "league": ""
       },
       "as-saint-ouen-l-aumone": {
         "slug": "as-saint-ouen-l-aumone",
         "league": "ligue-1",
         "name": "AS Saint-Ouen-l'Aumône",
-        "hash": "cb0938e7",
-        "sizes": {
-          "64": "198bbfbb",
-          "128": "4d68fe45",
-          "256": "f3c15d75",
-          "700": "f0ef3bf4",
-          "1500": "49e10dcb",
-          "3000": "5e94f573"
-        }
+        "hash": "cb0938e7"
       },
       "es-la-ciotat": {
         "slug": "es-la-ciotat",
         "league": "ligue-1",
         "name": "ES La Ciotat",
-        "hash": "2af5daa7",
-        "sizes": {
-          "64": "39b9ad91",
-          "128": "162bf234",
-          "256": "b90c9fc7",
-          "700": "35e7678c",
-          "1500": "391ca573",
-          "3000": "f5b7618a"
-        }
+        "hash": "2af5daa7"
       },
       "as-aulnoye": {
         "slug": "as-aulnoye",
         "league": "ligue-1",
         "name": "AS Aulnoye",
-        "hash": "47a15aee",
-        "sizes": {
-          "64": "aad122b9",
-          "128": "54c65d1c",
-          "256": "e40ce183",
-          "700": "05c49df5",
-          "1500": "8541ade5",
-          "3000": "7ce4e78c"
-        }
+        "hash": "47a15aee"
       },
       "sr-saint-die-kellermann": {
         "slug": "sr-saint-die-kellermann",
         "league": "ligue-1",
         "name": "SR Saint-Dié Kellermann",
-        "hash": "543127a2",
-        "sizes": {
-          "64": "e4245898",
-          "128": "7175e099",
-          "256": "18c9e40f",
-          "700": "cbb72f4f",
-          "1500": "49e2212b",
-          "3000": "575e2ae7"
-        }
+        "hash": "543127a2"
       },
       "co-cerizay": {
         "slug": "co-cerizay",
         "league": "ligue-1",
         "name": "CO Cerizay",
-        "hash": "82638ef9",
-        "sizes": {
-          "64": "2c22b063",
-          "128": "8c71e8d7",
-          "256": "46bad72f",
-          "700": "53d3f8d0",
-          "1500": "5da6d9fa",
-          "3000": "e9baca1a"
-        }
+        "hash": "82638ef9"
       },
       "fc-flers": {
         "slug": "fc-flers",
         "league": "ligue-1",
         "name": "FC Flers",
-        "hash": "700fb29b",
-        "sizes": {
-          "64": "8adb959e",
-          "128": "4931a860",
-          "256": "9878b8c5",
-          "700": "82121a05",
-          "1500": "c3a7936a",
-          "3000": "190fee85"
-        }
+        "hash": "700fb29b"
       },
       "conde-sports": {
         "slug": "conde-sports",
         "league": "ligue-1",
         "name": "Condé Sports",
-        "hash": "c0317979",
-        "sizes": {
-          "64": "4743d01a",
-          "128": "03dc3067",
-          "256": "a06c1399",
-          "700": "aea8b86c",
-          "1500": "654d0336",
-          "3000": "50ac828d"
-        }
+        "hash": "c0317979"
       },
       "la-vitreenne-fc": {
         "slug": "la-vitreenne-fc",
         "league": "ligue-1",
         "name": "La Vitréenne FC",
-        "hash": "70ada57f",
-        "sizes": {
-          "64": "144f23a3",
-          "128": "2191dccd",
-          "256": "5b992bac",
-          "700": "7b27a364",
-          "1500": "4bc15535",
-          "3000": "0aafdc77"
-        }
+        "hash": "70ada57f"
       },
       "paris-uc": {
         "slug": "paris-uc",
         "league": "ligue-1",
         "name": "Paris UC",
-        "hash": "ba3f0f10",
-        "sizes": {
-          "64": "bdce1b76",
-          "128": "04c0ac63",
-          "256": "235086ba",
-          "700": "3c04d10b",
-          "1500": "da8bc7d7",
-          "3000": "569f87f2"
-        }
+        "hash": "ba3f0f10"
       },
       "cms-oissel": {
         "slug": "cms-oissel",
         "league": "ligue-1",
         "name": "CMS Oissel",
-        "hash": "a190200e",
-        "sizes": {
-          "64": "71c46897",
-          "128": "b7079d8f",
-          "256": "5f73532c",
-          "700": "69c71715",
-          "1500": "6ecdc2eb",
-          "3000": "2f31e3ef"
-        }
+        "hash": "a190200e"
       },
       "us-raon-l-etape": {
         "slug": "us-raon-l-etape",
         "league": "ligue-1",
         "name": "US Raon-l'Étape",
-        "hash": "18eae2d0",
-        "sizes": {
-          "64": "68001580",
-          "128": "96854671",
-          "256": "1a96d268",
-          "700": "141a0ad9",
-          "1500": "ddd175f0",
-          "3000": "269c164b"
-        }
+        "hash": "18eae2d0"
       },
       "fc-wissembourg": {
         "slug": "fc-wissembourg",
         "league": "ligue-1",
         "name": "FC Wissembourg",
-        "hash": "b83036cb",
-        "sizes": {
-          "64": "7d72bbf5",
-          "128": "31f81a91",
-          "256": "05b156ee",
-          "700": "f3527835",
-          "1500": "71902b5c",
-          "3000": "17369876"
-        }
+        "hash": "b83036cb"
       },
       "ac-cambrai": {
         "slug": "ac-cambrai",
         "league": "ligue-1",
         "name": "AC Cambrai",
-        "hash": "02dfbb03",
-        "sizes": {
-          "64": "adc5219b",
-          "128": "c1952a12",
-          "256": "0906c0cd",
-          "700": "881f6738",
-          "1500": "dc21ee8a",
-          "3000": "3206c8a5"
-        }
+        "hash": "02dfbb03"
       },
       "cs-avion": {
         "slug": "cs-avion",
         "league": "ligue-1",
         "name": "CS Avion",
-        "hash": "cde6eaaa",
-        "sizes": {
-          "64": "a3b6d91c",
-          "128": "1a0f5910",
-          "256": "19e1f835",
-          "700": "091f64fe",
-          "1500": "93522d61",
-          "3000": "0db37d05"
-        }
+        "hash": "cde6eaaa"
       },
       "js-cugnaux": {
         "slug": "js-cugnaux",
         "league": "ligue-1",
         "name": "JS Cugnaux",
-        "hash": "20015ca5",
-        "sizes": {
-          "64": "1963131c",
-          "128": "7bfb703d",
-          "256": "60464e71",
-          "700": "b7c1ad59",
-          "1500": "dd12c811",
-          "3000": "71db1c6a"
-        }
+        "hash": "20015ca5"
       },
       "ja-drancy": {
         "slug": "ja-drancy",
         "league": "ligue-1",
         "name": "JA Drancy",
-        "hash": "f8f2911c",
-        "sizes": {
-          "64": "82a4f9ab",
-          "128": "e6dda91f",
-          "256": "2cffefd0",
-          "700": "8d7b2822",
-          "1500": "ab137b49",
-          "3000": "036b64b3"
-        }
+        "hash": "f8f2911c"
       },
       "so-romorantin": {
         "slug": "so-romorantin",
@@ -3449,1023 +1489,439 @@
         "slug": "us-forbach-football",
         "league": "ligue-1",
         "name": "US Forbach Football",
-        "hash": "cab9c4eb",
-        "sizes": {
-          "64": "06b771ce",
-          "128": "90722711",
-          "256": "17af3fe9",
-          "700": "c8445f21",
-          "1500": "38794765",
-          "3000": "c1353bbe"
-        }
+        "hash": "cab9c4eb"
       },
       "montauban-fc-tarn-et-garonne": {
         "slug": "montauban-fc-tarn-et-garonne",
         "league": "ligue-1",
         "name": "Montauban FC Tarn-et-Garonne",
-        "hash": "9f7ea043",
-        "sizes": {
-          "64": "49556f8d",
-          "128": "009125d6",
-          "256": "c5030fc7",
-          "700": "f8ae8d54",
-          "1500": "45c1a53c",
-          "3000": "8de13cf7"
-        }
+        "hash": "9f7ea043"
       },
       "fusc-bois-guillaume": {
         "slug": "fusc-bois-guillaume",
         "league": "ligue-1",
         "name": "FUSC Bois-Guillaume",
-        "hash": "843323a9",
-        "sizes": {
-          "64": "2fe42e64",
-          "128": "99a93943",
-          "256": "d5be4a8d",
-          "700": "18c12788",
-          "1500": "8d0da25f",
-          "3000": "141ff259"
-        }
+        "hash": "843323a9"
       },
       "fc-bassin-d-arcachon": {
         "slug": "fc-bassin-d-arcachon",
         "league": "ligue-1",
         "name": "FC Bassin d'Arcachon",
-        "hash": "ecb61df4",
-        "sizes": {
-          "64": "b043a072",
-          "128": "72948b16",
-          "256": "abaf447f",
-          "700": "fa3b1395",
-          "1500": "37249005",
-          "3000": "6d75feae"
-        }
+        "hash": "ecb61df4"
       },
       "af-virois": {
         "slug": "af-virois",
         "league": "ligue-1",
         "name": "AF Virois",
-        "hash": "69fe5751",
-        "sizes": {
-          "64": "8d3ff396",
-          "128": "3d2fcfc3",
-          "256": "f85d3e7d",
-          "700": "6479e307",
-          "1500": "30050ea8",
-          "3000": "46d3b806"
-        }
+        "hash": "69fe5751"
       },
       "es-saintes": {
         "slug": "es-saintes",
         "league": "ligue-1",
         "name": "ES Saintes",
-        "hash": "5c0f6bc9",
-        "sizes": {
-          "64": "96284ff0",
-          "128": "202ed69b",
-          "256": "f8216dd1",
-          "700": "5eaac785",
-          "1500": "dd265995",
-          "3000": "ad4c9ed0"
-        }
+        "hash": "5c0f6bc9"
       },
       "racing-besancon": {
         "slug": "racing-besancon",
         "league": "ligue-1",
         "name": "Racing Besançon",
-        "hash": "30bb14bf",
-        "sizes": {
-          "64": "2240d57f",
-          "128": "797d1955",
-          "256": "3ff6e418",
-          "700": "b2dc2aa9",
-          "1500": "133d0a1e",
-          "3000": "d888d531"
-        }
+        "hash": "30bb14bf"
       },
       "us-marseille-endoume-catalans": {
         "slug": "us-marseille-endoume-catalans",
         "league": "ligue-1",
         "name": "US Marseille Endoume Catalans",
-        "hash": "2d31a1a8",
-        "sizes": {
-          "64": "656eb2ed",
-          "128": "148decdc",
-          "256": "e20392a4",
-          "700": "c522578d",
-          "1500": "8b8916e8",
-          "3000": "81397d94"
-        }
+        "hash": "2d31a1a8"
       },
       "asm-belfort-fc": {
         "slug": "asm-belfort-fc",
         "league": "ligue-1",
         "name": "ASM Belfort FC",
-        "hash": "9358f091",
-        "sizes": {
-          "64": "dcb5b434",
-          "128": "d4f91cb8",
-          "256": "6485fe3c",
-          "700": "7f0f8cce",
-          "1500": "8290998f",
-          "3000": "44c6b444"
-        }
+        "hash": "9358f091"
       },
       "fc-sete-34": {
         "slug": "fc-sete-34",
         "league": "ligue-1",
         "name": "FC Sète 34",
-        "hash": "f2cb5abb",
-        "sizes": {
-          "64": "c309cf92",
-          "128": "08ecf7c3",
-          "256": "55c212be",
-          "700": "13d8f3f7",
-          "1500": "96edd37f",
-          "3000": "8f6b481f"
-        }
+        "hash": "f2cb5abb"
       },
       "fc-quimperle": {
         "slug": "fc-quimperle",
         "league": "ligue-1",
         "name": "FC Quimperlé",
-        "hash": "4869df3a",
-        "sizes": {
-          "64": "e8fa9a95",
-          "128": "da84d8b5",
-          "256": "9fa373c9",
-          "700": "84460a00",
-          "1500": "981a2bd4",
-          "3000": "2e7e34ac"
-        }
+        "hash": "4869df3a"
       },
       "sa-merignac-football": {
         "slug": "sa-merignac-football",
         "league": "ligue-1",
         "name": "SA Mérignac Football",
-        "hash": "98e05208",
-        "sizes": {
-          "64": "ccb9c769",
-          "128": "d53a655a",
-          "256": "94025197",
-          "700": "77467ea8",
-          "1500": "91c28f8f",
-          "3000": "980aa235"
-        }
+        "hash": "98e05208"
       },
       "sable-fc": {
         "slug": "sable-fc",
         "league": "ligue-1",
         "name": "Sablé FC",
-        "hash": "62f22ab4",
-        "sizes": {
-          "64": "e627539b",
-          "128": "d5ec381d",
-          "256": "e255b361",
-          "700": "be39ee58",
-          "1500": "84260182",
-          "3000": "cfb369f4"
-        }
+        "hash": "62f22ab4"
       },
       "as-beauvais-oise": {
         "slug": "as-beauvais-oise",
         "league": "ligue-1",
         "name": "AS Beauvais Oise",
-        "hash": "ff56864d",
-        "sizes": {
-          "64": "8376505b",
-          "128": "3e953ab9",
-          "256": "6f937be0",
-          "700": "2a2a3f81",
-          "1500": "a492a0e8",
-          "3000": "a85e2261"
-        }
+        "hash": "ff56864d"
       },
       "us-pays-de-saint-omer": {
         "slug": "us-pays-de-saint-omer",
         "league": "ligue-1",
         "name": "US Pays de Saint-Omer",
-        "hash": "5224bb9f",
-        "sizes": {
-          "64": "08238a05",
-          "128": "8c5d8c95",
-          "256": "551e99fa",
-          "700": "0cdb1e10",
-          "1500": "991707dd",
-          "3000": "f7d5b9dc"
-        }
+        "hash": "5224bb9f"
       },
       "es-segre-ha-football": {
         "slug": "es-segre-ha-football",
         "league": "ligue-1",
         "name": "ES Segré HA Football",
-        "hash": "56eb43d4",
-        "sizes": {
-          "64": "4f80fbb0",
-          "128": "b85aba26",
-          "256": "bdf1a795",
-          "700": "a2a1cd54",
-          "1500": "aa447c9c",
-          "3000": "891fc14f"
-        }
+        "hash": "56eb43d4"
       },
       "fc-sens": {
         "slug": "fc-sens",
         "league": "ligue-1",
         "name": "FC Sens",
-        "hash": "7728b736",
-        "sizes": {
-          "64": "4b5a3166",
-          "128": "307ff7e0",
-          "256": "43101108",
-          "700": "c538b9ca",
-          "1500": "ccbe427c",
-          "3000": "371f79cd"
-        }
+        "hash": "7728b736"
       },
       "amicale-luce-football": {
         "slug": "amicale-luce-football",
         "league": "ligue-1",
         "name": "Amicale Lucé Football",
-        "hash": "6a0a135b",
-        "sizes": {
-          "64": "ba6b7b5b",
-          "128": "8c5be641",
-          "256": "afe03063",
-          "700": "f42da8b3",
-          "1500": "d312149c",
-          "3000": "a6198edf"
-        }
+        "hash": "6a0a135b"
       },
       "asptt-caen-football": {
         "slug": "asptt-caen-football",
         "league": "ligue-1",
         "name": "ASPTT Caen Football",
-        "hash": "6b0c5e33",
-        "sizes": {
-          "64": "96b26759",
-          "128": "a35683fa",
-          "256": "46c444e0",
-          "700": "4a9bd248",
-          "1500": "26f608c6",
-          "3000": "9806be37"
-        }
+        "hash": "6b0c5e33"
       },
       "us-fougeres": {
         "slug": "us-fougeres",
         "league": "ligue-1",
         "name": "US Fougères",
-        "hash": "882047bb",
-        "sizes": {
-          "64": "ef33d43e",
-          "128": "f2498958",
-          "256": "37650adf",
-          "700": "fcd15532",
-          "1500": "2e0d2bcd",
-          "3000": "e3515c88"
-        }
+        "hash": "882047bb"
       },
       "jarville-jeunes-football": {
         "slug": "jarville-jeunes-football",
         "league": "ligue-1",
         "name": "Jarville Jeunes Football",
-        "hash": "f41fea78",
-        "sizes": {
-          "64": "39556cbe",
-          "128": "3d42a261",
-          "256": "6debb4d1",
-          "700": "9b08ecd6",
-          "1500": "6e052a63",
-          "3000": "acee0fec"
-        }
+        "hash": "f41fea78"
       },
       "fc-chalon": {
         "slug": "fc-chalon",
         "league": "ligue-1",
         "name": "FC Chalon",
-        "hash": "2800d0d9",
-        "sizes": {
-          "64": "4699148c",
-          "128": "3d93389d",
-          "256": "975c2374",
-          "700": "5eb66136",
-          "1500": "d2539006",
-          "3000": "994ed24a"
-        }
+        "hash": "2800d0d9"
       },
       "us-vandoeuvre-football": {
         "slug": "us-vandoeuvre-football",
         "league": "ligue-1",
         "name": "US Vandœuvre Football",
-        "hash": "410f9526",
-        "sizes": {
-          "64": "93d33c54",
-          "128": "328ac018",
-          "256": "c5d9b8a2",
-          "700": "830f072e",
-          "1500": "ea56d693",
-          "3000": "ab1db6e0"
-        }
+        "hash": "410f9526"
       },
       "blois-football-41": {
         "slug": "blois-football-41",
         "league": "ligue-1",
         "name": "Blois Football 41",
-        "hash": "ec959a53",
-        "sizes": {
-          "64": "dafdf488",
-          "128": "74f40d65",
-          "256": "93f89e96",
-          "700": "a17926d8",
-          "1500": "0f84e113",
-          "3000": "2ecc4382"
-        }
+        "hash": "ec959a53"
       },
       "us-tourcoing": {
         "slug": "us-tourcoing",
         "league": "ligue-1",
         "name": "US Tourcoing",
-        "hash": "d0d6cc25",
-        "sizes": {
-          "64": "8e17dcd5",
-          "128": "3a7ddc62",
-          "256": "6723dc25",
-          "700": "fe58e2e4",
-          "1500": "a4035208",
-          "3000": "aa4f1ab1"
-        }
+        "hash": "d0d6cc25"
       },
       "stade-montois-football": {
         "slug": "stade-montois-football",
         "league": "ligue-1",
         "name": "Stade Montois football",
-        "hash": "115eee8a",
-        "sizes": {
-          "64": "eb6c3c89",
-          "128": "5cbbc923",
-          "256": "59d23bfc",
-          "700": "43f46303",
-          "1500": "4162be65",
-          "3000": "ad6b0d42"
-        }
+        "hash": "115eee8a"
       },
       "us-gravelines-football": {
         "slug": "us-gravelines-football",
         "league": "ligue-1",
         "name": "US Gravelines Football",
-        "hash": "fca67976",
-        "sizes": {
-          "64": "c0c992f2",
-          "128": "ec581478",
-          "256": "cbdcc228",
-          "700": "12310d3f",
-          "1500": "5d5ecb28",
-          "3000": "d361545d"
-        }
+        "hash": "fca67976"
       },
       "salon-bel-air-foot": {
         "slug": "salon-bel-air-foot",
         "league": "ligue-1",
         "name": "Salon Bel Air Foot",
-        "hash": "f9d7edf8",
-        "sizes": {
-          "64": "b699edc7",
-          "128": "229fd95d",
-          "256": "a72bf24e",
-          "700": "45723e07",
-          "1500": "f37e92d9",
-          "3000": "e4b94dff"
-        }
+        "hash": "f9d7edf8"
       },
       "ac-arlesien": {
         "slug": "ac-arlesien",
         "league": "ligue-1",
         "name": "AC Arlésien",
-        "hash": "012a8699",
-        "sizes": {
-          "64": "aa70af46",
-          "128": "f81e19a7",
-          "256": "e81b1b45",
-          "700": "1debacc3",
-          "1500": "67b195a8",
-          "3000": "c8038609"
-        }
+        "hash": "012a8699"
       },
       "rc-lons": {
         "slug": "rc-lons",
         "league": "ligue-1",
         "name": "RC Lons",
-        "hash": "d92f784e",
-        "sizes": {
-          "64": "7a218751",
-          "128": "162543ce",
-          "256": "25a53816",
-          "700": "57afa90c",
-          "1500": "64cadb75",
-          "3000": "285d01eb"
-        }
+        "hash": "d92f784e"
       },
       "gallia-club-olympique-bihorellais": {
         "slug": "gallia-club-olympique-bihorellais",
         "league": "ligue-1",
         "name": "Gallia Club Olympique Bihorellais",
-        "hash": "f23ed333",
-        "sizes": {
-          "64": "b8c2cad6",
-          "128": "d7335ec1",
-          "256": "eea50124",
-          "700": "f730a315",
-          "1500": "4067d894",
-          "3000": "6a90e3bf"
-        }
+        "hash": "f23ed333"
       },
       "avenir-foot-lozere": {
         "slug": "avenir-foot-lozere",
         "league": "ligue-1",
         "name": "Avenir Foot Lozère",
-        "hash": "dba8df5a",
-        "sizes": {
-          "64": "b0e87c67",
-          "128": "ec50dba5",
-          "256": "ef9f5a84",
-          "700": "19a30386",
-          "1500": "ab72d610",
-          "3000": "a9d0ec50"
-        }
+        "hash": "dba8df5a"
       },
       "as-porto-vecchio": {
         "slug": "as-porto-vecchio",
         "league": "ligue-1",
         "name": "AS Porto Vecchio",
-        "hash": "8133c591",
-        "sizes": {
-          "64": "dfb9541c",
-          "128": "894e3688",
-          "256": "d2c4f4a3",
-          "700": "0fb9be40",
-          "1500": "0a1b5a6d",
-          "3000": "a2f3edae"
-        }
+        "hash": "8133c591"
       },
       "fc-bassin-piennois": {
         "slug": "fc-bassin-piennois",
         "league": "ligue-1",
         "name": "FC Bassin Piennois",
-        "hash": "0332104c",
-        "sizes": {
-          "64": "e0058158",
-          "128": "f0770f63",
-          "256": "9f820bb5",
-          "700": "4360c479",
-          "1500": "d1bfdce4",
-          "3000": "ebfb3c95"
-        }
+        "hash": "0332104c"
       },
       "pacy-menilles-racing-club": {
         "slug": "pacy-menilles-racing-club",
         "league": "ligue-1",
         "name": "Pacy Ménilles Racing Club",
-        "hash": "ac8efc10",
-        "sizes": {
-          "64": "a9b2a47c",
-          "128": "136cb231",
-          "256": "42305b57",
-          "700": "5ba34724",
-          "1500": "7ff3c935",
-          "3000": "9049fe47"
-        }
+        "hash": "ac8efc10"
       },
       "oc-chateaudun": {
         "slug": "oc-chateaudun",
         "league": "ligue-1",
         "name": "OC Châteaudun",
-        "hash": "047b720d",
-        "sizes": {
-          "64": "20a72799",
-          "128": "3c091da8",
-          "256": "8c910b87",
-          "700": "b7d97eaf",
-          "1500": "48b9a5ee",
-          "3000": "10a7affe"
-        }
+        "hash": "047b720d"
       },
       "us-reipertswiller": {
         "slug": "us-reipertswiller",
         "league": "ligue-1",
         "name": "US Reipertswiller",
-        "hash": "c044f9d1",
-        "sizes": {
-          "64": "546310ca",
-          "128": "c5993a4b",
-          "256": "473c9f02",
-          "700": "52d838a9",
-          "1500": "6cee843e",
-          "3000": "189bd1be"
-        }
+        "hash": "c044f9d1"
       },
       "us-maubeuge": {
         "slug": "us-maubeuge",
         "league": "ligue-1",
         "name": "US Maubeuge",
-        "hash": "842cdc2c",
-        "sizes": {
-          "64": "0db204da",
-          "128": "8e4f24e9",
-          "256": "9b5a82ee",
-          "700": "75b76281",
-          "1500": "266c2d10",
-          "3000": "84234109"
-        }
+        "hash": "842cdc2c"
       },
       "us-change": {
         "slug": "us-change",
         "league": "ligue-1",
         "name": "US Changé",
-        "hash": "b7f36903",
-        "sizes": {
-          "64": "be639b77",
-          "128": "d5bd58a6",
-          "256": "0d8417d8",
-          "700": "5aa6331b",
-          "1500": "62d8c6f0",
-          "3000": "3a63b0bb"
-        }
+        "hash": "b7f36903"
       },
       "as-talange": {
         "slug": "as-talange",
         "league": "ligue-1",
         "name": "AS Talange",
-        "hash": "c7b5e844",
-        "sizes": {
-          "64": "e2ca48bd",
-          "128": "ed2f0788",
-          "256": "880dc406",
-          "700": "4e638faf",
-          "1500": "5ae77f29",
-          "3000": "54e5babc"
-        }
+        "hash": "c7b5e844"
       },
       "as-frontignan-ac": {
         "slug": "as-frontignan-ac",
         "league": "ligue-1",
         "name": "AS Frontignan AC",
-        "hash": "321310d0",
-        "sizes": {
-          "64": "83188ddf",
-          "128": "4d7b0a01",
-          "256": "09baf32e",
-          "700": "d402d6d1",
-          "1500": "12215305",
-          "3000": "dd6ec5fb"
-        }
+        "hash": "321310d0"
       },
       "arras-fa": {
         "slug": "arras-fa",
         "league": "ligue-1",
         "name": "Arras FA",
-        "hash": "6f8d3a33",
-        "sizes": {
-          "64": "1ffb1c5e",
-          "128": "757176c2",
-          "256": "65000f12",
-          "700": "f06bed4e",
-          "1500": "d8a6ce69",
-          "3000": "bf220c45"
-        }
+        "hash": "6f8d3a33"
       },
       "sc-hazebrouck": {
         "slug": "sc-hazebrouck",
         "league": "ligue-1",
         "name": "SC Hazebrouck",
-        "hash": "d8c260e2",
-        "sizes": {
-          "64": "50c126b5",
-          "128": "e29ec728",
-          "256": "52000bc3",
-          "700": "c05c594f",
-          "1500": "8fc89c52",
-          "3000": "a7aec56f"
-        }
+        "hash": "d8c260e2"
       },
       "sud-nivernais-imphy-decize": {
         "slug": "sud-nivernais-imphy-decize",
         "league": "ligue-1",
         "name": "Sud Nivernais Imphy Decize",
-        "hash": "b3e5eab4",
-        "sizes": {
-          "64": "5cfdff50",
-          "128": "c3de0b08",
-          "256": "43489cbc",
-          "700": "fb3165c7",
-          "1500": "c30afe6f",
-          "3000": "8b50378d"
-        }
+        "hash": "b3e5eab4"
       },
       "as-ifs": {
         "slug": "as-ifs",
         "league": "ligue-1",
         "name": "AS Ifs",
-        "hash": "5cb35642",
-        "sizes": {
-          "64": "a4744596",
-          "128": "eae15cdb",
-          "256": "4b681b2a",
-          "700": "51c986e7",
-          "1500": "974e9332",
-          "3000": "44e253f6"
-        }
+        "hash": "5cb35642"
       },
       "vannes-olympique-club": {
         "slug": "vannes-olympique-club",
         "league": "ligue-1",
         "name": "Vannes Olympique Club",
-        "hash": "1bdd6bc2",
-        "sizes": {
-          "64": "70f4ee08",
-          "128": "e04d5994",
-          "256": "0cc7e6b5",
-          "700": "dde30a65",
-          "1500": "885946a4",
-          "3000": "8c353288"
-        }
+        "hash": "1bdd6bc2"
       },
       "rco-agde": {
         "slug": "rco-agde",
         "league": "ligue-1",
         "name": "RCO Agde",
-        "hash": "2f8b0dc1",
-        "sizes": {
-          "64": "d4820b35",
-          "128": "a1252c78",
-          "256": "ea5f8155",
-          "700": "95cee50d",
-          "1500": "e83f613c",
-          "3000": "ea0e8e7e"
-        }
+        "hash": "2f8b0dc1"
       },
       "usc-corte": {
         "slug": "usc-corte",
         "league": "ligue-1",
         "name": "USC Corte",
-        "hash": "18d1dc33",
-        "sizes": {
-          "64": "d63c2982",
-          "128": "cbee3c14",
-          "256": "73c5744a",
-          "700": "5e32eeea",
-          "1500": "f4e7ff72",
-          "3000": "102753ad"
-        }
+        "hash": "18d1dc33"
       },
       "stade-heninois": {
         "slug": "stade-heninois",
         "league": "ligue-1",
         "name": "Stade Héninois",
-        "hash": "ff9846d2",
-        "sizes": {
-          "64": "b40da9bf",
-          "128": "17694811",
-          "256": "071b7a20",
-          "700": "a7226dfc",
-          "1500": "09041f9d",
-          "3000": "5eb9c587"
-        }
+        "hash": "ff9846d2"
       },
       "afc-creil": {
         "slug": "afc-creil",
         "league": "ligue-1",
         "name": "AFC Creil",
-        "hash": "f159f149",
-        "sizes": {
-          "64": "df411381",
-          "128": "90baebc7",
-          "256": "db641839",
-          "700": "6793adb4",
-          "1500": "de16937b",
-          "3000": "c4d7de4e"
-        }
+        "hash": "f159f149"
       },
       "gap-foot-05": {
         "slug": "gap-foot-05",
         "league": "ligue-1",
         "name": "Gap Foot 05",
-        "hash": "d7e3c8ea",
-        "sizes": {
-          "64": "bbb18a14",
-          "128": "70cf624c",
-          "256": "4cfad057",
-          "700": "db4130ab",
-          "1500": "fa3c0114",
-          "3000": "8f2aaca3"
-        }
+        "hash": "d7e3c8ea"
       },
       "luzenac-ap": {
         "slug": "luzenac-ap",
         "league": "ligue-1",
         "name": "Luzenac AP",
-        "hash": "c362e4e7",
-        "sizes": {
-          "64": "01656af7",
-          "128": "a041196a",
-          "256": "5281ad08",
-          "700": "3d70180e",
-          "1500": "4797af04",
-          "3000": "1df23102"
-        }
+        "hash": "c362e4e7"
       },
       "stade-bethunois-fc": {
         "slug": "stade-bethunois-fc",
         "league": "ligue-1",
         "name": "Stade Béthunois FC",
-        "hash": "cde43dcf",
-        "sizes": {
-          "64": "fdf7767e",
-          "128": "e1870dc5",
-          "256": "329657ed",
-          "700": "82eaf383",
-          "1500": "86839ad1",
-          "3000": "50a55a98"
-        }
+        "hash": "cde43dcf"
       },
       "as-prix-les-mezieres": {
         "slug": "as-prix-les-mezieres",
         "league": "ligue-1",
         "name": "AS Prix-lès-Mézières",
-        "hash": "886dcfa3",
-        "sizes": {
-          "64": "87f03a0e",
-          "128": "3dcfa9e0",
-          "256": "87c26d2e",
-          "700": "9eb08a62",
-          "1500": "1a28eac9",
-          "3000": "8db7ab9b"
-        }
+        "hash": "886dcfa3"
       },
       "es-arques-football": {
         "slug": "es-arques-football",
         "league": "ligue-1",
         "name": "ES Arques Football",
-        "hash": "26c5b33b",
-        "sizes": {
-          "64": "0a665acd",
-          "128": "56302316",
-          "256": "b2254273",
-          "700": "d815f1ec",
-          "1500": "6cc1ff7a",
-          "3000": "a070bea3"
-        }
+        "hash": "26c5b33b"
       },
       "jura-dolois-football": {
         "slug": "jura-dolois-football",
         "league": "ligue-1",
         "name": "Jura Dolois Football",
-        "hash": "0fa40a5e",
-        "sizes": {
-          "64": "68fe3db2",
-          "128": "26e5de04",
-          "256": "c4b1310a",
-          "700": "dcba162d",
-          "1500": "bbfbcacf",
-          "3000": "ce46547b"
-        }
+        "hash": "0fa40a5e"
       },
       "usm-montargis-football": {
         "slug": "usm-montargis-football",
         "league": "ligue-1",
         "name": "USM Montargis Football",
-        "hash": "4a5241f0",
-        "sizes": {
-          "64": "4356b8fe",
-          "128": "6d9bc73a",
-          "256": "664a9c17",
-          "700": "5716a182",
-          "1500": "f20c0752",
-          "3000": "8aa1aa6e"
-        }
+        "hash": "4a5241f0"
       },
       "entente-sannois-saint-gratien": {
         "slug": "entente-sannois-saint-gratien",
         "league": "ligue-1",
         "name": "Entente Sannois Saint-Gratien",
-        "hash": "c0ab996d",
-        "sizes": {
-          "64": "a73c58f5",
-          "128": "0fe965f5",
-          "256": "8fe184df",
-          "700": "e7bcd730",
-          "1500": "1d130f95",
-          "3000": "028eb3fa"
-        }
+        "hash": "c0ab996d"
       },
       "es-le-cannet-rocheville": {
         "slug": "es-le-cannet-rocheville",
         "league": "ligue-1",
         "name": "ES Le Cannet-Rocheville",
-        "hash": "d716f0a3",
-        "sizes": {
-          "64": "89b32f5e",
-          "128": "9928c791",
-          "256": "f7e03d8b",
-          "700": "fd622382",
-          "1500": "f489ca7f",
-          "3000": "d97f8be5"
-        }
+        "hash": "d716f0a3"
       },
       "moulins-yzeure-foot-03": {
         "slug": "moulins-yzeure-foot-03",
         "league": "ligue-1",
         "name": "Moulins-Yzeure Foot 03",
-        "hash": "466dde55",
-        "sizes": {
-          "64": "b526f64e",
-          "128": "544d89a3",
-          "256": "43ea4754",
-          "700": "36776aaf",
-          "1500": "52540476",
-          "3000": "372ccf43"
-        }
+        "hash": "466dde55"
       },
       "fc-bourgoin-jallieu": {
         "slug": "fc-bourgoin-jallieu",
         "league": "ligue-1",
         "name": "FC Bourgoin-Jallieu",
-        "hash": "9216dc42",
-        "sizes": {
-          "64": "83ba5909",
-          "128": "0c14923f",
-          "256": "2cb69be4",
-          "700": "37b90931",
-          "1500": "323f5547",
-          "3000": "98f89176"
-        }
+        "hash": "9216dc42"
       },
       "stade-bordelais-football": {
         "slug": "stade-bordelais-football",
         "league": "ligue-1",
         "name": "Stade Bordelais Football",
-        "hash": "f06af79c",
-        "sizes": {
-          "64": "7849bce9",
-          "128": "0eb17814",
-          "256": "a8d63f56",
-          "700": "49f7e32c",
-          "1500": "695a0399",
-          "3000": "9cf08f49"
-        }
+        "hash": "f06af79c"
       },
       "us-montagnarde": {
         "slug": "us-montagnarde",
         "league": "ligue-1",
         "name": "US Montagnarde",
-        "hash": "444d5238",
-        "sizes": {
-          "64": "89249684",
-          "128": "999220bd",
-          "256": "e51d12a0",
-          "700": "7d075509",
-          "1500": "78487791",
-          "3000": "3d824a90"
-        }
+        "hash": "444d5238"
       },
       "as-pierrots-vauban-strasbourg": {
         "slug": "as-pierrots-vauban-strasbourg",
         "league": "ligue-1",
         "name": "AS Pierrots Vauban Strasbourg",
-        "hash": "4e62d7bb",
-        "sizes": {
-          "64": "3ff6d081",
-          "128": "4d827077",
-          "256": "e78746f8",
-          "700": "5ab59b92",
-          "1500": "281acb95",
-          "3000": "aec7edf9"
-        }
+        "hash": "4e62d7bb"
       },
       "chambery-savoie-football": {
         "slug": "chambery-savoie-football",
         "league": "ligue-1",
         "name": "Chambéry Savoie Football",
-        "hash": "27e10352",
-        "sizes": {
-          "64": "a969869c",
-          "128": "eeba44fd",
-          "256": "2db7be22",
-          "700": "1c31ef03",
-          "1500": "2ed42ba4",
-          "3000": "5f8a9bc4"
-        }
+        "hash": "27e10352"
       },
       "cs-meaux-af": {
         "slug": "cs-meaux-af",
         "league": "ligue-1",
         "name": "CS Meaux AF",
-        "hash": "38356a95",
-        "sizes": {
-          "64": "939c2353",
-          "128": "db6a1806",
-          "256": "39f1c6b2",
-          "700": "c6517255",
-          "1500": "766bd01a",
-          "3000": "c1ef348d"
-        }
+        "hash": "38356a95"
       },
       "perigueux-foot": {
         "slug": "perigueux-foot",
         "league": "ligue-1",
         "name": "Périgueux Foot",
-        "hash": "043b3f3d",
-        "sizes": {
-          "64": "8a5e6709",
-          "128": "c3361ca7",
-          "256": "d3ec03cd",
-          "700": "c9370486",
-          "1500": "da52d16c",
-          "3000": "7d7ac409"
-        }
+        "hash": "043b3f3d"
       },
       "stade-plabennecois-football": {
         "slug": "stade-plabennecois-football",
         "league": "ligue-1",
         "name": "Stade Plabennécois Football",
-        "hash": "1abad723",
-        "sizes": {
-          "64": "bc25e4a2",
-          "128": "7fb37865",
-          "256": "154ff977",
-          "700": "5114f499",
-          "1500": "4afc7ee6",
-          "3000": "83816449"
-        }
+        "hash": "1abad723"
       },
       "as-muret": {
         "slug": "as-muret",
         "league": "ligue-1",
         "name": "AS Muret",
-        "hash": "3acc0eda",
-        "sizes": {
-          "64": "c9bfc895",
-          "128": "daad0c77",
-          "256": "d2c5f601",
-          "700": "3dfedcd6",
-          "1500": "eedda1d8",
-          "3000": "904f02d7"
-        }
+        "hash": "3acc0eda"
       },
       "les-genets-d-anglet": {
         "slug": "les-genets-d-anglet",
         "league": "ligue-1",
         "name": "Les Genêts d'Anglet",
-        "hash": "95d37896",
-        "sizes": {
-          "64": "73c21cf9",
-          "128": "19cc50bf",
-          "256": "d4b002c3",
-          "700": "ac597b8e",
-          "1500": "35e3dcd6",
-          "3000": "d44cd4f8"
-        }
+        "hash": "95d37896"
       },
       "us-mer": {
         "slug": "us-mer",
         "league": "ligue-1",
         "name": "US Mer",
-        "hash": "e32c7a5a",
-        "sizes": {
-          "64": "521c5a36",
-          "128": "4e5290ca",
-          "256": "75324c6b",
-          "700": "d4e8b9b7",
-          "1500": "460b7508",
-          "3000": "3370d53c"
-        }
+        "hash": "e32c7a5a"
       },
       "fc-langonnais": {
         "slug": "fc-langonnais",
         "league": "ligue-1",
         "name": "FC Langonnais",
-        "hash": "86e97c91",
-        "sizes": {
-          "64": "a26d4d6c",
-          "128": "38f2ca67",
-          "256": "33ad6f61",
-          "700": "7c1c85c3",
-          "1500": "2bfb3c39",
-          "3000": "97fc3eec"
-        }
+        "hash": "86e97c91"
       },
       "is-selongey-football": {
         "slug": "is-selongey-football",
         "league": "ligue-1",
         "name": "Is-Selongey Football",
-        "hash": "dfdb3a0b",
-        "sizes": {
-          "64": "8f96e13c",
-          "128": "109a2102",
-          "256": "9d73037f",
-          "700": "ae6b6850",
-          "1500": "183b336d",
-          "3000": "d5a29ce3"
-        }
+        "hash": "dfdb3a0b"
       },
       "sc-selestat": {
         "slug": "sc-selestat",
@@ -4477,323 +1933,139 @@
         "slug": "usja-carquefou",
         "league": "ligue-1",
         "name": "USJA Carquefou",
-        "hash": "4ce9cf45",
-        "sizes": {
-          "64": "08153a35",
-          "128": "bbf564a8",
-          "256": "bc8d3cec",
-          "700": "b8a0ae06",
-          "1500": "8262afbb",
-          "3000": "7933f880"
-        }
+        "hash": "4ce9cf45"
       },
       "rochefort-fc": {
         "slug": "rochefort-fc",
         "league": "ligue-1",
         "name": "Rochefort FC",
-        "hash": "afcbd596",
-        "sizes": {
-          "64": "d4acdfb1",
-          "128": "30626bab",
-          "256": "f021a4a8",
-          "700": "4a11fe53",
-          "1500": "d8f073f3",
-          "3000": "0978fadd"
-        }
+        "hash": "afcbd596"
       },
       "stade-poitevin-fc": {
         "slug": "stade-poitevin-fc",
         "league": "ligue-1",
         "name": "Stade Poitevin FC",
-        "hash": "ff411862",
-        "sizes": {
-          "64": "73bea5e9",
-          "128": "54264e83",
-          "256": "edf5b669",
-          "700": "7a10389b",
-          "1500": "0d4e86ec",
-          "3000": "bd6702c1"
-        }
+        "hash": "ff411862"
       },
       "aurillac-fc": {
         "slug": "aurillac-fc",
         "league": "ligue-1",
         "name": "Aurillac FC",
-        "hash": "f9dc00e9",
-        "sizes": {
-          "64": "bf0ab3db",
-          "128": "797479a0",
-          "256": "2ef04c14",
-          "700": "25ed4852",
-          "1500": "4a1b8703",
-          "3000": "8c74ef45"
-        }
+        "hash": "f9dc00e9"
       },
       "chaumont-fc": {
         "slug": "chaumont-fc",
         "league": "ligue-1",
         "name": "Chaumont FC",
-        "hash": "f5baa13f",
-        "sizes": {
-          "64": "e6db1091",
-          "128": "4b6efbf3",
-          "256": "7c2205f7",
-          "700": "466e0ea8",
-          "1500": "7e6c044b",
-          "3000": "5c8fd067"
-        }
+        "hash": "f5baa13f"
       },
       "fc-vesoul": {
         "slug": "fc-vesoul",
         "league": "ligue-1",
         "name": "FC Vesoul",
-        "hash": "c7d56af8",
-        "sizes": {
-          "64": "8735edc9",
-          "128": "7a0097c5",
-          "256": "bc2c5cc6",
-          "700": "b4db0713",
-          "1500": "7ded87d4",
-          "3000": "643d800c"
-        }
+        "hash": "c7d56af8"
       },
       "macon-71": {
         "slug": "macon-71",
         "league": "ligue-1",
         "name": "Mâcon 71",
-        "hash": "9046392a",
-        "sizes": {
-          "64": "1fe89c1e",
-          "128": "bf29e838",
-          "256": "07614f1d",
-          "700": "ac0dad11",
-          "1500": "a9f9f482",
-          "3000": "ac02821f"
-        }
+        "hash": "9046392a"
       },
       "rc-epernay": {
         "slug": "rc-epernay",
         "league": "ligue-1",
         "name": "RC Épernay",
-        "hash": "dd2b5722",
-        "sizes": {
-          "64": "cc536cd8",
-          "128": "ffdaced1",
-          "256": "d419cc78",
-          "700": "291aa72e",
-          "1500": "2d3a9b15",
-          "3000": "3187bad2"
-        }
+        "hash": "dd2b5722"
       },
       "olympique-de-valence": {
         "slug": "olympique-de-valence",
         "league": "ligue-1",
         "name": "Olympique de Valence",
-        "hash": "7f563afe",
-        "sizes": {
-          "64": "3bdc7e61",
-          "128": "2e292e02",
-          "256": "474c33af",
-          "700": "6c728305",
-          "1500": "e092bf4c",
-          "3000": "f4b1ac23"
-        }
+        "hash": "7f563afe"
       },
       "as-la-chataigneraie": {
         "slug": "as-la-chataigneraie",
         "league": "ligue-1",
         "name": "AS La Châtaigneraie",
-        "hash": "77ef54b0",
-        "sizes": {
-          "64": "4489e741",
-          "128": "0f5a5362",
-          "256": "67ca43a3",
-          "700": "279abdf0",
-          "1500": "c31fe2bf",
-          "3000": "bdaa3f24"
-        }
+        "hash": "77ef54b0"
       },
       "bayeux-fc": {
         "slug": "bayeux-fc",
         "league": "ligue-1",
         "name": "Bayeux FC",
-        "hash": "c30cff04",
-        "sizes": {
-          "64": "8dd53a3e",
-          "128": "10fdfb6d",
-          "256": "5b9bf11e",
-          "700": "2eedd73c",
-          "1500": "1546f0d4",
-          "3000": "11ef4206"
-        }
+        "hash": "c30cff04"
       },
       "esa-linas-montlhery": {
         "slug": "esa-linas-montlhery",
         "league": "ligue-1",
         "name": "ESA Linas-Montlhéry",
-        "hash": "b3a02900",
-        "sizes": {
-          "64": "2a0a1d07",
-          "128": "9884aa0d",
-          "256": "fb355bbe",
-          "700": "8295088b",
-          "1500": "72f0302e",
-          "3000": "588d3822"
-        }
+        "hash": "b3a02900"
       },
       "fc-chamalieres": {
         "slug": "fc-chamalieres",
         "league": "ligue-1",
         "name": "FC Chamalières",
-        "hash": "77be57e2",
-        "sizes": {
-          "64": "425a8fb9",
-          "128": "cd9b239b",
-          "256": "2b6ac249",
-          "700": "0bab6819",
-          "1500": "658c8772",
-          "3000": "d0369d8d"
-        }
+        "hash": "77be57e2"
       },
       "quimper-kerfeunteun-fc": {
         "slug": "quimper-kerfeunteun-fc",
         "league": "ligue-1",
         "name": "Quimper Kerfeunteun FC",
-        "hash": "738d5a4d",
-        "sizes": {
-          "64": "deb3ea47",
-          "128": "cba70339",
-          "256": "04e5f0b8",
-          "700": "4d381878",
-          "1500": "f9fc97eb",
-          "3000": "d4663f49"
-        }
+        "hash": "738d5a4d"
       },
       "saran-fc": {
         "slug": "saran-fc",
         "league": "ligue-1",
         "name": "Saran FC",
-        "hash": "ac091132",
-        "sizes": {
-          "64": "fc2a2e1d",
-          "128": "eaf011e8",
-          "256": "a8f7bd73",
-          "700": "7e653389",
-          "1500": "a2514f9f",
-          "3000": "a3e6b77d"
-        }
+        "hash": "ac091132"
       },
       "stade-beaucairois": {
         "slug": "stade-beaucairois",
         "league": "ligue-1",
         "name": "Stade Beaucairois FC",
-        "hash": "39d2037d",
-        "sizes": {
-          "64": "de6b55cb",
-          "128": "dfa6d410",
-          "256": "00a0f56a",
-          "700": "5b67fef6",
-          "1500": "96ed00a4",
-          "3000": "35a2e857"
-        }
+        "hash": "39d2037d"
       },
       "us-alencon": {
         "slug": "us-alencon",
         "league": "ligue-1",
         "name": "US Alençon",
-        "hash": "35c49a78",
-        "sizes": {
-          "64": "f9c719fa",
-          "128": "8ebe7f23",
-          "256": "c317c819",
-          "700": "2d564e0c",
-          "1500": "055f3d6b",
-          "3000": "bbf430e1"
-        }
+        "hash": "35c49a78"
       },
       "cso-amneville": {
         "slug": "cso-amneville",
         "league": "ligue-1",
         "name": "CSO Amnéville",
-        "hash": "26d074ab",
-        "sizes": {
-          "64": "5bf409fb",
-          "128": "89823b04",
-          "256": "6ba45021",
-          "700": "a5747992",
-          "1500": "0ab6a48f",
-          "3000": "72fa4790"
-        }
+        "hash": "26d074ab"
       },
       "fa-carcassonne": {
         "slug": "fa-carcassonne",
         "league": "ligue-1",
         "name": "FA Carcassonne",
-        "hash": "8e2b9673",
-        "sizes": {
-          "64": "1ce40f89",
-          "128": "d85d17dd",
-          "256": "cbf914b4",
-          "700": "51d5a4ad",
-          "1500": "7780fef8",
-          "3000": "bd549d88"
-        }
+        "hash": "8e2b9673"
       },
       "fc-montceau-bourgogne": {
         "slug": "fc-montceau-bourgogne",
         "league": "ligue-1",
         "name": "FC Montceau Bourgogne",
-        "hash": "6ccf81b6",
-        "sizes": {
-          "64": "92a869d4",
-          "128": "6bbf5d4c",
-          "256": "7c09be48",
-          "700": "e299ac0d",
-          "1500": "a3cbe4f6",
-          "3000": "8bf43f55"
-        }
+        "hash": "6ccf81b6"
       },
       "roannais-foot-42": {
         "slug": "roannais-foot-42",
         "league": "ligue-1",
         "name": "Roannais Foot 42",
-        "hash": "22f09e1f",
-        "sizes": {
-          "64": "3cc331f9",
-          "128": "1ae69696",
-          "256": "030f6caa",
-          "700": "e47c1325",
-          "1500": "7e3001f6",
-          "3000": "0c45ee01"
-        }
+        "hash": "22f09e1f"
       },
       "ums-montelimar": {
         "slug": "ums-montelimar",
         "league": "ligue-1",
         "name": "UMS Montélimar",
-        "hash": "f14f0ab2",
-        "sizes": {
-          "64": "d48d7a67",
-          "128": "54167ec7",
-          "256": "137b0e90",
-          "700": "54a2c6dc",
-          "1500": "8ace1d73",
-          "3000": "122b3e85"
-        }
+        "hash": "f14f0ab2"
       },
       "ac-boulogne-billancourt": {
         "slug": "ac-boulogne-billancourt",
         "league": "ligue-1",
         "name": "AC Boulogne-Billancourt",
-        "hash": "1e83c282",
-        "sizes": {
-          "64": "f5a41faa",
-          "128": "cc09f1a2",
-          "256": "7a4e003c",
-          "700": "3ac4b837",
-          "1500": "e10fc848",
-          "3000": "bf3ba326"
-        }
+        "hash": "1e83c282"
       },
       "ain-sud": {
         "slug": "ain-sud",
@@ -4805,15 +2077,7 @@
         "slug": "ca-vitry",
         "league": "ligue-1",
         "name": "CA Vitry",
-        "hash": "d5dc8f3e",
-        "sizes": {
-          "64": "16b15d20",
-          "128": "3ad0d19e",
-          "256": "1fe90940",
-          "700": "01570369",
-          "1500": "669b25d4",
-          "3000": "6abace27"
-        }
+        "hash": "d5dc8f3e"
       },
       "fc-lyon": {
         "slug": "fc-lyon",
@@ -4825,491 +2089,211 @@
         "slug": "fc-pont-l-abbe",
         "league": "ligue-1",
         "name": "FC Pont-l'Abbé",
-        "hash": "4cd831cb",
-        "sizes": {
-          "64": "6594671c",
-          "128": "b627d59e",
-          "256": "13665787",
-          "700": "5f6f1fc6",
-          "1500": "1199b44a",
-          "3000": "17ce4204"
-        }
+        "hash": "4cd831cb"
       },
       "fc-saint-louis-neuweg": {
         "slug": "fc-saint-louis-neuweg",
         "league": "ligue-1",
         "name": "FC Saint-Louis Neuweg",
-        "hash": "869e01ea",
-        "sizes": {
-          "64": "3bf371dd",
-          "128": "fa892b75",
-          "256": "0b7ad1e0",
-          "700": "58b6f968",
-          "1500": "d6fdb456",
-          "3000": "c6aa07a0"
-        }
+        "hash": "869e01ea"
       },
       "jeunesse-villenavaise": {
         "slug": "jeunesse-villenavaise",
         "league": "ligue-1",
         "name": "Jeunesse Villenavaise",
-        "hash": "d77e62c6",
-        "sizes": {
-          "64": "0fce041f",
-          "128": "a81cd4ca",
-          "256": "e32d9006",
-          "700": "1f9209a0",
-          "1500": "ccc54ebc",
-          "3000": "f36e28ef"
-        }
+        "hash": "d77e62c6"
       },
       "lucon-fc": {
         "slug": "lucon-fc",
         "league": "ligue-1",
         "name": "Luçon FC",
-        "hash": "ed0870a9",
-        "sizes": {
-          "64": "2d1f8c08",
-          "128": "4e597c5d",
-          "256": "125314c8",
-          "700": "d3b0be95",
-          "1500": "3896b64b",
-          "3000": "316f053d"
-        }
+        "hash": "ed0870a9"
       },
       "olympique-grande-synthe": {
         "slug": "olympique-grande-synthe",
         "league": "ligue-1",
         "name": "Olympique Grande-Synthe",
-        "hash": "cac2f918",
-        "sizes": {
-          "64": "73cc9bb5",
-          "128": "a3730f68",
-          "256": "46898a40",
-          "700": "84bf8fa4",
-          "1500": "5de9eeeb",
-          "3000": "7ba1dc4a"
-        }
+        "hash": "cac2f918"
       },
       "rc-ancenis-saint-gereon": {
         "slug": "rc-ancenis-saint-gereon",
         "league": "ligue-1",
         "name": "RC Ancenis-Saint-Géréon",
-        "hash": "34ba9490",
-        "sizes": {
-          "64": "f4dec67d",
-          "128": "1b74ea4e",
-          "256": "67774116",
-          "700": "511ed872",
-          "1500": "3aaaefff",
-          "3000": "a00c42e1"
-        }
+        "hash": "34ba9490"
       },
       "us-senart-moissy": {
         "slug": "us-senart-moissy",
         "league": "ligue-1",
         "name": "US Sénart-Moissy",
-        "hash": "2d60a9ee",
-        "sizes": {
-          "64": "158667fd",
-          "128": "03561ad1",
-          "256": "c56b6e36",
-          "700": "aa0e86be",
-          "1500": "c8c61a03",
-          "3000": "63dc8faa"
-        }
+        "hash": "2d60a9ee"
       },
       "fc-cournon-d-auvergne": {
         "slug": "fc-cournon-d-auvergne",
         "league": "ligue-1",
         "name": "FC Cournon-d'Auvergne",
-        "hash": "7a6f6b43",
-        "sizes": {
-          "64": "6879bffb",
-          "128": "6ef57243",
-          "256": "0670acc1",
-          "700": "4569cf59",
-          "1500": "7a893540",
-          "3000": "615cae5d"
-        }
+        "hash": "7a6f6b43"
       },
       "es-viry-chatillon": {
         "slug": "es-viry-chatillon",
         "league": "ligue-1",
         "name": "ES Viry-Châtillon",
-        "hash": "c42b461c",
-        "sizes": {
-          "64": "7878f26a",
-          "128": "67df5c72",
-          "256": "895be442",
-          "700": "d000d51e",
-          "1500": "4c5a45c3",
-          "3000": "b62402fa"
-        }
+        "hash": "c42b461c"
       },
       "fc-saint-leu-95": {
         "slug": "fc-saint-leu-95",
         "league": "ligue-1",
         "name": "FC Saint-Leu 95",
-        "hash": "e4675a7e",
-        "sizes": {
-          "64": "aef2b1be",
-          "128": "5243ec33",
-          "256": "e23fb560",
-          "700": "b6e65420",
-          "1500": "a58c8b8a",
-          "3000": "23561b9d"
-        }
+        "hash": "e4675a7e"
       },
       "blanc-mesnil-sf": {
         "slug": "blanc-mesnil-sf",
         "league": "ligue-1",
         "name": "Blanc-Mesnil SF",
-        "hash": "f94236ed",
-        "sizes": {
-          "64": "39c27e9f",
-          "128": "cfb8df26",
-          "256": "00d61e99",
-          "700": "77cf1ae0",
-          "1500": "b87a0151",
-          "3000": "4458b7dd"
-        }
+        "hash": "f94236ed"
       },
       "us-saint-georges-les-ancizes": {
         "slug": "us-saint-georges-les-ancizes",
         "league": "ligue-1",
         "name": "US Saint-Georges-les-Ancizes",
-        "hash": "1ed39c3a",
-        "sizes": {
-          "64": "3257a8c2",
-          "128": "da023b0a",
-          "256": "09f7c357",
-          "700": "b7931a77",
-          "1500": "a19cc738",
-          "3000": "5e45d30f"
-        }
+        "hash": "1ed39c3a"
       },
       "usa-clichy": {
         "slug": "usa-clichy",
         "league": "ligue-1",
         "name": "USA Clichy",
-        "hash": "b74582fe",
-        "sizes": {
-          "64": "d3c0940b",
-          "128": "6db6c97a",
-          "256": "e695b221",
-          "700": "7551d34c",
-          "1500": "14753631",
-          "3000": "aa58a97a"
-        }
+        "hash": "b74582fe"
       },
       "us-annemasse-ambilly-gaillard": {
         "slug": "us-annemasse-ambilly-gaillard",
         "league": "ligue-1",
         "name": "US Annemasse Ambilly Gaillard",
-        "hash": "5426af62",
-        "sizes": {
-          "64": "9588d794",
-          "128": "2bfb4bf2",
-          "256": "3e3c59ca",
-          "700": "7600c77c",
-          "1500": "117e9621",
-          "3000": "c1b7d9a7"
-        }
+        "hash": "5426af62"
       },
       "villemomble-sports": {
         "slug": "villemomble-sports",
         "league": "ligue-1",
         "name": "Villemomble Sports",
-        "hash": "79309af4",
-        "sizes": {
-          "64": "a35db127",
-          "128": "46cc3279",
-          "256": "88b926b7",
-          "700": "11aad292",
-          "1500": "c3563799",
-          "3000": "8d8f5da9"
-        }
+        "hash": "79309af4"
       },
       "ca-paris-14": {
         "slug": "ca-paris-14",
         "league": "ligue-1",
         "name": "CA Paris 14",
-        "hash": "c3124113",
-        "sizes": {
-          "64": "aaca0a0e",
-          "128": "c7357451",
-          "256": "6b5207bb",
-          "700": "db4025c6",
-          "1500": "f3c89b65",
-          "3000": "441b4c37"
-        }
+        "hash": "c3124113"
       },
       "rc-tournon-tain": {
         "slug": "rc-tournon-tain",
         "league": "ligue-1",
         "name": "RC Tournon-Tain",
-        "hash": "133bfe13",
-        "sizes": {
-          "64": "a3ea15dd",
-          "128": "3deae01e",
-          "256": "ebb9a204",
-          "700": "28022fa4",
-          "1500": "2a5f2a34",
-          "3000": "fa6a03ce"
-        }
+        "hash": "133bfe13"
       },
       "evry-fc": {
         "slug": "evry-fc",
         "league": "ligue-1",
         "name": "Évry FC",
-        "hash": "1cdd97aa",
-        "sizes": {
-          "64": "f88affa3",
-          "128": "4b528706",
-          "256": "d41f2c02",
-          "700": "8fab9609",
-          "1500": "1605ead9",
-          "3000": "1cd6aa37"
-        }
+        "hash": "1cdd97aa"
       },
       "so-pont-de-cheruy-chavanoz": {
         "slug": "so-pont-de-cheruy-chavanoz",
         "league": "ligue-1",
         "name": "SO Pont-de-Chéruy Chavanoz",
-        "hash": "dc06cd92",
-        "sizes": {
-          "64": "038c8e0b",
-          "128": "cbe6ec31",
-          "256": "0d69ac5f",
-          "700": "635f96f0",
-          "1500": "d175f73c",
-          "3000": "b8b8510c"
-        }
+        "hash": "dc06cd92"
       },
       "cluses-scionzier-fc": {
         "slug": "cluses-scionzier-fc",
         "league": "ligue-1",
         "name": "Cluses-Scionzier FC",
-        "hash": "134dfe47",
-        "sizes": {
-          "64": "6565153d",
-          "128": "20e9f884",
-          "256": "25f19788",
-          "700": "5f248ebd",
-          "1500": "4c8e0e6e",
-          "3000": "0a74cda3"
-        }
+        "hash": "134dfe47"
       },
       "us-le-pontet": {
         "slug": "us-le-pontet",
         "league": "ligue-1",
         "name": "US Le Pontet",
-        "hash": "7d7b58b2",
-        "sizes": {
-          "64": "f49f6acd",
-          "128": "020392f1",
-          "256": "cbe1ac53",
-          "700": "ec7b3e39",
-          "1500": "5b425d9c",
-          "3000": "7ff99ab0"
-        }
+        "hash": "7d7b58b2"
       },
       "levallois-sc": {
         "slug": "levallois-sc",
         "league": "ligue-1",
         "name": "Levallois SC",
-        "hash": "c463fe94",
-        "sizes": {
-          "64": "1f4c7834",
-          "128": "815c9959",
-          "256": "6cb84f31",
-          "700": "13360813",
-          "1500": "c649cd14",
-          "3000": "aba25153"
-        }
+        "hash": "c463fe94"
       },
       "as-toussieu": {
         "slug": "as-toussieu",
         "league": "ligue-1",
         "name": "AS Toussieu",
-        "hash": "1c150aeb",
-        "sizes": {
-          "64": "fba7e8b9",
-          "128": "f4f48ffb",
-          "256": "eb2a24c0",
-          "700": "ad159002",
-          "1500": "5f9fb31e",
-          "3000": "a66c2635"
-        }
+        "hash": "1c150aeb"
       },
       "limoges-football": {
         "slug": "limoges-football",
         "league": "ligue-1",
         "name": "Limoges Football",
-        "hash": "250c381a",
-        "sizes": {
-          "64": "edc52bcf",
-          "128": "68eff668",
-          "256": "dd9148bc",
-          "700": "2a236f30",
-          "1500": "1b7e2efa",
-          "3000": "f80f04b4"
-        }
+        "hash": "250c381a"
       },
       "cs-nivolas-vermelle": {
         "slug": "cs-nivolas-vermelle",
         "league": "ligue-1",
         "name": "CS Nivolas-Vermelle",
-        "hash": "c618c645",
-        "sizes": {
-          "64": "5f1b2028",
-          "128": "582aca6a",
-          "256": "bd4b7dd3",
-          "700": "84ca1ec0",
-          "1500": "6a36485d",
-          "3000": "4940a495"
-        }
+        "hash": "c618c645"
       },
       "venissieux-fc": {
         "slug": "venissieux-fc",
         "league": "ligue-1",
         "name": "Vénissieux FC",
-        "hash": "957c3ea2",
-        "sizes": {
-          "64": "79ddba61",
-          "128": "dbb5ce54",
-          "256": "ccd41c79",
-          "700": "bc4ecd16",
-          "1500": "38a7741d",
-          "3000": "d794e34a"
-        }
+        "hash": "957c3ea2"
       },
       "rc-pays-de-fontainebleau": {
         "slug": "rc-pays-de-fontainebleau",
         "league": "ligue-1",
         "name": "RC Pays de Fontainebleau",
-        "hash": "2ebc1600",
-        "sizes": {
-          "64": "ba8cee6b",
-          "128": "a34e6ad6",
-          "256": "699b13fa",
-          "700": "f2db3155",
-          "1500": "44994d46",
-          "3000": "09695fd1"
-        }
+        "hash": "2ebc1600"
       },
       "as-veore-montoison": {
         "slug": "as-veore-montoison",
         "league": "ligue-1",
         "name": "AS Véore-Montoison",
-        "hash": "03d6a75b",
-        "sizes": {
-          "64": "a310e869",
-          "128": "5cec2319",
-          "256": "3976affa",
-          "700": "87c919a4",
-          "1500": "d0543d33",
-          "3000": "6213b1ce"
-        }
+        "hash": "03d6a75b"
       },
       "as-beaune": {
         "slug": "as-beaune",
         "league": "ligue-1",
         "name": "AS Beaune",
-        "hash": "ab841dd9",
-        "sizes": {
-          "64": "d18d36e6",
-          "128": "070cddeb",
-          "256": "3d0832e8",
-          "700": "e77f3ba8",
-          "1500": "f0185e78",
-          "3000": "32da0b0e"
-        }
+        "hash": "ab841dd9"
       },
       "as-quetigny": {
         "slug": "as-quetigny",
         "league": "ligue-1",
         "name": "AS Quetigny",
-        "hash": "70e962ad",
-        "sizes": {
-          "64": "37f675ac",
-          "128": "dcc4c6b7",
-          "256": "1684dee3",
-          "700": "318a93e3",
-          "1500": "6db678ba",
-          "3000": "1f035103"
-        }
+        "hash": "70e962ad"
       },
       "pouzauges-bocage-fc": {
         "slug": "pouzauges-bocage-fc",
         "league": "ligue-1",
         "name": "Pouzauges Bocage FC",
-        "hash": "4c9742d7",
-        "sizes": {
-          "64": "90261915",
-          "128": "1c47dddd",
-          "256": "93f979ae",
-          "700": "8fcd0494",
-          "1500": "9df78628",
-          "3000": "0a7a40a6"
-        }
+        "hash": "4c9742d7"
       },
       "us-castanet": {
         "slug": "us-castanet",
         "league": "ligue-1",
         "name": "US Castanet",
-        "hash": "7c4fcc9a",
-        "sizes": {
-          "64": "22cc7e6b",
-          "128": "f4ecd962",
-          "256": "54c504e9",
-          "700": "8b9d9395",
-          "1500": "c2529b5d",
-          "3000": "cecb4eda"
-        }
+        "hash": "7c4fcc9a"
       },
       "us-combourg": {
         "slug": "us-combourg",
         "league": "ligue-1",
         "name": "US Combourg",
-        "hash": "887c3c88",
-        "sizes": {
-          "64": "20c2d867",
-          "128": "90a533be",
-          "256": "d41b5602",
-          "700": "ab3e7c30",
-          "1500": "440f11b7",
-          "3000": "27e86566"
-        }
+        "hash": "887c3c88"
       },
       "maccabi-paris-metropole": {
         "slug": "maccabi-paris-metropole",
         "league": "ligue-1",
         "name": "UJA Maccabi Paris Métropole",
-        "hash": "d58f92a1",
-        "sizes": {
-          "64": "9cb0d9df",
-          "128": "c826228e",
-          "256": "7f6fe599",
-          "700": "867464eb",
-          "1500": "a8cd85a3",
-          "3000": "3e8afa01"
-        }
+        "hash": "d58f92a1"
       },
       "olympique-noisy-le-sec": {
         "slug": "olympique-noisy-le-sec",
         "league": "ligue-1",
         "name": "Olympique Noisy-le-Sec",
-        "hash": "630b05cf",
-        "sizes": {
-          "64": "b18ac059",
-          "128": "79645170",
-          "256": "c5b2fbbe",
-          "700": "62865109",
-          "1500": "4528a579",
-          "3000": "e92b9204"
-        }
+        "hash": "630b05cf"
       }
     }
   }

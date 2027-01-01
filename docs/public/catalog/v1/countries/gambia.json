@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-09-20T07:45:35.461Z",
   "country": {
     "slug": "gambia",
     "iso2": "GM",
@@ -11,15 +11,7 @@
         "slug": "gambia-national-team",
         "name": "Gambia National Team",
         "hash": "e98b4b85",
-        "code": "GM",
-        "sizes": {
-          "64": "3b8f1c19",
-          "128": "c91b0afa",
-          "256": "8bf54053",
-          "700": "9b426379",
-          "1500": "48af567d",
-          "3000": "b33d5b49"
-        }
+        "code": "GM"
       }
     },
     "clubs": {}

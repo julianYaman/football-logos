@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-09-20T07:45:35.461Z",
   "country": {
     "slug": "armenia",
     "iso2": "AM",
@@ -16,15 +16,7 @@
       "armenia-national-team": {
         "slug": "armenia-national-team",
         "name": "Armenia National Team",
-        "hash": "2d39bd55",
-        "sizes": {
-          "64": "8438f76e",
-          "128": "4fcaa0ab",
-          "256": "6259c72c",
-          "700": "08301477",
-          "1500": "44ef87f1",
-          "3000": "7eab9213"
-        }
+        "hash": "2d39bd55"
       }
     },
     "clubs": {
@@ -32,169 +24,73 @@
         "slug": "alashkert",
         "name": "Alashkert",
         "hash": "6fe9661a",
-        "league": "armenian-premier-league",
-        "sizes": {
-          "64": "3e578662",
-          "128": "bc961154",
-          "256": "3c9aaf2c",
-          "700": "51d6bd41",
-          "1500": "ff8fb579",
-          "3000": "f34debc8"
-        }
+        "league": "armenian-premier-league"
       },
       "ararat": {
         "slug": "ararat",
         "name": "Ararat",
         "hash": "fc1fc01f",
-        "league": "armenian-premier-league",
-        "sizes": {
-          "64": "f86e77c4",
-          "128": "d0483151",
-          "256": "3f1144eb",
-          "700": "bd04a9d2",
-          "1500": "cd5851d9",
-          "3000": "800935aa"
-        }
+        "league": "armenian-premier-league"
       },
       "ararat-armenia": {
         "slug": "ararat-armenia",
         "name": "Ararat-Armenia",
         "hash": "e8b04e5a",
-        "league": "armenian-premier-league",
-        "sizes": {
-          "64": "e322acfe",
-          "128": "0ced876b",
-          "256": "601399a7",
-          "700": "93220b26",
-          "1500": "9e60fed5",
-          "3000": "a145272b"
-        }
+        "league": "armenian-premier-league"
       },
       "gandzasar": {
         "slug": "gandzasar",
         "name": "Gandzasar",
         "hash": "a93ba4ba",
-        "league": "armenian-premier-league",
-        "sizes": {
-          "64": "2a61a08e",
-          "128": "2abcd2f6",
-          "256": "ca5bcc6b",
-          "700": "9a02e0eb",
-          "1500": "01b48083",
-          "3000": "a632b005"
-        }
+        "league": "armenian-premier-league"
       },
       "noah": {
         "slug": "noah",
         "name": "Noah",
         "hash": "fc3e7cf4",
-        "league": "armenian-premier-league",
-        "sizes": {
-          "64": "c9dc5126",
-          "128": "62f93f13",
-          "256": "61aabfae",
-          "700": "01c96457",
-          "1500": "64b05647",
-          "3000": "1225443a"
-        }
+        "league": "armenian-premier-league"
       },
       "pyunik": {
         "slug": "pyunik",
         "name": "Pyunik",
         "hash": "fb58e0ea",
-        "league": "armenian-premier-league",
-        "sizes": {
-          "64": "eef7acc0",
-          "128": "89e844f9",
-          "256": "62dc5a2f",
-          "700": "50d09c9d",
-          "1500": "5c39daed",
-          "3000": "cd7b61c5"
-        }
+        "league": "armenian-premier-league"
       },
       "shirak": {
         "slug": "shirak",
         "name": "Shirak",
         "hash": "4466f4ee",
-        "league": "armenian-premier-league",
-        "sizes": {
-          "64": "d133d359",
-          "128": "41c598c3",
-          "256": "1857259f",
-          "700": "418d35d2",
-          "1500": "d99f03e0",
-          "3000": "33597710"
-        }
+        "league": "armenian-premier-league"
       },
       "urartu": {
         "slug": "urartu",
         "name": "Urartu",
         "hash": "f31a9a46",
-        "league": "armenian-premier-league",
-        "sizes": {
-          "64": "bc1d43c7",
-          "128": "6435055f",
-          "256": "831259fa",
-          "700": "78ff24c7",
-          "1500": "b64f9f18",
-          "3000": "0c8bbc0c"
-        }
+        "league": "armenian-premier-league"
       },
       "van": {
         "slug": "van",
         "name": "Van",
         "hash": "32eed082",
-        "league": "armenian-premier-league",
-        "sizes": {
-          "64": "a12cfbc5",
-          "128": "ff0a475a",
-          "256": "3f24ebae",
-          "700": "84d6e11e",
-          "1500": "53eaf7cd",
-          "3000": "d556561c"
-        }
+        "league": "armenian-premier-league"
       },
       "bkma-yerevan": {
         "slug": "bkma-yerevan",
         "name": "BKMA Yerevan",
         "hash": "bbe6e7fc",
-        "league": "armenian-premier-league",
-        "sizes": {
-          "64": "e9521d5d",
-          "128": "492a91fe",
-          "256": "7b96e4ab",
-          "700": "df37f061",
-          "1500": "622e8d61",
-          "3000": "87a268ff"
-        }
+        "league": "armenian-premier-league"
       },
       "sardarapat-fc": {
         "slug": "sardarapat-fc",
         "name": "Sardarapat FC",
         "hash": "1074d34e",
-        "league": "armenian-premier-league",
-        "sizes": {
-          "64": "f4016bad",
-          "128": "0a5af9dd",
-          "256": "1f965a2a",
-          "700": "15d1f724",
-          "1500": "11a82351",
-          "3000": "c843705f"
-        }
+        "league": "armenian-premier-league"
       },
       "fc-syunik": {
         "slug": "fc-syunik",
         "name": "FC Syunik",
         "hash": "9b164da3",
-        "league": "armenian-premier-league",
-        "sizes": {
-          "64": "11d9a64f",
-          "128": "969d575e",
-          "256": "a7f8164f",
-          "700": "901099f7",
-          "1500": "6f02b3d1",
-          "3000": "442e83f5"
-        }
+        "league": "armenian-premier-league"
       }
     }
   }

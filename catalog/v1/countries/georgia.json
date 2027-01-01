@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-10-22T11:29:25.876Z",
   "country": {
     "slug": "georgia",
     "iso2": "GE",
@@ -11,28 +11,12 @@
         "slug": "erovnuli-liga",
         "name": "Erovnuli Liga",
         "hash": "6b1d4973",
-        "code": "GE",
-        "sizes": {
-          "64": "b9b99873",
-          "128": "e19602e0",
-          "256": "45f49ebc",
-          "700": "485c4f4f",
-          "1500": "902f77b7",
-          "3000": "ffa69350"
-        }
+        "code": "GE"
       },
       "georgia-national-team": {
         "slug": "georgia-national-team",
         "name": "Georgia National Team",
-        "hash": "5924503a",
-        "sizes": {
-          "64": "1da1a2c2",
-          "128": "d9364757",
-          "256": "bbdb3b19",
-          "700": "b6995fde",
-          "1500": "c576c286",
-          "3000": "d2f55941"
-        }
+        "hash": "5924503a"
       }
     },
     "clubs": {
@@ -40,309 +24,133 @@
         "slug": "dila",
         "name": "Dila",
         "hash": "3e7e37c6",
-        "league": "erovnuli-liga",
-        "sizes": {
-          "64": "ba5f7481",
-          "128": "13c1a041",
-          "256": "b4d58157",
-          "700": "227559c3",
-          "1500": "e9bbe453",
-          "3000": "86b49bd5"
-        }
+        "league": "erovnuli-liga"
       },
       "dinamo-batumi": {
         "slug": "dinamo-batumi",
         "name": "Dinamo Batumi",
         "hash": "dd5a3a2f",
-        "league": "erovnuli-liga",
-        "sizes": {
-          "64": "d132cfd6",
-          "128": "396161f6",
-          "256": "15e29bf4",
-          "700": "2e385481",
-          "1500": "eca17c82",
-          "3000": "583d3846"
-        }
+        "league": "erovnuli-liga"
       },
       "dinamo-tbilisi": {
         "slug": "dinamo-tbilisi",
         "name": "Dinamo Tbilisi",
         "hash": "b91847f0",
-        "league": "erovnuli-liga",
-        "sizes": {
-          "64": "c9eb9330",
-          "128": "53ad8ec9",
-          "256": "0af187cc",
-          "700": "83de7315",
-          "1500": "c6c2ed80",
-          "3000": "f48d5296"
-        }
+        "league": "erovnuli-liga"
       },
       "gagra": {
         "slug": "gagra",
         "name": "Gagra",
         "hash": "1a38e21c",
-        "league": "erovnuli-liga",
-        "sizes": {
-          "64": "ecab925b",
-          "128": "a13c5082",
-          "256": "7ab442ed",
-          "700": "9106c994",
-          "1500": "fe81758b",
-          "3000": "f619e492"
-        }
+        "league": "erovnuli-liga"
       },
       "iberia": {
         "slug": "iberia",
         "name": "Iberia",
         "hash": "a1a62c54",
-        "league": "erovnuli-liga",
-        "sizes": {
-          "64": "25afbaa5",
-          "128": "c31288c5",
-          "256": "c3be0cf5",
-          "700": "236a6e8e",
-          "1500": "65d7fe64",
-          "3000": "38b03074"
-        }
+        "league": "erovnuli-liga"
       },
       "torpedo-kutaisi": {
         "slug": "torpedo-kutaisi",
         "name": "Torpedo Kutaisi",
         "hash": "41a5de28",
-        "league": "erovnuli-liga",
-        "sizes": {
-          "64": "f3032ad8",
-          "128": "0348380a",
-          "256": "6ed5072b",
-          "700": "053a24ad",
-          "1500": "7f862d2a",
-          "3000": "a024017e"
-        }
+        "league": "erovnuli-liga"
       },
       "spaeri": {
         "slug": "spaeri",
         "name": "FC Spaeri",
         "hash": "9a67640a",
-        "league": "erovnuli-liga",
-        "sizes": {
-          "64": "9874c5ae",
-          "128": "ed63e31f",
-          "256": "61bea301",
-          "700": "5856f7c9",
-          "1500": "793bc26f",
-          "3000": "90346a70"
-        }
+        "league": "erovnuli-liga"
       },
       "meshakhte-tkibuli": {
         "slug": "meshakhte-tkibuli",
         "name": "FC Meshakhte Tkibuli",
         "hash": "89366643",
-        "league": "erovnuli-liga",
-        "sizes": {
-          "64": "b9b5f768",
-          "128": "ecb78e77",
-          "256": "9a34f37f",
-          "700": "f901e27a",
-          "1500": "6a365a02",
-          "3000": "dc79b296"
-        }
+        "league": "erovnuli-liga"
       },
       "samgurali": {
         "slug": "samgurali",
         "name": "FC Samgurali Tskaltubo",
         "hash": "7bf23ec9",
-        "league": "erovnuli-liga",
-        "sizes": {
-          "64": "db42ef90",
-          "128": "0b8ddb4c",
-          "256": "eb10762c",
-          "700": "22727432",
-          "1500": "6a025fba",
-          "3000": "4d4d6435"
-        }
+        "league": "erovnuli-liga"
       },
       "rustavi": {
         "slug": "rustavi",
         "name": "FC Rustavi",
         "hash": "c4bb0e1a",
-        "league": "erovnuli-liga",
-        "sizes": {
-          "64": "a8020934",
-          "128": "bb7a88c3",
-          "256": "cf48e62b",
-          "700": "971e36e1",
-          "1500": "04bd9511",
-          "3000": "e2d5df86"
-        }
+        "league": "erovnuli-liga"
       },
       "chikhura": {
         "slug": "chikhura",
         "name": "Chikhura",
         "hash": "b77e0ec5",
-        "league": "",
-        "sizes": {
-          "64": "a08bafdb",
-          "128": "b0c54d00",
-          "256": "1a615768",
-          "700": "11e1cbbe",
-          "1500": "1fa922fa",
-          "3000": "ac17468b"
-        }
+        "league": ""
       },
       "kolkheti": {
         "slug": "kolkheti",
         "name": "Kolkheti",
         "hash": "bb92f46e",
-        "league": "",
-        "sizes": {
-          "64": "d2f8829a",
-          "128": "ec8286a1",
-          "256": "91b978e2",
-          "700": "4dc5fdb5",
-          "1500": "583d5cff",
-          "3000": "47a43814"
-        }
+        "league": ""
       },
       "locomotive-tbilisi": {
         "slug": "locomotive-tbilisi",
         "name": "Locomotive Tbilisi",
         "hash": "b785723b",
-        "league": "",
-        "sizes": {
-          "64": "047bd24a",
-          "128": "523a7885",
-          "256": "71e6ea3a",
-          "700": "fab6a0e6",
-          "1500": "7b43d907",
-          "3000": "e5bccf07"
-        }
+        "league": ""
       },
       "merani": {
         "slug": "merani",
         "name": "Merani Martvili",
         "hash": "1213d257",
-        "league": "",
-        "sizes": {
-          "64": "d1be2816",
-          "128": "5a2d2046",
-          "256": "196b3c4a",
-          "700": "4dc8e01a",
-          "1500": "126068ce",
-          "3000": "85522626"
-        }
+        "league": ""
       },
       "norchi-dinamoeli": {
         "slug": "norchi-dinamoeli",
         "name": "Norchi Dinamoeli",
         "hash": "46e2566e",
-        "league": "",
-        "sizes": {
-          "64": "b6ad0b2e",
-          "128": "c6cda565",
-          "256": "79481383",
-          "700": "a0808bca",
-          "1500": "5b0aaf71",
-          "3000": "d7669d1b"
-        }
+        "league": ""
       },
       "samtredia": {
         "slug": "samtredia",
         "name": "Samtredia",
         "hash": "aaefb4c2",
-        "league": "",
-        "sizes": {
-          "64": "67523618",
-          "128": "79f11e5a",
-          "256": "0abd791a",
-          "700": "b2f0fd53",
-          "1500": "608fc702",
-          "3000": "f36803f2"
-        }
+        "league": ""
       },
       "sioni": {
         "slug": "sioni",
         "name": "Sioni",
         "hash": "d3549570",
-        "league": "",
-        "sizes": {
-          "64": "ff7db629",
-          "128": "1e1b257d",
-          "256": "527ab853",
-          "700": "97065529",
-          "1500": "de5343e7",
-          "3000": "fbcb93bf"
-        }
+        "league": ""
       },
       "telavi": {
         "slug": "telavi",
         "name": "Telavi",
         "hash": "1a851872",
-        "league": "",
-        "sizes": {
-          "64": "7f01868b",
-          "128": "57dcd45a",
-          "256": "0949fe58",
-          "700": "861ac64e",
-          "1500": "93a2321a",
-          "3000": "ca423cd1"
-        }
+        "league": ""
       },
       "wit-georgia": {
         "slug": "wit-georgia",
         "name": "WIT Georgia",
         "hash": "0e7745d6",
-        "league": "",
-        "sizes": {
-          "64": "982bf799",
-          "128": "5042940b",
-          "256": "b6c6a00a",
-          "700": "203538c2",
-          "1500": "71102677",
-          "3000": "d5f03a8d"
-        }
+        "league": ""
       },
       "zestafoni": {
         "slug": "zestafoni",
         "name": "Zestafoni",
         "hash": "9748e78e",
-        "league": "",
-        "sizes": {
-          "64": "61525e9a",
-          "128": "8b353188",
-          "256": "5d3da98e",
-          "700": "619a8343",
-          "1500": "80316d3f",
-          "3000": "b0946bcd"
-        }
+        "league": ""
       },
       "fc-tskhinvali": {
         "slug": "fc-tskhinvali",
         "name": "FC Tskhinvali",
         "hash": "4377e69c",
-        "league": "",
-        "sizes": {
-          "64": "f11dbd35",
-          "128": "b0867eb8",
-          "256": "bdf0da83",
-          "700": "7003b786",
-          "1500": "487c6e51",
-          "3000": "ed0b12e2"
-        }
+        "league": ""
       },
       "fc-spartaki-tbilisi": {
         "slug": "fc-spartaki-tbilisi",
         "league": "erovnuli-liga",
         "name": "FC Spartaki Tbilisi",
-        "hash": "1ee6a1a2",
-        "sizes": {
-          "64": "c60c3fb1",
-          "128": "fd73529c",
-          "256": "43697796",
-          "700": "9c0f78b7",
-          "1500": "a9b31971",
-          "3000": "9e5a98a6"
-        }
+        "hash": "1ee6a1a2"
       }
     }
   }

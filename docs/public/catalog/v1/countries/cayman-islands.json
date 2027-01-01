@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2026-09-20T07:45:35.461Z",
   "country": {
     "slug": "cayman-islands",
     "iso2": "KY",
@@ -11,15 +11,7 @@
         "slug": "cayman-islands-national-team",
         "name": "Cayman Islands National Team",
         "hash": "fbbf105b",
-        "code": "KY",
-        "sizes": {
-          "64": "7e113691",
-          "128": "a37aa161",
-          "256": "7842eb36",
-          "700": "975b2258",
-          "1500": "a0886757",
-          "3000": "3bc44031"
-        }
+        "code": "KY"
       }
     },
     "clubs": {}

@@ -63,14 +63,6 @@ export function resolveLeagueSlug(sectionSlug, leagues, defaultLeague) {
   return withoutFootball ?? sectionSlug;
 }
 
-function sourceSizes(chunk) {
-  const sizes = {};
-  for (const [, dimension, hash] of chunk.matchAll(/value="(64|128|256|700|1500|3000)::([a-f0-9]+)"/gi)) {
-    sizes[dimension] = hash;
-  }
-  return Object.keys(sizes).length ? { sizes } : {};
-}
-
 export function extractLogos(html, countrySlug) {
   const headings = [...html.matchAll(/<h2\b[^>]*>([\s\S]*?)<\/h2>/gi)].map(
     (match) => ({
@@ -92,7 +84,7 @@ export function extractLogos(html, countrySlug) {
     const sectionSlug = sectionSlugFor(heading);
     if (sectionSlug === null) continue;
 
-    const chunk = cardChunk(html, start);
+    const chunk = html.slice(start, start + 12_000);
     const href = chunk.match(
       new RegExp(`href="/${countrySlug}/([a-z0-9-]+)/"`),
     );
@@ -105,7 +97,6 @@ export function extractLogos(html, countrySlug) {
       slug,
       name,
       hash,
-      ...sourceSizes(chunk),
       sectionSlug,
     });
   }
@@ -132,7 +123,6 @@ export function classifyLogos(logos, spec) {
       slug: logo.slug,
       name,
       hash: logo.hash,
-      sizes: logo.sizes,
     };
     const code =
       spec.codes?.[logo.slug] ??
@@ -155,7 +145,6 @@ export function classifyLogos(logos, spec) {
         slug: logo.slug,
         name,
         hash: logo.hash,
-        sizes: logo.sizes,
         league: logo.sectionSlug,
       };
     }
@@ -222,7 +211,6 @@ function logoFromChunk(chunk, fallbackSlug, directory) {
     slug,
     name: name || slug,
     hash: hash || "",
-    ...sourceSizes(chunk),
   };
 }
 
@@ -405,16 +393,15 @@ export function applyNewLogos(countries, logos, getSpec) {
       knownLeague ||
       (!knownClub && (spec.allAsLeagues || isCompetitionSlug(logo.slug)));
 
-    const prev = (asLeague ? existing.leagues : existing.clubs)[logo.slug];
-    const sizes = logo.sizes ?? (prev?.hash === logo.hash ? prev.sizes : undefined);
-    if (
-      prev && prev.hash === logo.hash && prev.name === name &&
-      JSON.stringify(prev.sizes) === JSON.stringify(sizes)
-    ) continue;
-
-    const fields = { slug: logo.slug, name, hash: logo.hash, sizes };
     if (asLeague) {
-      const league = { ...prev, ...fields };
+      const prev = existing.leagues[logo.slug];
+      if (prev && prev.hash === logo.hash && prev.name === name) continue;
+      const league = {
+        ...(prev ?? { slug: logo.slug }),
+        slug: logo.slug,
+        name,
+        hash: logo.hash,
+      };
       const code =
         spec.codes?.[logo.slug] ??
         (logo.slug === spec.defaultLeague || logo.slug === existing.defaultLeague
@@ -427,7 +414,17 @@ export function applyNewLogos(countries, logos, getSpec) {
       continue;
     }
 
-    const club = { ...prev, ...fields };
+    const prev = existing.clubs[logo.slug];
+    if (prev && prev.hash === logo.hash && prev.name === name) continue;
+    const club = {
+      ...(prev ?? {
+        slug: logo.slug,
+        league: existing.defaultLeague,
+      }),
+      slug: logo.slug,
+      name,
+      hash: logo.hash,
+    };
     if (!club.league) club.league = existing.defaultLeague;
     writable(spec.slug, existing).clubs[logo.slug] = club;
     if (prev) stats.updated += 1;
