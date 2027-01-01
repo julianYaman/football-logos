@@ -1,10 +1,11 @@
 ---
-import type { LogoVariant } from "football-logos";
+import type { SourceSize, LogoVariant } from "football-logos";
 import { LogoResolveError, resolveFootballLogo } from "football-logos";
 
 interface Props {
   country: string;
   club?: string | null;
+  sourceSize?: SourceSize;
   variant?: LogoVariant;
   size?: number;
   alt?: string;
@@ -16,6 +17,7 @@ interface Props {
 const {
   country,
   club,
+  sourceSize,
   variant,
   size = 48,
   alt,
@@ -28,7 +30,7 @@ let src: string | null = null;
 let name = alt ?? "Unknown football logo";
 
 try {
-  const record = resolveFootballLogo({ country, club, variant });
+  const record = resolveFootballLogo({ country, club, sourceSize, variant });
   src = record.url;
   name = alt ?? record.name;
 } catch (error) {

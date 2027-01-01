@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed, useAttrs } from "vue";
-import type { LogoVariant } from "football-logos";
+import type { SourceSize, LogoVariant } from "football-logos";
 import { LogoResolveError, resolveFootballLogo } from "football-logos";
 
 defineOptions({ inheritAttrs: false });
@@ -9,6 +9,7 @@ const props = withDefaults(
   defineProps<{
     country: string;
     club?: string | null;
+    sourceSize?: SourceSize;
     variant?: LogoVariant;
     size?: number;
     alt?: string;
@@ -29,6 +30,7 @@ const resolved = computed(() => {
     return resolveFootballLogo({
       country: props.country,
       club: props.club,
+      sourceSize: props.sourceSize,
       variant: props.variant,
     });
   } catch (error) {

@@ -14,6 +14,15 @@ describe("FootballLogo (React)", () => {
     expect(html).toContain('width="48"');
   });
 
+  it("keeps display size independent of PNG resolution", () => {
+    const html = renderToStaticMarkup(
+      <FootballLogo country="DE" size={32} sourceSize={128} />,
+    );
+    expect(html).toContain("/128x128/bundesliga.");
+    expect(html).toContain('width="32"');
+    expect(html).not.toContain("sourceSize");
+  });
+
   it("renders a placeholder when the lookup fails", () => {
     const html = renderToStaticMarkup(
       <FootballLogo country="not-a-country" />,

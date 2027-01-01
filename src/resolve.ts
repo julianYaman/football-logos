@@ -69,6 +69,7 @@ export function resolveFootballLogo(
       },
       catalog,
       input,
+      club.sizes,
     );
   }
 
@@ -193,7 +194,7 @@ function assetUrl(
   assetBase?: string,
 ): string {
   const base = assetBase ?? catalog.assetBase ?? DEFAULT_ASSET_BASE;
-  const size = catalog.defaultSize ?? CDN_SIZE;
+  const size = input.sourceSize ?? catalog.defaultSize ?? CDN_SIZE;
   const suffix = input.variant ? `--${input.variant.style}` : "";
   return `${base}/${record.country}/${size}x${size}/${record.slug}${suffix}.${record.hash}.png`;
 }
@@ -202,12 +203,17 @@ function withUrl(
   record: Omit<ResolvedLogo, "url">,
   catalog: Catalog,
   input: LookupInput,
+  sizes: LeagueRecord["sizes"],
 ): ResolvedLogo {
-  const { variant } = input;
-  if (variant && (variant.pagePath !== record.pagePath || !variant.hash)) {
-    throw new LogoResolveError("NOT_FOUND", `Invalid color variant for ${record.pagePath}`);
+  const size = input.sourceSize ?? CDN_SIZE;
+  const variant = input.variant;
+  const hash = variant
+    ? variant.pagePath === record.pagePath && (size === CDN_SIZE ? variant.hash : variant.sizes?.[size])
+    : size === CDN_SIZE ? record.hash : sizes?.[size];
+  if (!hash) {
+    throw new LogoResolveError("NOT_FOUND", `No ${size}px ${variant?.style ?? "original"} PNG for ${record.pagePath}`);
   }
-  const selected = variant ? { ...record, hash: variant.hash } : record;
+  const selected = { ...record, hash };
   return { ...selected, url: assetUrl(selected, catalog, input) };
 }
 
@@ -230,6 +236,7 @@ function leagueLogo(
     },
     catalog,
     input,
+    league.sizes,
   );
 }
 
