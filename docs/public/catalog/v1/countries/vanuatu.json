@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "vanuatu",
     "iso2": "VU",
@@ -11,7 +11,15 @@
         "slug": "vanuatu-national-team",
         "name": "Vanuatu National Team",
         "hash": "3d1c95f9",
-        "code": "VU"
+        "code": "VU",
+        "sizes": {
+          "64": "736bad57",
+          "128": "95edcbee",
+          "256": "d15063ad",
+          "700": "3b2ecebe",
+          "1500": "33b35a31",
+          "3000": "34d727f3"
+        }
       }
     },
     "clubs": {}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T18:48:37.429Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "mali",
     "iso2": "ML",
@@ -11,7 +11,15 @@
         "slug": "mali-national-team",
         "name": "Mali National Team",
         "hash": "7e4d33be",
-        "code": "ML"
+        "code": "ML",
+        "sizes": {
+          "64": "682481e7",
+          "128": "a3b0df6d",
+          "256": "76efef6e",
+          "700": "9ef30178",
+          "1500": "29b4c451",
+          "3000": "4263dd48"
+        }
       }
     },
     "clubs": {
@@ -19,7 +27,15 @@
         "slug": "real-bamako",
         "league": "mali-national-team",
         "name": "Réal Bamako",
-        "hash": "5abad1db"
+        "hash": "5abad1db",
+        "sizes": {
+          "64": "024c825d",
+          "128": "b5bf573a",
+          "256": "5ae38a6b",
+          "700": "24f9f435",
+          "1500": "d66d5083",
+          "3000": "c0e67ca4"
+        }
       }
     }
   }

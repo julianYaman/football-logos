@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "guam",
     "iso2": "GU",
@@ -11,7 +11,15 @@
         "slug": "guam-national-team",
         "name": "Guam National Team",
         "hash": "ffd0c1eb",
-        "code": "GU"
+        "code": "GU",
+        "sizes": {
+          "64": "c237d7f7",
+          "128": "de8f0743",
+          "256": "cb746023",
+          "700": "701f9964",
+          "1500": "b95259dc",
+          "3000": "884f9023"
+        }
       }
     },
     "clubs": {}

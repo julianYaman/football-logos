@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T13:50:34.641Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "greece",
     "iso2": "GR",
@@ -11,17 +11,41 @@
         "slug": "super-league-1",
         "name": "Super League Greece",
         "hash": "ea9b3a50",
-        "code": "GR"
+        "code": "GR",
+        "sizes": {
+          "64": "62d1c79b",
+          "128": "0d92d16b",
+          "256": "ca7009af",
+          "700": "0b3bd29f",
+          "1500": "39cc04a4",
+          "3000": "e3e2efab"
+        }
       },
       "super-league-2": {
         "slug": "super-league-2",
         "name": "Super League 2",
-        "hash": "89b34ef1"
+        "hash": "89b34ef1",
+        "sizes": {
+          "64": "94d25439",
+          "128": "9b9abd78",
+          "256": "e1e0ee5d",
+          "700": "ad9a4e1b",
+          "1500": "2f78a3c2",
+          "3000": "ea01d4b1"
+        }
       },
       "greece-national-team": {
         "slug": "greece-national-team",
         "name": "Greece National Team",
-        "hash": "b76f5101"
+        "hash": "b76f5101",
+        "sizes": {
+          "64": "413c1da1",
+          "128": "eb8a9a64",
+          "256": "fdecda50",
+          "700": "a593639d",
+          "1500": "4256c012",
+          "3000": "3966f696"
+        }
       }
     },
     "clubs": {
@@ -29,757 +53,1765 @@
         "slug": "aek-athens",
         "name": "AEK Athens",
         "hash": "1cb95263",
-        "league": "super-league-1"
+        "league": "super-league-1",
+        "sizes": {
+          "64": "61c75d5a",
+          "128": "3b11990f",
+          "256": "c6c750f1",
+          "700": "a8d3ff74",
+          "1500": "94a32b9d",
+          "3000": "bb5c18b5"
+        }
       },
       "aris-thessaloniki": {
         "slug": "aris-thessaloniki",
         "name": "Aris Thessaloniki",
         "hash": "ff1171e6",
-        "league": "super-league-1"
+        "league": "super-league-1",
+        "sizes": {
+          "64": "0dbc0d4c",
+          "128": "6b3aaf66",
+          "256": "915735c7",
+          "700": "d1caa1d3",
+          "1500": "55648179",
+          "3000": "f5cb197a"
+        }
       },
       "asteras": {
         "slug": "asteras",
         "name": "Asteras Tripolis",
         "hash": "2ffde67e",
-        "league": "super-league-1"
+        "league": "super-league-1",
+        "sizes": {
+          "64": "130ff736",
+          "128": "240278ba",
+          "256": "cfe5b591",
+          "700": "628d3100",
+          "1500": "cc8717e3",
+          "3000": "40d08d76"
+        }
       },
       "atromitos": {
         "slug": "atromitos",
         "name": "Atromitos",
         "hash": "27b3c8db",
-        "league": "super-league-1"
+        "league": "super-league-1",
+        "sizes": {
+          "64": "7fa067c3",
+          "128": "3c06a4fb",
+          "256": "00dfa4b2",
+          "700": "1b336dbb",
+          "1500": "acdf5bef",
+          "3000": "c7b00abe"
+        }
       },
       "kifisia": {
         "slug": "kifisia",
         "name": "A.E. Kifisia",
         "hash": "c9b0502a",
-        "league": "super-league-1"
+        "league": "super-league-1",
+        "sizes": {
+          "64": "338c4e42",
+          "128": "2d17b242",
+          "256": "0427be97",
+          "700": "1cba6c72",
+          "1500": "afc8c4e4",
+          "3000": "d2ce63d5"
+        }
       },
       "levadiakos": {
         "slug": "levadiakos",
         "name": "Levadiakos",
         "hash": "b6725b28",
-        "league": "super-league-1"
+        "league": "super-league-1",
+        "sizes": {
+          "64": "3d034990",
+          "128": "6d6833f7",
+          "256": "8fc661a5",
+          "700": "a72b1296",
+          "1500": "55d5b888",
+          "3000": "e11ab46e"
+        }
       },
       "ofi": {
         "slug": "ofi",
         "name": "OFI",
         "hash": "540bf65b",
-        "league": "super-league-1"
+        "league": "super-league-1",
+        "sizes": {
+          "64": "73ae167c",
+          "128": "313be318",
+          "256": "712b9af9",
+          "700": "00776024",
+          "1500": "5255fa77",
+          "3000": "8766966a"
+        }
       },
       "olympiacos": {
         "slug": "olympiacos",
         "name": "Olympiacos",
         "hash": "d38a410a",
-        "league": "super-league-1"
+        "league": "super-league-1",
+        "sizes": {
+          "64": "bf330988",
+          "128": "f42ab217",
+          "256": "2eaa46ae",
+          "700": "1cb90996",
+          "1500": "236ecf0f",
+          "3000": "bb2d7e92"
+        }
       },
       "panathinaikos": {
         "slug": "panathinaikos",
         "name": "Panathinaikos",
         "hash": "443a2548",
-        "league": "super-league-1"
+        "league": "super-league-1",
+        "sizes": {
+          "64": "e1ef247f",
+          "128": "555fe0a9",
+          "256": "085bafeb",
+          "700": "9f987cc8",
+          "1500": "1d386dd4",
+          "3000": "ba7b7b23"
+        }
       },
       "panetolikos": {
         "slug": "panetolikos",
         "name": "Panetolikos",
         "hash": "0df589a9",
-        "league": "super-league-1"
+        "league": "super-league-1",
+        "sizes": {
+          "64": "3871063a",
+          "128": "cb43d3b7",
+          "256": "5d77e763",
+          "700": "258611d3",
+          "1500": "2bb2c848",
+          "3000": "cad5b170"
+        }
       },
       "paok": {
         "slug": "paok",
         "name": "PAOK",
         "hash": "7c1401e1",
-        "league": "super-league-1"
+        "league": "super-league-1",
+        "sizes": {
+          "64": "4251f064",
+          "128": "5908e2e9",
+          "256": "c4ab9689",
+          "700": "c2e02e69",
+          "1500": "c0695e45",
+          "3000": "b7e13b42"
+        }
       },
       "volos": {
         "slug": "volos",
         "name": "Volos NFC",
         "hash": "3d0d9ed5",
-        "league": "super-league-1"
+        "league": "super-league-1",
+        "sizes": {
+          "64": "d981f64c",
+          "128": "684edefa",
+          "256": "d004fa3f",
+          "700": "7e3d3c2a",
+          "1500": "9bfe26be",
+          "3000": "649c4d0e"
+        }
       },
       "iraklis-thessaloniki": {
         "slug": "iraklis-thessaloniki",
         "name": "Iraklis Thessaloniki",
         "hash": "8af081b4",
-        "league": "super-league-1"
+        "league": "super-league-1",
+        "sizes": {
+          "64": "b1925721",
+          "128": "aa8fcddd",
+          "256": "18253766",
+          "700": "9fc48ee9",
+          "1500": "cb8fd953",
+          "3000": "fb4677c9"
+        }
       },
       "kalamata": {
         "slug": "kalamata",
         "name": "Kalamata",
         "hash": "57174d1a",
-        "league": "super-league-1"
+        "league": "super-league-1",
+        "sizes": {
+          "64": "ef4c9bde",
+          "128": "b7bc3b41",
+          "256": "8f828c2f",
+          "700": "e040d33a",
+          "1500": "03985c02",
+          "3000": "c1b5072f"
+        }
       },
       "egaleo": {
         "slug": "egaleo",
         "name": "Egaleo",
         "hash": "5c2a6d66",
-        "league": "super-league-2"
+        "league": "super-league-2",
+        "sizes": {
+          "64": "bf40d58e",
+          "128": "2e4ac649",
+          "256": "9da76b93",
+          "700": "d8a92729",
+          "1500": "5827f83e",
+          "3000": "8b879785"
+        }
       },
       "giannina": {
         "slug": "giannina",
         "name": "Giannina",
         "hash": "293c6c51",
-        "league": "super-league-2"
+        "league": "super-league-2",
+        "sizes": {
+          "64": "0a3dcbe3",
+          "128": "5ea12574",
+          "256": "9d3693b0",
+          "700": "754d8632",
+          "1500": "85055fcb",
+          "3000": "934c3792"
+        }
       },
       "kavala": {
         "slug": "kavala",
         "name": "Kavala",
         "hash": "d3a48809",
-        "league": "super-league-2"
+        "league": "super-league-2",
+        "sizes": {
+          "64": "95575de9",
+          "128": "e6089566",
+          "256": "73883f52",
+          "700": "36073d6d",
+          "1500": "1a83176c",
+          "3000": "166ec89a"
+        }
       },
       "panionios": {
         "slug": "panionios",
         "name": "Panionios",
         "hash": "dd9d6f60",
-        "league": "super-league-2"
+        "league": "super-league-2",
+        "sizes": {
+          "64": "610adfb2",
+          "128": "b0d62dca",
+          "256": "d24884d5",
+          "700": "fb4f51c7",
+          "1500": "97107070",
+          "3000": "1b82073f"
+        }
       },
       "niki-volou": {
         "slug": "niki-volou",
         "name": "Niki Volou",
         "hash": "f58c3eae",
-        "league": "super-league-2"
+        "league": "super-league-2",
+        "sizes": {
+          "64": "4cb95e3f",
+          "128": "932190ad",
+          "256": "49b673f0",
+          "700": "2a8effcb",
+          "1500": "1cf9b530",
+          "3000": "baf41587"
+        }
       },
       "anagennisi-karditsa": {
         "slug": "anagennisi-karditsa",
         "name": "Anagennisi Karditsa",
         "hash": "a3a28bba",
-        "league": "super-league-2"
+        "league": "super-league-2",
+        "sizes": {
+          "64": "f0ba4080",
+          "128": "2412d25e",
+          "256": "253793a1",
+          "700": "7669ce00",
+          "1500": "21731769",
+          "3000": "48f32c08"
+        }
       },
       "nestos-chrysoupoli": {
         "slug": "nestos-chrysoupoli",
         "name": "Nestos Chrysoupoli",
         "hash": "a1012935",
-        "league": "super-league-2"
+        "league": "super-league-2",
+        "sizes": {
+          "64": "d0c9481b",
+          "128": "a69caea3",
+          "256": "d0f867ca",
+          "700": "6c54893f",
+          "1500": "f6185788",
+          "3000": "f79a25d7"
+        }
       },
       "kampaniakos": {
         "slug": "kampaniakos",
         "name": "Kampaniakos",
         "hash": "4c50f1a0",
-        "league": "super-league-2"
+        "league": "super-league-2",
+        "sizes": {
+          "64": "a6154e2f",
+          "128": "bd7e35e3",
+          "256": "ece60dd0",
+          "700": "6d9255b9",
+          "1500": "3b376046",
+          "3000": "082501cc"
+        }
       },
       "makedonikos-neapolis": {
         "slug": "makedonikos-neapolis",
         "name": "Makedonikos Neapolis",
         "hash": "c5221f54",
-        "league": "super-league-2"
+        "league": "super-league-2",
+        "sizes": {
+          "64": "dd669a10",
+          "128": "61d01735",
+          "256": "1b294123",
+          "700": "a8cde5bb",
+          "1500": "0ef8acaa",
+          "3000": "6993aaa6"
+        }
       },
       "marko": {
         "slug": "marko",
         "name": "Marko",
         "hash": "63aebdd8",
-        "league": "super-league-2"
+        "league": "super-league-2",
+        "sizes": {
+          "64": "451d0b9a",
+          "128": "30f643d1",
+          "256": "6209be1d",
+          "700": "9d373170",
+          "1500": "ff6fa7fb",
+          "3000": "24218499"
+        }
       },
       "ilioupoli-gs": {
         "slug": "ilioupoli-gs",
         "name": "GS Ilioupoli",
         "hash": "81638c07",
-        "league": "super-league-2"
+        "league": "super-league-2",
+        "sizes": {
+          "64": "6da7a5c3",
+          "128": "6d314d51",
+          "256": "85676cec",
+          "700": "c76cfe71",
+          "1500": "c43020de",
+          "3000": "93c19d4a"
+        }
       },
       "athens-kallithea": {
         "slug": "athens-kallithea",
         "name": "Athens Kallithea",
         "hash": "f40f5f78",
-        "league": "super-league-2"
+        "league": "super-league-2",
+        "sizes": {
+          "64": "c79b5b21",
+          "128": "c3cd8580",
+          "256": "8c9b2021",
+          "700": "ed187b53",
+          "1500": "a183108d",
+          "3000": "2dd979c1"
+        }
       },
       "hellas-syros": {
         "slug": "hellas-syros",
         "name": "Hellas Syros",
         "hash": "875d5dbd",
-        "league": "super-league-2"
+        "league": "super-league-2",
+        "sizes": {
+          "64": "834ea050",
+          "128": "b92911d2",
+          "256": "d2143309",
+          "700": "e1ceb4ce",
+          "1500": "edc4a99b",
+          "3000": "409f5b29"
+        }
       },
       "chania": {
         "slug": "chania",
         "name": "Chania",
         "hash": "e4432da3",
-        "league": "super-league-2"
+        "league": "super-league-2",
+        "sizes": {
+          "64": "da000089",
+          "128": "d55287a0",
+          "256": "724d054a",
+          "700": "b1b00689",
+          "1500": "1eb760fb",
+          "3000": "c6fa9937"
+        }
       },
       "panargiakos": {
         "slug": "panargiakos",
         "name": "Panargiakos APO",
         "hash": "c423b83e",
-        "league": "super-league-2"
+        "league": "super-league-2",
+        "sizes": {
+          "64": "7b69f8e5",
+          "128": "59a6696b",
+          "256": "ef811b73",
+          "700": "3b4175b5",
+          "1500": "a9e00ba6",
+          "3000": "afdeb48b"
+        }
       },
       "ionikos": {
         "slug": "ionikos",
         "name": "Ionikos",
         "hash": "a27294e7",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "dd942cb0",
+          "128": "3ae5decf",
+          "256": "781497c2",
+          "700": "6404652f",
+          "1500": "b12987f4",
+          "3000": "dd92c563"
+        }
       },
       "larissa": {
         "slug": "larissa",
         "name": "Larissa",
         "hash": "e876f3ff",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "3ee68f72",
+          "128": "31671410",
+          "256": "4fc9884e",
+          "700": "3352b06c",
+          "1500": "31a0e697",
+          "3000": "1b14484a"
+        }
       },
       "olympiacos-volou": {
         "slug": "olympiacos-volou",
         "name": "Olympiacos Volou",
         "hash": "60ba2569",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "30ab1589",
+          "128": "c3fc3469",
+          "256": "981fd068",
+          "700": "9fa48e8a",
+          "1500": "af30d4e6",
+          "3000": "3c947fb1"
+        }
       },
       "panahaiki": {
         "slug": "panahaiki",
         "name": "Panahaiki",
         "hash": "2fce5754",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "12f37af4",
+          "128": "85f26d6c",
+          "256": "44a488c3",
+          "700": "bd2ebd82",
+          "1500": "ee5b80ca",
+          "3000": "6a7cf81c"
+        }
       },
       "panserraikos": {
         "slug": "panserraikos",
         "name": "Panserraikos",
         "hash": "a34d5cab",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "98fc12a4",
+          "128": "c2b648fe",
+          "256": "0f981a0c",
+          "700": "62d68f8a",
+          "1500": "f4dc3393",
+          "3000": "7d54ca52"
+        }
       },
       "lamia": {
         "slug": "lamia",
         "name": "Lamia",
         "hash": "a8f556f4",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "a5df6768",
+          "128": "8b2e442b",
+          "256": "2a21e59e",
+          "700": "067ca153",
+          "1500": "75ce7018",
+          "3000": "3c95bd42"
+        }
       },
       "kerkyra": {
         "slug": "kerkyra",
         "name": "Kerkyra",
         "hash": "65a49a99",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "9257490e",
+          "128": "c06f6f29",
+          "256": "b2070322",
+          "700": "97a1b7ec",
+          "1500": "80ddac10",
+          "3000": "d142f23c"
+        }
       },
       "xanthi": {
         "slug": "xanthi",
         "name": "Xanthi",
         "hash": "fbb71a96",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "e31c530b",
+          "128": "aa88e9b9",
+          "256": "00e0e52d",
+          "700": "d27170b7",
+          "1500": "af263fce",
+          "3000": "6b81b9f4"
+        }
       },
       "platanias": {
         "slug": "platanias",
         "name": "Platanias",
         "hash": "a4f43a69",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "13380293",
+          "128": "672e154d",
+          "256": "ff001b4d",
+          "700": "b81bd39f",
+          "1500": "143250d2",
+          "3000": "df44a1f9"
+        }
       },
       "apollon-smyrnis": {
         "slug": "apollon-smyrnis",
         "name": "Apollon Smyrnis",
         "hash": "e286c0ce",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "86dba763",
+          "128": "2c7cc815",
+          "256": "edd75c1a",
+          "700": "d1573c14",
+          "1500": "13772b14",
+          "3000": "ef887c6f"
+        }
       },
       "ao-nea-ionia": {
         "slug": "ao-nea-ionia",
         "league": "super-league-1",
         "name": "AO Nea Ionia",
-        "hash": "34f2947e"
+        "hash": "34f2947e",
+        "sizes": {
+          "64": "dc0a4f2c",
+          "128": "44f8249e",
+          "256": "adae49e9",
+          "700": "a5024754",
+          "1500": "1bfc56c2",
+          "3000": "6b4e1001"
+        }
       },
       "almopos-aridaia": {
         "slug": "almopos-aridaia",
         "league": "super-league-1",
         "name": "Almopos Aridaia",
-        "hash": "6a781bc0"
+        "hash": "6a781bc0",
+        "sizes": {
+          "64": "072add4e",
+          "128": "063c7cfb",
+          "256": "654c8c7d",
+          "700": "77413609",
+          "1500": "28350bd8",
+          "3000": "b18fdce6"
+        }
       },
       "ao-koropi": {
         "slug": "ao-koropi",
         "league": "super-league-1",
         "name": "AO Koropi",
-        "hash": "637566c6"
+        "hash": "637566c6",
+        "sizes": {
+          "64": "33187a3e",
+          "128": "395acf4c",
+          "256": "66b0fc54",
+          "700": "4e1ff46b",
+          "1500": "c1a75932",
+          "3000": "dab6da03"
+        }
       },
       "asteras-petriti": {
         "slug": "asteras-petriti",
         "league": "super-league-1",
         "name": "Asteras Petriti",
-        "hash": "44813e2f"
+        "hash": "44813e2f",
+        "sizes": {
+          "64": "2c15f373",
+          "128": "e1f0c8e8",
+          "256": "328702e6",
+          "700": "32532670",
+          "1500": "c147aefd",
+          "3000": "824d0465"
+        }
       },
       "panelefsiniakos": {
         "slug": "panelefsiniakos",
         "league": "super-league-1",
         "name": "Panelefsiniakos",
-        "hash": "1b55755c"
+        "hash": "1b55755c",
+        "sizes": {
+          "64": "facfa926",
+          "128": "51072c16",
+          "256": "89a24df4",
+          "700": "22eb9c97",
+          "1500": "acc6d028",
+          "3000": "bdb45dcb"
+        }
       },
       "fostiras": {
         "slug": "fostiras",
         "league": "super-league-1",
         "name": "Fostiras",
-        "hash": "1b32a9c4"
+        "hash": "1b32a9c4",
+        "sizes": {
+          "64": "39b37eaa",
+          "128": "2e7707a0",
+          "256": "0792b9e1",
+          "700": "e8cb6d3d",
+          "1500": "3e9b6a0b",
+          "3000": "60cc4b39"
+        }
       },
       "pandramaikos": {
         "slug": "pandramaikos",
         "league": "super-league-1",
         "name": "Pandramaikos",
-        "hash": "7321c4e5"
+        "hash": "7321c4e5",
+        "sizes": {
+          "64": "a6e02f4b",
+          "128": "56bde41c",
+          "256": "9dc0eedf",
+          "700": "bbb1d11c",
+          "1500": "f5f3f45b",
+          "3000": "6cc4e99f"
+        }
       },
       "atsalenios": {
         "slug": "atsalenios",
         "league": "super-league-1",
         "name": "Atsalenios",
-        "hash": "570bc5e2"
+        "hash": "570bc5e2",
+        "sizes": {
+          "64": "03766b2c",
+          "128": "ba81d037",
+          "256": "0c3c148a",
+          "700": "357d16b0",
+          "1500": "0a783cc3",
+          "3000": "ab56a476"
+        }
       },
       "korinthos": {
         "slug": "korinthos",
         "league": "super-league-1",
         "name": "Korinthos",
-        "hash": "2c770ae1"
+        "hash": "2c770ae1",
+        "sizes": {
+          "64": "5cc7b3f7",
+          "128": "1dcceb60",
+          "256": "8b2a9195",
+          "700": "12ae7f5f",
+          "1500": "910a0c6a",
+          "3000": "88f06af9"
+        }
       },
       "diagoras-agias-paraskevis": {
         "slug": "diagoras-agias-paraskevis",
         "league": "super-league-1",
         "name": "Diagoras Agias Paraskevis",
-        "hash": "a328557d"
+        "hash": "a328557d",
+        "sizes": {
+          "64": "1bc78c88",
+          "128": "6c7a622b",
+          "256": "62b0cc61",
+          "700": "bd6f5418",
+          "1500": "5efe3da7",
+          "3000": "0c8a6a87"
+        }
       },
       "agios-nikolaos": {
         "slug": "agios-nikolaos",
         "league": "super-league-1",
         "name": "Agios Nikolaos",
-        "hash": "c60f62d6"
+        "hash": "c60f62d6",
+        "sizes": {
+          "64": "bda51397",
+          "128": "2105157f",
+          "256": "a287c8fa",
+          "700": "1e8171d9",
+          "1500": "0ec66b21",
+          "3000": "65da3527"
+        }
       },
       "panarkadikos": {
         "slug": "panarkadikos",
         "league": "super-league-1",
         "name": "Panarkadikos",
-        "hash": "8973456e"
+        "hash": "8973456e",
+        "sizes": {
+          "64": "7933413d",
+          "128": "49033bc3",
+          "256": "7c778d0d",
+          "700": "48ee8cc3",
+          "1500": "e386335a",
+          "3000": "7c229c29"
+        }
       },
       "diagoras-rhodes": {
         "slug": "diagoras-rhodes",
         "league": "super-league-1",
         "name": "Diagoras Rhodes",
-        "hash": "d86d3e59"
+        "hash": "d86d3e59",
+        "sizes": {
+          "64": "64602b99",
+          "128": "75feac2d",
+          "256": "7d3f63b0",
+          "700": "28af3887",
+          "1500": "3de6ffe0",
+          "3000": "f01e8786"
+        }
       },
       "niki-tragano": {
         "slug": "niki-tragano",
         "league": "super-league-1",
         "name": "Niki Tragano",
-        "hash": "47592825"
+        "hash": "47592825",
+        "sizes": {
+          "64": "56e5e6d3",
+          "128": "cad878fc",
+          "256": "3e54a052",
+          "700": "5d1c8b17",
+          "1500": "8e56fa73",
+          "3000": "0da7cf36"
+        }
       },
       "pao-kosmio": {
         "slug": "pao-kosmio",
         "league": "super-league-1",
         "name": "PAO Kosmio",
-        "hash": "65d44f01"
+        "hash": "65d44f01",
+        "sizes": {
+          "64": "1ade0be1",
+          "128": "31b27ddc",
+          "256": "0f564047",
+          "700": "4411c1c8",
+          "1500": "dd1c1fde",
+          "3000": "242c8ba3"
+        }
       },
       "meteora": {
         "slug": "meteora",
         "league": "super-league-1",
         "name": "Meteora",
-        "hash": "aab71aba"
+        "hash": "aab71aba",
+        "sizes": {
+          "64": "45f08656",
+          "128": "679d0009",
+          "256": "14fe0013",
+          "700": "5ca0af77",
+          "1500": "8cd566d5",
+          "3000": "7a252bea"
+        }
       },
       "atromitos-piraeus": {
         "slug": "atromitos-piraeus",
         "league": "super-league-1",
         "name": "Atromitos Piraeus",
-        "hash": "717c77d9"
+        "hash": "717c77d9",
+        "sizes": {
+          "64": "e83e10fe",
+          "128": "01583ebb",
+          "256": "d8c7b14f",
+          "700": "3bb9f6da",
+          "1500": "15409924",
+          "3000": "6898d831"
+        }
       },
       "nikitaras-doliana": {
         "slug": "nikitaras-doliana",
         "league": "super-league-1",
         "name": "Nikitaras Doliana",
-        "hash": "7a93d5fe"
+        "hash": "7a93d5fe",
+        "sizes": {
+          "64": "9272965a",
+          "128": "5cffdbc3",
+          "256": "d0c94795",
+          "700": "3d1f7c76",
+          "1500": "0f2ca352",
+          "3000": "55870dfe"
+        }
       },
       "proodeftiki": {
         "slug": "proodeftiki",
         "league": "super-league-1",
         "name": "Proodeftiki",
-        "hash": "38efe76f"
+        "hash": "38efe76f",
+        "sizes": {
+          "64": "ef5239bf",
+          "128": "fe647f7e",
+          "256": "95976267",
+          "700": "12203cec",
+          "1500": "c7b6b141",
+          "3000": "d8d726f3"
+        }
       },
       "ao-sellana": {
         "slug": "ao-sellana",
         "league": "super-league-1",
         "name": "AO Sellana",
-        "hash": "0b596d2a"
+        "hash": "0b596d2a",
+        "sizes": {
+          "64": "be5bb8be",
+          "128": "afd45513",
+          "256": "06a10401",
+          "700": "c368efc9",
+          "1500": "313ac570",
+          "3000": "819dd681"
+        }
       },
       "olympiakos-kiminon": {
         "slug": "olympiakos-kiminon",
         "league": "super-league-1",
         "name": "Olympiakos Kiminon",
-        "hash": "17abd787"
+        "hash": "17abd787",
+        "sizes": {
+          "64": "4213cc65",
+          "128": "1b20a18d",
+          "256": "35ba35c1",
+          "700": "42f08e28",
+          "1500": "3249e26f",
+          "3000": "48eda37f"
+        }
       },
       "svornos": {
         "slug": "svornos",
         "league": "super-league-1",
         "name": "Svornos",
-        "hash": "bf13d7cf"
+        "hash": "bf13d7cf",
+        "sizes": {
+          "64": "bcd8393d",
+          "128": "1c1581f0",
+          "256": "85bfe2d6",
+          "700": "512b9d7c",
+          "1500": "d2ef3df3",
+          "3000": "207fa634"
+        }
       },
       "kyanous-asteras-vari": {
         "slug": "kyanous-asteras-vari",
         "league": "super-league-1",
         "name": "Kyanous Asteras Vari",
-        "hash": "32a06b65"
+        "hash": "32a06b65",
+        "sizes": {
+          "64": "8b7ca55b",
+          "128": "d5aed956",
+          "256": "2b863c1b",
+          "700": "c468872c",
+          "1500": "83e8d703",
+          "3000": "0b893c6a"
+        }
       },
       "thrasyvoulos": {
         "slug": "thrasyvoulos",
         "league": "super-league-1",
         "name": "Thrasyvoulos",
-        "hash": "3aa1d7d7"
+        "hash": "3aa1d7d7",
+        "sizes": {
+          "64": "c4cbdb9a",
+          "128": "b7a4b2c8",
+          "256": "8776a544",
+          "700": "c80586a5",
+          "1500": "7d5efc24",
+          "3000": "a92d3a0b"
+        }
       },
       "ae-kalampaki": {
         "slug": "ae-kalampaki",
         "league": "super-league-1",
         "name": "AE Kalampaki",
-        "hash": "321a907e"
+        "hash": "321a907e",
+        "sizes": {
+          "64": "f7be9a08",
+          "128": "9583c5cb",
+          "256": "bdafd54a",
+          "700": "4233d4bd",
+          "1500": "a39c569e",
+          "3000": "3e09ab1e"
+        }
       },
       "ao-tegea": {
         "slug": "ao-tegea",
         "league": "super-league-1",
         "name": "AO Tegea",
-        "hash": "9a494346"
+        "hash": "9a494346",
+        "sizes": {
+          "64": "eff7b1da",
+          "128": "7fb6498e",
+          "256": "b0abb54b",
+          "700": "71847a54",
+          "1500": "e3e5f64b",
+          "3000": "a219b655"
+        }
       },
       "doxa-megalopolis": {
         "slug": "doxa-megalopolis",
         "league": "super-league-1",
         "name": "Doxa Megalopolis",
-        "hash": "5c20fc9a"
+        "hash": "5c20fc9a",
+        "sizes": {
+          "64": "f4d5b268",
+          "128": "666cc518",
+          "256": "d66ab8f1",
+          "700": "091ab671",
+          "1500": "9dfda826",
+          "3000": "584a67a6"
+        }
       },
       "ampelakiakos": {
         "slug": "ampelakiakos",
         "league": "super-league-1",
         "name": "Ampelakiakos",
-        "hash": "11c1bd72"
+        "hash": "11c1bd72",
+        "sizes": {
+          "64": "ab6559d4",
+          "128": "cb431e6f",
+          "256": "36dbd586",
+          "700": "659bd912",
+          "1500": "0a51dcac",
+          "3000": "e179e56a"
+        }
       },
       "nafpaktiakos-asteras": {
         "slug": "nafpaktiakos-asteras",
         "league": "super-league-1",
         "name": "Nafpaktiakos Asteras",
-        "hash": "3ed7c282"
+        "hash": "3ed7c282",
+        "sizes": {
+          "64": "7a4e5e01",
+          "128": "b54f79e9",
+          "256": "1a8bfac4",
+          "700": "b516ba89",
+          "1500": "ebe7b338",
+          "3000": "940c5f58"
+        }
       },
       "ethnikos-sidirokastro": {
         "slug": "ethnikos-sidirokastro",
         "league": "super-league-1",
         "name": "Ethnikos Sidirokastro",
-        "hash": "a91ebaa8"
+        "hash": "a91ebaa8",
+        "sizes": {
+          "64": "86d66696",
+          "128": "2c1f22e6",
+          "256": "84f4db05",
+          "700": "f7ba2227",
+          "1500": "51ef0c25",
+          "3000": "70a6f6a1"
+        }
       },
       "tyrnavos-2005": {
         "slug": "tyrnavos-2005",
         "league": "super-league-1",
         "name": "Tyrnavos 2005",
-        "hash": "6359cec7"
+        "hash": "6359cec7",
+        "sizes": {
+          "64": "b2755c8a",
+          "128": "523c6f3a",
+          "256": "6016513d",
+          "700": "7f0de5e2",
+          "1500": "63651b8a",
+          "3000": "bdd5b4f5"
+        }
       },
       "orestis-orestiada": {
         "slug": "orestis-orestiada",
         "league": "super-league-1",
         "name": "Orestis Orestiada",
-        "hash": "bd1f487d"
+        "hash": "bd1f487d",
+        "sizes": {
+          "64": "95832fd2",
+          "128": "234dbd82",
+          "256": "3b292fea",
+          "700": "4efbdd12",
+          "1500": "765eab7f",
+          "3000": "b3a8d6e8"
+        }
       },
       "vyzas-megara": {
         "slug": "vyzas-megara",
         "league": "super-league-1",
         "name": "Vyzas Megara",
-        "hash": "bf4f8900"
+        "hash": "bf4f8900",
+        "sizes": {
+          "64": "425027ae",
+          "128": "867beb3c",
+          "256": "ff90ffa3",
+          "700": "48305bc7",
+          "1500": "a3221952",
+          "3000": "d9db6e15"
+        }
       },
       "ae-didymoteicho": {
         "slug": "ae-didymoteicho",
         "league": "super-league-1",
         "name": "AE Didymoteicho",
-        "hash": "d81ae279"
+        "hash": "d81ae279",
+        "sizes": {
+          "64": "d59788f3",
+          "128": "3ad8db6e",
+          "256": "62f638d7",
+          "700": "f9eee3c3",
+          "1500": "6a585c3f",
+          "3000": "27f6192b"
+        }
       },
       "ialysos": {
         "slug": "ialysos",
         "league": "super-league-1",
         "name": "Ialysos",
-        "hash": "bef17949"
+        "hash": "bef17949",
+        "sizes": {
+          "64": "dd0e9125",
+          "128": "ce2e4e62",
+          "256": "18238e7a",
+          "700": "30019249",
+          "1500": "25293399",
+          "3000": "1a8b63c1"
+        }
       },
       "ao-pyliou-kos": {
         "slug": "ao-pyliou-kos",
         "league": "super-league-1",
         "name": "AO Pyliou Kos",
-        "hash": "e9dd50e9"
+        "hash": "e9dd50e9",
+        "sizes": {
+          "64": "c3261744",
+          "128": "9f734835",
+          "256": "5a449cf6",
+          "700": "e89346e2",
+          "1500": "672e6e75",
+          "3000": "87117dde"
+        }
       },
       "diagoras-vrachnaiika": {
         "slug": "diagoras-vrachnaiika",
         "league": "super-league-1",
         "name": "Diagoras Vrachnaiika",
-        "hash": "1a3a9a81"
+        "hash": "1a3a9a81",
+        "sizes": {
+          "64": "b63a35fd",
+          "128": "6a832e47",
+          "256": "e6367532",
+          "700": "16ab93c2",
+          "1500": "e260bdef",
+          "3000": "21c9c2d6"
+        }
       },
       "iraklis-psachna": {
         "slug": "iraklis-psachna",
         "league": "super-league-1",
         "name": "Iraklis Psachna",
-        "hash": "661afae5"
+        "hash": "661afae5",
+        "sizes": {
+          "64": "464572cd",
+          "128": "af49b2d7",
+          "256": "25e97e2e",
+          "700": "f052abc6",
+          "1500": "eeda01e4",
+          "3000": "339ed677"
+        }
       },
       "ao-tympaki": {
         "slug": "ao-tympaki",
         "league": "super-league-1",
         "name": "AO Tympaki",
-        "hash": "bfdb089b"
+        "hash": "bfdb089b",
+        "sizes": {
+          "64": "e86009be",
+          "128": "9bdb96f6",
+          "256": "d1af24e5",
+          "700": "a10c0c0a",
+          "1500": "bcd52f08",
+          "3000": "8af35670"
+        }
       },
       "apollon-kalamaria": {
         "slug": "apollon-kalamaria",
         "league": "super-league-1",
         "name": "Apollon Kalamaria",
-        "hash": "4209c510"
+        "hash": "4209c510",
+        "sizes": {
+          "64": "2c7996ae",
+          "128": "cc8d578a",
+          "256": "a1e6bc2f",
+          "700": "494782d9",
+          "1500": "fac1d87e",
+          "3000": "9d425e5b"
+        }
       },
       "aias-evosmou": {
         "slug": "aias-evosmou",
         "league": "super-league-1",
         "name": "Aias Evosmou",
-        "hash": "98275265"
+        "hash": "98275265",
+        "sizes": {
+          "64": "fff91501",
+          "128": "d5b96b17",
+          "256": "3714b063",
+          "700": "41b85ba3",
+          "1500": "7619e834",
+          "3000": "415c6cb2"
+        }
       },
       "rodos-fc": {
         "slug": "rodos-fc",
         "league": "super-league-1",
         "name": "Rodos FC",
-        "hash": "bc8664a9"
+        "hash": "bc8664a9",
+        "sizes": {
+          "64": "88050dad",
+          "128": "3af00b81",
+          "256": "96545855",
+          "700": "0a90c5c9",
+          "1500": "bd831011",
+          "3000": "be77f697"
+        }
       },
       "agios-ierotheos": {
         "slug": "agios-ierotheos",
         "league": "super-league-1",
         "name": "Agios Ierotheos",
-        "hash": "131a2055"
+        "hash": "131a2055",
+        "sizes": {
+          "64": "cb2c1bf0",
+          "128": "d229f12c",
+          "256": "c476b955",
+          "700": "6af871b8",
+          "1500": "3b705671",
+          "3000": "947034bd"
+        }
       },
       "aps-patrai": {
         "slug": "aps-patrai",
         "league": "super-league-1",
         "name": "APS Patrai",
-        "hash": "14f7b032"
+        "hash": "14f7b032",
+        "sizes": {
+          "64": "3e0385de",
+          "128": "7faba0cd",
+          "256": "0f0ffb2b",
+          "700": "06e5744a",
+          "1500": "86587463",
+          "3000": "a75a7371"
+        }
       },
       "asteras-vlachioti": {
         "slug": "asteras-vlachioti",
         "league": "super-league-1",
         "name": "Asteras Vlachioti",
-        "hash": "d656618b"
+        "hash": "d656618b",
+        "sizes": {
+          "64": "3d4f8c2c",
+          "128": "b84532f3",
+          "256": "4d2e8a66",
+          "700": "ed7e80c2",
+          "1500": "e32b4f6c",
+          "3000": "dda4c6fa"
+        }
       },
       "aspida-xanthi": {
         "slug": "aspida-xanthi",
         "league": "super-league-1",
         "name": "Aspida Xanthi",
-        "hash": "8c2d7bdc"
+        "hash": "8c2d7bdc",
+        "sizes": {
+          "64": "18e8f863",
+          "128": "26e4427b",
+          "256": "a07e1614",
+          "700": "7aaaa923",
+          "1500": "0c3b98c1",
+          "3000": "4069aa8e"
+        }
       },
       "po-alexandroupolis": {
         "slug": "po-alexandroupolis",
         "league": "super-league-1",
         "name": "PO Alexandroupolis",
-        "hash": "15d9ec27"
+        "hash": "15d9ec27",
+        "sizes": {
+          "64": "0c8a4392",
+          "128": "29871c13",
+          "256": "ce1e8c61",
+          "700": "fb867fd9",
+          "1500": "9fa2d834",
+          "3000": "b10c44c0"
+        }
       },
       "kozani": {
         "slug": "kozani",
         "league": "super-league-1",
         "name": "Kozani",
-        "hash": "4f417d56"
+        "hash": "4f417d56",
+        "sizes": {
+          "64": "b75fb0ac",
+          "128": "65fa32ba",
+          "256": "9b5b358e",
+          "700": "85aeec34",
+          "1500": "7c4f1aeb",
+          "3000": "12135b13"
+        }
       },
       "kalloni": {
         "slug": "kalloni",
         "league": "super-league-1",
         "name": "Kalloni",
-        "hash": "107fac30"
+        "hash": "107fac30",
+        "sizes": {
+          "64": "cda3de8d",
+          "128": "24fbacca",
+          "256": "370e196c",
+          "700": "c5f88c84",
+          "1500": "3b53ba46",
+          "3000": "4dd53789"
+        }
       },
       "apollon-eretria": {
         "slug": "apollon-eretria",
         "league": "super-league-1",
         "name": "Apollon Eretria",
-        "hash": "fe3fe9a8"
+        "hash": "fe3fe9a8",
+        "sizes": {
+          "64": "eb463833",
+          "128": "4d221e7a",
+          "256": "e8ad53e1",
+          "700": "36276f20",
+          "1500": "5b6c6780",
+          "3000": "aa07c94e"
+        }
       },
       "ermis-zoniana": {
         "slug": "ermis-zoniana",
         "league": "super-league-1",
         "name": "Ermis Zoniana",
-        "hash": "947e08bc"
+        "hash": "947e08bc",
+        "sizes": {
+          "64": "fd1f4312",
+          "128": "dcc7b98f",
+          "256": "30cf2995",
+          "700": "8ff8aa1c",
+          "1500": "f90fb601",
+          "3000": "edbbf405"
+        }
       },
       "thyella-patras": {
         "slug": "thyella-patras",
         "league": "super-league-1",
         "name": "Thyella Patras",
-        "hash": "ec94a152"
+        "hash": "ec94a152",
+        "sizes": {
+          "64": "4b80eed3",
+          "128": "bd8bd8aa",
+          "256": "5e447835",
+          "700": "9e0444e4",
+          "1500": "09eacb5c",
+          "3000": "337d1ae1"
+        }
       },
       "aias-gastounis": {
         "slug": "aias-gastounis",
         "league": "super-league-1",
         "name": "Aias Gastounis",
-        "hash": "bd043dc9"
+        "hash": "bd043dc9",
+        "sizes": {
+          "64": "377a9be0",
+          "128": "a0a8fec8",
+          "256": "053e2012",
+          "700": "c7651aca",
+          "1500": "69403f74",
+          "3000": "42326eab"
+        }
       },
       "ae-moschato": {
         "slug": "ae-moschato",
         "league": "super-league-1",
         "name": "AE Moschato",
-        "hash": "5a31af40"
+        "hash": "5a31af40",
+        "sizes": {
+          "64": "79e8bbe3",
+          "128": "08c37b14",
+          "256": "bc80255e",
+          "700": "ec88baef",
+          "1500": "d6d460b4",
+          "3000": "cff9a822"
+        }
       },
       "opountios-martinou": {
         "slug": "opountios-martinou",
         "league": "super-league-1",
         "name": "Opountios Martinou",
-        "hash": "6cf8ed44"
+        "hash": "6cf8ed44",
+        "sizes": {
+          "64": "4117ba03",
+          "128": "5f99d5b7",
+          "256": "35fcb802",
+          "700": "6f859e9e",
+          "1500": "d742ca73",
+          "3000": "bb7e8ea0"
+        }
       },
       "pangytheatikos": {
         "slug": "pangytheatikos",
         "league": "super-league-1",
         "name": "Pangytheatikos",
-        "hash": "d42815b4"
+        "hash": "d42815b4",
+        "sizes": {
+          "64": "6272d934",
+          "128": "0b4f9dc6",
+          "256": "4817272a",
+          "700": "99981c54",
+          "1500": "20d4f331",
+          "3000": "08d2f357"
+        }
       },
       "ao-nea-artaki": {
         "slug": "ao-nea-artaki",
         "league": "super-league-1",
         "name": "AO Nea Artaki",
-        "hash": "b2bb4153"
+        "hash": "b2bb4153",
+        "sizes": {
+          "64": "f17d606d",
+          "128": "24f9b9e0",
+          "256": "1f0f5509",
+          "700": "d10d2980",
+          "1500": "7f7277f9",
+          "3000": "b633d7b5"
+        }
       },
       "amvrysseas-distomo": {
         "slug": "amvrysseas-distomo",
         "league": "super-league-1",
         "name": "Amvrysseas Distomo",
-        "hash": "c72731a5"
+        "hash": "c72731a5",
+        "sizes": {
+          "64": "feb59341",
+          "128": "7a1fe291",
+          "256": "6eaf6a1c",
+          "700": "4b64bb76",
+          "1500": "2399a826",
+          "3000": "5ac0fea6"
+        }
       },
       "ao-giouchtas": {
         "slug": "ao-giouchtas",
         "league": "super-league-1",
         "name": "AO Giouchtas",
-        "hash": "1550cdf8"
+        "hash": "1550cdf8",
+        "sizes": {
+          "64": "fdd73e9e",
+          "128": "ed1645ca",
+          "256": "00d2933f",
+          "700": "ff3d4ab0",
+          "1500": "5c096c0e",
+          "3000": "00329426"
+        }
       },
       "ao-tilikratis-lefkada": {
         "slug": "ao-tilikratis-lefkada",
         "league": "super-league-1",
         "name": "AO Tilikratis Lefkada",
-        "hash": "959241e5"
+        "hash": "959241e5",
+        "sizes": {
+          "64": "786c78dd",
+          "128": "12d1a20c",
+          "256": "aba67507",
+          "700": "9b8edbf5",
+          "1500": "24cfb955",
+          "3000": "57342087"
+        }
       },
       "aps-zakynthos": {
         "slug": "aps-zakynthos",
         "league": "super-league-1",
         "name": "APS Zakynthos",
-        "hash": "42127751"
+        "hash": "42127751",
+        "sizes": {
+          "64": "585d45a6",
+          "128": "f9562fe2",
+          "256": "f4f23da5",
+          "700": "1c1b274b",
+          "1500": "d3cb405a",
+          "3000": "68ce5c8d"
+        }
       },
       "ae-evosmou": {
         "slug": "ae-evosmou",
         "league": "super-league-1",
         "name": "AE Evosmou",
-        "hash": "5b67ffd1"
+        "hash": "5b67ffd1",
+        "sizes": {
+          "64": "d680844b",
+          "128": "22d5ad35",
+          "256": "ea48d333",
+          "700": "92cd63ac",
+          "1500": "e25293d0",
+          "3000": "8056b129"
+        }
       },
       "keratsini": {
         "slug": "keratsini",
         "league": "super-league-1",
         "name": "Keratsini",
-        "hash": "2c1fd1ff"
+        "hash": "2c1fd1ff",
+        "sizes": {
+          "64": "f6919dd2",
+          "128": "82b54de8",
+          "256": "5663d614",
+          "700": "91632ace",
+          "1500": "7b31a019",
+          "3000": "b05e1e7c"
+        }
       },
       "ao-chalkis": {
         "slug": "ao-chalkis",
         "league": "super-league-1",
         "name": "AO Chalkis",
-        "hash": "6a931a4d"
+        "hash": "6a931a4d",
+        "sizes": {
+          "64": "0ddce9a4",
+          "128": "71856bbd",
+          "256": "81e9e060",
+          "700": "ff138a1b",
+          "1500": "064892e1",
+          "3000": "a55a2783"
+        }
       },
       "byzantio-kokkinochoma": {
         "slug": "byzantio-kokkinochoma",
         "league": "super-league-1",
         "name": "Byzantio Kokkinochoma",
-        "hash": "fc55e289"
+        "hash": "fc55e289",
+        "sizes": {
+          "64": "51054ca4",
+          "128": "0a3c8726",
+          "256": "c3e30944",
+          "700": "3fa92b0f",
+          "1500": "7b38df2a",
+          "3000": "a17f17ba"
+        }
       },
       "gs-patision": {
         "slug": "gs-patision",
         "league": "super-league-1",
         "name": "GS Patision",
-        "hash": "87410cc0"
+        "hash": "87410cc0",
+        "sizes": {
+          "64": "3d18edd8",
+          "128": "d9b44c51",
+          "256": "7ac79763",
+          "700": "d344a7ac",
+          "1500": "8329f02b",
+          "3000": "0170e3ca"
+        }
       },
       "panegialios": {
         "slug": "panegialios",
         "league": "super-league-1",
         "name": "Panegialios",
-        "hash": "d802af43"
+        "hash": "d802af43",
+        "sizes": {
+          "64": "95d73f69",
+          "128": "258338c0",
+          "256": "44d8aa66",
+          "700": "a5a2eb2e",
+          "1500": "1d8f8613",
+          "3000": "4cd45229"
+        }
       },
       "souli-paramythia": {
         "slug": "souli-paramythia",
         "league": "super-league-1",
         "name": "Souli Paramythia",
-        "hash": "3bd8e75b"
+        "hash": "3bd8e75b",
+        "sizes": {
+          "64": "309c94bc",
+          "128": "af8e70bc",
+          "256": "6723673b",
+          "700": "f4b239f4",
+          "1500": "05bbf35d",
+          "3000": "a28e38c4"
+        }
       },
       "ao-thiva": {
         "slug": "ao-thiva",
         "league": "super-league-1",
         "name": "AO Thiva",
-        "hash": "09d18c28"
+        "hash": "09d18c28",
+        "sizes": {
+          "64": "8a6397f8",
+          "128": "c33aa06d",
+          "256": "d7e8d7c5",
+          "700": "4a11dc99",
+          "1500": "0fe72ade",
+          "3000": "e6240c47"
+        }
       },
       "pamisos-messini": {
         "slug": "pamisos-messini",
         "league": "super-league-1",
         "name": "Pamisos Messini",
-        "hash": "54dca320"
+        "hash": "54dca320",
+        "sizes": {
+          "64": "411b08b2",
+          "128": "e57892d7",
+          "256": "64f5d116",
+          "700": "915b7152",
+          "1500": "779687f7",
+          "3000": "bf115db5"
+        }
       },
       "acharnaiikos": {
         "slug": "acharnaiikos",
         "league": "super-league-1",
         "name": "Acharnaiikos",
-        "hash": "5eebb49a"
+        "hash": "5eebb49a",
+        "sizes": {
+          "64": "307c19a4",
+          "128": "e6fdbcc6",
+          "256": "eb61d520",
+          "700": "8a39dc47",
+          "1500": "e6c5801b",
+          "3000": "a5649672"
+        }
       },
       "thesprotos": {
         "slug": "thesprotos",
         "league": "super-league-1",
         "name": "Thesprotos",
-        "hash": "835eae1e"
+        "hash": "835eae1e",
+        "sizes": {
+          "64": "b82e9904",
+          "128": "8c74c893",
+          "256": "31921b1b",
+          "700": "866e7d96",
+          "1500": "ebec2db9",
+          "3000": "f03f0b17"
+        }
       },
       "aris-palaiochori": {
         "slug": "aris-palaiochori",
         "league": "super-league-1",
         "name": "Aris Palaiochori",
-        "hash": "cfdadd66"
+        "hash": "cfdadd66",
+        "sizes": {
+          "64": "d2bda928",
+          "128": "b7a50489",
+          "256": "18eadf90",
+          "700": "73338629",
+          "1500": "a20e7afd",
+          "3000": "98464fb4"
+        }
       },
       "elpida-tripolis": {
         "slug": "elpida-tripolis",
         "league": "super-league-1",
         "name": "Elpida Tripolis",
-        "hash": "2b58f825"
+        "hash": "2b58f825",
+        "sizes": {
+          "64": "69f88c24",
+          "128": "264e50d4",
+          "256": "e0b69129",
+          "700": "a1fbf731",
+          "1500": "d33d0cbc",
+          "3000": "09a9b4ea"
+        }
       },
       "aek-tripolis": {
         "slug": "aek-tripolis",
         "league": "super-league-1",
         "name": "AEK Tripolis",
-        "hash": "10d18d79"
+        "hash": "10d18d79",
+        "sizes": {
+          "64": "593d66ef",
+          "128": "8544b7a4",
+          "256": "045ceaef",
+          "700": "23b36725",
+          "1500": "5838560b",
+          "3000": "94696d0f"
+        }
       },
       "episkopi": {
         "slug": "episkopi",
         "league": "super-league-1",
         "name": "Episkopi",
-        "hash": "9d057c8c"
+        "hash": "9d057c8c",
+        "sizes": {
+          "64": "cf3a39d7",
+          "128": "22324be9",
+          "256": "6d97c9da",
+          "700": "687ea4ac",
+          "1500": "f1e917b8",
+          "3000": "c604fcfc"
+        }
       },
       "panthrakikos": {
         "slug": "panthrakikos",
         "league": "super-league-1",
         "name": "Panthrakikos",
-        "hash": "13271a46"
+        "hash": "13271a46",
+        "sizes": {
+          "64": "3bbb4ac9",
+          "128": "d085318c",
+          "256": "59b80110",
+          "700": "9399944e",
+          "1500": "e3f3a2e4",
+          "3000": "370fd5a3"
+        }
       },
       "doxa-drama": {
         "slug": "doxa-drama",
         "league": "super-league-1",
         "name": "Doxa Drama",
-        "hash": "aee57a75"
+        "hash": "aee57a75",
+        "sizes": {
+          "64": "bbbffb85",
+          "128": "cb3276a0",
+          "256": "c92fa557",
+          "700": "a29d8419",
+          "1500": "9e24b8d3",
+          "3000": "c19b04ac"
+        }
       },
       "almyros": {
         "slug": "almyros",
         "league": "super-league-1",
         "name": "Almyros",
-        "hash": "6d84635b"
+        "hash": "6d84635b",
+        "sizes": {
+          "64": "11afbb4b",
+          "128": "53e2be62",
+          "256": "89f124a6",
+          "700": "e69a3db3",
+          "1500": "790ab3aa",
+          "3000": "f9f7eb81"
+        }
       },
       "kastoria": {
         "slug": "kastoria",
         "league": "super-league-1",
         "name": "Kastoria",
-        "hash": "d81fed2a"
+        "hash": "d81fed2a",
+        "sizes": {
+          "64": "11eade5d",
+          "128": "8ecf8152",
+          "256": "387e3fc0",
+          "700": "bff88d3c",
+          "1500": "6cc4040f",
+          "3000": "5744d829"
+        }
       },
       "aer-afantou": {
         "slug": "aer-afantou",
         "league": "super-league-1",
         "name": "AER Afantou",
-        "hash": "10ab928a"
+        "hash": "10ab928a",
+        "sizes": {
+          "64": "90290ed2",
+          "128": "3b61267d",
+          "256": "a9912557",
+          "700": "f53405f7",
+          "1500": "cbf026c1",
+          "3000": "d96be4b5"
+        }
       },
       "orfeas-xanthi": {
         "slug": "orfeas-xanthi",
         "league": "super-league-1",
         "name": "Orfeas Xanthi",
-        "hash": "c54be095"
+        "hash": "c54be095",
+        "sizes": {
+          "64": "df893374",
+          "128": "81b2eed1",
+          "256": "bf98a669",
+          "700": "a684557e",
+          "1500": "7298c4b9",
+          "3000": "ef0da124"
+        }
       },
       "anagennisi-epanomi": {
         "slug": "anagennisi-epanomi",
         "league": "super-league-1",
         "name": "Anagennisi Epanomi",
-        "hash": "1d02227b"
+        "hash": "1d02227b",
+        "sizes": {
+          "64": "209384c8",
+          "128": "e2a3c124",
+          "256": "450be7eb",
+          "700": "07986a28",
+          "1500": "33162d37",
+          "3000": "ef33603e"
+        }
       },
       "ao-trikala": {
         "slug": "ao-trikala",
         "league": "super-league-1",
         "name": "AO Trikala",
-        "hash": "e13f47b7"
+        "hash": "e13f47b7",
+        "sizes": {
+          "64": "5729a0be",
+          "128": "5b67d9a5",
+          "256": "29660994",
+          "700": "acc7f70d",
+          "1500": "5b3367f4",
+          "3000": "0dfad8f0"
+        }
       },
       "iraklis-thermaikou": {
         "slug": "iraklis-thermaikou",
         "league": "super-league-1",
         "name": "Iraklis Thermaikou",
-        "hash": "3aafe866"
+        "hash": "3aafe866",
+        "sizes": {
+          "64": "31c2f311",
+          "128": "f5ed6326",
+          "256": "5192aa97",
+          "700": "bf1ad6e0",
+          "1500": "75f36f39",
+          "3000": "cc277722"
+        }
       },
       "fokikos": {
         "slug": "fokikos",
         "league": "super-league-1",
         "name": "Fokikos",
-        "hash": "cc291dd3"
+        "hash": "cc291dd3",
+        "sizes": {
+          "64": "6443e5c6",
+          "128": "b35d7f1b",
+          "256": "4799455b",
+          "700": "7e706487",
+          "1500": "0ecf1785",
+          "3000": "4e71ac7e"
+        }
       },
       "ilysiakos": {
         "slug": "ilysiakos",
         "league": "super-league-1",
         "name": "Ilysiakos",
-        "hash": "d7f6d815"
+        "hash": "d7f6d815",
+        "sizes": {
+          "64": "eafc39de",
+          "128": "ada8a752",
+          "256": "9ced3682",
+          "700": "8e3b7aba",
+          "1500": "f8012bcc",
+          "3000": "658f3f00"
+        }
       }
     }
   }

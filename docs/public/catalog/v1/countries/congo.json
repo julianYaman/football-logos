@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "congo",
     "iso2": "CG",
@@ -11,7 +11,15 @@
         "slug": "congo-national-team",
         "name": "Congo National Team",
         "hash": "beefca10",
-        "code": "CG"
+        "code": "CG",
+        "sizes": {
+          "64": "6a49cf6e",
+          "128": "2a97eea6",
+          "256": "022204bd",
+          "700": "3645e74f",
+          "1500": "e9a680d0",
+          "3000": "69140023"
+        }
       }
     },
     "clubs": {}

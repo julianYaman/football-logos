@@ -130,7 +130,7 @@ export function stopCatalogRefresh(): void {
 export type { Catalog, LookupInput, ResolvedLogo } from "./types.js";
 export { LogoResolveError } from "./resolve.js";
 
-export type { LogoVariant, LogoStyle } from "./types.js";
+export type { SourceSize, LogoVariant, LogoStyle } from "./types.js";
 export type { LogoVariants } from "./variants.js";
 
 /** Fetch color metadata on the server. Only the HTML detail page is requested. */

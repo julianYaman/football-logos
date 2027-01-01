@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T14:42:50.090Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "russia",
     "iso2": "RU",
@@ -11,32 +11,80 @@
         "slug": "russian-premier-league",
         "name": "Russian Premier League",
         "hash": "02e3c017",
-        "code": "RU"
+        "code": "RU",
+        "sizes": {
+          "64": "c0890071",
+          "128": "816952ed",
+          "256": "82c27857",
+          "700": "544e8c77",
+          "1500": "e60b701c",
+          "3000": "466644dd"
+        }
       },
       "russian-first-league": {
         "slug": "russian-first-league",
         "name": "Russian First League",
-        "hash": "959433eb"
+        "hash": "959433eb",
+        "sizes": {
+          "64": "739610a2",
+          "128": "1cb0aa49",
+          "256": "8bdd8a6a",
+          "700": "b829dbec",
+          "1500": "5f49893f",
+          "3000": "77f81730"
+        }
       },
       "russia-national-team": {
         "slug": "russia-national-team",
         "name": "Russia National Team",
-        "hash": "7ce0f003"
+        "hash": "7ce0f003",
+        "sizes": {
+          "64": "7042f357",
+          "128": "9873fdae",
+          "256": "fe1091b2",
+          "700": "f8b3f3c1",
+          "1500": "772f9151",
+          "3000": "c94ed2ba"
+        }
       },
       "soviet-union-national-team": {
         "slug": "soviet-union-national-team",
         "name": "Soviet Union National Team",
-        "hash": "745a8272"
+        "hash": "745a8272",
+        "sizes": {
+          "64": "0608dc15",
+          "128": "68bdeb05",
+          "256": "3c43f437",
+          "700": "b5b1e1fe",
+          "1500": "76b0cafc",
+          "3000": "74400585"
+        }
       },
       "russian-cup": {
         "slug": "russian-cup",
         "name": "Russian Cup",
-        "hash": "eaa901ca"
+        "hash": "eaa901ca",
+        "sizes": {
+          "64": "88506ad3",
+          "128": "1976e496",
+          "256": "eb0608bc",
+          "700": "a1366fec",
+          "1500": "393b142c",
+          "3000": "36fc92e7"
+        }
       },
       "russian-second-league": {
         "slug": "russian-second-league",
         "name": "Russian Second League",
-        "hash": "7bcf54f9"
+        "hash": "7bcf54f9",
+        "sizes": {
+          "64": "965c112b",
+          "128": "8c459fb1",
+          "256": "4721e05a",
+          "700": "aeea8041",
+          "1500": "bcee6abb",
+          "3000": "d0e4b4df"
+        }
       }
     },
     "clubs": {
@@ -50,79 +98,183 @@
         "slug": "lokomotiv-moskva",
         "name": "Lokomotiv Moscow",
         "hash": "6c418b83",
-        "league": "russian-premier-league"
+        "league": "russian-premier-league",
+        "sizes": {
+          "64": "4035bc96",
+          "128": "afb5b5ec",
+          "256": "c121b343",
+          "700": "c09809e8",
+          "1500": "e7c411b6",
+          "3000": "e091b9df"
+        }
       },
       "rubin": {
         "slug": "rubin",
         "name": "Rubin Kazan",
         "hash": "5e0bdfea",
-        "league": "russian-premier-league"
+        "league": "russian-premier-league",
+        "sizes": {
+          "64": "1e8d244c",
+          "128": "b10ca71e",
+          "256": "2ed09df7",
+          "700": "e0f423fd",
+          "1500": "30401160",
+          "3000": "7c53bdbd"
+        }
       },
       "zenit": {
         "slug": "zenit",
         "name": "Zenit",
         "hash": "b4ad3d67",
-        "league": "russian-premier-league"
+        "league": "russian-premier-league",
+        "sizes": {
+          "64": "e7a238e8",
+          "128": "feb326d8",
+          "256": "fb627da5",
+          "700": "46c8a736",
+          "1500": "4834422a",
+          "3000": "6c29ca99"
+        }
       },
       "spartak-moskva": {
         "slug": "spartak-moskva",
         "name": "Spartak Moscow",
         "hash": "03315ea0",
-        "league": "russian-premier-league"
+        "league": "russian-premier-league",
+        "sizes": {
+          "64": "43e674b0",
+          "128": "2a9ed813",
+          "256": "efb36687",
+          "700": "bc599cf1",
+          "1500": "daf7dfe0",
+          "3000": "93f4ab28"
+        }
       },
       "krylya-sovetov": {
         "slug": "krylya-sovetov",
         "name": "Krylya Sovetov",
         "hash": "e06f4509",
-        "league": "russian-premier-league"
+        "league": "russian-premier-league",
+        "sizes": {
+          "64": "b9652a0b",
+          "128": "1f33c0cd",
+          "256": "4fdc87c8",
+          "700": "17a3a20b",
+          "1500": "7561bec9",
+          "3000": "cc5cc3ee"
+        }
       },
       "baltika": {
         "slug": "baltika",
         "name": "Baltika",
         "hash": "e4775f5c",
-        "league": "russian-premier-league"
+        "league": "russian-premier-league",
+        "sizes": {
+          "64": "705c3c9e",
+          "128": "b8af0e5f",
+          "256": "77135062",
+          "700": "4a173f27",
+          "1500": "b4c4f0b4",
+          "3000": "0081327a"
+        }
       },
       "akron": {
         "slug": "akron",
         "name": "Akron",
         "hash": "af6d0b95",
-        "league": "russian-premier-league"
+        "league": "russian-premier-league",
+        "sizes": {
+          "64": "ece7b0f6",
+          "128": "9b201187",
+          "256": "481d6582",
+          "700": "c899b49f",
+          "1500": "27de2bc5",
+          "3000": "5ebbca4b"
+        }
       },
       "dynamo-moscow": {
         "slug": "dynamo-moscow",
         "name": "Dynamo Moscow",
         "hash": "93ae424c",
-        "league": "russian-premier-league"
+        "league": "russian-premier-league",
+        "sizes": {
+          "64": "76f378f7",
+          "128": "356d4ec9",
+          "256": "d7db80b5",
+          "700": "22ef2468",
+          "1500": "5b427906",
+          "3000": "fa91d736"
+        }
       },
       "orenburg": {
         "slug": "orenburg",
         "name": "Orenburg",
         "hash": "9a729fc3",
-        "league": "russian-premier-league"
+        "league": "russian-premier-league",
+        "sizes": {
+          "64": "80aff99c",
+          "128": "1402a73a",
+          "256": "b11a3887",
+          "700": "dce0846f",
+          "1500": "0f859d70",
+          "3000": "bfb13a74"
+        }
       },
       "cska-moskva": {
         "slug": "cska-moskva",
         "name": "CSKA Moscow",
         "hash": "5af855e7",
-        "league": "russian-premier-league"
+        "league": "russian-premier-league",
+        "sizes": {
+          "64": "014e4a68",
+          "128": "3af69e1e",
+          "256": "303a8507",
+          "700": "74a438d4",
+          "1500": "f27945a6",
+          "3000": "c0d4791c"
+        }
       },
       "rostov": {
         "slug": "rostov",
         "name": "Rostov",
         "hash": "3daf7859",
-        "league": "russian-premier-league"
+        "league": "russian-premier-league",
+        "sizes": {
+          "64": "419c21da",
+          "128": "1d163cdb",
+          "256": "dcab8020",
+          "700": "86ac13cd",
+          "1500": "e1757b5d",
+          "3000": "ce020653"
+        }
       },
       "dynamo-makhachkala": {
         "slug": "dynamo-makhachkala",
         "name": "Dynamo Makhachkala",
         "hash": "b461a46c",
-        "league": "russian-premier-league"
+        "league": "russian-premier-league",
+        "sizes": {
+          "64": "f608ffdf",
+          "128": "fe5d59e6",
+          "256": "520f214f",
+          "700": "61c4b4d5",
+          "1500": "3a3da0fe",
+          "3000": "cd393827"
+        }
       },
       "akhmat": {
         "slug": "akhmat",
         "name": "Akhmat",
         "hash": "a34a21ce",
-        "league": "russian-premier-league"
+        "league": "russian-premier-league",
+        "sizes": {
+          "64": "59ea142a",
+          "128": "612783c6",
+          "256": "1979bb88",
+          "700": "7c417879",
+          "1500": "9a38fda5",
+          "3000": "7ec88d42"
+        }
       },
       "fakel": {
         "slug": "fakel",
@@ -134,91 +286,211 @@
         "slug": "rodina-moscow",
         "name": "Rodina Moscow",
         "hash": "a43eba08",
-        "league": "russian-premier-league"
+        "league": "russian-premier-league",
+        "sizes": {
+          "64": "f71d4c15",
+          "128": "b3dae674",
+          "256": "e444e7ce",
+          "700": "24dc0c44",
+          "1500": "64b32008",
+          "3000": "9738b0e7"
+        }
       },
       "sochi": {
         "slug": "sochi",
         "name": "Sochi",
         "hash": "7e7c2887",
-        "league": "russian-first-league"
+        "league": "russian-first-league",
+        "sizes": {
+          "64": "a68234e1",
+          "128": "9d05c869",
+          "256": "45835dee",
+          "700": "557f4630",
+          "1500": "2f2eb27c",
+          "3000": "ec8bd801"
+        }
       },
       "pari-nn": {
         "slug": "pari-nn",
         "name": "Pari NN",
         "hash": "0ea76368",
-        "league": "russian-first-league"
+        "league": "russian-first-league",
+        "sizes": {
+          "64": "60bb7970",
+          "128": "d77f89e9",
+          "256": "020e2b49",
+          "700": "68bb1e89",
+          "1500": "56e70ae5",
+          "3000": "4e2f843a"
+        }
       },
       "arsenal-tula": {
         "slug": "arsenal-tula",
         "name": "Arsenal Tula",
         "hash": "4d73d3b3",
-        "league": "russian-first-league"
+        "league": "russian-first-league",
+        "sizes": {
+          "64": "9ea4a2e9",
+          "128": "ab03a8b8",
+          "256": "89a48232",
+          "700": "83cafbf2",
+          "1500": "ba6597c2",
+          "3000": "51b8bb65"
+        }
       },
       "kamaz": {
         "slug": "kamaz",
         "name": "Kamaz",
         "hash": "531096ff",
-        "league": "russian-first-league"
+        "league": "russian-first-league",
+        "sizes": {
+          "64": "45957e35",
+          "128": "c722231d",
+          "256": "56198dc0",
+          "700": "28652b57",
+          "1500": "a6ec034c",
+          "3000": "9575b403"
+        }
       },
       "rotor": {
         "slug": "rotor",
         "name": "Rotor",
         "hash": "ed269937",
-        "league": "russian-first-league"
+        "league": "russian-first-league",
+        "sizes": {
+          "64": "3e6798ae",
+          "128": "fb7914e5",
+          "256": "3e16b255",
+          "700": "8740dd6e",
+          "1500": "333252eb",
+          "3000": "d115cd6d"
+        }
       },
       "shinnik": {
         "slug": "shinnik",
         "name": "Shinnik",
         "hash": "8c14f6a2",
-        "league": "russian-first-league"
+        "league": "russian-first-league",
+        "sizes": {
+          "64": "6bb8ebb1",
+          "128": "60b12f77",
+          "256": "3aeb7e89",
+          "700": "a3e43698",
+          "1500": "f3ebb1e1",
+          "3000": "636f3679"
+        }
       },
       "ska-khabarovsk": {
         "slug": "ska-khabarovsk",
         "name": "SKA Khabarovsk",
         "hash": "7f7c3ea7",
-        "league": "russian-first-league"
+        "league": "russian-first-league",
+        "sizes": {
+          "64": "1ead932b",
+          "128": "ced5b676",
+          "256": "59907155",
+          "700": "5d3e5567",
+          "1500": "80748139",
+          "3000": "e0cc107b"
+        }
       },
       "torpedo-moskva": {
         "slug": "torpedo-moskva",
         "name": "Torpedo Moscow",
         "hash": "fe4ec62e",
-        "league": "russian-first-league"
+        "league": "russian-first-league",
+        "sizes": {
+          "64": "3bef2862",
+          "128": "c0eb426f",
+          "256": "e7438f46",
+          "700": "2a7509cc",
+          "1500": "58565c49",
+          "3000": "9b3bf6d1"
+        }
       },
       "ufa": {
         "slug": "ufa",
         "name": "Ufa",
         "hash": "5248cef8",
-        "league": "russian-first-league"
+        "league": "russian-first-league",
+        "sizes": {
+          "64": "d106e2bd",
+          "128": "0a258085",
+          "256": "e31ff7d5",
+          "700": "75432571",
+          "1500": "25cf412d",
+          "3000": "9ce12d72"
+        }
       },
       "ural": {
         "slug": "ural",
         "name": "Ural",
         "hash": "db3aec1c",
-        "league": "russian-first-league"
+        "league": "russian-first-league",
+        "sizes": {
+          "64": "848a6839",
+          "128": "2c96392b",
+          "256": "737d80cc",
+          "700": "183bfce0",
+          "1500": "3643a827",
+          "3000": "d7203c31"
+        }
       },
       "yenisey": {
         "slug": "yenisey",
         "name": "Yenisey",
         "hash": "fb4d4ed2",
-        "league": "russian-first-league"
+        "league": "russian-first-league",
+        "sizes": {
+          "64": "78f79c99",
+          "128": "f26e5e1a",
+          "256": "0b2973bb",
+          "700": "a01e4ab2",
+          "1500": "8d809d07",
+          "3000": "94fdcde5"
+        }
       },
       "spartak-kostroma": {
         "slug": "spartak-kostroma",
         "name": "Spartak Kostroma",
         "hash": "537d58f1",
-        "league": "russian-first-league"
+        "league": "russian-first-league",
+        "sizes": {
+          "64": "01920a3f",
+          "128": "514effd3",
+          "256": "5515dc13",
+          "700": "59954714",
+          "1500": "90335a10",
+          "3000": "351818d7"
+        }
       },
       "veles-moscow": {
         "slug": "veles-moscow",
         "name": "Veles Moscow",
         "hash": "cc63dbf6",
-        "league": "russian-first-league"
+        "league": "russian-first-league",
+        "sizes": {
+          "64": "3c8e9f44",
+          "128": "31894fbc",
+          "256": "fd095e7c",
+          "700": "a67220a1",
+          "1500": "e5c13780",
+          "3000": "271fdf4e"
+        }
       },
       "neftekhimik-nizhnekamsk": {
         "slug": "neftekhimik-nizhnekamsk",
         "name": "Neftekhimik Nizhnekamsk",
         "hash": "7bd32241",
-        "league": "russian-first-league"
+        "league": "russian-first-league",
+        "sizes": {
+          "64": "5effb1a0",
+          "128": "c2e5a05d",
+          "256": "badca3c3",
+          "700": "8b3adcf2",
+          "1500": "ecdf4998",
+          "3000": "f3e26514"
+        }
       },
       "chelyabinsk": {
         "slug": "chelyabinsk",
@@ -230,199 +502,463 @@
         "slug": "tekstilshchik-ivanovo",
         "name": "Tekstilshchik Ivanovo",
         "hash": "a77433b5",
-        "league": "russian-first-league"
+        "league": "russian-first-league",
+        "sizes": {
+          "64": "5fa24a47",
+          "128": "7dc55bc2",
+          "256": "66419544",
+          "700": "1026dda7",
+          "1500": "f4861f0c",
+          "3000": "42c33400"
+        }
       },
       "volga-ulyanovsk": {
         "slug": "volga-ulyanovsk",
         "name": "Volga Ulyanovsk",
         "hash": "0f1dd098",
-        "league": "russian-first-league"
+        "league": "russian-first-league",
+        "sizes": {
+          "64": "4a6dee65",
+          "128": "43a4f0d7",
+          "256": "a57cfd61",
+          "700": "6a955a02",
+          "1500": "fa9b347e",
+          "3000": "1ae6d557"
+        }
       },
       "leningradets": {
         "slug": "leningradets",
         "name": "Leningradets",
         "hash": "95a22fd2",
-        "league": "russian-first-league"
+        "league": "russian-first-league",
+        "sizes": {
+          "64": "704a5a05",
+          "128": "5182f6b9",
+          "256": "720ae18e",
+          "700": "4180103b",
+          "1500": "49cc6d45",
+          "3000": "bbbff24f"
+        }
       },
       "amkar": {
         "slug": "amkar",
         "name": "Amkar",
         "hash": "4ed3b2b4",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "8fd7d754",
+          "128": "87c9c68b",
+          "256": "3c6b0522",
+          "700": "3ace1990",
+          "1500": "37b316b7",
+          "3000": "a08408ea"
+        }
       },
       "chayka-peschanokopskoye": {
         "slug": "chayka-peschanokopskoye",
         "name": "Chayka Peschanokopskoye",
         "hash": "744980cb",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "e039d6ad",
+          "128": "a7b7ab21",
+          "256": "54bb0d40",
+          "700": "78aecb39",
+          "1500": "43d2f8ec",
+          "3000": "00b6a33c"
+        }
       },
       "chertanovo": {
         "slug": "chertanovo",
         "name": "Chertanovo",
         "hash": "20e21916",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "47fb2b56",
+          "128": "a9e56d56",
+          "256": "26732e92",
+          "700": "cfd88ca2",
+          "1500": "64847e36",
+          "3000": "2a7385ea"
+        }
       },
       "khimik-dzerzhinsk": {
         "slug": "khimik-dzerzhinsk",
         "name": "Khimik Dzerzhinsk",
         "hash": "9cf71a46",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "b10f2530",
+          "128": "7c17b542",
+          "256": "0a1808ac",
+          "700": "ac0e64b8",
+          "1500": "84f5c1f3",
+          "3000": "f5dd69fb"
+        }
       },
       "khimki": {
         "slug": "khimki",
         "name": "Khimki",
         "hash": "e72e70cf",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "9ecbdc5b",
+          "128": "6cb78537",
+          "256": "11dacf2a",
+          "700": "ef7d7cb9",
+          "1500": "3125ce66",
+          "3000": "29d13252"
+        }
       },
       "chernomorets-novorossiisk": {
         "slug": "chernomorets-novorossiisk",
         "name": "Chernomorets Novorossiisk",
         "hash": "7265676f",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "bb646c4f",
+          "128": "5c6c1e28",
+          "256": "159044b7",
+          "700": "13385292",
+          "1500": "2af72cc2",
+          "3000": "61c0ba8b"
+        }
       },
       "spartak-nalchik": {
         "slug": "spartak-nalchik",
         "name": "Spartak Nalchik",
         "hash": "7f1c019b",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "a962dcb9",
+          "128": "3690d786",
+          "256": "c0ac3b0c",
+          "700": "d5183267",
+          "1500": "807703fa",
+          "3000": "0bed6365"
+        }
       },
       "fc-dynamo-bryansk": {
         "slug": "fc-dynamo-bryansk",
         "league": "russian-premier-league",
         "name": "FC Dynamo Bryansk",
-        "hash": "4d472324"
+        "hash": "4d472324",
+        "sizes": {
+          "64": "b9f0ceb3",
+          "128": "0df43b55",
+          "256": "b065927e",
+          "700": "6e437460",
+          "1500": "93bca623",
+          "3000": "bb40dc54"
+        }
       },
       "fc-sokol-saratov": {
         "slug": "fc-sokol-saratov",
         "league": "russian-premier-league",
         "name": "FC Sokol Saratov",
-        "hash": "55a80e7e"
+        "hash": "55a80e7e",
+        "sizes": {
+          "64": "0a760f9a",
+          "128": "0e37449c",
+          "256": "12090e0a",
+          "700": "619b0368",
+          "1500": "472491f0",
+          "3000": "4478e538"
+        }
       },
       "fc-astrakhan": {
         "slug": "fc-astrakhan",
         "league": "russian-premier-league",
         "name": "FC Astrakhan",
-        "hash": "ef5d2ace"
+        "hash": "ef5d2ace",
+        "sizes": {
+          "64": "3fd3dfa1",
+          "128": "2b1773fa",
+          "256": "32986d6e",
+          "700": "2b813767",
+          "1500": "45fe57c3",
+          "3000": "a296a718"
+        }
       },
       "fc-elista": {
         "slug": "fc-elista",
         "league": "russian-premier-league",
         "name": "FC Elista",
-        "hash": "8a75706a"
+        "hash": "8a75706a",
+        "sizes": {
+          "64": "1c7a9f65",
+          "128": "ce8c28f6",
+          "256": "b577a93a",
+          "700": "08129e33",
+          "1500": "12057e6b",
+          "3000": "af6dad0d"
+        }
       },
       "fc-tyumen": {
         "slug": "fc-tyumen",
         "league": "russian-premier-league",
         "name": "FC Tyumen",
-        "hash": "d82ddeba"
+        "hash": "d82ddeba",
+        "sizes": {
+          "64": "dea79284",
+          "128": "cec7739e",
+          "256": "18249b5b",
+          "700": "380496c9",
+          "1500": "3981be45",
+          "3000": "d36a91ef"
+        }
       },
       "fnl": {
         "slug": "fnl",
         "league": "russian-premier-league",
         "name": "Football National League",
-        "hash": "22eee6f7"
+        "hash": "22eee6f7",
+        "sizes": {
+          "64": "13cffc96",
+          "128": "b32ec1f3",
+          "256": "8e6d4eb3",
+          "700": "3cdb4233",
+          "1500": "b1f3531e",
+          "3000": "a1b279e1"
+        }
       },
       "alania-vladikavkaz": {
         "slug": "alania-vladikavkaz",
         "league": "russian-premier-league",
         "name": "Alania Vladikavkaz",
-        "hash": "bb5027c0"
+        "hash": "bb5027c0",
+        "sizes": {
+          "64": "bec7a6ac",
+          "128": "3585ade4",
+          "256": "f0c1f818",
+          "700": "47a7c218",
+          "1500": "514addec",
+          "3000": "9632321d"
+        }
       },
       "kuban": {
         "slug": "kuban",
         "league": "russian-premier-league",
         "name": "Kuban Krasnodar",
-        "hash": "561ed26d"
+        "hash": "561ed26d",
+        "sizes": {
+          "64": "364a7b06",
+          "128": "34131f28",
+          "256": "c39b69ee",
+          "700": "b0b56ccc",
+          "1500": "6da78cc7",
+          "3000": "2f82d8ad"
+        }
       },
       "volgar-astrakhan": {
         "slug": "volgar-astrakhan",
         "league": "russian-premier-league",
         "name": "Volgar Astrakhan",
-        "hash": "3766a596"
+        "hash": "3766a596",
+        "sizes": {
+          "64": "59254071",
+          "128": "9924811f",
+          "256": "3592f339",
+          "700": "3d6d811f",
+          "1500": "ff6bff1c",
+          "3000": "98b7269b"
+        }
       },
       "sibir-novosibirsk": {
         "slug": "sibir-novosibirsk",
         "league": "russian-premier-league",
         "name": "Sibir Novosibirsk",
-        "hash": "85efeb87"
+        "hash": "85efeb87",
+        "sizes": {
+          "64": "4245794c",
+          "128": "7f6556b0",
+          "256": "93dc83ba",
+          "700": "6023616d",
+          "1500": "bdf28a22",
+          "3000": "39f76afb"
+        }
       },
       "irtysh-omsk": {
         "slug": "irtysh-omsk",
         "league": "russian-premier-league",
         "name": "Irtysh Omsk",
-        "hash": "352864b5"
+        "hash": "352864b5",
+        "sizes": {
+          "64": "34bf8021",
+          "128": "19102bd7",
+          "256": "68486e32",
+          "700": "425d424c",
+          "1500": "79d461cb",
+          "3000": "ce83e952"
+        }
       },
       "torpedo-miass": {
         "slug": "torpedo-miass",
         "league": "russian-premier-league",
         "name": "Torpedo Miass",
-        "hash": "cb497e6e"
+        "hash": "cb497e6e",
+        "sizes": {
+          "64": "8ed2a645",
+          "128": "155041d8",
+          "256": "546bc142",
+          "700": "d2ce0ada",
+          "1500": "3b40b8a4",
+          "3000": "6f755322"
+        }
       },
       "dynamo-vologda": {
         "slug": "dynamo-vologda",
         "league": "russian-premier-league",
         "name": "Dynamo Vologda",
-        "hash": "43a5a96a"
+        "hash": "43a5a96a",
+        "sizes": {
+          "64": "5c058d8a",
+          "128": "96d200ee",
+          "256": "f902bed7",
+          "700": "7f6a102a",
+          "1500": "86b608ac",
+          "3000": "cff9c2be"
+        }
       },
       "druzhba-maykop": {
         "slug": "druzhba-maykop",
         "league": "russian-premier-league",
         "name": "Druzhba Maykop",
-        "hash": "f1c20396"
+        "hash": "f1c20396",
+        "sizes": {
+          "64": "22f6138b",
+          "128": "b7328a8a",
+          "256": "d04d5b51",
+          "700": "6be3acfa",
+          "1500": "89676ce3",
+          "3000": "ea628e6b"
+        }
       },
       "fc-izhevsk": {
         "slug": "fc-izhevsk",
         "league": "russian-premier-league",
         "name": "FC Izhevsk",
-        "hash": "ece8c161"
+        "hash": "ece8c161",
+        "sizes": {
+          "64": "5745abf6",
+          "128": "52cb6b95",
+          "256": "693874bc",
+          "700": "34ee2f1e",
+          "1500": "c5305a51",
+          "3000": "767b665e"
+        }
       },
       "kdv-tomsk": {
         "slug": "kdv-tomsk",
         "league": "russian-premier-league",
         "name": "KDV Tomsk",
-        "hash": "d5ea2145"
+        "hash": "d5ea2145",
+        "sizes": {
+          "64": "4ba14364",
+          "128": "cab306f4",
+          "256": "da34ae9e",
+          "700": "6190d65b",
+          "1500": "dcdc0b3f",
+          "3000": "8da39b1d"
+        }
       },
       "kvant-obninsk": {
         "slug": "kvant-obninsk",
         "league": "russian-premier-league",
         "name": "Kvant Obninsk",
-        "hash": "a3c8d091"
+        "hash": "a3c8d091",
+        "sizes": {
+          "64": "c3e895bb",
+          "128": "316431a9",
+          "256": "6201de5a",
+          "700": "308a48d5",
+          "1500": "6d6b415a",
+          "3000": "8c2df9bd"
+        }
       },
       "luki-energiya": {
         "slug": "luki-energiya",
         "league": "russian-premier-league",
         "name": "Luki-Energiya",
-        "hash": "f0f68360"
+        "hash": "f0f68360",
+        "sizes": {
+          "64": "687ba474",
+          "128": "b3384dc4",
+          "256": "f315afd4",
+          "700": "75b7682d",
+          "1500": "0285347e",
+          "3000": "fad66095"
+        }
       },
       "pobeda-nizhny-novgorod": {
         "slug": "pobeda-nizhny-novgorod",
         "league": "russian-premier-league",
         "name": "Pobeda Nizhny Novgorod",
-        "hash": "1d9b5f91"
+        "hash": "1d9b5f91",
+        "sizes": {
+          "64": "71af5e4c",
+          "128": "a6cabc4a",
+          "256": "6c0968e6",
+          "700": "1b91485f",
+          "1500": "6aa8d6d6",
+          "3000": "7de153b2"
+        }
       },
       "salyut-belgorod": {
         "slug": "salyut-belgorod",
         "league": "russian-premier-league",
         "name": "Salyut Belgorod",
-        "hash": "ee517a3a"
+        "hash": "ee517a3a",
+        "sizes": {
+          "64": "a3a80684",
+          "128": "de65c90a",
+          "256": "255b115c",
+          "700": "78c8fe0e",
+          "1500": "6a36f650",
+          "3000": "0e783858"
+        }
       },
       "shumbrat-saransk": {
         "slug": "shumbrat-saransk",
         "league": "russian-premier-league",
         "name": "Shumbrat Saransk",
-        "hash": "776fc8aa"
+        "hash": "776fc8aa",
+        "sizes": {
+          "64": "f6707675",
+          "128": "d63163a3",
+          "256": "d02d438e",
+          "700": "7e65018c",
+          "1500": "ad94f1c7",
+          "3000": "636a1c54"
+        }
       },
       "nosta-novotroitsk": {
         "slug": "nosta-novotroitsk",
         "league": "russian-premier-league",
         "name": "Nosta Novotroitsk",
-        "hash": "bea9b2b0"
+        "hash": "bea9b2b0",
+        "sizes": {
+          "64": "d9e8c623",
+          "128": "3ccdc328",
+          "256": "cabdb865",
+          "700": "bb239719",
+          "1500": "597f2b48",
+          "3000": "9ea7ca17"
+        }
       },
       "zvezda-2005-perm": {
         "slug": "zvezda-2005-perm",
         "league": "russian-premier-league",
         "name": "Zvezda-2005 Perm",
-        "hash": "a41e79f4"
+        "hash": "a41e79f4",
+        "sizes": {
+          "64": "16affada",
+          "128": "4ddeca6d",
+          "256": "3a146198",
+          "700": "212acae0",
+          "1500": "3c95e3d1",
+          "3000": "f0525a9a"
+        }
       }
     }
   }

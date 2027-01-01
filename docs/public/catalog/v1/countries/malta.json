@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "malta",
     "iso2": "MT",
@@ -11,7 +11,15 @@
         "slug": "malta-national-team",
         "name": "Malta National Team",
         "hash": "73858b09",
-        "code": "MT"
+        "code": "MT",
+        "sizes": {
+          "64": "234e5e2d",
+          "128": "4bf9bee6",
+          "256": "9ca20c65",
+          "700": "18d2a775",
+          "1500": "d2be2f04",
+          "3000": "12d94f78"
+        }
       }
     },
     "clubs": {
@@ -19,115 +27,231 @@
         "slug": "balzan",
         "name": "Balzan",
         "hash": "0c1c788b",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "ee907901",
+          "128": "4d03055d",
+          "256": "f615841d",
+          "700": "90fcbd90"
+        }
       },
       "birkirkara": {
         "slug": "birkirkara",
         "name": "Birkirkara",
         "hash": "c6a8c2c5",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "20a8f284",
+          "128": "0973624e",
+          "256": "b9029d86",
+          "700": "5a37bf29"
+        }
       },
       "floriana": {
         "slug": "floriana",
         "name": "Floriana",
         "hash": "ff480c2f",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "7a24881c",
+          "128": "2936c3f3",
+          "256": "fd4545db",
+          "700": "7406fe37"
+        }
       },
       "gudja": {
         "slug": "gudja",
         "name": "Gudja",
         "hash": "6470321e",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "099d8f7d",
+          "128": "e7f21ee7",
+          "256": "9893ba12",
+          "700": "0c19a517"
+        }
       },
       "gzira": {
         "slug": "gzira",
         "name": "Gżira",
         "hash": "4c3b8e2a",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "d2d635ab",
+          "128": "955a3baf",
+          "256": "273b4890",
+          "700": "613e7b80"
+        }
       },
       "hamrun-spartans": {
         "slug": "hamrun-spartans",
         "name": "Hamrun Spartans",
         "hash": "97dd8157",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "b6bd8ec5",
+          "128": "95c2fd3f",
+          "256": "dfd164af",
+          "700": "0624d7d7",
+          "1500": "b7a173b5",
+          "3000": "c2b10ffc"
+        }
       },
       "hibernians": {
         "slug": "hibernians",
         "name": "Hibernians",
         "hash": "d05437e7",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "5bca5ef9",
+          "128": "a7109cb8",
+          "256": "bd471f35",
+          "700": "ebedb768"
+        }
       },
       "lija": {
         "slug": "lija",
         "name": "Lija",
         "hash": "055197e8",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "2f2fcdb8",
+          "128": "1b833742",
+          "256": "28a47bbc",
+          "700": "a53e82bb"
+        }
       },
       "marsa": {
         "slug": "marsa",
         "name": "Marsa",
         "hash": "62eed028",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "7bcf8161",
+          "128": "ffe9c0c8",
+          "256": "8c67c617",
+          "700": "3a7d8fdf"
+        }
       },
       "marsaxlokk": {
         "slug": "marsaxlokk",
         "name": "Marsaxlokk",
         "hash": "7a912b51",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "69e278eb",
+          "128": "f01f8575",
+          "256": "257c657a",
+          "700": "4920f64e"
+        }
       },
       "mosta": {
         "slug": "mosta",
         "name": "Mosta",
         "hash": "2cf25cde",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "e97181d9",
+          "128": "c88e5655",
+          "256": "fd35bb3b",
+          "700": "1155aefe"
+        }
       },
       "pieta": {
         "slug": "pieta",
         "name": "Pietà",
         "hash": "c7b6c7ac",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "e0f81d19",
+          "128": "ca120422",
+          "256": "52749fb4",
+          "700": "b79d1f29"
+        }
       },
       "santa-lucia": {
         "slug": "santa-lucia",
         "name": "Santa Lucia",
         "hash": "6da5a15e",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "2a966da1",
+          "128": "aee3d88b",
+          "256": "e5bba924",
+          "700": "2a3b121b"
+        }
       },
       "senglea": {
         "slug": "senglea",
         "name": "Senglea",
         "hash": "3072592c",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "3c41247f",
+          "128": "e6c40247",
+          "256": "30d8d765",
+          "700": "68d369c3"
+        }
       },
       "sliema": {
         "slug": "sliema",
         "name": "Sliema",
         "hash": "e422d9e2",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "40f32518",
+          "128": "3c7a71ef",
+          "256": "ba9136f4",
+          "700": "4cb5379a"
+        }
       },
       "st-andrews": {
         "slug": "st-andrews",
         "name": "St Andrews",
         "hash": "e0644a07",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "b9f7671a",
+          "128": "9dfe6957",
+          "256": "b74a0b55",
+          "700": "ac79d19a"
+        }
       },
       "tarxien": {
         "slug": "tarxien",
         "name": "Tarxien",
         "hash": "ac9b4301",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "329b36fe",
+          "128": "c2ca6b19",
+          "256": "9e88fedd",
+          "700": "d8e1c693"
+        }
       },
       "valletta": {
         "slug": "valletta",
         "name": "Valletta",
         "hash": "31cfc1cc",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "07882a1c",
+          "128": "d536a212",
+          "256": "f624c6f9",
+          "700": "2c6909a7"
+        }
       },
       "zejtun-corinthians": {
         "slug": "zejtun-corinthians",
         "name": "Zejtun Corinthians",
         "hash": "17dc00d7",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "b65a369e",
+          "128": "a44d6345",
+          "256": "1c474ff9",
+          "700": "7a80a110"
+        }
       }
     }
   }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "eswatini",
     "iso2": "SZ",
@@ -11,7 +11,15 @@
         "slug": "eswatini-national-team",
         "name": "Eswatini National Team",
         "hash": "7cc0522f",
-        "code": "SZ"
+        "code": "SZ",
+        "sizes": {
+          "64": "70ecaaef",
+          "128": "49dfe328",
+          "256": "39bcdf94",
+          "700": "3f3498a1",
+          "1500": "f10a91cb",
+          "3000": "713ac73e"
+        }
       }
     },
     "clubs": {}

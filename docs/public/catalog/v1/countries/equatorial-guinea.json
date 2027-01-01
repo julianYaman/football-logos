@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "equatorial-guinea",
     "iso2": "GQ",
@@ -11,7 +11,15 @@
         "slug": "equatorial-guinea-national-team",
         "name": "Equatorial Guinea National Team",
         "hash": "13d01904",
-        "code": "GQ"
+        "code": "GQ",
+        "sizes": {
+          "64": "bc3e5a67",
+          "128": "744fd6ce",
+          "256": "6ac59c34",
+          "700": "adafdf82",
+          "1500": "37f8191c",
+          "3000": "a202871d"
+        }
       }
     },
     "clubs": {}

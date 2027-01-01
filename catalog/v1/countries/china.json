@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:41:26.186Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "china",
     "iso2": "CN",
@@ -11,12 +11,28 @@
         "slug": "chinese-super-league",
         "name": "Chinese Super League",
         "hash": "13e4c13a",
-        "code": "CN"
+        "code": "CN",
+        "sizes": {
+          "64": "a8554127",
+          "128": "75d81c95",
+          "256": "cd1325f9",
+          "700": "17e0048f",
+          "1500": "22a89093",
+          "3000": "67955a9f"
+        }
       },
       "china-national-team": {
         "slug": "china-national-team",
         "name": "China National Team",
-        "hash": "676b7c09"
+        "hash": "676b7c09",
+        "sizes": {
+          "64": "d9b8835b",
+          "128": "843ad12d",
+          "256": "59dd7b20",
+          "700": "8234bc2a",
+          "1500": "1506ce78",
+          "3000": "73c90fad"
+        }
       }
     },
     "clubs": {
@@ -24,175 +40,407 @@
         "slug": "shanghai-shenhua",
         "name": "Shanghai Shenhua",
         "hash": "cbc94596",
-        "league": "chinese-super-league"
+        "league": "chinese-super-league",
+        "sizes": {
+          "64": "49abb106",
+          "128": "5a079236",
+          "256": "c81063b4",
+          "700": "7b35d278",
+          "1500": "478249d9",
+          "3000": "0d360bba"
+        }
       },
       "chengdu-rongcheng": {
         "slug": "chengdu-rongcheng",
         "name": "Chengdu Rongcheng",
         "hash": "2bc45ba4",
-        "league": "chinese-super-league"
+        "league": "chinese-super-league",
+        "sizes": {
+          "64": "4df7faf6",
+          "128": "3da748e1",
+          "256": "b1770fd5",
+          "700": "593b3143",
+          "1500": "f9f39682",
+          "3000": "3378cc7f"
+        }
       },
       "chongqing-tonglianglong": {
         "slug": "chongqing-tonglianglong",
         "name": "Chongqing Tonglianglong",
         "hash": "53547953",
-        "league": "chinese-super-league"
+        "league": "chinese-super-league",
+        "sizes": {
+          "64": "30a798a7",
+          "128": "a0a7c809",
+          "256": "cb69abc3",
+          "700": "26b254ce",
+          "1500": "544f4be6",
+          "3000": "5c3a5bb8"
+        }
       },
       "shanghai-port": {
         "slug": "shanghai-port",
         "name": "Shanghai Port",
         "hash": "0aa038ca",
-        "league": "chinese-super-league"
+        "league": "chinese-super-league",
+        "sizes": {
+          "64": "57eec647",
+          "128": "bd60086c",
+          "256": "af639000",
+          "700": "5a55a1d9",
+          "1500": "67cbaee4",
+          "3000": "c61f4714"
+        }
       },
       "beijing-guoan": {
         "slug": "beijing-guoan",
         "name": "Beijing Guoan",
         "hash": "1df87f4d",
-        "league": "chinese-super-league"
+        "league": "chinese-super-league",
+        "sizes": {
+          "64": "60e19c5e",
+          "128": "6830ddfc",
+          "256": "2337dee6",
+          "700": "2d8717a5",
+          "1500": "83e1feca",
+          "3000": "20623f6c"
+        }
       },
       "zhejiang-professional": {
         "slug": "zhejiang-professional",
         "name": "Zhejiang Professional FC",
         "hash": "4f74e6f0",
-        "league": "chinese-super-league"
+        "league": "chinese-super-league",
+        "sizes": {
+          "64": "3ee05a4b",
+          "128": "2a8789cb",
+          "256": "8dee2e5b",
+          "700": "fd0cac95",
+          "1500": "dc402788",
+          "3000": "a9203c30"
+        }
       },
       "tianjin-jinmen-tiger": {
         "slug": "tianjin-jinmen-tiger",
         "name": "Tianjin Jinmen Tiger",
         "hash": "0607a525",
-        "league": "chinese-super-league"
+        "league": "chinese-super-league",
+        "sizes": {
+          "64": "6b3d0f26",
+          "128": "4804aee4",
+          "256": "7549c4ea",
+          "700": "b9b997c0",
+          "1500": "c2ef2b5f",
+          "3000": "45e3a23a"
+        }
       },
       "dalian-yingbo": {
         "slug": "dalian-yingbo",
         "name": "Dalian Yingbo",
         "hash": "69d1000a",
-        "league": "chinese-super-league"
+        "league": "chinese-super-league",
+        "sizes": {
+          "64": "efa74c01",
+          "128": "8998b314",
+          "256": "b94a0e34",
+          "700": "248c5328",
+          "1500": "129f2d3b",
+          "3000": "c8421377"
+        }
       },
       "shandong-taishan": {
         "slug": "shandong-taishan",
         "name": "Shandong Taishan",
         "hash": "a66e8c94",
-        "league": "chinese-super-league"
+        "league": "chinese-super-league",
+        "sizes": {
+          "64": "9f3e8f7d",
+          "128": "a5d6f02a",
+          "256": "26d2df27",
+          "700": "191becfc",
+          "1500": "14148b76",
+          "3000": "7719e4c5"
+        }
       },
       "yunnan-yukun": {
         "slug": "yunnan-yukun",
         "name": "Yunnan Yukun",
         "hash": "1030dde0",
-        "league": "chinese-super-league"
+        "league": "chinese-super-league",
+        "sizes": {
+          "64": "7196dbf6",
+          "128": "b10b4842",
+          "256": "cd3e7e8d",
+          "700": "727aca3e",
+          "1500": "dc226c18",
+          "3000": "f73a3bfc"
+        }
       },
       "qingdao-west-coast": {
         "slug": "qingdao-west-coast",
         "name": "Qingdao West Coast",
         "hash": "6d386f2c",
-        "league": "chinese-super-league"
+        "league": "chinese-super-league",
+        "sizes": {
+          "64": "5dacb29d",
+          "128": "6e36b918",
+          "256": "b27c8f29",
+          "700": "5a50aa0c",
+          "1500": "e7780754",
+          "3000": "ad0c6b14"
+        }
       },
       "wuhan-three-towns": {
         "slug": "wuhan-three-towns",
         "name": "Wuhan Three Towns",
         "hash": "6be65d9a",
-        "league": "chinese-super-league"
+        "league": "chinese-super-league",
+        "sizes": {
+          "64": "5fa4260c",
+          "128": "76ddfd98",
+          "256": "e979d588",
+          "700": "747a8fe4",
+          "1500": "93ff3773",
+          "3000": "5a73a09d"
+        }
       },
       "henan-songshan-longmen": {
         "slug": "henan-songshan-longmen",
         "name": "Henan Songshan Longmen",
         "hash": "3cd0d41d",
-        "league": "chinese-super-league"
+        "league": "chinese-super-league",
+        "sizes": {
+          "64": "c555fd48",
+          "128": "b6740129",
+          "256": "062f6c4e",
+          "700": "1a4bc4d0",
+          "1500": "76824806",
+          "3000": "14d912f1"
+        }
       },
       "shenzhen-xinpengcheng": {
         "slug": "shenzhen-xinpengcheng",
         "name": "Shenzhen Xinpengcheng",
         "hash": "adc9e767",
-        "league": "chinese-super-league"
+        "league": "chinese-super-league",
+        "sizes": {
+          "64": "ef9fdf47",
+          "128": "e7d2dbe0",
+          "256": "68d9d377",
+          "700": "9dfee30c",
+          "1500": "04536cad",
+          "3000": "77a02bdd"
+        }
       },
       "qingdao-hainiu": {
         "slug": "qingdao-hainiu",
         "name": "Qingdao Hainiu",
         "hash": "c30126cd",
-        "league": "chinese-super-league"
+        "league": "chinese-super-league",
+        "sizes": {
+          "64": "44304524",
+          "128": "2f32b3ae",
+          "256": "041b4a85",
+          "700": "6e661a86",
+          "1500": "23450528",
+          "3000": "60c70fcc"
+        }
       },
       "liaoning-tiening": {
         "slug": "liaoning-tiening",
         "name": "Liaoning Tiening",
         "hash": "2898060b",
-        "league": "chinese-super-league"
+        "league": "chinese-super-league",
+        "sizes": {
+          "64": "41fc9bdc",
+          "128": "69fe87d2",
+          "256": "5e45daaf",
+          "700": "9c96276f",
+          "1500": "81b85b52",
+          "3000": "df406ae6"
+        }
       },
       "meizhou-hakka": {
         "slug": "meizhou-hakka",
         "name": "Meizhou Hakka",
         "hash": "2e5499a2",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "b30d1ca0",
+          "128": "3f876e8d",
+          "256": "c605831a",
+          "700": "6489fe27",
+          "1500": "714f4109",
+          "3000": "180b6259"
+        }
       },
       "changchun-yatai": {
         "slug": "changchun-yatai",
         "name": "Changchun Yatai",
         "hash": "73366586",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "60232b44",
+          "128": "ff2a5ff6",
+          "256": "2bad1128",
+          "700": "c3e5cd26",
+          "1500": "94cafdf5",
+          "3000": "493b34a3"
+        }
       },
       "jiangsu-fc": {
         "slug": "jiangsu-fc",
         "name": "Jiangsu FC",
         "hash": "fd55b0f9",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "8845f320",
+          "128": "05d454b2",
+          "256": "a90aa54f",
+          "700": "07c8a897",
+          "1500": "7a05b7e3",
+          "3000": "00505403"
+        }
       },
       "tianjin-tianhai": {
         "slug": "tianjin-tianhai",
         "league": "chinese-super-league",
         "name": "Tianjin Tianhai",
-        "hash": "6d51db5d"
+        "hash": "6d51db5d",
+        "sizes": {
+          "64": "ca01166a",
+          "128": "faf6b62a",
+          "256": "7a68f43b",
+          "700": "7016072e",
+          "1500": "e37e8b6f",
+          "3000": "0a37d7dc"
+        }
       },
       "shenzhen-fc": {
         "slug": "shenzhen-fc",
         "league": "chinese-super-league",
         "name": "Shenzhen FC",
-        "hash": "cc29d96b"
+        "hash": "cc29d96b",
+        "sizes": {
+          "64": "6e1e096d",
+          "128": "6bee0d3d",
+          "256": "2e38df67",
+          "700": "d2df55c1",
+          "1500": "406f6aeb",
+          "3000": "23b1ab88"
+        }
       },
       "beijing-renhe": {
         "slug": "beijing-renhe",
         "league": "chinese-super-league",
         "name": "Beijing Renhe",
-        "hash": "00e69107"
+        "hash": "00e69107",
+        "sizes": {
+          "64": "39eedc81",
+          "128": "480d2d7d",
+          "256": "8a8ba58b",
+          "700": "2b45cb08",
+          "1500": "2330f7fa",
+          "3000": "2e59e192"
+        }
       },
       "guangzhou-city": {
         "slug": "guangzhou-city",
         "league": "chinese-super-league",
         "name": "Guangzhou City",
-        "hash": "0d9e60e6"
+        "hash": "0d9e60e6",
+        "sizes": {
+          "64": "c6ee06f9",
+          "128": "3b8de08c",
+          "256": "7dd7dc6a",
+          "700": "dd46dd0b",
+          "1500": "a817d588",
+          "3000": "44baa708"
+        }
       },
       "wuxi-wugo": {
         "slug": "wuxi-wugo",
         "league": "chinese-super-league",
         "name": "Wuxi Wugo",
-        "hash": "256b1ee7"
+        "hash": "256b1ee7",
+        "sizes": {
+          "64": "2072404c",
+          "128": "a00e6c26",
+          "256": "a6d0436a",
+          "700": "289fa89f",
+          "1500": "4eb011a0",
+          "3000": "cfedb7f6"
+        }
       },
       "shanxi-chongde-ronghai": {
         "slug": "shanxi-chongde-ronghai",
         "league": "chinese-super-league",
         "name": "Shanxi Chongde Ronghai",
-        "hash": "20f4932c"
+        "hash": "20f4932c",
+        "sizes": {
+          "64": "0b254685",
+          "128": "67ea9158",
+          "256": "8c418158",
+          "700": "375f99e6",
+          "1500": "0a55e497",
+          "3000": "4cd23582"
+        }
       },
       "nantong-haian-new-dreams": {
         "slug": "nantong-haian-new-dreams",
         "league": "chinese-super-league",
         "name": "Nantong Hai'an New Dreams",
-        "hash": "a4c36bfe"
+        "hash": "a4c36bfe",
+        "sizes": {
+          "64": "1fc80594",
+          "128": "991c5215",
+          "256": "bb260fa4",
+          "700": "24491cb1",
+          "1500": "8526e4d8",
+          "3000": "137623a1"
+        }
       },
       "hangzhou-linping-wuyue": {
         "slug": "hangzhou-linping-wuyue",
         "league": "chinese-super-league",
         "name": "Hangzhou Linping Wuyue",
-        "hash": "e6705e9e"
+        "hash": "e6705e9e",
+        "sizes": {
+          "64": "67c25390",
+          "128": "a8e5ebd2",
+          "256": "95eb6e2a",
+          "700": "8d5456b2",
+          "1500": "85cc2c96",
+          "3000": "29406cfd"
+        }
       },
       "taian-tiankuang": {
         "slug": "taian-tiankuang",
         "league": "chinese-super-league",
         "name": "Tai'an Tiankuang",
-        "hash": "2e216e43"
+        "hash": "2e216e43",
+        "sizes": {
+          "64": "89759a91",
+          "128": "b2df4a2b",
+          "256": "c7c104b1",
+          "700": "71c8afff",
+          "1500": "c686d34e",
+          "3000": "5f5fb0f5"
+        }
       },
       "nantong-haimen-codion": {
         "slug": "nantong-haimen-codion",
         "league": "chinese-super-league",
         "name": "Nantong Haimen Codion",
-        "hash": "e8ab5ada"
+        "hash": "e8ab5ada",
+        "sizes": {
+          "64": "0e47c61b",
+          "128": "142241f6",
+          "256": "d127e82d",
+          "700": "6a9abd69",
+          "1500": "82efa5f5",
+          "3000": "9681f4cc"
+        }
       }
     }
   }

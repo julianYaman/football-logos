@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T13:50:34.641Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "slovenia",
     "iso2": "SI",
@@ -11,12 +11,28 @@
         "slug": "slovenian-prvaliga",
         "name": "Slovenian PrvaLiga",
         "hash": "a92de257",
-        "code": "SI"
+        "code": "SI",
+        "sizes": {
+          "64": "0f6e688d",
+          "128": "6dce5961",
+          "256": "339a95cd",
+          "700": "e9814406",
+          "1500": "ddd35d2b",
+          "3000": "b22fb0ab"
+        }
       },
       "slovenia-national-team": {
         "slug": "slovenia-national-team",
         "name": "Slovenia National Team",
-        "hash": "7c55fea8"
+        "hash": "7c55fea8",
+        "sizes": {
+          "64": "e822b9e3",
+          "128": "b805a22f",
+          "256": "80b3ea17",
+          "700": "9509ca5d",
+          "1500": "c714d235",
+          "3000": "ce5a6130"
+        }
       }
     },
     "clubs": {
@@ -24,109 +40,253 @@
         "slug": "aluminij",
         "name": "Aluminij",
         "hash": "1d30d8fb",
-        "league": "slovenian-prvaliga"
+        "league": "slovenian-prvaliga",
+        "sizes": {
+          "64": "679f6933",
+          "128": "fb8f5551",
+          "256": "260eacf5",
+          "700": "8ecef1b0",
+          "1500": "faf8323a",
+          "3000": "ed894176"
+        }
       },
       "bravo": {
         "slug": "bravo",
         "name": "Bravo",
         "hash": "25d88142",
-        "league": "slovenian-prvaliga"
+        "league": "slovenian-prvaliga",
+        "sizes": {
+          "64": "410f133f",
+          "128": "45682334",
+          "256": "5ebfa342",
+          "700": "9a02cae3",
+          "1500": "820c99d2",
+          "3000": "9786ef2b"
+        }
       },
       "celje": {
         "slug": "celje",
         "name": "Celje",
         "hash": "e55956bf",
-        "league": "slovenian-prvaliga"
+        "league": "slovenian-prvaliga",
+        "sizes": {
+          "64": "ebf10d5a",
+          "128": "0738f021",
+          "256": "7a67bf3a",
+          "700": "144efa25",
+          "1500": "d488c8be",
+          "3000": "4cb058da"
+        }
       },
       "koper": {
         "slug": "koper",
         "name": "Koper",
         "hash": "77177cde",
-        "league": "slovenian-prvaliga"
+        "league": "slovenian-prvaliga",
+        "sizes": {
+          "64": "dc9af990",
+          "128": "0ddb80f8",
+          "256": "51d580be",
+          "700": "ec986aad",
+          "1500": "118e266e",
+          "3000": "ad9b740f"
+        }
       },
       "maribor": {
         "slug": "maribor",
         "name": "Maribor",
         "hash": "a8878711",
-        "league": "slovenian-prvaliga"
+        "league": "slovenian-prvaliga",
+        "sizes": {
+          "64": "bca69bae",
+          "128": "fba66fcc",
+          "256": "98cb3bef",
+          "700": "5039b323",
+          "1500": "a94f3fd8",
+          "3000": "b0f1ccac"
+        }
       },
       "mura": {
         "slug": "mura",
         "name": "Mura",
         "hash": "7e7cc4c5",
-        "league": "slovenian-prvaliga"
+        "league": "slovenian-prvaliga",
+        "sizes": {
+          "64": "6909613a",
+          "128": "49d5a8e7",
+          "256": "834e87cc",
+          "700": "2eb02391",
+          "1500": "b3783253",
+          "3000": "fe1edbd3"
+        }
       },
       "olimpija": {
         "slug": "olimpija",
         "name": "Olimpija",
         "hash": "7158dbac",
-        "league": "slovenian-prvaliga"
+        "league": "slovenian-prvaliga",
+        "sizes": {
+          "64": "6821f3df",
+          "128": "3e8af87f",
+          "256": "48c4316e",
+          "700": "ca2858bc",
+          "1500": "7659f1ca",
+          "3000": "4aeaf2e3"
+        }
       },
       "radomlje": {
         "slug": "radomlje",
         "name": "Radomlje",
         "hash": "82b39e79",
-        "league": "slovenian-prvaliga"
+        "league": "slovenian-prvaliga",
+        "sizes": {
+          "64": "94cde965",
+          "128": "03f41f6d",
+          "256": "1dbcf7e7",
+          "700": "f22e7ffa",
+          "1500": "f920e897",
+          "3000": "f5a45f0e"
+        }
       },
       "nk-brinje-grosuplje": {
         "slug": "nk-brinje-grosuplje",
         "name": "NK Brinje Grosuplje",
         "hash": "f5ab1d38",
-        "league": "slovenian-prvaliga"
+        "league": "slovenian-prvaliga",
+        "sizes": {
+          "64": "b786d5a1",
+          "128": "c332ba77",
+          "256": "55cfb38a",
+          "700": "82834c59",
+          "1500": "36a4467c",
+          "3000": "f05bea83"
+        }
       },
       "nafta-1903": {
         "slug": "nafta-1903",
         "name": "Nafta 1903",
         "hash": "a5f61946",
-        "league": "slovenian-prvaliga"
+        "league": "slovenian-prvaliga",
+        "sizes": {
+          "64": "8dd9cc3e",
+          "128": "2989f11e",
+          "256": "87d80c1a",
+          "700": "4012c289",
+          "1500": "7be71c20",
+          "3000": "c6e43f94"
+        }
       },
       "domzale": {
         "slug": "domzale",
         "name": "Domžale",
         "hash": "d82b9f7c",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "4e36ab1a",
+          "128": "fbd17aed",
+          "256": "9214d9b0",
+          "700": "2518fd53",
+          "1500": "ac1f0c2b",
+          "3000": "8221bf08"
+        }
       },
       "gorica": {
         "slug": "gorica",
         "name": "Gorica",
         "hash": "46c38670",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "3ce46c32",
+          "128": "6130d73a",
+          "256": "8afab90e",
+          "700": "04ab5b41",
+          "1500": "32888848",
+          "3000": "f9cae519"
+        }
       },
       "ib-ljubljana": {
         "slug": "ib-ljubljana",
         "name": "IB Ljubljana",
         "hash": "5476860f",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "f1c2f34f",
+          "128": "b1615ccb",
+          "256": "e880f028",
+          "700": "1e9b6e5e",
+          "1500": "2701821f",
+          "3000": "38441b67"
+        }
       },
       "krsko": {
         "slug": "krsko",
         "name": "Krško",
         "hash": "dd6fa21a",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "e2f908ec",
+          "128": "bda5a1c4",
+          "256": "b685e836",
+          "700": "d882ce85",
+          "1500": "b61df4e7",
+          "3000": "15485a96"
+        }
       },
       "primorje": {
         "slug": "primorje",
         "name": "Primorje",
         "hash": "045fc815",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "69deaf02",
+          "128": "c154dbb9",
+          "256": "da1ccebf",
+          "700": "dfb0b18d",
+          "1500": "222b09a7",
+          "3000": "8d68990a"
+        }
       },
       "rudar-velenje": {
         "slug": "rudar-velenje",
         "name": "Rudar Velenje",
         "hash": "d64faabd",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "af41b91a",
+          "128": "625e954b",
+          "256": "62c4c240",
+          "700": "cfb51b3a",
+          "1500": "18cb4404",
+          "3000": "9ca54f52"
+        }
       },
       "tabor": {
         "slug": "tabor",
         "name": "Tabor",
         "hash": "85d91c8d",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "7fda9fb7",
+          "128": "041b2e74",
+          "256": "945217f1",
+          "700": "591a0403",
+          "1500": "7b762193",
+          "3000": "be2dcaee"
+        }
       },
       "nk-bela-krajina": {
         "slug": "nk-bela-krajina",
         "name": "NK Bela Krajina",
         "hash": "cdea27dd",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "e4387f2d",
+          "128": "af2c6cef",
+          "256": "6363116b",
+          "700": "5ebc1fd7",
+          "1500": "cc07bb15",
+          "3000": "4f9126fc"
+        }
       },
       "olimpija-ljubljana-1945": {
         "slug": "olimpija-ljubljana-1945",
@@ -138,157 +298,365 @@
         "slug": "nd-beltinci",
         "league": "slovenian-prvaliga",
         "name": "ND Beltinci",
-        "hash": "c7a72637"
+        "hash": "c7a72637",
+        "sizes": {
+          "64": "140d1839",
+          "128": "5574a359",
+          "256": "ab531b52",
+          "700": "c62bce84",
+          "1500": "9652ba96",
+          "3000": "9f526194"
+        }
       },
       "nk-brezice-1919": {
         "slug": "nk-brezice-1919",
         "league": "slovenian-prvaliga",
         "name": "NK Brežice 1919",
-        "hash": "6dc5b6c8"
+        "hash": "6dc5b6c8",
+        "sizes": {
+          "64": "aca8c912",
+          "128": "2822127c",
+          "256": "850ba8a0",
+          "700": "4d75def4",
+          "1500": "aecddc38",
+          "3000": "ae37a702"
+        }
       },
       "nd-dravinja": {
         "slug": "nd-dravinja",
         "league": "slovenian-prvaliga",
         "name": "ND Dravinja",
-        "hash": "53f02e61"
+        "hash": "53f02e61",
+        "sizes": {
+          "64": "4cd515f7",
+          "128": "b71a2bd1",
+          "256": "6d503f94",
+          "700": "2691c61c",
+          "1500": "dbc74128",
+          "3000": "1d1bdcc4"
+        }
       },
       "nk-jesenice": {
         "slug": "nk-jesenice",
         "league": "slovenian-prvaliga",
         "name": "NK Jesenice",
-        "hash": "55af0a83"
+        "hash": "55af0a83",
+        "sizes": {
+          "64": "d00cc7d4",
+          "128": "c8bf29af",
+          "256": "65fd80d5",
+          "700": "ac33bd07",
+          "1500": "4b7989b5",
+          "3000": "39393033"
+        }
       },
       "nk-krsko-posavje": {
         "slug": "nk-krsko-posavje",
         "league": "slovenian-prvaliga",
         "name": "NK Krško Posavje",
-        "hash": "a2a480ba"
+        "hash": "a2a480ba",
+        "sizes": {
+          "64": "630668a8",
+          "128": "a5a856ee",
+          "256": "ff4fd84d",
+          "700": "6baeb191",
+          "1500": "c8761aa7",
+          "3000": "00a318ed"
+        }
       },
       "nd-slovan": {
         "slug": "nd-slovan",
         "league": "slovenian-prvaliga",
         "name": "ND Slovan",
-        "hash": "95f9facb"
+        "hash": "95f9facb",
+        "sizes": {
+          "64": "cffe3a99",
+          "128": "f87457d7",
+          "256": "88daf7b2",
+          "700": "ceb2c783",
+          "1500": "b1bc16e4",
+          "3000": "cb5f0101"
+        }
       },
       "nk-triglav-kranj": {
         "slug": "nk-triglav-kranj",
         "league": "slovenian-prvaliga",
         "name": "NK Triglav Kranj",
-        "hash": "a4030103"
+        "hash": "a4030103",
+        "sizes": {
+          "64": "2d4c5e1c",
+          "128": "e0a8c791",
+          "256": "1d9375c6",
+          "700": "c6515347",
+          "1500": "e42a61b0",
+          "3000": "26084156"
+        }
       },
       "nk-vrhnika": {
         "slug": "nk-vrhnika",
         "league": "slovenian-prvaliga",
         "name": "NK Vrhnika",
-        "hash": "38d6d8cf"
+        "hash": "38d6d8cf",
+        "sizes": {
+          "64": "a99b752d",
+          "128": "18209ec9",
+          "256": "4ed8b024",
+          "700": "5ddac363",
+          "1500": "b0a7afb3",
+          "3000": "9731bded"
+        }
       },
       "sd-tabor-69": {
         "slug": "sd-tabor-69",
         "league": "slovenian-prvaliga",
         "name": "ŠD Tabor 69",
-        "hash": "f4f93ddc"
+        "hash": "f4f93ddc",
+        "sizes": {
+          "64": "ee6df7a4",
+          "128": "eab9cb99",
+          "256": "332110b1",
+          "700": "89feea14",
+          "1500": "b0667a7b",
+          "3000": "b27c337d"
+        }
       },
       "nk-britof": {
         "slug": "nk-britof",
         "league": "slovenian-prvaliga",
         "name": "NK Britof",
-        "hash": "fd15f003"
+        "hash": "fd15f003",
+        "sizes": {
+          "64": "76f01ea1",
+          "128": "816069eb",
+          "256": "c7eb5a35",
+          "700": "89702f73",
+          "1500": "680e6e62",
+          "3000": "bb5cb0fe"
+        }
       },
       "sd-bukovci": {
         "slug": "sd-bukovci",
         "league": "slovenian-prvaliga",
         "name": "ŠD Bukovci",
-        "hash": "cea328e2"
+        "hash": "cea328e2",
+        "sizes": {
+          "64": "60fdca9a",
+          "128": "728beac9",
+          "256": "c58c9521",
+          "700": "6cdaecc5",
+          "1500": "63728ef6",
+          "3000": "a1e00243"
+        }
       },
       "nk-jadran-hrpelje-kozina": {
         "slug": "nk-jadran-hrpelje-kozina",
         "league": "slovenian-prvaliga",
         "name": "NK Jadran Hrpelje-Kozina",
-        "hash": "ef30b551"
+        "hash": "ef30b551",
+        "sizes": {
+          "64": "fc35fb76",
+          "128": "c7262665",
+          "256": "a076dd94",
+          "700": "cdfd6039",
+          "1500": "0b64579a",
+          "3000": "a045c21a"
+        }
       },
       "nk-cankova": {
         "slug": "nk-cankova",
         "league": "slovenian-prvaliga",
         "name": "NK Cankova",
-        "hash": "e648c29f"
+        "hash": "e648c29f",
+        "sizes": {
+          "64": "b97e2710",
+          "128": "cdb9449c",
+          "256": "b0470f97",
+          "700": "d735122b",
+          "1500": "0e3da46f",
+          "3000": "d9fb1950"
+        }
       },
       "nk-dravograd": {
         "slug": "nk-dravograd",
         "league": "slovenian-prvaliga",
         "name": "NK Dravograd",
-        "hash": "47cbe558"
+        "hash": "47cbe558",
+        "sizes": {
+          "64": "7bcb8028",
+          "128": "d3c62ca7",
+          "256": "35e12c66",
+          "700": "5f338290",
+          "1500": "0b0307f5",
+          "3000": "5c0f1dd1"
+        }
       },
       "nk-sencur": {
         "slug": "nk-sencur",
         "league": "slovenian-prvaliga",
         "name": "NK Šenčur",
-        "hash": "17bd36eb"
+        "hash": "17bd36eb",
+        "sizes": {
+          "64": "7ed4188c",
+          "128": "58220a2a",
+          "256": "c71dd14d",
+          "700": "c61fcdea",
+          "1500": "fbac2149",
+          "3000": "316b8c29"
+        }
       },
       "nk-vipava": {
         "slug": "nk-vipava",
         "league": "slovenian-prvaliga",
         "name": "NK Vipava",
-        "hash": "d6e6fa06"
+        "hash": "d6e6fa06",
+        "sizes": {
+          "64": "9879f511",
+          "128": "b8a3bc80",
+          "256": "0ae2cbcc",
+          "700": "15e5b869",
+          "1500": "444cee9f",
+          "3000": "40270644"
+        }
       },
       "nk-ankaran": {
         "slug": "nk-ankaran",
         "league": "slovenian-prvaliga",
         "name": "NK Ankaran",
-        "hash": "d9ef26e1"
+        "hash": "d9ef26e1",
+        "sizes": {
+          "64": "cd2cfd4b",
+          "128": "431ab5dd",
+          "256": "b50ab902",
+          "700": "e222cc5e",
+          "1500": "def86f8b",
+          "3000": "f93778ee"
+        }
       },
       "nk-goricanka": {
         "slug": "nk-goricanka",
         "league": "slovenian-prvaliga",
         "name": "NK Goričanka",
-        "hash": "1f35e52b"
+        "hash": "1f35e52b",
+        "sizes": {
+          "64": "d846974a",
+          "128": "365e704b",
+          "256": "02e9a8ca",
+          "700": "93fda009",
+          "1500": "edba8e5e",
+          "3000": "c990498c"
+        }
       },
       "sd-gorisnica": {
         "slug": "sd-gorisnica",
         "league": "slovenian-prvaliga",
         "name": "ŠD Gorišnica",
-        "hash": "df22bd37"
+        "hash": "df22bd37",
+        "sizes": {
+          "64": "3855c430",
+          "128": "e126714a",
+          "256": "8175e850",
+          "700": "6505d3a1",
+          "1500": "1d9a3cd5",
+          "3000": "985037f0"
+        }
       },
       "nk-grad": {
         "slug": "nk-grad",
         "league": "slovenian-prvaliga",
         "name": "NK Grad",
-        "hash": "eaea44a5"
+        "hash": "eaea44a5",
+        "sizes": {
+          "64": "9171f904",
+          "128": "d7fea82e",
+          "256": "e9b08549",
+          "700": "927cf456",
+          "1500": "55ca6c69",
+          "3000": "d7a03f0e"
+        }
       },
       "nk-rogaska": {
         "slug": "nk-rogaska",
         "league": "slovenian-prvaliga",
         "name": "NK Rogaška",
-        "hash": "73c3f28b"
+        "hash": "73c3f28b",
+        "sizes": {
+          "64": "1a9f5a22",
+          "128": "306b1ffb",
+          "256": "b26b0b39",
+          "700": "90396184",
+          "1500": "dc9ed2d6",
+          "3000": "c257cc28"
+        }
       },
       "sd-grajena": {
         "slug": "sd-grajena",
         "league": "slovenian-prvaliga",
         "name": "ŠD Grajena",
-        "hash": "025ed270"
+        "hash": "025ed270",
+        "sizes": {
+          "64": "57b1a45f",
+          "128": "d3de8a31",
+          "256": "f7e134e0",
+          "700": "12cec4f9",
+          "1500": "d071af1b",
+          "3000": "6d7728e5"
+        }
       },
       "sd-hajdose": {
         "slug": "sd-hajdose",
         "league": "slovenian-prvaliga",
         "name": "ŠD Hajdoše",
-        "hash": "13b4abbb"
+        "hash": "13b4abbb",
+        "sizes": {
+          "64": "0c1da58a",
+          "128": "f426f661",
+          "256": "d38a99a1",
+          "700": "c58cfe69",
+          "1500": "e31dc966",
+          "3000": "11266ce8"
+        }
       },
       "nk-kresnice": {
         "slug": "nk-kresnice",
         "league": "slovenian-prvaliga",
         "name": "NK Kresnice",
-        "hash": "1d1241b2"
+        "hash": "1d1241b2",
+        "sizes": {
+          "64": "5013fc7c",
+          "128": "45f6e722",
+          "256": "9c9ceb5d",
+          "700": "66d5efd1",
+          "1500": "fc35ce49",
+          "3000": "5fc465f5"
+        }
       },
       "nk-podvinci": {
         "slug": "nk-podvinci",
         "league": "slovenian-prvaliga",
         "name": "NK Podvinci",
-        "hash": "8ceac4a5"
+        "hash": "8ceac4a5",
+        "sizes": {
+          "64": "ba14b7c7",
+          "128": "39249745",
+          "256": "80655380",
+          "700": "67ecedcc",
+          "1500": "8aa6b829",
+          "3000": "573aab44"
+        }
       },
       "nk-ihan": {
         "slug": "nk-ihan",
         "league": "slovenian-prvaliga",
         "name": "NK Ihan",
-        "hash": "8e99d241"
+        "hash": "8e99d241",
+        "sizes": {
+          "64": "7d23e103",
+          "128": "6ad3b368",
+          "256": "61b40201",
+          "700": "b73d75f3",
+          "1500": "ab42b133",
+          "3000": "a5db1bcf"
+        }
       }
     }
   }

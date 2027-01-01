@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "rwanda",
     "iso2": "RW",
@@ -11,7 +11,15 @@
         "slug": "rwanda-national-team",
         "name": "Rwanda National Team",
         "hash": "4c662ba5",
-        "code": "RW"
+        "code": "RW",
+        "sizes": {
+          "64": "6ca2d48a",
+          "128": "90414fca",
+          "256": "3c63ead9",
+          "700": "ba574697",
+          "1500": "faf0b4b5",
+          "3000": "332419bf"
+        }
       }
     },
     "clubs": {}

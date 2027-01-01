@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-27T16:20:25.369Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "saudi-arabia",
     "iso2": "SA",
@@ -11,27 +11,67 @@
         "slug": "saudi-professional-league",
         "name": "Saudi Professional League",
         "hash": "59d5c8af",
-        "code": "SA"
+        "code": "SA",
+        "sizes": {
+          "64": "3782fc6b",
+          "128": "4790cf40",
+          "256": "45514c83",
+          "700": "e9614afb",
+          "1500": "49a229c2",
+          "3000": "6d20e4ab"
+        }
       },
       "saudi-arabia-national-team": {
         "slug": "saudi-arabia-national-team",
         "name": "Saudi Arabia National Team",
-        "hash": "8792787c"
+        "hash": "8792787c",
+        "sizes": {
+          "64": "82394069",
+          "128": "755c7b9f",
+          "256": "c25f1a8d",
+          "700": "dd90336c",
+          "1500": "ea57e41d",
+          "3000": "487d2f48"
+        }
       },
       "saudi-arabian-football-federation": {
         "slug": "saudi-arabian-football-federation",
         "name": "Saudi Arabian Football Federation",
-        "hash": "ba3fe8e8"
+        "hash": "ba3fe8e8",
+        "sizes": {
+          "64": "843ed874",
+          "128": "b7e88170",
+          "256": "3ef614f3",
+          "700": "7e442843",
+          "1500": "a92025fc",
+          "3000": "5cd2bdf7"
+        }
       },
       "saudi-first-division-league": {
         "slug": "saudi-first-division-league",
         "name": "Saudi First Division League SDL",
-        "hash": "ebe12da1"
+        "hash": "ebe12da1",
+        "sizes": {
+          "64": "b2fb9e98",
+          "128": "23de12aa",
+          "256": "aefb35f5",
+          "700": "d6837c9d",
+          "1500": "58e33b5a",
+          "3000": "dc9f205e"
+        }
       },
       "saudi-super-cup": {
         "slug": "saudi-super-cup",
         "name": "Saudi Super Cup",
-        "hash": "b6e2868f"
+        "hash": "b6e2868f",
+        "sizes": {
+          "64": "74f6b8e9",
+          "128": "aa99ee01",
+          "256": "ab44aa51",
+          "700": "4bf91a60",
+          "1500": "5b1653ee",
+          "3000": "fd4a3e64"
+        }
       }
     },
     "clubs": {
@@ -39,181 +79,421 @@
         "slug": "al-ittihad",
         "name": "Al Ittihad",
         "hash": "5f9bf4f3",
-        "league": "saudi-professional-league"
+        "league": "saudi-professional-league",
+        "sizes": {
+          "64": "05cfcb54",
+          "128": "777b60fd",
+          "256": "9a2895c9",
+          "700": "31cfeda9",
+          "1500": "ae53b0c3",
+          "3000": "a7feedbf"
+        }
       },
       "al-hilal": {
         "slug": "al-hilal",
         "name": "Al Hilal",
         "hash": "b6fdc2c0",
-        "league": "saudi-professional-league"
+        "league": "saudi-professional-league",
+        "sizes": {
+          "64": "73220328",
+          "128": "d3831371",
+          "256": "fc7a4d70",
+          "700": "8048d91c",
+          "1500": "9d518dfc",
+          "3000": "c368cbe3"
+        }
       },
       "al-qadsiah": {
         "slug": "al-qadsiah",
         "name": "Al Qadsiah",
         "hash": "bebce4f2",
-        "league": "saudi-professional-league"
+        "league": "saudi-professional-league",
+        "sizes": {
+          "64": "9cb5f29b",
+          "128": "20cee62c",
+          "256": "8c500f16",
+          "700": "e7233df3",
+          "1500": "f5814af8",
+          "3000": "d583d6fc"
+        }
       },
       "al-nassr": {
         "slug": "al-nassr",
         "name": "Al Nassr",
         "hash": "1de248ec",
-        "league": "saudi-professional-league"
+        "league": "saudi-professional-league",
+        "sizes": {
+          "64": "2c5f9df2",
+          "128": "36822ee4",
+          "256": "7e60a8fc",
+          "700": "364981c5",
+          "1500": "7d38170c",
+          "3000": "ad06930e"
+        }
       },
       "al-ahli": {
         "slug": "al-ahli",
         "name": "Al Ahli",
         "hash": "9f39d0c0",
-        "league": "saudi-professional-league"
+        "league": "saudi-professional-league",
+        "sizes": {
+          "64": "b9715596",
+          "128": "888e4da0",
+          "256": "4a088ea9",
+          "700": "9c18364c",
+          "1500": "9ebe7c40",
+          "3000": "a41ca9c8"
+        }
       },
       "al-shabab": {
         "slug": "al-shabab",
         "name": "Al Shabab",
         "hash": "89785fab",
-        "league": "saudi-professional-league"
+        "league": "saudi-professional-league",
+        "sizes": {
+          "64": "15ea532f",
+          "128": "1a420f1f",
+          "256": "c92515de",
+          "700": "4c04159a",
+          "1500": "787733e5",
+          "3000": "f1f131c8"
+        }
       },
       "al-hazem": {
         "slug": "al-hazem",
         "name": "Al Hazem",
         "hash": "f605867c",
-        "league": "saudi-professional-league"
+        "league": "saudi-professional-league",
+        "sizes": {
+          "64": "e7d4b56e",
+          "128": "beaac514",
+          "256": "ab7378f4",
+          "700": "8784f1be",
+          "1500": "0765ab77",
+          "3000": "bfb388a0"
+        }
       },
       "al-ettifaq": {
         "slug": "al-ettifaq",
         "name": "Al Ettifaq",
         "hash": "359bd346",
-        "league": "saudi-professional-league"
+        "league": "saudi-professional-league",
+        "sizes": {
+          "64": "2cafe425",
+          "128": "cdc11ae3",
+          "256": "012ffc39",
+          "700": "1f627905",
+          "1500": "16bb0f42",
+          "3000": "e2efb7b7"
+        }
       },
       "al-taawoun": {
         "slug": "al-taawoun",
         "name": "Al Taawoun",
         "hash": "f0fed438",
-        "league": "saudi-professional-league"
+        "league": "saudi-professional-league",
+        "sizes": {
+          "64": "8da23d6c",
+          "128": "f6fd98b0",
+          "256": "ddaee130",
+          "700": "c11d8a24",
+          "1500": "460b6b0d",
+          "3000": "650b9325"
+        }
       },
       "al-riyadh": {
         "slug": "al-riyadh",
         "name": "Al Riyadh",
         "hash": "cb677893",
-        "league": "saudi-professional-league"
+        "league": "saudi-professional-league",
+        "sizes": {
+          "64": "b8a5c549",
+          "128": "d7fc92b6",
+          "256": "3d0f075b",
+          "700": "0ea025b0",
+          "1500": "23cd4476",
+          "3000": "f98394c4"
+        }
       },
       "al-khaleej": {
         "slug": "al-khaleej",
         "name": "Al Khaleej",
         "hash": "4c2a4215",
-        "league": "saudi-professional-league"
+        "league": "saudi-professional-league",
+        "sizes": {
+          "64": "0091fd1f",
+          "128": "219f5069",
+          "256": "79da44d6",
+          "700": "932cadb5",
+          "1500": "84d09b44",
+          "3000": "a96e9176"
+        }
       },
       "diriyah-club": {
         "slug": "diriyah-club",
         "name": "Diriyah Club",
         "hash": "58bc9fa5",
-        "league": "saudi-professional-league"
+        "league": "saudi-professional-league",
+        "sizes": {
+          "64": "0963a6a1",
+          "128": "649c7803",
+          "256": "78f22d14",
+          "700": "b0257de5",
+          "1500": "8eee2780",
+          "3000": "141d9122"
+        }
       },
       "al-kholood": {
         "slug": "al-kholood",
         "name": "Al-Kholood",
         "hash": "2a7655e0",
-        "league": "saudi-professional-league"
+        "league": "saudi-professional-league",
+        "sizes": {
+          "64": "d4a2b01c",
+          "128": "bd2b7d9e",
+          "256": "fe801b7f",
+          "700": "f0409d13",
+          "1500": "d2da1203",
+          "3000": "0bc5bcaa"
+        }
       },
       "al-fateh": {
         "slug": "al-fateh",
         "name": "Al Fateh",
         "hash": "0371bf14",
-        "league": "saudi-professional-league"
+        "league": "saudi-professional-league",
+        "sizes": {
+          "64": "23ca7aaf",
+          "128": "8b416db5",
+          "256": "fe613f47",
+          "700": "b11be857",
+          "1500": "59fd10b7",
+          "3000": "a5992875"
+        }
       },
       "al-fayha": {
         "slug": "al-fayha",
         "name": "Al Fayha",
         "hash": "f562bfb8",
-        "league": "saudi-professional-league"
+        "league": "saudi-professional-league",
+        "sizes": {
+          "64": "3d363a87",
+          "128": "a78b332d",
+          "256": "53f2bd24",
+          "700": "f6910ac8",
+          "1500": "4cf4d38a",
+          "3000": "98c8fd5f"
+        }
       },
       "neom": {
         "slug": "neom",
         "name": "Neom SC",
         "hash": "b727e665",
-        "league": "saudi-professional-league"
+        "league": "saudi-professional-league",
+        "sizes": {
+          "64": "90489fde",
+          "128": "369d6acb",
+          "256": "a83a3811",
+          "700": "e12ff709",
+          "1500": "134c3889",
+          "3000": "9df6ad0c"
+        }
       },
       "abha": {
         "slug": "abha",
         "name": "Abha",
         "hash": "92247913",
-        "league": "saudi-professional-league"
+        "league": "saudi-professional-league",
+        "sizes": {
+          "64": "bf1e29a6",
+          "128": "7320d58d",
+          "256": "e9f77104",
+          "700": "a2073a4b",
+          "1500": "fad4548e",
+          "3000": "f06cb0bb"
+        }
       },
       "al-faisaly-fc": {
         "slug": "al-faisaly-fc",
         "name": "Al-Faisaly FC",
         "hash": "0e97f2c3",
-        "league": "saudi-professional-league"
+        "league": "saudi-professional-league",
+        "sizes": {
+          "64": "de240729",
+          "128": "caddec2e",
+          "256": "43f1e474",
+          "700": "c6cc376c",
+          "1500": "caaacb78",
+          "3000": "2bbdd2b7"
+        }
       },
       "al-batin": {
         "slug": "al-batin",
         "name": "Al Batin",
         "hash": "7c9bb06f",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "38140a13",
+          "128": "f87596b0",
+          "256": "feb601d8",
+          "700": "326bd5a2",
+          "1500": "c6e77c50",
+          "3000": "ea006552"
+        }
       },
       "al-najma": {
         "slug": "al-najma",
         "name": "Al Najma",
         "hash": "84f13cf4",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "81b003c0",
+          "128": "0e2b8b31",
+          "256": "eb3af8cf",
+          "700": "f5110c87",
+          "1500": "c660028f",
+          "3000": "3389a90f"
+        }
       },
       "damac": {
         "slug": "damac",
         "name": "Damac",
         "hash": "71e723ac",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "280d7973",
+          "128": "1b600c6d",
+          "256": "4f5ef074",
+          "700": "7dc599c7",
+          "1500": "06ea9eb3",
+          "3000": "cef0a29a"
+        }
       },
       "al-wehda": {
         "slug": "al-wehda",
         "name": "Al Wehda",
         "hash": "5afa7cda",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "81a5b5c0",
+          "128": "7f84c55f",
+          "256": "136e4da4",
+          "700": "6b873c66",
+          "1500": "23f61213",
+          "3000": "5d515db5"
+        }
       },
       "al-orobah": {
         "slug": "al-orobah",
         "name": "Al Orobah",
         "hash": "62d4f47a",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "7c4c58f6",
+          "128": "ec7d810a",
+          "256": "f41f4762",
+          "700": "4cb8e99d",
+          "1500": "8886713a",
+          "3000": "080d4a0f"
+        }
       },
       "al-okhdood": {
         "slug": "al-okhdood",
         "name": "Al Okhdood",
         "hash": "f9705de9",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "c8539e9b",
+          "128": "0a3baca6",
+          "256": "ee597d67",
+          "700": "9f91e485",
+          "1500": "5efdc168",
+          "3000": "7627392b"
+        }
       },
       "al-raed": {
         "slug": "al-raed",
         "name": "Al Raed",
         "hash": "aafb359e",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "118998a8",
+          "128": "014465a3",
+          "256": "fec6fb4b",
+          "700": "bbe0ee70",
+          "1500": "95a531e5",
+          "3000": "38c69a73"
+        }
       },
       "al-ula": {
         "slug": "al-ula",
         "name": "Al Ula",
         "hash": "6bcdf1b8",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "8ddc8d44",
+          "128": "eb861d6f",
+          "256": "bf0c2e10",
+          "700": "0ee0f29a",
+          "1500": "7197f09c",
+          "3000": "9a40cf63"
+        }
       },
       "al-jabalain": {
         "slug": "al-jabalain",
         "name": "Al Jabalain",
         "hash": "53f84444",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "50775176",
+          "128": "d5f09462",
+          "256": "c4e3bddc",
+          "700": "8506a4c9",
+          "1500": "a06c3008",
+          "3000": "cdc56814"
+        }
       },
       "al-bukayriyah": {
         "slug": "al-bukayriyah",
         "name": "Al Bukayriyah",
         "hash": "5312df18",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "8818498c",
+          "128": "77767aed",
+          "256": "cd397f65",
+          "700": "afea3adf",
+          "1500": "e7f43cbb",
+          "3000": "ebc408dd"
+        }
       },
       "al-jandal": {
         "slug": "al-jandal",
         "name": "Al Jandal",
         "hash": "faf080c6",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "a1377fd0",
+          "128": "0f40630f",
+          "256": "82ba91ce",
+          "700": "57ae89b7",
+          "1500": "612f5bfc",
+          "3000": "cc6a7438"
+        }
       },
       "al-arabi": {
         "slug": "al-arabi",
         "name": "Al Arabi",
         "hash": "0484f365",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "b4c4deb3",
+          "128": "6ac90bb1",
+          "256": "8054706a",
+          "700": "d6e0da56",
+          "1500": "6c006457",
+          "3000": "c0261724"
+        }
       }
     }
   }

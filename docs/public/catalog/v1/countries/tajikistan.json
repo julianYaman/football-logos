@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "tajikistan",
     "iso2": "TJ",
@@ -11,7 +11,15 @@
         "slug": "tajikistan-national-team",
         "name": "Tajikistan National Team",
         "hash": "6a9a84db",
-        "code": "TJ"
+        "code": "TJ",
+        "sizes": {
+          "64": "3f9f79b0",
+          "128": "d8877af9",
+          "256": "55c3c0cb",
+          "700": "8f9f68b0",
+          "1500": "cad572ce",
+          "3000": "d3fc4727"
+        }
       }
     },
     "clubs": {}

@@ -2,15 +2,18 @@ export type LogoKind = "club" | "league";
 
 export type LogoResolveCode = "INVALID" | "NOT_FOUND" | "AMBIGUOUS";
 
+export type SourceSize = 64 | 128 | 256 | 512 | 700 | 1500 | 3000;
 export type LogoStyle = "black-monochrome" | "white-monochrome" | "gold" | "silver" | "neon" | "rainbow" | "metallic";
 export type LogoVariant = {
   pagePath: string;
   style: LogoStyle;
   hash: string;
+  sizes?: Partial<Record<SourceSize, string>>;
 };
 
 export type LookupInput = {
   country: string;
+  sourceSize?: SourceSize;
   variant?: LogoVariant;
   club?: string | null;
 };
@@ -19,6 +22,7 @@ export type ClubRecord = {
   slug: string;
   name: string;
   hash: string;
+  sizes?: LogoVariant["sizes"];
   league: string;
 };
 
@@ -26,6 +30,7 @@ export type LeagueRecord = {
   slug: string;
   name: string;
   hash: string;
+  sizes?: LogoVariant["sizes"];
   code?: string;
 };
 

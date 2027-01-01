@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "north-macedonia",
     "iso2": "MK",
@@ -61,7 +61,15 @@
         "slug": "shkendija",
         "name": "Shkëndija",
         "hash": "96cbf401",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "42b82755",
+          "128": "fd67480a",
+          "256": "eaa39290",
+          "700": "81ea6d1a",
+          "1500": "9f15ae64",
+          "3000": "5b72f398"
+        }
       },
       "shkupi": {
         "slug": "shkupi",

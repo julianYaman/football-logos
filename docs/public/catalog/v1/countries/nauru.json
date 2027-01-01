@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "nauru",
     "iso2": "NR",
@@ -11,7 +11,15 @@
         "slug": "nauru-national-team",
         "name": "Nauru National Team",
         "hash": "8843fcf3",
-        "code": "NR"
+        "code": "NR",
+        "sizes": {
+          "64": "ff6acdcb",
+          "128": "16e3a677",
+          "256": "4a28a68d",
+          "700": "d4394c3c",
+          "1500": "aeb6e6e1",
+          "3000": "266ffbf5"
+        }
       }
     },
     "clubs": {}

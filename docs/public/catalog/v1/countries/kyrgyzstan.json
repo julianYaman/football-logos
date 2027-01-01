@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "kyrgyzstan",
     "iso2": "KG",
@@ -11,7 +11,15 @@
         "slug": "kyrgyzstan-national-team",
         "name": "Kyrgyzstan National Team",
         "hash": "8c166810",
-        "code": "KG"
+        "code": "KG",
+        "sizes": {
+          "64": "55ad948d",
+          "128": "486c912b",
+          "256": "5b894542",
+          "700": "bf1f1d8f",
+          "1500": "a7837023",
+          "3000": "42c3b075"
+        }
       }
     },
     "clubs": {}

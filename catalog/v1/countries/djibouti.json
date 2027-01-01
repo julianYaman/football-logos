@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "djibouti",
     "iso2": "DJ",
@@ -11,7 +11,15 @@
         "slug": "djibouti-national-team",
         "name": "Djibouti National Team",
         "hash": "e6a3b808",
-        "code": "DJ"
+        "code": "DJ",
+        "sizes": {
+          "64": "8231c38d",
+          "128": "f1cca008",
+          "256": "c1ea248a",
+          "700": "0b0fd509",
+          "1500": "87ad77f4",
+          "3000": "5e530ec9"
+        }
       }
     },
     "clubs": {}

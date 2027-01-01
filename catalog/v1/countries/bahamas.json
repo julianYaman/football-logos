@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "bahamas",
     "iso2": "BS",
@@ -11,7 +11,15 @@
         "slug": "bahamas-national-team",
         "name": "Bahamas National Team",
         "hash": "242e8a3c",
-        "code": "BS"
+        "code": "BS",
+        "sizes": {
+          "64": "977b0693",
+          "128": "268caa3c",
+          "256": "f6215f28",
+          "700": "dcd20826",
+          "1500": "59c6135e",
+          "3000": "a4b29ff1"
+        }
       }
     },
     "clubs": {}

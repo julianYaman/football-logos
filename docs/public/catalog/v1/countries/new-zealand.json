@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "new-zealand",
     "iso2": "NZ",
@@ -11,12 +11,28 @@
         "slug": "new-zealand-national-league",
         "name": "New Zealand National League",
         "hash": "b0486d7c",
-        "code": "NZ"
+        "code": "NZ",
+        "sizes": {
+          "64": "92dd19b6",
+          "128": "a025aa98",
+          "256": "858b8baf",
+          "700": "0dab4821",
+          "1500": "2ae8afa9",
+          "3000": "a8bc9604"
+        }
       },
       "new-zealand-national-team": {
         "slug": "new-zealand-national-team",
         "name": "New Zealand National Team",
-        "hash": "b85989ee"
+        "hash": "b85989ee",
+        "sizes": {
+          "64": "ba0e48ec",
+          "128": "c6ff9db9",
+          "256": "85d442f4",
+          "700": "9c5d5412",
+          "1500": "8d95187f",
+          "3000": "ce579240"
+        }
       }
     },
     "clubs": {
@@ -24,67 +40,155 @@
         "slug": "wellington-olympic",
         "name": "Wellington Olympic",
         "hash": "b75e7f00",
-        "league": "new-zealand-national-league"
+        "league": "new-zealand-national-league",
+        "sizes": {
+          "64": "ef282ad7",
+          "128": "b0c4dce7",
+          "256": "517d9306",
+          "700": "f9a3d7b2",
+          "1500": "51abbbb0",
+          "3000": "7f5c09ed"
+        }
       },
       "auckland-city-fc": {
         "slug": "auckland-city-fc",
         "name": "Auckland City FC",
         "hash": "28f6d4ad",
-        "league": "new-zealand-national-league"
+        "league": "new-zealand-national-league",
+        "sizes": {
+          "64": "e0fc74d1",
+          "128": "2e1ecfbf",
+          "256": "1a4b5d24",
+          "700": "ce0bf486",
+          "1500": "1bdf2b02",
+          "3000": "0926aa20"
+        }
       },
       "miramar-rangers": {
         "slug": "miramar-rangers",
         "name": "Miramar Rangers",
         "hash": "c8bc357a",
-        "league": "new-zealand-national-league"
+        "league": "new-zealand-national-league",
+        "sizes": {
+          "64": "eea66052",
+          "128": "8906ecd5",
+          "256": "97fc2883",
+          "700": "c930e9b7",
+          "1500": "2a77bdcf",
+          "3000": "d218a5e6"
+        }
       },
       "western-springs-afc": {
         "slug": "western-springs-afc",
         "name": "Western Springs AFC",
         "hash": "fa88dccf",
-        "league": "new-zealand-national-league"
+        "league": "new-zealand-national-league",
+        "sizes": {
+          "64": "0c20ef1f",
+          "128": "9f514327",
+          "256": "52be6450",
+          "700": "a0cd1d32",
+          "1500": "53f76fda",
+          "3000": "8da2e927"
+        }
       },
       "birkenhead-united": {
         "slug": "birkenhead-united",
         "name": "Birkenhead United",
         "hash": "78c901bb",
-        "league": "new-zealand-national-league"
+        "league": "new-zealand-national-league",
+        "sizes": {
+          "64": "ae17d5a8",
+          "128": "78ef9dbc",
+          "256": "469c9739",
+          "700": "8825e449",
+          "1500": "c07a5ee3",
+          "3000": "6f0b0a0a"
+        }
       },
       "christchurch-united": {
         "slug": "christchurch-united",
         "name": "Christchurch United",
         "hash": "b7e4bd6e",
-        "league": "new-zealand-national-league"
+        "league": "new-zealand-national-league",
+        "sizes": {
+          "64": "3c16b035",
+          "128": "5e523e2d",
+          "256": "b895f7c3",
+          "700": "ca76d657",
+          "1500": "139500fc",
+          "3000": "10fd1832"
+        }
       },
       "western-suburbs-fc": {
         "slug": "western-suburbs-fc",
         "name": "Western Suburbs FC",
         "hash": "8f00ba50",
-        "league": "new-zealand-national-league"
+        "league": "new-zealand-national-league",
+        "sizes": {
+          "64": "d1d844e0",
+          "128": "d1c26ada",
+          "256": "d96694fc",
+          "700": "aedf19b2",
+          "1500": "3049169e",
+          "3000": "efb46c57"
+        }
       },
       "auckland-united-fc": {
         "slug": "auckland-united-fc",
         "name": "Auckland United FC",
         "hash": "b35ee8c5",
-        "league": "new-zealand-national-league"
+        "league": "new-zealand-national-league",
+        "sizes": {
+          "64": "f5333906",
+          "128": "c5a4c0ec",
+          "256": "1d558a87",
+          "700": "bd1eba95",
+          "1500": "8e140364",
+          "3000": "ecdad993"
+        }
       },
       "coastal-spirit": {
         "slug": "coastal-spirit",
         "name": "Coastal Spirit",
         "hash": "e0ace235",
-        "league": "new-zealand-national-league"
+        "league": "new-zealand-national-league",
+        "sizes": {
+          "64": "f3287088",
+          "128": "9d6bd767",
+          "256": "63368924",
+          "700": "7e5f2755",
+          "1500": "c3ea6886",
+          "3000": "c6648e04"
+        }
       },
       "auckland-fc": {
         "slug": "auckland-fc",
         "name": "Auckland FC",
         "hash": "a671f569",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "0814647e",
+          "128": "93f91934",
+          "256": "a1055db9",
+          "700": "865643af",
+          "1500": "d1ba9798",
+          "3000": "7e1d2fad"
+        }
       },
       "wellington-phoenix": {
         "slug": "wellington-phoenix",
         "name": "Wellington Phoenix FC",
         "hash": "9823ac7a",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "33302699",
+          "128": "f664502a",
+          "256": "c68759f2",
+          "700": "7cef0f9f",
+          "1500": "777f1c2b",
+          "3000": "c0134e9a"
+        }
       }
     }
   }

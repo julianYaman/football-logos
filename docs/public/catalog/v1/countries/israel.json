@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "israel",
     "iso2": "IL",
@@ -11,12 +11,28 @@
         "slug": "israeli-premier-league",
         "name": "Israeli Premier League",
         "hash": "ad630dd2",
-        "code": "IL"
+        "code": "IL",
+        "sizes": {
+          "64": "3d06f04a",
+          "128": "4d333667",
+          "256": "cfc5e55e",
+          "700": "1f6e48a5",
+          "1500": "98ebfc56",
+          "3000": "58a2af43"
+        }
       },
       "israel-national-team": {
         "slug": "israel-national-team",
         "name": "Israel National Team",
-        "hash": "0760da24"
+        "hash": "0760da24",
+        "sizes": {
+          "64": "2edf76a3",
+          "128": "9822fd43",
+          "256": "d8639826",
+          "700": "7b2c6d71",
+          "1500": "a02a42ed",
+          "3000": "cd8390f2"
+        }
       }
     },
     "clubs": {
@@ -24,145 +40,337 @@
         "slug": "beitar-jerusalem",
         "name": "Beitar Jerusalem",
         "hash": "b2de3cf8",
-        "league": "israeli-premier-league"
+        "league": "israeli-premier-league",
+        "sizes": {
+          "64": "63b3e7c7",
+          "128": "8abc825a",
+          "256": "37825676",
+          "700": "7acf9d1f",
+          "1500": "1a40d35a",
+          "3000": "09d09259"
+        }
       },
       "bnei-sakhnin": {
         "slug": "bnei-sakhnin",
         "name": "Bnei Sakhnin",
         "hash": "0e1cc9cd",
-        "league": "israeli-premier-league"
+        "league": "israeli-premier-league",
+        "sizes": {
+          "64": "66befacb",
+          "128": "b06814b7",
+          "256": "34ead8e7",
+          "700": "70b95774",
+          "1500": "059bb176",
+          "3000": "1eb10334"
+        }
       },
       "hapoel-beer-sheva": {
         "slug": "hapoel-beer-sheva",
         "name": "Hapoel Be&#39;er Sheva",
         "hash": "cc4ba5c4",
-        "league": "israeli-premier-league"
+        "league": "israeli-premier-league",
+        "sizes": {
+          "64": "af3b2799",
+          "128": "6aad18ed",
+          "256": "fd4d9b31",
+          "700": "0f38d693",
+          "1500": "f7af9d44",
+          "3000": "bc0f2aaa"
+        }
       },
       "hapoel-haifa": {
         "slug": "hapoel-haifa",
         "name": "Hapoel Haifa",
         "hash": "b2c8a8a1",
-        "league": "israeli-premier-league"
+        "league": "israeli-premier-league",
+        "sizes": {
+          "64": "5945fb00",
+          "128": "46bfc5ef",
+          "256": "9c75d0f1",
+          "700": "bfa3b4c0",
+          "1500": "1014c035",
+          "3000": "167a54f6"
+        }
       },
       "hapoel-kiryat-shmona": {
         "slug": "hapoel-kiryat-shmona",
         "name": "Hapoel Kiryat Shmona",
         "hash": "b1eb3fc5",
-        "league": "israeli-premier-league"
+        "league": "israeli-premier-league",
+        "sizes": {
+          "64": "27696662",
+          "128": "830c1d6c",
+          "256": "17611be4",
+          "700": "f2940169",
+          "1500": "7d4110a5",
+          "3000": "bed7d8fb"
+        }
       },
       "hapoel-petah-tikva": {
         "slug": "hapoel-petah-tikva",
         "name": "Hapoel Petah Tikva",
         "hash": "ff082e38",
-        "league": "israeli-premier-league"
+        "league": "israeli-premier-league",
+        "sizes": {
+          "64": "5acbf8c1",
+          "128": "cf6af913",
+          "256": "98489323",
+          "700": "f1c6d393",
+          "1500": "4ec4d4a1",
+          "3000": "775abc7e"
+        }
       },
       "hapoel-ramat-gan": {
         "slug": "hapoel-ramat-gan",
         "name": "Hapoel Ramat Gan Givatayim",
         "hash": "9fa7ca5d",
-        "league": "israeli-premier-league"
+        "league": "israeli-premier-league",
+        "sizes": {
+          "64": "ac342773",
+          "128": "d4713479",
+          "256": "b0c12107",
+          "700": "44a5cece",
+          "1500": "b21af54b",
+          "3000": "f308c2db"
+        }
       },
       "hapoel-tel-aviv": {
         "slug": "hapoel-tel-aviv",
         "name": "Hapoel Tel Aviv",
         "hash": "8abb4c6c",
-        "league": "israeli-premier-league"
+        "league": "israeli-premier-league",
+        "sizes": {
+          "64": "aaea4064",
+          "128": "beb2e129",
+          "256": "39ee1605",
+          "700": "b857b2c4",
+          "1500": "21bb0fa5",
+          "3000": "ff39fa03"
+        }
       },
       "hapoel-jerusalem": {
         "slug": "hapoel-jerusalem",
         "name": "Hapoel Jerusalem",
         "hash": "26a790d8",
-        "league": "israeli-premier-league"
+        "league": "israeli-premier-league",
+        "sizes": {
+          "64": "d9582606",
+          "128": "e0536e37",
+          "256": "f57b351b",
+          "700": "41a5c0e7",
+          "1500": "4539848e",
+          "3000": "d9fb4e8d"
+        }
       },
       "ironi-tiberias": {
         "slug": "ironi-tiberias",
         "name": "Ironi Tiberias",
         "hash": "10df4b5f",
-        "league": "israeli-premier-league"
+        "league": "israeli-premier-league",
+        "sizes": {
+          "64": "bc6171ce",
+          "128": "33fc6ccd",
+          "256": "8ef7a6a3",
+          "700": "4caea7ed",
+          "1500": "4d331396",
+          "3000": "40a04b7c"
+        }
       },
       "maccabi-netanya": {
         "slug": "maccabi-netanya",
         "name": "Maccabi Netanya",
         "hash": "f3a331e7",
-        "league": "israeli-premier-league"
+        "league": "israeli-premier-league",
+        "sizes": {
+          "64": "846e3eff",
+          "128": "5f982fca",
+          "256": "21ee5803",
+          "700": "ed3e272c",
+          "1500": "2e71b3f3",
+          "3000": "3d6af315"
+        }
       },
       "maccabi-petah-tikva": {
         "slug": "maccabi-petah-tikva",
         "name": "Maccabi Petah Tikva",
         "hash": "53465b33",
-        "league": "israeli-premier-league"
+        "league": "israeli-premier-league",
+        "sizes": {
+          "64": "e52fd345",
+          "128": "66ecfa73",
+          "256": "3dac3764",
+          "700": "96c23955",
+          "1500": "b6f31e99",
+          "3000": "38ddfe69"
+        }
       },
       "maccabi-tel-aviv": {
         "slug": "maccabi-tel-aviv",
         "name": "Maccabi Tel-Aviv",
         "hash": "ce902d99",
-        "league": "israeli-premier-league"
+        "league": "israeli-premier-league",
+        "sizes": {
+          "64": "0153636a",
+          "128": "21812452",
+          "256": "f920e122",
+          "700": "53ad7a26",
+          "1500": "9071b48f",
+          "3000": "a04c218b"
+        }
       },
       "maccabi-haifa": {
         "slug": "maccabi-haifa",
         "name": "Maccabi Haifa",
         "hash": "b561958a",
-        "league": "israeli-premier-league"
+        "league": "israeli-premier-league",
+        "sizes": {
+          "64": "e1ff9c8d",
+          "128": "38d94352",
+          "256": "b5049125",
+          "700": "4fe01f1f",
+          "1500": "3b6175ea",
+          "3000": "c38fecbd"
+        }
       },
       "ashdod": {
         "slug": "ashdod",
         "name": "Ashdod",
         "hash": "650e0161",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "4874d17a",
+          "128": "0589389c",
+          "256": "4682c6f2",
+          "700": "cd0c510a",
+          "1500": "5b9686e7",
+          "3000": "07eae46c"
+        }
       },
       "bnei-yehuda": {
         "slug": "bnei-yehuda",
         "name": "Bnei Yehuda",
         "hash": "63be75a3",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "7f1af2e4",
+          "128": "18d7ff50",
+          "256": "63306635",
+          "700": "76395660",
+          "1500": "ccdf1d77",
+          "3000": "5db7787f"
+        }
       },
       "hapoel-afula": {
         "slug": "hapoel-afula",
         "name": "Hapoel Afula",
         "hash": "be5016fc",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "1a46a079",
+          "128": "b11a1ee9",
+          "256": "1d71c8d3",
+          "700": "8f688db0",
+          "1500": "7480789a",
+          "3000": "e6df9f2d"
+        }
       },
       "hapoel-kfar-saba": {
         "slug": "hapoel-kfar-saba",
         "name": "Hapoel Kfar-Saba",
         "hash": "8df53527",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "bafd727f",
+          "128": "82ffdb8a",
+          "256": "35e9fa9e",
+          "700": "945af711",
+          "1500": "c3f21b14",
+          "3000": "8d7934b4"
+        }
       },
       "hapoel-ra-anana": {
         "slug": "hapoel-ra-anana",
         "name": "Hapoel Ra&#39;anana",
         "hash": "98bfd678",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "27926c6d",
+          "128": "d3c51f7f",
+          "256": "1e86d8c5",
+          "700": "d285943b",
+          "1500": "d5a1f512",
+          "3000": "bbaeaa45"
+        }
       },
       "hapoel-rishon-lezion": {
         "slug": "hapoel-rishon-lezion",
         "name": "Hapoel Rishon-LeZion",
         "hash": "a3ca19bf",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "c9291764",
+          "128": "1d213e19",
+          "256": "bdca4494",
+          "700": "fd9d43c2",
+          "1500": "5dc68390",
+          "3000": "ec30ce44"
+        }
       },
       "hapoel-hadera": {
         "slug": "hapoel-hadera",
         "name": "Hapoel Hadera",
         "hash": "7892cb9c",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "d51ad0ed",
+          "128": "835fc6f4",
+          "256": "88a04e5e",
+          "700": "f99a307f",
+          "1500": "b9b4af1c",
+          "3000": "22d105be"
+        }
       },
       "maccabi-ahi-nazareth": {
         "slug": "maccabi-ahi-nazareth",
         "name": "Maccabi Ahi Nazareth",
         "hash": "5caf6d7f",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "362efa3f",
+          "128": "5cf625b3",
+          "256": "d966e89e",
+          "700": "420fba13",
+          "1500": "bae92899",
+          "3000": "58631860"
+        }
       },
       "maccabi-bnei-reineh": {
         "slug": "maccabi-bnei-reineh",
         "name": "Maccabi Bnei Reineh",
         "hash": "015922aa",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "6d56b167",
+          "128": "577da5b9",
+          "256": "87620bae",
+          "700": "74bdf3c6",
+          "1500": "ec2a516a",
+          "3000": "5bf12874"
+        }
       },
       "nes-tziona": {
         "slug": "nes-tziona",
         "name": "Sektzia Ness Ziona",
         "hash": "9437c98d",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "b9c69c25",
+          "128": "26829799",
+          "256": "955b6b06",
+          "700": "ac55744c",
+          "1500": "e48ad57b",
+          "3000": "9482e309"
+        }
       }
     }
   }

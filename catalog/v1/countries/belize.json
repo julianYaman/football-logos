@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "belize",
     "iso2": "BZ",
@@ -11,7 +11,15 @@
         "slug": "belize-national-team",
         "name": "Belize National Team",
         "hash": "daacd149",
-        "code": "BZ"
+        "code": "BZ",
+        "sizes": {
+          "64": "b6d8db40",
+          "128": "844d205b",
+          "256": "8ee6e01a",
+          "700": "8c9058a6",
+          "1500": "7b526ccc",
+          "3000": "006631cb"
+        }
       }
     },
     "clubs": {}

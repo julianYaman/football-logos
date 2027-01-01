@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-29T12:22:39.520Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "paraguay",
     "iso2": "PY",
@@ -11,12 +11,28 @@
         "slug": "copa-de-primera",
         "name": "Copa de Primera",
         "hash": "416ff0b7",
-        "code": "PY"
+        "code": "PY",
+        "sizes": {
+          "64": "7ec40f7c",
+          "128": "a9b6cabc",
+          "256": "e874f463",
+          "700": "85bacbd9",
+          "1500": "54030811",
+          "3000": "3b49d0df"
+        }
       },
       "paraguay-national-team": {
         "slug": "paraguay-national-team",
         "name": "Paraguay National Team",
-        "hash": "c9681fdb"
+        "hash": "c9681fdb",
+        "sizes": {
+          "64": "86c2672d",
+          "128": "3d5ca5a2",
+          "256": "a9dc8000",
+          "700": "84c19057",
+          "1500": "e593a7cf",
+          "3000": "e79cc9b3"
+        }
       }
     },
     "clubs": {
@@ -24,91 +40,211 @@
         "slug": "cerro-porteno",
         "name": "Cerro Porteño",
         "hash": "3ea71ad3",
-        "league": "copa-de-primera"
+        "league": "copa-de-primera",
+        "sizes": {
+          "64": "66d58e00",
+          "128": "94476bbb",
+          "256": "f145d829",
+          "700": "a948174b",
+          "1500": "cc8b5968",
+          "3000": "9bc2ca77"
+        }
       },
       "guarani": {
         "slug": "guarani",
         "name": "Guaraní",
         "hash": "cec466f6",
-        "league": "copa-de-primera"
+        "league": "copa-de-primera",
+        "sizes": {
+          "64": "8174325b",
+          "128": "4e427595",
+          "256": "e3b39f5f",
+          "700": "5cd3e0f6",
+          "1500": "c180db05",
+          "3000": "a8f4ed5d"
+        }
       },
       "sportivo-luqueno": {
         "slug": "sportivo-luqueno",
         "name": "Sportivo Luqueño",
         "hash": "9825d679",
-        "league": "copa-de-primera"
+        "league": "copa-de-primera",
+        "sizes": {
+          "64": "af02dc7f",
+          "128": "fcf1b66f",
+          "256": "4926f2ee",
+          "700": "d3b8979a",
+          "1500": "80aff1a0",
+          "3000": "11aafea1"
+        }
       },
       "nacional": {
         "slug": "nacional",
         "name": "Nacional",
         "hash": "67c898ab",
-        "league": "copa-de-primera"
+        "league": "copa-de-primera",
+        "sizes": {
+          "64": "cd3e5ebe",
+          "128": "d5d913c6",
+          "256": "7c9fa726",
+          "700": "103bbf8b",
+          "1500": "b2946670",
+          "3000": "9232116a"
+        }
       },
       "trinidense": {
         "slug": "trinidense",
         "name": "Trinidense",
         "hash": "4358a921",
-        "league": "copa-de-primera"
+        "league": "copa-de-primera",
+        "sizes": {
+          "64": "cbdab661",
+          "128": "a2bfdeb6",
+          "256": "0e3c92b5",
+          "700": "25ef59b2",
+          "1500": "13153da7",
+          "3000": "0446f356"
+        }
       },
       "libertad": {
         "slug": "libertad",
         "name": "Libertad",
         "hash": "920b8a65",
-        "league": "copa-de-primera"
+        "league": "copa-de-primera",
+        "sizes": {
+          "64": "f6f2a16f",
+          "128": "9348d6b1",
+          "256": "c2fa5a37",
+          "700": "222ae168",
+          "1500": "e335e5a7",
+          "3000": "900c550b"
+        }
       },
       "olimpia": {
         "slug": "olimpia",
         "name": "Olimpia",
         "hash": "a00877c6",
-        "league": "copa-de-primera"
+        "league": "copa-de-primera",
+        "sizes": {
+          "64": "370474d3",
+          "128": "41325333",
+          "256": "86d1d5e2",
+          "700": "705e9c49",
+          "1500": "9f04800c",
+          "3000": "8524e857"
+        }
       },
       "2-de-mayo": {
         "slug": "2-de-mayo",
         "name": "2 de Mayo",
         "hash": "4ee8ab1c",
-        "league": "copa-de-primera"
+        "league": "copa-de-primera",
+        "sizes": {
+          "64": "d38864bd",
+          "128": "f80fdb03",
+          "256": "e5afa6fe",
+          "700": "ae6ed384",
+          "1500": "a249fd47",
+          "3000": "5839df87"
+        }
       },
       "rubio-nu": {
         "slug": "rubio-nu",
         "name": "Club Rubio Ñu",
         "hash": "07519ad7",
-        "league": "copa-de-primera"
+        "league": "copa-de-primera",
+        "sizes": {
+          "64": "ef5a8958",
+          "128": "d96a1231",
+          "256": "8a801b9d",
+          "700": "084a2f6d",
+          "1500": "118ab0ff",
+          "3000": "b930012f"
+        }
       },
       "sportivo-ameliano": {
         "slug": "sportivo-ameliano",
         "name": "Club Sportivo Ameliano",
         "hash": "1ce508db",
-        "league": "copa-de-primera"
+        "league": "copa-de-primera",
+        "sizes": {
+          "64": "feeb1da5",
+          "128": "5d11c39c",
+          "256": "09b9912d",
+          "700": "f93791cb",
+          "1500": "9d541c16",
+          "3000": "d57c57eb"
+        }
       },
       "sportivo-san-lorenzo": {
         "slug": "sportivo-san-lorenzo",
         "name": "Club Sportivo San Lorenzo",
         "hash": "06dd730a",
-        "league": "copa-de-primera"
+        "league": "copa-de-primera",
+        "sizes": {
+          "64": "0ce44a03",
+          "128": "f62dc3bf",
+          "256": "75d42e1f",
+          "700": "bde9fdd1",
+          "1500": "f52c0324",
+          "3000": "44820fbd"
+        }
       },
       "deportivo-recoleta": {
         "slug": "deportivo-recoleta",
         "name": "Club Deportivo Recoleta",
         "hash": "ee13816e",
-        "league": "copa-de-primera"
+        "league": "copa-de-primera",
+        "sizes": {
+          "64": "6063b901",
+          "128": "41e95cd0",
+          "256": "7eff6843",
+          "700": "b1f1ef59",
+          "1500": "a66ee85b",
+          "3000": "f37d18e9"
+        }
       },
       "general-caballero-jlm": {
         "slug": "general-caballero-jlm",
         "name": "General Caballero JLM",
         "hash": "53ec5d3b",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "f7249bb6",
+          "128": "d3bf9784",
+          "256": "592861f8",
+          "700": "bb143b81",
+          "1500": "4898b20a",
+          "3000": "22f12daf"
+        }
       },
       "club-atletico-tembetary": {
         "slug": "club-atletico-tembetary",
         "name": "Club Atlético Tembetary",
         "hash": "ff27d0be",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "9db2f119",
+          "128": "85b5848b",
+          "256": "e4296e39",
+          "700": "2681432a",
+          "1500": "4032e28e",
+          "3000": "cfaf198c"
+        }
       },
       "presidente-hayes": {
         "slug": "presidente-hayes",
         "league": "copa-de-primera",
         "name": "Presidente Hayes",
-        "hash": "bbe345d5"
+        "hash": "bbe345d5",
+        "sizes": {
+          "64": "c159c012",
+          "128": "8f8fef2a",
+          "256": "aaabac2a",
+          "700": "fc252f54",
+          "1500": "5558bb0a",
+          "3000": "72d34f5e"
+        }
       }
     }
   }

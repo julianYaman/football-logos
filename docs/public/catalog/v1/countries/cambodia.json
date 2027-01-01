@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-25T16:56:57.517Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "cambodia",
     "iso2": "KH",
@@ -11,17 +11,41 @@
         "slug": "cambodia-national-team",
         "name": "Cambodia National Team",
         "hash": "5b225d3c",
-        "code": "KH"
+        "code": "KH",
+        "sizes": {
+          "64": "9b21fb71",
+          "128": "dbbf952d",
+          "256": "8466f8cb",
+          "700": "a72c714e",
+          "1500": "a49c90fe",
+          "3000": "55d3eda3"
+        }
       },
       "cambodian-premier-league": {
         "slug": "cambodian-premier-league",
         "name": "Cambodian Premier League",
-        "hash": "cb064262"
+        "hash": "cb064262",
+        "sizes": {
+          "64": "53003464",
+          "128": "e682b399",
+          "256": "746a1a5e",
+          "700": "b8107fcf",
+          "1500": "c006dff5",
+          "3000": "093074ca"
+        }
       },
       "cambodian-league-cup": {
         "slug": "cambodian-league-cup",
         "name": "Cambodian League Cup",
-        "hash": "886d185f"
+        "hash": "886d185f",
+        "sizes": {
+          "64": "3b0705a5",
+          "128": "8bda036a",
+          "256": "a15e5866",
+          "700": "18c93a7e",
+          "1500": "2ef9b3a0",
+          "3000": "a2936c6b"
+        }
       }
     },
     "clubs": {
@@ -29,13 +53,29 @@
         "slug": "phnom-penh-crown",
         "league": "cambodia-national-team",
         "name": "Phnom Penh Crown",
-        "hash": "6436e123"
+        "hash": "6436e123",
+        "sizes": {
+          "64": "a42710f8",
+          "128": "535f17a4",
+          "256": "f211188a",
+          "700": "55c63773",
+          "1500": "ac18edee",
+          "3000": "f089960d"
+        }
       },
       "angkor-tiger-fc": {
         "slug": "angkor-tiger-fc",
         "league": "cambodia-national-team",
         "name": "Angkor Tiger FC",
-        "hash": "d3ee3bcf"
+        "hash": "d3ee3bcf",
+        "sizes": {
+          "64": "e605bf9f",
+          "128": "7836a430",
+          "256": "02516fd1",
+          "700": "7fa5aca4",
+          "1500": "4d6aef80",
+          "3000": "bbeb7e04"
+        }
       }
     }
   }

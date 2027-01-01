@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:28:25.446Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "belarus",
     "iso2": "BY",
@@ -11,7 +11,15 @@
         "slug": "belarusian-premier-league",
         "name": "Belarusian Premier League",
         "hash": "79f4f419",
-        "code": "BY"
+        "code": "BY",
+        "sizes": {
+          "64": "f2a5e958",
+          "128": "4b72d948",
+          "256": "0c765582",
+          "700": "eec08b08",
+          "1500": "08f6d864",
+          "3000": "cb983d20"
+        }
       },
       "belarus-national-team": {
         "slug": "belarus-national-team",
@@ -21,7 +29,15 @@
       "belarusian-cup": {
         "slug": "belarusian-cup",
         "name": "Belarusian Cup",
-        "hash": "d3d51dbd"
+        "hash": "d3d51dbd",
+        "sizes": {
+          "64": "a32c1a4d",
+          "128": "1e68981b",
+          "256": "270d49b6",
+          "700": "46585cfd",
+          "1500": "6bdff83b",
+          "3000": "1abaea09"
+        }
       }
     },
     "clubs": {
@@ -29,157 +45,365 @@
         "slug": "arsenal-dzerzhinsk",
         "name": "Arsenal Dzerzhinsk",
         "hash": "42d03166",
-        "league": "belarusian-premier-league"
+        "league": "belarusian-premier-league",
+        "sizes": {
+          "64": "73e6f2f6",
+          "128": "19185733",
+          "256": "69bc46d7",
+          "700": "f90cb28c",
+          "1500": "6d5958b7",
+          "3000": "51865e56"
+        }
       },
       "baranovichi": {
         "slug": "baranovichi",
         "name": "Baranovichi",
         "hash": "09c89ef7",
-        "league": "belarusian-premier-league"
+        "league": "belarusian-premier-league",
+        "sizes": {
+          "64": "0437aa84",
+          "128": "2f6185d2",
+          "256": "a06278b8",
+          "700": "b9c7c6d9",
+          "1500": "b000c6a4",
+          "3000": "73723ba0"
+        }
       },
       "bate-borisov": {
         "slug": "bate-borisov",
         "name": "BATE Borisov",
         "hash": "79d932ec",
-        "league": "belarusian-premier-league"
+        "league": "belarusian-premier-league",
+        "sizes": {
+          "64": "d7a31b1b",
+          "128": "5eebde02",
+          "256": "d8a1028e",
+          "700": "a4a84ed6",
+          "1500": "da6247b8",
+          "3000": "0cd0ae94"
+        }
       },
       "dinamo-brest": {
         "slug": "dinamo-brest",
         "name": "Dinamo Brest",
         "hash": "a55cecf0",
-        "league": "belarusian-premier-league"
+        "league": "belarusian-premier-league",
+        "sizes": {
+          "64": "5187e6a7",
+          "128": "049d11db",
+          "256": "05c8385d",
+          "700": "f76b6136",
+          "1500": "96ffd6fb",
+          "3000": "332e0855"
+        }
       },
       "dinamo-minsk": {
         "slug": "dinamo-minsk",
         "name": "Dinamo-Minsk",
         "hash": "1144dbf2",
-        "league": "belarusian-premier-league"
+        "league": "belarusian-premier-league",
+        "sizes": {
+          "64": "c3504066",
+          "128": "24240324",
+          "256": "f2064194",
+          "700": "3e551a68",
+          "1500": "b992d79b",
+          "3000": "fcbccc24"
+        }
       },
       "dnepr": {
         "slug": "dnepr",
         "name": "Dnepr Mogilev",
         "hash": "7a745a35",
-        "league": "belarusian-premier-league"
+        "league": "belarusian-premier-league",
+        "sizes": {
+          "64": "23743638",
+          "128": "aa730716",
+          "256": "7b3a99d2",
+          "700": "502ec9f9",
+          "1500": "cff9a1c1",
+          "3000": "731bd1a2"
+        }
       },
       "fc-torpedo": {
         "slug": "fc-torpedo",
         "name": "FC Torpedo Belaz",
         "hash": "feffde55",
-        "league": "belarusian-premier-league"
+        "league": "belarusian-premier-league",
+        "sizes": {
+          "64": "a9bc0cfa",
+          "128": "0fa75cf9",
+          "256": "d1d9ec02",
+          "700": "b61c7e0a",
+          "1500": "1b58025e",
+          "3000": "133650ce"
+        }
       },
       "gomel": {
         "slug": "gomel",
         "name": "Gomel",
         "hash": "28951b18",
-        "league": "belarusian-premier-league"
+        "league": "belarusian-premier-league",
+        "sizes": {
+          "64": "91ae3127",
+          "128": "e952b3ed",
+          "256": "92629586",
+          "700": "cb7fd3ea",
+          "1500": "c1942d9a",
+          "3000": "d8a63248"
+        }
       },
       "isloch": {
         "slug": "isloch",
         "name": "Isloch",
         "hash": "d4e1ffbd",
-        "league": "belarusian-premier-league"
+        "league": "belarusian-premier-league",
+        "sizes": {
+          "64": "d4d29e3a",
+          "128": "7faf1397",
+          "256": "00824834",
+          "700": "59bdd40e",
+          "1500": "87b89647",
+          "3000": "62e66153"
+        }
       },
       "minsk": {
         "slug": "minsk",
         "name": "Minsk",
         "hash": "ccb3de5e",
-        "league": "belarusian-premier-league"
+        "league": "belarusian-premier-league",
+        "sizes": {
+          "64": "70da75ba",
+          "128": "d8028f1d",
+          "256": "fc09aa04",
+          "700": "0183b0fb",
+          "1500": "55a4210b",
+          "3000": "483dadd7"
+        }
       },
       "naftan": {
         "slug": "naftan",
         "name": "Naftan",
         "hash": "47661cce",
-        "league": "belarusian-premier-league"
+        "league": "belarusian-premier-league",
+        "sizes": {
+          "64": "bbad1f07",
+          "128": "84bcde13",
+          "256": "3721f02f",
+          "700": "f0c59f76",
+          "1500": "ebd2401d",
+          "3000": "e62bcdc1"
+        }
       },
       "neman": {
         "slug": "neman",
         "name": "Neman",
         "hash": "71529b3e",
-        "league": "belarusian-premier-league"
+        "league": "belarusian-premier-league",
+        "sizes": {
+          "64": "db00bfc5",
+          "128": "97b2aa08",
+          "256": "94325dd9",
+          "700": "eb489b7b",
+          "1500": "620f39a4",
+          "3000": "52cb9e1b"
+        }
       },
       "slavia-mozyr": {
         "slug": "slavia-mozyr",
         "name": "Slavia-Mozyr",
         "hash": "fbe94e7a",
-        "league": "belarusian-premier-league"
+        "league": "belarusian-premier-league",
+        "sizes": {
+          "64": "fe0ff327",
+          "128": "020cee15",
+          "256": "a2cf67c6",
+          "700": "4d0af181",
+          "1500": "c188cbf0",
+          "3000": "0eeb073d"
+        }
       },
       "vitebsk": {
         "slug": "vitebsk",
         "name": "Vitebsk",
         "hash": "05aae1c1",
-        "league": "belarusian-premier-league"
+        "league": "belarusian-premier-league",
+        "sizes": {
+          "64": "a00a3eb7",
+          "128": "c3a8c66a",
+          "256": "765ac0e6",
+          "700": "245566e7",
+          "1500": "edcb64e5",
+          "3000": "40d31613"
+        }
       },
       "ml-vitebsk": {
         "slug": "ml-vitebsk",
         "name": "ML Vitebsk",
         "hash": "7934f130",
-        "league": "belarusian-premier-league"
+        "league": "belarusian-premier-league",
+        "sizes": {
+          "64": "30b668f4",
+          "128": "46a8c120",
+          "256": "7fcb5f6d",
+          "700": "5cd59b54",
+          "1500": "993b4283",
+          "3000": "a0fed6ec"
+        }
       },
       "belshina-bobruisk": {
         "slug": "belshina-bobruisk",
         "name": "Belshina Bobruisk",
         "hash": "fe60b0bc",
-        "league": "belarusian-premier-league"
+        "league": "belarusian-premier-league",
+        "sizes": {
+          "64": "8c79089a",
+          "128": "572ce47b",
+          "256": "0a0bfd28",
+          "700": "5a8ed2a2",
+          "1500": "d55aec44",
+          "3000": "416529f9"
+        }
       },
       "lokomotiv-gomel": {
         "slug": "lokomotiv-gomel",
         "name": "Lokomotiv Gomel",
         "hash": "337d47ff",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "a6eb0174",
+          "128": "8dd477ce",
+          "256": "d21e7dcb",
+          "700": "7ccce4ca",
+          "1500": "2032262c",
+          "3000": "802ce50e"
+        }
       },
       "slonim-2017": {
         "slug": "slonim-2017",
         "name": "Slonim-2017",
         "hash": "fba53603",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "1845655a",
+          "128": "cc7898cf",
+          "256": "f48a10a2",
+          "700": "02b726f3",
+          "1500": "8096d460",
+          "3000": "c73cdc5f"
+        }
       },
       "lida": {
         "slug": "lida",
         "name": "Lida",
         "hash": "7d30121a",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "fb848f92",
+          "128": "cb78b75c",
+          "256": "5e99f300",
+          "700": "8812868a",
+          "1500": "d99e8265",
+          "3000": "0f682b5d"
+        }
       },
       "shakhtyor": {
         "slug": "shakhtyor",
         "name": "Shakhtyor Soligorsk",
         "hash": "adb2c757",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "81ccb3aa",
+          "128": "3d79add5",
+          "256": "203bf377",
+          "700": "5663a29b",
+          "1500": "2883672e",
+          "3000": "9038b03b"
+        }
       },
       "slutsk": {
         "slug": "slutsk",
         "name": "Slutsk",
         "hash": "67a390a3",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "b8d1c17c",
+          "128": "52f69599",
+          "256": "3b07ce6a",
+          "700": "7ee23908",
+          "1500": "ea7aa148",
+          "3000": "76acf395"
+        }
       },
       "smorgon": {
         "slug": "smorgon",
         "name": "Smorgon",
         "hash": "4db1f237",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "ad2037c1",
+          "128": "e48c2597",
+          "256": "654424a1",
+          "700": "72d0b41f",
+          "1500": "a389f208",
+          "3000": "854c0fd6"
+        }
       },
       "torpedo-minsk": {
         "slug": "torpedo-minsk",
         "name": "Torpedo Minsk",
         "hash": "244744e6",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "ddb4e34f",
+          "128": "42b35395",
+          "256": "6d9924ad",
+          "700": "9ca61532",
+          "1500": "d26a151e",
+          "3000": "c01b5729"
+        }
       },
       "zvezda": {
         "slug": "zvezda",
         "name": "Zvezda",
         "hash": "fa593a35",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "98f07ffa",
+          "128": "c403e604",
+          "256": "45c2489f",
+          "700": "01b75fa6",
+          "1500": "98803eb7",
+          "3000": "36cce6a0"
+        }
       },
       "uni-x-labs": {
         "slug": "uni-x-labs",
         "league": "belarusian-premier-league",
         "name": "Uni X Labs",
-        "hash": "07eabc7c"
+        "hash": "07eabc7c",
+        "sizes": {
+          "64": "d55382d0",
+          "128": "bbf789a7",
+          "256": "f4adce2d",
+          "700": "d8be3378",
+          "1500": "7a2c08ba",
+          "3000": "b7f999f6"
+        }
       },
       "ska-1938": {
         "slug": "ska-1938",
         "league": "belarusian-premier-league",
         "name": "SKA-1938 Minsk",
-        "hash": "2231e314"
+        "hash": "2231e314",
+        "sizes": {
+          "64": "904bf1f8",
+          "128": "02269433",
+          "256": "944f827d",
+          "700": "d99257e2",
+          "1500": "e3c3fa55",
+          "3000": "e041f49b"
+        }
       }
     }
   }

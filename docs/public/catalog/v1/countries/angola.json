@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-13T14:08:59.568Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "angola",
     "iso2": "AO",
@@ -11,7 +11,15 @@
         "slug": "angola-national-team",
         "name": "Angola National Team",
         "hash": "89bda365",
-        "code": "AO"
+        "code": "AO",
+        "sizes": {
+          "64": "bd90b6aa",
+          "128": "566090da",
+          "256": "9996303e",
+          "700": "46939cb8",
+          "1500": "24586593",
+          "3000": "c9129217"
+        }
       }
     },
     "clubs": {
@@ -19,13 +27,29 @@
         "slug": "petro-de-luanda",
         "league": "angola-national-team",
         "name": "Petro de Luanda",
-        "hash": "18c34177"
+        "hash": "18c34177",
+        "sizes": {
+          "64": "92ba1510",
+          "128": "a92e41af",
+          "256": "1209157d",
+          "700": "a64abac8",
+          "1500": "c7e557af",
+          "3000": "d76e9d3f"
+        }
       },
       "primeiro-de-agosto": {
         "slug": "primeiro-de-agosto",
         "league": "angola-national-team",
         "name": "Primeiro de Agosto",
-        "hash": "234c415d"
+        "hash": "234c415d",
+        "sizes": {
+          "64": "d407a312",
+          "128": "5a8ae278",
+          "256": "47d4c396",
+          "700": "7429ef6b",
+          "1500": "5d6ed187",
+          "3000": "12d5c2f7"
+        }
       }
     }
   }

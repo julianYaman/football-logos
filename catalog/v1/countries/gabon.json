@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "gabon",
     "iso2": "GA",
@@ -11,7 +11,15 @@
         "slug": "gabon-national-team",
         "name": "Gabon National Team",
         "hash": "d849c1aa",
-        "code": "GA"
+        "code": "GA",
+        "sizes": {
+          "64": "c1eaf9d4",
+          "128": "ab321593",
+          "256": "905d04d2",
+          "700": "90d258f1",
+          "1500": "04b7d734",
+          "3000": "21c21586"
+        }
       }
     },
     "clubs": {}

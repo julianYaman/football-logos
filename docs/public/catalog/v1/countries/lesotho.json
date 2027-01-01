@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "lesotho",
     "iso2": "LS",
@@ -11,7 +11,15 @@
         "slug": "lesotho-national-team",
         "name": "Lesotho National Team",
         "hash": "e690bb92",
-        "code": "LS"
+        "code": "LS",
+        "sizes": {
+          "64": "a2f0b2fc",
+          "128": "ef3dc45d",
+          "256": "e13c24a3",
+          "700": "80dac379",
+          "1500": "383b1f5a",
+          "3000": "06c175ae"
+        }
       }
     },
     "clubs": {}

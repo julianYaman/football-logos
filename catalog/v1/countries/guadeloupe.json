@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T15:13:57.689Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "guadeloupe",
     "iso2": "GP",
@@ -11,7 +11,15 @@
         "slug": "guadeloupe-national-team",
         "name": "Guadeloupe National Team",
         "hash": "170d28ba",
-        "code": "GP"
+        "code": "GP",
+        "sizes": {
+          "64": "a9b38852",
+          "128": "ab1c3394",
+          "256": "1a41f4aa",
+          "700": "e2f24857",
+          "1500": "31bb33e9",
+          "3000": "d78c1488"
+        }
       }
     },
     "clubs": {
@@ -19,7 +27,15 @@
         "slug": "la-gauloise-de-basse-terre",
         "league": "guadeloupe-national-team",
         "name": "La Gauloise de Basse-Terre",
-        "hash": "94d2405d"
+        "hash": "94d2405d",
+        "sizes": {
+          "64": "740bd9f4",
+          "128": "83090d00",
+          "256": "240e3862",
+          "700": "c126b220",
+          "1500": "60134620",
+          "3000": "f2b178c5"
+        }
       }
     }
   }

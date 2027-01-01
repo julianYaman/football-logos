@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-19T15:25:49.314Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "indonesia",
     "iso2": "ID",
@@ -16,7 +16,15 @@
       "pegadaian-championship": {
         "slug": "pegadaian-championship",
         "name": "Pegadaian Championship (Kejuaraan)",
-        "hash": "7d77c011"
+        "hash": "7d77c011",
+        "sizes": {
+          "64": "fb91cf2e",
+          "128": "7984b999",
+          "256": "49294737",
+          "700": "55f92c4f",
+          "1500": "b149b855",
+          "3000": "f81e16d4"
+        }
       },
       "indonesia-national-team": {
         "slug": "indonesia-national-team",
@@ -26,7 +34,15 @@
       "liga-nusantara": {
         "slug": "liga-nusantara",
         "name": "Liga Nusantara",
-        "hash": "c7129b2d"
+        "hash": "c7129b2d",
+        "sizes": {
+          "64": "8687ee9c",
+          "128": "80f2f46c",
+          "256": "35e6d16b",
+          "700": "86f45034",
+          "1500": "900f5cef",
+          "3000": "699ea86b"
+        }
       }
     },
     "clubs": {
@@ -34,19 +50,43 @@
         "slug": "borneo-fc",
         "name": "Borneo Samarinda",
         "hash": "3a6f58bd",
-        "league": "indonesian-super-league"
+        "league": "indonesian-super-league",
+        "sizes": {
+          "64": "7c41bb9b",
+          "128": "4059254f",
+          "256": "00e1f152",
+          "700": "79b86d24",
+          "1500": "e5a07564",
+          "3000": "7858d405"
+        }
       },
       "persija-jakarta": {
         "slug": "persija-jakarta",
         "name": "Persija Jakarta",
         "hash": "0a2e9849",
-        "league": "indonesian-super-league"
+        "league": "indonesian-super-league",
+        "sizes": {
+          "64": "3f352da6",
+          "128": "b6ede02d",
+          "256": "c0295ac1",
+          "700": "5bd729c7",
+          "1500": "73fb8695",
+          "3000": "8188f323"
+        }
       },
       "malut-united": {
         "slug": "malut-united",
         "name": "Malut United",
         "hash": "c9a8284c",
-        "league": "indonesian-super-league"
+        "league": "indonesian-super-league",
+        "sizes": {
+          "64": "5639de16",
+          "128": "d77881cc",
+          "256": "4777df24",
+          "700": "f82b4525",
+          "1500": "b7bba7b5",
+          "3000": "45f5938e"
+        }
       },
       "persib-bandung": {
         "slug": "persib-bandung",
@@ -58,307 +98,715 @@
         "slug": "persita-tangerang",
         "name": "Persita Tangerang",
         "hash": "3fb0ea51",
-        "league": "indonesian-super-league"
+        "league": "indonesian-super-league",
+        "sizes": {
+          "64": "46d035cc",
+          "128": "fb11acef",
+          "256": "5b6c2b91",
+          "700": "b693c383",
+          "1500": "c8817467",
+          "3000": "09939496"
+        }
       },
       "psim-yogyakarta": {
         "slug": "psim-yogyakarta",
         "name": "PSIM Yogyakarta",
         "hash": "b1dd6866",
-        "league": "indonesian-super-league"
+        "league": "indonesian-super-league",
+        "sizes": {
+          "64": "61dcabdb",
+          "128": "62b82558",
+          "256": "8830edfc",
+          "700": "5a9f0c04",
+          "1500": "0a51475e",
+          "3000": "ca605a5f"
+        }
       },
       "bhayangkara-presisi-lampung": {
         "slug": "bhayangkara-presisi-lampung",
         "name": "Bhayangkara Presisi Lampung",
         "hash": "ecb5ed6f",
-        "league": "indonesian-super-league"
+        "league": "indonesian-super-league",
+        "sizes": {
+          "64": "5594f009",
+          "128": "40f2f3c9",
+          "256": "3b9ea85c",
+          "700": "70255624",
+          "1500": "6f0387ff",
+          "3000": "448b2e06"
+        }
       },
       "arema-fc": {
         "slug": "arema-fc",
         "name": "Arema FC",
         "hash": "e0452699",
-        "league": "indonesian-super-league"
+        "league": "indonesian-super-league",
+        "sizes": {
+          "64": "70e4391a",
+          "128": "bb146f33",
+          "256": "fccf9fcc",
+          "700": "36f032c3",
+          "1500": "6d511a89",
+          "3000": "8fb239ce"
+        }
       },
       "persebaya-surabaya": {
         "slug": "persebaya-surabaya",
         "name": "Persebaya Surabaya",
         "hash": "584e04f2",
-        "league": "indonesian-super-league"
+        "league": "indonesian-super-league",
+        "sizes": {
+          "64": "6922d11b",
+          "128": "21e500f1",
+          "256": "8d614dc6",
+          "700": "f3160d98",
+          "1500": "fefc8ba5",
+          "3000": "d8c1b452"
+        }
       },
       "bali-united": {
         "slug": "bali-united",
         "name": "Bali United",
         "hash": "6bc74752",
-        "league": "indonesian-super-league"
+        "league": "indonesian-super-league",
+        "sizes": {
+          "64": "0d0412f7",
+          "128": "b372ccc4",
+          "256": "cdf7d1a2",
+          "700": "9ebfb9b6",
+          "1500": "a6536e9b",
+          "3000": "83be5e32"
+        }
       },
       "persik-kediri": {
         "slug": "persik-kediri",
         "name": "Persik Kediri",
         "hash": "a4430b1b",
-        "league": "indonesian-super-league"
+        "league": "indonesian-super-league",
+        "sizes": {
+          "64": "ed889a53",
+          "128": "7bb1e2d5",
+          "256": "dbcca123",
+          "700": "2ad404ad",
+          "1500": "317a060e",
+          "3000": "6fad3723"
+        }
       },
       "madura-united": {
         "slug": "madura-united",
         "name": "Madura United",
         "hash": "52502248",
-        "league": "indonesian-super-league"
+        "league": "indonesian-super-league",
+        "sizes": {
+          "64": "3af6802d",
+          "128": "1c810cd1",
+          "256": "82259e7d",
+          "700": "cfb01dd2",
+          "1500": "8d5acc04",
+          "3000": "d3287779"
+        }
       },
       "dewa-united": {
         "slug": "dewa-united",
         "name": "Dewa United",
         "hash": "a38d7ee1",
-        "league": "indonesian-super-league"
+        "league": "indonesian-super-league",
+        "sizes": {
+          "64": "ed538ba1",
+          "128": "c1fe690c",
+          "256": "ef49b9ab",
+          "700": "a60b9dd7",
+          "1500": "22d7f226",
+          "3000": "431a807d"
+        }
       },
       "psm-makassar": {
         "slug": "psm-makassar",
         "name": "PSM Makassar",
         "hash": "053efeaf",
-        "league": "indonesian-super-league"
+        "league": "indonesian-super-league",
+        "sizes": {
+          "64": "499865a6",
+          "128": "66abbc74",
+          "256": "5903b555",
+          "700": "58f5aae1",
+          "1500": "c75ea5a5",
+          "3000": "4e538acb"
+        }
       },
       "persijap-jepara": {
         "slug": "persijap-jepara",
         "name": "Persijap Jepara",
         "hash": "a88b7dbb",
-        "league": "indonesian-super-league"
+        "league": "indonesian-super-league",
+        "sizes": {
+          "64": "19b3cbd1",
+          "128": "654d68cc",
+          "256": "46e5e35a",
+          "700": "cb571d81",
+          "1500": "d8fb54cf",
+          "3000": "fca2a787"
+        }
       },
       "pss-sleman": {
         "slug": "pss-sleman",
         "name": "PSS Sleman",
         "hash": "1667849d",
-        "league": "indonesian-super-league"
+        "league": "indonesian-super-league",
+        "sizes": {
+          "64": "9dc17f22",
+          "128": "74d58227",
+          "256": "09a2cf6e",
+          "700": "86293b6a",
+          "1500": "e3a4a3b5",
+          "3000": "3ce434ae"
+        }
       },
       "pskc-cimahi": {
         "slug": "pskc-cimahi",
         "name": "PSKC Cimahi",
         "hash": "38dd745d",
-        "league": "indonesian-super-league"
+        "league": "indonesian-super-league",
+        "sizes": {
+          "64": "6b6ee5d5",
+          "128": "89cd4684",
+          "256": "19f32345",
+          "700": "9ac7f58b",
+          "1500": "233061d7",
+          "3000": "736edaa9"
+        }
       },
       "isenmulang-kalteng": {
         "slug": "isenmulang-kalteng",
         "name": "Isenmulang Kalteng",
         "hash": "4c66011b",
-        "league": "indonesian-super-league"
+        "league": "indonesian-super-league",
+        "sizes": {
+          "64": "640cf5a9",
+          "128": "bf4a9e91",
+          "256": "f560557a",
+          "700": "4e291800",
+          "1500": "72e332f6",
+          "3000": "304621f6"
+        }
       },
       "psbs-biak": {
         "slug": "psbs-biak",
         "name": "PSBS Biak",
         "hash": "157e9619",
-        "league": "pegadaian-championship"
+        "league": "pegadaian-championship",
+        "sizes": {
+          "64": "858afc44",
+          "128": "9736864c",
+          "256": "06c5115b",
+          "700": "b9a657e0",
+          "1500": "c5fcfdc6",
+          "3000": "975336f2"
+        }
       },
       "persis-solo": {
         "slug": "persis-solo",
         "name": "Persis Solo",
         "hash": "405eb8a3",
-        "league": "pegadaian-championship"
+        "league": "pegadaian-championship",
+        "sizes": {
+          "64": "a7fce7f8",
+          "128": "1e0e9e02",
+          "256": "b67579c6",
+          "700": "633466eb",
+          "1500": "e35ffdbc",
+          "3000": "72e605d3"
+        }
       },
       "semen-padang": {
         "slug": "semen-padang",
         "name": "Semen Padang",
         "hash": "fb0f0fdd",
-        "league": "pegadaian-championship"
+        "league": "pegadaian-championship",
+        "sizes": {
+          "64": "f68ca4f9",
+          "128": "e3cd6c95",
+          "256": "e88c3f6a",
+          "700": "b87e0318",
+          "1500": "b0a504ed",
+          "3000": "d1221379"
+        }
       },
       "adhyaksa-fc-banten": {
         "slug": "adhyaksa-fc-banten",
         "name": "Adhyaksa FC Banten",
         "hash": "e9a1e675",
-        "league": "pegadaian-championship"
+        "league": "pegadaian-championship",
+        "sizes": {
+          "64": "8d3e2f23",
+          "128": "a36bd959",
+          "256": "2ce14be2",
+          "700": "701a93a7",
+          "1500": "c2865be1",
+          "3000": "bd6fa89f"
+        }
       },
       "sumsel-united-fc": {
         "slug": "sumsel-united-fc",
         "name": "Sumsel United FC",
         "hash": "88333916",
-        "league": "pegadaian-championship"
+        "league": "pegadaian-championship",
+        "sizes": {
+          "64": "9079aad6",
+          "128": "9ca3c7fa",
+          "256": "456d94eb",
+          "700": "6448261e",
+          "1500": "0f73c2e1",
+          "3000": "f9170652"
+        }
       },
       "persiraja-banda-aceh": {
         "slug": "persiraja-banda-aceh",
         "name": "Persiraja Banda Aceh",
         "hash": "346ed9e9",
-        "league": "pegadaian-championship"
+        "league": "pegadaian-championship",
+        "sizes": {
+          "64": "8870bafd",
+          "128": "6679535d",
+          "256": "2862ec1a",
+          "700": "1f2cd9cd",
+          "1500": "815798ed",
+          "3000": "7adad8fc"
+        }
       },
       "psps-pekanbaru": {
         "slug": "psps-pekanbaru",
         "name": "PSPS Pekanbaru",
         "hash": "d53f94d7",
-        "league": "pegadaian-championship"
+        "league": "pegadaian-championship",
+        "sizes": {
+          "64": "f1914f24",
+          "128": "d40d8f59",
+          "256": "132c7667",
+          "700": "4695a88d",
+          "1500": "63b7db94",
+          "3000": "2a9d490f"
+        }
       },
       "psms-medan": {
         "slug": "psms-medan",
         "name": "PSMS Medan",
         "hash": "cbb27ed2",
-        "league": "pegadaian-championship"
+        "league": "pegadaian-championship",
+        "sizes": {
+          "64": "54f5d294",
+          "128": "22edd8fc",
+          "256": "121829f9",
+          "700": "b691829d",
+          "1500": "f7cfae3a",
+          "3000": "6a24fe3f"
+        }
       },
       "persikad-depok": {
         "slug": "persikad-depok",
         "name": "Persikad Depok",
         "hash": "a50a6f52",
-        "league": "pegadaian-championship"
+        "league": "pegadaian-championship",
+        "sizes": {
+          "64": "b3dc2b98",
+          "128": "0d2f1628",
+          "256": "9124c79e",
+          "700": "a7987844",
+          "1500": "89b37336",
+          "3000": "82daab3f"
+        }
       },
       "persipura-jayapura": {
         "slug": "persipura-jayapura",
         "name": "Persipura Jayapura",
         "hash": "4222843e",
-        "league": "pegadaian-championship"
+        "league": "pegadaian-championship",
+        "sizes": {
+          "64": "72bd2182",
+          "128": "2f30974e",
+          "256": "25a8aecd",
+          "700": "656d5c4b",
+          "1500": "88161d8e",
+          "3000": "19b203b6"
+        }
       },
       "barito-putera": {
         "slug": "barito-putera",
         "name": "Barito Putera",
         "hash": "267c8010",
-        "league": "pegadaian-championship"
+        "league": "pegadaian-championship",
+        "sizes": {
+          "64": "16b6e59d",
+          "128": "95be8bc8",
+          "256": "4d7bd16a",
+          "700": "b5121f5f",
+          "1500": "eb4d6cd0",
+          "3000": "4a579ae2"
+        }
       },
       "kendal-tornado": {
         "slug": "kendal-tornado",
         "name": "Kendal Tornado FC",
         "hash": "b1936689",
-        "league": "pegadaian-championship"
+        "league": "pegadaian-championship",
+        "sizes": {
+          "64": "a8011c0c",
+          "128": "ef40848b",
+          "256": "5ead41fd",
+          "700": "c1e5f0df",
+          "1500": "70d136cf",
+          "3000": "1174bcec"
+        }
       },
       "deltras-sidoarjo": {
         "slug": "deltras-sidoarjo",
         "name": "Deltras Sidoarjo",
         "hash": "51d42908",
-        "league": "pegadaian-championship"
+        "league": "pegadaian-championship",
+        "sizes": {
+          "64": "e7decb07",
+          "128": "27d8dc0c",
+          "256": "996d3130",
+          "700": "bd076c06",
+          "1500": "5d441f1a",
+          "3000": "6a4b7bac"
+        }
       },
       "persela-lamongan": {
         "slug": "persela-lamongan",
         "name": "Persela Lamongan",
         "hash": "332733c7",
-        "league": "pegadaian-championship"
+        "league": "pegadaian-championship",
+        "sizes": {
+          "64": "856fb7f0",
+          "128": "3292fd00",
+          "256": "ae646524",
+          "700": "05b99e0b",
+          "1500": "e792342b",
+          "3000": "0ce53692"
+        }
       },
       "persiku-kudus": {
         "slug": "persiku-kudus",
         "name": "Persiku Kudus",
         "hash": "f93d042e",
-        "league": "pegadaian-championship"
+        "league": "pegadaian-championship",
+        "sizes": {
+          "64": "7556d504",
+          "128": "9fe93c08",
+          "256": "a096394f",
+          "700": "8d9f9f8d",
+          "1500": "2e9c4f67",
+          "3000": "443d658b"
+        }
       },
       "psis-semarang": {
         "slug": "psis-semarang",
         "name": "PSIS Semarang",
         "hash": "09aea260",
-        "league": "pegadaian-championship"
+        "league": "pegadaian-championship",
+        "sizes": {
+          "64": "124ad63e",
+          "128": "49102ace",
+          "256": "e437391a",
+          "700": "8a2ee32e",
+          "1500": "50c7e042",
+          "3000": "05dac050"
+        }
       },
       "persiba-balikpapan": {
         "slug": "persiba-balikpapan",
         "name": "Persiba Balikpapan",
         "hash": "c149420e",
-        "league": "pegadaian-championship"
+        "league": "pegadaian-championship",
+        "sizes": {
+          "64": "7bd563ad",
+          "128": "60019b15",
+          "256": "441a6bda",
+          "700": "cbf970a0",
+          "1500": "71294374",
+          "3000": "dcb59944"
+        }
       },
       "de-red-fc": {
         "slug": "de-red-fc",
         "name": "de Red FC",
         "hash": "01edeaef",
-        "league": "pegadaian-championship"
+        "league": "pegadaian-championship",
+        "sizes": {
+          "64": "10134237",
+          "128": "647890a5",
+          "256": "09d26b24",
+          "700": "0fdaaf33",
+          "1500": "afa9b44e",
+          "3000": "23084988"
+        }
       },
       "rans-nusantara-fc": {
         "slug": "rans-nusantara-fc",
         "name": "RANS Nusantara FC",
         "hash": "c6040aae",
-        "league": "pegadaian-championship"
+        "league": "pegadaian-championship",
+        "sizes": {
+          "64": "5e662c2b",
+          "128": "3eda4fae",
+          "256": "b7917fca",
+          "700": "ab53551d",
+          "1500": "031b51c6",
+          "3000": "47739add"
+        }
       },
       "psgc-ciamis": {
         "slug": "psgc-ciamis",
         "name": "PSGC Ciamis",
         "hash": "380ea247",
-        "league": "pegadaian-championship"
+        "league": "pegadaian-championship",
+        "sizes": {
+          "64": "e685dbd0",
+          "128": "76d288ad",
+          "256": "7719f317",
+          "700": "380f2569",
+          "1500": "70c29938",
+          "3000": "5d01e56e"
+        }
       },
       "piala-presiden": {
         "slug": "piala-presiden",
         "name": "Piala Presiden",
         "hash": "a2134417",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "838f4c71",
+          "128": "d2463015",
+          "256": "169b7d45",
+          "700": "bbe62ef0",
+          "1500": "760fc4be",
+          "3000": "67935602"
+        }
       },
       "garudayaksa-fc": {
         "slug": "garudayaksa-fc",
         "name": "Garudayaksa FC",
         "hash": "6ad22a55",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "6a9509fb",
+          "128": "fe2a3a14",
+          "256": "7123eb5a",
+          "700": "1d625195",
+          "1500": "dcfdec47",
+          "3000": "cca0ad2d"
+        }
       },
       "fc-bekasi-city": {
         "slug": "fc-bekasi-city",
         "name": "FC Bekasi City",
         "hash": "85fdae1d",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "626e0f0b",
+          "128": "620b91c7",
+          "256": "ad1bf72c",
+          "700": "d272b960",
+          "1500": "f84e9bfe",
+          "3000": "a6d7e43a"
+        }
       },
       "persekat-tegal": {
         "slug": "persekat-tegal",
         "name": "Persekat Tegal",
         "hash": "3c9d0c50",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "51e9cf90",
+          "128": "657103bd",
+          "256": "99d6c606",
+          "700": "e8135ad6",
+          "1500": "d01e5a65",
+          "3000": "a2395534"
+        }
       },
       "sriwijaya-fc": {
         "slug": "sriwijaya-fc",
         "name": "Sriwijaya FC",
         "hash": "2d20bd11",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "7bc266a4",
+          "128": "57eabcae",
+          "256": "92f1408a",
+          "700": "f6aca6a4",
+          "1500": "d7dcaf4e",
+          "3000": "e40d11dd"
+        }
       },
       "persipal-palu": {
         "slug": "persipal-palu",
         "name": "Persipal Palu FC",
         "hash": "1e71b069",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "b6bb746e",
+          "128": "93e55dca",
+          "256": "768c3d94",
+          "700": "8d3c8f59",
+          "1500": "355923eb",
+          "3000": "1f4103c3"
+        }
       },
       "nusantara-united-fc": {
         "slug": "nusantara-united-fc",
         "name": "Nusantara United FC",
         "hash": "3e5c3b19",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "e6a27fa7",
+          "128": "f1decc54",
+          "256": "5a5d0745",
+          "700": "9e157570",
+          "1500": "804b6a46",
+          "3000": "6ec5c0d4"
+        }
       },
       "persikota-tangerang": {
         "slug": "persikota-tangerang",
         "name": "Persikota Tangerang",
         "hash": "0b487f0d",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "c203ed22",
+          "128": "afbd32f8",
+          "256": "882fab2d",
+          "700": "43b1c49a",
+          "1500": "29b23734",
+          "3000": "56837fca"
+        }
       },
       "persikabo-1973": {
         "slug": "persikabo-1973",
         "name": "Persikabo 1973",
         "hash": "e066cc09",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "017b45b8",
+          "128": "8743db54",
+          "256": "53f73976",
+          "700": "9006f885",
+          "1500": "0d9efdab",
+          "3000": "dd125ada"
+        }
       },
       "persibo-bojonegoro": {
         "slug": "persibo-bojonegoro",
         "name": "Persibo Bojonegoro",
         "hash": "f30a87d0",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "335f7884",
+          "128": "47a59673",
+          "256": "458e7366",
+          "700": "c2172772",
+          "1500": "cd170cb2",
+          "3000": "118398bc"
+        }
       },
       "gresik-united": {
         "slug": "gresik-united",
         "name": "Gresik United",
         "hash": "a06726e7",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "34ebd50d",
+          "128": "f4abc1d2",
+          "256": "482f7e48",
+          "700": "8119b236",
+          "1500": "71584756",
+          "3000": "0bae5ee8"
+        }
       },
       "persewar-waropen": {
         "slug": "persewar-waropen",
         "name": "Persewar Waropen",
         "hash": "13fb6045",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "6f2f6493",
+          "128": "65bd4d8d",
+          "256": "715435d1",
+          "700": "1df11f14",
+          "1500": "3eefd0cf",
+          "3000": "c6d54bd2"
+        }
       },
       "persikas-subang": {
         "slug": "persikas-subang",
         "name": "Persikas Subang",
         "hash": "755181ae",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "dbed1b41",
+          "128": "91fcf209",
+          "256": "ef632a52",
+          "700": "03788c2a",
+          "1500": "a1914e73",
+          "3000": "53f0c4fb"
+        }
       },
       "persipa-pati": {
         "slug": "persipa-pati",
         "name": "Persipa Pati",
         "hash": "e43723e5",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "5e14a602",
+          "128": "858008e1",
+          "256": "5a219548",
+          "700": "52a86e84",
+          "1500": "f0caae20",
+          "3000": "ab647b34"
+        }
       },
       "java-united-fc": {
         "slug": "java-united-fc",
         "name": "Java United FC",
         "hash": "1dd211a4",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "a57e3ecd",
+          "128": "570beacc",
+          "256": "bd75e949",
+          "700": "c55d39a0",
+          "1500": "d57920d0",
+          "3000": "86af3d40"
+        }
       },
       "mitra-kukar": {
         "slug": "mitra-kukar",
         "league": "indonesian-super-league",
         "name": "Mitra Kukar",
-        "hash": "74c173e3"
+        "hash": "74c173e3",
+        "sizes": {
+          "64": "6e1e5161",
+          "128": "c276b5b3",
+          "256": "2430b700",
+          "700": "7cae47d3",
+          "1500": "f5fb9343",
+          "3000": "c89f95f5"
+        }
       },
       "perserang-serang": {
         "slug": "perserang-serang",
         "league": "indonesian-super-league",
         "name": "Perserang Serang",
-        "hash": "db06784f"
+        "hash": "db06784f",
+        "sizes": {
+          "64": "822cadf6",
+          "128": "b12c3986",
+          "256": "c40d8430",
+          "700": "043ed9ea",
+          "1500": "61757cc6",
+          "3000": "93f52135"
+        }
       }
     }
   }
