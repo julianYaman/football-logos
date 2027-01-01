@@ -33,3 +33,25 @@ describe("FootballLogo (Svelte)", () => {
     host.remove();
   });
 });
+
+it("recovers after a failed image when the country changes", async () => {
+  const { tick } = await import("svelte");
+  const { fromStore, writable } = await import("svelte/store");
+  const country = writable("DE");
+  const state = fromStore(country);
+  const target = document.createElement("div");
+  let errors = 0;
+  const app = mount(FootballLogo, {
+    target,
+    props: { get country() { return state.current; }, onerror: () => errors++ },
+  });
+  target.querySelector("img")!.dispatchEvent(new Event("error"));
+  await tick();
+  expect(target.querySelector("img")).toBeNull();
+  expect(target.querySelector("span")?.getAttribute("aria-label")).toContain("Bundesliga");
+  expect(errors).toBe(1);
+  country.set("ENG");
+  await tick();
+  expect(target.querySelector("img")?.src).toContain("/england/");
+  await unmount(app);
+});

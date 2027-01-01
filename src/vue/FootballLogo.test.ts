@@ -24,3 +24,18 @@ describe("FootballLogo (Vue)", () => {
     expect(wrapper.get("span").attributes("role")).toBe("img");
   });
 });
+
+it("shows the fallback slot after an error and recovers on a new URL", async () => {
+  let errors = 0;
+  const wrapper = mount(FootballLogo, {
+    props: { country: "DE" },
+    attrs: { onError: () => errors++ },
+    slots: { fallback: "Unavailable" },
+  });
+  await wrapper.get("img").trigger("error");
+  expect(wrapper.text()).toBe("Unavailable");
+  expect(errors).toBe(1);
+  await wrapper.setProps({ country: "ENG" });
+  expect(wrapper.get("img").attributes("src")).toContain("/england/");
+  wrapper.unmount();
+});

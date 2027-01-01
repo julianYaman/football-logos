@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, useAttrs } from "vue";
+import { computed, ref, useAttrs, watch } from "vue";
 import type { SourceSize, LogoVariant } from "football-logos";
 import { LogoResolveError, resolveFootballLogo } from "football-logos";
 
@@ -38,11 +38,16 @@ const resolved = computed(() => {
     throw error;
   }
 });
+
+const failed = ref(false);
+watch(() => resolved.value?.url, () => { failed.value = false; });
 </script>
 
 <template>
   <img
-    v-if="resolved"
+    v-if="resolved && !failed"
+    :key="resolved.url"
+    @error="failed = true"
     v-bind="attrs"
     :src="resolved.url"
     :width="size"
@@ -55,7 +60,7 @@ const resolved = computed(() => {
     <span
       v-bind="attrs"
       role="img"
-      :aria-label="alt ?? 'Unknown football logo'"
+      :aria-label="alt ?? resolved?.name ?? 'Unknown football logo'"
       :style="{
         display: 'inline-block',
         width: `${size}px`,

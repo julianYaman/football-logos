@@ -1,3 +1,4 @@
+import { useState } from "react";
 import type {
   ImgHTMLAttributes,
   ReactNode,
@@ -29,39 +30,56 @@ export function FootballLogo({
   fallback,
   ...imgProps
 }: FootballLogoProps) {
+  let record;
   try {
-    const record = resolveFootballLogo({ country, club, sourceSize, variant });
-    return (
-      <img
-        src={record.url}
-        width={size}
-        height={size}
-        alt={alt ?? record.name}
-        className={className}
-        style={style}
-        loading={loading}
-        decoding={decoding}
-        {...imgProps}
-      />
-    );
+    record = resolveFootballLogo({ country, club, sourceSize, variant });
   } catch (caught) {
     if (!(caught instanceof LogoResolveError)) throw caught;
-    if (fallback === null) return null;
-    if (fallback) return fallback;
-    return (
-      <span
-        role="img"
-        aria-label={alt ?? "Unknown football logo"}
-        className={className}
-        style={{
-          display: "inline-block",
-          width: size,
-          height: size,
-          borderRadius: "999px",
-          background: "color-mix(in srgb, currentColor 12%, transparent)",
-          ...style,
-        }}
-      />
-    );
   }
+
+  const label = alt ?? record?.name ?? "Unknown football logo";
+  const placeholder = fallback === undefined ? (
+    <span
+      role="img"
+      aria-label={label}
+      className={className}
+      style={{
+        display: "inline-block",
+        width: size,
+        height: size,
+        borderRadius: "999px",
+        background: "color-mix(in srgb, currentColor 12%, transparent)",
+        ...style,
+      }}
+    />
+  ) : fallback;
+
+  if (!record) return placeholder;
+  return (
+    <LogoImage
+      key={record.url}
+      src={record.url}
+      width={size}
+      height={size}
+      alt={label}
+      className={className}
+      style={style}
+      loading={loading}
+      decoding={decoding}
+      fallback={placeholder}
+      {...imgProps}
+    />
+  );
+}
+
+// A new URL remounts this child, so a failed request cannot hide the next logo.
+function LogoImage({ fallback, onError, ...props }: ImgHTMLAttributes<HTMLImageElement> & {
+  fallback: ReactNode;
+}) {
+  const [failed, setFailed] = useState(false);
+  if (failed) return fallback;
+  return <img {...props} onError={(event) => {
+    setFailed(true);
+    onError?.(event);
+  }} />;
 }
