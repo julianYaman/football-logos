@@ -3,10 +3,14 @@
     LogoResolveError,
     resolveFootballLogo,
     type ResolvedLogo,
+    type LogoVariant,
+    type SourceSize,
   } from "football-logos";
 
   export let country: string;
   export let club: string | undefined = undefined;
+  export let sourceSize: SourceSize | undefined = undefined;
+  export let variant: LogoVariant | undefined = undefined;
   export let size: number = 48;
   export let alt: string | undefined = undefined;
   export let className: string | undefined = undefined;
@@ -17,7 +21,7 @@
 
   $: {
     try {
-      record = resolveFootballLogo({ country, club });
+      record = resolveFootballLogo({ country, club, sourceSize, variant });
     } catch (error) {
       if (!(error instanceof LogoResolveError)) throw error;
       record = null;

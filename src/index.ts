@@ -1,3 +1,4 @@
+import { parseVariants } from "./variants.js";
 import fallbackCatalog from "./catalog.fallback.json";
 import type { Catalog, LookupInput } from "./types.js";
 import {
@@ -128,3 +129,14 @@ export function stopCatalogRefresh(): void {
 
 export type { Catalog, LookupInput, ResolvedLogo } from "./types.js";
 export { LogoResolveError } from "./resolve.js";
+
+export type { SourceSize, LogoVariant, LogoStyle } from "./types.js";
+export type { LogoVariants } from "./variants.js";
+
+/** Fetch color metadata on the server. Only the HTML detail page is requested. */
+export async function loadLogoVariants(input: Pick<LookupInput, "country" | "club">) {
+  const { pagePath, slug } = resolveFootballLogo({ country: input.country, club: input.club });
+  const response = await fetch("https://football-logos.cc" + pagePath);
+  if (!response.ok) throw new Error(`Could not load ${pagePath} (HTTP ${response.status})`);
+  return parseVariants(await response.text(), pagePath, slug);
+}

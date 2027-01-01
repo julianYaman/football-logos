@@ -47,7 +47,7 @@ export function resolveFootballLogo(
   }
 
   if (input.club == null || input.club === "") {
-    return leagueLogo(match.country, match.league, match.code, catalog);
+    return leagueLogo(match.country, match.league, match.code, catalog, input);
   }
 
   const club = findClub(
@@ -68,6 +68,8 @@ export function resolveFootballLogo(
         league: club.league || undefined,
       },
       catalog,
+      input,
+      club.sizes,
     );
   }
 
@@ -78,6 +80,7 @@ export function resolveFootballLogo(
       league,
       league.code ?? match.country.iso2,
       catalog,
+      input,
     );
   }
 
@@ -93,7 +96,7 @@ export function getFootballLogoUrl(
 ): string {
   const record = resolveFootballLogo(input, catalog);
   return input.assetBase
-    ? assetUrl(record, catalog, input.assetBase)
+    ? assetUrl(record, catalog, input, input.assetBase)
     : record.url;
 }
 
@@ -187,18 +190,31 @@ export function findCountry(
 function assetUrl(
   record: Pick<ResolvedLogo, "country" | "slug" | "hash">,
   catalog: Catalog,
+  input: LookupInput,
   assetBase?: string,
 ): string {
   const base = assetBase ?? catalog.assetBase ?? DEFAULT_ASSET_BASE;
-  const size = catalog.defaultSize ?? CDN_SIZE;
-  return `${base}/${record.country}/${size}x${size}/${record.slug}.${record.hash}.png`;
+  const size = input.sourceSize ?? catalog.defaultSize ?? CDN_SIZE;
+  const suffix = input.variant ? `--${input.variant.style}` : "";
+  return `${base}/${record.country}/${size}x${size}/${record.slug}${suffix}.${record.hash}.png`;
 }
 
 function withUrl(
   record: Omit<ResolvedLogo, "url">,
   catalog: Catalog,
+  input: LookupInput,
+  sizes: LeagueRecord["sizes"],
 ): ResolvedLogo {
-  return { ...record, url: assetUrl(record, catalog) };
+  const size = input.sourceSize ?? CDN_SIZE;
+  const variant = input.variant;
+  const hash = variant
+    ? variant.pagePath === record.pagePath && variant.sizes[size]
+    : size === CDN_SIZE ? record.hash : sizes?.[size];
+  if (!hash) {
+    throw new LogoResolveError("NOT_FOUND", `No ${size}px ${variant?.style ?? "original"} PNG for ${record.pagePath}`);
+  }
+  const selected = { ...record, hash };
+  return { ...selected, url: assetUrl(selected, catalog, input) };
 }
 
 function leagueLogo(
@@ -206,6 +222,7 @@ function leagueLogo(
   league: LeagueRecord,
   iso2: string,
   catalog: Catalog,
+  input: LookupInput,
 ): ResolvedLogo {
   return withUrl(
     {
@@ -218,6 +235,8 @@ function leagueLogo(
       pagePath: `/${country.slug}/${league.slug}/`,
     },
     catalog,
+    input,
+    league.sizes,
   );
 }
 
