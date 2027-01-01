@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T14:02:48.372Z",
+  "generatedAt": "2027-01-01T14:41:26.186Z",
   "defaultSize": 512,
   "assetBase": "https://assets.football-logos.cc/logos",
   "countries": [
@@ -205,7 +205,7 @@
       "iso2": "BR",
       "name": "Brazil",
       "defaultLeague": "brazilian-serie-a",
-      "clubCount": 316
+      "clubCount": 321
     },
     {
       "slug": "british-virgin-islands",
@@ -310,7 +310,7 @@
       "iso2": "CN",
       "name": "China",
       "defaultLeague": "chinese-super-league",
-      "clubCount": 28
+      "clubCount": 29
     },
     {
       "slug": "colombia",
@@ -1528,7 +1528,7 @@
       "iso2": "US",
       "name": "United States",
       "defaultLeague": "mls",
-      "clubCount": 147
+      "clubCount": 154
     },
     {
       "slug": "uruguay",
@@ -1608,5 +1608,5 @@
       "clubCount": 1
     }
   ],
-  "contentHash": "f3fc4c30ba81007f"
+  "contentHash": "bd0b118983199841"
 }

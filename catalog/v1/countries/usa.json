@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T14:02:48.372Z",
+  "generatedAt": "2027-01-01T14:41:26.186Z",
   "country": {
     "slug": "usa",
     "iso2": "US",
@@ -931,6 +931,48 @@
         "league": "mls",
         "name": "Cincinnati Kings",
         "hash": "112a225d"
+      },
+      "cleveland-city-stars": {
+        "slug": "cleveland-city-stars",
+        "league": "mls",
+        "name": "Cleveland City Stars",
+        "hash": "487aad7b"
+      },
+      "fc-hasental": {
+        "slug": "fc-hasental",
+        "league": "mls",
+        "name": "FC Hasental",
+        "hash": "c891bb46"
+      },
+      "fort-lauderdale-strikers": {
+        "slug": "fort-lauderdale-strikers",
+        "league": "mls",
+        "name": "Fort Lauderdale Strikers",
+        "hash": "d68a0135"
+      },
+      "fresno-fc": {
+        "slug": "fresno-fc",
+        "league": "mls",
+        "name": "Fresno FC",
+        "hash": "c8627912"
+      },
+      "grand-rapids-fc": {
+        "slug": "grand-rapids-fc",
+        "league": "mls",
+        "name": "Grand Rapids FC",
+        "hash": "ba7d9f84"
+      },
+      "lansing-ignite-fc": {
+        "slug": "lansing-ignite-fc",
+        "league": "mls",
+        "name": "Lansing Ignite FC",
+        "hash": "aa485c67"
+      },
+      "lansing-united": {
+        "slug": "lansing-united",
+        "league": "mls",
+        "name": "Lansing United",
+        "hash": "25d8a172"
       }
     }
   }
