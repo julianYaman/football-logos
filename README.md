@@ -6,7 +6,7 @@
 
 Hotlink football club and league crests from [football-logos.cc](https://football-logos.cc) in React, Vue, Svelte, Astro, or any framework.
 
-Pass a country and a club (or league). The package returns the public 512×512 PNG URL on `assets.football-logos.cc`.
+Pass a country and a club (or league). The package returns the public 512×512 PNG URL on `assets.football-logos.cc` by default. See [color variants](docs/guide/functions/get-football-logo-url.md#color-variants) for server-side usage.
 
 [Docs](https://football-logos.yamanlabs.com) · [Catalog](https://football-logos.yamanlabs.com/guide/catalog/clubs) · [Disclaimer](https://football-logos.yamanlabs.com/guide/disclaimer)
 

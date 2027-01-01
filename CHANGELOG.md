@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Server-loaded 512px color variants for the resolver and all four FootballLogo components.
+
 ## [0.4.0] - 2026-09-20
 
 ### Added

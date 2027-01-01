@@ -2,8 +2,16 @@ export type LogoKind = "club" | "league";
 
 export type LogoResolveCode = "INVALID" | "NOT_FOUND" | "AMBIGUOUS";
 
+export type LogoStyle = "black-monochrome" | "white-monochrome" | "gold" | "silver" | "neon" | "rainbow" | "metallic";
+export type LogoVariant = {
+  pagePath: string;
+  style: LogoStyle;
+  hash: string;
+};
+
 export type LookupInput = {
   country: string;
+  variant?: LogoVariant;
   club?: string | null;
 };
 

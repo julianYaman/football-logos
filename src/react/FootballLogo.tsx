@@ -2,11 +2,13 @@ import type {
   ImgHTMLAttributes,
   ReactNode,
 } from "react";
+import type { LogoVariant } from "../index.js";
 import { LogoResolveError, resolveFootballLogo } from "../index.js";
 
 export type FootballLogoProps = {
   country: string;
   club?: string | null;
+  variant?: LogoVariant;
   size?: number;
   alt?: string;
   fallback?: ReactNode | null;
@@ -15,6 +17,7 @@ export type FootballLogoProps = {
 export function FootballLogo({
   country,
   club,
+  variant,
   size = 48,
   alt,
   className,
@@ -25,7 +28,7 @@ export function FootballLogo({
   ...imgProps
 }: FootballLogoProps) {
   try {
-    const record = resolveFootballLogo({ country, club });
+    const record = resolveFootballLogo({ country, club, variant });
     return (
       <img
         src={record.url}
