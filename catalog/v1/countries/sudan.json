@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-16T15:09:50.342Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "sudan",
     "iso2": "SD",
@@ -11,7 +11,15 @@
         "slug": "sudan-national-team",
         "name": "Sudan National Team",
         "hash": "9e0d9c10",
-        "code": "SD"
+        "code": "SD",
+        "sizes": {
+          "64": "e90cd56a",
+          "128": "b63d4e7c",
+          "256": "26c34b39",
+          "700": "512e431a",
+          "1500": "10024c82",
+          "3000": "96487d03"
+        }
       }
     },
     "clubs": {
@@ -19,7 +27,15 @@
         "slug": "al-merrikh",
         "league": "sudan-national-team",
         "name": "Al-Merrikh SC",
-        "hash": "73d4f502"
+        "hash": "73d4f502",
+        "sizes": {
+          "64": "d8592f18",
+          "128": "0e1e4d8e",
+          "256": "b5202d3f",
+          "700": "5ff9f534",
+          "1500": "6036b20f",
+          "3000": "b0bafc3c"
+        }
       }
     }
   }

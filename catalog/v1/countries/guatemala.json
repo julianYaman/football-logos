@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "guatemala",
     "iso2": "GT",
@@ -11,12 +11,28 @@
         "slug": "liga-nacional-de-futbol-de-guatemala",
         "name": "Liga Nacional de Fútbol de Guatemala",
         "hash": "c8921781",
-        "code": "GT"
+        "code": "GT",
+        "sizes": {
+          "64": "cbc0e2ea",
+          "128": "dee06645",
+          "256": "2c380339",
+          "700": "0e66e42f",
+          "1500": "f8aafe42",
+          "3000": "2573988a"
+        }
       },
       "guatemala-national-team": {
         "slug": "guatemala-national-team",
         "name": "Guatemala National Team",
-        "hash": "e5f28365"
+        "hash": "e5f28365",
+        "sizes": {
+          "64": "00b59052",
+          "128": "c6fa13ed",
+          "256": "94051bc1",
+          "700": "f6d89cc7",
+          "1500": "8696f142",
+          "3000": "50178a9d"
+        }
       }
     },
     "clubs": {
@@ -24,73 +40,169 @@
         "slug": "municipal",
         "name": "CSD Municipal",
         "hash": "5633262f",
-        "league": "liga-nacional-de-futbol-de-guatemala"
+        "league": "liga-nacional-de-futbol-de-guatemala",
+        "sizes": {
+          "64": "a988ee7c",
+          "128": "dbea22ba",
+          "256": "fe2125ba",
+          "700": "dea7e49b",
+          "1500": "cee580ee",
+          "3000": "af93bcc6"
+        }
       },
       "antigua-gfc": {
         "slug": "antigua-gfc",
         "name": "Antigua GFC",
         "hash": "190c37c9",
-        "league": "liga-nacional-de-futbol-de-guatemala"
+        "league": "liga-nacional-de-futbol-de-guatemala",
+        "sizes": {
+          "64": "04ce7020",
+          "128": "43257db2",
+          "256": "211b0da5",
+          "700": "7042f2e0",
+          "1500": "dd013806",
+          "3000": "931666b6"
+        }
       },
       "san-pedro-fc": {
         "slug": "san-pedro-fc",
         "name": "San Pedro FC",
         "hash": "3d7137e6",
-        "league": "liga-nacional-de-futbol-de-guatemala"
+        "league": "liga-nacional-de-futbol-de-guatemala",
+        "sizes": {
+          "64": "c101eb4a",
+          "128": "32cb2ae1",
+          "256": "f6ff1397",
+          "700": "22f726da",
+          "1500": "31ab1d7a",
+          "3000": "e8dcf18b"
+        }
       },
       "guastatoya": {
         "slug": "guastatoya",
         "name": "Guastatoya",
         "hash": "b8d0c888",
-        "league": "liga-nacional-de-futbol-de-guatemala"
+        "league": "liga-nacional-de-futbol-de-guatemala",
+        "sizes": {
+          "64": "3b7f2a0c",
+          "128": "356c75da",
+          "256": "2affec59",
+          "700": "113151e9",
+          "1500": "f3e6153f",
+          "3000": "39dc8636"
+        }
       },
       "deportivo-mixco": {
         "slug": "deportivo-mixco",
         "name": "Deportivo Mixco",
         "hash": "03358cee",
-        "league": "liga-nacional-de-futbol-de-guatemala"
+        "league": "liga-nacional-de-futbol-de-guatemala",
+        "sizes": {
+          "64": "0540918d",
+          "128": "b1148234",
+          "256": "923b038d",
+          "700": "7a40ce6e",
+          "1500": "c62ef80e",
+          "3000": "647a548d"
+        }
       },
       "deportivo-marquense": {
         "slug": "deportivo-marquense",
         "name": "Deportivo Marquense",
         "hash": "ba61df5f",
-        "league": "liga-nacional-de-futbol-de-guatemala"
+        "league": "liga-nacional-de-futbol-de-guatemala",
+        "sizes": {
+          "64": "899f115e",
+          "128": "cf8a7ed5",
+          "256": "e8c980a5",
+          "700": "2f8c8c0a",
+          "1500": "a329adc3",
+          "3000": "d2494f89"
+        }
       },
       "xelaju-mc": {
         "slug": "xelaju-mc",
         "name": "Xelajú MC",
         "hash": "da1dc09e",
-        "league": "liga-nacional-de-futbol-de-guatemala"
+        "league": "liga-nacional-de-futbol-de-guatemala",
+        "sizes": {
+          "64": "6b904f95",
+          "128": "1c866ffa",
+          "256": "6bbacf5e",
+          "700": "a8de51c4",
+          "1500": "6eefd292",
+          "3000": "4ffc4387"
+        }
       },
       "aurora-fc": {
         "slug": "aurora-fc",
         "name": "Aurora FC",
         "hash": "a1e7d538",
-        "league": "liga-nacional-de-futbol-de-guatemala"
+        "league": "liga-nacional-de-futbol-de-guatemala",
+        "sizes": {
+          "64": "b85c22b6",
+          "128": "d22b5174",
+          "256": "05975abe",
+          "700": "4b05572a",
+          "1500": "ddce45f3",
+          "3000": "b92129cf"
+        }
       },
       "comunicaciones-fc": {
         "slug": "comunicaciones-fc",
         "name": "Comunicaciones FC",
         "hash": "c3b01276",
-        "league": "liga-nacional-de-futbol-de-guatemala"
+        "league": "liga-nacional-de-futbol-de-guatemala",
+        "sizes": {
+          "64": "7068f9e1",
+          "128": "00c30147",
+          "256": "16ad014c",
+          "700": "76dacfff",
+          "1500": "c1f049f2",
+          "3000": "6e33f52e"
+        }
       },
       "deportivo-malacateco": {
         "slug": "deportivo-malacateco",
         "name": "Deportivo Malacateco",
         "hash": "e1c99a5e",
-        "league": "liga-nacional-de-futbol-de-guatemala"
+        "league": "liga-nacional-de-futbol-de-guatemala",
+        "sizes": {
+          "64": "5046875a",
+          "128": "ae806723",
+          "256": "8155a231",
+          "700": "7ebb9d51",
+          "1500": "c9caca4b",
+          "3000": "8785e2eb"
+        }
       },
       "coban-imperial": {
         "slug": "coban-imperial",
         "name": "Cobán Imperial",
         "hash": "d76f2d1a",
-        "league": "liga-nacional-de-futbol-de-guatemala"
+        "league": "liga-nacional-de-futbol-de-guatemala",
+        "sizes": {
+          "64": "86d2d823",
+          "128": "bfbccc0b",
+          "256": "17496f08",
+          "700": "a396a935",
+          "1500": "f7feb16a",
+          "3000": "dd1ce2f6"
+        }
       },
       "deportivo-suchitepequez": {
         "slug": "deportivo-suchitepequez",
         "name": "Deportivo Suchitepéquez",
         "hash": "58ae2493",
-        "league": "liga-nacional-de-futbol-de-guatemala"
+        "league": "liga-nacional-de-futbol-de-guatemala",
+        "sizes": {
+          "64": "9a6785da",
+          "128": "24699012",
+          "256": "a7acef70",
+          "700": "318f1f41",
+          "1500": "4cc85456",
+          "3000": "d23c3bb8"
+        }
       }
     }
   }

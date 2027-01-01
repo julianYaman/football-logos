@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-10-22T11:29:25.876Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "iran",
     "iso2": "IR",
@@ -10,13 +10,29 @@
       "iran-national-team": {
         "slug": "iran-national-team",
         "name": "Iran National Team",
-        "hash": "fc7f0f0e"
+        "hash": "fc7f0f0e",
+        "sizes": {
+          "64": "b40d4914",
+          "128": "c81b848b",
+          "256": "5af703f0",
+          "700": "58d01230",
+          "1500": "c2d18212",
+          "3000": "36ad32fd"
+        }
       },
       "persian-gulf-pro-league": {
         "slug": "persian-gulf-pro-league",
         "name": "Persian Gulf Pro League",
         "hash": "4828a5be",
-        "code": "IR"
+        "code": "IR",
+        "sizes": {
+          "64": "20e45a80",
+          "128": "378b34e0",
+          "256": "2a0158d6",
+          "700": "8c497c2d",
+          "1500": "1ea24d69",
+          "3000": "c7889001"
+        }
       }
     },
     "clubs": {
@@ -24,103 +40,239 @@
         "slug": "esteghlal",
         "name": "Esteghlal",
         "hash": "76226962",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "52078a97",
+          "128": "9a1cf7a7",
+          "256": "14e9eed3",
+          "700": "17c208d7",
+          "1500": "fba59f69",
+          "3000": "ebe10ecd"
+        }
       },
       "sepahan": {
         "slug": "sepahan",
         "name": "Sepahan",
         "hash": "4236818f",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "73df2364",
+          "128": "5fdf83ac",
+          "256": "c3e08775",
+          "700": "4f640019",
+          "1500": "e540987a",
+          "3000": "7e7fd780"
+        }
       },
       "tractor": {
         "slug": "tractor",
         "name": "Tractor",
         "hash": "6b2ff668",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "07cbe619",
+          "128": "61931883",
+          "256": "7a71abfe",
+          "700": "c2e5a051",
+          "1500": "e213603f",
+          "3000": "32c4c78f"
+        }
       },
       "gol-gohar": {
         "slug": "gol-gohar",
         "name": "Gol Gohar",
         "hash": "c6984682",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "b9cbc521",
+          "128": "2b45a531",
+          "256": "530029a0",
+          "700": "4251b9c4",
+          "1500": "fff0a2ab",
+          "3000": "62c7c214"
+        }
       },
       "persepolis": {
         "slug": "persepolis",
         "name": "Persepolis",
         "hash": "fc08e4d2",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "f1252522",
+          "128": "9d5e7d5f",
+          "256": "41501b14",
+          "700": "e137559e",
+          "1500": "15d72c8a",
+          "3000": "c2f4db4c"
+        }
       },
       "chadormalu-ardakan": {
         "slug": "chadormalu-ardakan",
         "name": "Chadormalu Ardakan",
         "hash": "cb627ed0",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "60517b39",
+          "128": "ad134293",
+          "256": "dde52e2e",
+          "700": "e44c16af",
+          "1500": "4b77da7c",
+          "3000": "f03bc45d"
+        }
       },
       "fajr-sepasi": {
         "slug": "fajr-sepasi",
         "name": "Fajr Sepasi",
         "hash": "f55af0a0",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "d114e0e4",
+          "128": "9cdd70cd",
+          "256": "721f6f01",
+          "700": "48c48d9c",
+          "1500": "88e6c1c1",
+          "3000": "7875e32a"
+        }
       },
       "kheybar-khorramabad": {
         "slug": "kheybar-khorramabad",
         "name": "Kheybar Khorramabad",
         "hash": "3e73bbe3",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "78749001",
+          "128": "424ad236",
+          "256": "4d9e0b4b",
+          "700": "9cfc7c5d",
+          "1500": "5e4e3a6e",
+          "3000": "9e6df84a"
+        }
       },
       "malavan": {
         "slug": "malavan",
         "name": "Malavan",
         "hash": "a223111a",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "eb9c2af5",
+          "128": "a7d68348",
+          "256": "01b96e85",
+          "700": "74f9d873",
+          "1500": "f2212281",
+          "3000": "abf21583"
+        }
       },
       "foolad": {
         "slug": "foolad",
         "name": "Foolad",
         "hash": "78439da8",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "5d4948e1",
+          "128": "8f2eb07d",
+          "256": "6358c33b",
+          "700": "076084d1",
+          "1500": "59d651c9",
+          "3000": "93a2b7ae"
+        }
       },
       "esteghlal-khuzestan": {
         "slug": "esteghlal-khuzestan",
         "name": "Esteghlal Khuzestan",
         "hash": "82d138a1",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "90d1cb4c",
+          "128": "e0ae12c7",
+          "256": "8106e6d4",
+          "700": "0758c01d",
+          "1500": "6e3aa041",
+          "3000": "dce7105a"
+        }
       },
       "paykan": {
         "slug": "paykan",
         "name": "Paykan",
         "hash": "1d8a1405",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "05e5698b",
+          "128": "22d5ed53",
+          "256": "370caa8e",
+          "700": "e8957779",
+          "1500": "53b17daa",
+          "3000": "8fa965c5"
+        }
       },
       "aluminium-arak": {
         "slug": "aluminium-arak",
         "name": "Aluminium Arak",
         "hash": "63a6402a",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "81c72768",
+          "128": "ea6fe982",
+          "256": "1a111425",
+          "700": "4500455d",
+          "1500": "e2e258d2",
+          "3000": "dfb3e660"
+        }
       },
       "shams-azar": {
         "slug": "shams-azar",
         "name": "Shams Azar",
         "hash": "97c04fde",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "4dfa90a9",
+          "128": "4fccbe2d",
+          "256": "0a2300c7",
+          "700": "95746935",
+          "1500": "2fee2eaf",
+          "3000": "d8148ffe"
+        }
       },
       "zob-ahan": {
         "slug": "zob-ahan",
         "name": "Zob Ahan",
         "hash": "5a2b29e0",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "189098b1",
+          "128": "8ecc410e",
+          "256": "328852d5",
+          "700": "8ed2e98a",
+          "1500": "44c627a6",
+          "3000": "6e451033"
+        }
       },
       "mes-rafsanjan": {
         "slug": "mes-rafsanjan",
         "name": "Mes Rafsanjan",
         "hash": "c1635af1",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "8cb9f2aa",
+          "128": "bc1e99f2",
+          "256": "3158ffc2",
+          "700": "3436aa41",
+          "1500": "ff8bd66e",
+          "3000": "70c0cf8b"
+        }
       },
       "esteghlal-fc": {
         "slug": "esteghlal-fc",
         "league": "persian-gulf-pro-league",
         "name": "Esteghlal FC",
-        "hash": "8ccdb0e7"
+        "hash": "8ccdb0e7",
+        "sizes": {
+          "64": "26458cda",
+          "128": "9ad20a88",
+          "256": "a46d5510",
+          "700": "5a501cbd",
+          "1500": "7d21d138",
+          "3000": "d2ee632a"
+        }
       }
     }
   }

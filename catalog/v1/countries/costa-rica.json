@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "costa-rica",
     "iso2": "CR",
@@ -11,12 +11,28 @@
         "slug": "primera-division",
         "name": "Primera División",
         "hash": "a1f41b18",
-        "code": "CR"
+        "code": "CR",
+        "sizes": {
+          "64": "f1c46200",
+          "128": "17ee9279",
+          "256": "926f0fd0",
+          "700": "fcfbbe74",
+          "1500": "1784061c",
+          "3000": "7b2882a6"
+        }
       },
       "costa-rica-national-team": {
         "slug": "costa-rica-national-team",
         "name": "Costa Rica National Team",
-        "hash": "44703f4d"
+        "hash": "44703f4d",
+        "sizes": {
+          "64": "b4a2ed70",
+          "128": "755ca3eb",
+          "256": "dc76ad85",
+          "700": "bbfa9909",
+          "1500": "197511db",
+          "3000": "4c750c01"
+        }
       }
     },
     "clubs": {
@@ -24,73 +40,169 @@
         "slug": "ld-alajuelense",
         "name": "Liga Deportiva Alajuelense",
         "hash": "45ce4a1a",
-        "league": "primera-division"
+        "league": "primera-division",
+        "sizes": {
+          "64": "d0b13232",
+          "128": "3992b2b6",
+          "256": "0cb1f383",
+          "700": "cdd3bba4",
+          "1500": "6bc0d929",
+          "3000": "cd458ae1"
+        }
       },
       "herediano": {
         "slug": "herediano",
         "name": "Club Sport Herediano",
         "hash": "2acca6f0",
-        "league": "primera-division"
+        "league": "primera-division",
+        "sizes": {
+          "64": "ec17c086",
+          "128": "d656f119",
+          "256": "0e0bd467",
+          "700": "67fc9cd5",
+          "1500": "3b1f767d",
+          "3000": "a3be3881"
+        }
       },
       "deportivo-saprissa": {
         "slug": "deportivo-saprissa",
         "name": "Deportivo Saprissa",
         "hash": "306bd859",
-        "league": "primera-division"
+        "league": "primera-division",
+        "sizes": {
+          "64": "50f730fd",
+          "128": "8ace6bef",
+          "256": "d40806a2",
+          "700": "dc9bb012",
+          "1500": "fd52a4bf",
+          "3000": "a57ea644"
+        }
       },
       "cs-cartagines": {
         "slug": "cs-cartagines",
         "name": "Club Sport Cartaginés",
         "hash": "03ead3ac",
-        "league": "primera-division"
+        "league": "primera-division",
+        "sizes": {
+          "64": "611eca6a",
+          "128": "3880b2d0",
+          "256": "f8da55a3",
+          "700": "953bd21d",
+          "1500": "63ea230b",
+          "3000": "59a60dbf"
+        }
       },
       "municipal-perez-zeledon": {
         "slug": "municipal-perez-zeledon",
         "name": "Municipal Pérez Zeledón",
         "hash": "09ac2256",
-        "league": "primera-division"
+        "league": "primera-division",
+        "sizes": {
+          "64": "454a5f61",
+          "128": "8c50c2f4",
+          "256": "40170ad3",
+          "700": "80435f9b",
+          "1500": "fdcd025c",
+          "3000": "fe863e3b"
+        }
       },
       "puntarenas": {
         "slug": "puntarenas",
         "name": "Puntarenas FC",
         "hash": "3ad08d91",
-        "league": "primera-division"
+        "league": "primera-division",
+        "sizes": {
+          "64": "7f6cdb0a",
+          "128": "6b3a7db2",
+          "256": "0e4f5212",
+          "700": "5d92ff41",
+          "1500": "3aa4380c",
+          "3000": "b7561e64"
+        }
       },
       "sporting-san-jose": {
         "slug": "sporting-san-jose",
         "name": "Sporting FC",
         "hash": "77545c1e",
-        "league": "primera-division"
+        "league": "primera-division",
+        "sizes": {
+          "64": "d08cc71e",
+          "128": "b321dedb",
+          "256": "5039a5c9",
+          "700": "04a20491",
+          "1500": "9887ad6b",
+          "3000": "aa3750e5"
+        }
       },
       "deportiva-san-carlos": {
         "slug": "deportiva-san-carlos",
         "name": "Asociación Deportiva San Carlos",
         "hash": "fd019bf4",
-        "league": "primera-division"
+        "league": "primera-division",
+        "sizes": {
+          "64": "9cd07869",
+          "128": "d96645db",
+          "256": "1ccf7e98",
+          "700": "1b09aeed",
+          "1500": "6cbdf569",
+          "3000": "e6fab917"
+        }
       },
       "escorpiones-de-belen": {
         "slug": "escorpiones-de-belen",
         "name": "Escorpiones de Belén",
         "hash": "041809c6",
-        "league": "primera-division"
+        "league": "primera-division",
+        "sizes": {
+          "64": "f7913475",
+          "128": "07952836",
+          "256": "dcfb5174",
+          "700": "1e2e7579",
+          "1500": "9d2bebf3",
+          "3000": "064dbecc"
+        }
       },
       "inter-san-carlos": {
         "slug": "inter-san-carlos",
         "name": "Inter San Carlos",
         "hash": "65a98f53",
-        "league": "primera-division"
+        "league": "primera-division",
+        "sizes": {
+          "64": "a7f3aee5",
+          "128": "f88bca82",
+          "256": "49a2661e",
+          "700": "42835907",
+          "1500": "972a5f25",
+          "3000": "a44f0838"
+        }
       },
       "municipal-liberia": {
         "slug": "municipal-liberia",
         "name": "AD Municipal Liberia",
         "hash": "7b687f2d",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "6688326b",
+          "128": "df4da5be",
+          "256": "feb2ea59",
+          "700": "123e4040",
+          "1500": "3c3551dd",
+          "3000": "2b888632"
+        }
       },
       "guadalupe": {
         "slug": "guadalupe",
         "name": "Guadalupe FC",
         "hash": "2bf70991",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "aa7c237d",
+          "128": "a192155a",
+          "256": "6ba49f14",
+          "700": "281af81b",
+          "1500": "b4cdc64d",
+          "3000": "6918c55d"
+        }
       }
     }
   }

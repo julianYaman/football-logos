@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "anguilla",
     "iso2": "AI",
@@ -11,7 +11,15 @@
         "slug": "anguilla-national-team",
         "name": "Anguilla National Team",
         "hash": "c576a725",
-        "code": "AI"
+        "code": "AI",
+        "sizes": {
+          "64": "9a0a4bb5",
+          "128": "2da86043",
+          "256": "d796169d",
+          "700": "1d614a79",
+          "1500": "41c739c3",
+          "3000": "4e8abcff"
+        }
       }
     },
     "clubs": {}

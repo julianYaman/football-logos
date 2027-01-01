@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "singapore",
     "iso2": "SG",
@@ -11,12 +11,28 @@
         "slug": "singapore-premier-league",
         "name": "Singapore Premier League",
         "hash": "5b4c37e8",
-        "code": "SG"
+        "code": "SG",
+        "sizes": {
+          "64": "1a3810ba",
+          "128": "744ba843",
+          "256": "95730d8d",
+          "700": "ee82460c",
+          "1500": "f96299d2",
+          "3000": "01f2acb5"
+        }
       },
       "singapore-national-team": {
         "slug": "singapore-national-team",
         "name": "Singapore National Team",
-        "hash": "0e49dca0"
+        "hash": "0e49dca0",
+        "sizes": {
+          "64": "3f2de338",
+          "128": "c202077d",
+          "256": "118810f0",
+          "700": "b9ea3e15",
+          "1500": "e08e8d0c",
+          "3000": "3c7d5d95"
+        }
       }
     },
     "clubs": {
@@ -24,49 +40,113 @@
         "slug": "lion-city-sailors",
         "name": "Lion City Sailors FC",
         "hash": "8067531e",
-        "league": "singapore-premier-league"
+        "league": "singapore-premier-league",
+        "sizes": {
+          "64": "c2619e25",
+          "128": "7039c8b9",
+          "256": "d092f1e7",
+          "700": "e5782046",
+          "1500": "1f1eddc5",
+          "3000": "eb707dfa"
+        }
       },
       "tampines-rovers": {
         "slug": "tampines-rovers",
         "name": "Tampines Rovers FC",
         "hash": "72d8e682",
-        "league": "singapore-premier-league"
+        "league": "singapore-premier-league",
+        "sizes": {
+          "64": "17bdc648",
+          "128": "d3ef85c5",
+          "256": "0e3f6db5",
+          "700": "6c0622af",
+          "1500": "d85edc5d",
+          "3000": "df34c9d0"
+        }
       },
       "fc-jurong": {
         "slug": "fc-jurong",
         "name": "FC Jurong",
         "hash": "e7e6c333",
-        "league": "singapore-premier-league"
+        "league": "singapore-premier-league",
+        "sizes": {
+          "64": "489d944c",
+          "128": "d1dcca19",
+          "256": "cb1f318d",
+          "700": "cbb71245",
+          "1500": "d1ad0cd8",
+          "3000": "76379f01"
+        }
       },
       "balestier-khalsa": {
         "slug": "balestier-khalsa",
         "name": "Balestier Khalsa FC",
         "hash": "70b455b9",
-        "league": "singapore-premier-league"
+        "league": "singapore-premier-league",
+        "sizes": {
+          "64": "3ab8323c",
+          "128": "1dc55be1",
+          "256": "46be2745",
+          "700": "b1fe8ed9",
+          "1500": "2f5046c6",
+          "3000": "30ab78db"
+        }
       },
       "hougang-united": {
         "slug": "hougang-united",
         "name": "Hougang United FC",
         "hash": "c90f956a",
-        "league": "singapore-premier-league"
+        "league": "singapore-premier-league",
+        "sizes": {
+          "64": "837e5aa5",
+          "128": "f8eabcf1",
+          "256": "92df8e35",
+          "700": "9952398b",
+          "1500": "22e7df73",
+          "3000": "1172da2f"
+        }
       },
       "geylang-international": {
         "slug": "geylang-international",
         "name": "Geylang International FC",
         "hash": "bf1eec94",
-        "league": "singapore-premier-league"
+        "league": "singapore-premier-league",
+        "sizes": {
+          "64": "c9d1f706",
+          "128": "afff3c84",
+          "256": "1202fd7a",
+          "700": "f5e98266",
+          "1500": "5892937a",
+          "3000": "c5793ce0"
+        }
       },
       "tanjong-pagar-united": {
         "slug": "tanjong-pagar-united",
         "name": "Tanjong Pagar United FC",
         "hash": "4c2ca0dc",
-        "league": "singapore-premier-league"
+        "league": "singapore-premier-league",
+        "sizes": {
+          "64": "afbed428",
+          "128": "f87890cd",
+          "256": "90993888",
+          "700": "bc708098",
+          "1500": "0d420368",
+          "3000": "79b2423e"
+        }
       },
       "young-lions": {
         "slug": "young-lions",
         "name": "Young Lions",
         "hash": "18f71a8e",
-        "league": "singapore-premier-league"
+        "league": "singapore-premier-league",
+        "sizes": {
+          "64": "28d4a1ef",
+          "128": "2210fa07",
+          "256": "176b4fae",
+          "700": "24155852",
+          "1500": "71004146",
+          "3000": "806fa619"
+        }
       }
     }
   }

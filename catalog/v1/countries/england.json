@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-18T15:22:23.154Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "england",
     "iso2": "ENG",
@@ -11,63 +11,159 @@
         "slug": "english-premier-league",
         "name": "English Premier League logo",
         "hash": "b597f797",
-        "code": "ENG"
+        "code": "ENG",
+        "sizes": {
+          "64": "eb35240c",
+          "128": "998b318e",
+          "256": "fd484e52",
+          "700": "ee1e9b08",
+          "1500": "4d68127f",
+          "3000": "9d50dbcd"
+        }
       },
       "efl-championship": {
         "slug": "efl-championship",
         "name": "EFL Championship logo",
         "hash": "2766b536",
-        "code": "ENG2"
+        "code": "ENG2",
+        "sizes": {
+          "64": "4cd5a6cf",
+          "128": "e9719460",
+          "256": "988911c5",
+          "700": "59bb7d97",
+          "1500": "c50fa46f",
+          "3000": "6a69d300"
+        }
       },
       "efl-league-one": {
         "slug": "efl-league-one",
         "name": "EFL League One logo",
-        "hash": "5e95a41e"
+        "hash": "5e95a41e",
+        "sizes": {
+          "64": "09905e74",
+          "128": "ef279fa4",
+          "256": "83123912",
+          "700": "22db0245",
+          "1500": "59c51464",
+          "3000": "d74c91be"
+        }
       },
       "efl-league-two": {
         "slug": "efl-league-two",
         "name": "EFL League Two logo",
-        "hash": "bd6b1083"
+        "hash": "bd6b1083",
+        "sizes": {
+          "64": "fe8c6f78",
+          "128": "26cb2bde",
+          "256": "e6102071",
+          "700": "e37d5ec5",
+          "1500": "3afec297",
+          "3000": "54d0672f"
+        }
       },
       "national-league": {
         "slug": "national-league",
         "name": "National League logo",
-        "hash": "652256c7"
+        "hash": "652256c7",
+        "sizes": {
+          "64": "c4eaad18",
+          "128": "207a601f",
+          "256": "e8ce01bb",
+          "700": "5d22b0fd",
+          "1500": "4def4935",
+          "3000": "98051ab0"
+        }
       },
       "national-league-north": {
         "slug": "national-league-north",
         "name": "National League North logo",
-        "hash": "ae714a00"
+        "hash": "ae714a00",
+        "sizes": {
+          "64": "74bcc9ae",
+          "128": "66ce75ee",
+          "256": "11a19dbd",
+          "700": "c9dcd25e",
+          "1500": "513080e3",
+          "3000": "7e627535"
+        }
       },
       "national-league-south": {
         "slug": "national-league-south",
         "name": "National League South logo",
-        "hash": "4a18eb9a"
+        "hash": "4a18eb9a",
+        "sizes": {
+          "64": "1593803c",
+          "128": "8e914ccb",
+          "256": "43ba3780",
+          "700": "65e0806d",
+          "1500": "cd299dac",
+          "3000": "92a2a091"
+        }
       },
       "isthmian-league": {
         "slug": "isthmian-league",
         "name": "Isthmian League logo",
-        "hash": "c64ef79f"
+        "hash": "c64ef79f",
+        "sizes": {
+          "64": "bf2eebb7",
+          "128": "0d1c5ff2",
+          "256": "0b238efa",
+          "700": "b91ac402",
+          "1500": "a027e5c1",
+          "3000": "9eb424ed"
+        }
       },
       "northern-premier-league": {
         "slug": "northern-premier-league",
         "name": "Northern Premier League logo",
-        "hash": "6ebd0019"
+        "hash": "6ebd0019",
+        "sizes": {
+          "64": "9c66c281",
+          "128": "713f21dc",
+          "256": "f0a44990",
+          "700": "100ec9d5",
+          "1500": "af35a768",
+          "3000": "579f9656"
+        }
       },
       "southern-football-league-premier-south": {
         "slug": "southern-football-league-premier-south",
         "name": "Southern Football League Premier South logo",
-        "hash": "623f0411"
+        "hash": "623f0411",
+        "sizes": {
+          "64": "d50c253d",
+          "128": "b214b38c",
+          "256": "9243966c",
+          "700": "24fc012a",
+          "1500": "a24bbfc3",
+          "3000": "7fb50043"
+        }
       },
       "southern-football-league-premier-central": {
         "slug": "southern-football-league-premier-central",
         "name": "Southern Football League Premier Central logo",
-        "hash": "d3f8de38"
+        "hash": "d3f8de38",
+        "sizes": {
+          "64": "b8e77b53",
+          "128": "5dfd2ca7",
+          "256": "4ac9a099",
+          "700": "4dd67a3c",
+          "1500": "2a9758e7",
+          "3000": "278288cb"
+        }
       },
       "southern-football-league-division-one-central": {
         "slug": "southern-football-league-division-one-central",
         "name": "Southern Football League Division One Central logo",
-        "hash": "1d80c927"
+        "hash": "1d80c927",
+        "sizes": {
+          "64": "ead02ea7",
+          "128": "5811c460",
+          "256": "a617d7b5",
+          "700": "a74ab550",
+          "1500": "a84312c0",
+          "3000": "9bc4c4b8"
+        }
       },
       "england-national-team": {
         "slug": "england-national-team",
@@ -77,27 +173,67 @@
       "english-football-league": {
         "slug": "english-football-league",
         "name": "English Football League",
-        "hash": "e73280a1"
+        "hash": "e73280a1",
+        "sizes": {
+          "64": "e0fafd1b",
+          "128": "70601b76",
+          "256": "b10406bb",
+          "700": "d6efffe4",
+          "1500": "9a9beb55",
+          "3000": "90656430"
+        }
       },
       "emirates-fa-cup": {
         "slug": "emirates-fa-cup",
         "name": "Emirates FA Cup",
-        "hash": "cb30a62f"
+        "hash": "cb30a62f",
+        "sizes": {
+          "64": "9a30f5dc",
+          "128": "568cc7c3",
+          "256": "a5da3afb",
+          "700": "34212029",
+          "1500": "59d820fb",
+          "3000": "81681638"
+        }
       },
       "efl-cup": {
         "slug": "efl-cup",
         "name": "EFL Carabao Cup",
-        "hash": "667da864"
+        "hash": "667da864",
+        "sizes": {
+          "64": "57fee0ae",
+          "128": "2e110f8d",
+          "256": "fa5ac6ff",
+          "700": "09d6ba91",
+          "1500": "02ea7da4",
+          "3000": "f29aa705"
+        }
       },
       "fa-community-shield": {
         "slug": "fa-community-shield",
         "name": "FA Community Shield",
-        "hash": "3436f44c"
+        "hash": "3436f44c",
+        "sizes": {
+          "64": "c73d36bc",
+          "128": "865bf301",
+          "256": "f6ca1c98",
+          "700": "6c1793a2",
+          "1500": "8c01b463",
+          "3000": "f1db289f"
+        }
       },
       "efl-trophy": {
         "slug": "efl-trophy",
         "name": "EFL Trophy",
-        "hash": "19687b55"
+        "hash": "19687b55",
+        "sizes": {
+          "64": "5e0a025c",
+          "128": "a2a064bb",
+          "256": "11bda852",
+          "700": "b9ea66e8",
+          "1500": "f6a5cea5",
+          "3000": "a86be362"
+        }
       }
     },
     "clubs": {
@@ -105,43 +241,99 @@
         "slug": "arsenal",
         "name": "Arsenal",
         "hash": "02d595b0",
-        "league": "english-premier-league"
+        "league": "english-premier-league",
+        "sizes": {
+          "64": "dea9477e",
+          "128": "8b1fd4ba",
+          "256": "e5528ede",
+          "700": "cfdaf053",
+          "1500": "d4144b2a",
+          "3000": "8677127c"
+        }
       },
       "aston-villa": {
         "slug": "aston-villa",
         "name": "Aston Villa",
         "hash": "ac06ff1f",
-        "league": "english-premier-league"
+        "league": "english-premier-league",
+        "sizes": {
+          "64": "54b03f58",
+          "128": "eddf512a",
+          "256": "07a2646c",
+          "700": "1c2803fb",
+          "1500": "5265a6b0",
+          "3000": "21bea872"
+        }
       },
       "chelsea": {
         "slug": "chelsea",
         "name": "Chelsea",
         "hash": "340855a2",
-        "league": "english-premier-league"
+        "league": "english-premier-league",
+        "sizes": {
+          "64": "c111883f",
+          "128": "db37a765",
+          "256": "ede8a2a7",
+          "700": "a22ea19b",
+          "1500": "450170ff",
+          "3000": "68d53d02"
+        }
       },
       "everton": {
         "slug": "everton",
         "name": "Everton",
         "hash": "e756feed",
-        "league": "english-premier-league"
+        "league": "english-premier-league",
+        "sizes": {
+          "64": "c8c2ab2a",
+          "128": "d7cedd42",
+          "256": "6b635cd7",
+          "700": "05c044b8",
+          "1500": "61ae3574",
+          "3000": "cdb8afdb"
+        }
       },
       "liverpool": {
         "slug": "liverpool",
         "name": "Liverpool FC",
         "hash": "bc7f4063",
-        "league": "english-premier-league"
+        "league": "english-premier-league",
+        "sizes": {
+          "64": "06b16abd",
+          "128": "04bea402",
+          "256": "99c48ae3",
+          "700": "868c28cb",
+          "1500": "d03fd250",
+          "3000": "abccda5c"
+        }
       },
       "manchester-city": {
         "slug": "manchester-city",
         "name": "Manchester City",
         "hash": "ef1fe757",
-        "league": "english-premier-league"
+        "league": "english-premier-league",
+        "sizes": {
+          "64": "fce37861",
+          "128": "9284fbda",
+          "256": "62f9d1f2",
+          "700": "73ad38e1",
+          "1500": "8d2b6688",
+          "3000": "580cf965"
+        }
       },
       "manchester-united": {
         "slug": "manchester-united",
         "name": "Manchester United",
         "hash": "92071bee",
-        "league": "english-premier-league"
+        "league": "english-premier-league",
+        "sizes": {
+          "64": "3959fc1d",
+          "128": "27762563",
+          "256": "7ab9d343",
+          "700": "7e7044cd",
+          "1500": "104c5aa9",
+          "3000": "d2e20c7b"
+        }
       },
       "newcastle": {
         "slug": "newcastle",
@@ -159,19 +351,43 @@
         "slug": "bournemouth",
         "name": "Bournemouth",
         "hash": "2205e81a",
-        "league": "english-premier-league"
+        "league": "english-premier-league",
+        "sizes": {
+          "64": "fb7991a0",
+          "128": "bd049704",
+          "256": "1a237aee",
+          "700": "8709638a",
+          "1500": "5d240278",
+          "3000": "629ff9dd"
+        }
       },
       "brentford": {
         "slug": "brentford",
         "name": "Brentford",
         "hash": "b03c55b5",
-        "league": "english-premier-league"
+        "league": "english-premier-league",
+        "sizes": {
+          "64": "d1029a2f",
+          "128": "ae1c5bb5",
+          "256": "e3296e20",
+          "700": "378eed77",
+          "1500": "b03197ef",
+          "3000": "39774b51"
+        }
       },
       "brighton": {
         "slug": "brighton",
         "name": "Brighton",
         "hash": "b97367b5",
-        "league": "english-premier-league"
+        "league": "english-premier-league",
+        "sizes": {
+          "64": "77d5400b",
+          "128": "59eb5ca8",
+          "256": "5da206a0",
+          "700": "0b088155",
+          "1500": "f54f0b50",
+          "3000": "355242fd"
+        }
       },
       "coventry-city": {
         "slug": "coventry-city",
@@ -183,187 +399,435 @@
         "slug": "crystal-palace",
         "name": "Crystal Palace",
         "hash": "feda4790",
-        "league": "english-premier-league"
+        "league": "english-premier-league",
+        "sizes": {
+          "64": "8e863cce",
+          "128": "b8322d0f",
+          "256": "53067b96",
+          "700": "85debfe9",
+          "1500": "e3552a3a",
+          "3000": "c8888527"
+        }
       },
       "fulham": {
         "slug": "fulham",
         "name": "Fulham",
         "hash": "a93cda89",
-        "league": "english-premier-league"
+        "league": "english-premier-league",
+        "sizes": {
+          "64": "57e40ade",
+          "128": "f65a1280",
+          "256": "4c7ce48b",
+          "700": "328af448",
+          "1500": "92113b10",
+          "3000": "7d91de94"
+        }
       },
       "hull-city": {
         "slug": "hull-city",
         "name": "Hull City",
         "hash": "423e44b7",
-        "league": "english-premier-league"
+        "league": "english-premier-league",
+        "sizes": {
+          "64": "7d461af3",
+          "128": "66c70cdc",
+          "256": "28918662",
+          "700": "ca756d94",
+          "1500": "15626b30",
+          "3000": "50453759"
+        }
       },
       "ipswich": {
         "slug": "ipswich",
         "name": "Ipswich",
         "hash": "ccd782fd",
-        "league": "english-premier-league"
+        "league": "english-premier-league",
+        "sizes": {
+          "64": "15019ebf",
+          "128": "30331b35",
+          "256": "bb8ea176",
+          "700": "b79854fa",
+          "1500": "1c5f7c35",
+          "3000": "ef18df2a"
+        }
       },
       "leeds-united": {
         "slug": "leeds-united",
         "name": "Leeds United",
         "hash": "ce857129",
-        "league": "english-premier-league"
+        "league": "english-premier-league",
+        "sizes": {
+          "64": "d54e5411",
+          "128": "60ee05b8",
+          "256": "26dba8f5",
+          "700": "38e6a1e3",
+          "1500": "7a40d61b",
+          "3000": "1c719dc3"
+        }
       },
       "nottingham-forest": {
         "slug": "nottingham-forest",
         "name": "Nottingham Forest",
         "hash": "9a083644",
-        "league": "english-premier-league"
+        "league": "english-premier-league",
+        "sizes": {
+          "64": "bf3eb6d4",
+          "128": "0ee7e4f8",
+          "256": "43b53a26",
+          "700": "0594f24a",
+          "1500": "e15fcde1",
+          "3000": "84fbc04b"
+        }
       },
       "sunderland": {
         "slug": "sunderland",
         "name": "Sunderland",
         "hash": "7a86e5ee",
-        "league": "english-premier-league"
+        "league": "english-premier-league",
+        "sizes": {
+          "64": "4126fb03",
+          "128": "a6a25a8b",
+          "256": "2f55baea",
+          "700": "0bcaf622",
+          "1500": "4cec0d39",
+          "3000": "2cdb4f61"
+        }
       },
       "west-ham": {
         "slug": "west-ham",
         "name": "West Ham",
         "hash": "4d2a7059",
-        "league": "efl-championship"
+        "league": "efl-championship",
+        "sizes": {
+          "64": "c43654ac",
+          "128": "5d0bcd98",
+          "256": "c86eebf5",
+          "700": "f5e80dff",
+          "1500": "f014677a",
+          "3000": "bbd8419f"
+        }
       },
       "birmingham": {
         "slug": "birmingham",
         "name": "Birmingham City",
         "hash": "01ee7d16",
-        "league": "efl-championship"
+        "league": "efl-championship",
+        "sizes": {
+          "64": "b00e1950",
+          "128": "828688f0",
+          "256": "1026e178",
+          "700": "1a0c83ec",
+          "1500": "a03d7341",
+          "3000": "7c1d4bde"
+        }
       },
       "blackburn-rovers": {
         "slug": "blackburn-rovers",
         "name": "Blackburn Rovers",
         "hash": "ee76cacd",
-        "league": "efl-championship"
+        "league": "efl-championship",
+        "sizes": {
+          "64": "6dbac045",
+          "128": "55090c41",
+          "256": "a6f1e611",
+          "700": "dd1f6b6b",
+          "1500": "9753d478",
+          "3000": "ece2c86e"
+        }
       },
       "bolton": {
         "slug": "bolton",
         "name": "Bolton Wanderers",
         "hash": "2325da44",
-        "league": "efl-championship"
+        "league": "efl-championship",
+        "sizes": {
+          "64": "274c8db2",
+          "128": "3d0b5cfd",
+          "256": "4a68a472",
+          "700": "ef0a1fe7",
+          "1500": "2b624032",
+          "3000": "6b23b6f4"
+        }
       },
       "bristol-city": {
         "slug": "bristol-city",
         "name": "Bristol City",
         "hash": "e2a1b10c",
-        "league": "efl-championship"
+        "league": "efl-championship",
+        "sizes": {
+          "64": "54cf4e92",
+          "128": "f24d2ee8",
+          "256": "32f1f82d",
+          "700": "7c79175f",
+          "1500": "5f7f1fd3",
+          "3000": "0af9f4fc"
+        }
       },
       "burnley": {
         "slug": "burnley",
         "name": "Burnley",
         "hash": "f2860dab",
-        "league": "efl-championship"
+        "league": "efl-championship",
+        "sizes": {
+          "64": "e3bc6326",
+          "128": "b8321445",
+          "256": "7baea7d7",
+          "700": "2c75b6ce",
+          "1500": "ca981a69",
+          "3000": "d0f07780"
+        }
       },
       "cardiff-city": {
         "slug": "cardiff-city",
         "name": "Cardiff City",
         "hash": "9d2e831b",
-        "league": "efl-championship"
+        "league": "efl-championship",
+        "sizes": {
+          "64": "a62cbe8d",
+          "128": "65e696f3",
+          "256": "f164becb",
+          "700": "651749dc",
+          "1500": "3d5ebaba",
+          "3000": "8ec171c3"
+        }
       },
       "charlton": {
         "slug": "charlton",
         "name": "Charlton Athletic",
         "hash": "b2fc09ca",
-        "league": "efl-championship"
+        "league": "efl-championship",
+        "sizes": {
+          "64": "09ab0c5f",
+          "128": "69eeab73",
+          "256": "68457b55",
+          "700": "84523257",
+          "1500": "c049501b",
+          "3000": "efb5f660"
+        }
       },
       "derby-county": {
         "slug": "derby-county",
         "name": "Derby County",
         "hash": "a5de8e7f",
-        "league": "efl-championship"
+        "league": "efl-championship",
+        "sizes": {
+          "64": "a43712eb",
+          "128": "ebb6ce26",
+          "256": "ba26b540",
+          "700": "707fb42c",
+          "1500": "7b9e3833",
+          "3000": "1f719ad0"
+        }
       },
       "lincoln-city": {
         "slug": "lincoln-city",
         "name": "Lincoln City",
         "hash": "e378c6ba",
-        "league": "efl-championship"
+        "league": "efl-championship",
+        "sizes": {
+          "64": "5153edd1",
+          "128": "8f27f3da",
+          "256": "d7003a2c",
+          "700": "7952f8a6",
+          "1500": "e50a74a8",
+          "3000": "2d206127"
+        }
       },
       "middlesbrough": {
         "slug": "middlesbrough",
         "name": "Middlesbrough",
         "hash": "0d854b0d",
-        "league": "efl-championship"
+        "league": "efl-championship",
+        "sizes": {
+          "64": "eb787b29",
+          "128": "7fcd5ccc",
+          "256": "b9f845aa",
+          "700": "8e803a82",
+          "1500": "20488c14",
+          "3000": "7a667d74"
+        }
       },
       "millwall": {
         "slug": "millwall",
         "name": "Millwall",
         "hash": "85df2ce1",
-        "league": "efl-championship"
+        "league": "efl-championship",
+        "sizes": {
+          "64": "c7d79ca4",
+          "128": "a7268413",
+          "256": "07c9fbfe",
+          "700": "b51d7c25",
+          "1500": "247dc0c7",
+          "3000": "83d0ca90"
+        }
       },
       "norwich-city": {
         "slug": "norwich-city",
         "name": "Norwich City",
         "hash": "1cfd3035",
-        "league": "efl-championship"
+        "league": "efl-championship",
+        "sizes": {
+          "64": "945b1a39",
+          "128": "4fd59d94",
+          "256": "5cf24a54",
+          "700": "3191afbd",
+          "1500": "c5752aff",
+          "3000": "f8fd5a67"
+        }
       },
       "portsmouth": {
         "slug": "portsmouth",
         "name": "Portsmouth",
         "hash": "7c77b912",
-        "league": "efl-championship"
+        "league": "efl-championship",
+        "sizes": {
+          "64": "7ed5c164",
+          "128": "67f95ff8",
+          "256": "1007a222",
+          "700": "c0660ba1",
+          "1500": "641e57e5",
+          "3000": "600e84b2"
+        }
       },
       "preston-north-end": {
         "slug": "preston-north-end",
         "name": "Preston North End",
         "hash": "38d5b86b",
-        "league": "efl-championship"
+        "league": "efl-championship",
+        "sizes": {
+          "64": "b090161e",
+          "128": "560b117f",
+          "256": "c8495ff2",
+          "700": "a99f39c7",
+          "1500": "652c04f0",
+          "3000": "c553263f"
+        }
       },
       "queens-park-rangers": {
         "slug": "queens-park-rangers",
         "name": "Queens Park Rangers",
         "hash": "b0cd3c55",
-        "league": "efl-championship"
+        "league": "efl-championship",
+        "sizes": {
+          "64": "031b2d95",
+          "128": "4440ea9c",
+          "256": "520a466e",
+          "700": "9d2d70b0",
+          "1500": "4405eb83",
+          "3000": "1ec3c691"
+        }
       },
       "sheffield-united": {
         "slug": "sheffield-united",
         "name": "Sheffield United",
         "hash": "cf5c3cb1",
-        "league": "efl-championship"
+        "league": "efl-championship",
+        "sizes": {
+          "64": "39c4120c",
+          "128": "1b3bdb20",
+          "256": "1c8f00ec",
+          "700": "5f3c0f3a",
+          "1500": "7adf8cd6",
+          "3000": "c3cd57d8"
+        }
       },
       "southampton": {
         "slug": "southampton",
         "name": "Southampton",
         "hash": "5ffcd4b9",
-        "league": "efl-championship"
+        "league": "efl-championship",
+        "sizes": {
+          "64": "a9f64b41",
+          "128": "0c9dccac",
+          "256": "2a25d8e7",
+          "700": "8661fcd8",
+          "1500": "a461171e",
+          "3000": "16f2b080"
+        }
       },
       "stoke-city": {
         "slug": "stoke-city",
         "name": "Stoke City",
         "hash": "7a85b65b",
-        "league": "efl-championship"
+        "league": "efl-championship",
+        "sizes": {
+          "64": "f956e716",
+          "128": "afae3b68",
+          "256": "d394721d",
+          "700": "4e291497",
+          "1500": "049d00e1",
+          "3000": "bcc8a174"
+        }
       },
       "swansea-city": {
         "slug": "swansea-city",
         "name": "Swansea City",
         "hash": "8428b77a",
-        "league": "efl-championship"
+        "league": "efl-championship",
+        "sizes": {
+          "64": "03b6200a",
+          "128": "994c22a2",
+          "256": "af33720d",
+          "700": "9faadb0e",
+          "1500": "fff229fe",
+          "3000": "6270b3f8"
+        }
       },
       "watford": {
         "slug": "watford",
         "name": "Watford",
         "hash": "fb8d3d5a",
-        "league": "efl-championship"
+        "league": "efl-championship",
+        "sizes": {
+          "64": "82acaac8",
+          "128": "4ce1abcf",
+          "256": "99d74158",
+          "700": "3ad9e703",
+          "1500": "25412912",
+          "3000": "7f301811"
+        }
       },
       "west-bromwich-albion": {
         "slug": "west-bromwich-albion",
         "name": "West Bromwich Albion",
         "hash": "5b44749d",
-        "league": "efl-championship"
+        "league": "efl-championship",
+        "sizes": {
+          "64": "72236f0b",
+          "128": "b95b6165",
+          "256": "bc428244",
+          "700": "239d8196",
+          "1500": "929ac1c8",
+          "3000": "f4d41f4c"
+        }
       },
       "wolves": {
         "slug": "wolves",
         "name": "Wolverhampton Wanderers",
         "hash": "93806795",
-        "league": "efl-championship"
+        "league": "efl-championship",
+        "sizes": {
+          "64": "059cdcd8",
+          "128": "3ccaa23d",
+          "256": "2c773758",
+          "700": "11d21e73",
+          "1500": "7d27a880",
+          "3000": "277b13e0"
+        }
       },
       "wrexham": {
         "slug": "wrexham",
         "name": "Wrexham AFC",
         "hash": "d83ddbbd",
-        "league": "efl-championship"
+        "league": "efl-championship",
+        "sizes": {
+          "64": "5652ff90",
+          "128": "04bfd7ed",
+          "256": "8faea20f",
+          "700": "1bf80bbb",
+          "1500": "eaf0e9de",
+          "3000": "3869b383"
+        }
       },
       "afc-wimbledon": {
         "slug": "afc-wimbledon",
@@ -375,13 +839,29 @@
         "slug": "barnsley",
         "name": "Barnsley",
         "hash": "ec98274a",
-        "league": "efl-league-one"
+        "league": "efl-league-one",
+        "sizes": {
+          "64": "a7853006",
+          "128": "fc61c8b5",
+          "256": "eeaac65d",
+          "700": "6998131b",
+          "1500": "5db30d1c",
+          "3000": "04d71199"
+        }
       },
       "blackpool": {
         "slug": "blackpool",
         "name": "Blackpool",
         "hash": "c1655dde",
-        "league": "efl-league-one"
+        "league": "efl-league-one",
+        "sizes": {
+          "64": "d09c30ad",
+          "128": "4e4dc8be",
+          "256": "05310153",
+          "700": "12b48b1e",
+          "1500": "ff35a1f7",
+          "3000": "820fd663"
+        }
       },
       "bradford": {
         "slug": "bradford",
@@ -393,163 +873,379 @@
         "slug": "bromley",
         "name": "Bromley",
         "hash": "d58af6e6",
-        "league": "efl-league-one"
+        "league": "efl-league-one",
+        "sizes": {
+          "64": "789417cf",
+          "128": "1fbf6259",
+          "256": "70df050b",
+          "700": "ced2dddc",
+          "1500": "e4b6d3cd",
+          "3000": "46f61765"
+        }
       },
       "burton": {
         "slug": "burton",
         "name": "Burton Albion",
         "hash": "56206a7c",
-        "league": "efl-league-one"
+        "league": "efl-league-one",
+        "sizes": {
+          "64": "77ff9dfd",
+          "128": "96715892",
+          "256": "c4e07845",
+          "700": "5049d89d",
+          "1500": "1c17f44a",
+          "3000": "b040af32"
+        }
       },
       "cambridge-united": {
         "slug": "cambridge-united",
         "name": "Cambridge United",
         "hash": "e2e1d138",
-        "league": "efl-league-one"
+        "league": "efl-league-one",
+        "sizes": {
+          "64": "fd40d35e",
+          "128": "8760cad0",
+          "256": "ce4c866e",
+          "700": "5eec8b36",
+          "1500": "76b7c19a",
+          "3000": "fcdfd22c"
+        }
       },
       "doncaster-rovers": {
         "slug": "doncaster-rovers",
         "name": "Doncaster Rovers",
         "hash": "a03682f1",
-        "league": "efl-league-one"
+        "league": "efl-league-one",
+        "sizes": {
+          "64": "493b6705",
+          "128": "4d74219d",
+          "256": "b36ecd25",
+          "700": "1274e1f7",
+          "1500": "0767b318",
+          "3000": "e41712e6"
+        }
       },
       "huddersfield": {
         "slug": "huddersfield",
         "name": "Huddersfield Town",
         "hash": "38e991c2",
-        "league": "efl-league-one"
+        "league": "efl-league-one",
+        "sizes": {
+          "64": "14062467",
+          "128": "a6424b78",
+          "256": "944e6a57",
+          "700": "f923ac1c",
+          "1500": "98494bf6",
+          "3000": "fe12809e"
+        }
       },
       "leicester": {
         "slug": "leicester",
         "name": "Leicester",
         "hash": "b8fa3e74",
-        "league": "efl-league-one"
+        "league": "efl-league-one",
+        "sizes": {
+          "64": "e29ed8e7",
+          "128": "7cb69a0c",
+          "256": "9c13bc7c",
+          "700": "89779459",
+          "1500": "56d11a8c",
+          "3000": "69b192b9"
+        }
       },
       "leyton-orient": {
         "slug": "leyton-orient",
         "name": "Leyton Orient",
         "hash": "1d142d9c",
-        "league": "efl-league-one"
+        "league": "efl-league-one",
+        "sizes": {
+          "64": "c8aa6378",
+          "128": "9e3d9fcf",
+          "256": "c7c4a14e",
+          "700": "2a1f421b",
+          "1500": "7c3c5e15",
+          "3000": "60ba5ffb"
+        }
       },
       "luton-town": {
         "slug": "luton-town",
         "name": "Luton Town",
         "hash": "38529057",
-        "league": "efl-league-one"
+        "league": "efl-league-one",
+        "sizes": {
+          "64": "273eb649",
+          "128": "8d0274ef",
+          "256": "b918012a",
+          "700": "6c728045",
+          "1500": "4004105f",
+          "3000": "97d809f1"
+        }
       },
       "mansfield": {
         "slug": "mansfield",
         "name": "Mansfield Town",
         "hash": "24d6e796",
-        "league": "efl-league-one"
+        "league": "efl-league-one",
+        "sizes": {
+          "64": "b1e7c472",
+          "128": "d636a592",
+          "256": "93b6fc2f",
+          "700": "eccfc124",
+          "1500": "97083cc4",
+          "3000": "f88ca665"
+        }
       },
       "mk-dons": {
         "slug": "mk-dons",
         "name": "Milton Keynes Dons",
         "hash": "b2775141",
-        "league": "efl-league-one"
+        "league": "efl-league-one",
+        "sizes": {
+          "64": "3c7024a7",
+          "128": "ee309bc1",
+          "256": "661a7209",
+          "700": "8b3ddd71",
+          "1500": "db84d106",
+          "3000": "0d1b598b"
+        }
       },
       "notts-county": {
         "slug": "notts-county",
         "name": "Notts County",
         "hash": "94fa0080",
-        "league": "efl-league-one"
+        "league": "efl-league-one",
+        "sizes": {
+          "64": "be02862a",
+          "128": "e994af42",
+          "256": "b135f072",
+          "700": "d6850575",
+          "1500": "c3714891",
+          "3000": "9255d243"
+        }
       },
       "oxford-united": {
         "slug": "oxford-united",
         "name": "Oxford United",
         "hash": "a0d84f90",
-        "league": "efl-league-one"
+        "league": "efl-league-one",
+        "sizes": {
+          "64": "ebd70fd1",
+          "128": "2d58b060",
+          "256": "881849cd",
+          "700": "37eaccc0",
+          "1500": "5d3f4f3a",
+          "3000": "5574d377"
+        }
       },
       "peterborough": {
         "slug": "peterborough",
         "name": "Peterborough United",
         "hash": "8886d0d9",
-        "league": "efl-league-one"
+        "league": "efl-league-one",
+        "sizes": {
+          "64": "384eaf79",
+          "128": "047727c9",
+          "256": "c708671d",
+          "700": "01110ad5",
+          "1500": "6501293d",
+          "3000": "372b6323"
+        }
       },
       "plymouth-argyle": {
         "slug": "plymouth-argyle",
         "name": "Plymouth Argyle",
         "hash": "7de2ffcd",
-        "league": "efl-league-one"
+        "league": "efl-league-one",
+        "sizes": {
+          "64": "9343b2be",
+          "128": "2a85a171",
+          "256": "be2526a7",
+          "700": "07c1d2ac",
+          "1500": "79d2ba7c",
+          "3000": "5f314c8d"
+        }
       },
       "reading": {
         "slug": "reading",
         "name": "Reading",
         "hash": "c23ba703",
-        "league": "efl-league-one"
+        "league": "efl-league-one",
+        "sizes": {
+          "64": "47dca9f6",
+          "128": "65f46248",
+          "256": "97e75826",
+          "700": "905092d0",
+          "1500": "8957b8ae",
+          "3000": "0b82a39e"
+        }
       },
       "sheffield-wednesday": {
         "slug": "sheffield-wednesday",
         "name": "Sheffield Wednesday",
         "hash": "7ad23c20",
-        "league": "efl-league-one"
+        "league": "efl-league-one",
+        "sizes": {
+          "64": "44460454",
+          "128": "2a671e82",
+          "256": "41a8f439",
+          "700": "efc49221",
+          "1500": "6896e88a",
+          "3000": "7dfb9a59"
+        }
       },
       "stevenage": {
         "slug": "stevenage",
         "name": "Stevenage",
         "hash": "7f8ae196",
-        "league": "efl-league-one"
+        "league": "efl-league-one",
+        "sizes": {
+          "64": "a92261c5",
+          "128": "00c89f65",
+          "256": "cb1c36fa",
+          "700": "d5c8b3c8",
+          "1500": "5b1564e6",
+          "3000": "41547234"
+        }
       },
       "stockport-county": {
         "slug": "stockport-county",
         "name": "Stockport County",
         "hash": "1c90fcc8",
-        "league": "efl-league-one"
+        "league": "efl-league-one",
+        "sizes": {
+          "64": "beed4791",
+          "128": "495e3718",
+          "256": "82cbdd72",
+          "700": "9b094327",
+          "1500": "b0c130e9",
+          "3000": "6d14c76d"
+        }
       },
       "wigan": {
         "slug": "wigan",
         "name": "Wigan Athletic",
         "hash": "b29a239b",
-        "league": "efl-league-one"
+        "league": "efl-league-one",
+        "sizes": {
+          "64": "94fbbea3",
+          "128": "d44ec647",
+          "256": "9339b194",
+          "700": "497a406a",
+          "1500": "1d98db08",
+          "3000": "c8a4a4a1"
+        }
       },
       "wycombe": {
         "slug": "wycombe",
         "name": "Wycombe Wanderers",
         "hash": "f629e0bd",
-        "league": "efl-league-one"
+        "league": "efl-league-one",
+        "sizes": {
+          "64": "71a16d4a",
+          "128": "3729874c",
+          "256": "b55b5638",
+          "700": "dc49bcad",
+          "1500": "bdfe92d4",
+          "3000": "06017f43"
+        }
       },
       "accrington": {
         "slug": "accrington",
         "name": "Accrington Stanley",
         "hash": "0580509e",
-        "league": "efl-league-two"
+        "league": "efl-league-two",
+        "sizes": {
+          "64": "4b3cf2c5",
+          "128": "c701c4f3",
+          "256": "985a895a",
+          "700": "e875991f",
+          "1500": "cff6a51f",
+          "3000": "419d983f"
+        }
       },
       "barnet": {
         "slug": "barnet",
         "name": "Barnet",
         "hash": "3de75949",
-        "league": "efl-league-two"
+        "league": "efl-league-two",
+        "sizes": {
+          "64": "74344c51",
+          "128": "6d86c4cd",
+          "256": "0e3477dc",
+          "700": "24aa3224",
+          "1500": "d5fb6167",
+          "3000": "45b2d7d1"
+        }
       },
       "bristol-rovers": {
         "slug": "bristol-rovers",
         "name": "Bristol Rovers",
         "hash": "c9dd65b3",
-        "league": "efl-league-two"
+        "league": "efl-league-two",
+        "sizes": {
+          "64": "3675eda7",
+          "128": "0eb3431c",
+          "256": "3396d3b9",
+          "700": "5f0909a2",
+          "1500": "4156ad57",
+          "3000": "f710db8f"
+        }
       },
       "chesterfield": {
         "slug": "chesterfield",
         "name": "Chesterfield",
         "hash": "8b84fda3",
-        "league": "efl-league-two"
+        "league": "efl-league-two",
+        "sizes": {
+          "64": "0dbe3b74",
+          "128": "7658edca",
+          "256": "c6832531",
+          "700": "81b6937e",
+          "1500": "448b446f",
+          "3000": "2f63e24a"
+        }
       },
       "cheltenham": {
         "slug": "cheltenham",
         "name": "Cheltenham Town",
         "hash": "b277aeb1",
-        "league": "efl-league-two"
+        "league": "efl-league-two",
+        "sizes": {
+          "64": "5082533a",
+          "128": "f652860b",
+          "256": "b8c84bf8",
+          "700": "a5db31bf",
+          "1500": "cd73902d",
+          "3000": "cbe900d1"
+        }
       },
       "colchester": {
         "slug": "colchester",
         "name": "Colchester United",
         "hash": "501b67b9",
-        "league": "efl-league-two"
+        "league": "efl-league-two",
+        "sizes": {
+          "64": "e00bc606",
+          "128": "f722d783",
+          "256": "fba7369a",
+          "700": "3c39be93",
+          "1500": "fe136fc6",
+          "3000": "f7e3d203"
+        }
       },
       "crawley-town": {
         "slug": "crawley-town",
         "name": "Crawley Town",
         "hash": "3a7dc933",
-        "league": "efl-league-two"
+        "league": "efl-league-two",
+        "sizes": {
+          "64": "40e253ae",
+          "128": "ed3195e2",
+          "256": "4c72af78",
+          "700": "5cd6b2f0",
+          "1500": "e7740ac3",
+          "3000": "d963ed04"
+        }
       },
       "crewe": {
         "slug": "crewe",
@@ -561,1369 +1257,3193 @@
         "slug": "exeter",
         "name": "Exeter City",
         "hash": "fedc7d73",
-        "league": "efl-league-two"
+        "league": "efl-league-two",
+        "sizes": {
+          "64": "f2033aa5",
+          "128": "b64726e4",
+          "256": "48c0a951",
+          "700": "204aaa1d",
+          "1500": "84ae55b7",
+          "3000": "43cbb918"
+        }
       },
       "fleetwood-town": {
         "slug": "fleetwood-town",
         "name": "Fleetwood Town",
         "hash": "53eceee2",
-        "league": "efl-league-two"
+        "league": "efl-league-two",
+        "sizes": {
+          "64": "8f844bbb",
+          "128": "086d8fce",
+          "256": "84ce757f",
+          "700": "0979e97e",
+          "1500": "97d77dfe",
+          "3000": "7a2b95fc"
+        }
       },
       "gillingham": {
         "slug": "gillingham",
         "name": "Gillingham",
         "hash": "01dc4e87",
-        "league": "efl-league-two"
+        "league": "efl-league-two",
+        "sizes": {
+          "64": "b932e601",
+          "128": "bb23fcaf",
+          "256": "d39bc314",
+          "700": "ff00ff52",
+          "1500": "0d29417f",
+          "3000": "ab948f4f"
+        }
       },
       "grimsby": {
         "slug": "grimsby",
         "name": "Grimsby Town",
         "hash": "9576a6a0",
-        "league": "efl-league-two"
+        "league": "efl-league-two",
+        "sizes": {
+          "64": "47fdce54",
+          "128": "9e023257",
+          "256": "c8994bb0",
+          "700": "2b0e7bd1",
+          "1500": "9cec61b7",
+          "3000": "d07d2c8f"
+        }
       },
       "newport": {
         "slug": "newport",
         "name": "Newport County",
         "hash": "347c0533",
-        "league": "efl-league-two"
+        "league": "efl-league-two",
+        "sizes": {
+          "64": "ee70278b",
+          "128": "b9789919",
+          "256": "5139ecec",
+          "700": "fa6f7e56",
+          "1500": "d682888c",
+          "3000": "06ed2ada"
+        }
       },
       "northampton": {
         "slug": "northampton",
         "name": "Northampton Town",
         "hash": "0cadc12f",
-        "league": "efl-league-two"
+        "league": "efl-league-two",
+        "sizes": {
+          "64": "ce080b3d",
+          "128": "1c10f021",
+          "256": "5a5f9731",
+          "700": "f9fa9c96",
+          "1500": "259ebb42",
+          "3000": "fabd1bf1"
+        }
       },
       "oldham": {
         "slug": "oldham",
         "name": "Oldham Athletic",
         "hash": "1c42f515",
-        "league": "efl-league-two"
+        "league": "efl-league-two",
+        "sizes": {
+          "64": "8151e3f4",
+          "128": "043f8213",
+          "256": "8e568e90",
+          "700": "2ed82911",
+          "1500": "7e670fee",
+          "3000": "c9c8aced"
+        }
       },
       "port-vale": {
         "slug": "port-vale",
         "name": "Port Vale FC",
         "hash": "0a8c7769",
-        "league": "efl-league-two"
+        "league": "efl-league-two",
+        "sizes": {
+          "64": "fd9d8e68",
+          "128": "6ed9175c",
+          "256": "b1ba14a7",
+          "700": "627eb2f0",
+          "1500": "5b88e9b4",
+          "3000": "ce68ccc8"
+        }
       },
       "rochdale": {
         "slug": "rochdale",
         "name": "Rochdale",
         "hash": "099369ab",
-        "league": "efl-league-two"
+        "league": "efl-league-two",
+        "sizes": {
+          "64": "8503f549",
+          "128": "693fc4fa",
+          "256": "0d47ef97",
+          "700": "067d797f",
+          "1500": "83cc02da",
+          "3000": "47a49f10"
+        }
       },
       "rotherham": {
         "slug": "rotherham",
         "name": "Rotherham United",
         "hash": "9d61351c",
-        "league": "efl-league-two"
+        "league": "efl-league-two",
+        "sizes": {
+          "64": "676916ff",
+          "128": "8eea8f73",
+          "256": "8002b756",
+          "700": "5ecdf884",
+          "1500": "795b1581",
+          "3000": "8d735640"
+        }
       },
       "salford-city": {
         "slug": "salford-city",
         "name": "Salford City",
         "hash": "d77e5e1b",
-        "league": "efl-league-two"
+        "league": "efl-league-two",
+        "sizes": {
+          "64": "cfe36f64",
+          "128": "a378b49b",
+          "256": "b6285922",
+          "700": "36038209",
+          "1500": "38e86bd0",
+          "3000": "2a839b4c"
+        }
       },
       "shrewsbury": {
         "slug": "shrewsbury",
         "name": "Shrewsbury Town",
         "hash": "41248d2c",
-        "league": "efl-league-two"
+        "league": "efl-league-two",
+        "sizes": {
+          "64": "0e6ac525",
+          "128": "583065a8",
+          "256": "12fdf1c9",
+          "700": "b46eea8b",
+          "1500": "c89faf29",
+          "3000": "1ea2fc9f"
+        }
       },
       "swindon-town": {
         "slug": "swindon-town",
         "name": "Swindon Town",
         "hash": "6a6cc94e",
-        "league": "efl-league-two"
+        "league": "efl-league-two",
+        "sizes": {
+          "64": "e7a3ad4b",
+          "128": "d6c1c3f1",
+          "256": "244d3daa",
+          "700": "d59c742b",
+          "1500": "1f3b2d19",
+          "3000": "dbe6f2b0"
+        }
       },
       "tranmere": {
         "slug": "tranmere",
         "name": "Tranmere Rovers",
         "hash": "bc3814a5",
-        "league": "efl-league-two"
+        "league": "efl-league-two",
+        "sizes": {
+          "64": "2c9bf35c",
+          "128": "3bad6fbd",
+          "256": "7f26ba66",
+          "700": "fae8b954",
+          "1500": "1430995f",
+          "3000": "4aed1f96"
+        }
       },
       "walsall": {
         "slug": "walsall",
         "name": "Walsall",
         "hash": "44782539",
-        "league": "efl-league-two"
+        "league": "efl-league-two",
+        "sizes": {
+          "64": "cae80a86",
+          "128": "32038397",
+          "256": "573843c4",
+          "700": "79f6ba28",
+          "1500": "5de67d3c",
+          "3000": "2d0e838b"
+        }
       },
       "york": {
         "slug": "york",
         "name": "York City",
         "hash": "6e5989bf",
-        "league": "efl-league-two"
+        "league": "efl-league-two",
+        "sizes": {
+          "64": "8676c822",
+          "128": "d06c88ac",
+          "256": "fb8e692f",
+          "700": "6ed1b103",
+          "1500": "fce74183",
+          "3000": "efb306fd"
+        }
       },
       "afc-fylde": {
         "slug": "afc-fylde",
         "name": "AFC Fylde",
         "hash": "86a03aa6",
-        "league": "national-league"
+        "league": "national-league",
+        "sizes": {
+          "64": "47345978",
+          "128": "903d1718",
+          "256": "d0ec43fc",
+          "700": "f87f290d",
+          "1500": "f77547f1",
+          "3000": "693d9497"
+        }
       },
       "aldershot-town": {
         "slug": "aldershot-town",
         "name": "Aldershot Town",
         "hash": "b84048b2",
-        "league": "national-league"
+        "league": "national-league",
+        "sizes": {
+          "64": "5ad2e0be",
+          "128": "d0cedd32",
+          "256": "2c3c696b",
+          "700": "bf4390f3",
+          "1500": "cc2a03fe",
+          "3000": "0ea57211"
+        }
       },
       "altrincham": {
         "slug": "altrincham",
         "name": "Altrincham FC",
         "hash": "1b214f1c",
-        "league": "national-league"
+        "league": "national-league",
+        "sizes": {
+          "64": "cc7c6c63",
+          "128": "f2212fcd",
+          "256": "7f80a7db",
+          "700": "95e2671f",
+          "1500": "a416feb4",
+          "3000": "aec7addc"
+        }
       },
       "barrow": {
         "slug": "barrow",
         "name": "Barrow AFC",
         "hash": "408c2094",
-        "league": "national-league"
+        "league": "national-league",
+        "sizes": {
+          "64": "c60c20be",
+          "128": "474cf66f",
+          "256": "6407ad23",
+          "700": "9793b7ad",
+          "1500": "0da11950",
+          "3000": "81d96362"
+        }
       },
       "boreham-wood": {
         "slug": "boreham-wood",
         "name": "Boreham Wood",
         "hash": "59ae72ed",
-        "league": "national-league"
+        "league": "national-league",
+        "sizes": {
+          "64": "848131e1",
+          "128": "c0024597",
+          "256": "da47e05e",
+          "700": "8f5b11ed",
+          "1500": "d6ee8470",
+          "3000": "58ba89a9"
+        }
       },
       "boston-united": {
         "slug": "boston-united",
         "name": "Boston United",
         "hash": "4e805c72",
-        "league": "national-league"
+        "league": "national-league",
+        "sizes": {
+          "64": "9a0f890a",
+          "128": "e1ee02f7",
+          "256": "f644cc84",
+          "700": "fbd441fe",
+          "1500": "a06e6005",
+          "3000": "7d2e9368"
+        }
       },
       "carlisle": {
         "slug": "carlisle",
         "name": "Carlisle United",
         "hash": "71fa0396",
-        "league": "national-league"
+        "league": "national-league",
+        "sizes": {
+          "64": "11b49ec0",
+          "128": "97c5351b",
+          "256": "b0d67ab3",
+          "700": "4a33a605",
+          "1500": "74f47f41",
+          "3000": "13315db1"
+        }
       },
       "eastleigh": {
         "slug": "eastleigh",
         "name": "Eastleigh",
         "hash": "a64298ee",
-        "league": "national-league"
+        "league": "national-league",
+        "sizes": {
+          "64": "715714bc",
+          "128": "ce360643",
+          "256": "6d5c99dd",
+          "700": "f9cf907b",
+          "1500": "9a341587",
+          "3000": "ecdeb9a6"
+        }
       },
       "forest-green-rovers": {
         "slug": "forest-green-rovers",
         "name": "Forest Green Rovers",
         "hash": "e623159f",
-        "league": "national-league"
+        "league": "national-league",
+        "sizes": {
+          "64": "72c7113f",
+          "128": "39a88137",
+          "256": "7814383a",
+          "700": "2e67367b",
+          "1500": "a35ee97a",
+          "3000": "32006fae"
+        }
       },
       "gateshead": {
         "slug": "gateshead",
         "name": "Gateshead FC",
         "hash": "4bb6ac0c",
-        "league": "national-league"
+        "league": "national-league",
+        "sizes": {
+          "64": "b17e89a3",
+          "128": "0da8d8c1",
+          "256": "77e54f41",
+          "700": "01a01d97",
+          "1500": "b51d0187",
+          "3000": "eb0379e7"
+        }
       },
       "halifax-town": {
         "slug": "halifax-town",
         "name": "FC Halifax Town",
         "hash": "2d535409",
-        "league": "national-league"
+        "league": "national-league",
+        "sizes": {
+          "64": "5c6d660f",
+          "128": "eb8edf96",
+          "256": "2d3b90f3",
+          "700": "84fbccab",
+          "1500": "e86b84d1",
+          "3000": "cdf4ff4f"
+        }
       },
       "harrogate-town": {
         "slug": "harrogate-town",
         "name": "Harrogate Town",
         "hash": "f7b47644",
-        "league": "national-league"
+        "league": "national-league",
+        "sizes": {
+          "64": "ba48721f",
+          "128": "57b5e97c",
+          "256": "8d7f79d7",
+          "700": "42c28e5a",
+          "1500": "979a86e0",
+          "3000": "ebc74598"
+        }
       },
       "hartlepool": {
         "slug": "hartlepool",
         "name": "Hartlepool United",
         "hash": "5f69643c",
-        "league": "national-league"
+        "league": "national-league",
+        "sizes": {
+          "64": "14d5155e",
+          "128": "d576049c",
+          "256": "c6691f24",
+          "700": "b4cc3de9",
+          "1500": "8bc98f93",
+          "3000": "70d44252"
+        }
       },
       "scunthorpe": {
         "slug": "scunthorpe",
         "name": "Scunthorpe United",
         "hash": "b7f8d28e",
-        "league": "national-league"
+        "league": "national-league",
+        "sizes": {
+          "64": "817138be",
+          "128": "d154bb12",
+          "256": "318e2ba2",
+          "700": "ab3b2989",
+          "1500": "6691d346",
+          "3000": "89919ac8"
+        }
       },
       "southend": {
         "slug": "southend",
         "name": "Southend United",
         "hash": "f51caeaf",
-        "league": "national-league"
+        "league": "national-league",
+        "sizes": {
+          "64": "6ca21758",
+          "128": "f4291b11",
+          "256": "81c56625",
+          "700": "26fd493e",
+          "1500": "02f1fd45",
+          "3000": "5764d441"
+        }
       },
       "sutton-united": {
         "slug": "sutton-united",
         "name": "Sutton United",
         "hash": "807f5024",
-        "league": "national-league"
+        "league": "national-league",
+        "sizes": {
+          "64": "dd3c6368",
+          "128": "83b83986",
+          "256": "40475d8e",
+          "700": "e961b61f",
+          "1500": "726cd425",
+          "3000": "d1e16e14"
+        }
       },
       "solihull-moors": {
         "slug": "solihull-moors",
         "name": "Solihull Moors",
         "hash": "21e43b96",
-        "league": "national-league"
+        "league": "national-league",
+        "sizes": {
+          "64": "66ada580",
+          "128": "173b081b",
+          "256": "e19a190f",
+          "700": "4894bf89",
+          "1500": "c083dd78",
+          "3000": "c9d2040d"
+        }
       },
       "tamworth": {
         "slug": "tamworth",
         "name": "Tamworth",
         "hash": "7432b21e",
-        "league": "national-league"
+        "league": "national-league",
+        "sizes": {
+          "64": "d3feed2b",
+          "128": "e069e65f",
+          "256": "62a62a02",
+          "700": "06503e56",
+          "1500": "73ee89d7",
+          "3000": "e65f3351"
+        }
       },
       "wealdstone": {
         "slug": "wealdstone",
         "name": "Wealdstone",
         "hash": "07a41a70",
-        "league": "national-league"
+        "league": "national-league",
+        "sizes": {
+          "64": "30da3d37",
+          "128": "2430f696",
+          "256": "8f3b2e54",
+          "700": "7f539cf8",
+          "1500": "75688ab2",
+          "3000": "5b87edf7"
+        }
       },
       "woking": {
         "slug": "woking",
         "name": "Woking FC",
         "hash": "a14bac44",
-        "league": "national-league"
+        "league": "national-league",
+        "sizes": {
+          "64": "73fe9aa8",
+          "128": "93c253da",
+          "256": "21b158da",
+          "700": "96a2b76c",
+          "1500": "0a96b3a5",
+          "3000": "eb944c2a"
+        }
       },
       "yeovil": {
         "slug": "yeovil",
         "name": "Yeovil Town",
         "hash": "f63f42cb",
-        "league": "national-league"
+        "league": "national-league",
+        "sizes": {
+          "64": "66db374e",
+          "128": "9eb008c8",
+          "256": "47e0c27c",
+          "700": "902984bb",
+          "1500": "54e5e3a6",
+          "3000": "cc163aee"
+        }
       },
       "kidderminster-harriers": {
         "slug": "kidderminster-harriers",
         "name": "Kidderminster Harriers",
         "hash": "57881ff3",
-        "league": "national-league"
+        "league": "national-league",
+        "sizes": {
+          "64": "f2463d28",
+          "128": "f4adfbfa",
+          "256": "d0c6bf46",
+          "700": "4dad1132",
+          "1500": "65eb1358",
+          "3000": "f8e0f62c"
+        }
       },
       "hornchurch": {
         "slug": "hornchurch",
         "name": "Hornchurch",
         "hash": "288d2955",
-        "league": "national-league"
+        "league": "national-league",
+        "sizes": {
+          "64": "a787d2da",
+          "128": "32e609f9",
+          "256": "eb086283",
+          "700": "5ec6b175",
+          "1500": "f0d28804",
+          "3000": "f51d8779"
+        }
       },
       "worthing": {
         "slug": "worthing",
         "name": "Worthing",
         "hash": "dc7a7f5c",
-        "league": "national-league"
+        "league": "national-league",
+        "sizes": {
+          "64": "23cafdc6",
+          "128": "a64a3154",
+          "256": "292c6f66",
+          "700": "e8ecd8a8",
+          "1500": "45e58eba",
+          "3000": "afa9e52b"
+        }
       },
       "afc-telford-united": {
         "slug": "afc-telford-united",
         "name": "AFC Telford United",
         "hash": "624c26c9",
-        "league": "national-league-north"
+        "league": "national-league-north",
+        "sizes": {
+          "64": "699db136",
+          "128": "d9c788d8",
+          "256": "15f2ea27",
+          "700": "0fa38b27",
+          "1500": "259b58f5",
+          "3000": "2c047662"
+        }
       },
       "brackley-town": {
         "slug": "brackley-town",
         "name": "Brackley Town",
         "hash": "b503054a",
-        "league": "national-league-north"
+        "league": "national-league-north",
+        "sizes": {
+          "64": "54343487",
+          "128": "ff1f765a",
+          "256": "3b15bff8",
+          "700": "a18d288c",
+          "1500": "adcdd2e7",
+          "3000": "e30ca4d9"
+        }
       },
       "buxton": {
         "slug": "buxton",
         "name": "Buxton",
         "hash": "233a84ea",
-        "league": "national-league-north"
+        "league": "national-league-north",
+        "sizes": {
+          "64": "b781cae2",
+          "128": "d14bac05",
+          "256": "5270d492",
+          "700": "92a13f69",
+          "1500": "cec14939",
+          "3000": "e269e390"
+        }
       },
       "chester-fc": {
         "slug": "chester-fc",
         "name": "Chester FC",
         "hash": "6edb5185",
-        "league": "national-league-north"
+        "league": "national-league-north",
+        "sizes": {
+          "64": "d41d0fd1",
+          "128": "002ca6e4",
+          "256": "9c635a2c",
+          "700": "ae3da3f4",
+          "1500": "58573dd1",
+          "3000": "6413b790"
+        }
       },
       "macclesfield": {
         "slug": "macclesfield",
         "name": "Macclesfield",
         "hash": "7555d9c8",
-        "league": "national-league-north"
+        "league": "national-league-north",
+        "sizes": {
+          "64": "7ce850d3",
+          "128": "0e279735",
+          "256": "fe87797c",
+          "700": "ee92f2db",
+          "1500": "cd25c9d5",
+          "3000": "9e4ff4d1"
+        }
       },
       "morecambe": {
         "slug": "morecambe",
         "name": "Morecambe",
         "hash": "1b26f9d3",
-        "league": "national-league-north"
+        "league": "national-league-north",
+        "sizes": {
+          "64": "6436e2e2",
+          "128": "310d3e9f",
+          "256": "d8e7ff84",
+          "700": "1aca740d",
+          "1500": "c55b6c7d",
+          "3000": "be0aec7e"
+        }
       },
       "spennymoor-town": {
         "slug": "spennymoor-town",
         "name": "Spennymoor Town",
         "hash": "d8e61ea0",
-        "league": "national-league-north"
+        "league": "national-league-north",
+        "sizes": {
+          "64": "d0888b6d",
+          "128": "cdea548a",
+          "256": "609f66fe",
+          "700": "9b2b40df",
+          "1500": "0459b2ac",
+          "3000": "ae7fce67"
+        }
       },
       "south-shields": {
         "slug": "south-shields",
         "name": "South Shields",
         "hash": "8174e842",
-        "league": "national-league-north"
+        "league": "national-league-north",
+        "sizes": {
+          "64": "e6da8c70",
+          "128": "f9ad0e19",
+          "256": "58f8f424",
+          "700": "02b4ecb1",
+          "1500": "4d9f7cc3",
+          "3000": "58892e18"
+        }
       },
       "darlington": {
         "slug": "darlington",
         "name": "Darlington",
         "hash": "a2017e11",
-        "league": "national-league-north"
+        "league": "national-league-north",
+        "sizes": {
+          "64": "8333d0f4",
+          "128": "e0912d4f",
+          "256": "25c77e36",
+          "700": "7b64843e",
+          "1500": "857052fc",
+          "3000": "194064f0"
+        }
       },
       "radcliffe": {
         "slug": "radcliffe",
         "name": "Radcliffe",
         "hash": "99088a24",
-        "league": "national-league-north"
+        "league": "national-league-north",
+        "sizes": {
+          "64": "c7e842b9",
+          "128": "cb680177",
+          "256": "93a8c2aa",
+          "700": "504b93b2",
+          "1500": "b8ef32dc",
+          "3000": "d456c805"
+        }
       },
       "scarborough-athletic": {
         "slug": "scarborough-athletic",
         "name": "Scarborough Athletic",
         "hash": "50a5cab4",
-        "league": "national-league-north"
+        "league": "national-league-north",
+        "sizes": {
+          "64": "62a8ad48",
+          "128": "c8bd8a24",
+          "256": "0dbde939",
+          "700": "63b9bb92",
+          "1500": "57c0ae8c",
+          "3000": "1e70be2a"
+        }
       },
       "marine": {
         "slug": "marine",
         "name": "Marine",
         "hash": "c2b6358a",
-        "league": "national-league-north"
+        "league": "national-league-north",
+        "sizes": {
+          "64": "188bc76f",
+          "128": "8b5d0f0d",
+          "256": "dce60c18",
+          "700": "59bcd257",
+          "1500": "7485af6b",
+          "3000": "45fd1c1f"
+        }
       },
       "chorley": {
         "slug": "chorley",
         "name": "Chorley",
         "hash": "b3284f6a",
-        "league": "national-league-north"
+        "league": "national-league-north",
+        "sizes": {
+          "64": "0b14b28f",
+          "128": "ca06a1d1",
+          "256": "699194fa",
+          "700": "ee9674e8",
+          "1500": "511263c7",
+          "3000": "69cc978c"
+        }
       },
       "bedford-town": {
         "slug": "bedford-town",
         "name": "Bedford Town",
         "hash": "b131ebb8",
-        "league": "national-league-north"
+        "league": "national-league-north",
+        "sizes": {
+          "64": "3f6b90ba",
+          "128": "e803c3d4",
+          "256": "1105a018",
+          "700": "fcd90da8",
+          "1500": "527209d5",
+          "3000": "dd625cfa"
+        }
       },
       "worksop-town": {
         "slug": "worksop-town",
         "name": "Worksop Town",
         "hash": "d0951c61",
-        "league": "national-league-north"
+        "league": "national-league-north",
+        "sizes": {
+          "64": "1fc1b24e",
+          "128": "25b5cafb",
+          "256": "cc073c9e",
+          "700": "bc2cbcaf",
+          "1500": "2ea952c7",
+          "3000": "63000353"
+        }
       },
       "southport": {
         "slug": "southport",
         "name": "Southport",
         "hash": "588042fd",
-        "league": "national-league-north"
+        "league": "national-league-north",
+        "sizes": {
+          "64": "6d2cd364",
+          "128": "8f091d57",
+          "256": "8f5fe924",
+          "700": "1d0e587e",
+          "1500": "ee598644",
+          "3000": "324b231b"
+        }
       },
       "kings-lynn-town": {
         "slug": "kings-lynn-town",
         "name": "King&#39;s Lynn Town",
         "hash": "e745e355",
-        "league": "national-league-north"
+        "league": "national-league-north",
+        "sizes": {
+          "64": "6d331915",
+          "128": "6501c92f",
+          "256": "4a3583ed",
+          "700": "e784e028",
+          "1500": "6e30e371",
+          "3000": "13e66584"
+        }
       },
       "oxford-city": {
         "slug": "oxford-city",
         "name": "Oxford City",
         "hash": "2d51a25a",
-        "league": "national-league-north"
+        "league": "national-league-north",
+        "sizes": {
+          "64": "a59ed5e2",
+          "128": "4b0897be",
+          "256": "1f9f71a3",
+          "700": "f003da7f",
+          "1500": "0fe00a24",
+          "3000": "ee127328"
+        }
       },
       "hereford-fc": {
         "slug": "hereford-fc",
         "name": "Hereford FC",
         "hash": "b7339c00",
-        "league": "national-league-north"
+        "league": "national-league-north",
+        "sizes": {
+          "64": "831ab651",
+          "128": "2fb05c50",
+          "256": "1cbb7180",
+          "700": "ee8d1259",
+          "1500": "7694d8ce",
+          "3000": "f4f13c9c"
+        }
       },
       "hednesford-town": {
         "slug": "hednesford-town",
         "name": "Hednesford Town FC",
         "hash": "bfc0400f",
-        "league": "national-league-north"
+        "league": "national-league-north",
+        "sizes": {
+          "64": "220ff769",
+          "128": "7f821a5f",
+          "256": "60e3815c",
+          "700": "5e842185",
+          "1500": "e15bfebb",
+          "3000": "237cc9a1"
+        }
       },
       "harborough-town": {
         "slug": "harborough-town",
         "name": "Harborough Town",
         "hash": "d314a318",
-        "league": "national-league-north"
+        "league": "national-league-north",
+        "sizes": {
+          "64": "544f53ae",
+          "128": "e842585a",
+          "256": "8b0135fd",
+          "700": "503aaa2f",
+          "1500": "cb640a34",
+          "3000": "8a09d793"
+        }
       },
       "hebburn-town": {
         "slug": "hebburn-town",
         "name": "Hebburn Town",
         "hash": "f5907b83",
-        "league": "national-league-north"
+        "league": "national-league-north",
+        "sizes": {
+          "64": "f5a0e7d0",
+          "128": "7a83c5dd",
+          "256": "a7003f1e",
+          "700": "c1239db0",
+          "1500": "9cbfe348",
+          "3000": "0bcb1919"
+        }
       },
       "spalding-united": {
         "slug": "spalding-united",
         "name": "Spalding United",
         "hash": "7ed9a120",
-        "league": "national-league-north"
+        "league": "national-league-north",
+        "sizes": {
+          "64": "e4d37830",
+          "128": "47600b2a",
+          "256": "2f47d5a8",
+          "700": "3b14191f",
+          "1500": "7a2d3f6a",
+          "3000": "88f361f1"
+        }
       },
       "afc-totton": {
         "slug": "afc-totton",
         "name": "AFC Totton",
         "hash": "1abfcf18",
-        "league": "national-league-south"
+        "league": "national-league-south",
+        "sizes": {
+          "64": "6f1380bd",
+          "128": "390e66ba",
+          "256": "5a51b543",
+          "700": "b9fccd49",
+          "1500": "1e848cab",
+          "3000": "2b70d9d5"
+        }
       },
       "braintree-town": {
         "slug": "braintree-town",
         "name": "Braintree Town",
         "hash": "2d3dad1b",
-        "league": "national-league-south"
+        "league": "national-league-south",
+        "sizes": {
+          "64": "0917cfa0",
+          "128": "9745b9a3",
+          "256": "4a41dfbf",
+          "700": "5dec23c9",
+          "1500": "5b743f9b",
+          "3000": "08bbd6ae"
+        }
       },
       "chelmsford-city": {
         "slug": "chelmsford-city",
         "name": "Chelmsford City",
         "hash": "839bde86",
-        "league": "national-league-south"
+        "league": "national-league-south",
+        "sizes": {
+          "64": "33947613",
+          "128": "203e5960",
+          "256": "2ec20b9c",
+          "700": "0d2b0665",
+          "1500": "529e10ce",
+          "3000": "3534e6fc"
+        }
       },
       "chesham": {
         "slug": "chesham",
         "name": "Chesham United",
         "hash": "59ab30d2",
-        "league": "national-league-south"
+        "league": "national-league-south",
+        "sizes": {
+          "64": "73b03885",
+          "128": "44bbd08e",
+          "256": "df933a66",
+          "700": "72bb677e",
+          "1500": "3afafe57",
+          "3000": "29c81b39"
+        }
       },
       "dover-athletic": {
         "slug": "dover-athletic",
         "name": "Dover Athletic",
         "hash": "5ffce5ee",
-        "league": "national-league-south"
+        "league": "national-league-south",
+        "sizes": {
+          "64": "b0dc10e3",
+          "128": "3ec3d3c9",
+          "256": "68bdd24a",
+          "700": "f50dfc75",
+          "1500": "e0a56659",
+          "3000": "29c50a8a"
+        }
       },
       "ebbsfleet-united": {
         "slug": "ebbsfleet-united",
         "name": "Ebbsfleet United",
         "hash": "9085564e",
-        "league": "national-league-south"
+        "league": "national-league-south",
+        "sizes": {
+          "64": "a9873c23",
+          "128": "265de364",
+          "256": "877a3755",
+          "700": "59d85c0a",
+          "1500": "229f162c",
+          "3000": "c6bc8266"
+        }
       },
       "hemel-hempstead-town": {
         "slug": "hemel-hempstead-town",
         "name": "Hemel Hempstead Town",
         "hash": "65d4f74b",
-        "league": "national-league-south"
+        "league": "national-league-south",
+        "sizes": {
+          "64": "10199555",
+          "128": "7c217911",
+          "256": "a147befb",
+          "700": "17af5303",
+          "1500": "2b931d86",
+          "3000": "978f23fe"
+        }
       },
       "maidenhead": {
         "slug": "maidenhead",
         "name": "Maidenhead United",
         "hash": "26c97830",
-        "league": "national-league-south"
+        "league": "national-league-south",
+        "sizes": {
+          "64": "2710f3a0",
+          "128": "fa7fefcc",
+          "256": "086140cb",
+          "700": "8a06b58b",
+          "1500": "39723348",
+          "3000": "0f2a2d02"
+        }
       },
       "maidstone": {
         "slug": "maidstone",
         "name": "Maidstone United",
         "hash": "396aab35",
-        "league": "national-league-south"
+        "league": "national-league-south",
+        "sizes": {
+          "64": "4461c5e3",
+          "128": "e540e4bf",
+          "256": "027dc9f5",
+          "700": "883e2307",
+          "1500": "84004be6",
+          "3000": "4f880044"
+        }
       },
       "slough-town": {
         "slug": "slough-town",
         "name": "Slough Town",
         "hash": "66f6e227",
-        "league": "national-league-south"
+        "league": "national-league-south",
+        "sizes": {
+          "64": "1ac2541b",
+          "128": "baa2e1e5",
+          "256": "5327ce5d",
+          "700": "db2a1c7f",
+          "1500": "1f29813a",
+          "3000": "73650e34"
+        }
       },
       "torquay-united": {
         "slug": "torquay-united",
         "name": "Torquay United",
         "hash": "a8147831",
-        "league": "national-league-south"
+        "league": "national-league-south",
+        "sizes": {
+          "64": "b99be9e4",
+          "128": "46e11528",
+          "256": "87bd8183",
+          "700": "11e956a0",
+          "1500": "7b9e1655",
+          "3000": "7db2f2eb"
+        }
       },
       "truro-city": {
         "slug": "truro-city",
         "name": "Truro City",
         "hash": "74c794a1",
-        "league": "national-league-south"
+        "league": "national-league-south",
+        "sizes": {
+          "64": "e8ac3e95",
+          "128": "257053a7",
+          "256": "6f96d079",
+          "700": "1852c429",
+          "1500": "86ff6b62",
+          "3000": "e20a5877"
+        }
       },
       "weston-super-mare": {
         "slug": "weston-super-mare",
         "name": "Weston Super Mare",
         "hash": "7428b77b",
-        "league": "national-league-south"
+        "league": "national-league-south",
+        "sizes": {
+          "64": "6ca23e32",
+          "128": "ea2b1c6f",
+          "256": "3b99184c",
+          "700": "a934eeba",
+          "1500": "b672fbdb",
+          "3000": "f574415e"
+        }
       },
       "dorking-wanderers": {
         "slug": "dorking-wanderers",
         "name": "Dorking Wanderers",
         "hash": "cf697c2e",
-        "league": "national-league-south"
+        "league": "national-league-south",
+        "sizes": {
+          "64": "e487db18",
+          "128": "e7f2f31e",
+          "256": "18bbe11a",
+          "700": "a22e8cd3",
+          "1500": "841f5990",
+          "3000": "67f7d04d"
+        }
       },
       "horsham": {
         "slug": "horsham",
         "name": "Horsham",
         "hash": "563cf017",
-        "league": "national-league-south"
+        "league": "national-league-south",
+        "sizes": {
+          "64": "7a586f80",
+          "128": "a1905cfe",
+          "256": "7abd8ce4",
+          "700": "9b65e53c",
+          "1500": "a32455e1",
+          "3000": "57c6409b"
+        }
       },
       "dagenham-and-redbridge": {
         "slug": "dagenham-and-redbridge",
         "name": "Dagenham &amp; Redbridge",
         "hash": "07fcb4ff",
-        "league": "national-league-south"
+        "league": "national-league-south",
+        "sizes": {
+          "64": "5fa33f08",
+          "128": "c2b15a88",
+          "256": "f5c9d4b5",
+          "700": "bc223c22",
+          "1500": "e94e616a",
+          "3000": "54319984"
+        }
       },
       "tonbridge-angels": {
         "slug": "tonbridge-angels",
         "name": "Tonbridge Angels",
         "hash": "d2f70c25",
-        "league": "national-league-south"
+        "league": "national-league-south",
+        "sizes": {
+          "64": "b319c8f4",
+          "128": "6f188aa6",
+          "256": "9d74380b",
+          "700": "5ef5e962",
+          "1500": "af95cd15",
+          "3000": "6528643a"
+        }
       },
       "salisbury": {
         "slug": "salisbury",
         "name": "Salisbury FC",
         "hash": "7a1143c1",
-        "league": "national-league-south"
+        "league": "national-league-south",
+        "sizes": {
+          "64": "b8faf8e5",
+          "128": "1a4e7021",
+          "256": "8666d788",
+          "700": "199c8fd0",
+          "1500": "be8b2011",
+          "3000": "26f6480f"
+        }
       },
       "hampton-and-richmond": {
         "slug": "hampton-and-richmond",
         "name": "Hampton &amp; Richmond Borough",
         "hash": "f240c513",
-        "league": "national-league-south"
+        "league": "national-league-south",
+        "sizes": {
+          "64": "318dec87",
+          "128": "38d2b58d",
+          "256": "d3a8bde4",
+          "700": "f4a21583",
+          "1500": "0eaa82fe",
+          "3000": "40fd6d43"
+        }
       },
       "farnborough": {
         "slug": "farnborough",
         "name": "Farnborough",
         "hash": "19176a19",
-        "league": "national-league-south"
+        "league": "national-league-south",
+        "sizes": {
+          "64": "654fa0c8",
+          "128": "8f3b0e01",
+          "256": "d24cf636",
+          "700": "8b3e04a6",
+          "1500": "2b7399af",
+          "3000": "7c967217"
+        }
       },
       "billericay-town": {
         "slug": "billericay-town",
         "name": "Billericay Town",
         "hash": "c2ea5f55",
-        "league": "national-league-south"
+        "league": "national-league-south",
+        "sizes": {
+          "64": "3f139949",
+          "128": "fb5d31e4",
+          "256": "b75a1b59",
+          "700": "b21ed9b0",
+          "1500": "341db7b1",
+          "3000": "90a2c949"
+        }
       },
       "farnham-town": {
         "slug": "farnham-town",
         "name": "Farnham Town",
         "hash": "32618238",
-        "league": "national-league-south"
+        "league": "national-league-south",
+        "sizes": {
+          "64": "f9713f7c",
+          "128": "ef55c4f3",
+          "256": "6d1b1e80",
+          "700": "d575a2ef",
+          "1500": "28e8d415",
+          "3000": "f25d5275"
+        }
       },
       "folkestone-invicta": {
         "slug": "folkestone-invicta",
         "name": "Folkestone Invicta",
         "hash": "d3c0c6cd",
-        "league": "national-league-south"
+        "league": "national-league-south",
+        "sizes": {
+          "64": "e3990613",
+          "128": "fbfcb881",
+          "256": "185210de",
+          "700": "e20b5640",
+          "1500": "d8d8f1f8",
+          "3000": "3d2afae8"
+        }
       },
       "walton-hersham": {
         "slug": "walton-hersham",
         "name": "Walton &amp; Hersham",
         "hash": "4743c4c1",
-        "league": "national-league-south"
+        "league": "national-league-south",
+        "sizes": {
+          "64": "ea249afa",
+          "128": "5dd1adab",
+          "256": "d167bdf6",
+          "700": "b00d85f2",
+          "1500": "198787a6",
+          "3000": "db32e8f4"
+        }
       },
       "chatham-town": {
         "slug": "chatham-town",
         "name": "Chatham Town",
         "hash": "407d83f8",
-        "league": "isthmian-league"
+        "league": "isthmian-league",
+        "sizes": {
+          "64": "51ec9074",
+          "128": "f5e3b67b",
+          "256": "28e07534",
+          "700": "2074d67b",
+          "1500": "872b55dd",
+          "3000": "087df4df"
+        }
       },
       "st-albans-city": {
         "slug": "st-albans-city",
         "name": "St Albans City",
         "hash": "849874ed",
-        "league": "isthmian-league"
+        "league": "isthmian-league",
+        "sizes": {
+          "64": "1249bf87",
+          "128": "04570334",
+          "256": "6f2114a9",
+          "700": "cedc7a97",
+          "1500": "bfc3c25a",
+          "3000": "bff6599b"
+        }
       },
       "whitehawk": {
         "slug": "whitehawk",
         "name": "Whitehawk",
         "hash": "3e49be28",
-        "league": "isthmian-league"
+        "league": "isthmian-league",
+        "sizes": {
+          "64": "82589535",
+          "128": "b5604eec",
+          "256": "fca168b9",
+          "700": "af025bc2",
+          "1500": "61dd5407",
+          "3000": "69e16dbf"
+        }
       },
       "enfield-town": {
         "slug": "enfield-town",
         "name": "Enfield Town",
         "hash": "bb60d7d9",
-        "league": "isthmian-league"
+        "league": "isthmian-league",
+        "sizes": {
+          "64": "547708e6",
+          "128": "696dc062",
+          "256": "0c7b8fd8",
+          "700": "bf8655a6",
+          "1500": "782ab082",
+          "3000": "720d6c54"
+        }
       },
       "eastbourne-borough": {
         "slug": "eastbourne-borough",
         "name": "Eastbourne Borough",
         "hash": "06438b83",
-        "league": "isthmian-league"
+        "league": "isthmian-league",
+        "sizes": {
+          "64": "ddf98d0c",
+          "128": "36ddef85",
+          "256": "3026f242",
+          "700": "13e74129",
+          "1500": "43c4e8fe",
+          "3000": "d2f9e408"
+        }
       },
       "carshalton-athletic": {
         "slug": "carshalton-athletic",
         "name": "Carshalton Athletic",
         "hash": "d2273a3c",
-        "league": "isthmian-league"
+        "league": "isthmian-league",
+        "sizes": {
+          "64": "320a50ed",
+          "128": "eb0f6ec1",
+          "256": "7e0ec473",
+          "700": "2a5ddd37",
+          "1500": "233693ec",
+          "3000": "4b5ed430"
+        }
       },
       "aveley": {
         "slug": "aveley",
         "name": "Aveley",
         "hash": "83b84bb1",
-        "league": "isthmian-league"
+        "league": "isthmian-league",
+        "sizes": {
+          "64": "dcbc5a24",
+          "128": "7fe5b1a2",
+          "256": "81057384",
+          "700": "4d299ee3",
+          "1500": "4f5e5036",
+          "3000": "6c4e367d"
+        }
       },
       "brentwood-town": {
         "slug": "brentwood-town",
         "name": "Brentwood Town",
         "hash": "4d6d5102",
-        "league": "isthmian-league"
+        "league": "isthmian-league",
+        "sizes": {
+          "64": "5038ea7d",
+          "128": "c24b01cb",
+          "256": "428cfa2e",
+          "700": "16d8146a",
+          "1500": "45ebeb21",
+          "3000": "f0aad23e"
+        }
       },
       "burgess-hill-town": {
         "slug": "burgess-hill-town",
         "name": "Burgess Hill Town",
         "hash": "8267f4b4",
-        "league": "isthmian-league"
+        "league": "isthmian-league",
+        "sizes": {
+          "64": "2eb3cc1a",
+          "128": "baf7aea2",
+          "256": "e19e09bf",
+          "700": "ec5cc3e1",
+          "1500": "ba45e721",
+          "3000": "dbb89076"
+        }
       },
       "cheshunt": {
         "slug": "cheshunt",
         "name": "Cheshunt",
         "hash": "ccc0562d",
-        "league": "isthmian-league"
+        "league": "isthmian-league",
+        "sizes": {
+          "64": "bf581567",
+          "128": "7002e492",
+          "256": "2de171ce",
+          "700": "8d2f354d",
+          "1500": "bad46692",
+          "3000": "5806c11b"
+        }
       },
       "cray-wanderers": {
         "slug": "cray-wanderers",
         "name": "Cray Wanderers",
         "hash": "cf6d7c73",
-        "league": "isthmian-league"
+        "league": "isthmian-league",
+        "sizes": {
+          "64": "54a7c156",
+          "128": "8ea8610f",
+          "256": "9c1cf4eb",
+          "700": "795fb818",
+          "1500": "bee5fe53",
+          "3000": "6f4ce15d"
+        }
       },
       "dartford": {
         "slug": "dartford",
         "name": "Dartford",
         "hash": "e302cc86",
-        "league": "isthmian-league"
+        "league": "isthmian-league",
+        "sizes": {
+          "64": "414d5cc5",
+          "128": "34d52bfc",
+          "256": "1a61c04d",
+          "700": "2c33705c",
+          "1500": "46e46610",
+          "3000": "70f7dbc4"
+        }
       },
       "dulwich-hamlet": {
         "slug": "dulwich-hamlet",
         "name": "Dulwich Hamlet",
         "hash": "37a3c990",
-        "league": "isthmian-league"
+        "league": "isthmian-league",
+        "sizes": {
+          "64": "fdb1dafb",
+          "128": "25b390a6",
+          "256": "9b403ddf",
+          "700": "17d1898a",
+          "1500": "e3a42a34",
+          "3000": "b6d1a6f5"
+        }
       },
       "leatherhead": {
         "slug": "leatherhead",
         "name": "Leatherhead",
         "hash": "7e3d440a",
-        "league": "isthmian-league"
+        "league": "isthmian-league",
+        "sizes": {
+          "64": "0ea5a416",
+          "128": "76c6f0aa",
+          "256": "87b9d17d",
+          "700": "1dabd760",
+          "1500": "35a5ba01",
+          "3000": "deae91d3"
+        }
       },
       "lewes": {
         "slug": "lewes",
         "name": "Lewes",
         "hash": "a2dc9dbd",
-        "league": "isthmian-league"
+        "league": "isthmian-league",
+        "sizes": {
+          "64": "15ff1cc9",
+          "128": "6e9d8943",
+          "256": "f169cb36",
+          "700": "a6272a3e",
+          "1500": "989eada5",
+          "3000": "201f26a4"
+        }
       },
       "maldon-tiptree": {
         "slug": "maldon-tiptree",
         "name": "Maldon &amp; Tiptree",
         "hash": "107b0b0f",
-        "league": "isthmian-league"
+        "league": "isthmian-league",
+        "sizes": {
+          "64": "a293650d",
+          "128": "b9711147",
+          "256": "4f6f142e",
+          "700": "1f68ff8c",
+          "1500": "23beb550",
+          "3000": "e7fa8b37"
+        }
       },
       "ramsgate": {
         "slug": "ramsgate",
         "name": "Ramsgate",
         "hash": "9bcaf299",
-        "league": "isthmian-league"
+        "league": "isthmian-league",
+        "sizes": {
+          "64": "6ba8fe69",
+          "128": "7cd9372d",
+          "256": "3e51160b",
+          "700": "0efa1a18",
+          "1500": "d329ce18",
+          "3000": "3ff6adca"
+        }
       },
       "stanway-rovers": {
         "slug": "stanway-rovers",
         "name": "Stanway Rovers",
         "hash": "a060ebb6",
-        "league": "isthmian-league"
+        "league": "isthmian-league",
+        "sizes": {
+          "64": "ea8fa66e",
+          "128": "68801388",
+          "256": "f5d04328",
+          "700": "f08d644b",
+          "1500": "204cb3b0",
+          "3000": "e699747c"
+        }
       },
       "three-bridges": {
         "slug": "three-bridges",
         "name": "Three Bridges",
         "hash": "b2178ee2",
-        "league": "isthmian-league"
+        "league": "isthmian-league",
+        "sizes": {
+          "64": "729639d9",
+          "128": "fe4e83d8",
+          "256": "0849b344",
+          "700": "b65ad48f",
+          "1500": "84546f3a",
+          "3000": "f1e1ed0c"
+        }
       },
       "welling-united": {
         "slug": "welling-united",
         "name": "Welling United",
         "hash": "57977796",
-        "league": "isthmian-league"
+        "league": "isthmian-league",
+        "sizes": {
+          "64": "80a61161",
+          "128": "a23f8562",
+          "256": "eaa142da",
+          "700": "20678eb5",
+          "1500": "a896033f",
+          "3000": "976a470b"
+        }
       },
       "afc-whyteleafe": {
         "slug": "afc-whyteleafe",
         "name": "AFC Whyteleafe",
         "hash": "930db441",
-        "league": "isthmian-league"
+        "league": "isthmian-league",
+        "sizes": {
+          "64": "2af187a0",
+          "128": "acc66ab1",
+          "256": "d01ff448",
+          "700": "d8786fa8",
+          "1500": "bcead3ac",
+          "3000": "023da23e"
+        }
       },
       "wingate-finchley": {
         "slug": "wingate-finchley",
         "name": "Wingate &amp; Finchley",
         "hash": "7bc02cd1",
-        "league": "isthmian-league"
+        "league": "isthmian-league",
+        "sizes": {
+          "64": "63c1b14f",
+          "128": "3c3ef3a8",
+          "256": "1b266465",
+          "700": "0e23d7bf",
+          "1500": "85434d20",
+          "3000": "12abf59a"
+        }
       },
       "bury": {
         "slug": "bury",
         "name": "Bury",
         "hash": "ab03b99d",
-        "league": "northern-premier-league"
+        "league": "northern-premier-league",
+        "sizes": {
+          "64": "9f92a7b7",
+          "128": "3774ba92",
+          "256": "3ad4ef3e",
+          "700": "8e323874",
+          "1500": "82957fa5",
+          "3000": "d23267be"
+        }
       },
       "gainsborough-trinity": {
         "slug": "gainsborough-trinity",
         "name": "Gainsborough Trinity",
         "hash": "b36d63f4",
-        "league": "northern-premier-league"
+        "league": "northern-premier-league",
+        "sizes": {
+          "64": "1c06df49",
+          "128": "6ae07d62",
+          "256": "9ec120f7",
+          "700": "1acd9f05",
+          "1500": "f04bfb60",
+          "3000": "9f0da066"
+        }
       },
       "united-of-manchester": {
         "slug": "united-of-manchester",
         "name": "FC United of Manchester",
         "hash": "324bfb8b",
-        "league": "northern-premier-league"
+        "league": "northern-premier-league",
+        "sizes": {
+          "64": "d25fad93",
+          "128": "eb5a2d10",
+          "256": "3dfa242e",
+          "700": "a2fb249f",
+          "1500": "b7e3a985",
+          "3000": "c0e815b9"
+        }
       },
       "curzon-ashton": {
         "slug": "curzon-ashton",
         "name": "Curzon Ashton",
         "hash": "ca00db73",
-        "league": "northern-premier-league"
+        "league": "northern-premier-league",
+        "sizes": {
+          "64": "a0f478bf",
+          "128": "081f4252",
+          "256": "f740aa3c",
+          "700": "bdeab4ed",
+          "1500": "a9741be6",
+          "3000": "c5ca7c98"
+        }
       },
       "alfreton-town": {
         "slug": "alfreton-town",
         "name": "Alfreton Town",
         "hash": "6631527c",
-        "league": "northern-premier-league"
+        "league": "northern-premier-league",
+        "sizes": {
+          "64": "54183b92",
+          "128": "8c1c96af",
+          "256": "bee319eb",
+          "700": "65910471",
+          "1500": "14fdc70a",
+          "3000": "96a49745"
+        }
       },
       "ashton-united": {
         "slug": "ashton-united",
         "name": "Ashton United",
         "hash": "fdaea05f",
-        "league": "northern-premier-league"
+        "league": "northern-premier-league",
+        "sizes": {
+          "64": "28f766d8",
+          "128": "15083ebf",
+          "256": "c3ed9466",
+          "700": "e8d4c69b",
+          "1500": "3c6d8030",
+          "3000": "10a5266f"
+        }
       },
       "avro-fc": {
         "slug": "avro-fc",
         "name": "Avro FC",
         "hash": "16b032a4",
-        "league": "northern-premier-league"
+        "league": "northern-premier-league",
+        "sizes": {
+          "64": "57a0eaff",
+          "128": "384e5b6c",
+          "256": "d716a7a0",
+          "700": "108612b4",
+          "1500": "10d398d3",
+          "3000": "5431d884"
+        }
       },
       "bamber-bridge": {
         "slug": "bamber-bridge",
         "name": "Bamber Bridge",
         "hash": "3bcd0984",
-        "league": "northern-premier-league"
+        "league": "northern-premier-league",
+        "sizes": {
+          "64": "f3737c5b",
+          "128": "c1d3aac8",
+          "256": "6e8e8c3b",
+          "700": "b8c3f4df",
+          "1500": "c051792b",
+          "3000": "2f0cf168"
+        }
       },
       "cleethorpes-town": {
         "slug": "cleethorpes-town",
         "name": "Cleethorpes Town",
         "hash": "7f4bd4a1",
-        "league": "northern-premier-league"
+        "league": "northern-premier-league",
+        "sizes": {
+          "64": "121f9472",
+          "128": "02e84af7",
+          "256": "dc804c53",
+          "700": "9c1b02be",
+          "1500": "6b83bf12",
+          "3000": "42fad6a7"
+        }
       },
       "emley-afc": {
         "slug": "emley-afc",
         "name": "Emley AFC",
         "hash": "830cbc63",
-        "league": "northern-premier-league"
+        "league": "northern-premier-league",
+        "sizes": {
+          "64": "8038e068",
+          "128": "9589e466",
+          "256": "ebbc8dac",
+          "700": "e8f92fe2",
+          "1500": "9ed242c8",
+          "3000": "63331811"
+        }
       },
       "guiseley-afc": {
         "slug": "guiseley-afc",
         "name": "Guiseley AFC",
         "hash": "ad98b9bf",
-        "league": "northern-premier-league"
+        "league": "northern-premier-league",
+        "sizes": {
+          "64": "f40bc545",
+          "128": "540fefb2",
+          "256": "9c4ba71f",
+          "700": "6d5c23e1",
+          "1500": "085eba73",
+          "3000": "2855dfb1"
+        }
       },
       "hyde-united": {
         "slug": "hyde-united",
         "name": "Hyde United",
         "hash": "c7a3ea4a",
-        "league": "northern-premier-league"
+        "league": "northern-premier-league",
+        "sizes": {
+          "64": "38bcc3fc",
+          "128": "6db6807e",
+          "256": "a48d63bc",
+          "700": "81734d6d",
+          "1500": "893bca36",
+          "3000": "e6a86f5d"
+        }
       },
       "ilkeston-town": {
         "slug": "ilkeston-town",
         "name": "Ilkeston Town",
         "hash": "3ee70658",
-        "league": "northern-premier-league"
+        "league": "northern-premier-league",
+        "sizes": {
+          "64": "2f014476",
+          "128": "7dfc85d4",
+          "256": "ac64a4c1",
+          "700": "658aff7c",
+          "1500": "411ce40e",
+          "3000": "358ae8a5"
+        }
       },
       "lancaster-city": {
         "slug": "lancaster-city",
         "name": "Lancaster City",
         "hash": "13cbddca",
-        "league": "northern-premier-league"
+        "league": "northern-premier-league",
+        "sizes": {
+          "64": "d28ce2f1",
+          "128": "763b81f1",
+          "256": "c5b44e36",
+          "700": "35ca3d03",
+          "1500": "6846e745",
+          "3000": "71563dc2"
+        }
       },
       "leek-town": {
         "slug": "leek-town",
         "name": "Leek Town",
         "hash": "0bb2891a",
-        "league": "northern-premier-league"
+        "league": "northern-premier-league",
+        "sizes": {
+          "64": "7b13dfff",
+          "128": "20bba80b",
+          "256": "02b29c80",
+          "700": "1e69c8c1",
+          "1500": "a67e8921",
+          "3000": "75dfde4b"
+        }
       },
       "quorn": {
         "slug": "quorn",
         "name": "Quorn",
         "hash": "fd848c70",
-        "league": "northern-premier-league"
+        "league": "northern-premier-league",
+        "sizes": {
+          "64": "9eac5952",
+          "128": "4e90f326",
+          "256": "44761b17",
+          "700": "77f55597",
+          "1500": "4bb9949b",
+          "3000": "3e9f91f1"
+        }
       },
       "redcar-athletic": {
         "slug": "redcar-athletic",
         "name": "Redcar Athletic",
         "hash": "14dfad4b",
-        "league": "northern-premier-league"
+        "league": "northern-premier-league",
+        "sizes": {
+          "64": "45f3f37c",
+          "128": "97b3192e",
+          "256": "47c345b1",
+          "700": "f66d9126",
+          "1500": "899eebc8",
+          "3000": "e14468b4"
+        }
       },
       "stockton-town": {
         "slug": "stockton-town",
         "name": "Stockton Town",
         "hash": "c7271447",
-        "league": "northern-premier-league"
+        "league": "northern-premier-league",
+        "sizes": {
+          "64": "5fff42ec",
+          "128": "a92d9739",
+          "256": "de431ed1",
+          "700": "02bdc43c",
+          "1500": "947a73d4",
+          "3000": "74cdc82e"
+        }
       },
       "warrington-rylands": {
         "slug": "warrington-rylands",
         "name": "Warrington Rylands",
         "hash": "c18a02ac",
-        "league": "northern-premier-league"
+        "league": "northern-premier-league",
+        "sizes": {
+          "64": "7ad30fe9",
+          "128": "8f395cdb",
+          "256": "59641a03",
+          "700": "b6fe153d",
+          "1500": "2cb119e8",
+          "3000": "f7553ebd"
+        }
       },
       "warrington-town": {
         "slug": "warrington-town",
         "name": "Warrington Town",
         "hash": "992dac65",
-        "league": "northern-premier-league"
+        "league": "northern-premier-league",
+        "sizes": {
+          "64": "5f0b0a3a",
+          "128": "1adc1119",
+          "256": "ad0b22a1",
+          "700": "0104ba9d",
+          "1500": "893c67ca",
+          "3000": "e6470be5"
+        }
       },
       "whitby-town": {
         "slug": "whitby-town",
         "name": "Whitby Town",
         "hash": "ca22f504",
-        "league": "northern-premier-league"
+        "league": "northern-premier-league",
+        "sizes": {
+          "64": "58eca8d0",
+          "128": "82025097",
+          "256": "9fee35a2",
+          "700": "3821aa2e",
+          "1500": "7a9c6fda",
+          "3000": "154357fd"
+        }
       },
       "workington-afc": {
         "slug": "workington-afc",
         "name": "Workington AFC",
         "hash": "a41ae458",
-        "league": "northern-premier-league"
+        "league": "northern-premier-league",
+        "sizes": {
+          "64": "9ef1cdfa",
+          "128": "ab28a686",
+          "256": "f48754a7",
+          "700": "bc57a64f",
+          "1500": "b832e04e",
+          "3000": "5608f04e"
+        }
       },
       "bath-city": {
         "slug": "bath-city",
         "name": "Bath City",
         "hash": "caa314f1",
-        "league": "southern-football-league-premier-south"
+        "league": "southern-football-league-premier-south",
+        "sizes": {
+          "64": "0ada86ab",
+          "128": "3cb3d8e1",
+          "256": "7c465ca6",
+          "700": "83459e62",
+          "1500": "047bfcb5",
+          "3000": "1487fc65"
+        }
       },
       "chippenham-town": {
         "slug": "chippenham-town",
         "name": "Chippenham Town",
         "hash": "1c05a4df",
-        "league": "southern-football-league-premier-south"
+        "league": "southern-football-league-premier-south",
+        "sizes": {
+          "64": "26cf3d87",
+          "128": "08ef1a1e",
+          "256": "405a0321",
+          "700": "bc6aeb41",
+          "1500": "c1d5f94d",
+          "3000": "3ce3658c"
+        }
       },
       "sholing-fc": {
         "slug": "sholing-fc",
         "name": "Sholing FC",
         "hash": "f2666126",
-        "league": "southern-football-league-premier-south"
+        "league": "southern-football-league-premier-south",
+        "sizes": {
+          "64": "f55ac078",
+          "128": "1e3abbfb",
+          "256": "dbbdd608",
+          "700": "74c71acd",
+          "1500": "c76e3a52",
+          "3000": "9dd4e239"
+        }
       },
       "frome-town": {
         "slug": "frome-town",
         "name": "Frome Town",
         "hash": "bda146ac",
-        "league": "southern-football-league-premier-south"
+        "league": "southern-football-league-premier-south",
+        "sizes": {
+          "64": "8cee320f",
+          "128": "c962bf39",
+          "256": "965ec121",
+          "700": "acacd268",
+          "1500": "55f19d84",
+          "3000": "b37e0530"
+        }
       },
       "chertsey-town": {
         "slug": "chertsey-town",
         "name": "Chertsey Town",
         "hash": "8fdb16d3",
-        "league": "southern-football-league-premier-south"
+        "league": "southern-football-league-premier-south",
+        "sizes": {
+          "64": "d875d327",
+          "128": "053c189e",
+          "256": "26619649",
+          "700": "a77587d4",
+          "1500": "6c8d6787",
+          "3000": "5abf0342"
+        }
       },
       "uxbridge": {
         "slug": "uxbridge",
         "name": "Uxbridge",
         "hash": "cbce3ae6",
-        "league": "southern-football-league-premier-south"
+        "league": "southern-football-league-premier-south",
+        "sizes": {
+          "64": "70d2f62c",
+          "128": "ce9a995c",
+          "256": "7f6327a4",
+          "700": "0fdb0fb5",
+          "1500": "04ae4cbf",
+          "3000": "9d52eaf3"
+        }
       },
       "hanworth-villa": {
         "slug": "hanworth-villa",
         "name": "Hanworth Villa",
         "hash": "05994ec2",
-        "league": "southern-football-league-premier-south"
+        "league": "southern-football-league-premier-south",
+        "sizes": {
+          "64": "46bf5667",
+          "128": "e7ed872e",
+          "256": "1cbef735",
+          "700": "adc33a3d",
+          "1500": "6a98d3bf",
+          "3000": "066e561f"
+        }
       },
       "plymouth-parkway": {
         "slug": "plymouth-parkway",
         "name": "Plymouth Parkway",
         "hash": "85b3176e",
-        "league": "southern-football-league-premier-south"
+        "league": "southern-football-league-premier-south",
+        "sizes": {
+          "64": "faff9bf1",
+          "128": "7644c780",
+          "256": "6e1e3acc",
+          "700": "1791cae9",
+          "1500": "8f7467b3",
+          "3000": "cf8fbd6b"
+        }
       },
       "hanwell-town": {
         "slug": "hanwell-town",
         "name": "Hanwell Town",
         "hash": "49c18674",
-        "league": "southern-football-league-premier-south"
+        "league": "southern-football-league-premier-south",
+        "sizes": {
+          "64": "3f41addc",
+          "128": "fc3f6f86",
+          "256": "36aa7b64",
+          "700": "27cde4db",
+          "1500": "5272860b",
+          "3000": "fa90c9d3"
+        }
       },
       "yate-town": {
         "slug": "yate-town",
         "name": "Yate Town",
         "hash": "2eb7f783",
-        "league": "southern-football-league-premier-south"
+        "league": "southern-football-league-premier-south",
+        "sizes": {
+          "64": "2fec328c",
+          "128": "8bc0c0d3",
+          "256": "c4f8166d",
+          "700": "067ff3b5",
+          "1500": "4cfdfe4d",
+          "3000": "ff43c467"
+        }
       },
       "taunton-town": {
         "slug": "taunton-town",
         "name": "Taunton Town",
         "hash": "83eed1f7",
-        "league": "southern-football-league-premier-south"
+        "league": "southern-football-league-premier-south",
+        "sizes": {
+          "64": "4f816730",
+          "128": "e14a4ee5",
+          "256": "6f96325f",
+          "700": "47627d07",
+          "1500": "91109a26",
+          "3000": "390ff368"
+        }
       },
       "chichester-city": {
         "slug": "chichester-city",
         "name": "Chichester City",
         "hash": "dd107911",
-        "league": "southern-football-league-premier-south"
+        "league": "southern-football-league-premier-south",
+        "sizes": {
+          "64": "60c89d71",
+          "128": "d49cf8a9",
+          "256": "dee053b2",
+          "700": "ffeb94c6",
+          "1500": "c406b6a1",
+          "3000": "3aa477c4"
+        }
       },
       "poole-town": {
         "slug": "poole-town",
         "name": "Poole Town",
         "hash": "e8353b7e",
-        "league": "southern-football-league-premier-south"
+        "league": "southern-football-league-premier-south",
+        "sizes": {
+          "64": "8b14d17c",
+          "128": "bd28eff9",
+          "256": "3f9857c1",
+          "700": "1302a219",
+          "1500": "417414f6",
+          "3000": "0fc2416b"
+        }
       },
       "berkhamsted": {
         "slug": "berkhamsted",
         "name": "Berkhamsted",
         "hash": "59881b08",
-        "league": "southern-football-league-premier-south"
+        "league": "southern-football-league-premier-south",
+        "sizes": {
+          "64": "b4a08d35",
+          "128": "921ff7b9",
+          "256": "d90749df",
+          "700": "de6ef170",
+          "1500": "c636ae0e",
+          "3000": "8ae7c87a"
+        }
       },
       "evesham-united": {
         "slug": "evesham-united",
         "name": "Evesham United",
         "hash": "4fe195a3",
-        "league": "southern-football-league-premier-south"
+        "league": "southern-football-league-premier-south",
+        "sizes": {
+          "64": "31ca2f60",
+          "128": "5c704c84",
+          "256": "a756f8b4",
+          "700": "2872e1ce",
+          "1500": "7a903859",
+          "3000": "2d1207e1"
+        }
       },
       "bracknell-town": {
         "slug": "bracknell-town",
         "name": "Bracknell Town",
         "hash": "4b1fedbf",
-        "league": "southern-football-league-premier-south"
+        "league": "southern-football-league-premier-south",
+        "sizes": {
+          "64": "791c1da2",
+          "128": "3cd53551",
+          "256": "85c93a5c",
+          "700": "8d375ffc",
+          "1500": "f09a071a",
+          "3000": "34994c12"
+        }
       },
       "malvern-town": {
         "slug": "malvern-town",
         "name": "Malvern Town",
         "hash": "023eb752",
-        "league": "southern-football-league-premier-south"
+        "league": "southern-football-league-premier-south",
+        "sizes": {
+          "64": "8a30cdb6",
+          "128": "a4e9bd61",
+          "256": "0894226d",
+          "700": "b4c47273",
+          "1500": "ec977b96",
+          "3000": "44ca2c65"
+        }
       },
       "gloucester-city": {
         "slug": "gloucester-city",
         "name": "Gloucester City",
         "hash": "0bd3946c",
-        "league": "southern-football-league-premier-south"
+        "league": "southern-football-league-premier-south",
+        "sizes": {
+          "64": "5ecf4712",
+          "128": "e085620f",
+          "256": "fef02f64",
+          "700": "103bb79d",
+          "1500": "a1ad07b3",
+          "3000": "66626372"
+        }
       },
       "gosport-borough": {
         "slug": "gosport-borough",
         "name": "Gosport Borough",
         "hash": "fddac4b9",
-        "league": "southern-football-league-premier-south"
+        "league": "southern-football-league-premier-south",
+        "sizes": {
+          "64": "591e703d",
+          "128": "7dbcea97",
+          "256": "cfbbe9dc",
+          "700": "78c62865",
+          "1500": "ad122ebb",
+          "3000": "c928e282"
+        }
       },
       "basingstoke-town": {
         "slug": "basingstoke-town",
         "name": "Basingstoke Town",
         "hash": "47342b11",
-        "league": "southern-football-league-premier-south"
+        "league": "southern-football-league-premier-south",
+        "sizes": {
+          "64": "0d148d5e",
+          "128": "8c77694c",
+          "256": "d420c1b3",
+          "700": "3bd89fb2",
+          "1500": "0713ff06",
+          "3000": "9940b578"
+        }
       },
       "wimborne-town": {
         "slug": "wimborne-town",
         "name": "Wimborne Town",
         "hash": "30cbcd6e",
-        "league": "southern-football-league-premier-south"
+        "league": "southern-football-league-premier-south",
+        "sizes": {
+          "64": "8515507a",
+          "128": "e85bf803",
+          "256": "1cf467bd",
+          "700": "3c5f458c",
+          "1500": "9d61ee14",
+          "3000": "de6aadfc"
+        }
       },
       "havant-and-waterlooville": {
         "slug": "havant-and-waterlooville",
         "name": "Havant &amp; Waterlooville",
         "hash": "fab1f097",
-        "league": "southern-football-league-premier-south"
+        "league": "southern-football-league-premier-south",
+        "sizes": {
+          "64": "ca06d42b",
+          "128": "60bd7022",
+          "256": "c26068cb",
+          "700": "b34cffd8",
+          "1500": "47979a83",
+          "3000": "db524302"
+        }
       },
       "peterborough-sports": {
         "slug": "peterborough-sports",
         "name": "Peterborough Sports",
         "hash": "25473d26",
-        "league": "southern-football-league-premier-central"
+        "league": "southern-football-league-premier-central",
+        "sizes": {
+          "64": "264b0270",
+          "128": "7c8f16c0",
+          "256": "cd12d0cd",
+          "700": "f5912002",
+          "1500": "84e2b18d",
+          "3000": "759f5a68"
+        }
       },
       "leamington": {
         "slug": "leamington",
         "name": "Leamington",
         "hash": "ae6f6e4f",
-        "league": "southern-football-league-premier-central"
+        "league": "southern-football-league-premier-central",
+        "sizes": {
+          "64": "c62ac06d",
+          "128": "2f2cb5a1",
+          "256": "0dff8925",
+          "700": "ab90b227",
+          "1500": "897d9456",
+          "3000": "247115dc"
+        }
       },
       "real-bedford": {
         "slug": "real-bedford",
         "name": "Real Bedford",
         "hash": "b6f2e6fb",
-        "league": "southern-football-league-premier-central"
+        "league": "southern-football-league-premier-central",
+        "sizes": {
+          "64": "44b859a6",
+          "128": "63577b09",
+          "256": "70663bfe",
+          "700": "3e259c11",
+          "1500": "2175ec81",
+          "3000": "6752bd37"
+        }
       },
       "bury-town": {
         "slug": "bury-town",
         "name": "Bury Town",
         "hash": "437f288e",
-        "league": "southern-football-league-premier-central"
+        "league": "southern-football-league-premier-central",
+        "sizes": {
+          "64": "4e9ff21b",
+          "128": "fbd7aa4c",
+          "256": "ba2dfe52",
+          "700": "b219c6cf",
+          "1500": "6d25b4e2",
+          "3000": "f777b3f0"
+        }
       },
       "kettering-town": {
         "slug": "kettering-town",
         "name": "Kettering Town",
         "hash": "c2d200f9",
-        "league": "southern-football-league-premier-central"
+        "league": "southern-football-league-premier-central",
+        "sizes": {
+          "64": "f8f398b1",
+          "128": "caba598a",
+          "256": "9811cca7",
+          "700": "a15b1ebc",
+          "1500": "02d5fd00",
+          "3000": "367d11a7"
+        }
       },
       "alvechurch": {
         "slug": "alvechurch",
         "name": "Alvechurch",
         "hash": "dc7c6a5f",
-        "league": "southern-football-league-premier-central"
+        "league": "southern-football-league-premier-central",
+        "sizes": {
+          "64": "74e15253",
+          "128": "16fb10e2",
+          "256": "9ef0bfe3",
+          "700": "09e77a34",
+          "1500": "a1392961",
+          "3000": "08051777"
+        }
       },
       "stourbridge": {
         "slug": "stourbridge",
         "name": "Stourbridge",
         "hash": "69b1923f",
-        "league": "southern-football-league-premier-central"
+        "league": "southern-football-league-premier-central",
+        "sizes": {
+          "64": "140695e1",
+          "128": "e3a20448",
+          "256": "d5a5b295",
+          "700": "181c19f2",
+          "1500": "9988aab6",
+          "3000": "7587ee2f"
+        }
       },
       "bromsgrove-sporting": {
         "slug": "bromsgrove-sporting",
         "name": "Bromsgrove Sporting",
         "hash": "d68e92f0",
-        "league": "southern-football-league-premier-central"
+        "league": "southern-football-league-premier-central",
+        "sizes": {
+          "64": "145b078d",
+          "128": "900be00a",
+          "256": "6b6d5818",
+          "700": "f17b7d20",
+          "1500": "8712dfb1",
+          "3000": "00c97a85"
+        }
       },
       "rushall-olympic": {
         "slug": "rushall-olympic",
         "name": "Rushall Olympic",
         "hash": "7a593a29",
-        "league": "southern-football-league-premier-central"
+        "league": "southern-football-league-premier-central",
+        "sizes": {
+          "64": "d283df61",
+          "128": "f04ec4dd",
+          "256": "a2f4e274",
+          "700": "5e0fbf36",
+          "1500": "d95f3a27",
+          "3000": "267f0975"
+        }
       },
       "anstey-nomads": {
         "slug": "anstey-nomads",
         "name": "Anstey Nomads",
         "hash": "e49d0fcd",
-        "league": "southern-football-league-premier-central"
+        "league": "southern-football-league-premier-central",
+        "sizes": {
+          "64": "b56fc208",
+          "128": "5e025cdc",
+          "256": "c5ce8ffc",
+          "700": "ee410bd8",
+          "1500": "d60daa7a",
+          "3000": "2c95a209"
+        }
       },
       "leighton-town": {
         "slug": "leighton-town",
         "name": "Leighton Town",
         "hash": "5ff034d4",
-        "league": "southern-football-league-premier-central"
+        "league": "southern-football-league-premier-central",
+        "sizes": {
+          "64": "968adf45",
+          "128": "5b0015ab",
+          "256": "f512ad50",
+          "700": "41e516ff",
+          "1500": "3f40c881",
+          "3000": "42d22a7c"
+        }
       },
       "leiston": {
         "slug": "leiston",
         "name": "Leiston",
         "hash": "f720b748",
-        "league": "southern-football-league-premier-central"
+        "league": "southern-football-league-premier-central",
+        "sizes": {
+          "64": "c3aff9cf",
+          "128": "3ac685ef",
+          "256": "3e9d3fbc",
+          "700": "23c0a7a6",
+          "1500": "fccf2536",
+          "3000": "5f04192d"
+        }
       },
       "racing-club-warwick": {
         "slug": "racing-club-warwick",
         "name": "Racing Club Warwick",
         "hash": "a38c3c60",
-        "league": "southern-football-league-premier-central"
+        "league": "southern-football-league-premier-central",
+        "sizes": {
+          "64": "d018b458",
+          "128": "88fe8f05",
+          "256": "9f6f127d",
+          "700": "d98c1d54",
+          "1500": "351f2fb0",
+          "3000": "d312ad91"
+        }
       },
       "banbury-united": {
         "slug": "banbury-united",
         "name": "Banbury United",
         "hash": "4a80da99",
-        "league": "southern-football-league-premier-central"
+        "league": "southern-football-league-premier-central",
+        "sizes": {
+          "64": "ae5e4541",
+          "128": "68f9b800",
+          "256": "3f948de7",
+          "700": "bc3e3b87",
+          "1500": "30d12f2d",
+          "3000": "18100ead"
+        }
       },
       "redditch-united": {
         "slug": "redditch-united",
         "name": "Redditch United",
         "hash": "d50a1824",
-        "league": "southern-football-league-premier-central"
+        "league": "southern-football-league-premier-central",
+        "sizes": {
+          "64": "0f296926",
+          "128": "cde04468",
+          "256": "d72b1672",
+          "700": "e664665b",
+          "1500": "8e7fd973",
+          "3000": "fe63071a"
+        }
       },
       "halesowen-town": {
         "slug": "halesowen-town",
         "name": "Halesowen Town",
         "hash": "128ff14e",
-        "league": "southern-football-league-premier-central"
+        "league": "southern-football-league-premier-central",
+        "sizes": {
+          "64": "9baf1272",
+          "128": "a74c1c1a",
+          "256": "0f95613a",
+          "700": "043166e8",
+          "1500": "7ec96a8f",
+          "3000": "c6c7cd6d"
+        }
       },
       "needham-market": {
         "slug": "needham-market",
         "name": "Needham Market",
         "hash": "02a85902",
-        "league": "southern-football-league-premier-central"
+        "league": "southern-football-league-premier-central",
+        "sizes": {
+          "64": "eafbe813",
+          "128": "ac17800f",
+          "256": "7b8e16c9",
+          "700": "54ef974d",
+          "1500": "63757b5b",
+          "3000": "50537413"
+        }
       },
       "stratford-town": {
         "slug": "stratford-town",
         "name": "Stratford Town",
         "hash": "3d8aa02b",
-        "league": "southern-football-league-premier-central"
+        "league": "southern-football-league-premier-central",
+        "sizes": {
+          "64": "9e342eba",
+          "128": "93a8e19f",
+          "256": "cac9f99f",
+          "700": "a521e827",
+          "1500": "57caf898",
+          "3000": "4553ff39"
+        }
       },
       "hitchin-town": {
         "slug": "hitchin-town",
         "name": "Hitchin Town",
         "hash": "792af100",
-        "league": "southern-football-league-premier-central"
+        "league": "southern-football-league-premier-central",
+        "sizes": {
+          "64": "664b1b11",
+          "128": "b4098c85",
+          "256": "32131704",
+          "700": "be0acaf8",
+          "1500": "0d355de0",
+          "3000": "ab71245d"
+        }
       },
       "worcester-city": {
         "slug": "worcester-city",
         "name": "Worcester City",
         "hash": "034097e6",
-        "league": "southern-football-league-premier-central"
+        "league": "southern-football-league-premier-central",
+        "sizes": {
+          "64": "89ac1928",
+          "128": "c4fd4bdb",
+          "256": "033ab417",
+          "700": "24a8004f",
+          "1500": "4e28f4bf",
+          "3000": "2eaa7c68"
+        }
       },
       "bishops-stortford": {
         "slug": "bishops-stortford",
         "name": "Bishop&#39;s Stortford",
         "hash": "63ec3f1b",
-        "league": "southern-football-league-premier-central"
+        "league": "southern-football-league-premier-central",
+        "sizes": {
+          "64": "fd2d38ad",
+          "128": "af657354",
+          "256": "ea52ca69",
+          "700": "127a0f7b",
+          "1500": "6ad19262",
+          "3000": "9915aa5e"
+        }
       },
       "stamford-afc": {
         "slug": "stamford-afc",
         "name": "Stamford AFC",
         "hash": "e9a3a21c",
-        "league": "southern-football-league-premier-central"
+        "league": "southern-football-league-premier-central",
+        "sizes": {
+          "64": "58b17d34",
+          "128": "2ed3850f",
+          "256": "dc174aca",
+          "700": "940e7e37",
+          "1500": "dc7a3876",
+          "3000": "1215021b"
+        }
       },
       "didcot-town": {
         "slug": "didcot-town",
         "name": "Didcot Town",
         "hash": "3bac2362",
-        "league": "southern-football-league-division-one-central"
+        "league": "southern-football-league-division-one-central",
+        "sizes": {
+          "64": "4d90086d",
+          "128": "2ecc71c8",
+          "256": "78bc775d",
+          "700": "e279e4a3",
+          "1500": "f21a92d7",
+          "3000": "59ababdd"
+        }
       },
       "biggleswade-fc": {
         "slug": "biggleswade-fc",
         "name": "Biggleswade FC",
         "hash": "c8cfa210",
-        "league": "southern-football-league-division-one-central"
+        "league": "southern-football-league-division-one-central",
+        "sizes": {
+          "64": "8f8e7645",
+          "128": "bd4477be",
+          "256": "54f67d2a",
+          "700": "b08d531c",
+          "1500": "c0a97e4f",
+          "3000": "4cec5d9a"
+        }
       },
       "hadley": {
         "slug": "hadley",
         "name": "Hadley",
         "hash": "03f1ddab",
-        "league": "southern-football-league-division-one-central"
+        "league": "southern-football-league-division-one-central",
+        "sizes": {
+          "64": "94d52942",
+          "128": "412f1476",
+          "256": "836aa169",
+          "700": "074a9c83",
+          "1500": "3a8c7a50",
+          "3000": "88cfd3cf"
+        }
       },
       "hertford-town": {
         "slug": "hertford-town",
         "name": "Hertford Town",
         "hash": "d3c0c27f",
-        "league": "southern-football-league-division-one-central"
+        "league": "southern-football-league-division-one-central",
+        "sizes": {
+          "64": "d055342b",
+          "128": "6a3d1745",
+          "256": "c2cd8de6",
+          "700": "410a7cc0",
+          "1500": "e83ede37",
+          "3000": "48979e1d"
+        }
       },
       "royston-town": {
         "slug": "royston-town",
         "name": "Royston Town",
         "hash": "0933500d",
-        "league": "southern-football-league-division-one-central"
+        "league": "southern-football-league-division-one-central",
+        "sizes": {
+          "64": "53cd71b9",
+          "128": "875302f9",
+          "256": "0639597b",
+          "700": "12ad1201",
+          "1500": "3ee58679",
+          "3000": "b431ee38"
+        }
       },
       "stotfold": {
         "slug": "stotfold",
         "name": "Stotfold",
         "hash": "ebaa3999",
-        "league": "southern-football-league-division-one-central"
+        "league": "southern-football-league-division-one-central",
+        "sizes": {
+          "64": "111397ae",
+          "128": "6103c932",
+          "256": "ddb1376a",
+          "700": "375d08a8",
+          "1500": "c8be283f",
+          "3000": "775f6b09"
+        }
       },
       "thame-united": {
         "slug": "thame-united",
         "name": "Thame United",
         "hash": "7b35d391",
-        "league": "southern-football-league-division-one-central"
+        "league": "southern-football-league-division-one-central",
+        "sizes": {
+          "64": "457c76ff",
+          "128": "9c0667fc",
+          "256": "c1f185f4",
+          "700": "71c56b00",
+          "1500": "3cc503d3",
+          "3000": "be74ecbf"
+        }
       },
       "waltham-abbey": {
         "slug": "waltham-abbey",
         "name": "Waltham Abbey",
         "hash": "30146c71",
-        "league": "southern-football-league-division-one-central"
+        "league": "southern-football-league-division-one-central",
+        "sizes": {
+          "64": "76b2535f",
+          "128": "24b98aaf",
+          "256": "2d822a5d",
+          "700": "39fe320d",
+          "1500": "27fef12a",
+          "3000": "4bc50780"
+        }
       },
       "aylesbury-united": {
         "slug": "aylesbury-united",
         "name": "Aylesbury United",
         "hash": "7fc3e8d6",
-        "league": "southern-football-league-division-one-central"
+        "league": "southern-football-league-division-one-central",
+        "sizes": {
+          "64": "5093f536",
+          "128": "a1b0828f",
+          "256": "5623a808",
+          "700": "9c1423f9",
+          "1500": "cb7ba437",
+          "3000": "dd6cec5e"
+        }
       },
       "barton-rovers": {
         "slug": "barton-rovers",
         "name": "Barton Rovers",
         "hash": "5c512a49",
-        "league": "southern-football-league-division-one-central"
+        "league": "southern-football-league-division-one-central",
+        "sizes": {
+          "64": "13d5ecd6",
+          "128": "a1892c99",
+          "256": "0133fe78",
+          "700": "4a659db4",
+          "1500": "f6ae0e45",
+          "3000": "e3ad8ed9"
+        }
       },
       "beaconsfield-town": {
         "slug": "beaconsfield-town",
         "name": "Beaconsfield Town",
         "hash": "75938146",
-        "league": "southern-football-league-division-one-central"
+        "league": "southern-football-league-division-one-central",
+        "sizes": {
+          "64": "8e19ef0f",
+          "128": "68826f4e",
+          "256": "7c7529a0",
+          "700": "cb1aab9a",
+          "1500": "349654bb",
+          "3000": "886d4434"
+        }
       },
       "biggleswade-town": {
         "slug": "biggleswade-town",
         "name": "Biggleswade Town",
         "hash": "58db5455",
-        "league": "southern-football-league-division-one-central"
+        "league": "southern-football-league-division-one-central",
+        "sizes": {
+          "64": "84f1d6f4",
+          "128": "626c0783",
+          "256": "cf5e441f",
+          "700": "5e2b6c53",
+          "1500": "7af1c283",
+          "3000": "3b376522"
+        }
       },
       "flackwell-heath": {
         "slug": "flackwell-heath",
         "name": "Flackwell Heath",
         "hash": "e790ace8",
-        "league": "southern-football-league-division-one-central"
+        "league": "southern-football-league-division-one-central",
+        "sizes": {
+          "64": "3e381867",
+          "128": "e0ea3a86",
+          "256": "5458093f",
+          "700": "3f129eba",
+          "1500": "f4845a88",
+          "3000": "2d612f08"
+        }
       },
       "haringey-borough": {
         "slug": "haringey-borough",
         "name": "Haringey Borough",
         "hash": "fc5afa85",
-        "league": "southern-football-league-division-one-central"
+        "league": "southern-football-league-division-one-central",
+        "sizes": {
+          "64": "91ff91e8",
+          "128": "e9b14093",
+          "256": "ec0302ba",
+          "700": "834467bc",
+          "1500": "8f89332c",
+          "3000": "bf4ee397"
+        }
       },
       "leverstock-green": {
         "slug": "leverstock-green",
         "name": "Leverstock Green",
         "hash": "2c102050",
-        "league": "southern-football-league-division-one-central"
+        "league": "southern-football-league-division-one-central",
+        "sizes": {
+          "64": "29200607",
+          "128": "465b0087",
+          "256": "69fcea93",
+          "700": "d62f2db7",
+          "1500": "6851808a",
+          "3000": "0e836cd6"
+        }
       },
       "london-lions": {
         "slug": "london-lions",
         "name": "London Lions",
         "hash": "9c69bbaf",
-        "league": "southern-football-league-division-one-central"
+        "league": "southern-football-league-division-one-central",
+        "sizes": {
+          "64": "94516e2e",
+          "128": "58c23e81",
+          "256": "7116522f",
+          "700": "0c9909a4",
+          "1500": "e5c15f8c",
+          "3000": "e7799ac5"
+        }
       },
       "marlow": {
         "slug": "marlow",
         "name": "Marlow",
         "hash": "8757c945",
-        "league": "southern-football-league-division-one-central"
+        "league": "southern-football-league-division-one-central",
+        "sizes": {
+          "64": "a8656a47",
+          "128": "93223d68",
+          "256": "9dcd7103",
+          "700": "caf53246",
+          "1500": "46ca6cce",
+          "3000": "6c61fd19"
+        }
       },
       "milton-keynes-irish": {
         "slug": "milton-keynes-irish",
         "name": "Milton Keynes Irish",
         "hash": "75814716",
-        "league": "southern-football-league-division-one-central"
+        "league": "southern-football-league-division-one-central",
+        "sizes": {
+          "64": "f4c47c2f",
+          "128": "1b2b3e3c",
+          "256": "1210cf1a",
+          "700": "682863b6",
+          "1500": "f9ef1bc1",
+          "3000": "35b12d7d"
+        }
       },
       "potters-bar-town": {
         "slug": "potters-bar-town",
         "name": "Potters Bar Town",
         "hash": "339797b7",
-        "league": "southern-football-league-division-one-central"
+        "league": "southern-football-league-division-one-central",
+        "sizes": {
+          "64": "c9bf59b2",
+          "128": "50607140",
+          "256": "c696b1b0",
+          "700": "a0a32713",
+          "1500": "bfe84571",
+          "3000": "3de75734"
+        }
       },
       "ware": {
         "slug": "ware",
         "name": "Ware",
         "hash": "c377c5eb",
-        "league": "southern-football-league-division-one-central"
+        "league": "southern-football-league-division-one-central",
+        "sizes": {
+          "64": "343f77db",
+          "128": "ce53293d",
+          "256": "8c37304b",
+          "700": "cb5af7fb",
+          "1500": "93a86106",
+          "3000": "28c47c8f"
+        }
       },
       "welwyn-garden-city": {
         "slug": "welwyn-garden-city",
         "name": "Welwyn Garden City",
         "hash": "84f44e69",
-        "league": "southern-football-league-division-one-central"
+        "league": "southern-football-league-division-one-central",
+        "sizes": {
+          "64": "5c22afdd",
+          "128": "fa702e8d",
+          "256": "6fc7aff4",
+          "700": "1f8e58bd",
+          "1500": "4218c5ee",
+          "3000": "9aa62afb"
+        }
       },
       "winslow-united": {
         "slug": "winslow-united",
         "name": "Winslow United",
         "hash": "98468e96",
-        "league": "southern-football-league-division-one-central"
+        "league": "southern-football-league-division-one-central",
+        "sizes": {
+          "64": "0ac5d37a",
+          "128": "648bc397",
+          "256": "569dc3f6",
+          "700": "51731c7b",
+          "1500": "c570be3a",
+          "3000": "bbdf96f5"
+        }
       },
       "barwell": {
         "slug": "barwell",
         "name": "Barwell",
         "hash": "9d669dff",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "dadca115",
+          "128": "ee13b0dd",
+          "256": "3adbf991",
+          "700": "e3f8781f",
+          "1500": "f31037cc",
+          "3000": "94d11dcc"
+        }
       },
       "northwich-victoria": {
         "slug": "northwich-victoria",
         "name": "Northwich Victoria",
         "hash": "29980da1",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "7b5ea89f",
+          "128": "07a99837",
+          "256": "27d1ad78",
+          "700": "528f81d3",
+          "1500": "ca9af28c",
+          "3000": "4f661f54"
+        }
       },
       "afc-richmond": {
         "slug": "afc-richmond",
         "name": "AFC Richmond",
         "hash": "afc10753",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "4d309095",
+          "128": "bc4f4b72",
+          "256": "075df5bd",
+          "700": "979cf9bd",
+          "1500": "a149c140",
+          "3000": "e8347236"
+        }
       },
       "hashtag-united": {
         "slug": "hashtag-united",
         "name": "Hashtag United",
         "hash": "54af4fc8",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "7d2c6435",
+          "128": "6ef61028",
+          "256": "8c2ed743",
+          "700": "5409e181",
+          "1500": "f99adeb8",
+          "3000": "d1580d8a"
+        }
       },
       "st-helens-town": {
         "slug": "st-helens-town",
         "name": "St Helens Town FC",
         "hash": "0e1f0097",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "9a3868d3",
+          "128": "8661e662",
+          "256": "e12a9c28",
+          "700": "9948f584",
+          "1500": "ecc0fb22",
+          "3000": "253f955e"
+        }
       },
       "fc-st-helens": {
         "slug": "fc-st-helens",
         "name": "FC St Helens",
         "hash": "00a23fd9",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "31c4201e",
+          "128": "85c30c7c",
+          "256": "77ae94f3",
+          "700": "2c88cf76",
+          "1500": "a84f56c4",
+          "3000": "88ba01bc"
+        }
       },
       "pilkington": {
         "slug": "pilkington",
         "name": "Pilkington FC",
         "hash": "9ad540b2",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "c53bf271",
+          "128": "5212db3e",
+          "256": "1bd1a44a",
+          "700": "39604f5e",
+          "1500": "e311e8a9",
+          "3000": "67d29321"
+        }
       },
       "diss-town": {
         "slug": "diss-town",
         "name": "Diss Town",
         "hash": "078a4602",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "6349cf8a",
+          "128": "3e88c288",
+          "256": "0877ce58",
+          "700": "e8dacaad",
+          "1500": "0da31f9a",
+          "3000": "36475efa"
+        }
       },
       "stansted-fc": {
         "slug": "stansted-fc",
         "name": "Stansted FC",
         "hash": "36efbfd4",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "540e8b53",
+          "128": "56b90003",
+          "256": "4ad4d9d3",
+          "700": "17e0992d",
+          "1500": "a7fefbcf",
+          "3000": "67b22ea6"
+        }
       },
       "romford-fc": {
         "slug": "romford-fc",
         "name": "Romford FC",
         "hash": "e897f18b",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "de7ed6ed",
+          "128": "d7a5a14e",
+          "256": "2e83c46a",
+          "700": "a6302ec3",
+          "1500": "eab90397",
+          "3000": "c44f43e9"
+        }
       },
       "afc-stoneham": {
         "slug": "afc-stoneham",
         "name": "AFC Stoneham",
         "hash": "5063c81e",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "b4f51874",
+          "128": "dd875568",
+          "256": "d9ebefa3",
+          "700": "bbe984fa",
+          "1500": "ede4051e",
+          "3000": "bfdd1526"
+        }
       },
       "whitley-bay-fc": {
         "slug": "whitley-bay-fc",
         "name": "Whitley Bay FC",
         "hash": "231f5550",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "7e28c8e1",
+          "128": "5be79b57",
+          "256": "78538c62",
+          "700": "e5d4291c",
+          "1500": "5a5311cf",
+          "3000": "a66cf02e"
+        }
       },
       "ascot-united-fc": {
         "slug": "ascot-united-fc",
         "name": "Ascot United FC",
         "hash": "6bde9f60",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "2ec07257",
+          "128": "a666ac23",
+          "256": "5ea79586",
+          "700": "fe6103a0",
+          "1500": "71f84055",
+          "3000": "990ae273"
+        }
       },
       "shaftesbury-fc": {
         "slug": "shaftesbury-fc",
         "name": "Shaftesbury FC",
         "hash": "c7812e5b",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "4fc6d127",
+          "128": "3d4c617d",
+          "256": "5d13dcd0",
+          "700": "13f5f6bb",
+          "1500": "814ef589",
+          "3000": "9cafcbbc"
+        }
       },
       "abbey-rangers": {
         "slug": "abbey-rangers",
         "name": "Abbey Rangers",
         "hash": "97e996eb",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "01dba96d",
+          "128": "06669aeb",
+          "256": "fb23eef5",
+          "700": "03fc99e5",
+          "1500": "5f7c56e6",
+          "3000": "055f87af"
+        }
       },
       "afc-sudbury": {
         "slug": "afc-sudbury",
         "name": "AFC Sudbury",
         "hash": "447c61e9",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "9797206b",
+          "128": "13d4acae",
+          "256": "f8ce9110",
+          "700": "81c03d92",
+          "1500": "4ffb2160",
+          "3000": "f1faaf6f"
+        }
       },
       "ashford-town-middlesex": {
         "slug": "ashford-town-middlesex",
         "name": "Ashford Town (Middlesex)",
         "hash": "120d1e53",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "8be39689",
+          "128": "ce7f536b",
+          "256": "743e3572",
+          "700": "4ae1080e",
+          "1500": "853162f0",
+          "3000": "29c976ab"
+        }
       },
       "barton-town": {
         "slug": "barton-town",
         "name": "Barton Town",
         "hash": "1335555a",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "a7e8bb85",
+          "128": "7d4d878f",
+          "256": "1ed8acc1",
+          "700": "7263308b",
+          "1500": "a7bba5b7",
+          "3000": "8361fc5a"
+        }
       },
       "bewdley-town": {
         "slug": "bewdley-town",
         "name": "Bewdley Town",
         "hash": "a7846e56",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "3d28c78d",
+          "128": "c5d90f27",
+          "256": "4ad3abd5",
+          "700": "6ff5068b",
+          "1500": "785e46ed",
+          "3000": "7abfe5f9"
+        }
       },
       "blyth-spartans": {
         "slug": "blyth-spartans",
         "name": "Blyth Spartans",
         "hash": "ee3d2580",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "a8144347",
+          "128": "a257027d",
+          "256": "66d51655",
+          "700": "97a79da0",
+          "1500": "a0f0a0bf",
+          "3000": "5e8ce7cb"
+        }
       },
       "brighouse-town": {
         "slug": "brighouse-town",
         "name": "Brighouse Town",
         "hash": "fa0ff929",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "93c4d164",
+          "128": "727dbe71",
+          "256": "a590d0fe",
+          "700": "9faa99a9",
+          "1500": "e8c485c6",
+          "3000": "5c2e7a90"
+        }
       },
       "canvey-island": {
         "slug": "canvey-island",
         "name": "Canvey Island",
         "hash": "bdd80d6d",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "46a47e99",
+          "128": "cf7f7330",
+          "256": "a3dd419e",
+          "700": "4474c0ef",
+          "1500": "7476fc29",
+          "3000": "fb559fb5"
+        }
       },
       "carlton-town": {
         "slug": "carlton-town",
         "name": "Carlton Town",
         "hash": "ce1021d4",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "22c3341d",
+          "128": "15259a33",
+          "256": "c39aee52",
+          "700": "34c2ccf4",
+          "1500": "12ab4811",
+          "3000": "61802eb0"
+        }
       },
       "chipstead": {
         "slug": "chipstead",
         "name": "Chipstead",
         "hash": "95959c6b",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "668d9f23",
+          "128": "b8cc8172",
+          "256": "9c553965",
+          "700": "6293cffc",
+          "1500": "b921e2c7",
+          "3000": "bf3adb55"
+        }
       },
       "cockfosters": {
         "slug": "cockfosters",
         "name": "Cockfosters",
         "hash": "4de9ec3e",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "09d78e7f",
+          "128": "9ddff5f0",
+          "256": "da3d5028",
+          "700": "12c68248",
+          "1500": "914420fa",
+          "3000": "2bf3744a"
+        }
       },
       "coggeshall-town": {
         "slug": "coggeshall-town",
         "name": "Coggeshall Town",
         "hash": "761fbd2c",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "ae5d0392",
+          "128": "a9356b8a",
+          "256": "81cf8029",
+          "700": "6721c0b8",
+          "1500": "7dd4bbff",
+          "3000": "a5586964"
+        }
       },
       "concord-rangers": {
         "slug": "concord-rangers",
         "name": "Concord Rangers",
         "hash": "4f9c4174",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "f05e73df",
+          "128": "48c714a7",
+          "256": "b15cc256",
+          "700": "320bcbc4",
+          "1500": "6be5aace",
+          "3000": "8bc17b80"
+        }
       },
       "cray-valley-paper-mills": {
         "slug": "cray-valley-paper-mills",
         "name": "Cray Valley Paper Mills",
         "hash": "9ce9d95d",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "6d2f5f38",
+          "128": "a4171efc",
+          "256": "ceb12847",
+          "700": "d1e9d6de",
+          "1500": "e97ab538",
+          "3000": "f2b0b87a"
+        }
       },
       "crowborough-athletic": {
         "slug": "crowborough-athletic",
         "name": "Crowborough Athletic",
         "hash": "d5d02f9d",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "60e68bee",
+          "128": "c47efac3",
+          "256": "ea5e2857",
+          "700": "035d212e",
+          "1500": "db718e7a",
+          "3000": "4304e7ab"
+        }
       },
       "east-grinstead-town": {
         "slug": "east-grinstead-town",
         "name": "East Grinstead Town",
         "hash": "91f00c91",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "4cf544be",
+          "128": "6d74bfac",
+          "256": "a6d02473",
+          "700": "aaea7d0c",
+          "1500": "914292cc",
+          "3000": "a598555d"
+        }
       },
       "erith-and-belvedere": {
         "slug": "erith-and-belvedere",
         "name": "Erith &amp; Belvedere",
         "hash": "9f716f8a",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "31eed389",
+          "128": "10c31cee",
+          "256": "e5d5b20d",
+          "700": "bf7520ea",
+          "1500": "8e4b66b2",
+          "3000": "faaf1814"
+        }
       },
       "exeter-city-women": {
         "slug": "exeter-city-women",
@@ -1935,259 +4455,603 @@
         "slug": "felixstowe-and-walton-united",
         "name": "Felixstowe &amp; Walton United",
         "hash": "58b989bb",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "9cb9f704",
+          "128": "5aa1e4c0",
+          "256": "e47586eb",
+          "700": "abb6d39d",
+          "1500": "9b02c5f1",
+          "3000": "1a342462"
+        }
       },
       "frickley-athletic": {
         "slug": "frickley-athletic",
         "name": "Frickley Athletic",
         "hash": "77e02722",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "279febb1",
+          "128": "a716c1b0",
+          "256": "b0407e34",
+          "700": "ef83b9ed",
+          "1500": "bcfc3a6e",
+          "3000": "beab7114"
+        }
       },
       "grimsby-borough": {
         "slug": "grimsby-borough",
         "name": "Grimsby Borough",
         "hash": "519d47d0",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "e6696690",
+          "128": "36f12958",
+          "256": "89ab4bac",
+          "700": "27dfadf2",
+          "1500": "a07c498e",
+          "3000": "d2328bc8"
+        }
       },
       "harlow-town": {
         "slug": "harlow-town",
         "name": "Harlow Town",
         "hash": "ff17eb63",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "3d6c989a",
+          "128": "ecd175de",
+          "256": "1ec2245d",
+          "700": "0b110e4a",
+          "1500": "56d9be50",
+          "3000": "e182a0c3"
+        }
       },
       "hassocks": {
         "slug": "hassocks",
         "name": "Hassocks",
         "hash": "40ef8dcc",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "068975b0",
+          "128": "498704e3",
+          "256": "d036b04a",
+          "700": "0e3d8873",
+          "1500": "f0413e30",
+          "3000": "11fdd00d"
+        }
       },
       "hayes-and-yeading-united": {
         "slug": "hayes-and-yeading-united",
         "name": "Hayes &amp; Yeading United",
         "hash": "005a48d7",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "4614e4bc",
+          "128": "de1cfb6b",
+          "256": "055742d8",
+          "700": "7f29702d",
+          "1500": "5e18e3a4",
+          "3000": "11e51d8c"
+        }
       },
       "herne-bay": {
         "slug": "herne-bay",
         "name": "Herne Bay",
         "hash": "26d689cd",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "62882d0c",
+          "128": "c7635f79",
+          "256": "f3b915e6",
+          "700": "9c079e86",
+          "1500": "531b7f63",
+          "3000": "646e385c"
+        }
       },
       "heybridge-swifts": {
         "slug": "heybridge-swifts",
         "name": "Heybridge Swifts",
         "hash": "f689440a",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "5caebd54",
+          "128": "d2f587a3",
+          "256": "350a823e",
+          "700": "16dabd3b",
+          "1500": "64a42fcf",
+          "3000": "6323a9c4"
+        }
       },
       "highgate-united": {
         "slug": "highgate-united",
         "name": "Highgate United",
         "hash": "7c4a353e",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "eb4bc00d",
+          "128": "02bd808f",
+          "256": "110427d7",
+          "700": "06c167e5",
+          "1500": "e77567f1",
+          "3000": "951aedf3"
+        }
       },
       "hinckley-afc": {
         "slug": "hinckley-afc",
         "name": "Hinckley AFC",
         "hash": "7d223eda",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "fb2f2950",
+          "128": "e457e337",
+          "256": "8e4c35d3",
+          "700": "e09d09d6",
+          "1500": "8549723c",
+          "3000": "b38bd49d"
+        }
       },
       "hucknall-town": {
         "slug": "hucknall-town",
         "name": "Hucknall Town",
         "hash": "a55d8a17",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "48702712",
+          "128": "4238d3a8",
+          "256": "6e5569b6",
+          "700": "fdb7eecd",
+          "1500": "e1ebe7cb",
+          "3000": "141189b9"
+        }
       },
       "ilford": {
         "slug": "ilford",
         "name": "Ilford",
         "hash": "db238c87",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "33bf5b0e",
+          "128": "67772b68",
+          "256": "2e735e7b",
+          "700": "6455e187",
+          "1500": "87814d1c",
+          "3000": "e377b125"
+        }
       },
       "kidsgrove-athletic": {
         "slug": "kidsgrove-athletic",
         "name": "Kidsgrove Athletic",
         "hash": "e3e9c656",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "43d22149",
+          "128": "1b1c2153",
+          "256": "d49fd3e1",
+          "700": "3f1b75e2",
+          "1500": "f96567e5",
+          "3000": "f1002d63"
+        }
       },
       "liversedge": {
         "slug": "liversedge",
         "name": "Liversedge",
         "hash": "8e0c177b",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "c96d75d6",
+          "128": "440da0f5",
+          "256": "f9fea996",
+          "700": "c20f5dbe",
+          "1500": "e0915457",
+          "3000": "2261c1fa"
+        }
       },
       "london-city-lionesses": {
         "slug": "london-city-lionesses",
         "name": "London City Lionesses",
         "hash": "c3ca2791",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "a3cd3c36",
+          "128": "eaaef8a2",
+          "256": "bd3fb431",
+          "700": "a4b32d15",
+          "1500": "cc6239cf",
+          "3000": "4110d20b"
+        }
       },
       "margate": {
         "slug": "margate",
         "name": "Margate",
         "hash": "06aa49cd",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "c0803ad3",
+          "128": "0cf50736",
+          "256": "5e957e80",
+          "700": "31dff07a",
+          "1500": "41bc8f66",
+          "3000": "5462f78b"
+        }
       },
       "matlock-town": {
         "slug": "matlock-town",
         "name": "Matlock Town",
         "hash": "90958b1e",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "14a3f80a",
+          "128": "4555cca2",
+          "256": "f1abfb33",
+          "700": "cd7c8297",
+          "1500": "7adf2bd8",
+          "3000": "c352538b"
+        }
       },
       "molesey": {
         "slug": "molesey",
         "name": "Molesey",
         "hash": "61dc6001",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "aeb0c041",
+          "128": "fba0b0f9",
+          "256": "74329a93",
+          "700": "f6067d75",
+          "1500": "eb2f955d",
+          "3000": "c811fd31"
+        }
       },
       "mousehole": {
         "slug": "mousehole",
         "name": "Mousehole",
         "hash": "546e7be7",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "ac9fae77",
+          "128": "4c90c8dc",
+          "256": "76cf41bd",
+          "700": "2c2bb3b4",
+          "1500": "32e8a3a3",
+          "3000": "8ff82414"
+        }
       },
       "newhaven": {
         "slug": "newhaven",
         "name": "Newhaven",
         "hash": "6ce04f60",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "074c4864",
+          "128": "cdcadfa1",
+          "256": "2e0f182d",
+          "700": "bc572e11",
+          "1500": "e07eead5",
+          "3000": "9159b22e"
+        }
       },
       "newton-aycliffe": {
         "slug": "newton-aycliffe",
         "name": "Newton Aycliffe",
         "hash": "bbe75f84",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "c0ce3b95",
+          "128": "f8dbdaf5",
+          "256": "6aab26ac",
+          "700": "2d727828",
+          "1500": "fa8a34d5",
+          "3000": "f23f540d"
+        }
       },
       "northampton-on-chenecks": {
         "slug": "northampton-on-chenecks",
         "name": "Northampton ON Chenecks",
         "hash": "2c69f350",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "03807827",
+          "128": "fd7b32aa",
+          "256": "fe3b5cb7",
+          "700": "4bd36d9f",
+          "1500": "1a5d0a29",
+          "3000": "fefd8b5f"
+        }
       },
       "okehampton-argyle": {
         "slug": "okehampton-argyle",
         "name": "Okehampton Argyle",
         "hash": "555b8e60",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "caa0dedd",
+          "128": "677c8def",
+          "256": "6a221124",
+          "700": "950aea7c",
+          "1500": "6a2fed1b",
+          "3000": "f797ffdd"
+        }
       },
       "ossett-united": {
         "slug": "ossett-united",
         "name": "Ossett United",
         "hash": "e12faa31",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "e39cc186",
+          "128": "a91f4974",
+          "256": "bc4e80cd",
+          "700": "2b9c2a93",
+          "1500": "c9f74100",
+          "3000": "4e9d16ee"
+        }
       },
       "paulton-rovers": {
         "slug": "paulton-rovers",
         "name": "Paulton Rovers",
         "hash": "d8b3d819",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "8297bb3d",
+          "128": "555a2a57",
+          "256": "28dce1fe",
+          "700": "6b975a17",
+          "1500": "d3c82e89",
+          "3000": "f48ae897"
+        }
       },
       "peacehaven-and-telscombe": {
         "slug": "peacehaven-and-telscombe",
         "name": "Peacehaven &amp; Telscombe",
         "hash": "29f92d62",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "00278ce1",
+          "128": "f9108f06",
+          "256": "961c1baf",
+          "700": "16966e1a",
+          "1500": "02780a28",
+          "3000": "2986faa8"
+        }
       },
       "pickering-town": {
         "slug": "pickering-town",
         "name": "Pickering Town",
         "hash": "47d004f9",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "4c499213",
+          "128": "600d100b",
+          "256": "fd2be3aa",
+          "700": "d4f94df2",
+          "1500": "5e6b912f",
+          "3000": "237d6b91"
+        }
       },
       "royal-wootton-bassett-town": {
         "slug": "royal-wootton-bassett-town",
         "name": "Royal Wootton Bassett Town",
         "hash": "3df05075",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "c6fbec19",
+          "128": "573ce2c8",
+          "256": "74720ba4",
+          "700": "93b441fc",
+          "1500": "1af0af22",
+          "3000": "cf279db7"
+        }
       },
       "rugby-town": {
         "slug": "rugby-town",
         "name": "Rugby Town",
         "hash": "a6359bd4",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "5e5b2129",
+          "128": "19b0e440",
+          "256": "07b32af1",
+          "700": "909de222",
+          "1500": "e84e8936",
+          "3000": "81bd0f31"
+        }
       },
       "sittingbourne": {
         "slug": "sittingbourne",
         "name": "Sittingbourne",
         "hash": "528c5d0f",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "b6658eaa",
+          "128": "6e5e6dc5",
+          "256": "5e378386",
+          "700": "17784b05",
+          "1500": "dfd02ac4",
+          "3000": "8b5dda8a"
+        }
       },
       "southall": {
         "slug": "southall",
         "name": "Southall",
         "hash": "b2b5441c",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "a068f3cb",
+          "128": "b8d02e49",
+          "256": "e09ac35b",
+          "700": "73a0acef",
+          "1500": "1e49d2ac",
+          "3000": "19747da3"
+        }
       },
       "st-ives-town": {
         "slug": "st-ives-town",
         "name": "St Ives Town",
         "hash": "354e4b0c",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "62ab9192",
+          "128": "5e785450",
+          "256": "59c253bc",
+          "700": "edadf16d",
+          "1500": "14b1c5e1",
+          "3000": "2e714071"
+        }
       },
       "stocksbridge-park-steels": {
         "slug": "stocksbridge-park-steels",
         "name": "Stocksbridge Park Steels",
         "hash": "7f96fb4d",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "6180903c",
+          "128": "dcf6acb6",
+          "256": "856f4c74",
+          "700": "8fb82961",
+          "1500": "e2c60cfa",
+          "3000": "3693a22e"
+        }
       },
       "sutton-coldfield-town": {
         "slug": "sutton-coldfield-town",
         "name": "Sutton Coldfield Town",
         "hash": "b92154e8",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "9b10b113",
+          "128": "19180bfc",
+          "256": "a9e04e67",
+          "700": "48fc3d33",
+          "1500": "eec43f16",
+          "3000": "b74c1af2"
+        }
       },
       "westbury-united": {
         "slug": "westbury-united",
         "name": "Westbury United",
         "hash": "8206d0db",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "e258e6a8",
+          "128": "ff49a9a7",
+          "256": "b97144ee",
+          "700": "674de5b8",
+          "1500": "39b19157",
+          "3000": "15db5cad"
+        }
       },
       "whitstable-town": {
         "slug": "whitstable-town",
         "name": "Whitstable Town",
         "hash": "e00da91c",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "23c083ca",
+          "128": "1b0ba10d",
+          "256": "fa02e70a",
+          "700": "06d3b893",
+          "1500": "87452748",
+          "3000": "657f78b4"
+        }
       },
       "willand-rovers": {
         "slug": "willand-rovers",
         "name": "Willand Rovers",
         "hash": "bdf78bb6",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "addfdfd9",
+          "128": "d17a7b89",
+          "256": "8414ca0b",
+          "700": "2dc54f37",
+          "1500": "43cba098",
+          "3000": "95733aa3"
+        }
       },
       "witham-town": {
         "slug": "witham-town",
         "name": "Witham Town",
         "hash": "62d08865",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "5a0caf86",
+          "128": "0ede69d0",
+          "256": "d9112413",
+          "700": "2a796284",
+          "1500": "27f9889d",
+          "3000": "2ff697aa"
+        }
       },
       "woodford-town": {
         "slug": "woodford-town",
         "name": "Woodford Town",
         "hash": "3f7bb363",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "b16714ee",
+          "128": "e5df3d6f",
+          "256": "0c012374",
+          "700": "c0625bf6",
+          "1500": "25336b6f",
+          "3000": "0af50e0b"
+        }
       },
       "fleet-town": {
         "slug": "fleet-town",
         "league": "english-premier-league",
         "name": "Fleet Town FC",
-        "hash": "237deef9"
+        "hash": "237deef9",
+        "sizes": {
+          "64": "7c239f79",
+          "128": "e220834a",
+          "256": "43cfd232",
+          "700": "50a0ded3",
+          "1500": "1c31c319",
+          "3000": "f94e57b3"
+        }
       },
       "bishop-auckland": {
         "slug": "bishop-auckland",
         "league": "english-premier-league",
         "name": "Bishop Auckland",
-        "hash": "5e26925e"
+        "hash": "5e26925e",
+        "sizes": {
+          "64": "1277b524",
+          "128": "0fb5f07b",
+          "256": "d7d8bbdb",
+          "700": "5971c0d9",
+          "1500": "f0a2878d",
+          "3000": "aea8dae9"
+        }
       },
       "wimbledon-fc": {
         "slug": "wimbledon-fc",
         "league": "english-premier-league",
         "name": "Wimbledon FC",
-        "hash": "eb3317b8"
+        "hash": "eb3317b8",
+        "sizes": {
+          "64": "f5f94cf0",
+          "128": "b6930aaa",
+          "256": "156a69fd",
+          "700": "b48c7a3e",
+          "1500": "f8fd6ba9",
+          "3000": "be19f41e"
+        }
       },
       "stafford-rangers": {
         "slug": "stafford-rangers",
         "league": "english-premier-league",
         "name": "Stafford Rangers",
-        "hash": "189473d0"
+        "hash": "189473d0",
+        "sizes": {
+          "64": "b11b7eb1",
+          "128": "bf112ca5",
+          "256": "6dfaef96",
+          "700": "cb1c7c70",
+          "1500": "fd471e84",
+          "3000": "b24a514f"
+        }
       }
     }
   }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-16T15:09:50.342Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "botswana",
     "iso2": "BW",
@@ -11,7 +11,15 @@
         "slug": "botswana-national-team",
         "name": "Botswana National Team",
         "hash": "97d52ff2",
-        "code": "BW"
+        "code": "BW",
+        "sizes": {
+          "64": "dbd455f9",
+          "128": "20775425",
+          "256": "4614d194",
+          "700": "e43c92f6",
+          "1500": "458d4271",
+          "3000": "fed2a40b"
+        }
       }
     },
     "clubs": {
@@ -19,7 +27,15 @@
         "slug": "township-rollers-fc",
         "league": "botswana-national-team",
         "name": "Township Rollers FC",
-        "hash": "d9080996"
+        "hash": "d9080996",
+        "sizes": {
+          "64": "fe425181",
+          "128": "aa286cad",
+          "256": "88de0c5f",
+          "700": "94b5bd18",
+          "1500": "2bbc37a3",
+          "3000": "bb9896a7"
+        }
       }
     }
   }

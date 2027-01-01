@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "nepal",
     "iso2": "NP",
@@ -11,7 +11,15 @@
         "slug": "nepal-national-team",
         "name": "Nepal National Team",
         "hash": "f832f0ec",
-        "code": "NP"
+        "code": "NP",
+        "sizes": {
+          "64": "fc20ff7b",
+          "128": "99ac3e31",
+          "256": "78e111ba",
+          "700": "7f35dce4",
+          "1500": "f09f4759",
+          "3000": "94509bf5"
+        }
       }
     },
     "clubs": {}

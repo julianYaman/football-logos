@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "faroe-islands",
     "iso2": "FO",
@@ -11,7 +11,15 @@
         "slug": "faroe-islands-national-team",
         "name": "Faroe Islands National Team",
         "hash": "7f53b998",
-        "code": "FO"
+        "code": "FO",
+        "sizes": {
+          "64": "86f3b058",
+          "128": "03ca70e1",
+          "256": "87f074a8",
+          "700": "864fda7f",
+          "1500": "db12b8f5",
+          "3000": "a0bbb312"
+        }
       }
     },
     "clubs": {
@@ -19,85 +27,169 @@
         "slug": "07-vestur",
         "name": "07 Vestur",
         "hash": "eb9f65d3",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "da809bed",
+          "128": "00170c53",
+          "256": "d4acae24",
+          "700": "42b16475"
+        }
       },
       "ab": {
         "slug": "ab",
         "name": "AB",
         "hash": "bfc44398",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "c2565404",
+          "128": "455d490e",
+          "256": "bad28477",
+          "700": "6938ec82"
+        }
       },
       "b36-torshavn": {
         "slug": "b36-torshavn",
         "name": "B36 Tórshavn",
         "hash": "b5ac8393",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "539668f7",
+          "128": "bad9f2cb",
+          "256": "30ccb33c",
+          "700": "be60a869"
+        }
       },
       "b68": {
         "slug": "b68",
         "name": "B68",
         "hash": "7cf4dfd8",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "670703cf",
+          "128": "4c0f3e81",
+          "256": "3c5a8581",
+          "700": "2779ce78"
+        }
       },
       "b71": {
         "slug": "b71",
         "name": "B71",
         "hash": "3d795c62",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "b5b276d4",
+          "128": "5378d1ad",
+          "256": "d0b1b92e",
+          "700": "41ab0dff"
+        }
       },
       "eb-streymur": {
         "slug": "eb-streymur",
         "name": "EB/Streymur",
         "hash": "54c014cf",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "13449946",
+          "128": "d22d7587",
+          "256": "7b64d2c3",
+          "700": "eb5d4601"
+        }
       },
       "hb": {
         "slug": "hb",
         "name": "HB",
         "hash": "5eed14cb",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "cdc90461",
+          "128": "6b4ea609",
+          "256": "c7b6cde6",
+          "700": "d2c38759"
+        }
       },
       "if": {
         "slug": "if",
         "name": "ÍF",
         "hash": "47e4e885",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "56b3bbf5",
+          "128": "e0ef0ff7",
+          "256": "3560a994",
+          "700": "2cad18f5"
+        }
       },
       "klaksvik": {
         "slug": "klaksvik",
         "name": "Klaksvík",
         "hash": "729ba25e",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "3f90e26d",
+          "128": "75123c6a",
+          "256": "dbfa4393",
+          "700": "31b6a645"
+        }
       },
       "nsi": {
         "slug": "nsi",
         "name": "NSÍ",
         "hash": "b192ee02",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "b8ea7b37",
+          "128": "fe70dccf",
+          "256": "65fb0566",
+          "700": "754628dd"
+        }
       },
       "skala": {
         "slug": "skala",
         "name": "Skála",
         "hash": "9895e53f",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "4c7b207d",
+          "128": "febdbc62",
+          "256": "dc4451ae",
+          "700": "67422d98"
+        }
       },
       "suduroy": {
         "slug": "suduroy",
         "name": "Suduroy",
         "hash": "a946aa3b",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "79296106",
+          "128": "ae3bfe4c",
+          "256": "67d8bcf6",
+          "700": "1e9df65d"
+        }
       },
       "tb": {
         "slug": "tb",
         "name": "TB",
         "hash": "8bb7fcdb",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "cdc05709",
+          "128": "da665468",
+          "256": "b2ea719a",
+          "700": "266ac5ee"
+        }
       },
       "vikingur": {
         "slug": "vikingur",
         "name": "Víkingur",
         "hash": "6f86a299",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "4960532a",
+          "128": "77d8ee37",
+          "256": "4d67a6d1",
+          "700": "f58db531"
+        }
       }
     }
   }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-23T17:39:20.607Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "jamaica",
     "iso2": "JM",
@@ -11,7 +11,15 @@
         "slug": "jamaica-national-team",
         "name": "Jamaica National Team",
         "hash": "40d0bb2c",
-        "code": "JM"
+        "code": "JM",
+        "sizes": {
+          "64": "9876cec5",
+          "128": "5845dcbd",
+          "256": "2bd5bf6b",
+          "700": "96f10857",
+          "1500": "143c78a5",
+          "3000": "475f5701"
+        }
       }
     },
     "clubs": {
@@ -19,31 +27,71 @@
         "slug": "montego-bay-united",
         "league": "jamaica-national-team",
         "name": "Montego Bay United",
-        "hash": "e9169c88"
+        "hash": "e9169c88",
+        "sizes": {
+          "64": "2b36d06c",
+          "128": "6adccf88",
+          "256": "4b2e86e6",
+          "700": "2bdb2237",
+          "1500": "ab8d2eea",
+          "3000": "e1fcfec3"
+        }
       },
       "arnett-gardens": {
         "slug": "arnett-gardens",
         "league": "jamaica-national-team",
         "name": "Arnett Gardens",
-        "hash": "6600877a"
+        "hash": "6600877a",
+        "sizes": {
+          "64": "33186d30",
+          "128": "2afc550a",
+          "256": "7c19e584",
+          "700": "a2cb83bc",
+          "1500": "9eec9e37",
+          "3000": "2495de8b"
+        }
       },
       "molynes-united": {
         "slug": "molynes-united",
         "league": "jamaica-national-team",
         "name": "Molynes United",
-        "hash": "2e2d7181"
+        "hash": "2e2d7181",
+        "sizes": {
+          "64": "0bac1c91",
+          "128": "45f34c5e",
+          "256": "9f817a2e",
+          "700": "fe3fe9e0",
+          "1500": "1ace4661",
+          "3000": "16801068"
+        }
       },
       "portmore-united": {
         "slug": "portmore-united",
         "league": "jamaica-national-team",
         "name": "Portmore United",
-        "hash": "5e13ae9f"
+        "hash": "5e13ae9f",
+        "sizes": {
+          "64": "7f87c106",
+          "128": "6dadf9f3",
+          "256": "8ef4e28f",
+          "700": "99dca12f",
+          "1500": "c23f560a",
+          "3000": "a2281a30"
+        }
       },
       "racing-united": {
         "slug": "racing-united",
         "league": "jamaica-national-team",
         "name": "Racing United",
-        "hash": "6d3df0f9"
+        "hash": "6d3df0f9",
+        "sizes": {
+          "64": "21525486",
+          "128": "83891a12",
+          "256": "5e3989b4",
+          "700": "d9dc3352",
+          "1500": "86e71b14",
+          "3000": "3b5c8ce9"
+        }
       },
       "tivoli-gardens": {
         "slug": "tivoli-gardens",
@@ -55,7 +103,15 @@
         "slug": "treasure-beach-fc",
         "league": "jamaica-national-team",
         "name": "Treasure Beach FC",
-        "hash": "0284200d"
+        "hash": "0284200d",
+        "sizes": {
+          "64": "89d22b85",
+          "128": "790f5f65",
+          "256": "6704fc2a",
+          "700": "1cf43428",
+          "1500": "7af86e69",
+          "3000": "924639de"
+        }
       }
     }
   }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "cyprus",
     "iso2": "CY",
@@ -11,12 +11,28 @@
         "slug": "cypriot-first-division",
         "name": "Cypriot First Division",
         "hash": "2abbdfc7",
-        "code": "CY"
+        "code": "CY",
+        "sizes": {
+          "64": "b0129f6c",
+          "128": "47cb4352",
+          "256": "79978a1a",
+          "700": "f1e54a3d",
+          "1500": "5509f999",
+          "3000": "f97d5558"
+        }
       },
       "cyprus-national-team": {
         "slug": "cyprus-national-team",
         "name": "Cyprus National Team",
-        "hash": "197bd3ee"
+        "hash": "197bd3ee",
+        "sizes": {
+          "64": "c6a9097d",
+          "128": "e3fdc465",
+          "256": "af46460c",
+          "700": "7254cc34",
+          "1500": "5ef30df8",
+          "3000": "00349bc9"
+        }
       }
     },
     "clubs": {
@@ -24,133 +40,309 @@
         "slug": "aek-larnaca",
         "name": "AEK Larnaca",
         "hash": "252ba12a",
-        "league": "cypriot-first-division"
+        "league": "cypriot-first-division",
+        "sizes": {
+          "64": "10c5dcc6",
+          "128": "e57be219",
+          "256": "3a614fb1",
+          "700": "d52e1dfa",
+          "1500": "16892c26",
+          "3000": "89cef5b3"
+        }
       },
       "ael": {
         "slug": "ael",
         "name": "AEL Limassol",
         "hash": "94aae1ee",
-        "league": "cypriot-first-division"
+        "league": "cypriot-first-division",
+        "sizes": {
+          "64": "646dcf4b",
+          "128": "60875b01",
+          "256": "b60e6038",
+          "700": "74f334c2",
+          "1500": "9ab2f61c",
+          "3000": "7422acdc"
+        }
       },
       "anorthosis": {
         "slug": "anorthosis",
         "name": "Anorthosis Famagusta",
         "hash": "f22df44b",
-        "league": "cypriot-first-division"
+        "league": "cypriot-first-division",
+        "sizes": {
+          "64": "6edf40fa",
+          "128": "92acad33",
+          "256": "8e0a66fc",
+          "700": "8ad9e98d",
+          "1500": "db69c89e",
+          "3000": "c263e557"
+        }
       },
       "apoel": {
         "slug": "apoel",
         "name": "APOEL",
         "hash": "ba9856fe",
-        "league": "cypriot-first-division"
+        "league": "cypriot-first-division",
+        "sizes": {
+          "64": "e1b4eb97",
+          "128": "f7483772",
+          "256": "81dffb7d",
+          "700": "3f17d72f",
+          "1500": "e54d171c",
+          "3000": "01ce4382"
+        }
       },
       "apollon": {
         "slug": "apollon",
         "name": "Apollon Limassol",
         "hash": "69ed3c94",
-        "league": "cypriot-first-division"
+        "league": "cypriot-first-division",
+        "sizes": {
+          "64": "c62b8acf",
+          "128": "1e1e40b9",
+          "256": "dc3a95c9",
+          "700": "c44a5ec7",
+          "1500": "52e9c8b3",
+          "3000": "0ca91747"
+        }
       },
       "aris-limassol": {
         "slug": "aris-limassol",
         "name": "Aris Limassol",
         "hash": "e1bfd116",
-        "league": "cypriot-first-division"
+        "league": "cypriot-first-division",
+        "sizes": {
+          "64": "8302e196",
+          "128": "9a2e3c8e",
+          "256": "17ca9204",
+          "700": "9e56a18e",
+          "1500": "448c578d",
+          "3000": "b147aa4d"
+        }
       },
       "karmiotissa": {
         "slug": "karmiotissa",
         "name": "Karmiotissa",
         "hash": "4e624853",
-        "league": "cypriot-first-division"
+        "league": "cypriot-first-division",
+        "sizes": {
+          "64": "5dc4ff1e",
+          "128": "30793f0b",
+          "256": "21b1393a",
+          "700": "660e0acd",
+          "1500": "988dd975",
+          "3000": "def8101a"
+        }
       },
       "krasava-ypsonas": {
         "slug": "krasava-ypsonas",
         "name": "Krasava Ypsonas",
         "hash": "ebf13227",
-        "league": "cypriot-first-division"
+        "league": "cypriot-first-division",
+        "sizes": {
+          "64": "02e4cdb9",
+          "128": "febe31e1",
+          "256": "52cc62dc",
+          "700": "59da69f4",
+          "1500": "ae80af89",
+          "3000": "f569c3b6"
+        }
       },
       "nea-salamis": {
         "slug": "nea-salamis",
         "name": "Nea Salamis",
         "hash": "af6e6f77",
-        "league": "cypriot-first-division"
+        "league": "cypriot-first-division",
+        "sizes": {
+          "64": "9da01c27",
+          "128": "b15e1514",
+          "256": "521e513d",
+          "700": "8741a5e6",
+          "1500": "12a80531",
+          "3000": "aad0b7be"
+        }
       },
       "olympiakos": {
         "slug": "olympiakos",
         "name": "Olympiakos Nicosia",
         "hash": "3e45cbd7",
-        "league": "cypriot-first-division"
+        "league": "cypriot-first-division",
+        "sizes": {
+          "64": "cf0b4fb5",
+          "128": "08351fce",
+          "256": "5e127092",
+          "700": "f78eb81c",
+          "1500": "14f76b98",
+          "3000": "c80c6166"
+        }
       },
       "omonia-aradippou": {
         "slug": "omonia-aradippou",
         "name": "Omonia Aradippou",
         "hash": "ea851667",
-        "league": "cypriot-first-division"
+        "league": "cypriot-first-division",
+        "sizes": {
+          "64": "ce07cc84",
+          "128": "050ba04c",
+          "256": "9563b89b",
+          "700": "678c4703",
+          "1500": "cc7dc0ce",
+          "3000": "32ad0551"
+        }
       },
       "omonoia": {
         "slug": "omonoia",
         "name": "Omonoia Nicosia",
         "hash": "fa9fe288",
-        "league": "cypriot-first-division"
+        "league": "cypriot-first-division",
+        "sizes": {
+          "64": "0fd53f60",
+          "128": "a6e1121e",
+          "256": "523e9548",
+          "700": "1eeead67",
+          "1500": "e6ab0b77",
+          "3000": "e4308192"
+        }
       },
       "pafos": {
         "slug": "pafos",
         "name": "Pafos",
         "hash": "a73c39ef",
-        "league": "cypriot-first-division"
+        "league": "cypriot-first-division",
+        "sizes": {
+          "64": "7bd846db",
+          "128": "21d9f6a5",
+          "256": "8e13950a",
+          "700": "dbd8a749",
+          "1500": "bcf708f9",
+          "3000": "222278f2"
+        }
       },
       "omonia-29m": {
         "slug": "omonia-29m",
         "name": "Omonia 29M",
         "hash": "95f78f94",
-        "league": "cypriot-first-division"
+        "league": "cypriot-first-division",
+        "sizes": {
+          "64": "87cf7ab0",
+          "128": "9cc8802b",
+          "256": "19789a12",
+          "700": "eead7522",
+          "1500": "3074fd8d",
+          "3000": "2137c9f7"
+        }
       },
       "aez": {
         "slug": "aez",
         "name": "AEZ Zakakiou",
         "hash": "85e6c8c3",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "504008ba",
+          "128": "0ad8d3ea",
+          "256": "8ee2f60b",
+          "700": "8b21664f",
+          "1500": "8b8a6c45",
+          "3000": "53c966e2"
+        }
       },
       "akritas-chlorakas": {
         "slug": "akritas-chlorakas",
         "name": "Akritas Chlorakas",
         "hash": "93f157d9",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "526cdaaa",
+          "128": "c1d5cc2a",
+          "256": "68e1fcee",
+          "700": "4fe29226",
+          "1500": "a0f5b719",
+          "3000": "3bed4639"
+        }
       },
       "anagennisis": {
         "slug": "anagennisis",
         "name": "Anagennisis",
         "hash": "dd032b7d",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "2b7740f5",
+          "128": "933d4d85",
+          "256": "70b48449",
+          "700": "0350689a",
+          "1500": "e0e7185d",
+          "3000": "6915e8fc"
+        }
       },
       "ayia-napa": {
         "slug": "ayia-napa",
         "name": "Ayia Napa",
         "hash": "01383d74",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "ab30212c",
+          "128": "5716844e",
+          "256": "d5680cdc",
+          "700": "738700cf",
+          "1500": "b792bfa5",
+          "3000": "92f46b2b"
+        }
       },
       "doxa": {
         "slug": "doxa",
         "name": "Doxa",
         "hash": "11a742c4",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "ffc76d60",
+          "128": "a7eb8016",
+          "256": "48271175",
+          "700": "e89d8a42",
+          "1500": "ee1956e1",
+          "3000": "fff5f61a"
+        }
       },
       "ethnikos-achnas": {
         "slug": "ethnikos-achnas",
         "name": "Ethnikos Achnas",
         "hash": "d9f8c9ac",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "1bb41a93",
+          "128": "86cadd20",
+          "256": "cbaaab20",
+          "700": "cc2b9749",
+          "1500": "b83053c3",
+          "3000": "1b678c34"
+        }
       },
       "othellos": {
         "slug": "othellos",
         "name": "Othellos",
         "hash": "addbf687",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "3993b087",
+          "128": "083e708a",
+          "256": "3250a1ca",
+          "700": "c0596f40",
+          "1500": "30fd954a",
+          "3000": "84bf5db8"
+        }
       },
       "enosis-neon-paralimniou": {
         "slug": "enosis-neon-paralimniou",
         "name": "Enosis Neon Paralimniou",
         "hash": "fbc14cd3",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "9e72c83b",
+          "128": "1e5fd3ae",
+          "256": "a8955788",
+          "700": "97a57176",
+          "1500": "6657a9c0",
+          "3000": "229c3720"
+        }
       }
     }
   }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T16:50:46.857Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "netherlands",
     "iso2": "NL",
@@ -11,27 +11,67 @@
         "slug": "eredivisie",
         "name": "Eredivisie",
         "hash": "a718427b",
-        "code": "NL"
+        "code": "NL",
+        "sizes": {
+          "64": "91b4cdfd",
+          "128": "590ab3e2",
+          "256": "d2192e79",
+          "700": "846bf0f7",
+          "1500": "f3b81d0c",
+          "3000": "422574cb"
+        }
       },
       "eerste-divisie": {
         "slug": "eerste-divisie",
         "name": "Eerste Divisie",
-        "hash": "6e9e4bb3"
+        "hash": "6e9e4bb3",
+        "sizes": {
+          "64": "beaace6c",
+          "128": "2ef209a2",
+          "256": "f9b75a72",
+          "700": "7625a293",
+          "1500": "38cec981",
+          "3000": "ee442597"
+        }
       },
       "tweede-divisie": {
         "slug": "tweede-divisie",
         "name": "Tweede divisie",
-        "hash": "1e01321a"
+        "hash": "1e01321a",
+        "sizes": {
+          "64": "c3531c45",
+          "128": "76638951",
+          "256": "2647e2bb",
+          "700": "4cb47215",
+          "1500": "9a258669",
+          "3000": "e1b61e79"
+        }
       },
       "dutch-national-team": {
         "slug": "dutch-national-team",
         "name": "Dutch National Team",
-        "hash": "cb15dcd9"
+        "hash": "cb15dcd9",
+        "sizes": {
+          "64": "e40e819a",
+          "128": "4e8694c9",
+          "256": "3fd62267",
+          "700": "a491365a",
+          "1500": "a34ce2b6",
+          "3000": "63d72491"
+        }
       },
       "knvb-cup": {
         "slug": "knvb-cup",
         "name": "KNVB Cup",
-        "hash": "f3aae14f"
+        "hash": "f3aae14f",
+        "sizes": {
+          "64": "f4072b88",
+          "128": "b0e47b96",
+          "256": "15250069",
+          "700": "a908d441",
+          "1500": "f193b5c6",
+          "3000": "3c3cc9c4"
+        }
       }
     },
     "clubs": {
@@ -39,355 +79,827 @@
         "slug": "psv",
         "name": "PSV Eindhoven",
         "hash": "e4053c30",
-        "league": "eredivisie"
+        "league": "eredivisie",
+        "sizes": {
+          "64": "368f5dd6",
+          "128": "24ee7f3e",
+          "256": "b5ebd0db",
+          "700": "c5b68aa1",
+          "1500": "235a2590",
+          "3000": "043c1f9f"
+        }
       },
       "ajax": {
         "slug": "ajax",
         "name": "Ajax",
         "hash": "36c3dd52",
-        "league": "eredivisie"
+        "league": "eredivisie",
+        "sizes": {
+          "64": "ba855e42",
+          "128": "9b6383bc",
+          "256": "fadc62c4",
+          "700": "c59b8b0d",
+          "1500": "ba64e68a",
+          "3000": "eb203cd1"
+        }
       },
       "feyenoord": {
         "slug": "feyenoord",
         "name": "Feyenoord",
         "hash": "a7fa4a9f",
-        "league": "eredivisie"
+        "league": "eredivisie",
+        "sizes": {
+          "64": "99a5fa84",
+          "128": "52138dc7",
+          "256": "06e393bc",
+          "700": "c90273fe",
+          "1500": "6ee42168",
+          "3000": "6265cdc4"
+        }
       },
       "fc-utrecht": {
         "slug": "fc-utrecht",
         "name": "FC Utrecht",
         "hash": "8a5a6c73",
-        "league": "eredivisie"
+        "league": "eredivisie",
+        "sizes": {
+          "64": "e6fcb34c",
+          "128": "117919e3",
+          "256": "a8ccd806",
+          "700": "bc329b1a",
+          "1500": "e2efd9f4",
+          "3000": "033c0d14"
+        }
       },
       "az-alkmaar": {
         "slug": "az-alkmaar",
         "name": "AZ Alkmaar",
         "hash": "4b8dc969",
-        "league": "eredivisie"
+        "league": "eredivisie",
+        "sizes": {
+          "64": "a2a2c71b",
+          "128": "29c23c12",
+          "256": "a5883ab7",
+          "700": "68b9dc18",
+          "1500": "8ae443c1",
+          "3000": "de5f0c5e"
+        }
       },
       "twente": {
         "slug": "twente",
         "name": "Twente",
         "hash": "0ef842db",
-        "league": "eredivisie"
+        "league": "eredivisie",
+        "sizes": {
+          "64": "afc2aa7e",
+          "128": "cb257ce2",
+          "256": "6ab33058",
+          "700": "807d68df",
+          "1500": "ebf3d03a",
+          "3000": "8f505269"
+        }
       },
       "ado-den-haag": {
         "slug": "ado-den-haag",
         "name": "ADO Den Haag",
         "hash": "2cdaae8d",
-        "league": "eredivisie"
+        "league": "eredivisie",
+        "sizes": {
+          "64": "6271bca9",
+          "128": "9ddc6429",
+          "256": "aed6f890",
+          "700": "4df6982a",
+          "1500": "11660ed1",
+          "3000": "fb79f136"
+        }
       },
       "excelsior-rotterdam": {
         "slug": "excelsior-rotterdam",
         "name": "Excelsior Rotterdam",
         "hash": "56b9b5a9",
-        "league": "eredivisie"
+        "league": "eredivisie",
+        "sizes": {
+          "64": "9bd13c24",
+          "128": "0b1b4f5e",
+          "256": "283370b9",
+          "700": "44aa9e68",
+          "1500": "8ed71923",
+          "3000": "0e17247f"
+        }
       },
       "telstar": {
         "slug": "telstar",
         "name": "Telstar",
         "hash": "a789d65b",
-        "league": "eredivisie"
+        "league": "eredivisie",
+        "sizes": {
+          "64": "7c7e5c48",
+          "128": "ca45cd0e",
+          "256": "c6ac77b5",
+          "700": "e0e3c673",
+          "1500": "14c48b9d",
+          "3000": "9b9320cd"
+        }
       },
       "fortuna-sittard": {
         "slug": "fortuna-sittard",
         "name": "Fortuna Sittard",
         "hash": "f96c07bd",
-        "league": "eredivisie"
+        "league": "eredivisie",
+        "sizes": {
+          "64": "1fb659f0",
+          "128": "ba965c41",
+          "256": "05ad8019",
+          "700": "f89fe0bc",
+          "1500": "f8eede25",
+          "3000": "5f4cd45b"
+        }
       },
       "go-ahead-eagles": {
         "slug": "go-ahead-eagles",
         "name": "Go Ahead Eagles",
         "hash": "9a05e251",
-        "league": "eredivisie"
+        "league": "eredivisie",
+        "sizes": {
+          "64": "a011ed06",
+          "128": "dec2fc2a",
+          "256": "8a93983d",
+          "700": "089baf2e",
+          "1500": "f23fb216",
+          "3000": "22baea12"
+        }
       },
       "fc-groningen": {
         "slug": "fc-groningen",
         "name": "FC Groningen",
         "hash": "00550934",
-        "league": "eredivisie"
+        "league": "eredivisie",
+        "sizes": {
+          "64": "2ccf350d",
+          "128": "5a748824",
+          "256": "7adf21bc",
+          "700": "aa28c722",
+          "1500": "9a36d1f8",
+          "3000": "5350a9f1"
+        }
       },
       "sc-heerenveen": {
         "slug": "sc-heerenveen",
         "name": "sc Heerenveen",
         "hash": "633ae207",
-        "league": "eredivisie"
+        "league": "eredivisie",
+        "sizes": {
+          "64": "de2be16c",
+          "128": "9529626e",
+          "256": "c36c6c06",
+          "700": "744b5e07",
+          "1500": "6fea520e",
+          "3000": "0c91e5ee"
+        }
       },
       "nec-nijmegen": {
         "slug": "nec-nijmegen",
         "name": "N.E.C. Nijmegen",
         "hash": "3362e283",
-        "league": "eredivisie"
+        "league": "eredivisie",
+        "sizes": {
+          "64": "3b4caa00",
+          "128": "9d6710a2",
+          "256": "e9cc5441",
+          "700": "0e3e1d60",
+          "1500": "2b23a93e",
+          "3000": "a1d7226d"
+        }
       },
       "sparta-rotterdam": {
         "slug": "sparta-rotterdam",
         "name": "Sparta Rotterdam",
         "hash": "fa160998",
-        "league": "eredivisie"
+        "league": "eredivisie",
+        "sizes": {
+          "64": "8f93fe3c",
+          "128": "f22d2395",
+          "256": "03d6a993",
+          "700": "164afe8f",
+          "1500": "9e85179e",
+          "3000": "7f6fc6cb"
+        }
       },
       "willem-ii": {
         "slug": "willem-ii",
         "name": "Willem II",
         "hash": "69e1279d",
-        "league": "eredivisie"
+        "league": "eredivisie",
+        "sizes": {
+          "64": "fc83ba30",
+          "128": "a52496f7",
+          "256": "e9a62d88",
+          "700": "6ab86758",
+          "1500": "18c35418",
+          "3000": "dc66c575"
+        }
       },
       "pec-zwolle": {
         "slug": "pec-zwolle",
         "name": "PEC Zwolle",
         "hash": "361ef4f3",
-        "league": "eredivisie"
+        "league": "eredivisie",
+        "sizes": {
+          "64": "a9204f0f",
+          "128": "b67db359",
+          "256": "bb36e35d",
+          "700": "c01fb7b9",
+          "1500": "ec48634c",
+          "3000": "349e08c8"
+        }
       },
       "sc-cambuur": {
         "slug": "sc-cambuur",
         "name": "SC Cambuur",
         "hash": "23c8700b",
-        "league": "eredivisie"
+        "league": "eredivisie",
+        "sizes": {
+          "64": "7f9c2f80",
+          "128": "7a2ba2bb",
+          "256": "f7025c05",
+          "700": "726c5491",
+          "1500": "558a2b37",
+          "3000": "dd4593b6"
+        }
       },
       "almere-city-fc": {
         "slug": "almere-city-fc",
         "name": "Almere City FC",
         "hash": "614e8594",
-        "league": "eerste-divisie"
+        "league": "eerste-divisie",
+        "sizes": {
+          "64": "19313f75",
+          "128": "ef2c2c4d",
+          "256": "28f26b3f",
+          "700": "23018518",
+          "1500": "340e41fb",
+          "3000": "b95d63a7"
+        }
       },
       "fc-emmen": {
         "slug": "fc-emmen",
         "name": "FC Emmen",
         "hash": "8bd34e2d",
-        "league": "eerste-divisie"
+        "league": "eerste-divisie",
+        "sizes": {
+          "64": "c52003b8",
+          "128": "b4aa31e3",
+          "256": "8aca22fe",
+          "700": "785067af",
+          "1500": "e91a9740",
+          "3000": "b17f4962"
+        }
       },
       "heracles-almelo": {
         "slug": "heracles-almelo",
         "name": "Heracles Almelo",
         "hash": "94db1519",
-        "league": "eerste-divisie"
+        "league": "eerste-divisie",
+        "sizes": {
+          "64": "389cce02",
+          "128": "f3c71df1",
+          "256": "c6007883",
+          "700": "de050ffb",
+          "1500": "67502a62",
+          "3000": "c782374e"
+        }
       },
       "nac-breda": {
         "slug": "nac-breda",
         "name": "NAC Breda",
         "hash": "66947a74",
-        "league": "eerste-divisie"
+        "league": "eerste-divisie",
+        "sizes": {
+          "64": "bbc479c9",
+          "128": "bb673013",
+          "256": "57a892cd",
+          "700": "0d1d41d7",
+          "1500": "f10df3d9",
+          "3000": "1ec4c554"
+        }
       },
       "rkc-waalwijk": {
         "slug": "rkc-waalwijk",
         "name": "RKC Waalwijk",
         "hash": "98b84624",
-        "league": "eerste-divisie"
+        "league": "eerste-divisie",
+        "sizes": {
+          "64": "150fb10f",
+          "128": "e78ebb3d",
+          "256": "c6f20fed",
+          "700": "f0158091",
+          "1500": "c4ff262c",
+          "3000": "d9daf23f"
+        }
       },
       "roda-jc-kerkrade": {
         "slug": "roda-jc-kerkrade",
         "name": "Roda JC Kerkrade",
         "hash": "8e4b31c7",
-        "league": "eerste-divisie"
+        "league": "eerste-divisie",
+        "sizes": {
+          "64": "5e51a06e",
+          "128": "b82a63ff",
+          "256": "ee519c03",
+          "700": "fa66a59c",
+          "1500": "31b63e9b",
+          "3000": "df55f2ac"
+        }
       },
       "top-oss": {
         "slug": "top-oss",
         "name": "TOP Oss",
         "hash": "7ca41ccd",
-        "league": "eerste-divisie"
+        "league": "eerste-divisie",
+        "sizes": {
+          "64": "6ac8a1c7",
+          "128": "043aa285",
+          "256": "a1de2cdd",
+          "700": "0aea8c68",
+          "1500": "21f95a19",
+          "3000": "dff31431"
+        }
       },
       "vitesse": {
         "slug": "vitesse",
         "name": "Vitesse",
         "hash": "3c7dbe31",
-        "league": "eerste-divisie"
+        "league": "eerste-divisie",
+        "sizes": {
+          "64": "30623760",
+          "128": "cb4392d2",
+          "256": "ffea0429",
+          "700": "05cf14a8",
+          "1500": "6a980df2",
+          "3000": "c420e0c8"
+        }
       },
       "volendam": {
         "slug": "volendam",
         "name": "Volendam",
         "hash": "f0d5534f",
-        "league": "eerste-divisie"
+        "league": "eerste-divisie",
+        "sizes": {
+          "64": "f551cf06",
+          "128": "23a5ed32",
+          "256": "f594d394",
+          "700": "c433a0a7",
+          "1500": "85985465",
+          "3000": "52f1b644"
+        }
       },
       "vvv-venlo": {
         "slug": "vvv-venlo",
         "name": "VVV-Venlo",
         "hash": "d2748e15",
-        "league": "eerste-divisie"
+        "league": "eerste-divisie",
+        "sizes": {
+          "64": "1dbfa38f",
+          "128": "d65326ec",
+          "256": "44bb6cfa",
+          "700": "4e4300e2",
+          "1500": "58b88519",
+          "3000": "154a8bfb"
+        }
       },
       "de-graafschap": {
         "slug": "de-graafschap",
         "name": "De Graafschap",
         "hash": "0df019cc",
-        "league": "eerste-divisie"
+        "league": "eerste-divisie",
+        "sizes": {
+          "64": "4e5c7b70",
+          "128": "a47cad59",
+          "256": "3c2375e6",
+          "700": "ef9b9006",
+          "1500": "a55b7591",
+          "3000": "b382bcd2"
+        }
       },
       "fc-den-bosch": {
         "slug": "fc-den-bosch",
         "name": "FC Den Bosch",
         "hash": "acd3d733",
-        "league": "eerste-divisie"
+        "league": "eerste-divisie",
+        "sizes": {
+          "64": "67ed745a",
+          "128": "5a8e5051",
+          "256": "ccaa4af5",
+          "700": "bd452d11",
+          "1500": "b9898d97",
+          "3000": "aaf96913"
+        }
       },
       "fc-eindhoven": {
         "slug": "fc-eindhoven",
         "name": "FC Eindhoven",
         "hash": "a526c579",
-        "league": "eerste-divisie"
+        "league": "eerste-divisie",
+        "sizes": {
+          "64": "1a5a1ceb",
+          "128": "82ae2bef",
+          "256": "e4dfb089",
+          "700": "381c8ead",
+          "1500": "91a2d12c",
+          "3000": "6d21a35b"
+        }
       },
       "fc-dordrecht": {
         "slug": "fc-dordrecht",
         "name": "FC Dordrecht",
         "hash": "e1025b65",
-        "league": "eerste-divisie"
+        "league": "eerste-divisie",
+        "sizes": {
+          "64": "957172ef",
+          "128": "0c206054",
+          "256": "d2734b11",
+          "700": "e9c453e6",
+          "1500": "f3b9fe2f",
+          "3000": "35c9ff50"
+        }
       },
       "helmond-sport": {
         "slug": "helmond-sport",
         "name": "Helmond Sport",
         "hash": "a6bf1b72",
-        "league": "eerste-divisie"
+        "league": "eerste-divisie",
+        "sizes": {
+          "64": "41df55ff",
+          "128": "b1b10e8e",
+          "256": "bf112ab5",
+          "700": "90fb464a",
+          "1500": "d2af932c",
+          "3000": "3ecafafb"
+        }
       },
       "mvv-maastricht": {
         "slug": "mvv-maastricht",
         "name": "MVV Maastricht",
         "hash": "31569b3c",
-        "league": "eerste-divisie"
+        "league": "eerste-divisie",
+        "sizes": {
+          "64": "a0781740",
+          "128": "d98f3783",
+          "256": "78dd0905",
+          "700": "d9696c5f",
+          "1500": "e4c8f158",
+          "3000": "de341038"
+        }
       },
       "de-treffers": {
         "slug": "de-treffers",
         "name": "De Treffers",
         "hash": "661d218c",
-        "league": "tweede-divisie"
+        "league": "tweede-divisie",
+        "sizes": {
+          "64": "3746c87b",
+          "128": "30d06909",
+          "256": "ce87a195",
+          "700": "d6416c84",
+          "1500": "73aaac61",
+          "3000": "6a938d96"
+        }
       },
       "quick-boys": {
         "slug": "quick-boys",
         "name": "Quick Boys",
         "hash": "141273a3",
-        "league": "tweede-divisie"
+        "league": "tweede-divisie",
+        "sizes": {
+          "64": "024a298f",
+          "128": "c50a3be2",
+          "256": "c17b74c6",
+          "700": "c32f3e01",
+          "1500": "961736e7",
+          "3000": "2e1f5b3e"
+        }
       },
       "katwijk": {
         "slug": "katwijk",
         "name": "VV Katwijk",
         "hash": "ad9dbb14",
-        "league": "tweede-divisie"
+        "league": "tweede-divisie",
+        "sizes": {
+          "64": "9f02d28a",
+          "128": "1c49e3bb",
+          "256": "310c48e3",
+          "700": "bdc4d862",
+          "1500": "af5e48fd",
+          "3000": "a86899ee"
+        }
       },
       "sv-spakenburg": {
         "slug": "sv-spakenburg",
         "name": "SV Spakenburg",
         "hash": "8637670a",
-        "league": "tweede-divisie"
+        "league": "tweede-divisie",
+        "sizes": {
+          "64": "56db202a",
+          "128": "af30341a",
+          "256": "9ab91651",
+          "700": "188c0482",
+          "1500": "1b16716f",
+          "3000": "5fa4d473"
+        }
       },
       "kozakken-boys": {
         "slug": "kozakken-boys",
         "name": "Kozakken Boys",
         "hash": "e02cbd03",
-        "league": "tweede-divisie"
+        "league": "tweede-divisie",
+        "sizes": {
+          "64": "e21b6eb2",
+          "128": "dd0e133f",
+          "256": "0a6610d0",
+          "700": "fd042cbb",
+          "1500": "e927559b",
+          "3000": "de6e45cf"
+        }
       },
       "hhc-hardenberg": {
         "slug": "hhc-hardenberg",
         "name": "HHC Hardenberg",
         "hash": "9b81657e",
-        "league": "tweede-divisie"
+        "league": "tweede-divisie",
+        "sizes": {
+          "64": "aeb8ddbc",
+          "128": "3f4bc531",
+          "256": "68e07952",
+          "700": "2e21d230",
+          "1500": "af123236",
+          "3000": "a55a0fc4"
+        }
       },
       "hsv-hoek": {
         "slug": "hsv-hoek",
         "name": "HSV Hoek",
         "hash": "3f26d95a",
-        "league": "tweede-divisie"
+        "league": "tweede-divisie",
+        "sizes": {
+          "64": "2391cf2a",
+          "128": "317021d2",
+          "256": "129393ff",
+          "700": "962f32c6",
+          "1500": "de0c1b8f",
+          "3000": "f97b3e6a"
+        }
       },
       "bvv-barendrecht": {
         "slug": "bvv-barendrecht",
         "name": "BVV Barendrecht",
         "hash": "aaa93ff0",
-        "league": "tweede-divisie"
+        "league": "tweede-divisie",
+        "sizes": {
+          "64": "50a4ac7b",
+          "128": "18f9b096",
+          "256": "db084f74",
+          "700": "5b05e173",
+          "1500": "28bc8138",
+          "3000": "46df6f18"
+        }
       },
       "rijnsburgse-boys": {
         "slug": "rijnsburgse-boys",
         "name": "Rijnsburgse Boys",
         "hash": "f25ab6ef",
-        "league": "tweede-divisie"
+        "league": "tweede-divisie",
+        "sizes": {
+          "64": "d1e28df3",
+          "128": "eeb17abc",
+          "256": "3a16a6e0",
+          "700": "3325d02d",
+          "1500": "beb8de45",
+          "3000": "ed0d6992"
+        }
       },
       "koninklijke-hfc": {
         "slug": "koninklijke-hfc",
         "name": "Koninklijke HFC",
         "hash": "12d7ce9e",
-        "league": "tweede-divisie"
+        "league": "tweede-divisie",
+        "sizes": {
+          "64": "38f1f2eb",
+          "128": "6e1144d5",
+          "256": "a3a439a9",
+          "700": "b349a1f3",
+          "1500": "161bb399",
+          "3000": "b35ab7f4"
+        }
       },
       "gvvv": {
         "slug": "gvvv",
         "name": "GVVV",
         "hash": "1fade02b",
-        "league": "tweede-divisie"
+        "league": "tweede-divisie",
+        "sizes": {
+          "64": "53a7fd5a",
+          "128": "c42d349f",
+          "256": "52d570ee",
+          "700": "26d072fe",
+          "1500": "9beb01b6",
+          "3000": "134e584c"
+        }
       },
       "ijsselmeervogels": {
         "slug": "ijsselmeervogels",
         "name": "IJsselmeervogels",
         "hash": "e07d4a1a",
-        "league": "tweede-divisie"
+        "league": "tweede-divisie",
+        "sizes": {
+          "64": "5252f23c",
+          "128": "9c50111d",
+          "256": "d822ddd8",
+          "700": "f993447c",
+          "1500": "a1cd8ee6",
+          "3000": "44dd009f"
+        }
       },
       "afc-amsterdam": {
         "slug": "afc-amsterdam",
         "name": "AFC Amsterdam",
         "hash": "bf794585",
-        "league": "tweede-divisie"
+        "league": "tweede-divisie",
+        "sizes": {
+          "64": "51ed21f4",
+          "128": "80d2f0d7",
+          "256": "bae679fc",
+          "700": "7590a4f9",
+          "1500": "f1df1c37",
+          "3000": "ea08f281"
+        }
       },
       "rkav-volendam": {
         "slug": "rkav-volendam",
         "name": "RKAV Volendam",
         "hash": "beeb2f84",
-        "league": "tweede-divisie"
+        "league": "tweede-divisie",
+        "sizes": {
+          "64": "4cc3d49d",
+          "128": "d2b86b67",
+          "256": "1e99e174",
+          "700": "20d8a88e",
+          "1500": "0b528015",
+          "3000": "0f98bda8"
+        }
       },
       "kloetinge": {
         "slug": "kloetinge",
         "name": "VV Kloetinge",
         "hash": "d362950d",
-        "league": "tweede-divisie"
+        "league": "tweede-divisie",
+        "sizes": {
+          "64": "143eb061",
+          "128": "02338b66",
+          "256": "f3cc7869",
+          "700": "5bd0acd1",
+          "1500": "53c10a60",
+          "3000": "6cd14337"
+        }
       },
       "rohda-raalte": {
         "slug": "rohda-raalte",
         "name": "ROHDA Raalte",
         "hash": "ad791341",
-        "league": "tweede-divisie"
+        "league": "tweede-divisie",
+        "sizes": {
+          "64": "fbae299d",
+          "128": "816fcd2c",
+          "256": "c476955b",
+          "700": "d3987fee",
+          "1500": "1310df27",
+          "3000": "7bcf1531"
+        }
       },
       "knvb": {
         "slug": "knvb",
         "name": "KNVB",
         "hash": "e7cdf6a7",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "961e0f8c",
+          "128": "59a823c7",
+          "256": "d51c26b5",
+          "700": "68330b45",
+          "1500": "8cb19552",
+          "3000": "884672b9"
+        }
       },
       "excelsior-maassluis": {
         "slug": "excelsior-maassluis",
         "name": "Excelsior Maassluis",
         "hash": "0f3a1eb4",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "cb267658",
+          "128": "678536a8",
+          "256": "032215bd",
+          "700": "689b5ad0",
+          "1500": "2e879d9f",
+          "3000": "b29d91cb"
+        }
       },
       "acv-assen": {
         "slug": "acv-assen",
         "name": "ACV Assen",
         "hash": "b749cda7",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "a151c04b",
+          "128": "f0b9149a",
+          "256": "cccf350a",
+          "700": "97a30233",
+          "1500": "c1a4b5df",
+          "3000": "4cee8c3f"
+        }
       },
       "afc-dws": {
         "slug": "afc-dws",
         "name": "AFC DWS",
         "hash": "cef16e1e",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "aa561554",
+          "128": "51db9e7b",
+          "256": "4165eaf7",
+          "700": "726bd564",
+          "1500": "e58c4304",
+          "3000": "4f7b2693"
+        }
       },
       "vv-heerjansdam": {
         "slug": "vv-heerjansdam",
         "name": "VV Heerjansdam",
         "hash": "173a913a",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "e9582dea",
+          "128": "fa266303",
+          "256": "ce78baa9",
+          "700": "06407b58",
+          "1500": "e873fd92",
+          "3000": "8490e91c"
+        }
       },
       "gvv-unitas": {
         "slug": "gvv-unitas",
         "league": "eredivisie",
         "name": "GVV Unitas",
-        "hash": "64f97e80"
+        "hash": "64f97e80",
+        "sizes": {
+          "64": "58895e09",
+          "128": "0586b927",
+          "256": "76c701f5",
+          "700": "1de7b746",
+          "1500": "df685264",
+          "3000": "48385006"
+        }
       },
       "vv-una": {
         "slug": "vv-una",
         "league": "eredivisie",
         "name": "VV UNA",
-        "hash": "07241108"
+        "hash": "07241108",
+        "sizes": {
+          "64": "2cbf868f",
+          "128": "2ff77683",
+          "256": "00c5a570",
+          "700": "37ae0f01",
+          "1500": "cabce36b",
+          "3000": "05f5b0b9"
+        }
       },
       "stedoco": {
         "slug": "stedoco",
         "league": "eredivisie",
         "name": "SteDoCo",
-        "hash": "f8f65611"
+        "hash": "f8f65611",
+        "sizes": {
+          "64": "787da094",
+          "128": "7538f860",
+          "256": "06bbb027",
+          "700": "fca952c9",
+          "1500": "56eb95c2",
+          "3000": "e868ba96"
+        }
       },
       "svv-scheveningen": {
         "slug": "svv-scheveningen",
         "league": "eredivisie",
         "name": "SVV Scheveningen",
-        "hash": "a0704c42"
+        "hash": "a0704c42",
+        "sizes": {
+          "64": "a57d2879",
+          "128": "bb36b98b",
+          "256": "ee7070b4",
+          "700": "cde9057c",
+          "1500": "98c317fc",
+          "3000": "290046e4"
+        }
       },
       "achilles-veen": {
         "slug": "achilles-veen",
@@ -399,7 +911,15 @@
         "slug": "blauw-geel-38",
         "league": "eredivisie",
         "name": "Blauw Geel '38",
-        "hash": "fbceb2c8"
+        "hash": "fbceb2c8",
+        "sizes": {
+          "64": "38a7976d",
+          "128": "8d3d42ec",
+          "256": "ec105ba5",
+          "700": "959ff03b",
+          "1500": "a1ba2f3f",
+          "3000": "e70c826a"
+        }
       },
       "evv-echt": {
         "slug": "evv-echt",
@@ -411,235 +931,547 @@
         "slug": "fc-lisse",
         "league": "eredivisie",
         "name": "FC Lisse",
-        "hash": "c8770ecb"
+        "hash": "c8770ecb",
+        "sizes": {
+          "64": "aa092c58",
+          "128": "37c57bc2",
+          "256": "23313686",
+          "700": "442097da",
+          "1500": "a3468ee2",
+          "3000": "5c50728c"
+        }
       },
       "fc-rijnvogels": {
         "slug": "fc-rijnvogels",
         "league": "eredivisie",
         "name": "FC Rijnvogels",
-        "hash": "e339610e"
+        "hash": "e339610e",
+        "sizes": {
+          "64": "edd376d9",
+          "128": "2c0b5cea",
+          "256": "1c184eeb",
+          "700": "51d91295",
+          "1500": "1bf40be8",
+          "3000": "8796e03f"
+        }
       },
       "sv-poortugaal": {
         "slug": "sv-poortugaal",
         "league": "eredivisie",
         "name": "SV Poortugaal",
-        "hash": "e8d937c4"
+        "hash": "e8d937c4",
+        "sizes": {
+          "64": "21820593",
+          "128": "b6dbdc19",
+          "256": "cdce7079",
+          "700": "4394c747",
+          "1500": "91a4bb41",
+          "3000": "fdbab43b"
+        }
       },
       "togb": {
         "slug": "togb",
         "league": "eredivisie",
         "name": "TOGB",
-        "hash": "faf5c1c5"
+        "hash": "faf5c1c5",
+        "sizes": {
+          "64": "13f59626",
+          "128": "19422161",
+          "256": "d68dd02a",
+          "700": "4ddd31a7",
+          "1500": "9d6795ad",
+          "3000": "960b8d41"
+        }
       },
       "udi-19": {
         "slug": "udi-19",
         "league": "eredivisie",
         "name": "UDI '19",
-        "hash": "390ed6a3"
+        "hash": "390ed6a3",
+        "sizes": {
+          "64": "7fd702c5",
+          "128": "56576b69",
+          "256": "25f11369",
+          "700": "51f67996",
+          "1500": "21bcb0d9",
+          "3000": "b3f93727"
+        }
       },
       "vv-dongen": {
         "slug": "vv-dongen",
         "league": "eredivisie",
         "name": "VV Dongen",
-        "hash": "193fb0a8"
+        "hash": "193fb0a8",
+        "sizes": {
+          "64": "cc64dc1a",
+          "128": "f00d3092",
+          "256": "306f1c23",
+          "700": "7dd2dce6",
+          "1500": "2b090e87",
+          "3000": "71dad965"
+        }
       },
       "vv-gemert": {
         "slug": "vv-gemert",
         "league": "eredivisie",
         "name": "VV Gemert",
-        "hash": "70eafc25"
+        "hash": "70eafc25",
+        "sizes": {
+          "64": "045c43a9",
+          "128": "9197d2e8",
+          "256": "00df0a13",
+          "700": "2235cfe0",
+          "1500": "95457e48",
+          "3000": "5a4bbe25"
+        }
       },
       "vv-goes": {
         "slug": "vv-goes",
         "league": "eredivisie",
         "name": "VV GOES",
-        "hash": "5c100357"
+        "hash": "5c100357",
+        "sizes": {
+          "64": "bf73cb81",
+          "128": "090e399a",
+          "256": "63f906de",
+          "700": "2014c9e9",
+          "1500": "ca3dd319",
+          "3000": "c163272a"
+        }
       },
       "vv-noordwijk": {
         "slug": "vv-noordwijk",
         "league": "eredivisie",
         "name": "VV Noordwijk",
-        "hash": "3d084ddd"
+        "hash": "3d084ddd",
+        "sizes": {
+          "64": "fd033cae",
+          "128": "d80424ea",
+          "256": "320515a1",
+          "700": "c7f4ca0c",
+          "1500": "76108e88",
+          "3000": "3fbb38b3"
+        }
       },
       "vv-zwaluwen": {
         "slug": "vv-zwaluwen",
         "league": "eredivisie",
         "name": "VV Zwaluwen",
-        "hash": "e91d27b3"
+        "hash": "e91d27b3",
+        "sizes": {
+          "64": "c3693ed9",
+          "128": "87ab6cc0",
+          "256": "37424fd6",
+          "700": "a2ec3952",
+          "1500": "59d501f0",
+          "3000": "5e0a3dfe"
+        }
       },
       "vvsb": {
         "slug": "vvsb",
         "league": "eredivisie",
         "name": "VVSB",
-        "hash": "9db1afa1"
+        "hash": "9db1afa1",
+        "sizes": {
+          "64": "e19e4bb0",
+          "128": "7af71da7",
+          "256": "905f34bb",
+          "700": "031e8379",
+          "1500": "1645ff62",
+          "3000": "12eb7f88"
+        }
       },
       "rksv-groene-ster": {
         "slug": "rksv-groene-ster",
         "league": "eredivisie",
         "name": "RKSV Groene Ster",
-        "hash": "6531196b"
+        "hash": "6531196b",
+        "sizes": {
+          "64": "56e27037",
+          "128": "7aaaea0f",
+          "256": "be6fa210",
+          "700": "13d5aa88",
+          "1500": "26021aba",
+          "3000": "a58178ff"
+        }
       },
       "jos-watergraafsmeer": {
         "slug": "jos-watergraafsmeer",
         "league": "eredivisie",
         "name": "JOS Watergraafsmeer",
-        "hash": "34459057"
+        "hash": "34459057",
+        "sizes": {
+          "64": "7583f0c3",
+          "128": "46b97bef",
+          "256": "beadc26f",
+          "700": "5ae6e605",
+          "1500": "dde2c2ba",
+          "3000": "deadf167"
+        }
       },
       "vv-gieten": {
         "slug": "vv-gieten",
         "league": "eredivisie",
         "name": "VV Gieten",
-        "hash": "6017fcab"
+        "hash": "6017fcab",
+        "sizes": {
+          "64": "3378dfd4",
+          "128": "284c93d7",
+          "256": "4c56c81f",
+          "700": "a343798f",
+          "1500": "a630774a",
+          "3000": "5b13d94c"
+        }
       },
       "rbc-roosendaal": {
         "slug": "rbc-roosendaal",
         "league": "eredivisie",
         "name": "RBC Roosendaal",
-        "hash": "e9bd26e8"
+        "hash": "e9bd26e8",
+        "sizes": {
+          "64": "42483c2e",
+          "128": "7e9a7678",
+          "256": "a61ff7f1",
+          "700": "5cd5a60d",
+          "1500": "04bb8467",
+          "3000": "749e3ea1"
+        }
       },
       "asv-arkel": {
         "slug": "asv-arkel",
         "league": "eredivisie",
         "name": "ASV Arkel",
-        "hash": "0c473ede"
+        "hash": "0c473ede",
+        "sizes": {
+          "64": "83caaf0b",
+          "128": "a9d472e7",
+          "256": "c0b49550",
+          "700": "9ea0c769",
+          "1500": "3126c628",
+          "3000": "9e293001"
+        }
       },
       "hvv-den-haag": {
         "slug": "hvv-den-haag",
         "league": "eredivisie",
         "name": "HVV Den Haag",
-        "hash": "9e8d2821"
+        "hash": "9e8d2821",
+        "sizes": {
+          "64": "d1615990",
+          "128": "dcccbd8f",
+          "256": "93bd79ba",
+          "700": "182f9663",
+          "1500": "6d3983e6",
+          "3000": "87ebcec6"
+        }
       },
       "leerdam-sport-55": {
         "slug": "leerdam-sport-55",
         "league": "eredivisie",
         "name": "Leerdam Sport '55",
-        "hash": "9d810f88"
+        "hash": "9d810f88",
+        "sizes": {
+          "64": "9ccefe7b",
+          "128": "272009cc",
+          "256": "54240d8a",
+          "700": "796d7f00",
+          "1500": "babb0a68",
+          "3000": "c23f9e53"
+        }
       },
       "olympia-gouda": {
         "slug": "olympia-gouda",
         "league": "eredivisie",
         "name": "Olympia Gouda",
-        "hash": "f0df0a53"
+        "hash": "f0df0a53",
+        "sizes": {
+          "64": "643377ff",
+          "128": "b01449a1",
+          "256": "6565ab84",
+          "700": "3c811a21",
+          "1500": "8c3c30ee",
+          "3000": "dae1a652"
+        }
       },
       "sv-gouda": {
         "slug": "sv-gouda",
         "league": "eredivisie",
         "name": "SV Gouda",
-        "hash": "a86b3975"
+        "hash": "a86b3975",
+        "sizes": {
+          "64": "f255a3cb",
+          "128": "583afadc",
+          "256": "a311c77c",
+          "700": "ccb73c3d",
+          "1500": "61ee9c91",
+          "3000": "3d954785"
+        }
       },
       "sv-venray": {
         "slug": "sv-venray",
         "league": "eredivisie",
         "name": "SV Venray",
-        "hash": "808339bf"
+        "hash": "808339bf",
+        "sizes": {
+          "64": "5a5ead93",
+          "128": "06496da8",
+          "256": "1c714244",
+          "700": "64812670",
+          "1500": "ce97d716",
+          "3000": "1f484b32"
+        }
       },
       "vv-barneveld": {
         "slug": "vv-barneveld",
         "league": "eredivisie",
         "name": "VV Barneveld",
-        "hash": "cbfdf084"
+        "hash": "cbfdf084",
+        "sizes": {
+          "64": "b7bfb2b0",
+          "128": "7cd5e5bb",
+          "256": "254ea2c4",
+          "700": "1f0d83bd",
+          "1500": "70476cfd",
+          "3000": "4fed0ca4"
+        }
       },
       "vv-herovina": {
         "slug": "vv-herovina",
         "league": "eredivisie",
         "name": "VV Herovina",
-        "hash": "214fdd3d"
+        "hash": "214fdd3d",
+        "sizes": {
+          "64": "55660c39",
+          "128": "da07054c",
+          "256": "bb48a038",
+          "700": "1d826a77",
+          "1500": "b98a1856",
+          "3000": "97745553"
+        }
       },
       "vv-sliedrecht": {
         "slug": "vv-sliedrecht",
         "league": "eredivisie",
         "name": "VV Sliedrecht",
-        "hash": "00eb619d"
+        "hash": "00eb619d",
+        "sizes": {
+          "64": "fce7a767",
+          "128": "71a81adf",
+          "256": "f897fa6b",
+          "700": "bce2c629",
+          "1500": "439888b9",
+          "3000": "605073e9"
+        }
       },
       "sdo-bussum": {
         "slug": "sdo-bussum",
         "league": "eredivisie",
         "name": "SDO Bussum",
-        "hash": "8217ed2e"
+        "hash": "8217ed2e",
+        "sizes": {
+          "64": "05c4e785",
+          "128": "b9b5602c",
+          "256": "f2e4713d",
+          "700": "f4f7fb40",
+          "1500": "8e2f6e1b",
+          "3000": "eaac07f4"
+        }
       },
       "fvv-foxhol": {
         "slug": "fvv-foxhol",
         "league": "eredivisie",
         "name": "FVV Foxhol",
-        "hash": "4e672043"
+        "hash": "4e672043",
+        "sizes": {
+          "64": "bc711f40",
+          "128": "ce5e6977",
+          "256": "1cd61934",
+          "700": "de0154c1",
+          "1500": "e9941654",
+          "3000": "b4387a1e"
+        }
       },
       "vv-molenschot": {
         "slug": "vv-molenschot",
         "league": "eredivisie",
         "name": "VV Molenschot",
-        "hash": "0eedf3a4"
+        "hash": "0eedf3a4",
+        "sizes": {
+          "64": "39766185",
+          "128": "bd620d22",
+          "256": "5cdafdc2",
+          "700": "e6c213c6",
+          "1500": "e4d6027c",
+          "3000": "e0243ab9"
+        }
       },
       "be-quick-28": {
         "slug": "be-quick-28",
         "league": "eredivisie",
         "name": "Be Quick '28",
-        "hash": "3ee0652e"
+        "hash": "3ee0652e",
+        "sizes": {
+          "64": "e6c93323",
+          "128": "d8344eda",
+          "256": "17cb04ca",
+          "700": "93453b2e",
+          "1500": "dc26018d",
+          "3000": "c7029958"
+        }
       },
       "sv-huizen": {
         "slug": "sv-huizen",
         "league": "eredivisie",
         "name": "SV Huizen",
-        "hash": "17797844"
+        "hash": "17797844",
+        "sizes": {
+          "64": "d1d77ed8",
+          "128": "020b1748",
+          "256": "195a2a9c",
+          "700": "ac655752",
+          "1500": "91205127",
+          "3000": "26e5bd46"
+        }
       },
       "fc-abcoude": {
         "slug": "fc-abcoude",
         "league": "eredivisie",
         "name": "FC Abcoude",
-        "hash": "b5358052"
+        "hash": "b5358052",
+        "sizes": {
+          "64": "0c942003",
+          "128": "1fd11ab9",
+          "256": "06d5aa2f",
+          "700": "db68c349",
+          "1500": "c0025eb8",
+          "3000": "e5f269d8"
+        }
       },
       "vv-hees": {
         "slug": "vv-hees",
         "league": "eredivisie",
         "name": "VV Hees",
-        "hash": "fe2de48e"
+        "hash": "fe2de48e",
+        "sizes": {
+          "64": "a0e93651",
+          "128": "9e7eef9d",
+          "256": "2fb62de3",
+          "700": "66eb7fbc",
+          "1500": "1744ac01",
+          "3000": "3779c53d"
+        }
       },
       "rkvv-dia": {
         "slug": "rkvv-dia",
         "league": "eredivisie",
         "name": "RKVV DIA",
-        "hash": "7eaf7273"
+        "hash": "7eaf7273",
+        "sizes": {
+          "64": "7244ccc1",
+          "128": "fe65079c",
+          "256": "3d96373f",
+          "700": "d11eb318",
+          "1500": "be441901",
+          "3000": "39df395f"
+        }
       },
       "asc-de-volewijckers": {
         "slug": "asc-de-volewijckers",
         "league": "eredivisie",
         "name": "ASC De Volewijckers",
-        "hash": "84981b94"
+        "hash": "84981b94",
+        "sizes": {
+          "64": "0a345339",
+          "128": "505fb793",
+          "256": "35b805b0",
+          "700": "8e3925b7",
+          "1500": "3805f8b3",
+          "3000": "67c2a697"
+        }
       },
       "cvv-vriendenschaar": {
         "slug": "cvv-vriendenschaar",
         "league": "eredivisie",
         "name": "CVV Vriendenschaar",
-        "hash": "163e8c5f"
+        "hash": "163e8c5f",
+        "sizes": {
+          "64": "33e4d253",
+          "128": "f4c8cedc",
+          "256": "4dc73e0b",
+          "700": "b08eca4f",
+          "1500": "32b6682f",
+          "3000": "da85ce2f"
+        }
       },
       "sv-baarn": {
         "slug": "sv-baarn",
         "league": "eredivisie",
         "name": "SV Baarn",
-        "hash": "8357d13d"
+        "hash": "8357d13d",
+        "sizes": {
+          "64": "87e00a0f",
+          "128": "bb1e3915",
+          "256": "e23d6410",
+          "700": "7587349c",
+          "1500": "58410c87",
+          "3000": "f0b98382"
+        }
       },
       "awc-wijchen": {
         "slug": "awc-wijchen",
         "league": "eredivisie",
         "name": "AWC Wijchen",
-        "hash": "e82f1bde"
+        "hash": "e82f1bde",
+        "sizes": {
+          "64": "8f6a5da9",
+          "128": "5b3bd2f1",
+          "256": "4701fe86",
+          "700": "e2ed9010",
+          "1500": "26519a15",
+          "3000": "b7a331ba"
+        }
       },
       "usv-elinkwijk": {
         "slug": "usv-elinkwijk",
         "league": "eredivisie",
         "name": "USV Elinkwijk",
-        "hash": "36528cb9"
+        "hash": "36528cb9",
+        "sizes": {
+          "64": "d204db80",
+          "128": "c345ba04",
+          "256": "08b98619",
+          "700": "40872692",
+          "1500": "af33022b",
+          "3000": "03c3c4e7"
+        }
       },
       "vv-eemdijk": {
         "slug": "vv-eemdijk",
         "league": "eredivisie",
         "name": "VV Eemdijk",
-        "hash": "fa4b0c9b"
+        "hash": "fa4b0c9b",
+        "sizes": {
+          "64": "c9ac92f5",
+          "128": "c65d1b59",
+          "256": "65f696a6",
+          "700": "1b3c7c0e",
+          "1500": "b48e5f86",
+          "3000": "bb936061"
+        }
       },
       "rkvv-sint-joost": {
         "slug": "rkvv-sint-joost",
         "league": "eredivisie",
         "name": "RKVV Sint Joost",
-        "hash": "7c33353a"
+        "hash": "7c33353a",
+        "sizes": {
+          "64": "025d4712",
+          "128": "531ba2d4",
+          "256": "e22df393",
+          "700": "014f0be8",
+          "1500": "0306eded",
+          "3000": "f01710bb"
+        }
       },
       "afc-34": {
         "slug": "afc-34",
@@ -657,157 +1489,365 @@
         "slug": "fc-aalsmeer",
         "league": "eredivisie",
         "name": "FC Aalsmeer",
-        "hash": "3fa93ff3"
+        "hash": "3fa93ff3",
+        "sizes": {
+          "64": "e5c04e88",
+          "128": "5923fd3d",
+          "256": "152afa89",
+          "700": "ff60aacd",
+          "1500": "aaa5ccb6",
+          "3000": "2c57f3ec"
+        }
       },
       "fc-uitgeest": {
         "slug": "fc-uitgeest",
         "league": "eredivisie",
         "name": "FC Uitgeest",
-        "hash": "5e20e38e"
+        "hash": "5e20e38e",
+        "sizes": {
+          "64": "2125872b",
+          "128": "cb36b023",
+          "256": "05571621",
+          "700": "6fbc398a",
+          "1500": "4d426dc2",
+          "3000": "dd5d2819"
+        }
       },
       "hbc-heemstede": {
         "slug": "hbc-heemstede",
         "league": "eredivisie",
         "name": "HBC Heemstede",
-        "hash": "406e7df2"
+        "hash": "406e7df2",
+        "sizes": {
+          "64": "93d2a728",
+          "128": "1a38c6ba",
+          "256": "98cc53fc",
+          "700": "9f7a483b",
+          "1500": "417d0199",
+          "3000": "a17723dc"
+        }
       },
       "rkvv-dem": {
         "slug": "rkvv-dem",
         "league": "eredivisie",
         "name": "RKVV DEM",
-        "hash": "6d7ffc8e"
+        "hash": "6d7ffc8e",
+        "sizes": {
+          "64": "56a37e5d",
+          "128": "6d058464",
+          "256": "e01e73d3",
+          "700": "cd7cf50b",
+          "1500": "6541de33",
+          "3000": "59ec164b"
+        }
       },
       "sv-hoofddorp": {
         "slug": "sv-hoofddorp",
         "league": "eredivisie",
         "name": "SV Hoofddorp",
-        "hash": "540391c4"
+        "hash": "540391c4",
+        "sizes": {
+          "64": "8646939d",
+          "128": "0e66a8d0",
+          "256": "45b10840",
+          "700": "fbf3eb39",
+          "1500": "c6066ace",
+          "3000": "b8f95f56"
+        }
       },
       "vv-spijkenisse": {
         "slug": "vv-spijkenisse",
         "league": "eredivisie",
         "name": "VV Spijkenisse",
-        "hash": "22bcc736"
+        "hash": "22bcc736",
+        "sizes": {
+          "64": "128dff3f",
+          "128": "5b68a22f",
+          "256": "7c069fed",
+          "700": "0356a037",
+          "1500": "b10f9df1",
+          "3000": "fa8b4888"
+        }
       },
       "de-jodan-boys": {
         "slug": "de-jodan-boys",
         "league": "eredivisie",
         "name": "De Jodan Boys",
-        "hash": "8d68c291"
+        "hash": "8d68c291",
+        "sizes": {
+          "64": "46ac4016",
+          "128": "bd9361d9",
+          "256": "0c95b696",
+          "700": "30f788d0",
+          "1500": "4e7115fe",
+          "3000": "6a5a4cc0"
+        }
       },
       "fc-s-gravenzande": {
         "slug": "fc-s-gravenzande",
         "league": "eredivisie",
         "name": "FC 's-Gravenzande",
-        "hash": "742bbff7"
+        "hash": "742bbff7",
+        "sizes": {
+          "64": "32df1540",
+          "128": "4c59ce33",
+          "256": "efdf0b02",
+          "700": "bee5e0ff",
+          "1500": "5ee07ad7",
+          "3000": "a4137cbf"
+        }
       },
       "vv-capelle": {
         "slug": "vv-capelle",
         "league": "eredivisie",
         "name": "VV Capelle",
-        "hash": "4c128d64"
+        "hash": "4c128d64",
+        "sizes": {
+          "64": "98995a17",
+          "128": "5559eab1",
+          "256": "fb362fad",
+          "700": "f7ab788e",
+          "1500": "e3bbcb84",
+          "3000": "060e370f"
+        }
       },
       "hv-cv-quick": {
         "slug": "hv-cv-quick",
         "league": "eredivisie",
         "name": "HV &amp; CV Quick",
-        "hash": "75213b9a"
+        "hash": "75213b9a",
+        "sizes": {
+          "64": "0b72e32e",
+          "128": "dc529988",
+          "256": "50cb8343",
+          "700": "60272aa0",
+          "1500": "63f1ac06",
+          "3000": "8e5205c0"
+        }
       },
       "vv-valken-68": {
         "slug": "vv-valken-68",
         "league": "eredivisie",
         "name": "VV Valken '68",
-        "hash": "a187052e"
+        "hash": "a187052e",
+        "sizes": {
+          "64": "ed8e6d36",
+          "128": "ad2a4270",
+          "256": "002ba053",
+          "700": "c4cda899",
+          "1500": "4b89a8ec",
+          "3000": "c6d017c1"
+        }
       },
       "sdv-barneveld": {
         "slug": "sdv-barneveld",
         "league": "eredivisie",
         "name": "SDV Barneveld",
-        "hash": "cbb174ad"
+        "hash": "cbb174ad",
+        "sizes": {
+          "64": "f3a446bc",
+          "128": "14c7e801",
+          "256": "d27dfb5a",
+          "700": "506c1e62",
+          "1500": "0f60eb68",
+          "3000": "3a3aefa2"
+        }
       },
       "wv-hedw": {
         "slug": "wv-hedw",
         "league": "eredivisie",
         "name": "WV-HEDW",
-        "hash": "01aff766"
+        "hash": "01aff766",
+        "sizes": {
+          "64": "bbc138cd",
+          "128": "880cad02",
+          "256": "08ea0b4f",
+          "700": "a007ef3b",
+          "1500": "0fbd5e07",
+          "3000": "c0bbd7da"
+        }
       },
       "sv-arc": {
         "slug": "sv-arc",
         "league": "eredivisie",
         "name": "SV ARC",
-        "hash": "4bfb71a4"
+        "hash": "4bfb71a4",
+        "sizes": {
+          "64": "bbf4e53c",
+          "128": "1516c6a1",
+          "256": "a777fcd8",
+          "700": "d97a5fb4",
+          "1500": "c75382e1",
+          "3000": "42ccdcb5"
+        }
       },
       "hbs-craeyenhout": {
         "slug": "hbs-craeyenhout",
         "league": "eredivisie",
         "name": "HBS Craeyenhout",
-        "hash": "b916fa6f"
+        "hash": "b916fa6f",
+        "sizes": {
+          "64": "710ca54d",
+          "128": "e1424074",
+          "256": "14a942ce",
+          "700": "459abd8a",
+          "1500": "8cfe93ec",
+          "3000": "c2e15b52"
+        }
       },
       "vv-smitshoek": {
         "slug": "vv-smitshoek",
         "league": "eredivisie",
         "name": "VV Smitshoek",
-        "hash": "db6f18d1"
+        "hash": "db6f18d1",
+        "sizes": {
+          "64": "37f06e2d",
+          "128": "3a713fe9",
+          "256": "c91cc5d9",
+          "700": "4f20049e",
+          "1500": "e87f66ac",
+          "3000": "32010c22"
+        }
       },
       "masv": {
         "slug": "masv",
         "league": "eredivisie",
         "name": "MASV",
-        "hash": "446fcc59"
+        "hash": "446fcc59",
+        "sizes": {
+          "64": "8d3871fe",
+          "128": "80997ba5",
+          "256": "d71f2547",
+          "700": "5adb165b",
+          "1500": "42e0e025",
+          "3000": "16dc20f2"
+        }
       },
       "rkavv": {
         "slug": "rkavv",
         "league": "eredivisie",
         "name": "RKAVV",
-        "hash": "b9206101"
+        "hash": "b9206101",
+        "sizes": {
+          "64": "c6977ddf",
+          "128": "d500ad79",
+          "256": "1abdb158",
+          "700": "ba9976cc",
+          "1500": "16790baf",
+          "3000": "cdfde020"
+        }
       },
       "aswh": {
         "slug": "aswh",
         "league": "eredivisie",
         "name": "ASWH",
-        "hash": "3784034c"
+        "hash": "3784034c",
+        "sizes": {
+          "64": "c5b0d4c5",
+          "128": "40a9a255",
+          "256": "dc9288a9",
+          "700": "b3685e61",
+          "1500": "0593a4f5",
+          "3000": "0159ea11"
+        }
       },
       "xerxesdzb": {
         "slug": "xerxesdzb",
         "league": "eredivisie",
         "name": "XerxesDZB",
-        "hash": "823ce421"
+        "hash": "823ce421",
+        "sizes": {
+          "64": "28bff638",
+          "128": "1aa60683",
+          "256": "57b717e2",
+          "700": "3e3c6f82",
+          "1500": "fffb9014",
+          "3000": "47195782"
+        }
       },
       "rkvv-westlandia": {
         "slug": "rkvv-westlandia",
         "league": "eredivisie",
         "name": "RKVV Westlandia",
-        "hash": "4dcb0818"
+        "hash": "4dcb0818",
+        "sizes": {
+          "64": "00767b9b",
+          "128": "e5552432",
+          "256": "34ec4640",
+          "700": "1ff9312b",
+          "1500": "133c20dd",
+          "3000": "2a70d0d7"
+        }
       },
       "vv-bennekom": {
         "slug": "vv-bennekom",
         "league": "eredivisie",
         "name": "VV Bennekom",
-        "hash": "5bfa9cb2"
+        "hash": "5bfa9cb2",
+        "sizes": {
+          "64": "13ac9051",
+          "128": "ef32b04d",
+          "256": "28a6d187",
+          "700": "1b698628",
+          "1500": "aa8bcef7",
+          "3000": "c7f94e92"
+        }
       },
       "vv-arnemuiden": {
         "slug": "vv-arnemuiden",
         "league": "eredivisie",
         "name": "VV Arnemuiden",
-        "hash": "7cd0f7ad"
+        "hash": "7cd0f7ad",
+        "sizes": {
+          "64": "d660fc32",
+          "128": "d6968c40",
+          "256": "bf304746",
+          "700": "f212d148",
+          "1500": "6848dddb",
+          "3000": "e59bc620"
+        }
       },
       "jvoz": {
         "slug": "jvoz",
         "league": "eredivisie",
         "name": "JVOZ",
-        "hash": "29576170"
+        "hash": "29576170",
+        "sizes": {
+          "64": "6a504bcd",
+          "128": "a862c2b2",
+          "256": "a9b3df09",
+          "700": "2c04767e",
+          "1500": "4b6d929a",
+          "3000": "edef7e95"
+        }
       },
       "vv-yerseke": {
         "slug": "vv-yerseke",
         "league": "eredivisie",
         "name": "VV Yerseke",
-        "hash": "11128d3f"
+        "hash": "11128d3f",
+        "sizes": {
+          "64": "11b909eb",
+          "128": "ae75708f",
+          "256": "f727025b",
+          "700": "c9dda6dc",
+          "1500": "8f62952d",
+          "3000": "d6b6a3cf"
+        }
       },
       "vc-vlissingen": {
         "slug": "vc-vlissingen",
         "league": "eredivisie",
         "name": "VC Vlissingen",
-        "hash": "ad27a679"
+        "hash": "ad27a679",
+        "sizes": {
+          "64": "385a6da1",
+          "128": "da0b89ee",
+          "256": "b069e92a",
+          "700": "afcccab5",
+          "1500": "f84065e5",
+          "3000": "8af19130"
+        }
       }
     }
   }

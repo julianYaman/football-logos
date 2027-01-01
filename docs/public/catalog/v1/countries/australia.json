@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T13:50:34.641Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "australia",
     "iso2": "AU",
@@ -11,12 +11,28 @@
         "slug": "a-league",
         "name": "A-League",
         "hash": "eca13dc8",
-        "code": "AU"
+        "code": "AU",
+        "sizes": {
+          "64": "bf35fed0",
+          "128": "802df7f4",
+          "256": "f3585ffe",
+          "700": "9385bb3c",
+          "1500": "6a62e024",
+          "3000": "b2ac308a"
+        }
       },
       "australia-national-team": {
         "slug": "australia-national-team",
         "name": "Australia National Team",
-        "hash": "529324b3"
+        "hash": "529324b3",
+        "sizes": {
+          "64": "530ccf6a",
+          "128": "5a1740d9",
+          "256": "4c47fdac",
+          "700": "25ee3a16",
+          "1500": "abfa2226",
+          "3000": "00667685"
+        }
       }
     },
     "clubs": {
@@ -24,19 +40,43 @@
         "slug": "adelaide-united",
         "name": "Adelaide United FC",
         "hash": "e09ecd91",
-        "league": "a-league"
+        "league": "a-league",
+        "sizes": {
+          "64": "7014f0c3",
+          "128": "8771a9a5",
+          "256": "e61cf36e",
+          "700": "00b056f0",
+          "1500": "b7a271e3",
+          "3000": "7237a241"
+        }
       },
       "brisbane-roar": {
         "slug": "brisbane-roar",
         "name": "Brisbane Roar FC",
         "hash": "687e8062",
-        "league": "a-league"
+        "league": "a-league",
+        "sizes": {
+          "64": "5b39d11c",
+          "128": "2b1efd57",
+          "256": "8805395e",
+          "700": "1a44f4c8",
+          "1500": "5d6bda10",
+          "3000": "ad954e9f"
+        }
       },
       "central-coast-mariners": {
         "slug": "central-coast-mariners",
         "name": "Central Coast Mariners FC",
         "hash": "903a7980",
-        "league": "a-league"
+        "league": "a-league",
+        "sizes": {
+          "64": "e356de78",
+          "128": "ef3c448a",
+          "256": "fa7d312f",
+          "700": "b3402318",
+          "1500": "f6e05522",
+          "3000": "f0304c10"
+        }
       },
       "macarthur-fc": {
         "slug": "macarthur-fc",
@@ -48,175 +88,407 @@
         "slug": "melbourne-city",
         "name": "Melbourne City FC",
         "hash": "384a4e43",
-        "league": "a-league"
+        "league": "a-league",
+        "sizes": {
+          "64": "4c2733b5",
+          "128": "b864930d",
+          "256": "dfad8e92",
+          "700": "9de842bc",
+          "1500": "b5eacaf1",
+          "3000": "35df034d"
+        }
       },
       "melbourne-victory": {
         "slug": "melbourne-victory",
         "name": "Melbourne Victory FC",
         "hash": "4ecac2e3",
-        "league": "a-league"
+        "league": "a-league",
+        "sizes": {
+          "64": "43aeaa0e",
+          "128": "a639bbd9",
+          "256": "4dc14194",
+          "700": "e101e7da",
+          "1500": "343c7b1d",
+          "3000": "9ba5dbdf"
+        }
       },
       "newcastle-jets": {
         "slug": "newcastle-jets",
         "name": "Newcastle Jets FC",
         "hash": "a4237d2c",
-        "league": "a-league"
+        "league": "a-league",
+        "sizes": {
+          "64": "9f78322e",
+          "128": "d9cfb816",
+          "256": "c336f438",
+          "700": "6094371d",
+          "1500": "8854410f",
+          "3000": "ca982b33"
+        }
       },
       "perth-glory": {
         "slug": "perth-glory",
         "name": "Perth Glory FC",
         "hash": "ba75d480",
-        "league": "a-league"
+        "league": "a-league",
+        "sizes": {
+          "64": "41e07f7b",
+          "128": "06cd77f7",
+          "256": "57d95b0c",
+          "700": "59947477",
+          "1500": "221543b1",
+          "3000": "b22909ea"
+        }
       },
       "sydney-fc": {
         "slug": "sydney-fc",
         "name": "Sydney FC",
         "hash": "67ec9509",
-        "league": "a-league"
+        "league": "a-league",
+        "sizes": {
+          "64": "d797ba88",
+          "128": "c3a4f847",
+          "256": "a9a3441a",
+          "700": "ff655cd4",
+          "1500": "27656be3",
+          "3000": "579df963"
+        }
       },
       "western-sydney-wanderers": {
         "slug": "western-sydney-wanderers",
         "name": "Western Sydney Wanderers FC",
         "hash": "9d941252",
-        "league": "a-league"
+        "league": "a-league",
+        "sizes": {
+          "64": "6da3345f",
+          "128": "ef20e087",
+          "256": "a3fe8f18",
+          "700": "7ea1d868",
+          "1500": "1f58301d",
+          "3000": "67be5d20"
+        }
       },
       "football-australia": {
         "slug": "football-australia",
         "name": "Football Australia",
         "hash": "07c0d03c",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "81406908",
+          "128": "3b86ded0",
+          "256": "d0b8fd14",
+          "700": "c82ce2c0",
+          "1500": "40a2495b",
+          "3000": "12ef66e6"
+        }
       },
       "canberra-united": {
         "slug": "canberra-united",
         "name": "Canberra United FC",
         "hash": "bab053f6",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "10d20fb9",
+          "128": "e25bf505",
+          "256": "93d89395",
+          "700": "484a610d",
+          "1500": "2b8622d1",
+          "3000": "fa7464f3"
+        }
       },
       "western-united": {
         "slug": "western-united",
         "name": "Western United FC",
         "hash": "6983cb53",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "5689357d",
+          "128": "78cf96fc",
+          "256": "7435bd1e",
+          "700": "e47e831a",
+          "1500": "31a3ee7a",
+          "3000": "bc379f42"
+        }
       },
       "south-melbourne": {
         "slug": "south-melbourne",
         "name": "South Melbourne",
         "hash": "f8bb9d44",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "33e82975",
+          "128": "3d2c2d48",
+          "256": "7d7565dd",
+          "700": "ba4a5fdd",
+          "1500": "62d89e9f",
+          "3000": "2a9504d7"
+        }
       },
       "wollongong-wolves": {
         "slug": "wollongong-wolves",
         "name": "Wollongong Wolves",
         "hash": "0d5c44c7",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "eb002229",
+          "128": "7cef617a",
+          "256": "1563a035",
+          "700": "5c20d837",
+          "1500": "9046d3f7",
+          "3000": "c6b17fa2"
+        }
       },
       "gold-coast-united": {
         "slug": "gold-coast-united",
         "league": "a-league",
         "name": "Gold Coast United",
-        "hash": "138f16b8"
+        "hash": "138f16b8",
+        "sizes": {
+          "64": "cd7a7d78",
+          "128": "c2dafdda",
+          "256": "d76c58ab",
+          "700": "b7ec003b",
+          "1500": "e6a4d370",
+          "3000": "2ebbd9a6"
+        }
       },
       "marconi-stallions": {
         "slug": "marconi-stallions",
         "league": "a-league",
         "name": "Marconi Stallions",
-        "hash": "aafcc864"
+        "hash": "aafcc864",
+        "sizes": {
+          "64": "c5a27887",
+          "128": "f9e7c476",
+          "256": "6ee5eda0",
+          "700": "e67432f0",
+          "1500": "57b74af5",
+          "3000": "724b5434"
+        }
       },
       "preston-lions": {
         "slug": "preston-lions",
         "league": "a-league",
         "name": "Preston Lions",
-        "hash": "0b003597"
+        "hash": "0b003597",
+        "sizes": {
+          "64": "596e0111",
+          "128": "c02048e3",
+          "256": "181859e8",
+          "700": "7a924276",
+          "1500": "6ed06bca",
+          "3000": "9e399f3d"
+        }
       },
       "sydney-united-58-fc": {
         "slug": "sydney-united-58-fc",
         "league": "a-league",
         "name": "Sydney United 58 FC",
-        "hash": "cee22234"
+        "hash": "cee22234",
+        "sizes": {
+          "64": "ddacf76c",
+          "128": "89465921",
+          "256": "c48783c1",
+          "700": "207775a5",
+          "1500": "a8b0dfd0",
+          "3000": "6ae894d4"
+        }
       },
       "bonnyrigg-white-eagles-fc": {
         "slug": "bonnyrigg-white-eagles-fc",
         "league": "a-league",
         "name": "Bonnyrigg White Eagles FC",
-        "hash": "690d610b"
+        "hash": "690d610b",
+        "sizes": {
+          "64": "59afd901",
+          "128": "33def426",
+          "256": "122d51ae",
+          "700": "1297d0c5",
+          "1500": "25a82672",
+          "3000": "9cffca09"
+        }
       },
       "apia-leichhardt-fc": {
         "slug": "apia-leichhardt-fc",
         "league": "a-league",
         "name": "APIA Leichhardt FC",
-        "hash": "42917c24"
+        "hash": "42917c24",
+        "sizes": {
+          "64": "e0d0826f",
+          "128": "8e8ce49c",
+          "256": "ea6c98ac",
+          "700": "9ea6d2f7",
+          "1500": "fe989834",
+          "3000": "5e55bb37"
+        }
       },
       "gladesville-ravens": {
         "slug": "gladesville-ravens",
         "league": "a-league",
         "name": "Gladesville Ravens",
-        "hash": "0f7e033e"
+        "hash": "0f7e033e",
+        "sizes": {
+          "64": "f1793c31",
+          "128": "735f3811",
+          "256": "342854f2",
+          "700": "9b244033",
+          "1500": "16357763",
+          "3000": "f1aab8f8"
+        }
       },
       "rydalmere-lions-fc": {
         "slug": "rydalmere-lions-fc",
         "league": "a-league",
         "name": "Rydalmere Lions FC",
-        "hash": "2403d3b1"
+        "hash": "2403d3b1",
+        "sizes": {
+          "64": "fb4886df",
+          "128": "2bd467e7",
+          "256": "1ae53ec8",
+          "700": "6c8478dc",
+          "1500": "5595e4f0",
+          "3000": "f04f66eb"
+        }
       },
       "st-george-city-fa": {
         "slug": "st-george-city-fa",
         "league": "a-league",
         "name": "St George City FA",
-        "hash": "5f75a7ee"
+        "hash": "5f75a7ee",
+        "sizes": {
+          "64": "b5e8fc71",
+          "128": "8f1d3426",
+          "256": "f57c7efc",
+          "700": "4ae35f91",
+          "1500": "a7dba993",
+          "3000": "6ce9c15e"
+        }
       },
       "bulls-fc-academy": {
         "slug": "bulls-fc-academy",
         "league": "a-league",
         "name": "Bulls FC Academy",
-        "hash": "874d3e55"
+        "hash": "874d3e55",
+        "sizes": {
+          "64": "cca6b931",
+          "128": "dedcac6c",
+          "256": "be9b240d",
+          "700": "625c8c9c",
+          "1500": "5ddeb198",
+          "3000": "e093dc0b"
+        }
       },
       "camden-tigers-fc": {
         "slug": "camden-tigers-fc",
         "league": "a-league",
         "name": "Camden Tigers FC",
-        "hash": "6dca7d71"
+        "hash": "6dca7d71",
+        "sizes": {
+          "64": "2d88fcb5",
+          "128": "80a6417b",
+          "256": "41870a4f",
+          "700": "66ae707f",
+          "1500": "02940613",
+          "3000": "09b1b84c"
+        }
       },
       "rockdale-ilinden-fc": {
         "slug": "rockdale-ilinden-fc",
         "league": "a-league",
         "name": "Rockdale Ilinden FC",
-        "hash": "716079eb"
+        "hash": "716079eb",
+        "sizes": {
+          "64": "42587611",
+          "128": "1098c441",
+          "256": "6f6345ce",
+          "700": "9c2ea745",
+          "1500": "0a35a213",
+          "3000": "418f9b47"
+        }
       },
       "nws-spirit-fc": {
         "slug": "nws-spirit-fc",
         "league": "a-league",
         "name": "NWS Spirit FC",
-        "hash": "30b61919"
+        "hash": "30b61919",
+        "sizes": {
+          "64": "99a14b36",
+          "128": "d429b91b",
+          "256": "fbb4d429",
+          "700": "dd7c6167",
+          "1500": "38aa69a1",
+          "3000": "574b179f"
+        }
       },
       "sd-raiders-fc": {
         "slug": "sd-raiders-fc",
         "league": "a-league",
         "name": "SD Raiders FC",
-        "hash": "ede909ac"
+        "hash": "ede909ac",
+        "sizes": {
+          "64": "ed647bb3",
+          "128": "e99daf90",
+          "256": "9df7308c",
+          "700": "581b94aa",
+          "1500": "b6d2ce0a",
+          "3000": "9ae61223"
+        }
       },
       "sutherland-sharks-fc": {
         "slug": "sutherland-sharks-fc",
         "league": "a-league",
         "name": "Sutherland Sharks FC",
-        "hash": "2452730c"
+        "hash": "2452730c",
+        "sizes": {
+          "64": "933ad560",
+          "128": "bc4ed6a8",
+          "256": "27f8148e",
+          "700": "e2a81bf2",
+          "1500": "ff0f4c53",
+          "3000": "3df38f2f"
+        }
       },
       "bankstown-united-fc": {
         "slug": "bankstown-united-fc",
         "league": "a-league",
         "name": "Bankstown United FC",
-        "hash": "c4fedd4e"
+        "hash": "c4fedd4e",
+        "sizes": {
+          "64": "e2421541",
+          "128": "6e338593",
+          "256": "f690191e",
+          "700": "adb59bc6",
+          "1500": "058475c7",
+          "3000": "179ca50e"
+        }
       },
       "parramatta-fc": {
         "slug": "parramatta-fc",
         "league": "a-league",
         "name": "Parramatta FC",
-        "hash": "bc8389a0"
+        "hash": "bc8389a0",
+        "sizes": {
+          "64": "fa10adde",
+          "128": "2e2a329a",
+          "256": "5123e6ba",
+          "700": "ab4730c4",
+          "1500": "01d0a73d",
+          "3000": "d27b0c52"
+        }
       },
       "sydney-olympic-fc": {
         "slug": "sydney-olympic-fc",
         "league": "a-league",
         "name": "Sydney Olympic FC",
-        "hash": "f1a79dc3"
+        "hash": "f1a79dc3",
+        "sizes": {
+          "64": "beac9a10",
+          "128": "2ccb2f3a",
+          "256": "f961aa08",
+          "700": "41df4e79",
+          "1500": "9de19e16",
+          "3000": "73c2a3c1"
+        }
       }
     }
   }

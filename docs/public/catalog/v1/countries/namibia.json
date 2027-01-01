@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "namibia",
     "iso2": "NA",
@@ -11,12 +11,28 @@
         "slug": "namibia-national-team",
         "name": "Namibia National Team",
         "hash": "86eb5218",
-        "code": "NA"
+        "code": "NA",
+        "sizes": {
+          "64": "17c66640",
+          "128": "371388d6",
+          "256": "4def38ab",
+          "700": "0dbdd2c9",
+          "1500": "9b86a579",
+          "3000": "11530411"
+        }
       },
       "namibia-football-association": {
         "slug": "namibia-football-association",
         "name": "Namibia Football Association",
-        "hash": "358944da"
+        "hash": "358944da",
+        "sizes": {
+          "64": "4e80ccd0",
+          "128": "69d1f7c9",
+          "256": "200b0474",
+          "700": "738c7f25",
+          "1500": "8c19ec06",
+          "3000": "80d46010"
+        }
       }
     },
     "clubs": {}

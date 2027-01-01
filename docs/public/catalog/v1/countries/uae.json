@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "uae",
     "iso2": "AE",
@@ -11,12 +11,28 @@
         "slug": "uae-pro-league",
         "name": "UAE Pro League",
         "hash": "73628727",
-        "code": "AE"
+        "code": "AE",
+        "sizes": {
+          "64": "2aa9c701",
+          "128": "d5da3323",
+          "256": "dca1ab58",
+          "700": "e3e94a47",
+          "1500": "888a3362",
+          "3000": "69df71df"
+        }
       },
       "uae-national-team": {
         "slug": "uae-national-team",
         "name": "UAE National Team",
-        "hash": "f9f14db5"
+        "hash": "f9f14db5",
+        "sizes": {
+          "64": "3f7a0798",
+          "128": "dd25051f",
+          "256": "35b0c979",
+          "700": "7bcd80b3",
+          "1500": "691abd7f",
+          "3000": "dd600a92"
+        }
       }
     },
     "clubs": {
@@ -24,97 +40,225 @@
         "slug": "al-ain",
         "name": "Al Ain FC",
         "hash": "ae7e530f",
-        "league": "uae-pro-league"
+        "league": "uae-pro-league",
+        "sizes": {
+          "64": "56536302",
+          "128": "06bcfc06",
+          "256": "3e9b255d",
+          "700": "c537aa38",
+          "1500": "5c9f4dc8",
+          "3000": "eaf2e8e0"
+        }
       },
       "shabab-al-ahli": {
         "slug": "shabab-al-ahli",
         "name": "Shabab Al Ahli Dubai FC",
         "hash": "034c1b8b",
-        "league": "uae-pro-league"
+        "league": "uae-pro-league",
+        "sizes": {
+          "64": "d2e8fb15",
+          "128": "b4df30fb",
+          "256": "5aa7f38f",
+          "700": "bb380f18",
+          "1500": "3bed146d",
+          "3000": "a036e6e6"
+        }
       },
       "al-jazira": {
         "slug": "al-jazira",
         "name": "Al Jazira Club",
         "hash": "4d06f7b1",
-        "league": "uae-pro-league"
+        "league": "uae-pro-league",
+        "sizes": {
+          "64": "27f7549e",
+          "128": "38ee6f77",
+          "256": "282e6c5c",
+          "700": "9b4b227c",
+          "1500": "dd3fe643",
+          "3000": "d6715c62"
+        }
       },
       "al-wahda": {
         "slug": "al-wahda",
         "name": "Al Wahda FC",
         "hash": "3bb4be12",
-        "league": "uae-pro-league"
+        "league": "uae-pro-league",
+        "sizes": {
+          "64": "c08b9ef7",
+          "128": "077c0966",
+          "256": "c959dbda",
+          "700": "a215147f",
+          "1500": "df8b4336",
+          "3000": "fe0c8418"
+        }
       },
       "al-wasl": {
         "slug": "al-wasl",
         "name": "Al Wasl FC",
         "hash": "6a6bce4f",
-        "league": "uae-pro-league"
+        "league": "uae-pro-league",
+        "sizes": {
+          "64": "f16587e9",
+          "128": "00a35097",
+          "256": "2499285c",
+          "700": "08b4a96d",
+          "1500": "e3636ecf",
+          "3000": "2525ef2c"
+        }
       },
       "al-nasr": {
         "slug": "al-nasr",
         "name": "Al Nasr SC",
         "hash": "741ade77",
-        "league": "uae-pro-league"
+        "league": "uae-pro-league",
+        "sizes": {
+          "64": "f951b52e",
+          "128": "9a3700c0",
+          "256": "12b8bf69",
+          "700": "e16bd03a",
+          "1500": "77f9672a",
+          "3000": "fd68af66"
+        }
       },
       "ajman": {
         "slug": "ajman",
         "name": "Ajman Club",
         "hash": "8e80bed8",
-        "league": "uae-pro-league"
+        "league": "uae-pro-league",
+        "sizes": {
+          "64": "556f2a01",
+          "128": "6ba14975",
+          "256": "96d6b345",
+          "700": "7ad23f0f",
+          "1500": "4e3c664a",
+          "3000": "bd729ecd"
+        }
       },
       "sharjah": {
         "slug": "sharjah",
         "name": "Sharjah FC",
         "hash": "b71e60ce",
-        "league": "uae-pro-league"
+        "league": "uae-pro-league",
+        "sizes": {
+          "64": "b3400958",
+          "128": "e5aa79a6",
+          "256": "15e4719d",
+          "700": "c8b4de2c",
+          "1500": "c5a4ebec",
+          "3000": "43db63d5"
+        }
       },
       "al-ittihad-kalba": {
         "slug": "al-ittihad-kalba",
         "name": "Ittihad Kalba FC",
         "hash": "47710a26",
-        "league": "uae-pro-league"
+        "league": "uae-pro-league",
+        "sizes": {
+          "64": "7cc58f16",
+          "128": "da21a22c",
+          "256": "2e672d8d",
+          "700": "ecf6b33d",
+          "1500": "e1d578a5",
+          "3000": "e1d73ac7"
+        }
       },
       "baniyas": {
         "slug": "baniyas",
         "name": "Baniyas Club",
         "hash": "2a567cb1",
-        "league": "uae-pro-league"
+        "league": "uae-pro-league",
+        "sizes": {
+          "64": "c141b371",
+          "128": "8cbea0e5",
+          "256": "608f5771",
+          "700": "7c7d0f03",
+          "1500": "bfe4575e",
+          "3000": "f7440176"
+        }
       },
       "khorfakkan": {
         "slug": "khorfakkan",
         "name": "Khor Fakkan Club",
         "hash": "3760016d",
-        "league": "uae-pro-league"
+        "league": "uae-pro-league",
+        "sizes": {
+          "64": "e7015f53",
+          "128": "6ddd5269",
+          "256": "41243f30",
+          "700": "197d399e",
+          "1500": "3cf172a8",
+          "3000": "1b68c80f"
+        }
       },
       "al-dhafra": {
         "slug": "al-dhafra",
         "name": "Al Dhafra FC",
         "hash": "1737fc18",
-        "league": "uae-pro-league"
+        "league": "uae-pro-league",
+        "sizes": {
+          "64": "b0aa1e4a",
+          "128": "1777d36c",
+          "256": "ea5ae50f",
+          "700": "f65675a5",
+          "1500": "1a81ea24",
+          "3000": "7e66a194"
+        }
       },
       "hatta": {
         "slug": "hatta",
         "name": "Hatta",
         "hash": "dfcdaa59",
-        "league": "uae-pro-league"
+        "league": "uae-pro-league",
+        "sizes": {
+          "64": "a45a52d3",
+          "128": "f7bfe901",
+          "256": "a5b6c8e4",
+          "700": "79f816be",
+          "1500": "7f38629d",
+          "3000": "84b8abf4"
+        }
       },
       "united-fc": {
         "slug": "united-fc",
         "name": "United FC",
         "hash": "f1b7babe",
-        "league": "uae-pro-league"
+        "league": "uae-pro-league",
+        "sizes": {
+          "64": "ca7f6304",
+          "128": "964ae6bb",
+          "256": "f061095a",
+          "700": "67168c49",
+          "1500": "95bb6312",
+          "3000": "c969eb0e"
+        }
       },
       "al-bataeh": {
         "slug": "al-bataeh",
         "name": "Al Bataeh Club",
         "hash": "79a2ccbf",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "6c903434",
+          "128": "4e67b0bd",
+          "256": "be190438",
+          "700": "9c1ebc69",
+          "1500": "3e2d2505",
+          "3000": "488a60d3"
+        }
       },
       "dibba-al-fujairah": {
         "slug": "dibba-al-fujairah",
         "name": "Dibba Al Fujairah FC",
         "hash": "d86f15c4",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "fa66ace6",
+          "128": "8235d728",
+          "256": "c4bd88aa",
+          "700": "7babcd92",
+          "1500": "dcb5d6b8",
+          "3000": "f768c514"
+        }
       }
     }
   }

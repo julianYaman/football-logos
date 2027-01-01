@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "thailand",
     "iso2": "TH",
@@ -11,7 +11,15 @@
         "slug": "thai-league-1",
         "name": "Thai League 1",
         "hash": "f07a6a31",
-        "code": "TH"
+        "code": "TH",
+        "sizes": {
+          "64": "6d34d8be",
+          "128": "d765f48b",
+          "256": "8708e336",
+          "700": "b0bbfb19",
+          "1500": "3069b0a9",
+          "3000": "2b9bcd15"
+        }
       },
       "thailand-national-team": {
         "slug": "thailand-national-team",
@@ -24,97 +32,225 @@
         "slug": "buriram-united",
         "name": "Buriram United",
         "hash": "a501966f",
-        "league": "thai-league-1"
+        "league": "thai-league-1",
+        "sizes": {
+          "64": "68272215",
+          "128": "15fdb483",
+          "256": "3b0c514b",
+          "700": "2c076749",
+          "1500": "34dc821b",
+          "3000": "20a4dbe1"
+        }
       },
       "true-bangkok-united": {
         "slug": "true-bangkok-united",
         "name": "True Bangkok United",
         "hash": "d7b3629c",
-        "league": "thai-league-1"
+        "league": "thai-league-1",
+        "sizes": {
+          "64": "775cc2ba",
+          "128": "f2cf6ac7",
+          "256": "13121aa5",
+          "700": "4cc14854",
+          "1500": "4384a60b",
+          "3000": "baec34ea"
+        }
       },
       "port-fc": {
         "slug": "port-fc",
         "name": "Port FC",
         "hash": "4673515b",
-        "league": "thai-league-1"
+        "league": "thai-league-1",
+        "sizes": {
+          "64": "49e16fa1",
+          "128": "cbc600dc",
+          "256": "7c6efbd0",
+          "700": "facbb94d",
+          "1500": "6fedd27c",
+          "3000": "ae2625da"
+        }
       },
       "bg-pathum-united": {
         "slug": "bg-pathum-united",
         "name": "BG Pathum United",
         "hash": "d5f144eb",
-        "league": "thai-league-1"
+        "league": "thai-league-1",
+        "sizes": {
+          "64": "0088a312",
+          "128": "a4080430",
+          "256": "c5d9df89",
+          "700": "c0fbb230",
+          "1500": "4aa3a264",
+          "3000": "dd475d1a"
+        }
       },
       "singha-chiangrai-united": {
         "slug": "singha-chiangrai-united",
         "name": "Singha Chiangrai United",
         "hash": "a5063b05",
-        "league": "thai-league-1"
+        "league": "thai-league-1",
+        "sizes": {
+          "64": "01881b45",
+          "128": "1d142bda",
+          "256": "927aaf4c",
+          "700": "232e53d5",
+          "1500": "81160244",
+          "3000": "eb1ac8ff"
+        }
       },
       "chonburi-fc": {
         "slug": "chonburi-fc",
         "name": "Chonburi FC",
         "hash": "aca35305",
-        "league": "thai-league-1"
+        "league": "thai-league-1",
+        "sizes": {
+          "64": "01c443a1",
+          "128": "1d0b2db5",
+          "256": "8c5ea5fe",
+          "700": "b811b284",
+          "1500": "930ef73b",
+          "3000": "70257dfc"
+        }
       },
       "ayutthaya-united": {
         "slug": "ayutthaya-united",
         "name": "Ayutthaya United",
         "hash": "12411db4",
-        "league": "thai-league-1"
+        "league": "thai-league-1",
+        "sizes": {
+          "64": "5faa09c9",
+          "128": "e41fae6e",
+          "256": "60c53bef",
+          "700": "d9e8e587",
+          "1500": "eade3907",
+          "3000": "0dd8817e"
+        }
       },
       "lamphun-warriors": {
         "slug": "lamphun-warriors",
         "name": "Lamphun Warriors",
         "hash": "9b109cd0",
-        "league": "thai-league-1"
+        "league": "thai-league-1",
+        "sizes": {
+          "64": "398e8b9a",
+          "128": "b530b702",
+          "256": "f3bc7988",
+          "700": "eed9b0b3",
+          "1500": "45064939",
+          "3000": "4b9d1c70"
+        }
       },
       "pattani-fc": {
         "slug": "pattani-fc",
         "name": "Pattani FC",
         "hash": "a3290f26",
-        "league": "thai-league-1"
+        "league": "thai-league-1",
+        "sizes": {
+          "64": "23554c74",
+          "128": "5111c494",
+          "256": "db3bffe2",
+          "700": "cddb9c95",
+          "1500": "f0235935",
+          "3000": "c71fdef7"
+        }
       },
       "prachuap-fc": {
         "slug": "prachuap-fc",
         "name": "PT Prachuap FC",
         "hash": "4b04811d",
-        "league": "thai-league-1"
+        "league": "thai-league-1",
+        "sizes": {
+          "64": "ecf99b6e",
+          "128": "64988544",
+          "256": "670c3783",
+          "700": "2d5ddb1d",
+          "1500": "0f2f5f79",
+          "3000": "1a97aaac"
+        }
       },
       "rasisalai-united": {
         "slug": "rasisalai-united",
         "name": "Rasisalai United",
         "hash": "6c498325",
-        "league": "thai-league-1"
+        "league": "thai-league-1",
+        "sizes": {
+          "64": "937369b4",
+          "128": "9424473e",
+          "256": "5ffd1874",
+          "700": "68a37cce",
+          "1500": "75f132a5",
+          "3000": "c78d5a32"
+        }
       },
       "ratchaburi-fc": {
         "slug": "ratchaburi-fc",
         "name": "Ratchaburi FC",
         "hash": "171a3c11",
-        "league": "thai-league-1"
+        "league": "thai-league-1",
+        "sizes": {
+          "64": "e7990dd8",
+          "128": "bb348df1",
+          "256": "34f16792",
+          "700": "93b97451",
+          "1500": "b3ab116b",
+          "3000": "60292fc4"
+        }
       },
       "rayong-fc": {
         "slug": "rayong-fc",
         "name": "Rayong FC",
         "hash": "d39f2e35",
-        "league": "thai-league-1"
+        "league": "thai-league-1",
+        "sizes": {
+          "64": "25531edb",
+          "128": "5058b23c",
+          "256": "0b2366ee",
+          "700": "efb0886c",
+          "1500": "a8667399",
+          "3000": "547b5f3f"
+        }
       },
       "sisaket-united": {
         "slug": "sisaket-united",
         "name": "Sisaket United",
         "hash": "91a7a9e5",
-        "league": "thai-league-1"
+        "league": "thai-league-1",
+        "sizes": {
+          "64": "9ee7547e",
+          "128": "57a476d9",
+          "256": "c8a18f1c",
+          "700": "cb1df786",
+          "1500": "105bb451",
+          "3000": "a4df9b5a"
+        }
       },
       "sukhothai-fc": {
         "slug": "sukhothai-fc",
         "name": "Sukhothai FC",
         "hash": "274a6a90",
-        "league": "thai-league-1"
+        "league": "thai-league-1",
+        "sizes": {
+          "64": "667322ac",
+          "128": "d5e6a8e6",
+          "256": "1fd03fba",
+          "700": "5bab5501",
+          "1500": "f965bad1",
+          "3000": "0acbcc00"
+        }
       },
       "uthai-thani-fc": {
         "slug": "uthai-thani-fc",
         "name": "Uthai Thani FC",
         "hash": "e17888d0",
-        "league": "thai-league-1"
+        "league": "thai-league-1",
+        "sizes": {
+          "64": "a7a30997",
+          "128": "8b5ef777",
+          "256": "da91745c",
+          "700": "bd5926d3",
+          "1500": "c0547435",
+          "3000": "e6a04da6"
+        }
       }
     }
   }

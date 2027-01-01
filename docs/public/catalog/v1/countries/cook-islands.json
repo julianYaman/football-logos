@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "cook-islands",
     "iso2": "CK",
@@ -11,7 +11,15 @@
         "slug": "cook-islands-national-team",
         "name": "Cook Islands National Team",
         "hash": "51ae0de8",
-        "code": "CK"
+        "code": "CK",
+        "sizes": {
+          "64": "34205eaa",
+          "128": "816d7e0d",
+          "256": "5de0845c",
+          "700": "1d46454c",
+          "1500": "a1f23b6e",
+          "3000": "3232a62a"
+        }
       }
     },
     "clubs": {}

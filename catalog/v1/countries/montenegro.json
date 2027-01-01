@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-30T12:08:08.464Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "montenegro",
     "iso2": "ME",
@@ -11,7 +11,15 @@
         "slug": "montenegro-national-team",
         "name": "Montenegro National Team",
         "hash": "81a1cd7d",
-        "code": "ME"
+        "code": "ME",
+        "sizes": {
+          "64": "566e7b97",
+          "128": "25611d6b",
+          "256": "39f09c7f",
+          "700": "1395508c",
+          "1500": "067db3a1",
+          "3000": "9d4d58e2"
+        }
       }
     },
     "clubs": {
@@ -19,73 +27,147 @@
         "slug": "arsenal-tivat",
         "name": "Arsenal Tivat",
         "hash": "45f0af73",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "6b715288",
+          "128": "0e9c6be5",
+          "256": "525338e0",
+          "700": "411154d7"
+        }
       },
       "bokelj": {
         "slug": "bokelj",
         "name": "Bokelj",
         "hash": "de60602f",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "c041413d",
+          "128": "46452776",
+          "256": "1bce4606",
+          "700": "9985f93f"
+        }
       },
       "buducnost-podgorica": {
         "slug": "buducnost-podgorica",
         "name": "Budućnost Podgorica",
         "hash": "1ae10b5d",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "adc9d089",
+          "128": "399d5d04",
+          "256": "f0f49f87",
+          "700": "32e4f520"
+        }
       },
       "decic": {
         "slug": "decic",
         "name": "Dečić",
         "hash": "4ebc1c9c",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "489bcbf6",
+          "128": "edc7266c",
+          "256": "57f7f566",
+          "700": "38e21e3b"
+        }
       },
       "fk-podgorica": {
         "slug": "fk-podgorica",
         "name": "FK Podgorica",
         "hash": "295bb6ba",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "cbfdd549",
+          "128": "a788d1fb",
+          "256": "3e7114d0",
+          "700": "ed594ff1"
+        }
       },
       "iskra": {
         "slug": "iskra",
         "name": "Iskra",
         "hash": "c0b3d496",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "c0a97f34",
+          "128": "eb2d6885",
+          "256": "1bfddc02",
+          "700": "28264051"
+        }
       },
       "jezero": {
         "slug": "jezero",
         "name": "Jezero",
         "hash": "e34bef4d",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "35c455d2",
+          "128": "eca32430",
+          "256": "49690a96",
+          "700": "ab204dc0"
+        }
       },
       "mornar": {
         "slug": "mornar",
         "name": "Mornar",
         "hash": "941d5456",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "4858e568",
+          "128": "616909a0",
+          "256": "cca49be8",
+          "700": "85d171bf"
+        }
       },
       "petrovac": {
         "slug": "petrovac",
         "name": "Petrovac",
         "hash": "b3e65bde",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "8f1ac7b9",
+          "128": "9593576d",
+          "256": "d0ece8b0",
+          "700": "712b28b5"
+        }
       },
       "rudar-pljevlja": {
         "slug": "rudar-pljevlja",
         "name": "Rudar Pljevlja",
         "hash": "f11b0003",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "b9ffe349",
+          "128": "49b7aace",
+          "256": "39469960",
+          "700": "e7468fa9"
+        }
       },
       "sutjeska": {
         "slug": "sutjeska",
         "name": "Sutjeska",
         "hash": "557f0042",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "fe7eaf8d",
+          "128": "82767733",
+          "256": "89bf0a21",
+          "700": "21b29028"
+        }
       },
       "fk-jedinstvo-bijelo-polje": {
         "slug": "fk-jedinstvo-bijelo-polje",
         "league": "montenegro-national-team",
         "name": "FK Jedinstvo Bijelo Polje",
-        "hash": "0ece1ab1"
+        "hash": "0ece1ab1",
+        "sizes": {
+          "64": "690c5adc",
+          "128": "2ad95acc",
+          "256": "5f31ba33",
+          "700": "5ac77782",
+          "1500": "597b327e",
+          "3000": "8d0b43ae"
+        }
       }
     }
   }

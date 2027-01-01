@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "hong-kong",
     "iso2": "HK",
@@ -11,12 +11,28 @@
         "slug": "hong-kong-premier-league",
         "name": "Hong Kong Premier League",
         "hash": "f6bd6964",
-        "code": "HK"
+        "code": "HK",
+        "sizes": {
+          "64": "5415018d",
+          "128": "cb81fc64",
+          "256": "2d0af2bf",
+          "700": "f7e886f9",
+          "1500": "777ca197",
+          "3000": "a7a9148f"
+        }
       },
       "hong-kong-national-team": {
         "slug": "hong-kong-national-team",
         "name": "Hong Kong National Team",
-        "hash": "3a4cbf45"
+        "hash": "3a4cbf45",
+        "sizes": {
+          "64": "189fb183",
+          "128": "5a6f9e3e",
+          "256": "18eb1bbb",
+          "700": "4510c32f",
+          "1500": "45637f27",
+          "3000": "d344012f"
+        }
       }
     },
     "clubs": {
@@ -24,61 +40,141 @@
         "slug": "kitchee",
         "name": "Kitchee",
         "hash": "10abaaa7",
-        "league": "hong-kong-premier-league"
+        "league": "hong-kong-premier-league",
+        "sizes": {
+          "64": "0f5be0d6",
+          "128": "bcf0b6cb",
+          "256": "2bc2e6ad",
+          "700": "fd7aee57",
+          "1500": "74b9f0c4",
+          "3000": "d0adbe21"
+        }
       },
       "lee-man-fc": {
         "slug": "lee-man-fc",
         "name": "Lee Man FC",
         "hash": "08daf2ff",
-        "league": "hong-kong-premier-league"
+        "league": "hong-kong-premier-league",
+        "sizes": {
+          "64": "22f417de",
+          "128": "14c57c75",
+          "256": "74829506",
+          "700": "fedb850e",
+          "1500": "315556e2",
+          "3000": "301344a8"
+        }
       },
       "north-district": {
         "slug": "north-district",
         "name": "North District",
         "hash": "9755ec1f",
-        "league": "hong-kong-premier-league"
+        "league": "hong-kong-premier-league",
+        "sizes": {
+          "64": "0e1ed95a",
+          "128": "2764ef73",
+          "256": "2e4a53a4",
+          "700": "60c288ad",
+          "1500": "a0c72f70",
+          "3000": "81ad2ab1"
+        }
       },
       "tai-po": {
         "slug": "tai-po",
         "name": "Tai Po",
         "hash": "8e42ef90",
-        "league": "hong-kong-premier-league"
+        "league": "hong-kong-premier-league",
+        "sizes": {
+          "64": "07726a44",
+          "128": "894620d6",
+          "256": "a60de4c2",
+          "700": "dff39c04",
+          "1500": "7589c0c5",
+          "3000": "04295637"
+        }
       },
       "eastern-sports-club": {
         "slug": "eastern-sports-club",
         "name": "Eastern Sports Club",
         "hash": "a24af490",
-        "league": "hong-kong-premier-league"
+        "league": "hong-kong-premier-league",
+        "sizes": {
+          "64": "3e63a505",
+          "128": "7c930d12",
+          "256": "18b1216d",
+          "700": "3c4d89ff",
+          "1500": "5388ca91",
+          "3000": "618aa055"
+        }
       },
       "kowloon-city": {
         "slug": "kowloon-city",
         "name": "Kowloon City",
         "hash": "0e7766ae",
-        "league": "hong-kong-premier-league"
+        "league": "hong-kong-premier-league",
+        "sizes": {
+          "64": "32b287fc",
+          "128": "e6215590",
+          "256": "b1d5199f",
+          "700": "48a27dd9",
+          "1500": "75fa81fa",
+          "3000": "5d40494a"
+        }
       },
       "eastern-district": {
         "slug": "eastern-district",
         "name": "Eastern District",
         "hash": "e7fb67a8",
-        "league": "hong-kong-premier-league"
+        "league": "hong-kong-premier-league",
+        "sizes": {
+          "64": "2a32e05c",
+          "128": "d4766284",
+          "256": "a8039928",
+          "700": "f2699a5a",
+          "1500": "e4d2d896",
+          "3000": "0f74bbb5"
+        }
       },
       "southern-district": {
         "slug": "southern-district",
         "name": "Southern District",
         "hash": "9a732d31",
-        "league": "hong-kong-premier-league"
+        "league": "hong-kong-premier-league",
+        "sizes": {
+          "64": "bc453754",
+          "128": "52a1bc7d",
+          "256": "adec4cd0",
+          "700": "81463cb1",
+          "1500": "e31913e0",
+          "3000": "784a9e13"
+        }
       },
       "hong-kong-rangers": {
         "slug": "hong-kong-rangers",
         "name": "Hong Kong Rangers",
         "hash": "1103f6f7",
-        "league": "hong-kong-premier-league"
+        "league": "hong-kong-premier-league",
+        "sizes": {
+          "64": "e03833e2",
+          "128": "29d357c6",
+          "256": "bd977c25",
+          "700": "0e33d3b0",
+          "1500": "250295a4",
+          "3000": "a3c42a48"
+        }
       },
       "hong-kong-fc": {
         "slug": "hong-kong-fc",
         "name": "Hong Kong FC",
         "hash": "513f9bf4",
-        "league": "hong-kong-premier-league"
+        "league": "hong-kong-premier-league",
+        "sizes": {
+          "64": "c958d6e2",
+          "128": "20661084",
+          "256": "0cb92108",
+          "700": "1d7f1a88",
+          "1500": "c655e206",
+          "3000": "88ef6ada"
+        }
       }
     }
   }

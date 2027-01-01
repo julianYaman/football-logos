@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T13:40:54.760Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "kazakhstan",
     "iso2": "KZ",
@@ -10,13 +10,29 @@
       "kazakhstan-national-team": {
         "slug": "kazakhstan-national-team",
         "name": "Kazakhstan National Team",
-        "hash": "b812e635"
+        "hash": "b812e635",
+        "sizes": {
+          "64": "b7b1cb7e",
+          "128": "0efccceb",
+          "256": "eeeac21d",
+          "700": "0d687862",
+          "1500": "d14ad72e",
+          "3000": "3ed5f3fc"
+        }
       },
       "kazakhstan-premier-league": {
         "slug": "kazakhstan-premier-league",
         "name": "Kazakhstan Premier League",
         "hash": "5bc15ecf",
-        "code": "KZ"
+        "code": "KZ",
+        "sizes": {
+          "64": "e5a19781",
+          "128": "c73a808c",
+          "256": "708f25e1",
+          "700": "f20b882f",
+          "1500": "f7b827fe",
+          "3000": "92ae25af"
+        }
       }
     },
     "clubs": {
@@ -24,169 +40,393 @@
         "slug": "aksu",
         "name": "Aksu",
         "hash": "f268abdc",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "5f1b5ca6",
+          "128": "5d1676ca",
+          "256": "df91b3e8",
+          "700": "d328f29b",
+          "1500": "ea3ce767",
+          "3000": "b1c2bd7f"
+        }
       },
       "aktobe": {
         "slug": "aktobe",
         "name": "Aktobe",
         "hash": "9db8e2ab",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "9480465b",
+          "128": "d7774d60",
+          "256": "ecc66648",
+          "700": "5ba93872",
+          "1500": "6e7fe442",
+          "3000": "ba3b8728"
+        }
       },
       "astana": {
         "slug": "astana",
         "name": "Astana",
         "hash": "31d27077",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "ef95c662",
+          "128": "006770a4",
+          "256": "8f976316",
+          "700": "acb9689a",
+          "1500": "c9493c3e",
+          "3000": "84b43444"
+        }
       },
       "atyrau": {
         "slug": "atyrau",
         "name": "Atyrau",
         "hash": "a2283c91",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "30c608f2",
+          "128": "7ebd68f7",
+          "256": "0e576f6d",
+          "700": "783956a1",
+          "1500": "82514edb",
+          "3000": "486941ed"
+        }
       },
       "irtysh": {
         "slug": "irtysh",
         "name": "Irtysh",
         "hash": "5a1197bc",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "498e8afb",
+          "128": "30a50cdc",
+          "256": "3d2e6131",
+          "700": "bfbf4d0b",
+          "1500": "af3582af",
+          "3000": "dd977d3a"
+        }
       },
       "kairat": {
         "slug": "kairat",
         "name": "Kairat",
         "hash": "49ad4e03",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "b0eca0f3",
+          "128": "49a74109",
+          "256": "90f40cc4",
+          "700": "068d5651",
+          "1500": "16f76df5",
+          "3000": "2b4fa73f"
+        }
       },
       "kaspiy": {
         "slug": "kaspiy",
         "name": "Kaspiy",
         "hash": "499939f6",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "121fb587",
+          "128": "e6afea86",
+          "256": "ca69d4bd",
+          "700": "2cfae7d7",
+          "1500": "9ded3c32",
+          "3000": "404fe160"
+        }
       },
       "kaysar": {
         "slug": "kaysar",
         "name": "Kaysar",
         "hash": "417df41c",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "689fff48",
+          "128": "1e18452b",
+          "256": "7252ee6d",
+          "700": "3af235c3",
+          "1500": "f2a93d0a",
+          "3000": "406ce284"
+        }
       },
       "kyzylzhar": {
         "slug": "kyzylzhar",
         "name": "Kyzylzhar",
         "hash": "8956ec09",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "1f597be3",
+          "128": "281e11df",
+          "256": "f70873a6",
+          "700": "61a88d5a",
+          "1500": "5734d06d",
+          "3000": "bc26506b"
+        }
       },
       "maqtaaral": {
         "slug": "maqtaaral",
         "name": "Maqtaaral",
         "hash": "7570b366",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "1ad7f602",
+          "128": "872fe8c8",
+          "256": "f136671f",
+          "700": "2bfdf352",
+          "1500": "c8808511",
+          "3000": "55f686a1"
+        }
       },
       "okzhetpes": {
         "slug": "okzhetpes",
         "name": "Okzhetpes",
         "hash": "46e764f2",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "df1f1566",
+          "128": "d8a11114",
+          "256": "dbf16595",
+          "700": "2bb8f3d0",
+          "1500": "43f27695",
+          "3000": "845bdcc4"
+        }
       },
       "ordabasy": {
         "slug": "ordabasy",
         "name": "Ordabasy",
         "hash": "f04c6fea",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "ac2ceb55",
+          "128": "8d242289",
+          "256": "b9c029f7",
+          "700": "b145acb3",
+          "1500": "0a299ee4",
+          "3000": "729f95a1"
+        }
       },
       "shakhter": {
         "slug": "shakhter",
         "name": "Shakhter",
         "hash": "e9c1c84f",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "a0dfbc86",
+          "128": "ea5e6c6a",
+          "256": "e8bfb708",
+          "700": "7a5ae389",
+          "1500": "c52ef875",
+          "3000": "9bc46c0a"
+        }
       },
       "taraz": {
         "slug": "taraz",
         "name": "Taraz",
         "hash": "b5421558",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "df4a3f83",
+          "128": "d12c588c",
+          "256": "7b3b80a9",
+          "700": "87023c17",
+          "1500": "df2c451a",
+          "3000": "20a29d16"
+        }
       },
       "tobol": {
         "slug": "tobol",
         "name": "Tobol",
         "hash": "a8372463",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "c48901aa",
+          "128": "752d7531",
+          "256": "9c86523f",
+          "700": "e38dc36f",
+          "1500": "a56f59be",
+          "3000": "0bdcf6d1"
+        }
       },
       "turan": {
         "slug": "turan",
         "name": "Turan",
         "hash": "25c35587",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "3b3ca84a",
+          "128": "8290e89b",
+          "256": "019a55d4",
+          "700": "813f6cea",
+          "1500": "85ca201c",
+          "3000": "e8689a7d"
+        }
       },
       "jetisu": {
         "slug": "jetisu",
         "name": "Jetisu",
         "hash": "25bb36ae",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "722b4b1c",
+          "128": "6322bbe2",
+          "256": "bda2eaeb",
+          "700": "6c0727a7",
+          "1500": "524c3245",
+          "3000": "d83201ed"
+        }
       },
       "yelimay": {
         "slug": "yelimay",
         "name": "Yelimay",
         "hash": "a4683deb",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "1b3ad47e",
+          "128": "24624138",
+          "256": "216dd63d",
+          "700": "4fa26577",
+          "1500": "b1c64412",
+          "3000": "2faf8a53"
+        }
       },
       "jenis": {
         "slug": "jenis",
         "name": "Jenis",
         "hash": "f7bcc90f",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "e609e97a",
+          "128": "7f7c1b89",
+          "256": "edaee2db",
+          "700": "99281829",
+          "1500": "2d58e1d2",
+          "3000": "6c82bdc5"
+        }
       },
       "ulytau": {
         "slug": "ulytau",
         "name": "Ulytau",
         "hash": "b15e85f3",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "652453cc",
+          "128": "01e59204",
+          "256": "1b633c68",
+          "700": "f906ed87",
+          "1500": "22469831",
+          "3000": "58092a95"
+        }
       },
       "altai": {
         "slug": "altai",
         "league": "kazakhstan-premier-league",
         "name": "Altai Öskemen",
-        "hash": "fa099ae6"
+        "hash": "fa099ae6",
+        "sizes": {
+          "64": "a9b4bd12",
+          "128": "24b89797",
+          "256": "39fc1041",
+          "700": "fdd7f459",
+          "1500": "e3feed27",
+          "3000": "228f3d82"
+        }
       },
       "akzhayik": {
         "slug": "akzhayik",
         "league": "kazakhstan-premier-league",
         "name": "Akzhayik",
-        "hash": "e8ba29ff"
+        "hash": "e8ba29ff",
+        "sizes": {
+          "64": "e1aae2c5",
+          "128": "fbaa8cea",
+          "256": "2a20ef51",
+          "700": "ee4a1e76",
+          "1500": "0925c747",
+          "3000": "3312219d"
+        }
       },
       "ekibastuz": {
         "slug": "ekibastuz",
         "league": "kazakhstan-premier-league",
         "name": "Ekibastuz",
-        "hash": "249db11e"
+        "hash": "249db11e",
+        "sizes": {
+          "64": "502416da",
+          "128": "b59b894f",
+          "256": "a3d5f8d5",
+          "700": "563e6185",
+          "1500": "f7a884b5",
+          "3000": "a899af9a"
+        }
       },
       "turkistan": {
         "slug": "turkistan",
         "league": "kazakhstan-premier-league",
         "name": "Turkistan",
-        "hash": "538c4875"
+        "hash": "538c4875",
+        "sizes": {
+          "64": "2a237204",
+          "128": "4ba29d10",
+          "256": "31dc4672",
+          "700": "7d90d510",
+          "1500": "b0df787f",
+          "3000": "596c9f14"
+        }
       },
       "akas": {
         "slug": "akas",
         "league": "kazakhstan-premier-league",
         "name": "AKAS",
-        "hash": "e4df2b84"
+        "hash": "e4df2b84",
+        "sizes": {
+          "64": "784debd8",
+          "128": "b0df3d58",
+          "256": "7d5add81",
+          "700": "9f1abbf0",
+          "1500": "b40437b5",
+          "3000": "73342bf5"
+        }
       },
       "kazast": {
         "slug": "kazast",
         "league": "kazakhstan-premier-league",
         "name": "KazAST",
-        "hash": "1539b059"
+        "hash": "1539b059",
+        "sizes": {
+          "64": "295cafb3",
+          "128": "d13bfc82",
+          "256": "db9da877",
+          "700": "961e8d75",
+          "1500": "6f103535",
+          "3000": "e888786e"
+        }
       },
       "talas": {
         "slug": "talas",
         "league": "kazakhstan-premier-league",
         "name": "Talas",
-        "hash": "3d811e41"
+        "hash": "3d811e41",
+        "sizes": {
+          "64": "4c268816",
+          "128": "9a865dd0",
+          "256": "475a6d2d",
+          "700": "925aaeeb",
+          "1500": "0601e05b",
+          "3000": "0d184210"
+        }
       },
       "akademiya-05": {
         "slug": "akademiya-05",
         "league": "kazakhstan-premier-league",
         "name": "Akademiya 05",
-        "hash": "425b5598"
+        "hash": "425b5598",
+        "sizes": {
+          "64": "7cab2fbb",
+          "128": "7e1d5586",
+          "256": "fefd201d",
+          "700": "d7724b14",
+          "1500": "fac4e688",
+          "3000": "100c1378"
+        }
       }
     }
   }

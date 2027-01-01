@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "puerto-rico",
     "iso2": "PR",
@@ -11,12 +11,28 @@
         "slug": "liga-puerto-rico-apertura",
         "name": "Liga Puerto Rico Apertura",
         "hash": "70b010a0",
-        "code": "PR"
+        "code": "PR",
+        "sizes": {
+          "64": "e550c528",
+          "128": "6c403518",
+          "256": "504f6a68",
+          "700": "e55185a5",
+          "1500": "662c9915",
+          "3000": "51a49445"
+        }
       },
       "puerto-rico-national-team": {
         "slug": "puerto-rico-national-team",
         "name": "Puerto Rico National Team",
-        "hash": "60f959ae"
+        "hash": "60f959ae",
+        "sizes": {
+          "64": "5d74d346",
+          "128": "9a157d10",
+          "256": "a7aa15ce",
+          "700": "fc696b46",
+          "1500": "e8d1f459",
+          "3000": "6f1d0ee0"
+        }
       }
     },
     "clubs": {
@@ -24,67 +40,155 @@
         "slug": "academia-quintana",
         "name": "Academia Quintana",
         "hash": "0fe850c1",
-        "league": "liga-puerto-rico-apertura"
+        "league": "liga-puerto-rico-apertura",
+        "sizes": {
+          "64": "263827c0",
+          "128": "b6b15767",
+          "256": "14dbb7b5",
+          "700": "c70d8fd3",
+          "1500": "9d47b7d2",
+          "3000": "0b323611"
+        }
       },
       "metropolitan-fa": {
         "slug": "metropolitan-fa",
         "name": "Metropolitan FA",
         "hash": "1f2c4145",
-        "league": "liga-puerto-rico-apertura"
+        "league": "liga-puerto-rico-apertura",
+        "sizes": {
+          "64": "52b3f3a5",
+          "128": "412e4e32",
+          "256": "5175c916",
+          "700": "5a07b7a6",
+          "1500": "dcf1ddd0",
+          "3000": "3a90f06f"
+        }
       },
       "ponce-fc": {
         "slug": "ponce-fc",
         "name": "Ponce FC",
         "hash": "9d3d53b3",
-        "league": "liga-puerto-rico-apertura"
+        "league": "liga-puerto-rico-apertura",
+        "sizes": {
+          "64": "f933359b",
+          "128": "0e910894",
+          "256": "1b5ebe06",
+          "700": "c4c7270a",
+          "1500": "b79e166b",
+          "3000": "f3db76d8"
+        }
       },
       "puerto-rico-surf-sc": {
         "slug": "puerto-rico-surf-sc",
         "name": "Puerto Rico Surf SC",
         "hash": "ed9127ed",
-        "league": "liga-puerto-rico-apertura"
+        "league": "liga-puerto-rico-apertura",
+        "sizes": {
+          "64": "04c0498c",
+          "128": "760fee05",
+          "256": "2458e0fc",
+          "700": "9f0b4be3",
+          "1500": "7f57d0be",
+          "3000": "f3864792"
+        }
       },
       "caguas-sporting-fc": {
         "slug": "caguas-sporting-fc",
         "name": "Caguas Sporting FC",
         "hash": "92391b8a",
-        "league": "liga-puerto-rico-apertura"
+        "league": "liga-puerto-rico-apertura",
+        "sizes": {
+          "64": "664ca003",
+          "128": "ba9afba2",
+          "256": "c4524733",
+          "700": "c18a415c",
+          "1500": "a26ce28a",
+          "3000": "461e20e5"
+        }
       },
       "san-juan-fc": {
         "slug": "san-juan-fc",
         "name": "San Juan FC",
         "hash": "387cad12",
-        "league": "liga-puerto-rico-apertura"
+        "league": "liga-puerto-rico-apertura",
+        "sizes": {
+          "64": "4fbf6bc6",
+          "128": "c75657c9",
+          "256": "101b612f",
+          "700": "cc17adde",
+          "1500": "21cc5a01",
+          "3000": "aa675b87"
+        }
       },
       "ds-edusoccer": {
         "slug": "ds-edusoccer",
         "name": "DS Edusoccer",
         "hash": "755a7a83",
-        "league": "liga-puerto-rico-apertura"
+        "league": "liga-puerto-rico-apertura",
+        "sizes": {
+          "64": "cb406d97",
+          "128": "9a0fae0c",
+          "256": "1532e9f8",
+          "700": "b4798078",
+          "1500": "483d3270",
+          "3000": "05161c0b"
+        }
       },
       "ef-taurinos-de-cayey": {
         "slug": "ef-taurinos-de-cayey",
         "name": "EF Taurinos de Cayey",
         "hash": "d5990634",
-        "league": "liga-puerto-rico-apertura"
+        "league": "liga-puerto-rico-apertura",
+        "sizes": {
+          "64": "61aae72e",
+          "128": "e9d462c9",
+          "256": "eddc69f6",
+          "700": "90682986",
+          "1500": "78f26e6f",
+          "3000": "4515e0ad"
+        }
       },
       "guayama-fc": {
         "slug": "guayama-fc",
         "name": "Guayama FC",
         "hash": "6fd6e6da",
-        "league": "liga-puerto-rico-apertura"
+        "league": "liga-puerto-rico-apertura",
+        "sizes": {
+          "64": "275ab8fb",
+          "128": "e8608186",
+          "256": "fe650066",
+          "700": "e3088800",
+          "1500": "48a86057",
+          "3000": "f8867985"
+        }
       },
       "guaynabo-fc": {
         "slug": "guaynabo-fc",
         "name": "Guaynabo FC",
         "hash": "599fbc2c",
-        "league": "liga-puerto-rico-apertura"
+        "league": "liga-puerto-rico-apertura",
+        "sizes": {
+          "64": "6aade6f8",
+          "128": "4c33107b",
+          "256": "d3857c4c",
+          "700": "ea5338e3",
+          "1500": "a636639d",
+          "3000": "b27c5984"
+        }
       },
       "fc-mayaguez": {
         "slug": "fc-mayaguez",
         "name": "FC Mayagüez",
         "hash": "f74957cc",
-        "league": "liga-puerto-rico-apertura"
+        "league": "liga-puerto-rico-apertura",
+        "sizes": {
+          "64": "b79da6bd",
+          "128": "a0e9498e",
+          "256": "ee0069ee",
+          "700": "9cfe12e1",
+          "1500": "9173ddd3",
+          "3000": "05a47dcd"
+        }
       }
     }
   }

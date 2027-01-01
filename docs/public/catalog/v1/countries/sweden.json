@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T11:39:23.389Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "sweden",
     "iso2": "SE",
@@ -11,17 +11,41 @@
         "slug": "allsvenskan",
         "name": "Allsvenskan",
         "hash": "e55d5de4",
-        "code": "SE"
+        "code": "SE",
+        "sizes": {
+          "64": "64f34151",
+          "128": "11524759",
+          "256": "a9bf7bea",
+          "700": "fc94b578",
+          "1500": "e7fc03e6",
+          "3000": "02268512"
+        }
       },
       "superettan": {
         "slug": "superettan",
         "name": "Superettan",
-        "hash": "6602ab6b"
+        "hash": "6602ab6b",
+        "sizes": {
+          "64": "a597d076",
+          "128": "b2aa4ac7",
+          "256": "9dc2d3e2",
+          "700": "f9f32109",
+          "1500": "8796f38b",
+          "3000": "ea75cf70"
+        }
       },
       "sweden-national-team": {
         "slug": "sweden-national-team",
         "name": "Sweden National Team",
-        "hash": "82363952"
+        "hash": "82363952",
+        "sizes": {
+          "64": "7694013a",
+          "128": "1ccf1d09",
+          "256": "02516fd9",
+          "700": "5768c47a",
+          "1500": "6051a047",
+          "3000": "66cd6741"
+        }
       }
     },
     "clubs": {
@@ -29,205 +53,477 @@
         "slug": "aik",
         "name": "AIK",
         "hash": "b3bde836",
-        "league": "allsvenskan"
+        "league": "allsvenskan",
+        "sizes": {
+          "64": "1de91a9c",
+          "128": "1f75fe40",
+          "256": "852c9733",
+          "700": "9bb1c243",
+          "1500": "896fe944",
+          "3000": "380ccfe3"
+        }
       },
       "brommapojkarna": {
         "slug": "brommapojkarna",
         "name": "Brommapojkarna",
         "hash": "15723d08",
-        "league": "allsvenskan"
+        "league": "allsvenskan",
+        "sizes": {
+          "64": "52789a6a",
+          "128": "760fa363",
+          "256": "c6d478a0",
+          "700": "ad38d823",
+          "1500": "76ff86a2",
+          "3000": "be86b1c7"
+        }
       },
       "degerfors": {
         "slug": "degerfors",
         "name": "Degerfors",
         "hash": "1dd0cac7",
-        "league": "allsvenskan"
+        "league": "allsvenskan",
+        "sizes": {
+          "64": "6ff855a4",
+          "128": "65323e3e",
+          "256": "7e95173f",
+          "700": "29d3ac91",
+          "1500": "34b3e3b4",
+          "3000": "c9e8bdaa"
+        }
       },
       "djurgarden": {
         "slug": "djurgarden",
         "name": "Djurgården",
         "hash": "d9913231",
-        "league": "allsvenskan"
+        "league": "allsvenskan",
+        "sizes": {
+          "64": "fb40d9ad",
+          "128": "67b412c8",
+          "256": "e9c3e4df",
+          "700": "f14c5070",
+          "1500": "8b0380a1",
+          "3000": "b60623f0"
+        }
       },
       "elfsborg": {
         "slug": "elfsborg",
         "name": "Elfsborg",
         "hash": "a0071a41",
-        "league": "allsvenskan"
+        "league": "allsvenskan",
+        "sizes": {
+          "64": "8683830b",
+          "128": "420adda9",
+          "256": "82ed0b15",
+          "700": "13c65cbe",
+          "1500": "61e14696",
+          "3000": "a0fc9e1d"
+        }
       },
       "gais": {
         "slug": "gais",
         "name": "GAIS",
         "hash": "4aa10cd4",
-        "league": "allsvenskan"
+        "league": "allsvenskan",
+        "sizes": {
+          "64": "abe24254",
+          "128": "4a900348",
+          "256": "bd2d3fbd",
+          "700": "e4cb1a07",
+          "1500": "968386e6",
+          "3000": "a6f4ff5a"
+        }
       },
       "goteborg": {
         "slug": "goteborg",
         "name": "IFK Göteborg",
         "hash": "462cbdbc",
-        "league": "allsvenskan"
+        "league": "allsvenskan",
+        "sizes": {
+          "64": "fb9c8976",
+          "128": "25dfad82",
+          "256": "2d4bc606",
+          "700": "7eebcd1f",
+          "1500": "b49379fe",
+          "3000": "7b04615e"
+        }
       },
       "hacken": {
         "slug": "hacken",
         "name": "Häcken",
         "hash": "303a5eb7",
-        "league": "allsvenskan"
+        "league": "allsvenskan",
+        "sizes": {
+          "64": "12379248",
+          "128": "1772affd",
+          "256": "f352d1ce",
+          "700": "0ba17e7a",
+          "1500": "8b1dd979",
+          "3000": "3445dedd"
+        }
       },
       "halmstad": {
         "slug": "halmstad",
         "name": "Halmstad",
         "hash": "a2aee830",
-        "league": "allsvenskan"
+        "league": "allsvenskan",
+        "sizes": {
+          "64": "ec2492c7",
+          "128": "f3257b17",
+          "256": "9e378f56",
+          "700": "6e3663f0",
+          "1500": "f33ebc82",
+          "3000": "93d87fde"
+        }
       },
       "hammarby": {
         "slug": "hammarby",
         "name": "Hammarby",
         "hash": "801c0f6f",
-        "league": "allsvenskan"
+        "league": "allsvenskan",
+        "sizes": {
+          "64": "a528c77e",
+          "128": "d2cf0dee",
+          "256": "6e858901",
+          "700": "a02d0956",
+          "1500": "bf5c0370",
+          "3000": "efb476e3"
+        }
       },
       "kalmar": {
         "slug": "kalmar",
         "name": "Kalmar",
         "hash": "4ea0eeb3",
-        "league": "allsvenskan"
+        "league": "allsvenskan",
+        "sizes": {
+          "64": "add387dc",
+          "128": "a9513f79",
+          "256": "b54dacc8",
+          "700": "d95874fb",
+          "1500": "5177ead0",
+          "3000": "8b29a4c8"
+        }
       },
       "malmo": {
         "slug": "malmo",
         "name": "Malmö",
         "hash": "c88b25ad",
-        "league": "allsvenskan"
+        "league": "allsvenskan",
+        "sizes": {
+          "64": "10d8cce1",
+          "128": "cc36db5f",
+          "256": "87b9acb3",
+          "700": "c72f044c",
+          "1500": "f915f34b",
+          "3000": "df557f0e"
+        }
       },
       "mjallby": {
         "slug": "mjallby",
         "name": "Mjällby",
         "hash": "78c180fd",
-        "league": "allsvenskan"
+        "league": "allsvenskan",
+        "sizes": {
+          "64": "ba71b6f6",
+          "128": "58796fa9",
+          "256": "23f8c9ae",
+          "700": "e91d655c",
+          "1500": "a0e1819a",
+          "3000": "a0ff757a"
+        }
       },
       "orgryte": {
         "slug": "orgryte",
         "name": "Örgryte",
         "hash": "287710ee",
-        "league": "allsvenskan"
+        "league": "allsvenskan",
+        "sizes": {
+          "64": "aae88c18",
+          "128": "bc291343",
+          "256": "28fac1c8",
+          "700": "8f202647",
+          "1500": "d87f0895",
+          "3000": "164c5b0c"
+        }
       },
       "sirius": {
         "slug": "sirius",
         "name": "Sirius",
         "hash": "f30c8f5a",
-        "league": "allsvenskan"
+        "league": "allsvenskan",
+        "sizes": {
+          "64": "4d443af2",
+          "128": "a2649888",
+          "256": "4435b204",
+          "700": "72bf1c3b",
+          "1500": "3d6c078c",
+          "3000": "eda405ec"
+        }
       },
       "wasteras": {
         "slug": "wasteras",
         "name": "Västerås SK",
         "hash": "83ca6be2",
-        "league": "allsvenskan"
+        "league": "allsvenskan",
+        "sizes": {
+          "64": "a8da0363",
+          "128": "07475f8f",
+          "256": "aded9939",
+          "700": "be435547",
+          "1500": "5d1ba90b",
+          "3000": "b96ce6a2"
+        }
       },
       "brage": {
         "slug": "brage",
         "name": "Brage",
         "hash": "fb49dc05",
-        "league": "superettan"
+        "league": "superettan",
+        "sizes": {
+          "64": "d8815875",
+          "128": "09d8dc96",
+          "256": "38974ffa",
+          "700": "4768ccc8",
+          "1500": "0ffc6a2b",
+          "3000": "3ca41cd5"
+        }
       },
       "falkenberg": {
         "slug": "falkenberg",
         "name": "Falkenberg",
         "hash": "e681ec06",
-        "league": "superettan"
+        "league": "superettan",
+        "sizes": {
+          "64": "ddbdf887",
+          "128": "3efc02ae",
+          "256": "a55a5fe1",
+          "700": "d1801a07",
+          "1500": "dbff1589",
+          "3000": "44417db7"
+        }
       },
       "helsingborg": {
         "slug": "helsingborg",
         "name": "Helsingborg",
         "hash": "95c85ff9",
-        "league": "superettan"
+        "league": "superettan",
+        "sizes": {
+          "64": "b41f7e0c",
+          "128": "3fe31382",
+          "256": "8e520110",
+          "700": "8fc15385",
+          "1500": "9d6e6e75",
+          "3000": "4b2683af"
+        }
       },
       "landskrona": {
         "slug": "landskrona",
         "name": "Landskrona BoIS",
         "hash": "f59d2205",
-        "league": "superettan"
+        "league": "superettan",
+        "sizes": {
+          "64": "23f71d2b",
+          "128": "e7d6a2cd",
+          "256": "6302b59c",
+          "700": "0abc0f8b",
+          "1500": "485198ff",
+          "3000": "078a5436"
+        }
       },
       "norrkoping": {
         "slug": "norrkoping",
         "name": "Norrköping",
         "hash": "b36465ec",
-        "league": "superettan"
+        "league": "superettan",
+        "sizes": {
+          "64": "6a6889fb",
+          "128": "0da51bac",
+          "256": "bfd38c85",
+          "700": "292bfc77",
+          "1500": "cdb5114b",
+          "3000": "ef6648bc"
+        }
       },
       "orebro": {
         "slug": "orebro",
         "name": "Örebro",
         "hash": "0aa3f28b",
-        "league": "superettan"
+        "league": "superettan",
+        "sizes": {
+          "64": "f013e4ae",
+          "128": "63eced6a",
+          "256": "e5c4aa9c",
+          "700": "25248084",
+          "1500": "0d852b02",
+          "3000": "51ccf267"
+        }
       },
       "ostersund": {
         "slug": "ostersund",
         "name": "Östersund",
         "hash": "6abd065b",
-        "league": "superettan"
+        "league": "superettan",
+        "sizes": {
+          "64": "07a277f2",
+          "128": "fde7fba9",
+          "256": "b18b3f3f",
+          "700": "8344d723",
+          "1500": "14ffb06d",
+          "3000": "bd5489d7"
+        }
       },
       "varnamo": {
         "slug": "varnamo",
         "name": "Värnamo",
         "hash": "cb92386e",
-        "league": "superettan"
+        "league": "superettan",
+        "sizes": {
+          "64": "631c8be6",
+          "128": "d2ce075d",
+          "256": "814ac329",
+          "700": "30d1ab4d",
+          "1500": "bed4b115",
+          "3000": "bf1add25"
+        }
       },
       "varbergs-bois": {
         "slug": "varbergs-bois",
         "name": "Varbergs BoIS FC",
         "hash": "f93fb06e",
-        "league": "superettan"
+        "league": "superettan",
+        "sizes": {
+          "64": "11672e2c",
+          "128": "7ab63a0b",
+          "256": "88bacfd5",
+          "700": "381d4556",
+          "1500": "f88be1e0",
+          "3000": "b2573455"
+        }
       },
       "nordic-united-fc": {
         "slug": "nordic-united-fc",
         "name": "Nordic United FC",
         "hash": "4b252bb5",
-        "league": "superettan"
+        "league": "superettan",
+        "sizes": {
+          "64": "7352c663",
+          "128": "9dbaae46",
+          "256": "b52d0b41",
+          "700": "40485d0c",
+          "1500": "f15d8009",
+          "3000": "f91877de"
+        }
       },
       "ik-oddevold": {
         "slug": "ik-oddevold",
         "name": "IK Oddevold",
         "hash": "87e61a12",
-        "league": "superettan"
+        "league": "superettan",
+        "sizes": {
+          "64": "3649083e",
+          "128": "1a8e1a02",
+          "256": "95e39cb8",
+          "700": "187c1433",
+          "1500": "ab20d088",
+          "3000": "19cb52dc"
+        }
       },
       "osters-if": {
         "slug": "osters-if",
         "name": "Östers IF",
         "hash": "d0812140",
-        "league": "superettan"
+        "league": "superettan",
+        "sizes": {
+          "64": "45dd0c53",
+          "128": "e33d4a3b",
+          "256": "2b2bd13b",
+          "700": "cc7f3757",
+          "1500": "ba733bdf",
+          "3000": "33a114a7"
+        }
       },
       "sandvikens-if": {
         "slug": "sandvikens-if",
         "name": "Sandvikens IF",
         "hash": "2b98be75",
-        "league": "superettan"
+        "league": "superettan",
+        "sizes": {
+          "64": "319ee4e3",
+          "128": "b07d338c",
+          "256": "43d56636",
+          "700": "4d8c389d",
+          "1500": "687648ff",
+          "3000": "16bda429"
+        }
       },
       "ljungskile-sk": {
         "slug": "ljungskile-sk",
         "name": "Ljungskile SK",
         "hash": "df2fafac",
-        "league": "superettan"
+        "league": "superettan",
+        "sizes": {
+          "64": "916d6735",
+          "128": "49a1d7d2",
+          "256": "b85c4855",
+          "700": "894e0974",
+          "1500": "c2dccdf7",
+          "3000": "36af699c"
+        }
       },
       "norrby-if": {
         "slug": "norrby-if",
         "name": "Norrby IF",
         "hash": "1deada69",
-        "league": "superettan"
+        "league": "superettan",
+        "sizes": {
+          "64": "d5a87009",
+          "128": "6460c785",
+          "256": "b5e2e8a6",
+          "700": "e6b94636",
+          "1500": "91beebf4",
+          "3000": "7b96fcb0"
+        }
       },
       "gif-sundsvall": {
         "slug": "gif-sundsvall",
         "name": "GIF Sundsvall",
         "hash": "c6d0e2ad",
-        "league": "superettan"
+        "league": "superettan",
+        "sizes": {
+          "64": "17e2042b",
+          "128": "d5d8689e",
+          "256": "9cfd393b",
+          "700": "c9f41645",
+          "1500": "291f3c5d",
+          "3000": "1644d0fb"
+        }
       },
       "dalkurd": {
         "slug": "dalkurd",
         "name": "Dalkurd",
         "hash": "fac14484",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "b2ca76fb",
+          "128": "ca1032fa",
+          "256": "991788fa",
+          "700": "1ac33ab7",
+          "1500": "40c6379f",
+          "3000": "1b9efa9d"
+        }
       },
       "gefle": {
         "slug": "gefle",
         "name": "Gefle",
         "hash": "cdd7eb18",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "813160fd",
+          "128": "9ae89e59",
+          "256": "5c4a77d2",
+          "700": "36fb74f5",
+          "1500": "ed2000df",
+          "3000": "680b7776"
+        }
       },
       "oster": {
         "slug": "oster",
@@ -239,235 +535,547 @@
         "slug": "trelleborg",
         "name": "Trelleborg",
         "hash": "6e0ad422",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "d0ae734f",
+          "128": "8bb843bf",
+          "256": "802e2c11",
+          "700": "5d77fd9b",
+          "1500": "c0ebdb0d",
+          "3000": "db36d80d"
+        }
       },
       "atvidabergs-ff": {
         "slug": "atvidabergs-ff",
         "name": "Åtvidabergs FF",
         "hash": "312a5b3b",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "33db1b30",
+          "128": "ae4dcaa7",
+          "256": "7d90b66c",
+          "700": "01034eb8",
+          "1500": "e0b6b79d",
+          "3000": "1e19b7ed"
+        }
       },
       "balinge-if": {
         "slug": "balinge-if",
         "name": "Bälinge IF",
         "hash": "d8b948d5",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "27dffe91",
+          "128": "0325543b",
+          "256": "373fd2b5",
+          "700": "eed371a7",
+          "1500": "1721ecb3",
+          "3000": "e9e174cd"
+        }
       },
       "fc-trollhattan": {
         "slug": "fc-trollhattan",
         "name": "FC Trollhättan",
         "hash": "bc4bdd4e",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "5ca9a515",
+          "128": "71afe4a7",
+          "256": "8a7a1448",
+          "700": "fe43348c",
+          "1500": "2984b25f",
+          "3000": "f252b6d2"
+        }
       },
       "ifk-lidingo-fk": {
         "slug": "ifk-lidingo-fk",
         "name": "IFK Lidingö FK",
         "hash": "433d1f28",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "0c25b602",
+          "128": "7b0b132a",
+          "256": "9b3a7c80",
+          "700": "a15b4cc9",
+          "1500": "29eeaefe",
+          "3000": "ad9dc5f3"
+        }
       },
       "ifk-lulea": {
         "slug": "ifk-lulea",
         "name": "IFK Luleå",
         "hash": "0546313c",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "95207be5",
+          "128": "13af5408",
+          "256": "4cacf90f",
+          "700": "fcfdf444",
+          "1500": "0eff6aaf",
+          "3000": "8cc9f854"
+        }
       },
       "ifk-mora-fk": {
         "slug": "ifk-mora-fk",
         "name": "IFK Mora FK",
         "hash": "c92800a8",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "ab63f9c1",
+          "128": "7268028a",
+          "256": "be6b5f9a",
+          "700": "76bd4eb3",
+          "1500": "eb2f1386",
+          "3000": "16ce9ac0"
+        }
       },
       "ifk-stockholm": {
         "slug": "ifk-stockholm",
         "name": "IFK Stockholm",
         "hash": "2b146fea",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "cd1d5e7b",
+          "128": "7d837ad9",
+          "256": "371ced46",
+          "700": "06037af5",
+          "1500": "a2789c02",
+          "3000": "3593276b"
+        }
       },
       "ifk-timra": {
         "slug": "ifk-timra",
         "name": "IFK Timrå",
         "hash": "40b0a9e3",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "07e73b38",
+          "128": "087f226b",
+          "256": "ffd302c9",
+          "700": "e749b118",
+          "1500": "91fc6c26",
+          "3000": "000f6896"
+        }
       },
       "ifk-trelleborg": {
         "slug": "ifk-trelleborg",
         "name": "IFK Trelleborg",
         "hash": "a174b0d3",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "d934e4ef",
+          "128": "a0c7e25f",
+          "256": "26b8049e",
+          "700": "dd61a7a4",
+          "1500": "22782b29",
+          "3000": "dccb1b97"
+        }
       },
       "ifk-uddevalla": {
         "slug": "ifk-uddevalla",
         "name": "IFK Uddevalla",
         "hash": "f59be700",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "21580f08",
+          "128": "27892483",
+          "256": "393d8760",
+          "700": "12292d44",
+          "1500": "1ff90d08",
+          "3000": "a4f2378d"
+        }
       },
       "ifk-umea": {
         "slug": "ifk-umea",
         "name": "IFK Umeå",
         "hash": "293f4fb1",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "4b024c24",
+          "128": "2e4c1b1e",
+          "256": "32a8a428",
+          "700": "a39ef139",
+          "1500": "a78ff49c",
+          "3000": "b4b823ab"
+        }
       },
       "ifk-uppsala-fotboll": {
         "slug": "ifk-uppsala-fotboll",
         "name": "IFK Uppsala Fotboll",
         "hash": "b944effb",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "afb80d66",
+          "128": "47874943",
+          "256": "06a085a1",
+          "700": "b39ba0b7",
+          "1500": "cf33c923",
+          "3000": "eade382c"
+        }
       },
       "jitex-bk": {
         "slug": "jitex-bk",
         "name": "Jitex BK",
         "hash": "75130bcd",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "cc91c2b3",
+          "128": "b4cecbc5",
+          "256": "6103576a",
+          "700": "26a4a938",
+          "1500": "43a2fdb6",
+          "3000": "8ff31c24"
+        }
       },
       "pitea-if-fotboll": {
         "slug": "pitea-if-fotboll",
         "name": "Piteå IF Fotboll",
         "hash": "704108da",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "474e2603",
+          "128": "4ec29d49",
+          "256": "ed275fab",
+          "700": "a24adc1a",
+          "1500": "080b1f4c",
+          "3000": "3916fbde"
+        }
       },
       "sollentuna-fk": {
         "slug": "sollentuna-fk",
         "name": "Sollentuna FK",
         "hash": "f397ff37",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "53c87945",
+          "128": "1240da11",
+          "256": "444bffee",
+          "700": "a58bd836",
+          "1500": "f4197084",
+          "3000": "a18f5ce7"
+        }
       },
       "torns-if": {
         "slug": "torns-if",
         "name": "Torns IF",
         "hash": "104ee1b2",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "ee674957",
+          "128": "756dcbb3",
+          "256": "4135e6a4",
+          "700": "9f12280b",
+          "1500": "1a972080",
+          "3000": "ec8dd51d"
+        }
       },
       "tvaakers-if": {
         "slug": "tvaakers-if",
         "name": "Tvååkers IF",
         "hash": "c58559b5",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "79e1715b",
+          "128": "41ea28a2",
+          "256": "35ead6d1",
+          "700": "c0b7deb1",
+          "1500": "507c0f01",
+          "3000": "b66081cc"
+        }
       },
       "vallentuna-bk": {
         "slug": "vallentuna-bk",
         "name": "Vallentuna BK",
         "hash": "df7ddda0",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "b9acfe35",
+          "128": "0772101f",
+          "256": "f3fdf88a",
+          "700": "ee626c51",
+          "1500": "4329e1a9",
+          "3000": "758c837e"
+        }
       },
       "jonkopings-sodra-if": {
         "slug": "jonkopings-sodra-if",
         "name": "Jönköpings Södra IF",
         "hash": "91cad56c",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "ab674688",
+          "128": "1eda49d7",
+          "256": "92167ca4",
+          "700": "27e9fd09",
+          "1500": "8811fd13",
+          "3000": "7e4f1487"
+        }
       },
       "ifk-berga": {
         "slug": "ifk-berga",
         "league": "allsvenskan",
         "name": "IFK Berga",
-        "hash": "03ae9863"
+        "hash": "03ae9863",
+        "sizes": {
+          "64": "f0bfb9e9",
+          "128": "084f152d",
+          "256": "4c49c9bd",
+          "700": "c120ca5a",
+          "1500": "89d13a52",
+          "3000": "90539021"
+        }
       },
       "umea-fc": {
         "slug": "umea-fc",
         "league": "allsvenskan",
         "name": "Umeå FC",
-        "hash": "6d3fae97"
+        "hash": "6d3fae97",
+        "sizes": {
+          "64": "74082ccc",
+          "128": "dd26aeb1",
+          "256": "9f4043de",
+          "700": "ee28d7cc",
+          "1500": "9e79a933",
+          "3000": "1b83d8a2"
+        }
       },
       "syrianska-fc": {
         "slug": "syrianska-fc",
         "league": "allsvenskan",
         "name": "Syrianska FC",
-        "hash": "f4a17488"
+        "hash": "f4a17488",
+        "sizes": {
+          "64": "7e0ba18f",
+          "128": "4222696e",
+          "256": "e7eb3569",
+          "700": "91c81e52",
+          "1500": "acb755c1",
+          "3000": "6f2eaa15"
+        }
       },
       "assyriska-ff": {
         "slug": "assyriska-ff",
         "league": "allsvenskan",
         "name": "Assyriska FF",
-        "hash": "ead57985"
+        "hash": "ead57985",
+        "sizes": {
+          "64": "5889aaa2",
+          "128": "8619ec52",
+          "256": "4f620db7",
+          "700": "2c2119b0",
+          "1500": "a9545ca4",
+          "3000": "27d6e5aa"
+        }
       },
       "afc-eskilstuna": {
         "slug": "afc-eskilstuna",
         "league": "allsvenskan",
         "name": "AFC Eskilstuna",
-        "hash": "3927a86a"
+        "hash": "3927a86a",
+        "sizes": {
+          "64": "e5ed2f46",
+          "128": "09ed500b",
+          "256": "db4a55b9",
+          "700": "c779b8bf",
+          "1500": "863fd910",
+          "3000": "abc67510"
+        }
       },
       "linkoping-fc": {
         "slug": "linkoping-fc",
         "league": "allsvenskan",
         "name": "Linköping FC",
-        "hash": "78633bce"
+        "hash": "78633bce",
+        "sizes": {
+          "64": "474485b2",
+          "128": "db5881eb",
+          "256": "afcb07e4",
+          "700": "820fa1d5",
+          "1500": "5eea4640",
+          "3000": "17c69f22"
+        }
       },
       "fc-rosengard": {
         "slug": "fc-rosengard",
         "league": "allsvenskan",
         "name": "FC Rosengård",
-        "hash": "3ef43417"
+        "hash": "3ef43417",
+        "sizes": {
+          "64": "a6b4d389",
+          "128": "bc2b2d79",
+          "256": "121ce092",
+          "700": "3f29d287",
+          "1500": "b9e19d18",
+          "3000": "48bdfde9"
+        }
       },
       "alingsas-if": {
         "slug": "alingsas-if",
         "league": "allsvenskan",
         "name": "Alingsås IF",
-        "hash": "e5a2916e"
+        "hash": "e5a2916e",
+        "sizes": {
+          "64": "b8370f22",
+          "128": "7a09d062",
+          "256": "631d1551",
+          "700": "e7ea42d5",
+          "1500": "355008c0",
+          "3000": "2d2b2832"
+        }
       },
       "if-karlstad-fotboll": {
         "slug": "if-karlstad-fotboll",
         "league": "allsvenskan",
         "name": "IF Karlstad Fotboll",
-        "hash": "0a7f087a"
+        "hash": "0a7f087a",
+        "sizes": {
+          "64": "2256f106",
+          "128": "cc047419",
+          "256": "535f1d0e",
+          "700": "c0f26e0c",
+          "1500": "2623ddad",
+          "3000": "b91363c5"
+        }
       },
       "husqvarna-ff": {
         "slug": "husqvarna-ff",
         "league": "allsvenskan",
         "name": "Husqvarna FF",
-        "hash": "763d7958"
+        "hash": "763d7958",
+        "sizes": {
+          "64": "f13aab45",
+          "128": "34337bf6",
+          "256": "d75a56b8",
+          "700": "b7ee91c8",
+          "1500": "cd59b0ff",
+          "3000": "4f871c67"
+        }
       },
       "enskede-ik": {
         "slug": "enskede-ik",
         "league": "allsvenskan",
         "name": "Enskede IK",
-        "hash": "c619fa3f"
+        "hash": "c619fa3f",
+        "sizes": {
+          "64": "b32ce0ea",
+          "128": "00ca4f26",
+          "256": "2ae900a1",
+          "700": "4f53b60f",
+          "1500": "f574cb8b",
+          "3000": "03ded6aa"
+        }
       },
       "gamla-upsala-sk": {
         "slug": "gamla-upsala-sk",
         "league": "allsvenskan",
         "name": "Gamla Upsala SK",
-        "hash": "03d61e93"
+        "hash": "03d61e93",
+        "sizes": {
+          "64": "bfb492d2",
+          "128": "3f097909",
+          "256": "c48dc7c9",
+          "700": "1e49b1b7",
+          "1500": "2ef0659d",
+          "3000": "bbebcf83"
+        }
       },
       "ik-uppsala-fotboll": {
         "slug": "ik-uppsala-fotboll",
         "league": "allsvenskan",
         "name": "IK Uppsala Fotboll",
-        "hash": "64e7bd62"
+        "hash": "64e7bd62",
+        "sizes": {
+          "64": "f949bdc5",
+          "128": "8cf1a6a1",
+          "256": "a6fd6b73",
+          "700": "85416580",
+          "1500": "8f0cefff",
+          "3000": "137b956e"
+        }
       },
       "eskilstuna-united-dff": {
         "slug": "eskilstuna-united-dff",
         "league": "allsvenskan",
         "name": "Eskilstuna United DFF",
-        "hash": "9392059c"
+        "hash": "9392059c",
+        "sizes": {
+          "64": "5e51f1c0",
+          "128": "a0e0ced1",
+          "256": "47a5bece",
+          "700": "8d4e1a83",
+          "1500": "312da559",
+          "3000": "ac4ca66d"
+        }
       },
       "vaxjo-dff": {
         "slug": "vaxjo-dff",
         "league": "allsvenskan",
         "name": "Växjö DFF",
-        "hash": "50d91666"
+        "hash": "50d91666",
+        "sizes": {
+          "64": "21d80de1",
+          "128": "91663d10",
+          "256": "56eb1c05",
+          "700": "8a6fc09e",
+          "1500": "cfaaf8ee",
+          "3000": "01aa212d"
+        }
       },
       "kif-orebro": {
         "slug": "kif-orebro",
         "league": "allsvenskan",
         "name": "KIF Örebro",
-        "hash": "657ba0d5"
+        "hash": "657ba0d5",
+        "sizes": {
+          "64": "d9809b5d",
+          "128": "aee7aaaa",
+          "256": "ca5cd59b",
+          "700": "397bd13d",
+          "1500": "47759193",
+          "3000": "dac99e8f"
+        }
       },
       "umea-ik": {
         "slug": "umea-ik",
         "league": "allsvenskan",
         "name": "Umeå IK",
-        "hash": "4285ef1b"
+        "hash": "4285ef1b",
+        "sizes": {
+          "64": "e1d5e91a",
+          "128": "6993d7e7",
+          "256": "7f3a5f70",
+          "700": "a2005930",
+          "1500": "8e708aa3",
+          "3000": "cfe26edf"
+        }
       },
       "rosengard-ff": {
         "slug": "rosengard-ff",
         "league": "allsvenskan",
         "name": "Rosengård FF",
-        "hash": "1ffbbcba"
+        "hash": "1ffbbcba",
+        "sizes": {
+          "64": "fa30c814",
+          "128": "32f97708",
+          "256": "3e75e0fe",
+          "700": "53bc4c0d",
+          "1500": "bf868854",
+          "3000": "f899426d"
+        }
       },
       "vittsjo-gik": {
         "slug": "vittsjo-gik",
         "league": "allsvenskan",
         "name": "Vittsjö GIK",
-        "hash": "fb3162b9"
+        "hash": "fb3162b9",
+        "sizes": {
+          "64": "d7250c9b",
+          "128": "f23bec08",
+          "256": "fa959a9e",
+          "700": "291453a5",
+          "1500": "c1a02f09",
+          "3000": "716fd48e"
+        }
       }
     }
   }

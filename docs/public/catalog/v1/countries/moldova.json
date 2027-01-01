@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "moldova",
     "iso2": "MD",
@@ -11,12 +11,28 @@
         "slug": "moldovan-liga",
         "name": "Moldovan Liga",
         "hash": "39ba2b0d",
-        "code": "MD"
+        "code": "MD",
+        "sizes": {
+          "64": "88fbb91f",
+          "128": "4189a509",
+          "256": "a6e640dc",
+          "700": "e795bcf0",
+          "1500": "3491d98f",
+          "3000": "6e1b59e7"
+        }
       },
       "moldova-national-team": {
         "slug": "moldova-national-team",
         "name": "Moldova National Team",
-        "hash": "4bf50a82"
+        "hash": "4bf50a82",
+        "sizes": {
+          "64": "a72193d7",
+          "128": "fb265745",
+          "256": "4f981545",
+          "700": "94dec812",
+          "1500": "1ca3a975",
+          "3000": "bb766871"
+        }
       }
     },
     "clubs": {
@@ -24,61 +40,141 @@
         "slug": "dacia-buiucani",
         "name": "Dacia Buiucani",
         "hash": "64870252",
-        "league": "moldovan-liga"
+        "league": "moldovan-liga",
+        "sizes": {
+          "64": "51b1b32e",
+          "128": "da9fc7a5",
+          "256": "a1cc3e53",
+          "700": "50121bf5",
+          "1500": "c1549d0d",
+          "3000": "329fa2e9"
+        }
       },
       "milsami": {
         "slug": "milsami",
         "name": "Milsami",
         "hash": "61da9de4",
-        "league": "moldovan-liga"
+        "league": "moldovan-liga",
+        "sizes": {
+          "64": "e12585f5",
+          "128": "f2cfcab6",
+          "256": "97d6fe54",
+          "700": "14a738db",
+          "1500": "f327c85c",
+          "3000": "2e565974"
+        }
       },
       "petrocub": {
         "slug": "petrocub",
         "name": "Petrocub",
         "hash": "e7eccadf",
-        "league": "moldovan-liga"
+        "league": "moldovan-liga",
+        "sizes": {
+          "64": "b2080401",
+          "128": "578e53c5",
+          "256": "beb570f7",
+          "700": "05bc4f35",
+          "1500": "74d1ea23",
+          "3000": "110b7a58"
+        }
       },
       "sheriff": {
         "slug": "sheriff",
         "name": "Sheriff",
         "hash": "524e5433",
-        "league": "moldovan-liga"
+        "league": "moldovan-liga",
+        "sizes": {
+          "64": "4259cfd9",
+          "128": "7efeb80b",
+          "256": "864b45b1",
+          "700": "ba0f2068",
+          "1500": "b72abfe5",
+          "3000": "d731c23e"
+        }
       },
       "zimbru": {
         "slug": "zimbru",
         "name": "Zimbru",
         "hash": "df789db2",
-        "league": "moldovan-liga"
+        "league": "moldovan-liga",
+        "sizes": {
+          "64": "72833a7d",
+          "128": "4bdbb954",
+          "256": "9099482f",
+          "700": "c86d1dde",
+          "1500": "47c3e2c8",
+          "3000": "2be1f5c7"
+        }
       },
       "politehnica-utm": {
         "slug": "politehnica-utm",
         "name": "Politehnica UTM",
         "hash": "a9587f51",
-        "league": "moldovan-liga"
+        "league": "moldovan-liga",
+        "sizes": {
+          "64": "fa53b334",
+          "128": "3c30fa08",
+          "256": "79a762e0",
+          "700": "00af2651",
+          "1500": "f450d45e",
+          "3000": "429480bf"
+        }
       },
       "real-sireti": {
         "slug": "real-sireti",
         "name": "Real Sireți",
         "hash": "b8d9f098",
-        "league": "moldovan-liga"
+        "league": "moldovan-liga",
+        "sizes": {
+          "64": "9a58c02d",
+          "128": "28c95987",
+          "256": "776f8205",
+          "700": "61d65a30",
+          "1500": "ae619952",
+          "3000": "72d559f0"
+        }
       },
       "balti": {
         "slug": "balti",
         "name": "Bălți",
         "hash": "cfbd3875",
-        "league": "moldovan-liga"
+        "league": "moldovan-liga",
+        "sizes": {
+          "64": "cbe770ac",
+          "128": "d06b97ae",
+          "256": "59c8e62d",
+          "700": "a7863e14",
+          "1500": "ecc373a2",
+          "3000": "35905c77"
+        }
       },
       "floresti": {
         "slug": "floresti",
         "name": "Floresti",
         "hash": "5a370e29",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "406b06b5",
+          "128": "05a69f70",
+          "256": "d96aaab0",
+          "700": "34ecd30c",
+          "1500": "76db2cff",
+          "3000": "679f4f5c"
+        }
       },
       "saxan": {
         "slug": "saxan",
         "name": "Saxan",
         "hash": "468cfb24",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "b51fbbf4",
+          "128": "12f1ff99",
+          "256": "123315cc",
+          "700": "7160b706",
+          "1500": "661c4293",
+          "3000": "dc4ab91e"
+        }
       }
     }
   }

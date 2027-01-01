@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "bermuda",
     "iso2": "BM",
@@ -11,7 +11,15 @@
         "slug": "bermuda-national-team",
         "name": "Bermuda National Team",
         "hash": "de231568",
-        "code": "BM"
+        "code": "BM",
+        "sizes": {
+          "64": "263fd6c5",
+          "128": "0e867720",
+          "256": "59d3e441",
+          "700": "3fe96f33",
+          "1500": "c5e43478",
+          "3000": "87efbe8b"
+        }
       }
     },
     "clubs": {}

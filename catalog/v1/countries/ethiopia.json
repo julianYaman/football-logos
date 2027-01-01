@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "ethiopia",
     "iso2": "ET",
@@ -11,7 +11,15 @@
         "slug": "ethiopia-national-team",
         "name": "Ethiopia National Team",
         "hash": "c0ba820f",
-        "code": "ET"
+        "code": "ET",
+        "sizes": {
+          "64": "39d67050",
+          "128": "cb7daf14",
+          "256": "32002849",
+          "700": "7d3d90c9",
+          "1500": "8168ad23",
+          "3000": "b3e47180"
+        }
       }
     },
     "clubs": {}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "gibraltar",
     "iso2": "GI",
@@ -11,7 +11,15 @@
         "slug": "gibraltar-national-team",
         "name": "Gibraltar National Team",
         "hash": "f2b89cca",
-        "code": "GI"
+        "code": "GI",
+        "sizes": {
+          "64": "96ed6529",
+          "128": "9ab2b8a3",
+          "256": "bf22d55c",
+          "700": "04d730e5",
+          "1500": "60315d70",
+          "3000": "1a718380"
+        }
       }
     },
     "clubs": {
@@ -19,73 +27,147 @@
         "slug": "college",
         "name": "College",
         "hash": "478954c8",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "3b231bfa",
+          "128": "b2ee1149",
+          "256": "9301c7f1",
+          "700": "7528c79c"
+        }
       },
       "europa": {
         "slug": "europa",
         "name": "Europa",
         "hash": "447a5646",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "a5431870",
+          "128": "952ca38a",
+          "256": "5f3d4784",
+          "700": "e1e42648"
+        }
       },
       "europa-point": {
         "slug": "europa-point",
         "name": "Europa Point",
         "hash": "5c8b3294",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "c3c5799f",
+          "128": "aca133d4",
+          "256": "82b5c5d6",
+          "700": "9d206f52"
+        }
       },
       "glacis": {
         "slug": "glacis",
         "name": "Glacis",
         "hash": "dc3347de",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "9ced53f0",
+          "128": "f88e83ee",
+          "256": "7a54fd48",
+          "700": "38fbf732"
+        }
       },
       "hound-dogs-fc": {
         "slug": "hound-dogs-fc",
         "name": "Hound Dogs FC",
         "hash": "1968f055",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "ab31de5a",
+          "128": "7315e317",
+          "256": "6377f5cf",
+          "700": "d6334f16"
+        }
       },
       "lincoln-red-imps": {
         "slug": "lincoln-red-imps",
         "name": "Lincoln Red Imps",
         "hash": "0ecf17e7",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "62d8791a",
+          "128": "a64d0192",
+          "256": "196512f3",
+          "700": "e1cbec56",
+          "1500": "05f58f59",
+          "3000": "da95a0d3"
+        }
       },
       "lions-gibraltar": {
         "slug": "lions-gibraltar",
         "name": "Lions Gibraltar",
         "hash": "726d1c41",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "21f0e2bc",
+          "128": "6b8a55d8",
+          "256": "9b30344a",
+          "700": "a888cc5f"
+        }
       },
       "lynx": {
         "slug": "lynx",
         "name": "Lynx",
         "hash": "1511ae5b",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "82a62e83",
+          "128": "497a0138",
+          "256": "7f0b2c7d",
+          "700": "562ce51a"
+        }
       },
       "magpies": {
         "slug": "magpies",
         "name": "Magpies",
         "hash": "8da14b1e",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "024354dd",
+          "128": "d19ad4f5",
+          "256": "92fb4a0a",
+          "700": "69e8a2f5"
+        }
       },
       "manchester-62": {
         "slug": "manchester-62",
         "name": "Manchester 62",
         "hash": "5270a310",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "379d0e91",
+          "128": "cefaf1bb",
+          "256": "f16c368f",
+          "700": "53a3f411"
+        }
       },
       "mons-calpe": {
         "slug": "mons-calpe",
         "name": "Mons Calpe",
         "hash": "dd8101a9",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "6c2eab53",
+          "128": "6b3274f4",
+          "256": "4f45416b",
+          "700": "de9cd3a9"
+        }
       },
       "st-joseph-s": {
         "slug": "st-joseph-s",
         "name": "St Joseph&#39;s",
         "hash": "8f73c27a",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "d1a4b0fb",
+          "128": "fc071a3b",
+          "256": "2767b1d3",
+          "700": "9c8d450f"
+        }
       }
     }
   }

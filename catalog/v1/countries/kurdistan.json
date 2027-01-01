@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "kurdistan",
     "iso2": "KUR",
@@ -11,7 +11,15 @@
         "slug": "kurdistan-national-team",
         "name": "Kurdistan National Team",
         "hash": "2b160e71",
-        "code": "KUR"
+        "code": "KUR",
+        "sizes": {
+          "64": "4b6ae9f3",
+          "128": "b15a396f",
+          "256": "53713681",
+          "700": "816b8a8e",
+          "1500": "19a4e580",
+          "3000": "43378ac9"
+        }
       }
     },
     "clubs": {}

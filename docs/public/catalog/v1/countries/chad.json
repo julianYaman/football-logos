@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "chad",
     "iso2": "TD",
@@ -11,7 +11,15 @@
         "slug": "chad-national-team",
         "name": "Chad National Team",
         "hash": "9c890367",
-        "code": "TD"
+        "code": "TD",
+        "sizes": {
+          "64": "9d20c8a9",
+          "128": "149a7371",
+          "256": "c88c747d",
+          "700": "f33f545f",
+          "1500": "0edf66ed",
+          "3000": "dc44de77"
+        }
       }
     },
     "clubs": {}

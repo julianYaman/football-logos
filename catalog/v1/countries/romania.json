@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-11T13:46:16.002Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "romania",
     "iso2": "RO",
@@ -11,12 +11,28 @@
         "slug": "superliga",
         "name": "Superliga",
         "hash": "a99edb29",
-        "code": "RO"
+        "code": "RO",
+        "sizes": {
+          "64": "840dca1d",
+          "128": "6231d2e3",
+          "256": "a0e1790a",
+          "700": "79a0a87b",
+          "1500": "5da8252d",
+          "3000": "9fa952ec"
+        }
       },
       "romania-national-team": {
         "slug": "romania-national-team",
         "name": "Romania National Team",
-        "hash": "4555dc3c"
+        "hash": "4555dc3c",
+        "sizes": {
+          "64": "d4622cf0",
+          "128": "e5c9093a",
+          "256": "0ee2aa31",
+          "700": "2b331536",
+          "1500": "24adedb0",
+          "3000": "d29dfe82"
+        }
       }
     },
     "clubs": {
@@ -24,163 +40,379 @@
         "slug": "arges-pitesti",
         "name": "Argeș Pitești",
         "hash": "52bf060f",
-        "league": "superliga"
+        "league": "superliga",
+        "sizes": {
+          "64": "652e22e7",
+          "128": "b795ba05",
+          "256": "6583c0cd",
+          "700": "10e7844e",
+          "1500": "f3594adb",
+          "3000": "a0302a26"
+        }
       },
       "botosani": {
         "slug": "botosani",
         "name": "Botoşani",
         "hash": "05cce968",
-        "league": "superliga"
+        "league": "superliga",
+        "sizes": {
+          "64": "d72b6d70",
+          "128": "cc1fc7ae",
+          "256": "7eead24f",
+          "700": "a98c327d",
+          "1500": "e6708165",
+          "3000": "695a1c1e"
+        }
       },
       "cfr-cluj": {
         "slug": "cfr-cluj",
         "name": "CFR Cluj",
         "hash": "86802553",
-        "league": "superliga"
+        "league": "superliga",
+        "sizes": {
+          "64": "8f5f8dbf",
+          "128": "f8cbb44a",
+          "256": "a51406a7",
+          "700": "9f7b8a60",
+          "1500": "872cb3c3",
+          "3000": "66994ec8"
+        }
       },
       "csikszereda": {
         "slug": "csikszereda",
         "name": "Csíkszereda",
         "hash": "768c0fe0",
-        "league": "superliga"
+        "league": "superliga",
+        "sizes": {
+          "64": "6c7a8458",
+          "128": "14f42e39",
+          "256": "5fc28079",
+          "700": "b9a628ba",
+          "1500": "f964912c",
+          "3000": "e98793d5"
+        }
       },
       "dinamo-bucuresti": {
         "slug": "dinamo-bucuresti",
         "name": "Dinamo Bucureşti",
         "hash": "11c8242e",
-        "league": "superliga"
+        "league": "superliga",
+        "sizes": {
+          "64": "11e330b6",
+          "128": "4f47f820",
+          "256": "86bfca32",
+          "700": "8fd395bf",
+          "1500": "6ae2aa03",
+          "3000": "64f892d7"
+        }
       },
       "farul-constanta": {
         "slug": "farul-constanta",
         "name": "Farul Constanța",
         "hash": "7ad9e65d",
-        "league": "superliga"
+        "league": "superliga",
+        "sizes": {
+          "64": "f76d11c3",
+          "128": "f0556d3b",
+          "256": "b92b7f94",
+          "700": "2950ecd2",
+          "1500": "51103c20",
+          "3000": "d29704f7"
+        }
       },
       "fcsb": {
         "slug": "fcsb",
         "name": "FC Steaua București",
         "hash": "3c928009",
-        "league": "superliga"
+        "league": "superliga",
+        "sizes": {
+          "64": "067819a4",
+          "128": "f12624be",
+          "256": "8cb78585",
+          "700": "de3bdd93",
+          "1500": "e94ef23e",
+          "3000": "3747950d"
+        }
       },
       "otelul": {
         "slug": "otelul",
         "name": "Oțelul Galați",
         "hash": "0810f923",
-        "league": "superliga"
+        "league": "superliga",
+        "sizes": {
+          "64": "187a82f2",
+          "128": "6e08461f",
+          "256": "de7f07f7",
+          "700": "9445ddc4",
+          "1500": "4a1476e2",
+          "3000": "4c10b149"
+        }
       },
       "petrolul-ploiesti": {
         "slug": "petrolul-ploiesti",
         "name": "Petrolul Ploiești",
         "hash": "f21ab903",
-        "league": "superliga"
+        "league": "superliga",
+        "sizes": {
+          "64": "09ae34b5",
+          "128": "2b4440ff",
+          "256": "787b17c4",
+          "700": "2165f1b7",
+          "1500": "430a0723",
+          "3000": "c8338537"
+        }
       },
       "rapid-bucuresti": {
         "slug": "rapid-bucuresti",
         "name": "Rapid Bucureşti",
         "hash": "bfafca10",
-        "league": "superliga"
+        "league": "superliga",
+        "sizes": {
+          "64": "d4a71192",
+          "128": "6edb6e90",
+          "256": "af9e25af",
+          "700": "0a90bfb2",
+          "1500": "0e0e409c",
+          "3000": "537d9896"
+        }
       },
       "sepsi": {
         "slug": "sepsi",
         "name": "Sepsi",
         "hash": "ad5b78cc",
-        "league": "superliga"
+        "league": "superliga",
+        "sizes": {
+          "64": "164637c4",
+          "128": "7c054f74",
+          "256": "35485099",
+          "700": "e17efb78",
+          "1500": "6efa29d3",
+          "3000": "db66461e"
+        }
       },
       "u-cluj": {
         "slug": "u-cluj",
         "name": "Universitatea Cluj",
         "hash": "50c4dde7",
-        "league": "superliga"
+        "league": "superliga",
+        "sizes": {
+          "64": "ea728b19",
+          "128": "6fa284db",
+          "256": "fa8dbeaa",
+          "700": "a8e9a471",
+          "1500": "68c35678",
+          "3000": "60f032df"
+        }
       },
       "u-craiova": {
         "slug": "u-craiova",
         "name": "Universitatea Craiova",
         "hash": "37f687d9",
-        "league": "superliga"
+        "league": "superliga",
+        "sizes": {
+          "64": "1b75e322",
+          "128": "a34b85d4",
+          "256": "1c69d534",
+          "700": "ffa9872a",
+          "1500": "91d5e80e",
+          "3000": "958a6a18"
+        }
       },
       "uta": {
         "slug": "uta",
         "name": "UTA Arad",
         "hash": "46d8041a",
-        "league": "superliga"
+        "league": "superliga",
+        "sizes": {
+          "64": "20d2e9d2",
+          "128": "906ad69f",
+          "256": "36dca791",
+          "700": "35297897",
+          "1500": "f9350037",
+          "3000": "f12e1770"
+        }
       },
       "voluntari": {
         "slug": "voluntari",
         "name": "Voluntari",
         "hash": "af99472f",
-        "league": "superliga"
+        "league": "superliga",
+        "sizes": {
+          "64": "bee316cd",
+          "128": "dc59a93d",
+          "256": "f659e0ce",
+          "700": "db053951",
+          "1500": "4042acc4",
+          "3000": "08d6ffe3"
+        }
       },
       "corvinul-hunedoara": {
         "slug": "corvinul-hunedoara",
         "name": "Corvinul Hunedoara",
         "hash": "812d99b6",
-        "league": "superliga"
+        "league": "superliga",
+        "sizes": {
+          "64": "33762e95",
+          "128": "71015cc4",
+          "256": "0335fd17",
+          "700": "cf28f5ce",
+          "1500": "ea015dd8",
+          "3000": "61cec2f1"
+        }
       },
       "chindia-targoviste": {
         "slug": "chindia-targoviste",
         "name": "Chindia Targoviste",
         "hash": "ac2c2c4c",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "48a9e2ec",
+          "128": "edf1cdeb",
+          "256": "17290f93",
+          "700": "bf4699d6",
+          "1500": "bf43227b",
+          "3000": "f2b0f626"
+        }
       },
       "concordia": {
         "slug": "concordia",
         "name": "Concordia",
         "hash": "14b82d1f",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "6d2ed679",
+          "128": "9b670ff5",
+          "256": "897c8832",
+          "700": "11ce6344",
+          "1500": "52f7c067",
+          "3000": "da5eb592"
+        }
       },
       "dunarea-calarasi": {
         "slug": "dunarea-calarasi",
         "name": "Dunărea Călărași",
         "hash": "b639e325",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "d405ea4b",
+          "128": "633cbb83",
+          "256": "969585d3",
+          "700": "38b75cff",
+          "1500": "3ea44a98",
+          "3000": "b5d5e0ed"
+        }
       },
       "hermannstadt": {
         "slug": "hermannstadt",
         "name": "Hermannstadt",
         "hash": "b75ac40a",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "328393b3",
+          "128": "3f561a5a",
+          "256": "0b1778af",
+          "700": "1349612c",
+          "1500": "8ee93238",
+          "3000": "0b15e5b5"
+        }
       },
       "metaloglobus": {
         "slug": "metaloglobus",
         "name": "Metaloglobus",
         "hash": "896cda54",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "88a0f1f4",
+          "128": "d39d52e8",
+          "256": "f9bf6239",
+          "700": "f34eafdf",
+          "1500": "77ff7c9d",
+          "3000": "e42043aa"
+        }
       },
       "poli-iasi": {
         "slug": "poli-iasi",
         "name": "Politehnica Iași",
         "hash": "9f41ecfa",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "7d4316c2",
+          "128": "2563a900",
+          "256": "a7f97297",
+          "700": "25a127a9",
+          "1500": "adbfafc9",
+          "3000": "c4d13de9"
+        }
       },
       "u-1948": {
         "slug": "u-1948",
         "name": "U Craiova 1948",
         "hash": "d86ab428",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "8c68b209",
+          "128": "eecd7207",
+          "256": "a6e2878f",
+          "700": "7be7cb8e",
+          "1500": "a7b2c24e",
+          "3000": "90673c0d"
+        }
       },
       "unirea-slobozia": {
         "slug": "unirea-slobozia",
         "name": "Unirea Slobozia",
         "hash": "01523424",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "63c3b042",
+          "128": "66f49c7e",
+          "256": "6985d200",
+          "700": "47c42796",
+          "1500": "26598a5f",
+          "3000": "274cfc7a"
+        }
       },
       "fc-ariesul-turda": {
         "slug": "fc-ariesul-turda",
         "league": "superliga",
         "name": "FC Arieșul Turda",
-        "hash": "a198842c"
+        "hash": "a198842c",
+        "sizes": {
+          "64": "af19154d",
+          "128": "e055d1e9",
+          "256": "8c0d6024",
+          "700": "557d6275",
+          "1500": "fb89999a",
+          "3000": "9ab68a73"
+        }
       },
       "csa-steaua-bucuresti": {
         "slug": "csa-steaua-bucuresti",
         "league": "superliga",
         "name": "CSA Steaua București",
-        "hash": "f59d5e73"
+        "hash": "f59d5e73",
+        "sizes": {
+          "64": "4c8012d2",
+          "128": "0d3bbf9b",
+          "256": "ee8c43ab",
+          "700": "74c4078c",
+          "1500": "8672bc81",
+          "3000": "8893b2d9"
+        }
       },
       "cetatea-suceava": {
         "slug": "cetatea-suceava",
         "league": "superliga",
         "name": "Cetatea Suceava",
-        "hash": "abfc4e82"
+        "hash": "abfc4e82",
+        "sizes": {
+          "64": "2dabebbe",
+          "128": "4a40ea21",
+          "256": "29ee62fb",
+          "700": "f1ad4046",
+          "1500": "4237a124",
+          "3000": "b9686243"
+        }
       },
       "inter-sibiu": {
         "slug": "inter-sibiu",
@@ -192,13 +424,29 @@
         "slug": "fc-bacau",
         "league": "superliga",
         "name": "FC Bacău",
-        "hash": "2c569bb0"
+        "hash": "2c569bb0",
+        "sizes": {
+          "64": "ee4a907e",
+          "128": "fd953171",
+          "256": "1a918d69",
+          "700": "a51fbd26",
+          "1500": "5045f5e8",
+          "3000": "b9044b58"
+        }
       },
       "sportul-studentesc": {
         "slug": "sportul-studentesc",
         "league": "superliga",
         "name": "Sportul Studențesc",
-        "hash": "87d9806e"
+        "hash": "87d9806e",
+        "sizes": {
+          "64": "f0f6936f",
+          "128": "277c29a1",
+          "256": "cdd22d39",
+          "700": "77510804",
+          "1500": "e4acf669",
+          "3000": "569e340d"
+        }
       }
     }
   }

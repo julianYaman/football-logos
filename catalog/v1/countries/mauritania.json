@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T18:48:37.429Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "mauritania",
     "iso2": "MR",
@@ -11,7 +11,15 @@
         "slug": "mauritania-national-team",
         "name": "Mauritania National Team",
         "hash": "5066299f",
-        "code": "MR"
+        "code": "MR",
+        "sizes": {
+          "64": "39bbb5c4",
+          "128": "14097915",
+          "256": "89995039",
+          "700": "c02e9db2",
+          "1500": "7c51770c",
+          "3000": "9a4a3e11"
+        }
       }
     },
     "clubs": {
@@ -19,13 +27,29 @@
         "slug": "fc-nouadhibou",
         "league": "mauritania-national-team",
         "name": "FC Nouadhibou",
-        "hash": "b90ba5c2"
+        "hash": "b90ba5c2",
+        "sizes": {
+          "64": "24dd15b1",
+          "128": "ff3a1a0f",
+          "256": "a6aac5c7",
+          "700": "a1b147fc",
+          "1500": "7fa2e578",
+          "3000": "7ce6eea0"
+        }
       },
       "as-douanes": {
         "slug": "as-douanes",
         "league": "mauritania-national-team",
         "name": "AS Douanes",
-        "hash": "121ab8e7"
+        "hash": "121ab8e7",
+        "sizes": {
+          "64": "54d3adeb",
+          "128": "eef013ec",
+          "256": "a0651c50",
+          "700": "cd955960",
+          "1500": "deadc607",
+          "3000": "20decdae"
+        }
       }
     }
   }

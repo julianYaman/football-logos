@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "grenada",
     "iso2": "GD",
@@ -11,7 +11,15 @@
         "slug": "grenada-national-team",
         "name": "Grenada National Team",
         "hash": "2abedac0",
-        "code": "GD"
+        "code": "GD",
+        "sizes": {
+          "64": "fa3e47f8",
+          "128": "fa02c164",
+          "256": "f25ccee6",
+          "700": "9175d096",
+          "1500": "e9a7ce95",
+          "3000": "015f7993"
+        }
       }
     },
     "clubs": {}

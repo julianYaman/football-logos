@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-23T17:39:20.607Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "dominican-republic",
     "iso2": "DO",
@@ -11,7 +11,15 @@
         "slug": "dominican-republic-national-team",
         "name": "Dominican Republic National Team",
         "hash": "d941cbd1",
-        "code": "DO"
+        "code": "DO",
+        "sizes": {
+          "64": "62ed0f16",
+          "128": "14f39906",
+          "256": "3556680f",
+          "700": "67276647",
+          "1500": "d96fcba8",
+          "3000": "6e02ef04"
+        }
       },
       "liga-dominicana-de-futbol": {
         "slug": "liga-dominicana-de-futbol",
@@ -24,13 +32,29 @@
         "slug": "atletico-vega-real",
         "league": "dominican-republic-national-team",
         "name": "Atlético Vega Real",
-        "hash": "a4559825"
+        "hash": "a4559825",
+        "sizes": {
+          "64": "5590d461",
+          "128": "add885d5",
+          "256": "10283700",
+          "700": "b196ae3f",
+          "1500": "6bed972f",
+          "3000": "5e2e1ce5"
+        }
       },
       "cibao-fc": {
         "slug": "cibao-fc",
         "league": "dominican-republic-national-team",
         "name": "Cibao FC",
-        "hash": "e4389a6b"
+        "hash": "e4389a6b",
+        "sizes": {
+          "64": "315fd78b",
+          "128": "b38829ae",
+          "256": "69c30e1b",
+          "700": "18a55fe8",
+          "1500": "bb6929e0",
+          "3000": "c53ff347"
+        }
       },
       "jarabacoa-fc": {
         "slug": "jarabacoa-fc",
@@ -42,7 +66,15 @@
         "slug": "o-m-fc",
         "league": "dominican-republic-national-team",
         "name": "O&amp;M FC",
-        "hash": "2dbcb59c"
+        "hash": "2dbcb59c",
+        "sizes": {
+          "64": "ae9d99ad",
+          "128": "7b9afcd1",
+          "256": "2331d95c",
+          "700": "ca30ffe7",
+          "1500": "6327880a",
+          "3000": "73158e00"
+        }
       }
     }
   }

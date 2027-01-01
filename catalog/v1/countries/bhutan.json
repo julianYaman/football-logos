@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "bhutan",
     "iso2": "BT",
@@ -11,7 +11,15 @@
         "slug": "bhutan-national-team",
         "name": "Bhutan National Team",
         "hash": "2e83465d",
-        "code": "BT"
+        "code": "BT",
+        "sizes": {
+          "64": "31ee05dd",
+          "128": "571e09ac",
+          "256": "6616bce7",
+          "700": "04eca088",
+          "1500": "a907d6ff",
+          "3000": "3dd1abc7"
+        }
       }
     },
     "clubs": {}

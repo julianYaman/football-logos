@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "sri-lanka",
     "iso2": "LK",
@@ -11,7 +11,15 @@
         "slug": "sri-lanka-national-team",
         "name": "Sri Lanka National Team",
         "hash": "7ff4b01f",
-        "code": "LK"
+        "code": "LK",
+        "sizes": {
+          "64": "12b6a1f0",
+          "128": "a7115afc",
+          "256": "8638e83e",
+          "700": "1a1b8d2a",
+          "1500": "a4b9c988",
+          "3000": "4f96c4e2"
+        }
       }
     },
     "clubs": {}

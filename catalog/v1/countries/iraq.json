@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-20T07:45:35.461Z",
+  "generatedAt": "2027-01-01T16:13:10.241Z",
   "country": {
     "slug": "iraq",
     "iso2": "IQ",
@@ -11,12 +11,28 @@
         "slug": "iraq-stars-league",
         "name": "Iraq Stars League",
         "hash": "40518707",
-        "code": "IQ"
+        "code": "IQ",
+        "sizes": {
+          "64": "a1202abd",
+          "128": "86c3aa3b",
+          "256": "a0a21fa6",
+          "700": "70b63e53",
+          "1500": "3ece812e",
+          "3000": "ef1ab136"
+        }
       },
       "iraq-national-team": {
         "slug": "iraq-national-team",
         "name": "Iraq National Team",
-        "hash": "c6540c39"
+        "hash": "c6540c39",
+        "sizes": {
+          "64": "9ed55871",
+          "128": "9dbad28b",
+          "256": "ddab9615",
+          "700": "ae06ca71",
+          "1500": "6fe407bc",
+          "3000": "b467c6b9"
+        }
       }
     },
     "clubs": {
@@ -24,91 +40,211 @@
         "slug": "al-quwa-al-jawiya",
         "name": "Al-Quwa Al-Jawiya",
         "hash": "12d186a2",
-        "league": "iraq-stars-league"
+        "league": "iraq-stars-league",
+        "sizes": {
+          "64": "1aaa20fa",
+          "128": "cfa4e4a0",
+          "256": "8e85f7fd",
+          "700": "796979fe",
+          "1500": "76fe6f75",
+          "3000": "4c9a72ac"
+        }
       },
       "al-shorta": {
         "slug": "al-shorta",
         "name": "Al-Shorta",
         "hash": "6dc54934",
-        "league": "iraq-stars-league"
+        "league": "iraq-stars-league",
+        "sizes": {
+          "64": "8c8ea835",
+          "128": "1e157ec8",
+          "256": "6575c78f",
+          "700": "122ee5b9",
+          "1500": "4f19020b",
+          "3000": "becfb13f"
+        }
       },
       "erbil-sc": {
         "slug": "erbil-sc",
         "name": "Erbil SC",
         "hash": "f64af79c",
-        "league": "iraq-stars-league"
+        "league": "iraq-stars-league",
+        "sizes": {
+          "64": "a923b08b",
+          "128": "cb36454b",
+          "256": "cac73e74",
+          "700": "41859a9f",
+          "1500": "201464c0",
+          "3000": "0df63859"
+        }
       },
       "al-zawraa": {
         "slug": "al-zawraa",
         "name": "Al-Zawraa SC",
         "hash": "0f9a7968",
-        "league": "iraq-stars-league"
+        "league": "iraq-stars-league",
+        "sizes": {
+          "64": "9802e679",
+          "128": "c55d5e95",
+          "256": "3f206a52",
+          "700": "5145d95b",
+          "1500": "b8e4244f",
+          "3000": "53cfae59"
+        }
       },
       "al-talaba": {
         "slug": "al-talaba",
         "name": "Al-Talaba SC",
         "hash": "65890aa8",
-        "league": "iraq-stars-league"
+        "league": "iraq-stars-league",
+        "sizes": {
+          "64": "de04deb0",
+          "128": "e796c98a",
+          "256": "6163bcba",
+          "700": "399896d3",
+          "1500": "479e9975",
+          "3000": "253723f0"
+        }
       },
       "al-karma": {
         "slug": "al-karma",
         "name": "Al-Karma SC",
         "hash": "66b5f0ec",
-        "league": "iraq-stars-league"
+        "league": "iraq-stars-league",
+        "sizes": {
+          "64": "5afa5c52",
+          "128": "f87f552b",
+          "256": "6b4b715e",
+          "700": "890af7cc",
+          "1500": "1da348de",
+          "3000": "d3cb94c7"
+        }
       },
       "al-karkh": {
         "slug": "al-karkh",
         "name": "Al-Karkh SC",
         "hash": "acd23374",
-        "league": "iraq-stars-league"
+        "league": "iraq-stars-league",
+        "sizes": {
+          "64": "408f64f7",
+          "128": "b6174c4b",
+          "256": "f69a62e7",
+          "700": "d3e0b556",
+          "1500": "b97dddb8",
+          "3000": "2e2b54f4"
+        }
       },
       "newroz-sc": {
         "slug": "newroz-sc",
         "name": "Newroz SC",
         "hash": "5067d91f",
-        "league": "iraq-stars-league"
+        "league": "iraq-stars-league",
+        "sizes": {
+          "64": "94aec82c",
+          "128": "c759b5dd",
+          "256": "d24096be",
+          "700": "a9e57c99",
+          "1500": "a41710ec",
+          "3000": "a0829238"
+        }
       },
       "zakho-sc": {
         "slug": "zakho-sc",
         "name": "Zakho SC",
         "hash": "8de0705e",
-        "league": "iraq-stars-league"
+        "league": "iraq-stars-league",
+        "sizes": {
+          "64": "b6d483e4",
+          "128": "1b668287",
+          "256": "9b881fc8",
+          "700": "d2378ad5",
+          "1500": "c6d941c5",
+          "3000": "654c8d0d"
+        }
       },
       "duhok-sc": {
         "slug": "duhok-sc",
         "name": "Duhok SC",
         "hash": "e5053b23",
-        "league": "iraq-stars-league"
+        "league": "iraq-stars-league",
+        "sizes": {
+          "64": "8f882412",
+          "128": "4fc3ece5",
+          "256": "8f9a9ee1",
+          "700": "cacdd1ba",
+          "1500": "ea224ba6",
+          "3000": "5bffb705"
+        }
       },
       "diyala-sc": {
         "slug": "diyala-sc",
         "name": "Diyala SC",
         "hash": "8665d2d2",
-        "league": "iraq-stars-league"
+        "league": "iraq-stars-league",
+        "sizes": {
+          "64": "d9f07447",
+          "128": "640e1b8b",
+          "256": "5afc98ab",
+          "700": "753c2d5f",
+          "1500": "59d4d855",
+          "3000": "5f907280"
+        }
       },
       "al-naft": {
         "slug": "al-naft",
         "name": "Al-Naft SC",
         "hash": "b5d9d2a2",
-        "league": "iraq-stars-league"
+        "league": "iraq-stars-league",
+        "sizes": {
+          "64": "ac9312e5",
+          "128": "78bda31b",
+          "256": "e11ad56e",
+          "700": "3fab37ad",
+          "1500": "294c81b0",
+          "3000": "1398f59e"
+        }
       },
       "al-mosul": {
         "slug": "al-mosul",
         "name": "Al-Mosul SC",
         "hash": "5e2ebc8b",
-        "league": "iraq-stars-league"
+        "league": "iraq-stars-league",
+        "sizes": {
+          "64": "f4d6ecd5",
+          "128": "8e9a5204",
+          "256": "0c552c12",
+          "700": "c5d8332b",
+          "1500": "fde63c2a",
+          "3000": "cb85dc80"
+        }
       },
       "al-gharraf": {
         "slug": "al-gharraf",
         "name": "Al-Gharraf SC",
         "hash": "ce6122c0",
-        "league": "iraq-stars-league"
+        "league": "iraq-stars-league",
+        "sizes": {
+          "64": "25f66975",
+          "128": "b680fd58",
+          "256": "f7476abf",
+          "700": "d6d3b925",
+          "1500": "f89e8b71",
+          "3000": "e1fa5ffb"
+        }
       },
       "naft-maysan": {
         "slug": "naft-maysan",
         "name": "Naft Maysan SC",
         "hash": "f52438e0",
-        "league": "iraq-stars-league"
+        "league": "iraq-stars-league",
+        "sizes": {
+          "64": "c40300e7",
+          "128": "011f0414",
+          "256": "4a29172d",
+          "700": "a353c991",
+          "1500": "faf9f280",
+          "3000": "e2e6c021"
+        }
       },
       "al-minaa": {
         "slug": "al-minaa",
@@ -120,43 +256,99 @@
         "slug": "al-kahrabaa",
         "name": "Al-Kahrabaa SC",
         "hash": "c4178c80",
-        "league": "iraq-stars-league"
+        "league": "iraq-stars-league",
+        "sizes": {
+          "64": "783dc22d",
+          "128": "323e3a1d",
+          "256": "6be63c5e",
+          "700": "ab54bc97",
+          "1500": "50c9edb3",
+          "3000": "476d5d77"
+        }
       },
       "ghaz-al-shamal": {
         "slug": "ghaz-al-shamal",
         "name": "Ghaz Al-Shamal",
         "hash": "ed3dcff6",
-        "league": "iraq-stars-league"
+        "league": "iraq-stars-league",
+        "sizes": {
+          "64": "a05df329",
+          "128": "74c7a238",
+          "256": "70259b6d",
+          "700": "0778cb89",
+          "1500": "4dccacf1",
+          "3000": "62ca82fd"
+        }
       },
       "al-jolan": {
         "slug": "al-jolan",
         "name": "Al-Jolan SC",
         "hash": "4337e33a",
-        "league": "iraq-stars-league"
+        "league": "iraq-stars-league",
+        "sizes": {
+          "64": "5801a60c",
+          "128": "93b1767c",
+          "256": "5b63c92f",
+          "700": "2aec80ad",
+          "1500": "af47d61b",
+          "3000": "683a57d0"
+        }
       },
       "karbala-sc": {
         "slug": "karbala-sc",
         "name": "Karbala SC",
         "hash": "65e58209",
-        "league": "iraq-stars-league"
+        "league": "iraq-stars-league",
+        "sizes": {
+          "64": "ec407d1a",
+          "128": "83959806",
+          "256": "a899e85a",
+          "700": "790ce51f",
+          "1500": "70317b3e",
+          "3000": "a4e738ad"
+        }
       },
       "amanat-baghdad": {
         "slug": "amanat-baghdad",
         "name": "Amanat Baghdad SC",
         "hash": "20d99c14",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "5c96428f",
+          "128": "d86ed541",
+          "256": "7c4f724c",
+          "700": "fd4daccf",
+          "1500": "6fd83adc",
+          "3000": "f775047b"
+        }
       },
       "al-najaf": {
         "slug": "al-najaf",
         "name": "Al-Najaf SC",
         "hash": "a25998ec",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "7f36bba4",
+          "128": "347a7963",
+          "256": "f404290f",
+          "700": "74fc1c0b",
+          "1500": "aaaec2ad",
+          "3000": "aebae5bf"
+        }
       },
       "al-qasim": {
         "slug": "al-qasim",
         "name": "Al-Qasim SC",
         "hash": "cc37a8b6",
-        "league": ""
+        "league": "",
+        "sizes": {
+          "64": "1307394f",
+          "128": "c6623cd6",
+          "256": "95e96017",
+          "700": "92d98de1",
+          "1500": "07999122",
+          "3000": "fbf635d7"
+        }
       }
     }
   }
