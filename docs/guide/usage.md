@@ -131,3 +131,9 @@ See [that page](/guide/functions/start-catalog-refresh) for how to implement it 
 The `src` is a content-hashed PNG, so browsers can reuse it across page loads. `FootballLogo` sets `width`, `height`, `decoding="async"`, and `loading="lazy"` by default.
 
 Color variants (`black` / `white`) can come later as a `variant` prop, next to CSS `style`.
+
+## Image failures
+
+FootballLogo shows the same fallback for an unknown logo and a failed PNG request. Changing the resolved URL gives the new image a fresh attempt. Resizing the displayed image alone keeps the fallback visible.
+
+React accepts `fallback` (including `null`) and `onError`. Vue and Svelte expose a named `fallback` slot and support `@error` and `onerror` respectively. Astro uses its default slot. Its small client script replaces failed images, including failures before page initialization. With JavaScript disabled, the browser displays native alt text for failed requests.
