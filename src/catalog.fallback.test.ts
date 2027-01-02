@@ -41,6 +41,14 @@ describe("seeded catalog", () => {
     }
   });
 
+  it("uses the configured catalog base for both SVG and PNG", () => {
+    const logo = resolveFootballLogo({ country: "spain", club: "barcelona" }, {
+      ...catalog, assetBase: "https://example.org/logos",
+    });
+    expect(logo.url).toMatch(/^https:\/\/example\.org\/logos\/spain\/barcelona\.[a-f0-9]+\.svg$/);
+    expect(logo.fallbackUrl).toContain("https://example.org/logos/spain/512x512/barcelona.");
+  });
+
   it("resolves a league badge from country only", () => {
     const logo = resolveFootballLogo({ country: "DE" }, catalog);
     expect(logo.kind).toBe("league");

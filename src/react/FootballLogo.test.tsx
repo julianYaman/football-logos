@@ -8,7 +8,7 @@ describe("FootballLogo (React)", () => {
       <FootballLogo country="germany" club="bayern-munchen" size={48} />,
     );
     expect(html).toContain(
-      "https://images.football-logos.cc/germany/bayern-munchen.",
+      "https://assets.football-logos.cc/logos/germany/bayern-munchen.",
     );
     expect(html).toContain('loading="lazy"');
     expect(html).toContain('width="48"');

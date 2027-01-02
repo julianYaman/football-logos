@@ -10,7 +10,7 @@ afterEach(() => vi.unstubAllGlobals());
 describe("PNG sources", () => {
   it("selects SVG and keeps the requested PNG size for fallback", () => {
     const record = resolveFootballLogo({ ...input, sourceSize: 128 });
-    expect(record.url).toBe(`https://images.football-logos.cc/germany/bayern-munchen.${record.hash}.svg`);
+    expect(record.url).toBe(`https://assets.football-logos.cc/logos/germany/bayern-munchen.${record.hash}.svg`);
     expect(record.fallbackUrl).toContain("/128x128/bayern-munchen.");
     expect(resolveFootballLogo({ country: "DE", sourceSize: 256 }).fallbackUrl).toContain("/256x256/bundesliga.");
     expect(getFootballLogoUrl(input)).toBe(record.url);

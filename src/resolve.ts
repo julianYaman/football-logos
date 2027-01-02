@@ -210,7 +210,7 @@ function withUrl(
   return {
     ...record,
     hash: asset.svgHash,
-    url: `${input.assetBase ?? "https://images.football-logos.cc"}/${record.country}/${slug}.${asset.svgHash}.svg`,
+    url: `${base}/${record.country}/${slug}.${asset.svgHash}.svg`,
     fallbackUrl: png,
   };
 }

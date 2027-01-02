@@ -1,6 +1,6 @@
 # Image does not show up
 
-The SVG host can return HTTP 403. FootballLogo automatically retries the PNG. If you use a URL directly, handle `fallbackUrl` from `resolveFootballLogo()` in your image error listener. Allow both `images.football-logos.cc` and `assets.football-logos.cc` in your image policy.
+The SVG host can return HTTP 403. FootballLogo automatically retries the PNG. If you use a URL directly, handle `fallbackUrl` from `resolveFootballLogo()` in your image error listener. Allow `assets.football-logos.cc` in your image policy.
 
 Another possible cause is an **outdated catalog**. This package stores hashes for the current football-logos.cc SVG and PNG URLs. When a logo is replaced on that site, an old hash 404s.
 
