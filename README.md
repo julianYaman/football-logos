@@ -18,6 +18,19 @@ npm install football-logos
 
 React, Vue, Svelte, and Astro are optional peer dependencies. Install only the framework you use.
 
+## Load one country on demand
+
+The same package includes a lightweight resolver at `football-logos/lite`. Use it to keep the full catalog out of your application bundle.
+
+```ts
+import { createResolver, loadCatalog } from "football-logos/lite";
+
+const logos = createResolver(await loadCatalog({ country: "DE" }));
+const url = logos.getFootballLogoUrl({ country: "DE", club: "bayern-munchen" });
+```
+
+You can also pass your own catalog to `createResolver` for offline lookups. The root entry and framework wrappers still include the fallback catalog.
+
 ## Contributing
 
 ```bash

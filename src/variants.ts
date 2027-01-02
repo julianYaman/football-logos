@@ -30,3 +30,9 @@ export function parseVariants(html: string, pagePath: string, slug: string): Log
   }
   throw new LogoResolveError("NOT_FOUND", `No variant metadata for ${pagePath}`);
 }
+
+export async function fetchVariants(pagePath: string, slug: string) {
+  const response = await fetch("https://football-logos.cc" + pagePath);
+  if (!response.ok) throw new Error(`Could not load ${pagePath} (HTTP ${response.status})`);
+  return parseVariants(await response.text(), pagePath, slug);
+}
