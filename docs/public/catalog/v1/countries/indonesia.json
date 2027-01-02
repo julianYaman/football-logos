@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "indonesia",
     "iso2": "ID",
@@ -11,7 +11,8 @@
         "slug": "indonesian-super-league",
         "name": "Indonesian Super League",
         "hash": "8f0de64e",
-        "code": "ID"
+        "code": "ID",
+        "svgHash": "4aab6987"
       },
       "pegadaian-championship": {
         "slug": "pegadaian-championship",
@@ -24,12 +25,14 @@
           "700": "55f92c4f",
           "1500": "b149b855",
           "3000": "f81e16d4"
-        }
+        },
+        "svgHash": "4d1413cb"
       },
       "indonesia-national-team": {
         "slug": "indonesia-national-team",
         "name": "Indonesia National Team",
-        "hash": "8126e8bb"
+        "hash": "8126e8bb",
+        "svgHash": "a3753357"
       },
       "liga-nusantara": {
         "slug": "liga-nusantara",
@@ -42,7 +45,8 @@
           "700": "86f45034",
           "1500": "900f5cef",
           "3000": "699ea86b"
-        }
+        },
+        "svgHash": "48517884"
       }
     },
     "clubs": {
@@ -58,7 +62,8 @@
           "700": "79b86d24",
           "1500": "e5a07564",
           "3000": "7858d405"
-        }
+        },
+        "svgHash": "0392e1b5"
       },
       "persija-jakarta": {
         "slug": "persija-jakarta",
@@ -72,7 +77,8 @@
           "700": "5bd729c7",
           "1500": "73fb8695",
           "3000": "8188f323"
-        }
+        },
+        "svgHash": "603fe39d"
       },
       "malut-united": {
         "slug": "malut-united",
@@ -86,13 +92,15 @@
           "700": "f82b4525",
           "1500": "b7bba7b5",
           "3000": "45f5938e"
-        }
+        },
+        "svgHash": "43ae00ce"
       },
       "persib-bandung": {
         "slug": "persib-bandung",
         "name": "Persib Bandung",
         "hash": "bd49112e",
-        "league": "indonesian-super-league"
+        "league": "indonesian-super-league",
+        "svgHash": "76b1539d"
       },
       "persita-tangerang": {
         "slug": "persita-tangerang",
@@ -106,7 +114,8 @@
           "700": "b693c383",
           "1500": "c8817467",
           "3000": "09939496"
-        }
+        },
+        "svgHash": "7854274d"
       },
       "psim-yogyakarta": {
         "slug": "psim-yogyakarta",
@@ -120,7 +129,8 @@
           "700": "5a9f0c04",
           "1500": "0a51475e",
           "3000": "ca605a5f"
-        }
+        },
+        "svgHash": "6814481f"
       },
       "bhayangkara-presisi-lampung": {
         "slug": "bhayangkara-presisi-lampung",
@@ -134,7 +144,8 @@
           "700": "70255624",
           "1500": "6f0387ff",
           "3000": "448b2e06"
-        }
+        },
+        "svgHash": "cf1e1070"
       },
       "arema-fc": {
         "slug": "arema-fc",
@@ -148,7 +159,8 @@
           "700": "36f032c3",
           "1500": "6d511a89",
           "3000": "8fb239ce"
-        }
+        },
+        "svgHash": "73f41136"
       },
       "persebaya-surabaya": {
         "slug": "persebaya-surabaya",
@@ -162,7 +174,8 @@
           "700": "f3160d98",
           "1500": "fefc8ba5",
           "3000": "d8c1b452"
-        }
+        },
+        "svgHash": "7124055a"
       },
       "bali-united": {
         "slug": "bali-united",
@@ -176,7 +189,8 @@
           "700": "9ebfb9b6",
           "1500": "a6536e9b",
           "3000": "83be5e32"
-        }
+        },
+        "svgHash": "506c4609"
       },
       "persik-kediri": {
         "slug": "persik-kediri",
@@ -190,7 +204,8 @@
           "700": "2ad404ad",
           "1500": "317a060e",
           "3000": "6fad3723"
-        }
+        },
+        "svgHash": "a59a2477"
       },
       "madura-united": {
         "slug": "madura-united",
@@ -204,7 +219,8 @@
           "700": "cfb01dd2",
           "1500": "8d5acc04",
           "3000": "d3287779"
-        }
+        },
+        "svgHash": "abb0ab8c"
       },
       "dewa-united": {
         "slug": "dewa-united",
@@ -218,7 +234,8 @@
           "700": "a60b9dd7",
           "1500": "22d7f226",
           "3000": "431a807d"
-        }
+        },
+        "svgHash": "fccba6ad"
       },
       "psm-makassar": {
         "slug": "psm-makassar",
@@ -232,7 +249,8 @@
           "700": "58f5aae1",
           "1500": "c75ea5a5",
           "3000": "4e538acb"
-        }
+        },
+        "svgHash": "157b5437"
       },
       "persijap-jepara": {
         "slug": "persijap-jepara",
@@ -246,7 +264,8 @@
           "700": "cb571d81",
           "1500": "d8fb54cf",
           "3000": "fca2a787"
-        }
+        },
+        "svgHash": "92bfe7cd"
       },
       "pss-sleman": {
         "slug": "pss-sleman",
@@ -260,7 +279,8 @@
           "700": "86293b6a",
           "1500": "e3a4a3b5",
           "3000": "3ce434ae"
-        }
+        },
+        "svgHash": "ceda80b7"
       },
       "pskc-cimahi": {
         "slug": "pskc-cimahi",
@@ -274,7 +294,8 @@
           "700": "9ac7f58b",
           "1500": "233061d7",
           "3000": "736edaa9"
-        }
+        },
+        "svgHash": "52772e11"
       },
       "isenmulang-kalteng": {
         "slug": "isenmulang-kalteng",
@@ -288,7 +309,8 @@
           "700": "4e291800",
           "1500": "72e332f6",
           "3000": "304621f6"
-        }
+        },
+        "svgHash": "2e4ab219"
       },
       "psbs-biak": {
         "slug": "psbs-biak",
@@ -302,7 +324,8 @@
           "700": "b9a657e0",
           "1500": "c5fcfdc6",
           "3000": "975336f2"
-        }
+        },
+        "svgHash": "85af5412"
       },
       "persis-solo": {
         "slug": "persis-solo",
@@ -316,7 +339,8 @@
           "700": "633466eb",
           "1500": "e35ffdbc",
           "3000": "72e605d3"
-        }
+        },
+        "svgHash": "a2f13a25"
       },
       "semen-padang": {
         "slug": "semen-padang",
@@ -330,7 +354,8 @@
           "700": "b87e0318",
           "1500": "b0a504ed",
           "3000": "d1221379"
-        }
+        },
+        "svgHash": "a924c8e0"
       },
       "adhyaksa-fc-banten": {
         "slug": "adhyaksa-fc-banten",
@@ -344,7 +369,8 @@
           "700": "701a93a7",
           "1500": "c2865be1",
           "3000": "bd6fa89f"
-        }
+        },
+        "svgHash": "979dbc25"
       },
       "sumsel-united-fc": {
         "slug": "sumsel-united-fc",
@@ -358,7 +384,8 @@
           "700": "6448261e",
           "1500": "0f73c2e1",
           "3000": "f9170652"
-        }
+        },
+        "svgHash": "e5d63e2a"
       },
       "persiraja-banda-aceh": {
         "slug": "persiraja-banda-aceh",
@@ -372,7 +399,8 @@
           "700": "1f2cd9cd",
           "1500": "815798ed",
           "3000": "7adad8fc"
-        }
+        },
+        "svgHash": "caaad785"
       },
       "psps-pekanbaru": {
         "slug": "psps-pekanbaru",
@@ -386,7 +414,8 @@
           "700": "4695a88d",
           "1500": "63b7db94",
           "3000": "2a9d490f"
-        }
+        },
+        "svgHash": "2863356a"
       },
       "psms-medan": {
         "slug": "psms-medan",
@@ -400,7 +429,8 @@
           "700": "b691829d",
           "1500": "f7cfae3a",
           "3000": "6a24fe3f"
-        }
+        },
+        "svgHash": "7744cbd3"
       },
       "persikad-depok": {
         "slug": "persikad-depok",
@@ -414,7 +444,8 @@
           "700": "a7987844",
           "1500": "89b37336",
           "3000": "82daab3f"
-        }
+        },
+        "svgHash": "aa0411e2"
       },
       "persipura-jayapura": {
         "slug": "persipura-jayapura",
@@ -428,7 +459,8 @@
           "700": "656d5c4b",
           "1500": "88161d8e",
           "3000": "19b203b6"
-        }
+        },
+        "svgHash": "1ef94dc2"
       },
       "barito-putera": {
         "slug": "barito-putera",
@@ -442,7 +474,8 @@
           "700": "b5121f5f",
           "1500": "eb4d6cd0",
           "3000": "4a579ae2"
-        }
+        },
+        "svgHash": "ca176a85"
       },
       "kendal-tornado": {
         "slug": "kendal-tornado",
@@ -456,7 +489,8 @@
           "700": "c1e5f0df",
           "1500": "70d136cf",
           "3000": "1174bcec"
-        }
+        },
+        "svgHash": "2f95d4ce"
       },
       "deltras-sidoarjo": {
         "slug": "deltras-sidoarjo",
@@ -470,7 +504,8 @@
           "700": "bd076c06",
           "1500": "5d441f1a",
           "3000": "6a4b7bac"
-        }
+        },
+        "svgHash": "68205d41"
       },
       "persela-lamongan": {
         "slug": "persela-lamongan",
@@ -484,7 +519,8 @@
           "700": "05b99e0b",
           "1500": "e792342b",
           "3000": "0ce53692"
-        }
+        },
+        "svgHash": "07120ac9"
       },
       "persiku-kudus": {
         "slug": "persiku-kudus",
@@ -498,7 +534,8 @@
           "700": "8d9f9f8d",
           "1500": "2e9c4f67",
           "3000": "443d658b"
-        }
+        },
+        "svgHash": "efbe46cb"
       },
       "psis-semarang": {
         "slug": "psis-semarang",
@@ -512,7 +549,8 @@
           "700": "8a2ee32e",
           "1500": "50c7e042",
           "3000": "05dac050"
-        }
+        },
+        "svgHash": "f1075013"
       },
       "persiba-balikpapan": {
         "slug": "persiba-balikpapan",
@@ -526,7 +564,8 @@
           "700": "cbf970a0",
           "1500": "71294374",
           "3000": "dcb59944"
-        }
+        },
+        "svgHash": "c24c98d7"
       },
       "de-red-fc": {
         "slug": "de-red-fc",
@@ -540,7 +579,8 @@
           "700": "0fdaaf33",
           "1500": "afa9b44e",
           "3000": "23084988"
-        }
+        },
+        "svgHash": "a218205c"
       },
       "rans-nusantara-fc": {
         "slug": "rans-nusantara-fc",
@@ -554,7 +594,8 @@
           "700": "ab53551d",
           "1500": "031b51c6",
           "3000": "47739add"
-        }
+        },
+        "svgHash": "5fbbcc4e"
       },
       "psgc-ciamis": {
         "slug": "psgc-ciamis",
@@ -568,7 +609,8 @@
           "700": "380f2569",
           "1500": "70c29938",
           "3000": "5d01e56e"
-        }
+        },
+        "svgHash": "adae8364"
       },
       "piala-presiden": {
         "slug": "piala-presiden",
@@ -582,7 +624,8 @@
           "700": "bbe62ef0",
           "1500": "760fc4be",
           "3000": "67935602"
-        }
+        },
+        "svgHash": "d64c094a"
       },
       "garudayaksa-fc": {
         "slug": "garudayaksa-fc",
@@ -596,7 +639,8 @@
           "700": "1d625195",
           "1500": "dcfdec47",
           "3000": "cca0ad2d"
-        }
+        },
+        "svgHash": "3250810b"
       },
       "fc-bekasi-city": {
         "slug": "fc-bekasi-city",
@@ -610,7 +654,8 @@
           "700": "d272b960",
           "1500": "f84e9bfe",
           "3000": "a6d7e43a"
-        }
+        },
+        "svgHash": "cb7a431b"
       },
       "persekat-tegal": {
         "slug": "persekat-tegal",
@@ -624,7 +669,8 @@
           "700": "e8135ad6",
           "1500": "d01e5a65",
           "3000": "a2395534"
-        }
+        },
+        "svgHash": "0d92baca"
       },
       "sriwijaya-fc": {
         "slug": "sriwijaya-fc",
@@ -638,7 +684,8 @@
           "700": "f6aca6a4",
           "1500": "d7dcaf4e",
           "3000": "e40d11dd"
-        }
+        },
+        "svgHash": "0fbd9c11"
       },
       "persipal-palu": {
         "slug": "persipal-palu",
@@ -652,7 +699,8 @@
           "700": "8d3c8f59",
           "1500": "355923eb",
           "3000": "1f4103c3"
-        }
+        },
+        "svgHash": "c38c032a"
       },
       "nusantara-united-fc": {
         "slug": "nusantara-united-fc",
@@ -666,7 +714,8 @@
           "700": "9e157570",
           "1500": "804b6a46",
           "3000": "6ec5c0d4"
-        }
+        },
+        "svgHash": "cb6f5e63"
       },
       "persikota-tangerang": {
         "slug": "persikota-tangerang",
@@ -680,7 +729,8 @@
           "700": "43b1c49a",
           "1500": "29b23734",
           "3000": "56837fca"
-        }
+        },
+        "svgHash": "618da9d8"
       },
       "persikabo-1973": {
         "slug": "persikabo-1973",
@@ -694,7 +744,8 @@
           "700": "9006f885",
           "1500": "0d9efdab",
           "3000": "dd125ada"
-        }
+        },
+        "svgHash": "0347fa6a"
       },
       "persibo-bojonegoro": {
         "slug": "persibo-bojonegoro",
@@ -708,7 +759,8 @@
           "700": "c2172772",
           "1500": "cd170cb2",
           "3000": "118398bc"
-        }
+        },
+        "svgHash": "23184d47"
       },
       "gresik-united": {
         "slug": "gresik-united",
@@ -722,7 +774,8 @@
           "700": "8119b236",
           "1500": "71584756",
           "3000": "0bae5ee8"
-        }
+        },
+        "svgHash": "90b54095"
       },
       "persewar-waropen": {
         "slug": "persewar-waropen",
@@ -736,7 +789,8 @@
           "700": "1df11f14",
           "1500": "3eefd0cf",
           "3000": "c6d54bd2"
-        }
+        },
+        "svgHash": "e5372e33"
       },
       "persikas-subang": {
         "slug": "persikas-subang",
@@ -750,7 +804,8 @@
           "700": "03788c2a",
           "1500": "a1914e73",
           "3000": "53f0c4fb"
-        }
+        },
+        "svgHash": "1f21f8c4"
       },
       "persipa-pati": {
         "slug": "persipa-pati",
@@ -764,7 +819,8 @@
           "700": "52a86e84",
           "1500": "f0caae20",
           "3000": "ab647b34"
-        }
+        },
+        "svgHash": "309aad54"
       },
       "java-united-fc": {
         "slug": "java-united-fc",
@@ -778,7 +834,8 @@
           "700": "c55d39a0",
           "1500": "d57920d0",
           "3000": "86af3d40"
-        }
+        },
+        "svgHash": "f2a4487b"
       },
       "mitra-kukar": {
         "slug": "mitra-kukar",
@@ -792,7 +849,8 @@
           "700": "7cae47d3",
           "1500": "f5fb9343",
           "3000": "c89f95f5"
-        }
+        },
+        "svgHash": "68102ffb"
       },
       "perserang-serang": {
         "slug": "perserang-serang",
@@ -806,7 +864,8 @@
           "700": "043ed9ea",
           "1500": "61757cc6",
           "3000": "93f52135"
-        }
+        },
+        "svgHash": "25bcc475"
       }
     }
   }

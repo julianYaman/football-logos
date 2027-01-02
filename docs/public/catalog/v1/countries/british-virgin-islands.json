@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "british-virgin-islands",
     "iso2": "VG",
@@ -19,7 +19,8 @@
           "700": "064510a2",
           "1500": "021850b0",
           "3000": "e6ee405f"
-        }
+        },
+        "svgHash": "fae290cf"
       }
     },
     "clubs": {}

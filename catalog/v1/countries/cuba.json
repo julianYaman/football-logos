@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "cuba",
     "iso2": "CU",
@@ -19,7 +19,8 @@
           "700": "6dbf9361",
           "1500": "5cecd7eb",
           "3000": "f87cf66a"
-        }
+        },
+        "svgHash": "8f9029a8"
       },
       "liga-nacional-de-futbol-de-cuba": {
         "slug": "liga-nacional-de-futbol-de-cuba",
@@ -32,7 +33,8 @@
           "700": "7c1ad330",
           "1500": "efccb1a4",
           "3000": "02576345"
-        }
+        },
+        "svgHash": "b46f45f4"
       }
     },
     "clubs": {
@@ -48,7 +50,8 @@
           "700": "3c83fd39",
           "1500": "ec31f850",
           "3000": "06299fd7"
-        }
+        },
+        "svgHash": "ccc2c3d2"
       },
       "fc-camaguey": {
         "slug": "fc-camaguey",
@@ -62,7 +65,8 @@
           "700": "62be76ce",
           "1500": "38c03c43",
           "3000": "c784f9f5"
-        }
+        },
+        "svgHash": "128fc375"
       },
       "fc-ciego-de-avila": {
         "slug": "fc-ciego-de-avila",
@@ -76,7 +80,8 @@
           "700": "d12f3cb9",
           "1500": "7f947570",
           "3000": "590afd14"
-        }
+        },
+        "svgHash": "dd0f6c4b"
       },
       "fc-cienfuegos": {
         "slug": "fc-cienfuegos",
@@ -102,13 +107,15 @@
           "700": "f9b61272",
           "1500": "b8d035b1",
           "3000": "db4e384e"
-        }
+        },
+        "svgHash": "d12ff0b2"
       },
       "fc-isla-de-la-juventud": {
         "slug": "fc-isla-de-la-juventud",
         "league": "cuba-national-team",
         "name": "FC Isla de la Juventud",
-        "hash": "dcccd5b6"
+        "hash": "dcccd5b6",
+        "svgHash": "9494b74f"
       },
       "fc-la-habana": {
         "slug": "fc-la-habana",
@@ -122,7 +129,8 @@
           "700": "a7f00ed4",
           "1500": "30bfa03e",
           "3000": "f5c4950a"
-        }
+        },
+        "svgHash": "813a3066"
       },
       "fc-matanzas": {
         "slug": "fc-matanzas",
@@ -136,7 +144,8 @@
           "700": "3da613bc",
           "1500": "9c33d8bc",
           "3000": "4974d5c8"
-        }
+        },
+        "svgHash": "fba3dddc"
       },
       "fc-mayabeque": {
         "slug": "fc-mayabeque",
@@ -150,7 +159,8 @@
           "700": "f7b50cd0",
           "1500": "da23530d",
           "3000": "e0eb9c0c"
-        }
+        },
+        "svgHash": "07946f6b"
       },
       "fc-pinar-del-rio": {
         "slug": "fc-pinar-del-rio",
@@ -164,7 +174,8 @@
           "700": "4fa6e7e5",
           "1500": "5dc46eb3",
           "3000": "f055e7ab"
-        }
+        },
+        "svgHash": "68e8a212"
       },
       "fc-sancti-spiritus": {
         "slug": "fc-sancti-spiritus",
@@ -178,7 +189,8 @@
           "700": "8f3a48e8",
           "1500": "0e78cabc",
           "3000": "7d237633"
-        }
+        },
+        "svgHash": "ced0e7cc"
       },
       "fc-santiago-de-cuba": {
         "slug": "fc-santiago-de-cuba",
@@ -192,7 +204,8 @@
           "700": "e134e019",
           "1500": "bf745408",
           "3000": "04fca4b2"
-        }
+        },
+        "svgHash": "3796111b"
       },
       "fc-villa-clara": {
         "slug": "fc-villa-clara",
@@ -206,7 +219,8 @@
           "700": "0f06b86e",
           "1500": "d7a37332",
           "3000": "4a5e5b3c"
-        }
+        },
+        "svgHash": "b0289e93"
       }
     }
   }

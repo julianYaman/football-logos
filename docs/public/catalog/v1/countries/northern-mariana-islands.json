@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "northern-mariana-islands",
     "iso2": "MP",
@@ -19,7 +19,8 @@
           "700": "a51eec8b",
           "1500": "6af2121f",
           "3000": "c3d44d58"
-        }
+        },
+        "svgHash": "4e84d7f0"
       }
     },
     "clubs": {}

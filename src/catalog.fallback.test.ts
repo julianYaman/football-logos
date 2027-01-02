@@ -46,7 +46,7 @@ describe("seeded catalog", () => {
     expect(logo.kind).toBe("league");
     expect(logo.slug).toBe("bundesliga");
     expect(getFootballLogoUrl({ country: "DE" }, catalog)).toContain(
-      "/germany/512x512/bundesliga.",
+      "/germany/bundesliga.",
     );
   });
 
@@ -96,7 +96,7 @@ describe("seeded catalog", () => {
         { country: "tournaments", club: "uefa-europa-league" },
         catalog,
       ),
-    ).toContain("/tournaments/512x512/uefa-europa-league.");
+    ).toContain("/tournaments/uefa-europa-league.");
     expect(
       Object.keys(catalog.countries.tournaments!.leagues).length,
     ).toBeGreaterThan(14);

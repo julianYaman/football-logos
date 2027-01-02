@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "sint-maarten",
     "iso2": "SX",
@@ -19,7 +19,8 @@
           "700": "99438992",
           "1500": "1f69edc5",
           "3000": "8c3df010"
-        }
+        },
+        "svgHash": "94fee53c"
       }
     },
     "clubs": {}

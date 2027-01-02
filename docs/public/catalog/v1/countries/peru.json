@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "peru",
     "iso2": "PE",
@@ -19,7 +19,8 @@
           "700": "76279814",
           "1500": "beceb56f",
           "3000": "25f3649d"
-        }
+        },
+        "svgHash": "02ca4999"
       },
       "peru-national-team": {
         "slug": "peru-national-team",
@@ -32,7 +33,8 @@
           "700": "ab2d1f4f",
           "1500": "c6c91c36",
           "3000": "d1d436e7"
-        }
+        },
+        "svgHash": "79afa721"
       }
     },
     "clubs": {
@@ -48,7 +50,8 @@
           "700": "8bf2d6ff",
           "1500": "868fa07a",
           "3000": "3b8791d8"
-        }
+        },
+        "svgHash": "194921dd"
       },
       "cusco": {
         "slug": "cusco",
@@ -62,7 +65,8 @@
           "700": "7cdfc99a",
           "1500": "df4d93a9",
           "3000": "dbdefd80"
-        }
+        },
+        "svgHash": "fbb7019f"
       },
       "sporting-cristal": {
         "slug": "sporting-cristal",
@@ -76,7 +80,8 @@
           "700": "27379946",
           "1500": "976ec8c2",
           "3000": "4c1833d1"
-        }
+        },
+        "svgHash": "9de86c11"
       },
       "alianza-lima": {
         "slug": "alianza-lima",
@@ -90,7 +95,8 @@
           "700": "40382b44",
           "1500": "d8192e17",
           "3000": "18fc9ed9"
-        }
+        },
+        "svgHash": "096e8d55"
       },
       "cienciano-del-cusco": {
         "slug": "cienciano-del-cusco",
@@ -104,7 +110,8 @@
           "700": "a21e7600",
           "1500": "ca1f2fbd",
           "3000": "96c9875e"
-        }
+        },
+        "svgHash": "4c6dae1a"
       },
       "los-chankas": {
         "slug": "los-chankas",
@@ -118,7 +125,8 @@
           "700": "6c8a2caf",
           "1500": "680a57ad",
           "3000": "de863259"
-        }
+        },
+        "svgHash": "7d8cc453"
       },
       "comerciantes-unidos": {
         "slug": "comerciantes-unidos",
@@ -132,7 +140,8 @@
           "700": "26e9047f",
           "1500": "cb72f520",
           "3000": "e2ab723b"
-        }
+        },
+        "svgHash": "56922a03"
       },
       "melgar": {
         "slug": "melgar",
@@ -146,7 +155,8 @@
           "700": "f1cc8fc8",
           "1500": "bf68cdae",
           "3000": "23a2e22d"
-        }
+        },
+        "svgHash": "236bf9ac"
       },
       "deportivo-garcilaso": {
         "slug": "deportivo-garcilaso",
@@ -160,7 +170,8 @@
           "700": "9935a720",
           "1500": "3fd5c655",
           "3000": "1c452280"
-        }
+        },
+        "svgHash": "94568a5a"
       },
       "adt": {
         "slug": "adt",
@@ -174,7 +185,8 @@
           "700": "59dfbc18",
           "1500": "2628e151",
           "3000": "8e47fff8"
-        }
+        },
+        "svgHash": "a08bf066"
       },
       "alianza-atletico": {
         "slug": "alianza-atletico",
@@ -188,7 +200,8 @@
           "700": "4c645021",
           "1500": "0dc0045f",
           "3000": "4c677a02"
-        }
+        },
+        "svgHash": "fe55046e"
       },
       "sport-huancayo": {
         "slug": "sport-huancayo",
@@ -202,7 +215,8 @@
           "700": "ac2a2a20",
           "1500": "13f5365e",
           "3000": "7a6482cc"
-        }
+        },
+        "svgHash": "2087ac7e"
       },
       "atletico-grau": {
         "slug": "atletico-grau",
@@ -216,7 +230,8 @@
           "700": "e0975f23",
           "1500": "610a6d64",
           "3000": "d0553753"
-        }
+        },
+        "svgHash": "789e4b38"
       },
       "sport-boys": {
         "slug": "sport-boys",
@@ -230,7 +245,8 @@
           "700": "a7911b55",
           "1500": "d5df94e1",
           "3000": "24352992"
-        }
+        },
+        "svgHash": "09117464"
       },
       "utc": {
         "slug": "utc",
@@ -244,7 +260,8 @@
           "700": "561bb203",
           "1500": "8863afe9",
           "3000": "1314af28"
-        }
+        },
+        "svgHash": "346c7598"
       },
       "juan-pablo-ii": {
         "slug": "juan-pablo-ii",
@@ -258,7 +275,8 @@
           "700": "a3ba4bcc",
           "1500": "5d131ecb",
           "3000": "abcc461c"
-        }
+        },
+        "svgHash": "b01beb94"
       },
       "deportivo-moquegua": {
         "slug": "deportivo-moquegua",
@@ -272,7 +290,8 @@
           "700": "75b757a1",
           "1500": "cb5739e9",
           "3000": "4c195183"
-        }
+        },
+        "svgHash": "c79e2384"
       },
       "fc-cajamarca": {
         "slug": "fc-cajamarca",
@@ -286,7 +305,8 @@
           "700": "811d2484",
           "1500": "b491142f",
           "3000": "006dd849"
-        }
+        },
+        "svgHash": "ad730ee0"
       },
       "alianza-universidad": {
         "slug": "alianza-universidad",
@@ -300,7 +320,8 @@
           "700": "0f1e6359",
           "1500": "c4e9189d",
           "3000": "7d090382"
-        }
+        },
+        "svgHash": "bd1cb450"
       },
       "ayacucho": {
         "slug": "ayacucho",
@@ -314,7 +335,8 @@
           "700": "4051eb67",
           "1500": "eb2938ac",
           "3000": "f5235dcf"
-        }
+        },
+        "svgHash": "34f97a52"
       },
       "defensor-lima": {
         "slug": "defensor-lima",
@@ -328,7 +350,8 @@
           "700": "19cd4ee6",
           "1500": "8f8c91da",
           "3000": "860d8b7d"
-        }
+        },
+        "svgHash": "32694fbc"
       },
       "ada-jaen": {
         "slug": "ada-jaen",
@@ -342,7 +365,8 @@
           "700": "3a87d7c5",
           "1500": "3716f514",
           "3000": "573b51f5"
-        }
+        },
+        "svgHash": "00be628e"
       },
       "coronel-bolognesi": {
         "slug": "coronel-bolognesi",
@@ -356,7 +380,8 @@
           "700": "1472fb72",
           "1500": "4ad21f1e",
           "3000": "85940996"
-        }
+        },
+        "svgHash": "a2973dcc"
       },
       "deportivo-municipal": {
         "slug": "deportivo-municipal",
@@ -370,7 +395,8 @@
           "700": "12822418",
           "1500": "e2822e32",
           "3000": "b54f79a0"
-        }
+        },
+        "svgHash": "f063a435"
       },
       "union-comercio": {
         "slug": "union-comercio",
@@ -384,7 +410,8 @@
           "700": "0dc99000",
           "1500": "abcc2a3d",
           "3000": "c0ab6549"
-        }
+        },
+        "svgHash": "b09c2bb9"
       },
       "universidad-cesar-vallejo": {
         "slug": "universidad-cesar-vallejo",
@@ -398,7 +425,8 @@
           "700": "f37a95c8",
           "1500": "a34d86a1",
           "3000": "c3c4923f"
-        }
+        },
+        "svgHash": "b3361bfd"
       },
       "juan-aurich": {
         "slug": "juan-aurich",
@@ -412,7 +440,8 @@
           "700": "acf3dc48",
           "1500": "dec7ca05",
           "3000": "f4527f42"
-        }
+        },
+        "svgHash": "230dbcc9"
       },
       "sportivo-huracan-arequipa": {
         "slug": "sportivo-huracan-arequipa",
@@ -426,7 +455,8 @@
           "700": "0cf87af1",
           "1500": "b40f86b4",
           "3000": "e402acf9"
-        }
+        },
+        "svgHash": "d3721fc2"
       },
       "universidad-san-martin": {
         "slug": "universidad-san-martin",
@@ -440,7 +470,8 @@
           "700": "c2fe92eb",
           "1500": "48f9e939",
           "3000": "516a121e"
-        }
+        },
+        "svgHash": "40904991"
       },
       "deportivo-binacional": {
         "slug": "deportivo-binacional",
@@ -454,7 +485,8 @@
           "700": "117ddbd6",
           "1500": "7afab1dc",
           "3000": "f4131712"
-        }
+        },
+        "svgHash": "cf65f37f"
       }
     }
   }

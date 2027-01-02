@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Resolved URLs and hashes now prefer SVG. FootballLogo retries a matching PNG on image failure. Direct consumers should handle the optional `fallbackUrl` on resolved records.
+
 ### Added
 
 - Optional PNG source sizes and server-loaded color variants for the resolver and FootballLogo components. Non-default dimensions remain experimental due to upstream HTTP 403 responses.

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "timor-leste",
     "iso2": "TL",
@@ -19,7 +19,8 @@
           "700": "dfd9e416",
           "1500": "066499f9",
           "3000": "3bc59bc5"
-        }
+        },
+        "svgHash": "c7afc2db"
       }
     },
     "clubs": {}

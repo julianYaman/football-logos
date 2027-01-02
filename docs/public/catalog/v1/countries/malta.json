@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "malta",
     "iso2": "MT",
@@ -19,7 +19,8 @@
           "700": "18d2a775",
           "1500": "d2be2f04",
           "3000": "12d94f78"
-        }
+        },
+        "svgHash": "934198e9"
       }
     },
     "clubs": {
@@ -95,7 +96,8 @@
           "700": "0624d7d7",
           "1500": "b7a173b5",
           "3000": "c2b10ffc"
-        }
+        },
+        "svgHash": "4c00e3ac"
       },
       "hibernians": {
         "slug": "hibernians",

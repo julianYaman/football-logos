@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "honduras",
     "iso2": "HN",
@@ -19,7 +19,8 @@
           "700": "11334e2b",
           "1500": "9c34a077",
           "3000": "2e94ec29"
-        }
+        },
+        "svgHash": "8d0c201f"
       },
       "liga-nacional-de-futbol-de-honduras": {
         "slug": "liga-nacional-de-futbol-de-honduras",
@@ -32,7 +33,8 @@
           "700": "50600643",
           "1500": "e568b804",
           "3000": "a74af858"
-        }
+        },
+        "svgHash": "3924a23e"
       }
     },
     "clubs": {
@@ -48,7 +50,8 @@
           "700": "6d2468d9",
           "1500": "ebb2108a",
           "3000": "113805b6"
-        }
+        },
+        "svgHash": "0e93fe02"
       },
       "estrella-roja": {
         "slug": "estrella-roja",
@@ -74,7 +77,8 @@
           "700": "d5953a29",
           "1500": "bb662ee4",
           "3000": "e03ea822"
-        }
+        },
+        "svgHash": "2ff28940"
       },
       "lobos-upnfm": {
         "slug": "lobos-upnfm",
@@ -88,7 +92,8 @@
           "700": "e35c031c",
           "1500": "ad8eb07c",
           "3000": "add5aa76"
-        }
+        },
+        "svgHash": "843ae90c"
       },
       "marathon": {
         "slug": "marathon",
@@ -102,7 +107,8 @@
           "700": "322f7674",
           "1500": "e0487afa",
           "3000": "0c2287c4"
-        }
+        },
+        "svgHash": "2add7937"
       },
       "motagua": {
         "slug": "motagua",
@@ -116,7 +122,8 @@
           "700": "8cb0b4c9",
           "1500": "fe3aeff5",
           "3000": "b243ffde"
-        }
+        },
+        "svgHash": "cee394ac"
       },
       "olimpia": {
         "slug": "olimpia",
@@ -130,7 +137,8 @@
           "700": "58a13564",
           "1500": "403eaaac",
           "3000": "a454a72c"
-        }
+        },
+        "svgHash": "0015c47d"
       },
       "real-espana": {
         "slug": "real-espana",
@@ -144,7 +152,8 @@
           "700": "339d01f9",
           "1500": "0f23ff40",
           "3000": "ed9437fc"
-        }
+        },
+        "svgHash": "228219ce"
       },
       "olancho-fc": {
         "slug": "olancho-fc",
@@ -158,7 +167,8 @@
           "700": "b5e27329",
           "1500": "55e4b3c8",
           "3000": "6ff36e1b"
-        }
+        },
+        "svgHash": "b5bfbd1b"
       }
     }
   }

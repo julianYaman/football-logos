@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "maldives",
     "iso2": "MV",
@@ -19,7 +19,8 @@
           "700": "b816aead",
           "1500": "043e10be",
           "3000": "3f38ac42"
-        }
+        },
+        "svgHash": "2924e857"
       }
     },
     "clubs": {
@@ -35,7 +36,8 @@
           "700": "b902cd80",
           "1500": "7b7c1cf4",
           "3000": "fe1bd23d"
-        }
+        },
+        "svgHash": "8dbf43ab"
       }
     }
   }

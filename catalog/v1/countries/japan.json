@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "japan",
     "iso2": "JP",
@@ -19,7 +19,8 @@
           "700": "47f49cf3",
           "1500": "53f17469",
           "3000": "a924e7dd"
-        }
+        },
+        "svgHash": "849d8c94"
       },
       "j2-league": {
         "slug": "j2-league",
@@ -32,7 +33,8 @@
           "700": "feea1c25",
           "1500": "27ee7754",
           "3000": "09910c77"
-        }
+        },
+        "svgHash": "ed8d6c94"
       },
       "j3-league": {
         "slug": "j3-league",
@@ -45,7 +47,8 @@
           "700": "7bf07b88",
           "1500": "86a9280c",
           "3000": "fbc0d7d5"
-        }
+        },
+        "svgHash": "66022fd6"
       },
       "japan-national-team": {
         "slug": "japan-national-team",
@@ -58,7 +61,8 @@
           "700": "0783a9e9",
           "1500": "d5f74c77",
           "3000": "27350985"
-        }
+        },
+        "svgHash": "cc78777e"
       },
       "japan-football-league": {
         "slug": "japan-football-league",
@@ -71,7 +75,8 @@
           "700": "94a235d1",
           "1500": "ea0b3076",
           "3000": "13abcd30"
-        }
+        },
+        "svgHash": "588a1499"
       }
     },
     "clubs": {
@@ -87,7 +92,8 @@
           "700": "7ee531fd",
           "1500": "de45cca0",
           "3000": "ae340ce6"
-        }
+        },
+        "svgHash": "537a50c5"
       },
       "kashiwa-reysol": {
         "slug": "kashiwa-reysol",
@@ -101,7 +107,8 @@
           "700": "59e5bcd0",
           "1500": "e255bdde",
           "3000": "687c554b"
-        }
+        },
+        "svgHash": "7f712a8b"
       },
       "kyoto-sanga": {
         "slug": "kyoto-sanga",
@@ -115,7 +122,8 @@
           "700": "f4a1658b",
           "1500": "3bd6a21f",
           "3000": "6cb1a73e"
-        }
+        },
+        "svgHash": "c8cfdbb1"
       },
       "urawa-reds": {
         "slug": "urawa-reds",
@@ -129,7 +137,8 @@
           "700": "698cd218",
           "1500": "70460168",
           "3000": "663a3723"
-        }
+        },
+        "svgHash": "8b9c01db"
       },
       "sanfrecce-hiroshima": {
         "slug": "sanfrecce-hiroshima",
@@ -143,7 +152,8 @@
           "700": "4f29f21d",
           "1500": "36b86019",
           "3000": "9c01ed1a"
-        }
+        },
+        "svgHash": "93427a04"
       },
       "vissel-kobe": {
         "slug": "vissel-kobe",
@@ -157,7 +167,8 @@
           "700": "120262d1",
           "1500": "78a25829",
           "3000": "4a9289e9"
-        }
+        },
+        "svgHash": "c85babfc"
       },
       "kawasaki-frontale": {
         "slug": "kawasaki-frontale",
@@ -171,7 +182,8 @@
           "700": "255feaf7",
           "1500": "b159e593",
           "3000": "0c8c2c31"
-        }
+        },
+        "svgHash": "f20bae1e"
       },
       "cerezo-osaka": {
         "slug": "cerezo-osaka",
@@ -185,7 +197,8 @@
           "700": "9bb1ad73",
           "1500": "413c603e",
           "3000": "2b88e366"
-        }
+        },
+        "svgHash": "bc541445"
       },
       "machida-zelvia": {
         "slug": "machida-zelvia",
@@ -199,7 +212,8 @@
           "700": "f135da8c",
           "1500": "f9a79050",
           "3000": "2198d7f0"
-        }
+        },
+        "svgHash": "14d5811f"
       },
       "shimizu-s-pulse": {
         "slug": "shimizu-s-pulse",
@@ -213,7 +227,8 @@
           "700": "1a4f7e4d",
           "1500": "df8c7d9d",
           "3000": "201dee96"
-        }
+        },
+        "svgHash": "b20c31ee"
       },
       "avispa-fukuoka": {
         "slug": "avispa-fukuoka",
@@ -227,7 +242,8 @@
           "700": "327cc602",
           "1500": "8cc27058",
           "3000": "5dfcc044"
-        }
+        },
+        "svgHash": "632330a2"
       },
       "gamba-osaka": {
         "slug": "gamba-osaka",
@@ -241,7 +257,8 @@
           "700": "f6fa6694",
           "1500": "d0a83b2e",
           "3000": "076d9e5f"
-        }
+        },
+        "svgHash": "8c5935f5"
       },
       "fagiano-okayama": {
         "slug": "fagiano-okayama",
@@ -255,7 +272,8 @@
           "700": "12f1921d",
           "1500": "5c0a361c",
           "3000": "f0e6aef1"
-        }
+        },
+        "svgHash": "120eec58"
       },
       "tokyo-verdy": {
         "slug": "tokyo-verdy",
@@ -269,7 +287,8 @@
           "700": "5cd53c44",
           "1500": "b8a5862e",
           "3000": "84888f3e"
-        }
+        },
+        "svgHash": "0a66a242"
       },
       "nagoya-grampus": {
         "slug": "nagoya-grampus",
@@ -283,7 +302,8 @@
           "700": "54cb7a88",
           "1500": "8571af46",
           "3000": "a89ed687"
-        }
+        },
+        "svgHash": "20424212"
       },
       "fc-tokyo": {
         "slug": "fc-tokyo",
@@ -297,7 +317,8 @@
           "700": "e10a99ff",
           "1500": "79807f51",
           "3000": "8ca78964"
-        }
+        },
+        "svgHash": "09574fc7"
       },
       "yokohama-f-marinos": {
         "slug": "yokohama-f-marinos",
@@ -311,7 +332,8 @@
           "700": "c6558284",
           "1500": "662b800d",
           "3000": "96897b51"
-        }
+        },
+        "svgHash": "3b30c266"
       },
       "mito-hollyhock": {
         "slug": "mito-hollyhock",
@@ -325,7 +347,8 @@
           "700": "dfd317d4",
           "1500": "c21152aa",
           "3000": "6980ad6a"
-        }
+        },
+        "svgHash": "8b52ebd9"
       },
       "jef-united-chiba": {
         "slug": "jef-united-chiba",
@@ -339,7 +362,8 @@
           "700": "8e6577ba",
           "1500": "5394b1ee",
           "3000": "432e4f1a"
-        }
+        },
+        "svgHash": "ff3b7746"
       },
       "v-varen-nagasaki": {
         "slug": "v-varen-nagasaki",
@@ -353,7 +377,8 @@
           "700": "c18035e7",
           "1500": "54cbde87",
           "3000": "62dc037f"
-        }
+        },
+        "svgHash": "56d295d5"
       },
       "tokushima-vortis": {
         "slug": "tokushima-vortis",
@@ -367,7 +392,8 @@
           "700": "d676026b",
           "1500": "c66b4a7c",
           "3000": "525e2aee"
-        }
+        },
+        "svgHash": "c5ae5eaf"
       },
       "oita-trinita": {
         "slug": "oita-trinita",
@@ -381,7 +407,8 @@
           "700": "d96a20e1",
           "1500": "b1a9acd7",
           "3000": "a77a1e8d"
-        }
+        },
+        "svgHash": "8e6b1e21"
       },
       "shonan-bellmare": {
         "slug": "shonan-bellmare",
@@ -395,7 +422,8 @@
           "700": "95567ae3",
           "1500": "df7f4c93",
           "3000": "125bc82a"
-        }
+        },
+        "svgHash": "3f9b789c"
       },
       "albirex-niigata": {
         "slug": "albirex-niigata",
@@ -409,7 +437,8 @@
           "700": "b78bd144",
           "1500": "5f1c3ce4",
           "3000": "807d0689"
-        }
+        },
+        "svgHash": "82e5af94"
       },
       "yokohama-fc": {
         "slug": "yokohama-fc",
@@ -423,7 +452,8 @@
           "700": "2c2b9976",
           "1500": "41d73286",
           "3000": "ad2a5b49"
-        }
+        },
+        "svgHash": "2e28e206"
       },
       "hokkaido-consadole-sapporo": {
         "slug": "hokkaido-consadole-sapporo",
@@ -437,7 +467,8 @@
           "700": "0c177d98",
           "1500": "e19c9905",
           "3000": "3c24ce57"
-        }
+        },
+        "svgHash": "9b842d45"
       },
       "vanraure-hachinohe": {
         "slug": "vanraure-hachinohe",
@@ -451,7 +482,8 @@
           "700": "61632c0f",
           "1500": "b5ac013c",
           "3000": "945561ac"
-        }
+        },
+        "svgHash": "7ca663b4"
       },
       "vegalta-sendai": {
         "slug": "vegalta-sendai",
@@ -465,7 +497,8 @@
           "700": "65a552bb",
           "1500": "93f6b9d4",
           "3000": "d1b3640f"
-        }
+        },
+        "svgHash": "8995f946"
       },
       "blaublitz-akita": {
         "slug": "blaublitz-akita",
@@ -479,7 +512,8 @@
           "700": "1a9a68f3",
           "1500": "a3599cc0",
           "3000": "fdf8b1f6"
-        }
+        },
+        "svgHash": "e17b0b19"
       },
       "montedio-yamagata": {
         "slug": "montedio-yamagata",
@@ -493,7 +527,8 @@
           "700": "1e2997be",
           "1500": "e9194aae",
           "3000": "eecd255c"
-        }
+        },
+        "svgHash": "d3914d61"
       },
       "iwaki-fc": {
         "slug": "iwaki-fc",
@@ -507,7 +542,8 @@
           "700": "07f824d0",
           "1500": "b64ee1fa",
           "3000": "eb85eeb2"
-        }
+        },
+        "svgHash": "b004e9bb"
       },
       "tochigi-city": {
         "slug": "tochigi-city",
@@ -521,7 +557,8 @@
           "700": "28583db9",
           "1500": "b829f89f",
           "3000": "2244d67b"
-        }
+        },
+        "svgHash": "a2db32ee"
       },
       "rb-omiya-ardija": {
         "slug": "rb-omiya-ardija",
@@ -535,7 +572,8 @@
           "700": "1ff9d862",
           "1500": "bd856707",
           "3000": "d1b84715"
-        }
+        },
+        "svgHash": "ade70496"
       },
       "ventforet-kofu": {
         "slug": "ventforet-kofu",
@@ -549,7 +587,8 @@
           "700": "ffdda54e",
           "1500": "c2505058",
           "3000": "06fc3b91"
-        }
+        },
+        "svgHash": "54f41ec7"
       },
       "kataller-toyama": {
         "slug": "kataller-toyama",
@@ -563,7 +602,8 @@
           "700": "a0a764fa",
           "1500": "8472ff2a",
           "3000": "81341565"
-        }
+        },
+        "svgHash": "03647e7c"
       },
       "jubilo-iwata": {
         "slug": "jubilo-iwata",
@@ -577,7 +617,8 @@
           "700": "e860eeca",
           "1500": "4f58f1e8",
           "3000": "c536e610"
-        }
+        },
+        "svgHash": "cf0a4c9f"
       },
       "fujieda-myfc": {
         "slug": "fujieda-myfc",
@@ -591,7 +632,8 @@
           "700": "ef14daea",
           "1500": "c5ebb4da",
           "3000": "68afafb7"
-        }
+        },
+        "svgHash": "2b2722a3"
       },
       "fc-imabari": {
         "slug": "fc-imabari",
@@ -605,7 +647,8 @@
           "700": "7e321273",
           "1500": "17cf25ab",
           "3000": "df90943c"
-        }
+        },
+        "svgHash": "7259ad17"
       },
       "sagan-tosu": {
         "slug": "sagan-tosu",
@@ -619,7 +662,8 @@
           "700": "bda547a7",
           "1500": "84a3337d",
           "3000": "9fbe055c"
-        }
+        },
+        "svgHash": "375877e5"
       },
       "tegevajaro-miyazaki": {
         "slug": "tegevajaro-miyazaki",
@@ -633,7 +677,8 @@
           "700": "9bfab7b0",
           "1500": "43f94984",
           "3000": "16ef9c9c"
-        }
+        },
+        "svgHash": "3038acd8"
       },
       "fukushima-united": {
         "slug": "fukushima-united",
@@ -647,7 +692,8 @@
           "700": "244b057d",
           "1500": "d4a52b86",
           "3000": "b2dd85b7"
-        }
+        },
+        "svgHash": "43fda6a5"
       },
       "tochigi-sc": {
         "slug": "tochigi-sc",
@@ -661,7 +707,8 @@
           "700": "fa5c3e11",
           "1500": "38ec7fdf",
           "3000": "6c12776f"
-        }
+        },
+        "svgHash": "38a631e0"
       },
       "thespa-gunma": {
         "slug": "thespa-gunma",
@@ -675,7 +722,8 @@
           "700": "8748f0d3",
           "1500": "e2210bec",
           "3000": "1f4eef21"
-        }
+        },
+        "svgHash": "94048c91"
       },
       "sc-sagamihara": {
         "slug": "sc-sagamihara",
@@ -689,7 +737,8 @@
           "700": "9e27750f",
           "1500": "5d991d3d",
           "3000": "b3e47b3b"
-        }
+        },
+        "svgHash": "067035fd"
       },
       "matsumoto-yamaga": {
         "slug": "matsumoto-yamaga",
@@ -703,7 +752,8 @@
           "700": "4910e8c5",
           "1500": "85e89552",
           "3000": "0d35085b"
-        }
+        },
+        "svgHash": "53514281"
       },
       "ac-nagano-parceiro": {
         "slug": "ac-nagano-parceiro",
@@ -717,7 +767,8 @@
           "700": "215648f2",
           "1500": "f59864b1",
           "3000": "49d59c8e"
-        }
+        },
+        "svgHash": "4b5543ad"
       },
       "zweigen-kanazawa": {
         "slug": "zweigen-kanazawa",
@@ -731,7 +782,8 @@
           "700": "aec48da8",
           "1500": "12c63f78",
           "3000": "855315d4"
-        }
+        },
+        "svgHash": "aceeec84"
       },
       "fc-gifu": {
         "slug": "fc-gifu",
@@ -745,7 +797,8 @@
           "700": "15915d4b",
           "1500": "a40d9baf",
           "3000": "37c31ee4"
-        }
+        },
+        "svgHash": "b750e636"
       },
       "reilac-shiga": {
         "slug": "reilac-shiga",
@@ -759,7 +812,8 @@
           "700": "97febe94",
           "1500": "da59533e",
           "3000": "942f9c8d"
-        }
+        },
+        "svgHash": "fec37089"
       },
       "fc-osaka": {
         "slug": "fc-osaka",
@@ -773,7 +827,8 @@
           "700": "45a644f7",
           "1500": "8a11bb03",
           "3000": "a0d23d66"
-        }
+        },
+        "svgHash": "af37fed1"
       },
       "nara-club": {
         "slug": "nara-club",
@@ -787,7 +842,8 @@
           "700": "8bbd1076",
           "1500": "89308b66",
           "3000": "602e8e10"
-        }
+        },
+        "svgHash": "06817d27"
       },
       "gainare-tottori": {
         "slug": "gainare-tottori",
@@ -801,7 +857,8 @@
           "700": "3df54482",
           "1500": "32485afd",
           "3000": "6fe2e430"
-        }
+        },
+        "svgHash": "04c6b675"
       },
       "renofa-yamaguchi": {
         "slug": "renofa-yamaguchi",
@@ -815,7 +872,8 @@
           "700": "083cbcac",
           "1500": "0f08ebf5",
           "3000": "d71aff89"
-        }
+        },
+        "svgHash": "ad1fc40e"
       },
       "kamatamare-sanuki": {
         "slug": "kamatamare-sanuki",
@@ -829,7 +887,8 @@
           "700": "716a7234",
           "1500": "87a53b99",
           "3000": "65b4b6f1"
-        }
+        },
+        "svgHash": "8672b7ac"
       },
       "ehime-fc": {
         "slug": "ehime-fc",
@@ -843,7 +902,8 @@
           "700": "0d467060",
           "1500": "53bbe6ee",
           "3000": "fc622dc2"
-        }
+        },
+        "svgHash": "c356a868"
       },
       "kochi-united": {
         "slug": "kochi-united",
@@ -857,7 +917,8 @@
           "700": "d821fc13",
           "1500": "470ef990",
           "3000": "f036430c"
-        }
+        },
+        "svgHash": "ff731831"
       },
       "giravanz-kitakyushu": {
         "slug": "giravanz-kitakyushu",
@@ -871,7 +932,8 @@
           "700": "5b6c2eb4",
           "1500": "dcc84db3",
           "3000": "2e06ce97"
-        }
+        },
+        "svgHash": "70060c7e"
       },
       "roasso-kumamoto": {
         "slug": "roasso-kumamoto",
@@ -885,7 +947,8 @@
           "700": "fb99528c",
           "1500": "f8e00dc4",
           "3000": "bc64440e"
-        }
+        },
+        "svgHash": "6b047ab2"
       },
       "kagoshima-united": {
         "slug": "kagoshima-united",
@@ -899,7 +962,8 @@
           "700": "60f939f7",
           "1500": "b323077d",
           "3000": "b379a9b4"
-        }
+        },
+        "svgHash": "c92ed3e4"
       },
       "fc-ryukyu": {
         "slug": "fc-ryukyu",
@@ -913,7 +977,8 @@
           "700": "0357481a",
           "1500": "51d18d12",
           "3000": "eb590dc8"
-        }
+        },
+        "svgHash": "00382734"
       },
       "nankatsu-sc": {
         "slug": "nankatsu-sc",
@@ -927,7 +992,8 @@
           "700": "61117c66",
           "1500": "fce4da8f",
           "3000": "c1cad78c"
-        }
+        },
+        "svgHash": "0d7e0598"
       },
       "tokyo-23-fc": {
         "slug": "tokyo-23-fc",
@@ -941,7 +1007,8 @@
           "700": "46650e0b",
           "1500": "005abee8",
           "3000": "5db2931c"
-        }
+        },
+        "svgHash": "35b01341"
       },
       "nojima-stella-kanagawa-sagamihara": {
         "slug": "nojima-stella-kanagawa-sagamihara",
@@ -955,7 +1022,8 @@
           "700": "bf55ba1c",
           "1500": "9ce185f0",
           "3000": "4f6ded65"
-        }
+        },
+        "svgHash": "cdc5f739"
       },
       "chifure-as-elfen-saitama": {
         "slug": "chifure-as-elfen-saitama",
@@ -969,7 +1037,8 @@
           "700": "b0dc87ce",
           "1500": "00d67dec",
           "3000": "02d9087d"
-        }
+        },
+        "svgHash": "33528ba5"
       },
       "mynavi-sendai-ladies": {
         "slug": "mynavi-sendai-ladies",
@@ -983,7 +1052,8 @@
           "700": "a23dccf7",
           "1500": "493e2dd3",
           "3000": "f048b928"
-        }
+        },
+        "svgHash": "c58e3cad"
       },
       "fc-kariya": {
         "slug": "fc-kariya",
@@ -997,7 +1067,8 @@
           "700": "3538464a",
           "1500": "644d1eb5",
           "3000": "c20af37f"
-        }
+        },
+        "svgHash": "6ed03221"
       },
       "yscc-yokohama": {
         "slug": "yscc-yokohama",
@@ -1011,7 +1082,8 @@
           "700": "77af3749",
           "1500": "4b2107dd",
           "3000": "b6ac63a5"
-        }
+        },
+        "svgHash": "7e1879e0"
       },
       "iwate-grulla-morioka": {
         "slug": "iwate-grulla-morioka",
@@ -1025,7 +1097,8 @@
           "700": "df83c6e9",
           "1500": "f415a636",
           "3000": "724098bd"
-        }
+        },
+        "svgHash": "2018df11"
       }
     }
   }

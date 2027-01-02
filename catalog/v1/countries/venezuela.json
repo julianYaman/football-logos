@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "venezuela",
     "iso2": "VE",
@@ -19,7 +19,8 @@
           "700": "72d0fc06",
           "1500": "ee7b48e0",
           "3000": "6248c6e7"
-        }
+        },
+        "svgHash": "ef899ec9"
       },
       "venezuela-national-team": {
         "slug": "venezuela-national-team",
@@ -32,7 +33,8 @@
           "700": "a8247ae6",
           "1500": "1f6ada23",
           "3000": "60025c43"
-        }
+        },
+        "svgHash": "dc38bf67"
       }
     },
     "clubs": {
@@ -48,7 +50,8 @@
           "700": "5d0e2b3d",
           "1500": "7c49271f",
           "3000": "a8eadbfc"
-        }
+        },
+        "svgHash": "d0d34af6"
       },
       "deportivo-tachira": {
         "slug": "deportivo-tachira",
@@ -62,7 +65,8 @@
           "700": "d7b12939",
           "1500": "6cd551a4",
           "3000": "5e73ab35"
-        }
+        },
+        "svgHash": "6bb132ea"
       },
       "carabobo": {
         "slug": "carabobo",
@@ -76,7 +80,8 @@
           "700": "0625ff97",
           "1500": "9523f7a0",
           "3000": "eff2c969"
-        }
+        },
+        "svgHash": "e6a435ef"
       },
       "monagas": {
         "slug": "monagas",
@@ -90,7 +95,8 @@
           "700": "b2666cac",
           "1500": "75f6de34",
           "3000": "cd741b18"
-        }
+        },
+        "svgHash": "2f1141d3"
       },
       "caracas": {
         "slug": "caracas",
@@ -104,7 +110,8 @@
           "700": "6d151ea4",
           "1500": "156fd59f",
           "3000": "5e2a26b8"
-        }
+        },
+        "svgHash": "2346a7e1"
       },
       "zamora": {
         "slug": "zamora",
@@ -118,7 +125,8 @@
           "700": "a502e08f",
           "1500": "97ae42a1",
           "3000": "a078eb59"
-        }
+        },
+        "svgHash": "be6f5645"
       },
       "academia-puerto-cabello": {
         "slug": "academia-puerto-cabello",
@@ -132,7 +140,8 @@
           "700": "3e4ecaa7",
           "1500": "1aba8ce7",
           "3000": "3a87709c"
-        }
+        },
+        "svgHash": "5a59068a"
       },
       "metropolitanos": {
         "slug": "metropolitanos",
@@ -146,7 +155,8 @@
           "700": "77590695",
           "1500": "8885a20d",
           "3000": "06ab2ce1"
-        }
+        },
+        "svgHash": "510d53e9"
       },
       "universidad-central": {
         "slug": "universidad-central",
@@ -160,7 +170,8 @@
           "700": "665a2f16",
           "1500": "dce028a7",
           "3000": "26d83ff7"
-        }
+        },
+        "svgHash": "e36b8d50"
       },
       "estudiantes-merida": {
         "slug": "estudiantes-merida",
@@ -174,7 +185,8 @@
           "700": "7cede214",
           "1500": "93152bc3",
           "3000": "3e54a89f"
-        }
+        },
+        "svgHash": "a4a885ee"
       },
       "rayo-zuliano": {
         "slug": "rayo-zuliano",
@@ -188,7 +200,8 @@
           "700": "47dcbb8b",
           "1500": "e34b5ecc",
           "3000": "adab605f"
-        }
+        },
+        "svgHash": "e5ed5baa"
       },
       "academia-anzoategui": {
         "slug": "academia-anzoategui",
@@ -202,7 +215,8 @@
           "700": "8e567d24",
           "1500": "404bb4b3",
           "3000": "4167668e"
-        }
+        },
+        "svgHash": "4c3465f4"
       },
       "portuguesa": {
         "slug": "portuguesa",
@@ -216,7 +230,8 @@
           "700": "3e3dce47",
           "1500": "886bb734",
           "3000": "431246a5"
-        }
+        },
+        "svgHash": "11c7d2d6"
       },
       "trujillanos-fc": {
         "slug": "trujillanos-fc",
@@ -230,7 +245,8 @@
           "700": "23e516b2",
           "1500": "9dba3de9",
           "3000": "8a3b5931"
-        }
+        },
+        "svgHash": "d0c66237"
       },
       "yaracuyanos": {
         "slug": "yaracuyanos",
@@ -244,7 +260,8 @@
           "700": "aedb44ab",
           "1500": "94e16e37",
           "3000": "4ba8d446"
-        }
+        },
+        "svgHash": "31bb31fe"
       },
       "mineros-de-guayana": {
         "slug": "mineros-de-guayana",
@@ -258,7 +275,8 @@
           "700": "d1cfa7ff",
           "1500": "a281a1d6",
           "3000": "4ab7eda4"
-        }
+        },
+        "svgHash": "a636acda"
       }
     }
   }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "congo",
     "iso2": "CG",
@@ -19,7 +19,8 @@
           "700": "3645e74f",
           "1500": "e9a680d0",
           "3000": "69140023"
-        }
+        },
+        "svgHash": "51b12f7a"
       }
     },
     "clubs": {}

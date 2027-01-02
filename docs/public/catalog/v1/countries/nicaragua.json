@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "nicaragua",
     "iso2": "NI",
@@ -19,7 +19,8 @@
           "700": "02adcee3",
           "1500": "c337e160",
           "3000": "24ff7dc8"
-        }
+        },
+        "svgHash": "746a892c"
       }
     },
     "clubs": {
@@ -35,7 +36,8 @@
           "700": "cbb38bc3",
           "1500": "9ffbd55d",
           "3000": "4d3ec3be"
-        }
+        },
+        "svgHash": "55b3c934"
       },
       "diriangen-fc": {
         "slug": "diriangen-fc",
@@ -49,7 +51,8 @@
           "700": "07419f22",
           "1500": "bac053c1",
           "3000": "03039b44"
-        }
+        },
+        "svgHash": "12e91fca"
       }
     }
   }

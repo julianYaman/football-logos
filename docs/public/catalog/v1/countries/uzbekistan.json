@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "uzbekistan",
     "iso2": "UZ",
@@ -19,7 +19,8 @@
           "700": "6d09e29d",
           "1500": "d56222d2",
           "3000": "a9cb3db7"
-        }
+        },
+        "svgHash": "4db878ac"
       },
       "uzbekistan-national-team": {
         "slug": "uzbekistan-national-team",
@@ -32,7 +33,8 @@
           "700": "bc0802cf",
           "1500": "2eb400a4",
           "3000": "101d8263"
-        }
+        },
+        "svgHash": "11809f60"
       }
     },
     "clubs": {
@@ -48,7 +50,8 @@
           "700": "18a556bd",
           "1500": "03ad3ebe",
           "3000": "082c8d45"
-        }
+        },
+        "svgHash": "80617503"
       },
       "pakhtakor": {
         "slug": "pakhtakor",
@@ -62,7 +65,8 @@
           "700": "ed5f9897",
           "1500": "c25c33b6",
           "3000": "7ca09d6f"
-        }
+        },
+        "svgHash": "be230239"
       },
       "nasaf": {
         "slug": "nasaf",
@@ -76,7 +80,8 @@
           "700": "288017d6",
           "1500": "887423ed",
           "3000": "86305256"
-        }
+        },
+        "svgHash": "f169508b"
       },
       "dinamo-samarkand": {
         "slug": "dinamo-samarkand",
@@ -90,7 +95,8 @@
           "700": "dd77a938",
           "1500": "75b08449",
           "3000": "e2266852"
-        }
+        },
+        "svgHash": "dd4a4651"
       },
       "bunyodkor": {
         "slug": "bunyodkor",
@@ -104,7 +110,8 @@
           "700": "92621a0a",
           "1500": "0f78af5c",
           "3000": "59c019ac"
-        }
+        },
+        "svgHash": "87795b4a"
       },
       "agmk": {
         "slug": "agmk",
@@ -118,7 +125,8 @@
           "700": "beb45d32",
           "1500": "b35996f3",
           "3000": "6b65da13"
-        }
+        },
+        "svgHash": "c3964e42"
       },
       "navbahor-namangan": {
         "slug": "navbahor-namangan",
@@ -132,7 +140,8 @@
           "700": "0308d011",
           "1500": "1b73d8fe",
           "3000": "3dae5112"
-        }
+        },
+        "svgHash": "197d453f"
       },
       "qizilqum": {
         "slug": "qizilqum",
@@ -146,7 +155,8 @@
           "700": "d13950dc",
           "1500": "42666e6a",
           "3000": "7a3f37ef"
-        }
+        },
+        "svgHash": "f7d01723"
       },
       "surkhon-termiz": {
         "slug": "surkhon-termiz",
@@ -160,7 +170,8 @@
           "700": "40473025",
           "1500": "8c088aee",
           "3000": "505adee7"
-        }
+        },
+        "svgHash": "274a20f6"
       },
       "andijon": {
         "slug": "andijon",
@@ -174,7 +185,8 @@
           "700": "7a9663ce",
           "1500": "89ad8ff0",
           "3000": "4adf25d0"
-        }
+        },
+        "svgHash": "ff8a41ff"
       },
       "kokand-1912": {
         "slug": "kokand-1912",
@@ -188,7 +200,8 @@
           "700": "66dffaa4",
           "1500": "b9881726",
           "3000": "da17e26f"
-        }
+        },
+        "svgHash": "0c0680bd"
       },
       "mashal": {
         "slug": "mashal",
@@ -202,7 +215,8 @@
           "700": "39160df2",
           "1500": "fd8751e8",
           "3000": "26ef00bf"
-        }
+        },
+        "svgHash": "46f7c63e"
       },
       "buxoro": {
         "slug": "buxoro",
@@ -216,7 +230,8 @@
           "700": "301f224b",
           "1500": "8f0c4576",
           "3000": "4f26d501"
-        }
+        },
+        "svgHash": "81d9b560"
       },
       "lokomotiv-tashkent": {
         "slug": "lokomotiv-tashkent",
@@ -230,7 +245,8 @@
           "700": "c639373e",
           "1500": "de810c75",
           "3000": "aba2f5e4"
-        }
+        },
+        "svgHash": "b73917b9"
       },
       "xorazm-urgench": {
         "slug": "xorazm-urgench",
@@ -244,7 +260,8 @@
           "700": "80aa8995",
           "1500": "18ec34f3",
           "3000": "63a5a6a2"
-        }
+        },
+        "svgHash": "43cb88ab"
       },
       "sogdiyona-jizzakh": {
         "slug": "sogdiyona-jizzakh",
@@ -258,7 +275,8 @@
           "700": "b3a03949",
           "1500": "0e924c17",
           "3000": "9e410d6d"
-        }
+        },
+        "svgHash": "d0681c88"
       },
       "shurtan-guzor": {
         "slug": "shurtan-guzor",
@@ -272,7 +290,8 @@
           "700": "e9432289",
           "1500": "7b6643ba",
           "3000": "eade81aa"
-        }
+        },
+        "svgHash": "a7c77574"
       },
       "turon": {
         "slug": "turon",
@@ -286,7 +305,8 @@
           "700": "ab6d858c",
           "1500": "2e5928fa",
           "3000": "6f9427ea"
-        }
+        },
+        "svgHash": "51e759cb"
       },
       "metallurg-bekabad": {
         "slug": "metallurg-bekabad",
@@ -300,7 +320,8 @@
           "700": "2caf35e7",
           "1500": "b41025d4",
           "3000": "14b41ab2"
-        }
+        },
+        "svgHash": "00e72829"
       },
       "kattakurgan": {
         "slug": "kattakurgan",
@@ -314,7 +335,8 @@
           "700": "eff543d8",
           "1500": "29ef01fe",
           "3000": "4ca6176c"
-        }
+        },
+        "svgHash": "6b60145c"
       },
       "gazalkent": {
         "slug": "gazalkent",
@@ -328,7 +350,8 @@
           "700": "e386e570",
           "1500": "f23d51d4",
           "3000": "2ceede5b"
-        }
+        },
+        "svgHash": "e4fbfed7"
       },
       "akfa": {
         "slug": "akfa",
@@ -342,7 +365,8 @@
           "700": "c986b3c1",
           "1500": "08cf2218",
           "3000": "30c46308"
-        }
+        },
+        "svgHash": "a2c120ae"
       }
     }
   }

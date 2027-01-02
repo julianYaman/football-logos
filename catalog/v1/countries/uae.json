@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "uae",
     "iso2": "AE",
@@ -19,7 +19,8 @@
           "700": "e3e94a47",
           "1500": "888a3362",
           "3000": "69df71df"
-        }
+        },
+        "svgHash": "1bba9389"
       },
       "uae-national-team": {
         "slug": "uae-national-team",
@@ -32,7 +33,8 @@
           "700": "7bcd80b3",
           "1500": "691abd7f",
           "3000": "dd600a92"
-        }
+        },
+        "svgHash": "7bbca14b"
       }
     },
     "clubs": {
@@ -48,7 +50,8 @@
           "700": "c537aa38",
           "1500": "5c9f4dc8",
           "3000": "eaf2e8e0"
-        }
+        },
+        "svgHash": "f552f251"
       },
       "shabab-al-ahli": {
         "slug": "shabab-al-ahli",
@@ -62,7 +65,8 @@
           "700": "bb380f18",
           "1500": "3bed146d",
           "3000": "a036e6e6"
-        }
+        },
+        "svgHash": "363cccc0"
       },
       "al-jazira": {
         "slug": "al-jazira",
@@ -76,7 +80,8 @@
           "700": "9b4b227c",
           "1500": "dd3fe643",
           "3000": "d6715c62"
-        }
+        },
+        "svgHash": "4f34409f"
       },
       "al-wahda": {
         "slug": "al-wahda",
@@ -90,7 +95,8 @@
           "700": "a215147f",
           "1500": "df8b4336",
           "3000": "fe0c8418"
-        }
+        },
+        "svgHash": "f338e819"
       },
       "al-wasl": {
         "slug": "al-wasl",
@@ -104,7 +110,8 @@
           "700": "08b4a96d",
           "1500": "e3636ecf",
           "3000": "2525ef2c"
-        }
+        },
+        "svgHash": "5673e77d"
       },
       "al-nasr": {
         "slug": "al-nasr",
@@ -118,7 +125,8 @@
           "700": "e16bd03a",
           "1500": "77f9672a",
           "3000": "fd68af66"
-        }
+        },
+        "svgHash": "0cb98d7b"
       },
       "ajman": {
         "slug": "ajman",
@@ -132,7 +140,8 @@
           "700": "7ad23f0f",
           "1500": "4e3c664a",
           "3000": "bd729ecd"
-        }
+        },
+        "svgHash": "d8559c22"
       },
       "sharjah": {
         "slug": "sharjah",
@@ -146,7 +155,8 @@
           "700": "c8b4de2c",
           "1500": "c5a4ebec",
           "3000": "43db63d5"
-        }
+        },
+        "svgHash": "162b8bad"
       },
       "al-ittihad-kalba": {
         "slug": "al-ittihad-kalba",
@@ -160,7 +170,8 @@
           "700": "ecf6b33d",
           "1500": "e1d578a5",
           "3000": "e1d73ac7"
-        }
+        },
+        "svgHash": "40f15a8e"
       },
       "baniyas": {
         "slug": "baniyas",
@@ -174,7 +185,8 @@
           "700": "7c7d0f03",
           "1500": "bfe4575e",
           "3000": "f7440176"
-        }
+        },
+        "svgHash": "e1a9a8d4"
       },
       "khorfakkan": {
         "slug": "khorfakkan",
@@ -188,7 +200,8 @@
           "700": "197d399e",
           "1500": "3cf172a8",
           "3000": "1b68c80f"
-        }
+        },
+        "svgHash": "e0380e18"
       },
       "al-dhafra": {
         "slug": "al-dhafra",
@@ -202,7 +215,8 @@
           "700": "f65675a5",
           "1500": "1a81ea24",
           "3000": "7e66a194"
-        }
+        },
+        "svgHash": "94660ffb"
       },
       "hatta": {
         "slug": "hatta",
@@ -216,7 +230,8 @@
           "700": "79f816be",
           "1500": "7f38629d",
           "3000": "84b8abf4"
-        }
+        },
+        "svgHash": "8a57919a"
       },
       "united-fc": {
         "slug": "united-fc",
@@ -230,7 +245,8 @@
           "700": "67168c49",
           "1500": "95bb6312",
           "3000": "c969eb0e"
-        }
+        },
+        "svgHash": "1c9a748d"
       },
       "al-bataeh": {
         "slug": "al-bataeh",
@@ -244,7 +260,8 @@
           "700": "9c1ebc69",
           "1500": "3e2d2505",
           "3000": "488a60d3"
-        }
+        },
+        "svgHash": "4f151f02"
       },
       "dibba-al-fujairah": {
         "slug": "dibba-al-fujairah",
@@ -258,7 +275,8 @@
           "700": "7babcd92",
           "1500": "dcb5d6b8",
           "3000": "f768c514"
-        }
+        },
+        "svgHash": "546c8a64"
       }
     }
   }

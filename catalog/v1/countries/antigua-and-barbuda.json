@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "antigua-and-barbuda",
     "iso2": "AG",
@@ -19,7 +19,8 @@
           "700": "6aaec093",
           "1500": "f3717968",
           "3000": "e62b9bce"
-        }
+        },
+        "svgHash": "0080be2c"
       }
     },
     "clubs": {}

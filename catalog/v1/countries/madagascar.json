@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "madagascar",
     "iso2": "MG",
@@ -19,7 +19,8 @@
           "700": "e05669c9",
           "1500": "78eb8ece",
           "3000": "c17225d0"
-        }
+        },
+        "svgHash": "ee9e27b8"
       }
     },
     "clubs": {
@@ -35,7 +36,8 @@
           "700": "0cc881ff",
           "1500": "e5f65021",
           "3000": "9c37d53f"
-        }
+        },
+        "svgHash": "44afb610"
       }
     }
   }

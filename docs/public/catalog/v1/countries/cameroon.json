@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "cameroon",
     "iso2": "CM",
@@ -19,7 +19,8 @@
           "700": "6b284548",
           "1500": "7d44c538",
           "3000": "f792d90d"
-        }
+        },
+        "svgHash": "94d42c31"
       },
       "cameroonian-football-federation": {
         "slug": "cameroonian-football-federation",
@@ -32,7 +33,8 @@
           "700": "ad57d79e",
           "1500": "8621e212",
           "3000": "23fdb31a"
-        }
+        },
+        "svgHash": "84b216d1"
       }
     },
     "clubs": {}

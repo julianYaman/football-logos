@@ -18,7 +18,7 @@
   export let decoding: "async" | "auto" | "sync" = "async";
 
   export let onerror: ((event: Event) => void) | undefined = undefined;
-  let failedUrl: string | undefined;
+  let url: string | undefined;
   let record: ResolvedLogo | null = null;
 
   $: {
@@ -30,15 +30,18 @@
     }
   }
   $: url = record?.url;
-  $: if (failedUrl !== url) failedUrl = undefined;
 </script>
 
 {#key url}
-  {#if record && !failedUrl}
+  {#if record && url}
     <img
-      src={record.url}
+      src={url}
       on:error={(event) => {
-        failedUrl = url;
+        if (record?.fallbackUrl && url === record.url) {
+          url = record.fallbackUrl;
+          return;
+        }
+        url = undefined;
         onerror?.(event);
       }}
       width={size}
@@ -50,12 +53,12 @@
     />
   {:else}
     <slot name="fallback">
-    <span
-      role="img"
-      aria-label={alt ?? record?.name ?? "Unknown football logo"}
-      class={className}
-      style="display:inline-block;width:{size}px;height:{size}px;border-radius:999px;background:color-mix(in srgb, currentColor 12%, transparent);"
-    ></span>
+      <span
+        role="img"
+        aria-label={alt ?? record?.name ?? "Unknown football logo"}
+        class={className}
+        style="display:inline-block;width:{size}px;height:{size}px;border-radius:999px;background:color-mix(in srgb, currentColor 12%, transparent);"
+      ></span>
     </slot>
   {/if}
 {/key}

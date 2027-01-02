@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "gabon",
     "iso2": "GA",
@@ -19,7 +19,8 @@
           "700": "90d258f1",
           "1500": "04b7d734",
           "3000": "21c21586"
-        }
+        },
+        "svgHash": "ff9518c1"
       }
     },
     "clubs": {}

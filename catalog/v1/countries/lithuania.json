@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "lithuania",
     "iso2": "LT",
@@ -19,7 +19,8 @@
           "700": "e6639b72",
           "1500": "636c1f41",
           "3000": "976c27ba"
-        }
+        },
+        "svgHash": "1014e384"
       },
       "lithuania-national-team": {
         "slug": "lithuania-national-team",
@@ -32,7 +33,8 @@
           "700": "93e3840a",
           "1500": "fb800aba",
           "3000": "3e3a4c70"
-        }
+        },
+        "svgHash": "f622fc14"
       }
     },
     "clubs": {
@@ -48,7 +50,8 @@
           "700": "3b6fcdf5",
           "1500": "ef61b91c",
           "3000": "3ca72829"
-        }
+        },
+        "svgHash": "1f3884fc"
       },
       "dziugas": {
         "slug": "dziugas",
@@ -62,7 +65,8 @@
           "700": "a1223a25",
           "1500": "fa49c5af",
           "3000": "b73c4440"
-        }
+        },
+        "svgHash": "bf65581b"
       },
       "hegelmann": {
         "slug": "hegelmann",
@@ -76,7 +80,8 @@
           "700": "22c15950",
           "1500": "5f600ede",
           "3000": "cccc8580"
-        }
+        },
+        "svgHash": "37a0c773"
       },
       "kauno-zalgiris": {
         "slug": "kauno-zalgiris",
@@ -90,7 +95,8 @@
           "700": "4e4e0c2c",
           "1500": "1e39cdcb",
           "3000": "08b22330"
-        }
+        },
+        "svgHash": "b0e60507"
       },
       "panevezys": {
         "slug": "panevezys",
@@ -104,7 +110,8 @@
           "700": "8678762e",
           "1500": "3b0b127f",
           "3000": "b69bc8ab"
-        }
+        },
+        "svgHash": "82134b91"
       },
       "siauliai": {
         "slug": "siauliai",
@@ -118,7 +125,8 @@
           "700": "066b7f5a",
           "1500": "c09c9ec2",
           "3000": "b6125dd8"
-        }
+        },
+        "svgHash": "f5ae6ea8"
       },
       "suduva": {
         "slug": "suduva",
@@ -132,7 +140,8 @@
           "700": "9ed42813",
           "1500": "0d77b0ee",
           "3000": "37040997"
-        }
+        },
+        "svgHash": "eafc80e8"
       },
       "transinvest": {
         "slug": "transinvest",
@@ -146,7 +155,8 @@
           "700": "7989b8ca",
           "1500": "51845577",
           "3000": "0920259e"
-        }
+        },
+        "svgHash": "cf70d19d"
       },
       "zalgiris-vilnius": {
         "slug": "zalgiris-vilnius",
@@ -160,7 +170,8 @@
           "700": "319e603a",
           "1500": "06472063",
           "3000": "f22f9693"
-        }
+        },
+        "svgHash": "ac8b0edd"
       },
       "dainava": {
         "slug": "dainava",
@@ -174,7 +185,8 @@
           "700": "8d74c8b9",
           "1500": "f35efd81",
           "3000": "c6ed08b2"
-        }
+        },
+        "svgHash": "e9feebb6"
       },
       "ekranas": {
         "slug": "ekranas",
@@ -188,7 +200,8 @@
           "700": "7b7f6b8b",
           "1500": "6442bb0a",
           "3000": "5214e56d"
-        }
+        },
+        "svgHash": "e6655f55"
       },
       "jonava": {
         "slug": "jonava",
@@ -202,7 +215,8 @@
           "700": "89d6c202",
           "1500": "1e69ffe3",
           "3000": "b7a914a6"
-        }
+        },
+        "svgHash": "c2e49922"
       },
       "riteriai": {
         "slug": "riteriai",
@@ -216,7 +230,8 @@
           "700": "43cecd14",
           "1500": "b22cb118",
           "3000": "243fa69e"
-        }
+        },
+        "svgHash": "209e2f0a"
       },
       "tauras": {
         "slug": "tauras",
@@ -230,7 +245,8 @@
           "700": "7fc2e3a1",
           "1500": "1b69e13b",
           "3000": "1bdb9cd2"
-        }
+        },
+        "svgHash": "62534aa2"
       },
       "fk-palanga": {
         "slug": "fk-palanga",
@@ -244,7 +260,8 @@
           "700": "05be0f40",
           "1500": "c3260acd",
           "3000": "1c64ca85"
-        }
+        },
+        "svgHash": "e5d0cfe8"
       },
       "fk-be1": {
         "slug": "fk-be1",
@@ -258,7 +275,8 @@
           "700": "9515dcf3",
           "1500": "e8e54b7f",
           "3000": "b77a56a2"
-        }
+        },
+        "svgHash": "39f70058"
       },
       "utenis": {
         "slug": "utenis",
@@ -272,7 +290,8 @@
           "700": "c21ed19f",
           "1500": "17d9d31b",
           "3000": "1202cc84"
-        }
+        },
+        "svgHash": "3a83e8f4"
       }
     }
   }

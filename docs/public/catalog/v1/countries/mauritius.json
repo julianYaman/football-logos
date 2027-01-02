@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "mauritius",
     "iso2": "MU",
@@ -19,7 +19,8 @@
           "700": "f585b685",
           "1500": "f390fde8",
           "3000": "6367795d"
-        }
+        },
+        "svgHash": "36187d1e"
       }
     },
     "clubs": {}

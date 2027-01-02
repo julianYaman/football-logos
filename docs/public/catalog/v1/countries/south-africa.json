@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "south-africa",
     "iso2": "ZA",
@@ -19,7 +19,8 @@
           "700": "670acf1c",
           "1500": "70b0b17a",
           "3000": "d5f0555c"
-        }
+        },
+        "svgHash": "88488280"
       },
       "south-africa-national-team": {
         "slug": "south-africa-national-team",
@@ -32,7 +33,8 @@
           "700": "fe892688",
           "1500": "69ffdba0",
           "3000": "fdf63241"
-        }
+        },
+        "svgHash": "017ed6b6"
       }
     },
     "clubs": {
@@ -48,7 +50,8 @@
           "700": "f9d049eb",
           "1500": "9c5fa01a",
           "3000": "5fb3b65c"
-        }
+        },
+        "svgHash": "7cb23499"
       },
       "sekhukhune-united": {
         "slug": "sekhukhune-united",
@@ -62,7 +65,8 @@
           "700": "be5ccd64",
           "1500": "23c6ade6",
           "3000": "27d8e22e"
-        }
+        },
+        "svgHash": "3b57051d"
       },
       "orlando-pirates": {
         "slug": "orlando-pirates",
@@ -76,7 +80,8 @@
           "700": "e4379a06",
           "1500": "ab635eae",
           "3000": "4efb3491"
-        }
+        },
+        "svgHash": "ea1440e1"
       },
       "kaizer-chiefs": {
         "slug": "kaizer-chiefs",
@@ -90,7 +95,8 @@
           "700": "de551d5d",
           "1500": "18e308de",
           "3000": "0fd7a790"
-        }
+        },
+        "svgHash": "a28265b6"
       },
       "amazulu-fc": {
         "slug": "amazulu-fc",
@@ -104,7 +110,8 @@
           "700": "a77d582f",
           "1500": "469f35bf",
           "3000": "12043903"
-        }
+        },
+        "svgHash": "ffa296f4"
       },
       "golden-arrows": {
         "slug": "golden-arrows",
@@ -118,7 +125,8 @@
           "700": "3777b5a3",
           "1500": "6c27e70f",
           "3000": "05bc4451"
-        }
+        },
+        "svgHash": "d6485ed7"
       },
       "marumo-gallants": {
         "slug": "marumo-gallants",
@@ -132,7 +140,8 @@
           "700": "5db3a35e",
           "1500": "b32efb64",
           "3000": "43ef2eaf"
-        }
+        },
+        "svgHash": "6a9f78fd"
       },
       "chippa-united": {
         "slug": "chippa-united",
@@ -146,7 +155,8 @@
           "700": "79187b75",
           "1500": "a46ba2ae",
           "3000": "be7cbde5"
-        }
+        },
+        "svgHash": "b4c06b5b"
       },
       "stellenbosch": {
         "slug": "stellenbosch",
@@ -160,7 +170,8 @@
           "700": "28a60e85",
           "1500": "4b9a7237",
           "3000": "10ba322c"
-        }
+        },
+        "svgHash": "a8b40d77"
       },
       "durban-city": {
         "slug": "durban-city",
@@ -174,7 +185,8 @@
           "700": "02dd46f8",
           "1500": "8f1e4dc7",
           "3000": "a26e8936"
-        }
+        },
+        "svgHash": "408c469b"
       },
       "polokwane-city": {
         "slug": "polokwane-city",
@@ -188,7 +200,8 @@
           "700": "9737363a",
           "1500": "ab4e4ac1",
           "3000": "2aaada68"
-        }
+        },
+        "svgHash": "e0a82391"
       },
       "richards-bay": {
         "slug": "richards-bay",
@@ -202,7 +215,8 @@
           "700": "63b75947",
           "1500": "e4afe9f7",
           "3000": "1ca07c48"
-        }
+        },
+        "svgHash": "63cc2c2b"
       },
       "ts-galaxy": {
         "slug": "ts-galaxy",
@@ -216,7 +230,8 @@
           "700": "a5d941a0",
           "1500": "46b3bf15",
           "3000": "2c6751ca"
-        }
+        },
+        "svgHash": "e08809d2"
       },
       "siwelele": {
         "slug": "siwelele",
@@ -230,7 +245,8 @@
           "700": "9b2fe07f",
           "1500": "6929d367",
           "3000": "47af6652"
-        }
+        },
+        "svgHash": "c4534793"
       },
       "kruger-united": {
         "slug": "kruger-united",
@@ -244,7 +260,8 @@
           "700": "d0bc88c4",
           "1500": "c5394c91",
           "3000": "00523855"
-        }
+        },
+        "svgHash": "8fbc99c4"
       },
       "milford-fc": {
         "slug": "milford-fc",
@@ -258,7 +275,8 @@
           "700": "c92ca06b",
           "1500": "14641049",
           "3000": "c0c005f5"
-        }
+        },
+        "svgHash": "ecf3e205"
       },
       "mtn-8": {
         "slug": "mtn-8",
@@ -272,7 +290,8 @@
           "700": "8af8e5b5",
           "1500": "40640b4e",
           "3000": "7215da4f"
-        }
+        },
+        "svgHash": "61ba611b"
       },
       "magesi": {
         "slug": "magesi",
@@ -286,7 +305,8 @@
           "700": "6c97c377",
           "1500": "4990eefb",
           "3000": "a060a72e"
-        }
+        },
+        "svgHash": "a916017c"
       },
       "orbit-college": {
         "slug": "orbit-college",
@@ -300,7 +320,8 @@
           "700": "602dacb6",
           "1500": "e3893f4a",
           "3000": "2c785efe"
-        }
+        },
+        "svgHash": "40ea1722"
       },
       "lerumo-lions": {
         "slug": "lerumo-lions",
@@ -314,7 +335,8 @@
           "700": "fabcefe2",
           "1500": "8a4660db",
           "3000": "e91d3968"
-        }
+        },
+        "svgHash": "37210b11"
       },
       "cape-town-city": {
         "slug": "cape-town-city",
@@ -328,7 +350,8 @@
           "700": "27988dd8",
           "1500": "7e225ab8",
           "3000": "fe4a9129"
-        }
+        },
+        "svgHash": "24f820ed"
       }
     }
   }

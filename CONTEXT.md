@@ -1,6 +1,6 @@
 # Football logos package
 
-A convenience layer that turns country/club identifiers into public football-logos.cc PNG URLs.
+A convenience layer that turns country/club identifiers into public football-logos.cc SVG URLs with PNG fallbacks.
 
 ## Language
 
@@ -25,7 +25,7 @@ The compact identifier for a catalogued league. Examples: `DE`, `GER2`, `ENG`, `
 _Avoid_: nickname, alias
 
 **Catalog**:
-The generated index of slugs, names, and current 512 PNG hashes for every logo on a football-logos.cc country page, plus `/tournaments/`. National team crests are stored on the country, not as a separate `national-teams` country.
+The generated index of slugs, names, and current SVG and fallback PNG hashes for every logo on a football-logos.cc country page, plus `/tournaments/`. National team crests are stored on the country, not as a separate `national-teams` country.
 _Avoid_: API, icon set
 
 **Hash**:

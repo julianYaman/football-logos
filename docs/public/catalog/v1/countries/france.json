@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "france",
     "iso2": "FR",
@@ -19,7 +19,8 @@
           "700": "9fc5cb7b",
           "1500": "0cc44ebd",
           "3000": "e44ac452"
-        }
+        },
+        "svgHash": "83ab340c"
       },
       "ligue-2": {
         "slug": "ligue-2",
@@ -32,7 +33,8 @@
           "700": "aef87665",
           "1500": "1b0a6862",
           "3000": "596e8005"
-        }
+        },
+        "svgHash": "ab15eb01"
       },
       "ligue-3": {
         "slug": "ligue-3",
@@ -45,7 +47,8 @@
           "700": "99b142db",
           "1500": "2fd2e182",
           "3000": "30254bd5"
-        }
+        },
+        "svgHash": "2f2f87d3"
       },
       "national-1": {
         "slug": "national-1",
@@ -58,7 +61,8 @@
           "700": "5145297e",
           "1500": "41a4a856",
           "3000": "3669fbd7"
-        }
+        },
+        "svgHash": "eff2dec4"
       },
       "france-national-team": {
         "slug": "france-national-team",
@@ -71,7 +75,8 @@
           "700": "92eef864",
           "1500": "137a1a9c",
           "3000": "cdd66875"
-        }
+        },
+        "svgHash": "eedceab0"
       },
       "french-football-federation": {
         "slug": "french-football-federation",
@@ -84,7 +89,8 @@
           "700": "3b55f839",
           "1500": "00b04500",
           "3000": "22f3519f"
-        }
+        },
+        "svgHash": "21e91352"
       },
       "french-cup": {
         "slug": "french-cup",
@@ -97,7 +103,8 @@
           "700": "2e92a519",
           "1500": "9c89ddb5",
           "3000": "c4ff8181"
-        }
+        },
+        "svgHash": "22855f52"
       }
     },
     "clubs": {
@@ -113,7 +120,8 @@
           "700": "a1c91d55",
           "1500": "976d063a",
           "3000": "6a95feee"
-        }
+        },
+        "svgHash": "ecbda16b"
       },
       "angers": {
         "slug": "angers",
@@ -127,7 +135,8 @@
           "700": "f3b3d2b9",
           "1500": "ab05fa15",
           "3000": "f538ca0f"
-        }
+        },
+        "svgHash": "c5a5234b"
       },
       "auxerre": {
         "slug": "auxerre",
@@ -141,7 +150,8 @@
           "700": "17dfcd8d",
           "1500": "6efc07b8",
           "3000": "9f287cb6"
-        }
+        },
+        "svgHash": "ad02b732"
       },
       "brest": {
         "slug": "brest",
@@ -155,7 +165,8 @@
           "700": "c2e08828",
           "1500": "b0b54212",
           "3000": "18b83e53"
-        }
+        },
+        "svgHash": "71d47496"
       },
       "le-havre-ac": {
         "slug": "le-havre-ac",
@@ -169,7 +180,8 @@
           "700": "a6e1edbd",
           "1500": "8beb3c76",
           "3000": "4020652d"
-        }
+        },
+        "svgHash": "d06c0b5e"
       },
       "rc-lens": {
         "slug": "rc-lens",
@@ -183,7 +195,8 @@
           "700": "ae8bb17c",
           "1500": "05ddeba2",
           "3000": "987d9ad9"
-        }
+        },
+        "svgHash": "13678123"
       },
       "le-mans": {
         "slug": "le-mans",
@@ -197,7 +210,8 @@
           "700": "98e1d785",
           "1500": "37970c7e",
           "3000": "602cfe4e"
-        }
+        },
+        "svgHash": "762560b1"
       },
       "lille": {
         "slug": "lille",
@@ -211,7 +225,8 @@
           "700": "3695616f",
           "1500": "682b7a4f",
           "3000": "ced731bc"
-        }
+        },
+        "svgHash": "e67b5438"
       },
       "lorient": {
         "slug": "lorient",
@@ -225,7 +240,8 @@
           "700": "c3bd35bd",
           "1500": "a67166bb",
           "3000": "8edd3236"
-        }
+        },
+        "svgHash": "200da958"
       },
       "lyon": {
         "slug": "lyon",
@@ -239,7 +255,8 @@
           "700": "7a2d5809",
           "1500": "05fe1f9a",
           "3000": "4d280cf2"
-        }
+        },
+        "svgHash": "d838b677"
       },
       "marseille": {
         "slug": "marseille",
@@ -253,7 +270,8 @@
           "700": "1a8c6990",
           "1500": "6f770410",
           "3000": "29cc924c"
-        }
+        },
+        "svgHash": "0b3bfd69"
       },
       "as-monaco": {
         "slug": "as-monaco",
@@ -267,7 +285,8 @@
           "700": "b63e9cff",
           "1500": "1d58091e",
           "3000": "efeda451"
-        }
+        },
+        "svgHash": "10c4c475"
       },
       "nice": {
         "slug": "nice",
@@ -281,7 +300,8 @@
           "700": "683a1782",
           "1500": "56debe22",
           "3000": "77e5f6a2"
-        }
+        },
+        "svgHash": "658235f4"
       },
       "paris-fc": {
         "slug": "paris-fc",
@@ -295,7 +315,8 @@
           "700": "e14a10da",
           "1500": "761834b9",
           "3000": "48a6b4a2"
-        }
+        },
+        "svgHash": "2f1321cc"
       },
       "rennes": {
         "slug": "rennes",
@@ -309,7 +330,8 @@
           "700": "fa29376a",
           "1500": "f07dde44",
           "3000": "1be525d4"
-        }
+        },
+        "svgHash": "f7320a91"
       },
       "rc-strasbourg-alsace": {
         "slug": "rc-strasbourg-alsace",
@@ -323,7 +345,8 @@
           "700": "a0e7954b",
           "1500": "fdc28595",
           "3000": "922c7314"
-        }
+        },
+        "svgHash": "88437efb"
       },
       "toulouse": {
         "slug": "toulouse",
@@ -337,7 +360,8 @@
           "700": "18048063",
           "1500": "c663409c",
           "3000": "d6cc63cc"
-        }
+        },
+        "svgHash": "6f2cb800"
       },
       "troyes": {
         "slug": "troyes",
@@ -351,7 +375,8 @@
           "700": "09840354",
           "1500": "00182c73",
           "3000": "10ceccd7"
-        }
+        },
+        "svgHash": "f5940307"
       },
       "annecy": {
         "slug": "annecy",
@@ -365,7 +390,8 @@
           "700": "ab76c4fd",
           "1500": "b0632b8e",
           "3000": "b99b49c9"
-        }
+        },
+        "svgHash": "1fd27e33"
       },
       "boulogne": {
         "slug": "boulogne",
@@ -379,7 +405,8 @@
           "700": "7f7c6c66",
           "1500": "f2aafb2f",
           "3000": "bb8a2330"
-        }
+        },
+        "svgHash": "6c14df1e"
       },
       "clermont-foot": {
         "slug": "clermont-foot",
@@ -393,7 +420,8 @@
           "700": "1127f5ab",
           "1500": "734a53ad",
           "3000": "74f57eb1"
-        }
+        },
+        "svgHash": "c8541e3c"
       },
       "dunkerque": {
         "slug": "dunkerque",
@@ -407,7 +435,8 @@
           "700": "0612c2e9",
           "1500": "6ea03cfa",
           "3000": "cdb9525b"
-        }
+        },
+        "svgHash": "48486adf"
       },
       "grenoble-foot-38": {
         "slug": "grenoble-foot-38",
@@ -421,7 +450,8 @@
           "700": "f7fb1255",
           "1500": "300bff80",
           "3000": "aab7352e"
-        }
+        },
+        "svgHash": "afebc8b8"
       },
       "guingamp": {
         "slug": "guingamp",
@@ -435,7 +465,8 @@
           "700": "2a1deabe",
           "1500": "401f1482",
           "3000": "ffae8121"
-        }
+        },
+        "svgHash": "4e25485a"
       },
       "montpellier": {
         "slug": "montpellier",
@@ -449,7 +480,8 @@
           "700": "5ee70e10",
           "1500": "193ccf1e",
           "3000": "99be8a48"
-        }
+        },
+        "svgHash": "8f2e2e13"
       },
       "nancy": {
         "slug": "nancy",
@@ -463,7 +495,8 @@
           "700": "547eae9f",
           "1500": "6f7ad022",
           "3000": "ed0bb7e0"
-        }
+        },
+        "svgHash": "e8aecd8b"
       },
       "nantes": {
         "slug": "nantes",
@@ -477,7 +510,8 @@
           "700": "c9ad5637",
           "1500": "0b1f15bf",
           "3000": "d0c90e57"
-        }
+        },
+        "svgHash": "6bbac903"
       },
       "pau": {
         "slug": "pau",
@@ -491,7 +525,8 @@
           "700": "c0fccc45",
           "1500": "66f501ff",
           "3000": "0be6d61c"
-        }
+        },
+        "svgHash": "b4fd07c9"
       },
       "stade-de-reims": {
         "slug": "stade-de-reims",
@@ -505,7 +540,8 @@
           "700": "5276b3bc",
           "1500": "c7fd4a6a",
           "3000": "f9cc55a6"
-        }
+        },
+        "svgHash": "b0bef72d"
       },
       "red-star-fc": {
         "slug": "red-star-fc",
@@ -519,7 +555,8 @@
           "700": "de868140",
           "1500": "e6f27c46",
           "3000": "81006484"
-        }
+        },
+        "svgHash": "4ad2d58e"
       },
       "rodez-af": {
         "slug": "rodez-af",
@@ -533,7 +570,8 @@
           "700": "10add4b3",
           "1500": "a9ee7782",
           "3000": "0cfed341"
-        }
+        },
+        "svgHash": "b93bda9b"
       },
       "stade-lavallois": {
         "slug": "stade-lavallois",
@@ -547,7 +585,8 @@
           "700": "7ffcc68c",
           "1500": "41b10791",
           "3000": "b16f638e"
-        }
+        },
+        "svgHash": "ed314f49"
       },
       "as-saint-etienne": {
         "slug": "as-saint-etienne",
@@ -561,7 +600,8 @@
           "700": "7db0202f",
           "1500": "e57e912b",
           "3000": "4e4d8000"
-        }
+        },
+        "svgHash": "4f779714"
       },
       "fc-metz": {
         "slug": "fc-metz",
@@ -575,7 +615,8 @@
           "700": "32e4cd92",
           "1500": "d284830e",
           "3000": "f50db297"
-        }
+        },
+        "svgHash": "e7ab84cf"
       },
       "dijon": {
         "slug": "dijon",
@@ -589,7 +630,8 @@
           "700": "85c77ca1",
           "1500": "7b775c2d",
           "3000": "8ca3d70f"
-        }
+        },
+        "svgHash": "82b011bb"
       },
       "sochaux": {
         "slug": "sochaux",
@@ -603,7 +645,8 @@
           "700": "77786db6",
           "1500": "8b1ea5d6",
           "3000": "26e604fd"
-        }
+        },
+        "svgHash": "2cdd7064"
       },
       "amiens": {
         "slug": "amiens",
@@ -617,7 +660,8 @@
           "700": "f685afe2",
           "1500": "78c02090",
           "3000": "32cf4577"
-        }
+        },
+        "svgHash": "7347ba3f"
       },
       "bastia": {
         "slug": "bastia",
@@ -631,7 +675,8 @@
           "700": "f9134bdd",
           "1500": "427733cd",
           "3000": "691d591b"
-        }
+        },
+        "svgHash": "37ba830d"
       },
       "stade-malherbe-caen": {
         "slug": "stade-malherbe-caen",
@@ -645,7 +690,8 @@
           "700": "517c2f8f",
           "1500": "c7880170",
           "3000": "8d2eaf1f"
-        }
+        },
+        "svgHash": "d830af75"
       },
       "rouen": {
         "slug": "rouen",
@@ -659,7 +705,8 @@
           "700": "4a64d971",
           "1500": "551855d5",
           "3000": "642d7eab"
-        }
+        },
+        "svgHash": "8b370ea1"
       },
       "versailles": {
         "slug": "versailles",
@@ -673,7 +720,8 @@
           "700": "6344e0c5",
           "1500": "6dc4b2a8",
           "3000": "f068190f"
-        }
+        },
+        "svgHash": "0601b214"
       },
       "le-puy-foot-43": {
         "slug": "le-puy-foot-43",
@@ -687,7 +735,8 @@
           "700": "fc6f898d",
           "1500": "6eaab32c",
           "3000": "265d1672"
-        }
+        },
+        "svgHash": "f27ed7f3"
       },
       "orleans": {
         "slug": "orleans",
@@ -701,7 +750,8 @@
           "700": "3c0cae69",
           "1500": "e15210ad",
           "3000": "3dfdc501"
-        }
+        },
+        "svgHash": "46f9a32f"
       },
       "aubagne": {
         "slug": "aubagne",
@@ -715,7 +765,8 @@
           "700": "965135bf",
           "1500": "1ae8740c",
           "3000": "0663f409"
-        }
+        },
+        "svgHash": "04ca9052"
       },
       "fc-fleury-91": {
         "slug": "fc-fleury-91",
@@ -729,7 +780,8 @@
           "700": "382743eb",
           "1500": "2cba7419",
           "3000": "cb94fae4"
-        }
+        },
+        "svgHash": "20d00821"
       },
       "concarneau": {
         "slug": "concarneau",
@@ -743,7 +795,8 @@
           "700": "6e95d31e",
           "1500": "5f1f3f3c",
           "3000": "57b3ffc5"
-        }
+        },
+        "svgHash": "3f365c05"
       },
       "paris-13-atletico": {
         "slug": "paris-13-atletico",
@@ -757,7 +810,8 @@
           "700": "0827208e",
           "1500": "ae417f4b",
           "3000": "015f88a6"
-        }
+        },
+        "svgHash": "54b4f307"
       },
       "valenciennes": {
         "slug": "valenciennes",
@@ -771,7 +825,8 @@
           "700": "38e285e5",
           "1500": "a46f6daf",
           "3000": "2d961950"
-        }
+        },
+        "svgHash": "36941e31"
       },
       "villefranche-beaujolais": {
         "slug": "villefranche-beaujolais",
@@ -785,7 +840,8 @@
           "700": "0e1358d9",
           "1500": "a37a10ee",
           "3000": "51484ae2"
-        }
+        },
+        "svgHash": "b2b7bd9e"
       },
       "quevilly-rouen-metropole": {
         "slug": "quevilly-rouen-metropole",
@@ -799,7 +855,8 @@
           "700": "f36fce3b",
           "1500": "64afc286",
           "3000": "1dc9350e"
-        }
+        },
+        "svgHash": "fc7a52df"
       },
       "bourg-en-bresse-peronnas": {
         "slug": "bourg-en-bresse-peronnas",
@@ -813,7 +870,8 @@
           "700": "fb3804a7",
           "1500": "9096bc73",
           "3000": "8626c22e"
-        }
+        },
+        "svgHash": "2776d9b0"
       },
       "us-thionville-lusitanos": {
         "slug": "us-thionville-lusitanos",
@@ -827,7 +885,8 @@
           "700": "9e52a7f5",
           "1500": "7db7e90d",
           "3000": "70d8c9bc"
-        }
+        },
+        "svgHash": "c9c3f087"
       },
       "vendee-fc-la-roche-sur-yon": {
         "slug": "vendee-fc-la-roche-sur-yon",
@@ -841,7 +900,8 @@
           "700": "312720c7",
           "1500": "b319fdcc",
           "3000": "5090590e"
-        }
+        },
+        "svgHash": "c99011fc"
       },
       "as-cannes": {
         "slug": "as-cannes",
@@ -855,7 +915,8 @@
           "700": "541c377a",
           "1500": "907c2bdf",
           "3000": "7ec9a52b"
-        }
+        },
+        "svgHash": "aa8d60fd"
       },
       "nimes-olympique": {
         "slug": "nimes-olympique",
@@ -869,7 +930,8 @@
           "700": "92cfc90c",
           "1500": "5a61c4fb",
           "3000": "bea9eae3"
-        }
+        },
+        "svgHash": "e0b18faa"
       },
       "chateauroux": {
         "slug": "chateauroux",
@@ -883,7 +945,8 @@
           "700": "489265f4",
           "1500": "a99996f9",
           "3000": "dabc451e"
-        }
+        },
+        "svgHash": "c7fa69d6"
       },
       "stade-briochin": {
         "slug": "stade-briochin",
@@ -897,7 +960,8 @@
           "700": "d95bc347",
           "1500": "33f6a593",
           "3000": "84bb36a4"
-        }
+        },
+        "svgHash": "f6e1b480"
       },
       "us-creteil": {
         "slug": "us-creteil",
@@ -911,7 +975,8 @@
           "700": "9529308a",
           "1500": "5f1e130a",
           "3000": "8664e7c6"
-        }
+        },
+        "svgHash": "ec6430a0"
       },
       "fc-dieppe": {
         "slug": "fc-dieppe",
@@ -925,7 +990,8 @@
           "700": "1f03a005",
           "1500": "13930f04",
           "3000": "290c9bb5"
-        }
+        },
+        "svgHash": "e4acd6b8"
       },
       "sas-epinal": {
         "slug": "sas-epinal",
@@ -939,7 +1005,8 @@
           "700": "c7132131",
           "1500": "30de138d",
           "3000": "2569c28e"
-        }
+        },
+        "svgHash": "89d5ae6a"
       },
       "fcsr-haguenau": {
         "slug": "fcsr-haguenau",
@@ -953,7 +1020,8 @@
           "700": "05650ded",
           "1500": "da890db7",
           "3000": "bc9b89fb"
-        }
+        },
+        "svgHash": "fe86a68e"
       },
       "sr-colmar": {
         "slug": "sr-colmar",
@@ -967,7 +1035,8 @@
           "700": "032329a4",
           "1500": "3aa03a56",
           "3000": "74a42b87"
-        }
+        },
+        "svgHash": "d447c87e"
       },
       "asc-biesheim": {
         "slug": "asc-biesheim",
@@ -981,7 +1050,8 @@
           "700": "25249f9d",
           "1500": "2b9b8997",
           "3000": "97c2d14e"
-        }
+        },
+        "svgHash": "418591aa"
       },
       "fc-chambly-oise": {
         "slug": "fc-chambly-oise",
@@ -995,7 +1065,8 @@
           "700": "5289e358",
           "1500": "904dc247",
           "3000": "41fd2576"
-        }
+        },
+        "svgHash": "37ec5b7e"
       },
       "racing-club-de-france": {
         "slug": "racing-club-de-france",
@@ -1009,7 +1080,8 @@
           "700": "d6aa8cd8",
           "1500": "ed9b04c1",
           "3000": "32e51f6c"
-        }
+        },
+        "svgHash": "fc0a84f6"
       },
       "us-chantilly": {
         "slug": "us-chantilly",
@@ -1023,7 +1095,8 @@
           "700": "ef77ad02",
           "1500": "6b50cfc8",
           "3000": "76635c31"
-        }
+        },
+        "svgHash": "0987793e"
       },
       "fc-borgo": {
         "slug": "fc-borgo",
@@ -1037,7 +1110,8 @@
           "700": "2f543a44",
           "1500": "0c93448b",
           "3000": "afa43856"
-        }
+        },
+        "svgHash": "696e306a"
       },
       "saint-pryve-saint-hilaire": {
         "slug": "saint-pryve-saint-hilaire",
@@ -1051,7 +1125,8 @@
           "700": "87a8fe53",
           "1500": "99c8347c",
           "3000": "10722642"
-        }
+        },
+        "svgHash": "8d343f57"
       },
       "entente-feignies-aulnoye": {
         "slug": "entente-feignies-aulnoye",
@@ -1065,7 +1140,8 @@
           "700": "28e6768f",
           "1500": "f0186e98",
           "3000": "a49a442a"
-        }
+        },
+        "svgHash": "38fe4345"
       },
       "as-furiani-agliani": {
         "slug": "as-furiani-agliani",
@@ -1079,7 +1155,8 @@
           "700": "1c81d51d",
           "1500": "9b72b102",
           "3000": "4bf42769"
-        }
+        },
+        "svgHash": "307da277"
       },
       "us-saint-maur-lusitanos": {
         "slug": "us-saint-maur-lusitanos",
@@ -1093,13 +1170,15 @@
           "700": "fdaa625b",
           "1500": "3986ccc6",
           "3000": "0547a755"
-        }
+        },
+        "svgHash": "751e5995"
       },
       "fc-montlouis": {
         "slug": "fc-montlouis",
         "name": "FC Montlouis",
         "hash": "6268487e",
-        "league": "national-1"
+        "league": "national-1",
+        "svgHash": "8efa3d17"
       },
       "uslpv": {
         "slug": "uslpv",
@@ -1113,7 +1192,8 @@
           "700": "674c4190",
           "1500": "1a080aed",
           "3000": "6ccf2f44"
-        }
+        },
+        "svgHash": "89d59215"
       },
       "us-avranches": {
         "slug": "us-avranches",
@@ -1127,7 +1207,8 @@
           "700": "3f6d4144",
           "1500": "37ef9e97",
           "3000": "97c005ce"
-        }
+        },
+        "svgHash": "7b1408c7"
       },
       "le-poire-sur-vie": {
         "slug": "le-poire-sur-vie",
@@ -1141,7 +1222,8 @@
           "700": "2804c4a8",
           "1500": "1a13dd57",
           "3000": "add81370"
-        }
+        },
+        "svgHash": "79533593"
       },
       "les-herbiers-vf": {
         "slug": "les-herbiers-vf",
@@ -1155,7 +1237,8 @@
           "700": "7bffadd2",
           "1500": "4588e991",
           "3000": "a1135720"
-        }
+        },
+        "svgHash": "f2e8c6c4"
       },
       "gsi-pontivy": {
         "slug": "gsi-pontivy",
@@ -1169,7 +1252,8 @@
           "700": "38d35702",
           "1500": "387b4900",
           "3000": "96c2431c"
-        }
+        },
+        "svgHash": "91129364"
       },
       "aviron-bayonnais-fc": {
         "slug": "aviron-bayonnais-fc",
@@ -1183,7 +1267,8 @@
           "700": "a818bdf1",
           "1500": "28a80de0",
           "3000": "9008ec60"
-        }
+        },
+        "svgHash": "152a1cf2"
       },
       "olympique-saumur": {
         "slug": "olympique-saumur",
@@ -1197,7 +1282,8 @@
           "700": "487c3ac6",
           "1500": "5f70bc3a",
           "3000": "393bfdb6"
-        }
+        },
+        "svgHash": "2154e21e"
       },
       "us-granville": {
         "slug": "us-granville",
@@ -1211,7 +1297,8 @@
           "700": "53347fd9",
           "1500": "9d01771b",
           "3000": "94a1bb67"
-        }
+        },
+        "svgHash": "8466e4d0"
       },
       "voltigeurs-de-chateaubriant": {
         "slug": "voltigeurs-de-chateaubriant",
@@ -1225,7 +1312,8 @@
           "700": "fe421045",
           "1500": "b83cf914",
           "3000": "3f3d00a3"
-        }
+        },
+        "svgHash": "6789619f"
       },
       "fc-chauray": {
         "slug": "fc-chauray",
@@ -1239,7 +1327,8 @@
           "700": "26e41998",
           "1500": "280619b8",
           "3000": "a4929819"
-        }
+        },
+        "svgHash": "57bbfaa2"
       },
       "angouleme-charente-fc": {
         "slug": "angouleme-charente-fc",
@@ -1253,7 +1342,8 @@
           "700": "5cc27908",
           "1500": "bfe22bf5",
           "3000": "460c0ced"
-        }
+        },
+        "svgHash": "0b75394e"
       },
       "dinan-lehon-fc": {
         "slug": "dinan-lehon-fc",
@@ -1267,7 +1357,8 @@
           "700": "4f7c3b8a",
           "1500": "57c44eff",
           "3000": "d278f0e0"
-        }
+        },
+        "svgHash": "5918b87a"
       },
       "tarbes-pyrenees-football": {
         "slug": "tarbes-pyrenees-football",
@@ -1281,7 +1372,8 @@
           "700": "a0264afd",
           "1500": "51c931d2",
           "3000": "fdcfbe37"
-        }
+        },
+        "svgHash": "5397503e"
       },
       "us-saint-malo": {
         "slug": "us-saint-malo",
@@ -1295,7 +1387,8 @@
           "700": "5a0cc0e6",
           "1500": "1bd75fe1",
           "3000": "2bd1119e"
-        }
+        },
+        "svgHash": "2f2e2e1b"
       },
       "saint-colomban-locmine": {
         "slug": "saint-colomban-locmine",
@@ -1309,7 +1402,8 @@
           "700": "e34f0b90",
           "1500": "985c8b85",
           "3000": "dba5f939"
-        }
+        },
+        "svgHash": "9442b12f"
       },
       "istres-fc": {
         "slug": "istres-fc",
@@ -1323,7 +1417,8 @@
           "700": "6c669129",
           "1500": "2c59ce76",
           "3000": "c81248e4"
-        }
+        },
+        "svgHash": "fe966d04"
       },
       "frejus-saint-raphael": {
         "slug": "frejus-saint-raphael",
@@ -1337,7 +1432,8 @@
           "700": "742f508a",
           "1500": "24abc1a3",
           "3000": "4b25344d"
-        }
+        },
+        "svgHash": "ccaa4f6d"
       },
       "lyon-la-duchere": {
         "slug": "lyon-la-duchere",
@@ -1351,7 +1447,8 @@
           "700": "aa3367c5",
           "1500": "55ffe379",
           "3000": "17c865ca"
-        }
+        },
+        "svgHash": "8076b035"
       },
       "as-saint-priest": {
         "slug": "as-saint-priest",
@@ -1365,7 +1462,8 @@
           "700": "d08d745e",
           "1500": "7fd937d2",
           "3000": "63fc3d43"
-        }
+        },
+        "svgHash": "67c10b95"
       },
       "andrezieux-boutheon-fc": {
         "slug": "andrezieux-boutheon-fc",
@@ -1379,7 +1477,8 @@
           "700": "3ed08cbf",
           "1500": "271a76dd",
           "3000": "039fa4d4"
-        }
+        },
+        "svgHash": "748d774a"
       },
       "sporting-club-toulon": {
         "slug": "sporting-club-toulon",
@@ -1393,7 +1492,8 @@
           "700": "be3a1663",
           "1500": "dddf0ccb",
           "3000": "1c464bec"
-        }
+        },
+        "svgHash": "81bf80b2"
       },
       "hyeres-fc": {
         "slug": "hyeres-fc",
@@ -1407,7 +1507,8 @@
           "700": "83fb57a8",
           "1500": "ec22d7d8",
           "3000": "68a36e6c"
-        }
+        },
+        "svgHash": "13732319"
       },
       "canet-roussillon-fc": {
         "slug": "canet-roussillon-fc",
@@ -1421,7 +1522,8 @@
           "700": "b7ac4e6b",
           "1500": "e2f2743e",
           "3000": "bae38ba4"
-        }
+        },
+        "svgHash": "6de93801"
       },
       "goal-fc": {
         "slug": "goal-fc",
@@ -1435,7 +1537,8 @@
           "700": "2567e6f0",
           "1500": "28a11a6e",
           "3000": "8035d967"
-        }
+        },
+        "svgHash": "eb5e0b83"
       },
       "bourges-fc": {
         "slug": "bourges-fc",
@@ -1449,7 +1552,8 @@
           "700": "49611b4b",
           "1500": "40d60a5e",
           "3000": "f1b4f39e"
-        }
+        },
+        "svgHash": "fe92329a"
       },
       "fc-limonest-dardilly-saint-didier": {
         "slug": "fc-limonest-dardilly-saint-didier",
@@ -1463,7 +1567,8 @@
           "700": "5392c353",
           "1500": "3af81ba1",
           "3000": "3fb9b2fb"
-        }
+        },
+        "svgHash": "c4f2bdb9"
       },
       "hauts-lyonnais": {
         "slug": "hauts-lyonnais",
@@ -1477,7 +1582,8 @@
           "700": "4c922c3a",
           "1500": "3172d5f7",
           "3000": "4e14eff1"
-        }
+        },
+        "svgHash": "7cd309a6"
       },
       "gfa-rumilly-vallieres": {
         "slug": "gfa-rumilly-vallieres",
@@ -1491,7 +1597,8 @@
           "700": "84c54b5b",
           "1500": "30139c32",
           "3000": "0c4349d1"
-        }
+        },
+        "svgHash": "872f92ca"
       },
       "championnat-national": {
         "slug": "championnat-national",
@@ -1505,7 +1612,8 @@
           "700": "1e62fd5d",
           "1500": "01521267",
           "3000": "c56c5f48"
-        }
+        },
+        "svgHash": "c8be418c"
       },
       "ajaccio": {
         "slug": "ajaccio",
@@ -1519,7 +1627,8 @@
           "700": "d5ef6c3c",
           "1500": "f5bfc759",
           "3000": "de237a22"
-        }
+        },
+        "svgHash": "78c95e53"
       },
       "bordeaux": {
         "slug": "bordeaux",
@@ -1533,7 +1642,8 @@
           "700": "dfc8c9fe",
           "1500": "eccdedfc",
           "3000": "f8e4a074"
-        }
+        },
+        "svgHash": "9dc6ab48"
       },
       "rc-roubaix": {
         "slug": "rc-roubaix",
@@ -1547,7 +1657,8 @@
           "700": "57d732fa",
           "1500": "61cd2e49",
           "3000": "be32ab3b"
-        }
+        },
+        "svgHash": "8e8836ec"
       },
       "fc-martigues": {
         "slug": "fc-martigues",
@@ -1561,7 +1672,8 @@
           "700": "d8269ab8",
           "1500": "af65235b",
           "3000": "46bab917"
-        }
+        },
+        "svgHash": "b40c6e18"
       },
       "ac-amboise": {
         "slug": "ac-amboise",
@@ -1575,7 +1687,8 @@
           "700": "676edffe",
           "1500": "6f3d6806",
           "3000": "28db246f"
-        }
+        },
+        "svgHash": "bb89bf28"
       },
       "ac-amiens": {
         "slug": "ac-amiens",
@@ -1589,7 +1702,8 @@
           "700": "2d9809f0",
           "1500": "9694308a",
           "3000": "18435c2a"
-        }
+        },
+        "svgHash": "43e87a27"
       },
       "ac-avigonnais": {
         "slug": "ac-avigonnais",
@@ -1603,7 +1717,8 @@
           "700": "8889dafa",
           "1500": "bd182b13",
           "3000": "503f61ad"
-        }
+        },
+        "svgHash": "1ac3b8c4"
       },
       "albi-marssac-tarn-football-asptt": {
         "slug": "albi-marssac-tarn-football-asptt",
@@ -1617,7 +1732,8 @@
           "700": "cfcf532e",
           "1500": "2bf95719",
           "3000": "07ea4c7a"
-        }
+        },
+        "svgHash": "1af5350d"
       },
       "as-aix-en-provence": {
         "slug": "as-aix-en-provence",
@@ -1631,7 +1747,8 @@
           "700": "06bf20b2",
           "1500": "8b6959e1",
           "3000": "cd244cb5"
-        }
+        },
+        "svgHash": "4e6822db"
       },
       "as-aixoise": {
         "slug": "as-aixoise",
@@ -1645,7 +1762,8 @@
           "700": "43a88499",
           "1500": "19a7071c",
           "3000": "87310ef5"
-        }
+        },
+        "svgHash": "7621e756"
       },
       "as-baume-les-dames": {
         "slug": "as-baume-les-dames",
@@ -1659,7 +1777,8 @@
           "700": "0ae2f89c",
           "1500": "41635bc8",
           "3000": "a27d9a51"
-        }
+        },
+        "svgHash": "34f00b3e"
       },
       "as-beziers": {
         "slug": "as-beziers",
@@ -1673,7 +1792,8 @@
           "700": "54ba8265",
           "1500": "9735057a",
           "3000": "9ab7dad6"
-        }
+        },
+        "svgHash": "a312748c"
       },
       "as-brest": {
         "slug": "as-brest",
@@ -1687,7 +1807,8 @@
           "700": "6779e445",
           "1500": "286e988a",
           "3000": "537fc4f3"
-        }
+        },
+        "svgHash": "bf5f08b6"
       },
       "as-gien": {
         "slug": "as-gien",
@@ -1701,7 +1822,8 @@
           "700": "5f723c56",
           "1500": "69ff382d",
           "3000": "eaa1c610"
-        }
+        },
+        "svgHash": "3f8e4dfb"
       },
       "as-illzach-modenheim": {
         "slug": "as-illzach-modenheim",
@@ -1715,7 +1837,8 @@
           "700": "d801d6ec",
           "1500": "f3016256",
           "3000": "5834efd1"
-        }
+        },
+        "svgHash": "4e7662b8"
       },
       "as-marck-football": {
         "slug": "as-marck-football",
@@ -1729,7 +1852,8 @@
           "700": "f72417d4",
           "1500": "5bd41a3f",
           "3000": "37f0c016"
-        }
+        },
+        "svgHash": "cef92aa0"
       },
       "as-strasbourg": {
         "slug": "as-strasbourg",
@@ -1743,7 +1867,8 @@
           "700": "faaf25db",
           "1500": "f3ff6940",
           "3000": "c1180707"
-        }
+        },
+        "svgHash": "d4e760f0"
       },
       "as-vitre": {
         "slug": "as-vitre",
@@ -1757,7 +1882,8 @@
           "700": "27d75694",
           "1500": "c0c89604",
           "3000": "6f0bc78d"
-        }
+        },
+        "svgHash": "d4aab9a6"
       },
       "asca-wittelsheim": {
         "slug": "asca-wittelsheim",
@@ -1771,7 +1897,8 @@
           "700": "792cc2fb",
           "1500": "7fa4e272",
           "3000": "e4a5e2f5"
-        }
+        },
+        "svgHash": "f33d9f7c"
       },
       "avoine-olympique-chinon-cinais": {
         "slug": "avoine-olympique-chinon-cinais",
@@ -1785,7 +1912,8 @@
           "700": "297ea182",
           "1500": "7ddc1087",
           "3000": "55f78f9e"
-        }
+        },
+        "svgHash": "b8a09c3b"
       },
       "balma-sc": {
         "slug": "balma-sc",
@@ -1799,7 +1927,8 @@
           "700": "f7d803c7",
           "1500": "35946b2e",
           "3000": "2ee669de"
-        }
+        },
+        "svgHash": "406a8755"
       },
       "bergerac-perigord-fc": {
         "slug": "bergerac-perigord-fc",
@@ -1813,7 +1942,8 @@
           "700": "33d46369",
           "1500": "e21a1368",
           "3000": "5e701981"
-        }
+        },
+        "svgHash": "20677291"
       },
       "blagnac-fc": {
         "slug": "blagnac-fc",
@@ -1827,7 +1957,8 @@
           "700": "988c8b25",
           "1500": "3106fbe3",
           "3000": "6d35559a"
-        }
+        },
+        "svgHash": "f75f8eea"
       },
       "c-chartres-football": {
         "slug": "c-chartres-football",
@@ -1841,7 +1972,8 @@
           "700": "c4805e50",
           "1500": "256cd8ff",
           "3000": "8ff50b6d"
-        }
+        },
+        "svgHash": "7496a7ec"
       },
       "ca-lisieux-pays-d-auge": {
         "slug": "ca-lisieux-pays-d-auge",
@@ -1855,7 +1987,8 @@
           "700": "9410539d",
           "1500": "577bcc96",
           "3000": "5945e616"
-        }
+        },
+        "svgHash": "a5f0c0cc"
       },
       "ca-pontarlier": {
         "slug": "ca-pontarlier",
@@ -1869,7 +2002,8 @@
           "700": "a90f2cdf",
           "1500": "7932d913",
           "3000": "d97410cb"
-        }
+        },
+        "svgHash": "f519f011"
       },
       "chamois-niortais": {
         "slug": "chamois-niortais",
@@ -1883,7 +2017,8 @@
           "700": "421f1c7e",
           "1500": "4da468be",
           "3000": "2e1d11e0"
-        }
+        },
+        "svgHash": "a322a0c1"
       },
       "cpb-brequigny-football": {
         "slug": "cpb-brequigny-football",
@@ -1897,7 +2032,8 @@
           "700": "58dd6d56",
           "1500": "a359c99c",
           "3000": "db5afcf2"
-        }
+        },
+        "svgHash": "abe391c2"
       },
       "cs-blenod": {
         "slug": "cs-blenod",
@@ -1911,7 +2047,8 @@
           "700": "9530faf6",
           "1500": "569fecce",
           "3000": "8ec07f9c"
-        }
+        },
+        "svgHash": "bbafc7e9"
       },
       "cs-sedan-ardennes": {
         "slug": "cs-sedan-ardennes",
@@ -1925,7 +2062,8 @@
           "700": "b5e3de99",
           "1500": "2f32f0c5",
           "3000": "ef6f61c8"
-        }
+        },
+        "svgHash": "157afe8a"
       },
       "ecommoy-fc": {
         "slug": "ecommoy-fc",
@@ -1939,7 +2077,8 @@
           "700": "816db63f",
           "1500": "0ecd5603",
           "3000": "7e86cff5"
-        }
+        },
+        "svgHash": "f612d8e8"
       },
       "es-cormelles": {
         "slug": "es-cormelles",
@@ -1953,7 +2092,8 @@
           "700": "1ba23e93",
           "1500": "87aae595",
           "3000": "36c6a37b"
-        }
+        },
+        "svgHash": "6c81a843"
       },
       "es-vitrolles": {
         "slug": "es-vitrolles",
@@ -1967,7 +2107,8 @@
           "700": "567765e3",
           "1500": "bc49599d",
           "3000": "5410305b"
-        }
+        },
+        "svgHash": "926d4a0c"
       },
       "esa-brive": {
         "slug": "esa-brive",
@@ -1981,7 +2122,8 @@
           "700": "f6be8c07",
           "1500": "6aabfdba",
           "3000": "38bf1677"
-        }
+        },
+        "svgHash": "837409ee"
       },
       "esof-vendee-la-roche-sur-yon": {
         "slug": "esof-vendee-la-roche-sur-yon",
@@ -1995,7 +2137,8 @@
           "700": "0a7a3de4",
           "1500": "0b90e277",
           "3000": "d815a84b"
-        }
+        },
+        "svgHash": "9a6c4628"
       },
       "evreux-fc-27": {
         "slug": "evreux-fc-27",
@@ -2009,7 +2152,8 @@
           "700": "980ee7db",
           "1500": "2ac806d9",
           "3000": "db4df05e"
-        }
+        },
+        "svgHash": "398cab3d"
       },
       "fa-laval": {
         "slug": "fa-laval",
@@ -2023,7 +2167,8 @@
           "700": "166ed26f",
           "1500": "0ce08d5d",
           "3000": "160348be"
-        }
+        },
+        "svgHash": "44f6bac2"
       },
       "fc-alberes-argeles": {
         "slug": "fc-alberes-argeles",
@@ -2037,7 +2182,8 @@
           "700": "c8f1366b",
           "1500": "46bbd74d",
           "3000": "1830e43a"
-        }
+        },
+        "svgHash": "730ef5a2"
       },
       "fc-antibes": {
         "slug": "fc-antibes",
@@ -2051,7 +2197,8 @@
           "700": "bc44c9e1",
           "1500": "b4b582f2",
           "3000": "ff395198"
-        }
+        },
+        "svgHash": "3af1a724"
       },
       "fc-argentan": {
         "slug": "fc-argentan",
@@ -2065,7 +2212,8 @@
           "700": "924e495c",
           "1500": "5a89f188",
           "3000": "7038c1b1"
-        }
+        },
+        "svgHash": "dc7cf93c"
       },
       "fc-balagne": {
         "slug": "fc-balagne",
@@ -2079,7 +2227,8 @@
           "700": "75dbc79f",
           "1500": "ea3a53ff",
           "3000": "328de2bf"
-        }
+        },
+        "svgHash": "84fe56d0"
       },
       "fc-bischwiller": {
         "slug": "fc-bischwiller",
@@ -2093,7 +2242,8 @@
           "700": "b0e44c82",
           "1500": "b5d7c7bc",
           "3000": "cb763b9f"
-        }
+        },
+        "svgHash": "80d9c156"
       },
       "fc-bressuire": {
         "slug": "fc-bressuire",
@@ -2107,7 +2257,8 @@
           "700": "597fcc2e",
           "1500": "2a493e4e",
           "3000": "c5562b36"
-        }
+        },
+        "svgHash": "23c5e598"
       },
       "fc-challans": {
         "slug": "fc-challans",
@@ -2121,7 +2272,8 @@
           "700": "21262731",
           "1500": "8d0d749f",
           "3000": "475bc7c8"
-        }
+        },
+        "svgHash": "eb2281d4"
       },
       "fc-gueugnon": {
         "slug": "fc-gueugnon",
@@ -2135,7 +2287,8 @@
           "700": "5d54bff3",
           "1500": "cd8232cd",
           "3000": "77344b95"
-        }
+        },
+        "svgHash": "72262dd7"
       },
       "fc-mantois": {
         "slug": "fc-mantois",
@@ -2149,7 +2302,8 @@
           "700": "976ba26b",
           "1500": "070eeee0",
           "3000": "802aff0e"
-        }
+        },
+        "svgHash": "f0be7147"
       },
       "fc-marmande-47": {
         "slug": "fc-marmande-47",
@@ -2163,7 +2317,8 @@
           "700": "b520f380",
           "1500": "5ab1f213",
           "3000": "5d7da89e"
-        }
+        },
+        "svgHash": "241ab299"
       },
       "fc-mulhouse": {
         "slug": "fc-mulhouse",
@@ -2177,7 +2332,8 @@
           "700": "7d7c7652",
           "1500": "0ad0cca5",
           "3000": "290b3fe4"
-        }
+        },
+        "svgHash": "a77295b2"
       },
       "fc-nevers": {
         "slug": "fc-nevers",
@@ -2191,7 +2347,8 @@
           "700": "00e64aae",
           "1500": "9b2d0dd4",
           "3000": "529319ce"
-        }
+        },
+        "svgHash": "2da49912"
       },
       "fc-saint-lo-manche": {
         "slug": "fc-saint-lo-manche",
@@ -2205,7 +2362,8 @@
           "700": "bc378106",
           "1500": "856c625a",
           "3000": "2f6d03c8"
-        }
+        },
+        "svgHash": "611eba7f"
       },
       "fc-saint-medard-en-jalles": {
         "slug": "fc-saint-medard-en-jalles",
@@ -2219,7 +2377,8 @@
           "700": "1fbf3fd4",
           "1500": "9697ccd4",
           "3000": "b2a2010d"
-        }
+        },
+        "svgHash": "d808916b"
       },
       "fc-vaulx-en-velin": {
         "slug": "fc-vaulx-en-velin",
@@ -2233,7 +2392,8 @@
           "700": "ee4b5988",
           "1500": "5dd96d77",
           "3000": "9862e80e"
-        }
+        },
+        "svgHash": "4e854c21"
       },
       "fce-schirrhein-schirrhoffen": {
         "slug": "fce-schirrhein-schirrhoffen",
@@ -2247,7 +2407,8 @@
           "700": "736c4087",
           "1500": "c7f0a5d1",
           "3000": "4735c2e1"
-        }
+        },
+        "svgHash": "970d53f3"
       },
       "fcm-aubervilliers": {
         "slug": "fcm-aubervilliers",
@@ -2261,7 +2422,8 @@
           "700": "5a90e827",
           "1500": "73f986f1",
           "3000": "5203c7f1"
-        }
+        },
+        "svgHash": "b9e5791c"
       },
       "gazelec-ajaccio": {
         "slug": "gazelec-ajaccio",
@@ -2275,7 +2437,8 @@
           "700": "099a3541",
           "1500": "7a991b60",
           "3000": "319ad84e"
-        }
+        },
+        "svgHash": "c39f9365"
       },
       "iris-club-de-croix": {
         "slug": "iris-club-de-croix",
@@ -2289,7 +2452,8 @@
           "700": "d5cef16a",
           "1500": "1a596e10",
           "3000": "0c4d6c07"
-        }
+        },
+        "svgHash": "ad76b1e5"
       },
       "ja-isle": {
         "slug": "ja-isle",
@@ -2303,7 +2467,8 @@
           "700": "fd819d9c",
           "1500": "72ee202f",
           "3000": "1c176137"
-        }
+        },
+        "svgHash": "86ffd2b1"
       },
       "joue-les-tours-fc-touraine": {
         "slug": "joue-les-tours-fc-touraine",
@@ -2317,7 +2482,8 @@
           "700": "25020627",
           "1500": "d45bea40",
           "3000": "a552cb0c"
-        }
+        },
+        "svgHash": "334bc430"
       },
       "jura-sud-foot": {
         "slug": "jura-sud-foot",
@@ -2331,7 +2497,8 @@
           "700": "0de5e050",
           "1500": "cc48933d",
           "3000": "d6a769a8"
-        }
+        },
+        "svgHash": "e7c39602"
       },
       "lamballe-fc": {
         "slug": "lamballe-fc",
@@ -2345,7 +2512,8 @@
           "700": "81364838",
           "1500": "3fab8c58",
           "3000": "16b0e46c"
-        }
+        },
+        "svgHash": "cea06120"
       },
       "lannion-fc": {
         "slug": "lannion-fc",
@@ -2359,7 +2527,8 @@
           "700": "7ed7326a",
           "1500": "3c7c40e5",
           "3000": "401e9f69"
-        }
+        },
+        "svgHash": "8dd08ac8"
       },
       "le-touquet-athletic-club": {
         "slug": "le-touquet-athletic-club",
@@ -2373,7 +2542,8 @@
           "700": "c91f1ee5",
           "1500": "bd3d9dd8",
           "3000": "58aaeeff"
-        }
+        },
+        "svgHash": "ac7cf592"
       },
       "libourne-fa": {
         "slug": "libourne-fa",
@@ -2387,7 +2557,8 @@
           "700": "61f52be2",
           "1500": "d9cbe5a2",
           "3000": "9080c6ae"
-        }
+        },
+        "svgHash": "f4740b0f"
       },
       "louhans-cuiseaux-fc": {
         "slug": "louhans-cuiseaux-fc",
@@ -2401,7 +2572,8 @@
           "700": "ddbad956",
           "1500": "898e4ed1",
           "3000": "1ff9407d"
-        }
+        },
+        "svgHash": "81d5b07c"
       },
       "marignane-gignac-cote-bleue-fc": {
         "slug": "marignane-gignac-cote-bleue-fc",
@@ -2415,7 +2587,8 @@
           "700": "5fc9d0e0",
           "1500": "24407a0c",
           "3000": "142705ec"
-        }
+        },
+        "svgHash": "9f8bd965"
       },
       "montlucon-football": {
         "slug": "montlucon-football",
@@ -2429,7 +2602,8 @@
           "700": "f4f5b5ca",
           "1500": "91bd23fa",
           "3000": "8d5448d5"
-        }
+        },
+        "svgHash": "664860e4"
       },
       "olympique-ales-cevennes": {
         "slug": "olympique-ales-cevennes",
@@ -2443,7 +2617,8 @@
           "700": "e188f71f",
           "1500": "d61d152d",
           "3000": "54b1233f"
-        }
+        },
+        "svgHash": "e82e86df"
       },
       "olympique-charleville-prix-ardenne-metropole": {
         "slug": "olympique-charleville-prix-ardenne-metropole",
@@ -2457,7 +2632,8 @@
           "700": "bf05a866",
           "1500": "5285d07b",
           "3000": "6b9ebb35"
-        }
+        },
+        "svgHash": "0883090e"
       },
       "olympique-saint-quentin": {
         "slug": "olympique-saint-quentin",
@@ -2471,7 +2647,8 @@
           "700": "98f825b6",
           "1500": "f92fa033",
           "3000": "fc81d017"
-        }
+        },
+        "svgHash": "b359aae9"
       },
       "rapid-omnisports-menton": {
         "slug": "rapid-omnisports-menton",
@@ -2485,7 +2662,8 @@
           "700": "d4ee4126",
           "1500": "c68ab20b",
           "3000": "2f946e44"
-        }
+        },
+        "svgHash": "fe7e1743"
       },
       "rc-calais": {
         "slug": "rc-calais",
@@ -2499,7 +2677,8 @@
           "700": "b8c06514",
           "1500": "e0db671a",
           "3000": "68f2dd4f"
-        }
+        },
+        "svgHash": "31a531ca"
       },
       "rc-flechois": {
         "slug": "rc-flechois",
@@ -2513,7 +2692,8 @@
           "700": "07606dc4",
           "1500": "a6fbbce9",
           "3000": "a6dd512d"
-        }
+        },
+        "svgHash": "0b056951"
       },
       "rc-pays-de-grasse": {
         "slug": "rc-pays-de-grasse",
@@ -2527,7 +2707,8 @@
           "700": "04776e81",
           "1500": "eecaacc5",
           "3000": "01b0658e"
-        }
+        },
+        "svgHash": "6205e30e"
       },
       "rc-vichy": {
         "slug": "rc-vichy",
@@ -2541,7 +2722,8 @@
           "700": "50cbc28e",
           "1500": "1cec5730",
           "3000": "82e9d647"
-        }
+        },
+        "svgHash": "4e143bdc"
       },
       "rcs-la-chapelle": {
         "slug": "rcs-la-chapelle",
@@ -2555,7 +2737,8 @@
           "700": "399614f6",
           "1500": "8f98519d",
           "3000": "d604b410"
-        }
+        },
+        "svgHash": "c11485a4"
       },
       "reims-sainte-anne": {
         "slug": "reims-sainte-anne",
@@ -2569,7 +2752,8 @@
           "700": "59a81fec",
           "1500": "d0c16d08",
           "3000": "af73bb19"
-        }
+        },
+        "svgHash": "c495a66d"
       },
       "riviera-fc": {
         "slug": "riviera-fc",
@@ -2583,7 +2767,8 @@
           "700": "673dbb91",
           "1500": "1dcf6e2f",
           "3000": "f2de05c1"
-        }
+        },
+        "svgHash": "71af09c3"
       },
       "saint-nazaire-atlantique-football": {
         "slug": "saint-nazaire-atlantique-football",
@@ -2597,7 +2782,8 @@
           "700": "21e40961",
           "1500": "d07c0adf",
           "3000": "169f2894"
-        }
+        },
+        "svgHash": "e3971d52"
       },
       "saint-pierre-milizac-pays-iroise": {
         "slug": "saint-pierre-milizac-pays-iroise",
@@ -2611,7 +2797,8 @@
           "700": "cc9f2d9f",
           "1500": "6129a535",
           "3000": "d22790ae"
-        }
+        },
+        "svgHash": "3a3fecd6"
       },
       "sainte-genevieve-fc": {
         "slug": "sainte-genevieve-fc",
@@ -2625,7 +2812,8 @@
           "700": "408fe740",
           "1500": "d6df4388",
           "3000": "c199b7a2"
-        }
+        },
+        "svgHash": "355bce1d"
       },
       "sarreguemines-fc": {
         "slug": "sarreguemines-fc",
@@ -2639,7 +2827,8 @@
           "700": "518be7b5",
           "1500": "1fc04933",
           "3000": "956cfd4e"
-        }
+        },
+        "svgHash": "54bd4c46"
       },
       "sc-douai": {
         "slug": "sc-douai",
@@ -2653,7 +2842,8 @@
           "700": "12704a7f",
           "1500": "44cab601",
           "3000": "143fdca5"
-        }
+        },
+        "svgHash": "75d11d36"
       },
       "sc-draguignan": {
         "slug": "sc-draguignan",
@@ -2667,7 +2857,8 @@
           "700": "9b0e74e2",
           "1500": "2e46e517",
           "3000": "08732db2"
-        }
+        },
+        "svgHash": "e36524d2"
       },
       "sc-schiltigheim": {
         "slug": "sc-schiltigheim",
@@ -2681,7 +2872,8 @@
           "700": "2d75cb55",
           "1500": "5631e693",
           "3000": "d61217e2"
-        }
+        },
+        "svgHash": "01227f4f"
       },
       "sca-saint-jean-d-angely": {
         "slug": "sca-saint-jean-d-angely",
@@ -2695,7 +2887,8 @@
           "700": "e66052f0",
           "1500": "01b64fd7",
           "3000": "22231708"
-        }
+        },
+        "svgHash": "9b8a06f3"
       },
       "sco-roubaix-59": {
         "slug": "sco-roubaix-59",
@@ -2709,7 +2902,8 @@
           "700": "a24c80aa",
           "1500": "d144ca6b",
           "3000": "eef0087a"
-        }
+        },
+        "svgHash": "a7f45558"
       },
       "so-chatellerault": {
         "slug": "so-chatellerault",
@@ -2723,7 +2917,8 @@
           "700": "fc8c2ab4",
           "1500": "dccda37d",
           "3000": "c2716443"
-        }
+        },
+        "svgHash": "b0d83e64"
       },
       "so-cholet": {
         "slug": "so-cholet",
@@ -2737,7 +2932,8 @@
           "700": "d520374e",
           "1500": "15dbf53a",
           "3000": "e8bbd483"
-        }
+        },
+        "svgHash": "e1b18942"
       },
       "so-merlebach": {
         "slug": "so-merlebach",
@@ -2751,7 +2947,8 @@
           "700": "2964ad5f",
           "1500": "7af0c2a4",
           "3000": "34370f4b"
-        }
+        },
+        "svgHash": "98020baf"
       },
       "so-millau-football": {
         "slug": "so-millau-football",
@@ -2765,7 +2962,8 @@
           "700": "dc5d124d",
           "1500": "e02e8e2b",
           "3000": "02221a3f"
-        }
+        },
+        "svgHash": "b219f941"
       },
       "spn-vernon-football": {
         "slug": "spn-vernon-football",
@@ -2779,7 +2977,8 @@
           "700": "9569dc7c",
           "1500": "31f5ec9d",
           "3000": "7cae8e12"
-        }
+        },
+        "svgHash": "039a4646"
       },
       "sa-thiers": {
         "slug": "sa-thiers",
@@ -2793,7 +2992,8 @@
           "700": "18f6a95c",
           "1500": "4462336d",
           "3000": "15466b29"
-        }
+        },
+        "svgHash": "fdbb31c7"
       },
       "sr-delle": {
         "slug": "sr-delle",
@@ -2807,7 +3007,8 @@
           "700": "c2994916",
           "1500": "860fb4e7",
           "3000": "e8ed264a"
-        }
+        },
+        "svgHash": "84d568fc"
       },
       "stade-leonard-kreisker": {
         "slug": "stade-leonard-kreisker",
@@ -2821,7 +3022,8 @@
           "700": "479c8b69",
           "1500": "2dca8885",
           "3000": "b17b2f32"
-        }
+        },
+        "svgHash": "cc63b623"
       },
       "su-agen-football": {
         "slug": "su-agen-football",
@@ -2835,7 +3037,8 @@
           "700": "4fc2299f",
           "1500": "ec41bb5e",
           "3000": "40644b67"
-        }
+        },
+        "svgHash": "cb6e63fa"
       },
       "su-dives-cabourg": {
         "slug": "su-dives-cabourg",
@@ -2849,7 +3052,8 @@
           "700": "cf12fdbd",
           "1500": "ec628eae",
           "3000": "84b7c75e"
-        }
+        },
+        "svgHash": "af0b96a1"
       },
       "ta-rennes": {
         "slug": "ta-rennes",
@@ -2863,7 +3067,8 @@
           "700": "92edaa1e",
           "1500": "3e48d64a",
           "3000": "789397f8"
-        }
+        },
+        "svgHash": "a441ea28"
       },
       "thonon-evian-grand-geneve-fc": {
         "slug": "thonon-evian-grand-geneve-fc",
@@ -2877,7 +3082,8 @@
           "700": "954a6938",
           "1500": "b5b9d441",
           "3000": "a5759faa"
-        }
+        },
+        "svgHash": "ec6735f2"
       },
       "thouars-foot-79": {
         "slug": "thouars-foot-79",
@@ -2891,7 +3097,8 @@
           "700": "ed1f5737",
           "1500": "74176b3a",
           "3000": "fd4bfcef"
-        }
+        },
+        "svgHash": "7f2b31ac"
       },
       "trelissac-fc": {
         "slug": "trelissac-fc",
@@ -2905,7 +3112,8 @@
           "700": "78f28936",
           "1500": "1cc8de64",
           "3000": "54743857"
-        }
+        },
+        "svgHash": "d860a4e9"
       },
       "ua-cognac": {
         "slug": "ua-cognac",
@@ -2919,7 +3127,8 @@
           "700": "6bb7ff71",
           "1500": "7cd79adc",
           "3000": "025db00a"
-        }
+        },
+        "svgHash": "0790c13f"
       },
       "ues-montmorillon": {
         "slug": "ues-montmorillon",
@@ -2933,7 +3142,8 @@
           "700": "345e00d7",
           "1500": "63c55965",
           "3000": "b0151f5b"
-        }
+        },
+        "svgHash": "e3e5bea1"
       },
       "uf-touraine": {
         "slug": "uf-touraine",
@@ -2947,7 +3157,8 @@
           "700": "ecc6a0e1",
           "1500": "bdb137bd",
           "3000": "79132709"
-        }
+        },
+        "svgHash": "422b6758"
       },
       "union-juranconnaise": {
         "slug": "union-juranconnaise",
@@ -2961,7 +3172,8 @@
           "700": "f660c4dc",
           "1500": "2babf166",
           "3000": "039c7520"
-        }
+        },
+        "svgHash": "962d9e52"
       },
       "us-bassin-longwy": {
         "slug": "us-bassin-longwy",
@@ -2975,7 +3187,8 @@
           "700": "6cbecfc1",
           "1500": "ff83bdd7",
           "3000": "28725af8"
-        }
+        },
+        "svgHash": "a7451dd6"
       },
       "us-blanzy": {
         "slug": "us-blanzy",
@@ -2989,7 +3202,8 @@
           "700": "5f88f896",
           "1500": "d720b473",
           "3000": "7f6b8c1f"
-        }
+        },
+        "svgHash": "77cc04da"
       },
       "us-chauvigny": {
         "slug": "us-chauvigny",
@@ -3003,7 +3217,8 @@
           "700": "b1486a3d",
           "1500": "8782f6ee",
           "3000": "94bc492a"
-        }
+        },
+        "svgHash": "105fe642"
       },
       "us-colomiers-football": {
         "slug": "us-colomiers-football",
@@ -3017,7 +3232,8 @@
           "700": "7306c37a",
           "1500": "9362f7af",
           "3000": "c10f427b"
-        }
+        },
+        "svgHash": "4ba94ae8"
       },
       "us-ivry-football": {
         "slug": "us-ivry-football",
@@ -3031,7 +3247,8 @@
           "700": "73f5ae6c",
           "1500": "b4c27630",
           "3000": "d13802f6"
-        }
+        },
+        "svgHash": "4a9a31ec"
       },
       "us-laon": {
         "slug": "us-laon",
@@ -3045,7 +3262,8 @@
           "700": "eb5a5ae7",
           "1500": "587de84f",
           "3000": "504b8824"
-        }
+        },
+        "svgHash": "92d076b0"
       },
       "us-lesquin": {
         "slug": "us-lesquin",
@@ -3059,7 +3277,8 @@
           "700": "0919539d",
           "1500": "565067af",
           "3000": "fdce0f05"
-        }
+        },
+        "svgHash": "803dae40"
       },
       "us-pays-de-cassel": {
         "slug": "us-pays-de-cassel",
@@ -3073,7 +3292,8 @@
           "700": "f6614e1f",
           "1500": "44bf62bb",
           "3000": "c86fc00a"
-        }
+        },
+        "svgHash": "6635f5e4"
       },
       "us-philibertine-football": {
         "slug": "us-philibertine-football",
@@ -3087,7 +3307,8 @@
           "700": "e59c39da",
           "1500": "90957415",
           "3000": "fd67e743"
-        }
+        },
+        "svgHash": "08cb2e47"
       },
       "us-pont-de-roide-vermondans": {
         "slug": "us-pont-de-roide-vermondans",
@@ -3101,7 +3322,8 @@
           "700": "cf711ee3",
           "1500": "925b4473",
           "3000": "b42dff98"
-        }
+        },
+        "svgHash": "650318d1"
       },
       "us-saint-pierre-des-corps": {
         "slug": "us-saint-pierre-des-corps",
@@ -3115,7 +3337,8 @@
           "700": "e10877a7",
           "1500": "945208a1",
           "3000": "d0db4173"
-        }
+        },
+        "svgHash": "9ac92d73"
       },
       "us-sarre-union": {
         "slug": "us-sarre-union",
@@ -3129,7 +3352,8 @@
           "700": "14ac1a67",
           "1500": "db82ec1e",
           "3000": "41238b3e"
-        }
+        },
+        "svgHash": "1b1b2c8a"
       },
       "usf-fecamp": {
         "slug": "usf-fecamp",
@@ -3143,7 +3367,8 @@
           "700": "1505a41b",
           "1500": "b48e7001",
           "3000": "3ee7d049"
-        }
+        },
+        "svgHash": "dbfc3fdd"
       },
       "us-lege-cap-ferret": {
         "slug": "us-lege-cap-ferret",
@@ -3157,7 +3382,8 @@
           "700": "064dd8c4",
           "1500": "724fa7ce",
           "3000": "c552bbef"
-        }
+        },
+        "svgHash": "a4b76ae6"
       },
       "usm-senlis": {
         "slug": "usm-senlis",
@@ -3171,7 +3397,8 @@
           "700": "5272e6f1",
           "1500": "0ab22956",
           "3000": "dc7c10c8"
-        }
+        },
+        "svgHash": "d455db3c"
       },
       "vendee-fontenay-foot": {
         "slug": "vendee-fontenay-foot",
@@ -3185,7 +3412,8 @@
           "700": "97451ba2",
           "1500": "21b24767",
           "3000": "02eeaaa6"
-        }
+        },
+        "svgHash": "bdc66d47"
       },
       "vierzon-fc": {
         "slug": "vierzon-fc",
@@ -3199,7 +3427,8 @@
           "700": "2070970e",
           "1500": "a15bab3d",
           "3000": "5b48c3ef"
-        }
+        },
+        "svgHash": "f92785ef"
       },
       "wasquehal-fc": {
         "slug": "wasquehal-fc",
@@ -3213,7 +3442,8 @@
           "700": "483ab031",
           "1500": "4f837d7e",
           "3000": "f86fbca4"
-        }
+        },
+        "svgHash": "3b3a4623"
       },
       "as-saint-ouen-l-aumone": {
         "slug": "as-saint-ouen-l-aumone",
@@ -3227,7 +3457,8 @@
           "700": "f0ef3bf4",
           "1500": "49e10dcb",
           "3000": "5e94f573"
-        }
+        },
+        "svgHash": "d9c67cf1"
       },
       "es-la-ciotat": {
         "slug": "es-la-ciotat",
@@ -3241,7 +3472,8 @@
           "700": "35e7678c",
           "1500": "391ca573",
           "3000": "f5b7618a"
-        }
+        },
+        "svgHash": "d9ce4b2e"
       },
       "as-aulnoye": {
         "slug": "as-aulnoye",
@@ -3255,7 +3487,8 @@
           "700": "05c49df5",
           "1500": "8541ade5",
           "3000": "7ce4e78c"
-        }
+        },
+        "svgHash": "1f239e8d"
       },
       "sr-saint-die-kellermann": {
         "slug": "sr-saint-die-kellermann",
@@ -3269,7 +3502,8 @@
           "700": "cbb72f4f",
           "1500": "49e2212b",
           "3000": "575e2ae7"
-        }
+        },
+        "svgHash": "89d4979f"
       },
       "co-cerizay": {
         "slug": "co-cerizay",
@@ -3283,7 +3517,8 @@
           "700": "53d3f8d0",
           "1500": "5da6d9fa",
           "3000": "e9baca1a"
-        }
+        },
+        "svgHash": "6f55e641"
       },
       "fc-flers": {
         "slug": "fc-flers",
@@ -3297,7 +3532,8 @@
           "700": "82121a05",
           "1500": "c3a7936a",
           "3000": "190fee85"
-        }
+        },
+        "svgHash": "70290355"
       },
       "conde-sports": {
         "slug": "conde-sports",
@@ -3311,7 +3547,8 @@
           "700": "aea8b86c",
           "1500": "654d0336",
           "3000": "50ac828d"
-        }
+        },
+        "svgHash": "368eb496"
       },
       "la-vitreenne-fc": {
         "slug": "la-vitreenne-fc",
@@ -3325,7 +3562,8 @@
           "700": "7b27a364",
           "1500": "4bc15535",
           "3000": "0aafdc77"
-        }
+        },
+        "svgHash": "3edf9bb4"
       },
       "paris-uc": {
         "slug": "paris-uc",
@@ -3339,7 +3577,8 @@
           "700": "3c04d10b",
           "1500": "da8bc7d7",
           "3000": "569f87f2"
-        }
+        },
+        "svgHash": "60f8e183"
       },
       "cms-oissel": {
         "slug": "cms-oissel",
@@ -3353,7 +3592,8 @@
           "700": "69c71715",
           "1500": "6ecdc2eb",
           "3000": "2f31e3ef"
-        }
+        },
+        "svgHash": "a53e4188"
       },
       "us-raon-l-etape": {
         "slug": "us-raon-l-etape",
@@ -3367,7 +3607,8 @@
           "700": "141a0ad9",
           "1500": "ddd175f0",
           "3000": "269c164b"
-        }
+        },
+        "svgHash": "fab8e004"
       },
       "fc-wissembourg": {
         "slug": "fc-wissembourg",
@@ -3381,7 +3622,8 @@
           "700": "f3527835",
           "1500": "71902b5c",
           "3000": "17369876"
-        }
+        },
+        "svgHash": "421c1110"
       },
       "ac-cambrai": {
         "slug": "ac-cambrai",
@@ -3395,7 +3637,8 @@
           "700": "881f6738",
           "1500": "dc21ee8a",
           "3000": "3206c8a5"
-        }
+        },
+        "svgHash": "5a23fe1f"
       },
       "cs-avion": {
         "slug": "cs-avion",
@@ -3409,7 +3652,8 @@
           "700": "091f64fe",
           "1500": "93522d61",
           "3000": "0db37d05"
-        }
+        },
+        "svgHash": "000c1c5f"
       },
       "js-cugnaux": {
         "slug": "js-cugnaux",
@@ -3423,7 +3667,8 @@
           "700": "b7c1ad59",
           "1500": "dd12c811",
           "3000": "71db1c6a"
-        }
+        },
+        "svgHash": "84096c83"
       },
       "ja-drancy": {
         "slug": "ja-drancy",
@@ -3437,13 +3682,15 @@
           "700": "8d7b2822",
           "1500": "ab137b49",
           "3000": "036b64b3"
-        }
+        },
+        "svgHash": "2c7b7729"
       },
       "so-romorantin": {
         "slug": "so-romorantin",
         "league": "ligue-1",
         "name": "SO Romorantin",
-        "hash": "7647e828"
+        "hash": "7647e828",
+        "svgHash": "cfa2fa7e"
       },
       "us-forbach-football": {
         "slug": "us-forbach-football",
@@ -3457,7 +3704,8 @@
           "700": "c8445f21",
           "1500": "38794765",
           "3000": "c1353bbe"
-        }
+        },
+        "svgHash": "a3442d34"
       },
       "montauban-fc-tarn-et-garonne": {
         "slug": "montauban-fc-tarn-et-garonne",
@@ -3471,7 +3719,8 @@
           "700": "f8ae8d54",
           "1500": "45c1a53c",
           "3000": "8de13cf7"
-        }
+        },
+        "svgHash": "1ff804e6"
       },
       "fusc-bois-guillaume": {
         "slug": "fusc-bois-guillaume",
@@ -3485,7 +3734,8 @@
           "700": "18c12788",
           "1500": "8d0da25f",
           "3000": "141ff259"
-        }
+        },
+        "svgHash": "884eec05"
       },
       "fc-bassin-d-arcachon": {
         "slug": "fc-bassin-d-arcachon",
@@ -3499,7 +3749,8 @@
           "700": "fa3b1395",
           "1500": "37249005",
           "3000": "6d75feae"
-        }
+        },
+        "svgHash": "c76a4cb8"
       },
       "af-virois": {
         "slug": "af-virois",
@@ -3513,7 +3764,8 @@
           "700": "6479e307",
           "1500": "30050ea8",
           "3000": "46d3b806"
-        }
+        },
+        "svgHash": "b36fa555"
       },
       "es-saintes": {
         "slug": "es-saintes",
@@ -3527,7 +3779,8 @@
           "700": "5eaac785",
           "1500": "dd265995",
           "3000": "ad4c9ed0"
-        }
+        },
+        "svgHash": "c488c5f1"
       },
       "racing-besancon": {
         "slug": "racing-besancon",
@@ -3541,7 +3794,8 @@
           "700": "b2dc2aa9",
           "1500": "133d0a1e",
           "3000": "d888d531"
-        }
+        },
+        "svgHash": "4d6be3bb"
       },
       "us-marseille-endoume-catalans": {
         "slug": "us-marseille-endoume-catalans",
@@ -3555,7 +3809,8 @@
           "700": "c522578d",
           "1500": "8b8916e8",
           "3000": "81397d94"
-        }
+        },
+        "svgHash": "20da88d9"
       },
       "asm-belfort-fc": {
         "slug": "asm-belfort-fc",
@@ -3569,7 +3824,8 @@
           "700": "7f0f8cce",
           "1500": "8290998f",
           "3000": "44c6b444"
-        }
+        },
+        "svgHash": "d8b0c371"
       },
       "fc-sete-34": {
         "slug": "fc-sete-34",
@@ -3583,7 +3839,8 @@
           "700": "13d8f3f7",
           "1500": "96edd37f",
           "3000": "8f6b481f"
-        }
+        },
+        "svgHash": "b8e058ae"
       },
       "fc-quimperle": {
         "slug": "fc-quimperle",
@@ -3597,7 +3854,8 @@
           "700": "84460a00",
           "1500": "981a2bd4",
           "3000": "2e7e34ac"
-        }
+        },
+        "svgHash": "320605f2"
       },
       "sa-merignac-football": {
         "slug": "sa-merignac-football",
@@ -3611,7 +3869,8 @@
           "700": "77467ea8",
           "1500": "91c28f8f",
           "3000": "980aa235"
-        }
+        },
+        "svgHash": "ee4fe7bf"
       },
       "sable-fc": {
         "slug": "sable-fc",
@@ -3625,7 +3884,8 @@
           "700": "be39ee58",
           "1500": "84260182",
           "3000": "cfb369f4"
-        }
+        },
+        "svgHash": "4480812c"
       },
       "as-beauvais-oise": {
         "slug": "as-beauvais-oise",
@@ -3639,7 +3899,8 @@
           "700": "2a2a3f81",
           "1500": "a492a0e8",
           "3000": "a85e2261"
-        }
+        },
+        "svgHash": "3fb3f068"
       },
       "us-pays-de-saint-omer": {
         "slug": "us-pays-de-saint-omer",
@@ -3653,7 +3914,8 @@
           "700": "0cdb1e10",
           "1500": "991707dd",
           "3000": "f7d5b9dc"
-        }
+        },
+        "svgHash": "b6b43274"
       },
       "es-segre-ha-football": {
         "slug": "es-segre-ha-football",
@@ -3667,7 +3929,8 @@
           "700": "a2a1cd54",
           "1500": "aa447c9c",
           "3000": "891fc14f"
-        }
+        },
+        "svgHash": "63feb049"
       },
       "fc-sens": {
         "slug": "fc-sens",
@@ -3681,7 +3944,8 @@
           "700": "c538b9ca",
           "1500": "ccbe427c",
           "3000": "371f79cd"
-        }
+        },
+        "svgHash": "759dbc0a"
       },
       "amicale-luce-football": {
         "slug": "amicale-luce-football",
@@ -3695,7 +3959,8 @@
           "700": "f42da8b3",
           "1500": "d312149c",
           "3000": "a6198edf"
-        }
+        },
+        "svgHash": "c9d2b1af"
       },
       "asptt-caen-football": {
         "slug": "asptt-caen-football",
@@ -3709,7 +3974,8 @@
           "700": "4a9bd248",
           "1500": "26f608c6",
           "3000": "9806be37"
-        }
+        },
+        "svgHash": "a8f474fa"
       },
       "us-fougeres": {
         "slug": "us-fougeres",
@@ -3723,7 +3989,8 @@
           "700": "fcd15532",
           "1500": "2e0d2bcd",
           "3000": "e3515c88"
-        }
+        },
+        "svgHash": "0b0302ae"
       },
       "jarville-jeunes-football": {
         "slug": "jarville-jeunes-football",
@@ -3737,7 +4004,8 @@
           "700": "9b08ecd6",
           "1500": "6e052a63",
           "3000": "acee0fec"
-        }
+        },
+        "svgHash": "3dea3df3"
       },
       "fc-chalon": {
         "slug": "fc-chalon",
@@ -3751,7 +4019,8 @@
           "700": "5eb66136",
           "1500": "d2539006",
           "3000": "994ed24a"
-        }
+        },
+        "svgHash": "d818bbde"
       },
       "us-vandoeuvre-football": {
         "slug": "us-vandoeuvre-football",
@@ -3765,7 +4034,8 @@
           "700": "830f072e",
           "1500": "ea56d693",
           "3000": "ab1db6e0"
-        }
+        },
+        "svgHash": "0dba609d"
       },
       "blois-football-41": {
         "slug": "blois-football-41",
@@ -3779,7 +4049,8 @@
           "700": "a17926d8",
           "1500": "0f84e113",
           "3000": "2ecc4382"
-        }
+        },
+        "svgHash": "f6827bf7"
       },
       "us-tourcoing": {
         "slug": "us-tourcoing",
@@ -3793,7 +4064,8 @@
           "700": "fe58e2e4",
           "1500": "a4035208",
           "3000": "aa4f1ab1"
-        }
+        },
+        "svgHash": "32f63418"
       },
       "stade-montois-football": {
         "slug": "stade-montois-football",
@@ -3807,7 +4079,8 @@
           "700": "43f46303",
           "1500": "4162be65",
           "3000": "ad6b0d42"
-        }
+        },
+        "svgHash": "fc8d2cc0"
       },
       "us-gravelines-football": {
         "slug": "us-gravelines-football",
@@ -3821,7 +4094,8 @@
           "700": "12310d3f",
           "1500": "5d5ecb28",
           "3000": "d361545d"
-        }
+        },
+        "svgHash": "df505e63"
       },
       "salon-bel-air-foot": {
         "slug": "salon-bel-air-foot",
@@ -3835,7 +4109,8 @@
           "700": "45723e07",
           "1500": "f37e92d9",
           "3000": "e4b94dff"
-        }
+        },
+        "svgHash": "412951f8"
       },
       "ac-arlesien": {
         "slug": "ac-arlesien",
@@ -3849,7 +4124,8 @@
           "700": "1debacc3",
           "1500": "67b195a8",
           "3000": "c8038609"
-        }
+        },
+        "svgHash": "627c4a3d"
       },
       "rc-lons": {
         "slug": "rc-lons",
@@ -3863,7 +4139,8 @@
           "700": "57afa90c",
           "1500": "64cadb75",
           "3000": "285d01eb"
-        }
+        },
+        "svgHash": "4f5b5fa1"
       },
       "gallia-club-olympique-bihorellais": {
         "slug": "gallia-club-olympique-bihorellais",
@@ -3877,7 +4154,8 @@
           "700": "f730a315",
           "1500": "4067d894",
           "3000": "6a90e3bf"
-        }
+        },
+        "svgHash": "83d2bf24"
       },
       "avenir-foot-lozere": {
         "slug": "avenir-foot-lozere",
@@ -3891,7 +4169,8 @@
           "700": "19a30386",
           "1500": "ab72d610",
           "3000": "a9d0ec50"
-        }
+        },
+        "svgHash": "1c401c6b"
       },
       "as-porto-vecchio": {
         "slug": "as-porto-vecchio",
@@ -3905,7 +4184,8 @@
           "700": "0fb9be40",
           "1500": "0a1b5a6d",
           "3000": "a2f3edae"
-        }
+        },
+        "svgHash": "a077588b"
       },
       "fc-bassin-piennois": {
         "slug": "fc-bassin-piennois",
@@ -3919,7 +4199,8 @@
           "700": "4360c479",
           "1500": "d1bfdce4",
           "3000": "ebfb3c95"
-        }
+        },
+        "svgHash": "c66b3b33"
       },
       "pacy-menilles-racing-club": {
         "slug": "pacy-menilles-racing-club",
@@ -3933,7 +4214,8 @@
           "700": "5ba34724",
           "1500": "7ff3c935",
           "3000": "9049fe47"
-        }
+        },
+        "svgHash": "323b3e1e"
       },
       "oc-chateaudun": {
         "slug": "oc-chateaudun",
@@ -3947,7 +4229,8 @@
           "700": "b7d97eaf",
           "1500": "48b9a5ee",
           "3000": "10a7affe"
-        }
+        },
+        "svgHash": "b7b50dd3"
       },
       "us-reipertswiller": {
         "slug": "us-reipertswiller",
@@ -3961,7 +4244,8 @@
           "700": "52d838a9",
           "1500": "6cee843e",
           "3000": "189bd1be"
-        }
+        },
+        "svgHash": "635d1413"
       },
       "us-maubeuge": {
         "slug": "us-maubeuge",
@@ -3975,7 +4259,8 @@
           "700": "75b76281",
           "1500": "266c2d10",
           "3000": "84234109"
-        }
+        },
+        "svgHash": "b659e705"
       },
       "us-change": {
         "slug": "us-change",
@@ -3989,7 +4274,8 @@
           "700": "5aa6331b",
           "1500": "62d8c6f0",
           "3000": "3a63b0bb"
-        }
+        },
+        "svgHash": "83f04482"
       },
       "as-talange": {
         "slug": "as-talange",
@@ -4003,7 +4289,8 @@
           "700": "4e638faf",
           "1500": "5ae77f29",
           "3000": "54e5babc"
-        }
+        },
+        "svgHash": "cc472ac5"
       },
       "as-frontignan-ac": {
         "slug": "as-frontignan-ac",
@@ -4017,7 +4304,8 @@
           "700": "d402d6d1",
           "1500": "12215305",
           "3000": "dd6ec5fb"
-        }
+        },
+        "svgHash": "8bf09a00"
       },
       "arras-fa": {
         "slug": "arras-fa",
@@ -4031,7 +4319,8 @@
           "700": "f06bed4e",
           "1500": "d8a6ce69",
           "3000": "bf220c45"
-        }
+        },
+        "svgHash": "53373db4"
       },
       "sc-hazebrouck": {
         "slug": "sc-hazebrouck",
@@ -4045,7 +4334,8 @@
           "700": "c05c594f",
           "1500": "8fc89c52",
           "3000": "a7aec56f"
-        }
+        },
+        "svgHash": "a212f5b3"
       },
       "sud-nivernais-imphy-decize": {
         "slug": "sud-nivernais-imphy-decize",
@@ -4059,7 +4349,8 @@
           "700": "fb3165c7",
           "1500": "c30afe6f",
           "3000": "8b50378d"
-        }
+        },
+        "svgHash": "f6382061"
       },
       "as-ifs": {
         "slug": "as-ifs",
@@ -4073,7 +4364,8 @@
           "700": "51c986e7",
           "1500": "974e9332",
           "3000": "44e253f6"
-        }
+        },
+        "svgHash": "d36d677c"
       },
       "vannes-olympique-club": {
         "slug": "vannes-olympique-club",
@@ -4087,7 +4379,8 @@
           "700": "dde30a65",
           "1500": "885946a4",
           "3000": "8c353288"
-        }
+        },
+        "svgHash": "26d9cad7"
       },
       "rco-agde": {
         "slug": "rco-agde",
@@ -4101,7 +4394,8 @@
           "700": "95cee50d",
           "1500": "e83f613c",
           "3000": "ea0e8e7e"
-        }
+        },
+        "svgHash": "e0211a52"
       },
       "usc-corte": {
         "slug": "usc-corte",
@@ -4115,7 +4409,8 @@
           "700": "5e32eeea",
           "1500": "f4e7ff72",
           "3000": "102753ad"
-        }
+        },
+        "svgHash": "43032e35"
       },
       "stade-heninois": {
         "slug": "stade-heninois",
@@ -4129,7 +4424,8 @@
           "700": "a7226dfc",
           "1500": "09041f9d",
           "3000": "5eb9c587"
-        }
+        },
+        "svgHash": "e1747daa"
       },
       "afc-creil": {
         "slug": "afc-creil",
@@ -4143,7 +4439,8 @@
           "700": "6793adb4",
           "1500": "de16937b",
           "3000": "c4d7de4e"
-        }
+        },
+        "svgHash": "6b4b3028"
       },
       "gap-foot-05": {
         "slug": "gap-foot-05",
@@ -4157,7 +4454,8 @@
           "700": "db4130ab",
           "1500": "fa3c0114",
           "3000": "8f2aaca3"
-        }
+        },
+        "svgHash": "61f15705"
       },
       "luzenac-ap": {
         "slug": "luzenac-ap",
@@ -4171,7 +4469,8 @@
           "700": "3d70180e",
           "1500": "4797af04",
           "3000": "1df23102"
-        }
+        },
+        "svgHash": "dbbc8da7"
       },
       "stade-bethunois-fc": {
         "slug": "stade-bethunois-fc",
@@ -4185,7 +4484,8 @@
           "700": "82eaf383",
           "1500": "86839ad1",
           "3000": "50a55a98"
-        }
+        },
+        "svgHash": "0deed8d8"
       },
       "as-prix-les-mezieres": {
         "slug": "as-prix-les-mezieres",
@@ -4199,7 +4499,8 @@
           "700": "9eb08a62",
           "1500": "1a28eac9",
           "3000": "8db7ab9b"
-        }
+        },
+        "svgHash": "d8cfafa5"
       },
       "es-arques-football": {
         "slug": "es-arques-football",
@@ -4213,7 +4514,8 @@
           "700": "d815f1ec",
           "1500": "6cc1ff7a",
           "3000": "a070bea3"
-        }
+        },
+        "svgHash": "0be712c3"
       },
       "jura-dolois-football": {
         "slug": "jura-dolois-football",
@@ -4227,7 +4529,8 @@
           "700": "dcba162d",
           "1500": "bbfbcacf",
           "3000": "ce46547b"
-        }
+        },
+        "svgHash": "f08703be"
       },
       "usm-montargis-football": {
         "slug": "usm-montargis-football",
@@ -4241,7 +4544,8 @@
           "700": "5716a182",
           "1500": "f20c0752",
           "3000": "8aa1aa6e"
-        }
+        },
+        "svgHash": "21d11014"
       },
       "entente-sannois-saint-gratien": {
         "slug": "entente-sannois-saint-gratien",
@@ -4255,7 +4559,8 @@
           "700": "e7bcd730",
           "1500": "1d130f95",
           "3000": "028eb3fa"
-        }
+        },
+        "svgHash": "99b03bd7"
       },
       "es-le-cannet-rocheville": {
         "slug": "es-le-cannet-rocheville",
@@ -4269,7 +4574,8 @@
           "700": "fd622382",
           "1500": "f489ca7f",
           "3000": "d97f8be5"
-        }
+        },
+        "svgHash": "0f2b53da"
       },
       "moulins-yzeure-foot-03": {
         "slug": "moulins-yzeure-foot-03",
@@ -4283,7 +4589,8 @@
           "700": "36776aaf",
           "1500": "52540476",
           "3000": "372ccf43"
-        }
+        },
+        "svgHash": "e4ed545e"
       },
       "fc-bourgoin-jallieu": {
         "slug": "fc-bourgoin-jallieu",
@@ -4297,7 +4604,8 @@
           "700": "37b90931",
           "1500": "323f5547",
           "3000": "98f89176"
-        }
+        },
+        "svgHash": "602898e8"
       },
       "stade-bordelais-football": {
         "slug": "stade-bordelais-football",
@@ -4311,7 +4619,8 @@
           "700": "49f7e32c",
           "1500": "695a0399",
           "3000": "9cf08f49"
-        }
+        },
+        "svgHash": "95797d96"
       },
       "us-montagnarde": {
         "slug": "us-montagnarde",
@@ -4325,7 +4634,8 @@
           "700": "7d075509",
           "1500": "78487791",
           "3000": "3d824a90"
-        }
+        },
+        "svgHash": "38948d01"
       },
       "as-pierrots-vauban-strasbourg": {
         "slug": "as-pierrots-vauban-strasbourg",
@@ -4339,7 +4649,8 @@
           "700": "5ab59b92",
           "1500": "281acb95",
           "3000": "aec7edf9"
-        }
+        },
+        "svgHash": "fc706895"
       },
       "chambery-savoie-football": {
         "slug": "chambery-savoie-football",
@@ -4353,7 +4664,8 @@
           "700": "1c31ef03",
           "1500": "2ed42ba4",
           "3000": "5f8a9bc4"
-        }
+        },
+        "svgHash": "e77b5f37"
       },
       "cs-meaux-af": {
         "slug": "cs-meaux-af",
@@ -4367,7 +4679,8 @@
           "700": "c6517255",
           "1500": "766bd01a",
           "3000": "c1ef348d"
-        }
+        },
+        "svgHash": "0e891f80"
       },
       "perigueux-foot": {
         "slug": "perigueux-foot",
@@ -4381,7 +4694,8 @@
           "700": "c9370486",
           "1500": "da52d16c",
           "3000": "7d7ac409"
-        }
+        },
+        "svgHash": "936a8040"
       },
       "stade-plabennecois-football": {
         "slug": "stade-plabennecois-football",
@@ -4395,7 +4709,8 @@
           "700": "5114f499",
           "1500": "4afc7ee6",
           "3000": "83816449"
-        }
+        },
+        "svgHash": "be1e4ae2"
       },
       "as-muret": {
         "slug": "as-muret",
@@ -4409,7 +4724,8 @@
           "700": "3dfedcd6",
           "1500": "eedda1d8",
           "3000": "904f02d7"
-        }
+        },
+        "svgHash": "7c85c341"
       },
       "les-genets-d-anglet": {
         "slug": "les-genets-d-anglet",
@@ -4423,7 +4739,8 @@
           "700": "ac597b8e",
           "1500": "35e3dcd6",
           "3000": "d44cd4f8"
-        }
+        },
+        "svgHash": "7f66bc19"
       },
       "us-mer": {
         "slug": "us-mer",
@@ -4437,7 +4754,8 @@
           "700": "d4e8b9b7",
           "1500": "460b7508",
           "3000": "3370d53c"
-        }
+        },
+        "svgHash": "cf993468"
       },
       "fc-langonnais": {
         "slug": "fc-langonnais",
@@ -4451,7 +4769,8 @@
           "700": "7c1c85c3",
           "1500": "2bfb3c39",
           "3000": "97fc3eec"
-        }
+        },
+        "svgHash": "90d5769d"
       },
       "is-selongey-football": {
         "slug": "is-selongey-football",
@@ -4465,13 +4784,15 @@
           "700": "ae6b6850",
           "1500": "183b336d",
           "3000": "d5a29ce3"
-        }
+        },
+        "svgHash": "385f29a3"
       },
       "sc-selestat": {
         "slug": "sc-selestat",
         "league": "ligue-1",
         "name": "SC Sélestat",
-        "hash": "99c32611"
+        "hash": "99c32611",
+        "svgHash": "6db69d8a"
       },
       "usja-carquefou": {
         "slug": "usja-carquefou",
@@ -4485,7 +4806,8 @@
           "700": "b8a0ae06",
           "1500": "8262afbb",
           "3000": "7933f880"
-        }
+        },
+        "svgHash": "5e807823"
       },
       "rochefort-fc": {
         "slug": "rochefort-fc",
@@ -4499,7 +4821,8 @@
           "700": "4a11fe53",
           "1500": "d8f073f3",
           "3000": "0978fadd"
-        }
+        },
+        "svgHash": "35c0bb11"
       },
       "stade-poitevin-fc": {
         "slug": "stade-poitevin-fc",
@@ -4513,7 +4836,8 @@
           "700": "7a10389b",
           "1500": "0d4e86ec",
           "3000": "bd6702c1"
-        }
+        },
+        "svgHash": "774a1d41"
       },
       "aurillac-fc": {
         "slug": "aurillac-fc",
@@ -4527,7 +4851,8 @@
           "700": "25ed4852",
           "1500": "4a1b8703",
           "3000": "8c74ef45"
-        }
+        },
+        "svgHash": "b3663d0c"
       },
       "chaumont-fc": {
         "slug": "chaumont-fc",
@@ -4541,7 +4866,8 @@
           "700": "466e0ea8",
           "1500": "7e6c044b",
           "3000": "5c8fd067"
-        }
+        },
+        "svgHash": "61eda992"
       },
       "fc-vesoul": {
         "slug": "fc-vesoul",
@@ -4555,7 +4881,8 @@
           "700": "b4db0713",
           "1500": "7ded87d4",
           "3000": "643d800c"
-        }
+        },
+        "svgHash": "eb5966e1"
       },
       "macon-71": {
         "slug": "macon-71",
@@ -4569,7 +4896,8 @@
           "700": "ac0dad11",
           "1500": "a9f9f482",
           "3000": "ac02821f"
-        }
+        },
+        "svgHash": "3dbd36c8"
       },
       "rc-epernay": {
         "slug": "rc-epernay",
@@ -4583,7 +4911,8 @@
           "700": "291aa72e",
           "1500": "2d3a9b15",
           "3000": "3187bad2"
-        }
+        },
+        "svgHash": "5068f182"
       },
       "olympique-de-valence": {
         "slug": "olympique-de-valence",
@@ -4597,7 +4926,8 @@
           "700": "6c728305",
           "1500": "e092bf4c",
           "3000": "f4b1ac23"
-        }
+        },
+        "svgHash": "763d2720"
       },
       "as-la-chataigneraie": {
         "slug": "as-la-chataigneraie",
@@ -4611,7 +4941,8 @@
           "700": "279abdf0",
           "1500": "c31fe2bf",
           "3000": "bdaa3f24"
-        }
+        },
+        "svgHash": "70515049"
       },
       "bayeux-fc": {
         "slug": "bayeux-fc",
@@ -4625,7 +4956,8 @@
           "700": "2eedd73c",
           "1500": "1546f0d4",
           "3000": "11ef4206"
-        }
+        },
+        "svgHash": "930217d0"
       },
       "esa-linas-montlhery": {
         "slug": "esa-linas-montlhery",
@@ -4639,7 +4971,8 @@
           "700": "8295088b",
           "1500": "72f0302e",
           "3000": "588d3822"
-        }
+        },
+        "svgHash": "8bbd6187"
       },
       "fc-chamalieres": {
         "slug": "fc-chamalieres",
@@ -4653,7 +4986,8 @@
           "700": "0bab6819",
           "1500": "658c8772",
           "3000": "d0369d8d"
-        }
+        },
+        "svgHash": "4ee2c474"
       },
       "quimper-kerfeunteun-fc": {
         "slug": "quimper-kerfeunteun-fc",
@@ -4667,7 +5001,8 @@
           "700": "4d381878",
           "1500": "f9fc97eb",
           "3000": "d4663f49"
-        }
+        },
+        "svgHash": "eed2fed7"
       },
       "saran-fc": {
         "slug": "saran-fc",
@@ -4681,7 +5016,8 @@
           "700": "7e653389",
           "1500": "a2514f9f",
           "3000": "a3e6b77d"
-        }
+        },
+        "svgHash": "9bf07d9f"
       },
       "stade-beaucairois": {
         "slug": "stade-beaucairois",
@@ -4695,7 +5031,8 @@
           "700": "5b67fef6",
           "1500": "96ed00a4",
           "3000": "35a2e857"
-        }
+        },
+        "svgHash": "52f9765b"
       },
       "us-alencon": {
         "slug": "us-alencon",
@@ -4709,7 +5046,8 @@
           "700": "2d564e0c",
           "1500": "055f3d6b",
           "3000": "bbf430e1"
-        }
+        },
+        "svgHash": "a5dc7913"
       },
       "cso-amneville": {
         "slug": "cso-amneville",
@@ -4723,7 +5061,8 @@
           "700": "a5747992",
           "1500": "0ab6a48f",
           "3000": "72fa4790"
-        }
+        },
+        "svgHash": "ddf8ff47"
       },
       "fa-carcassonne": {
         "slug": "fa-carcassonne",
@@ -4737,7 +5076,8 @@
           "700": "51d5a4ad",
           "1500": "7780fef8",
           "3000": "bd549d88"
-        }
+        },
+        "svgHash": "3718dae9"
       },
       "fc-montceau-bourgogne": {
         "slug": "fc-montceau-bourgogne",
@@ -4751,7 +5091,8 @@
           "700": "e299ac0d",
           "1500": "a3cbe4f6",
           "3000": "8bf43f55"
-        }
+        },
+        "svgHash": "737eb24e"
       },
       "roannais-foot-42": {
         "slug": "roannais-foot-42",
@@ -4765,7 +5106,8 @@
           "700": "e47c1325",
           "1500": "7e3001f6",
           "3000": "0c45ee01"
-        }
+        },
+        "svgHash": "eec5d8da"
       },
       "ums-montelimar": {
         "slug": "ums-montelimar",
@@ -4779,7 +5121,8 @@
           "700": "54a2c6dc",
           "1500": "8ace1d73",
           "3000": "122b3e85"
-        }
+        },
+        "svgHash": "23c6dba5"
       },
       "ac-boulogne-billancourt": {
         "slug": "ac-boulogne-billancourt",
@@ -4793,13 +5136,15 @@
           "700": "3ac4b837",
           "1500": "e10fc848",
           "3000": "bf3ba326"
-        }
+        },
+        "svgHash": "54e8f7f8"
       },
       "ain-sud": {
         "slug": "ain-sud",
         "league": "ligue-1",
         "name": "Ain Sud",
-        "hash": "4d0f1f7d"
+        "hash": "4d0f1f7d",
+        "svgHash": "589bc6a0"
       },
       "ca-vitry": {
         "slug": "ca-vitry",
@@ -4813,13 +5158,15 @@
           "700": "01570369",
           "1500": "669b25d4",
           "3000": "6abace27"
-        }
+        },
+        "svgHash": "2b0110d2"
       },
       "fc-lyon": {
         "slug": "fc-lyon",
         "league": "ligue-1",
         "name": "FC Lyon",
-        "hash": "b0880c6f"
+        "hash": "b0880c6f",
+        "svgHash": "360dd5a1"
       },
       "fc-pont-l-abbe": {
         "slug": "fc-pont-l-abbe",
@@ -4833,7 +5180,8 @@
           "700": "5f6f1fc6",
           "1500": "1199b44a",
           "3000": "17ce4204"
-        }
+        },
+        "svgHash": "3ee3b64f"
       },
       "fc-saint-louis-neuweg": {
         "slug": "fc-saint-louis-neuweg",
@@ -4847,7 +5195,8 @@
           "700": "58b6f968",
           "1500": "d6fdb456",
           "3000": "c6aa07a0"
-        }
+        },
+        "svgHash": "c61f1f37"
       },
       "jeunesse-villenavaise": {
         "slug": "jeunesse-villenavaise",
@@ -4861,7 +5210,8 @@
           "700": "1f9209a0",
           "1500": "ccc54ebc",
           "3000": "f36e28ef"
-        }
+        },
+        "svgHash": "fa78343a"
       },
       "lucon-fc": {
         "slug": "lucon-fc",
@@ -4875,7 +5225,8 @@
           "700": "d3b0be95",
           "1500": "3896b64b",
           "3000": "316f053d"
-        }
+        },
+        "svgHash": "e7526fae"
       },
       "olympique-grande-synthe": {
         "slug": "olympique-grande-synthe",
@@ -4889,7 +5240,8 @@
           "700": "84bf8fa4",
           "1500": "5de9eeeb",
           "3000": "7ba1dc4a"
-        }
+        },
+        "svgHash": "195cdad9"
       },
       "rc-ancenis-saint-gereon": {
         "slug": "rc-ancenis-saint-gereon",
@@ -4903,7 +5255,8 @@
           "700": "511ed872",
           "1500": "3aaaefff",
           "3000": "a00c42e1"
-        }
+        },
+        "svgHash": "62b088bc"
       },
       "us-senart-moissy": {
         "slug": "us-senart-moissy",
@@ -4917,7 +5270,8 @@
           "700": "aa0e86be",
           "1500": "c8c61a03",
           "3000": "63dc8faa"
-        }
+        },
+        "svgHash": "10d5fc7e"
       },
       "fc-cournon-d-auvergne": {
         "slug": "fc-cournon-d-auvergne",
@@ -4931,7 +5285,8 @@
           "700": "4569cf59",
           "1500": "7a893540",
           "3000": "615cae5d"
-        }
+        },
+        "svgHash": "5b87b9c2"
       },
       "es-viry-chatillon": {
         "slug": "es-viry-chatillon",
@@ -4945,7 +5300,8 @@
           "700": "d000d51e",
           "1500": "4c5a45c3",
           "3000": "b62402fa"
-        }
+        },
+        "svgHash": "27608d9c"
       },
       "fc-saint-leu-95": {
         "slug": "fc-saint-leu-95",
@@ -4959,7 +5315,8 @@
           "700": "b6e65420",
           "1500": "a58c8b8a",
           "3000": "23561b9d"
-        }
+        },
+        "svgHash": "22f863bb"
       },
       "blanc-mesnil-sf": {
         "slug": "blanc-mesnil-sf",
@@ -4973,7 +5330,8 @@
           "700": "77cf1ae0",
           "1500": "b87a0151",
           "3000": "4458b7dd"
-        }
+        },
+        "svgHash": "85961c2e"
       },
       "us-saint-georges-les-ancizes": {
         "slug": "us-saint-georges-les-ancizes",
@@ -4987,7 +5345,8 @@
           "700": "b7931a77",
           "1500": "a19cc738",
           "3000": "5e45d30f"
-        }
+        },
+        "svgHash": "d06ffb80"
       },
       "usa-clichy": {
         "slug": "usa-clichy",
@@ -5001,7 +5360,8 @@
           "700": "7551d34c",
           "1500": "14753631",
           "3000": "aa58a97a"
-        }
+        },
+        "svgHash": "0b6ceee5"
       },
       "us-annemasse-ambilly-gaillard": {
         "slug": "us-annemasse-ambilly-gaillard",
@@ -5015,7 +5375,8 @@
           "700": "7600c77c",
           "1500": "117e9621",
           "3000": "c1b7d9a7"
-        }
+        },
+        "svgHash": "7a13f8db"
       },
       "villemomble-sports": {
         "slug": "villemomble-sports",
@@ -5029,7 +5390,8 @@
           "700": "11aad292",
           "1500": "c3563799",
           "3000": "8d8f5da9"
-        }
+        },
+        "svgHash": "f1da740a"
       },
       "ca-paris-14": {
         "slug": "ca-paris-14",
@@ -5043,7 +5405,8 @@
           "700": "db4025c6",
           "1500": "f3c89b65",
           "3000": "441b4c37"
-        }
+        },
+        "svgHash": "4d02aad5"
       },
       "rc-tournon-tain": {
         "slug": "rc-tournon-tain",
@@ -5057,7 +5420,8 @@
           "700": "28022fa4",
           "1500": "2a5f2a34",
           "3000": "fa6a03ce"
-        }
+        },
+        "svgHash": "ab10486a"
       },
       "evry-fc": {
         "slug": "evry-fc",
@@ -5071,7 +5435,8 @@
           "700": "8fab9609",
           "1500": "1605ead9",
           "3000": "1cd6aa37"
-        }
+        },
+        "svgHash": "32b91436"
       },
       "so-pont-de-cheruy-chavanoz": {
         "slug": "so-pont-de-cheruy-chavanoz",
@@ -5085,7 +5450,8 @@
           "700": "635f96f0",
           "1500": "d175f73c",
           "3000": "b8b8510c"
-        }
+        },
+        "svgHash": "32f9d1c3"
       },
       "cluses-scionzier-fc": {
         "slug": "cluses-scionzier-fc",
@@ -5099,7 +5465,8 @@
           "700": "5f248ebd",
           "1500": "4c8e0e6e",
           "3000": "0a74cda3"
-        }
+        },
+        "svgHash": "1310384b"
       },
       "us-le-pontet": {
         "slug": "us-le-pontet",
@@ -5113,7 +5480,8 @@
           "700": "ec7b3e39",
           "1500": "5b425d9c",
           "3000": "7ff99ab0"
-        }
+        },
+        "svgHash": "b6b6d175"
       },
       "levallois-sc": {
         "slug": "levallois-sc",
@@ -5127,7 +5495,8 @@
           "700": "13360813",
           "1500": "c649cd14",
           "3000": "aba25153"
-        }
+        },
+        "svgHash": "7fe765fd"
       },
       "as-toussieu": {
         "slug": "as-toussieu",
@@ -5141,7 +5510,8 @@
           "700": "ad159002",
           "1500": "5f9fb31e",
           "3000": "a66c2635"
-        }
+        },
+        "svgHash": "67a4a9c2"
       },
       "limoges-football": {
         "slug": "limoges-football",
@@ -5155,7 +5525,8 @@
           "700": "2a236f30",
           "1500": "1b7e2efa",
           "3000": "f80f04b4"
-        }
+        },
+        "svgHash": "d22bacb5"
       },
       "cs-nivolas-vermelle": {
         "slug": "cs-nivolas-vermelle",
@@ -5169,7 +5540,8 @@
           "700": "84ca1ec0",
           "1500": "6a36485d",
           "3000": "4940a495"
-        }
+        },
+        "svgHash": "7d898636"
       },
       "venissieux-fc": {
         "slug": "venissieux-fc",
@@ -5183,7 +5555,8 @@
           "700": "bc4ecd16",
           "1500": "38a7741d",
           "3000": "d794e34a"
-        }
+        },
+        "svgHash": "06dcdc1f"
       },
       "rc-pays-de-fontainebleau": {
         "slug": "rc-pays-de-fontainebleau",
@@ -5197,7 +5570,8 @@
           "700": "f2db3155",
           "1500": "44994d46",
           "3000": "09695fd1"
-        }
+        },
+        "svgHash": "d037b232"
       },
       "as-veore-montoison": {
         "slug": "as-veore-montoison",
@@ -5211,7 +5585,8 @@
           "700": "87c919a4",
           "1500": "d0543d33",
           "3000": "6213b1ce"
-        }
+        },
+        "svgHash": "7ea50c47"
       },
       "as-beaune": {
         "slug": "as-beaune",
@@ -5225,7 +5600,8 @@
           "700": "e77f3ba8",
           "1500": "f0185e78",
           "3000": "32da0b0e"
-        }
+        },
+        "svgHash": "517cb91f"
       },
       "as-quetigny": {
         "slug": "as-quetigny",
@@ -5239,7 +5615,8 @@
           "700": "318a93e3",
           "1500": "6db678ba",
           "3000": "1f035103"
-        }
+        },
+        "svgHash": "27f17a1a"
       },
       "pouzauges-bocage-fc": {
         "slug": "pouzauges-bocage-fc",
@@ -5253,7 +5630,8 @@
           "700": "8fcd0494",
           "1500": "9df78628",
           "3000": "0a7a40a6"
-        }
+        },
+        "svgHash": "c69b0aa4"
       },
       "us-castanet": {
         "slug": "us-castanet",
@@ -5267,7 +5645,8 @@
           "700": "8b9d9395",
           "1500": "c2529b5d",
           "3000": "cecb4eda"
-        }
+        },
+        "svgHash": "6bf5d525"
       },
       "us-combourg": {
         "slug": "us-combourg",
@@ -5281,7 +5660,8 @@
           "700": "ab3e7c30",
           "1500": "440f11b7",
           "3000": "27e86566"
-        }
+        },
+        "svgHash": "d47d57c9"
       },
       "maccabi-paris-metropole": {
         "slug": "maccabi-paris-metropole",
@@ -5295,7 +5675,8 @@
           "700": "867464eb",
           "1500": "a8cd85a3",
           "3000": "3e8afa01"
-        }
+        },
+        "svgHash": "64e5cbd5"
       },
       "olympique-noisy-le-sec": {
         "slug": "olympique-noisy-le-sec",
@@ -5309,7 +5690,8 @@
           "700": "62865109",
           "1500": "4528a579",
           "3000": "e92b9204"
-        }
+        },
+        "svgHash": "9595eed2"
       }
     }
   }

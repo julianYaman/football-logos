@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "senegal",
     "iso2": "SN",
@@ -19,7 +19,8 @@
           "700": "9d38991b",
           "1500": "87192f29",
           "3000": "073dde4b"
-        }
+        },
+        "svgHash": "e7e7aa2d"
       }
     },
     "clubs": {
@@ -35,7 +36,8 @@
           "700": "1eb4c2ac",
           "1500": "3c955da7",
           "3000": "b5e34058"
-        }
+        },
+        "svgHash": "bffee071"
       },
       "essamaye-fc": {
         "slug": "essamaye-fc",
@@ -49,7 +51,8 @@
           "700": "f3d3e8f6",
           "1500": "06c05518",
           "3000": "998edcd4"
-        }
+        },
+        "svgHash": "eba097eb"
       },
       "ajel-de-rufisque": {
         "slug": "ajel-de-rufisque",
@@ -63,7 +66,8 @@
           "700": "02ccaa7d",
           "1500": "ca68c82e",
           "3000": "c0c5b4c9"
-        }
+        },
+        "svgHash": "8fd6505d"
       },
       "casa-sports": {
         "slug": "casa-sports",
@@ -77,7 +81,8 @@
           "700": "9ce7f7d6",
           "1500": "18e90323",
           "3000": "631d9f22"
-        }
+        },
+        "svgHash": "36713595"
       },
       "generation-foot": {
         "slug": "generation-foot",
@@ -91,7 +96,8 @@
           "700": "34bf8260",
           "1500": "67e3054e",
           "3000": "d3ba32cf"
-        }
+        },
+        "svgHash": "26804268"
       },
       "us-ouakam": {
         "slug": "us-ouakam",
@@ -105,7 +111,8 @@
           "700": "4a2367e9",
           "1500": "0a58146a",
           "3000": "d157a34a"
-        }
+        },
+        "svgHash": "9300b362"
       },
       "wallydaan-fc": {
         "slug": "wallydaan-fc",
@@ -119,7 +126,8 @@
           "700": "0d1bf5d1",
           "1500": "2ef9fc21",
           "3000": "63b940b0"
-        }
+        },
+        "svgHash": "b7c69f0c"
       },
       "asc-la-linguere": {
         "slug": "asc-la-linguere",
@@ -133,7 +141,8 @@
           "700": "b7db8f55",
           "1500": "18a16fcb",
           "3000": "38fe4e02"
-        }
+        },
+        "svgHash": "97a054a0"
       }
     }
   }

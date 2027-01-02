@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "north-macedonia",
     "iso2": "MK",
@@ -11,7 +11,8 @@
         "slug": "north-macedonia-national-team",
         "name": "North Macedonia National Team",
         "hash": "af3ea295",
-        "code": "MK"
+        "code": "MK",
+        "svgHash": "7a1f3fe3"
       }
     },
     "clubs": {
@@ -19,43 +20,50 @@
         "slug": "belasica",
         "name": "Belasica",
         "hash": "2603e227",
-        "league": ""
+        "league": "",
+        "svgHash": "139d34b3"
       },
       "brera-strumica": {
         "slug": "brera-strumica",
         "name": "Brera Strumica",
         "hash": "7d604fc1",
-        "league": ""
+        "league": "",
+        "svgHash": "487c12d4"
       },
       "fk-borec-veles": {
         "slug": "fk-borec-veles",
         "name": "FK Borec Veles",
         "hash": "a92fb5b2",
-        "league": ""
+        "league": "",
+        "svgHash": "ca4cff95"
       },
       "makedonija": {
         "slug": "makedonija",
         "name": "Makedonija",
         "hash": "ce47c692",
-        "league": ""
+        "league": "",
+        "svgHash": "8703fec4"
       },
       "pelister": {
         "slug": "pelister",
         "name": "Pelister",
         "hash": "ae496913",
-        "league": ""
+        "league": "",
+        "svgHash": "21e4237d"
       },
       "pobeda": {
         "slug": "pobeda",
         "name": "Pobeda",
         "hash": "039ae011",
-        "league": ""
+        "league": "",
+        "svgHash": "3d753257"
       },
       "rabotnicki": {
         "slug": "rabotnicki",
         "name": "Rabotnicki",
         "hash": "4686f94a",
-        "league": ""
+        "league": "",
+        "svgHash": "0d015440"
       },
       "shkendija": {
         "slug": "shkendija",
@@ -69,37 +77,43 @@
           "700": "81ea6d1a",
           "1500": "9f15ae64",
           "3000": "5b72f398"
-        }
+        },
+        "svgHash": "076a5aca"
       },
       "shkupi": {
         "slug": "shkupi",
         "name": "Shkupi",
         "hash": "22bbc961",
-        "league": ""
+        "league": "",
+        "svgHash": "12a9e7ac"
       },
       "sileks": {
         "slug": "sileks",
         "name": "Sileks",
         "hash": "d2d47e08",
-        "league": ""
+        "league": "",
+        "svgHash": "1f2b17a9"
       },
       "struga": {
         "slug": "struga",
         "name": "Struga",
         "hash": "3c9f4a2a",
-        "league": ""
+        "league": "",
+        "svgHash": "e8be8d70"
       },
       "tikves": {
         "slug": "tikves",
         "name": "Tikves",
         "hash": "ffe74eaf",
-        "league": ""
+        "league": "",
+        "svgHash": "1ffe4ec7"
       },
       "vardar": {
         "slug": "vardar",
         "name": "Vardar",
         "hash": "7db663cf",
-        "league": ""
+        "league": "",
+        "svgHash": "96119b28"
       }
     }
   }

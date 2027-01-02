@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "guyana",
     "iso2": "GY",
@@ -19,7 +19,8 @@
           "700": "8e8db7bb",
           "1500": "062b305b",
           "3000": "c6902f5e"
-        }
+        },
+        "svgHash": "761a6a53"
       }
     },
     "clubs": {}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "azerbaijan",
     "iso2": "AZ",
@@ -19,7 +19,8 @@
           "700": "266b8bdb",
           "1500": "5a0cf95d",
           "3000": "16d6460a"
-        }
+        },
+        "svgHash": "3e556f12"
       },
       "azerbaijan-national-team": {
         "slug": "azerbaijan-national-team",
@@ -32,7 +33,8 @@
           "700": "64788ecc",
           "1500": "96c02ef3",
           "3000": "0a781d9e"
-        }
+        },
+        "svgHash": "67197d23"
       }
     },
     "clubs": {
@@ -48,7 +50,8 @@
           "700": "cb19a6f3",
           "1500": "70e2959c",
           "3000": "bb65d0db"
-        }
+        },
+        "svgHash": "aa5501cb"
       },
       "gabala": {
         "slug": "gabala",
@@ -62,7 +65,8 @@
           "700": "b78dad48",
           "1500": "e96a2e98",
           "3000": "44b62c5e"
-        }
+        },
+        "svgHash": "21515b94"
       },
       "imisli": {
         "slug": "imisli",
@@ -76,7 +80,8 @@
           "700": "0fb2f7b6",
           "1500": "3e7d1155",
           "3000": "4be64787"
-        }
+        },
+        "svgHash": "8f9382ab"
       },
       "kapaz": {
         "slug": "kapaz",
@@ -90,7 +95,8 @@
           "700": "674c51fa",
           "1500": "806004ac",
           "3000": "16f782f9"
-        }
+        },
+        "svgHash": "8f97a6bf"
       },
       "neftci": {
         "slug": "neftci",
@@ -104,7 +110,8 @@
           "700": "cd196811",
           "1500": "09450e10",
           "3000": "376058c9"
-        }
+        },
+        "svgHash": "181d0883"
       },
       "qarabag": {
         "slug": "qarabag",
@@ -118,7 +125,8 @@
           "700": "846df5ae",
           "1500": "819c8ddb",
           "3000": "f2786d38"
-        }
+        },
+        "svgHash": "11eb6d35"
       },
       "sabah": {
         "slug": "sabah",
@@ -132,7 +140,8 @@
           "700": "36c08f74",
           "1500": "ae157c62",
           "3000": "b8a8f044"
-        }
+        },
+        "svgHash": "eeb19918"
       },
       "samaxi": {
         "slug": "samaxi",
@@ -146,7 +155,8 @@
           "700": "5c06b264",
           "1500": "9d8e0f41",
           "3000": "1dcbe34c"
-        }
+        },
+        "svgHash": "3f4fc5bb"
       },
       "sumqayit": {
         "slug": "sumqayit",
@@ -160,7 +170,8 @@
           "700": "a1a034fe",
           "1500": "13d181bd",
           "3000": "33ac21d2"
-        }
+        },
+        "svgHash": "9752784d"
       },
       "turan": {
         "slug": "turan",
@@ -174,7 +185,8 @@
           "700": "66bbb98d",
           "1500": "5e573958",
           "3000": "ae2956ff"
-        }
+        },
+        "svgHash": "6d7bca3c"
       },
       "zire": {
         "slug": "zire",
@@ -188,7 +200,8 @@
           "700": "310f2354",
           "1500": "b28feabb",
           "3000": "42e4ba07"
-        }
+        },
+        "svgHash": "da7554e5"
       },
       "shafa-baku": {
         "slug": "shafa-baku",
@@ -202,7 +215,8 @@
           "700": "4eb5cd65",
           "1500": "f7397ddb",
           "3000": "cc71ea3e"
-        }
+        },
+        "svgHash": "418d3f94"
       },
       "karvan": {
         "slug": "karvan",
@@ -216,7 +230,8 @@
           "700": "9725a751",
           "1500": "0bba8531",
           "3000": "2df502bc"
-        }
+        },
+        "svgHash": "e03bc306"
       },
       "qaradag-lokbatan": {
         "slug": "qaradag-lokbatan",
@@ -230,7 +245,8 @@
           "700": "6fc18aed",
           "1500": "7c7f3ba2",
           "3000": "377e585b"
-        }
+        },
+        "svgHash": "d1d3048c"
       },
       "sabail": {
         "slug": "sabail",
@@ -244,7 +260,8 @@
           "700": "c8dc3664",
           "1500": "e1b2a40b",
           "3000": "62f5299a"
-        }
+        },
+        "svgHash": "a0ccc0bc"
       }
     }
   }

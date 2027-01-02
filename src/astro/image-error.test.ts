@@ -14,6 +14,10 @@ it("handles both cached failures and later error events per instance", () => {
   Object.defineProperty(second, "complete", { value: false });
   new Function(ts.transpile(script, { target: ts.ScriptTarget.ES2022 }))();
   expect(document.body.textContent).toBe("one");
+  second!.dataset.pngFallback = "/two.png";
+  second!.dispatchEvent(new Event("error"));
+  expect(second!.getAttribute("src")).toBe("/two.png");
+  expect(second!.dataset.pngFallback).toBeUndefined();
   second!.dispatchEvent(new Event("error"));
   expect(document.body.textContent).toBe("onetwo");
   expect(document.querySelector("img")).toBeNull();

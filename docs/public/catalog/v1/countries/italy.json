@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "italy",
     "iso2": "IT",
@@ -19,7 +19,8 @@
           "700": "15e58b67",
           "1500": "0e7a37ed",
           "3000": "b9241cb3"
-        }
+        },
+        "svgHash": "4e3878c7"
       },
       "serie-b": {
         "slug": "serie-b",
@@ -32,7 +33,8 @@
           "700": "d27003ee",
           "1500": "646138c8",
           "3000": "ddaa3c59"
-        }
+        },
+        "svgHash": "63d0b67d"
       },
       "serie-c": {
         "slug": "serie-c",
@@ -45,7 +47,8 @@
           "700": "d2666270",
           "1500": "9ff5e21f",
           "3000": "2e9282d9"
-        }
+        },
+        "svgHash": "5a96908d"
       },
       "serie-d": {
         "slug": "serie-d",
@@ -58,7 +61,8 @@
           "700": "76772c13",
           "1500": "808ac030",
           "3000": "1f3865f6"
-        }
+        },
+        "svgHash": "21ec9605"
       },
       "italy-national-team": {
         "slug": "italy-national-team",
@@ -71,7 +75,8 @@
           "700": "b7765860",
           "1500": "d5e3eef1",
           "3000": "e0ffe4d2"
-        }
+        },
+        "svgHash": "2c75afc5"
       },
       "italian-super-cup": {
         "slug": "italian-super-cup",
@@ -84,7 +89,8 @@
           "700": "4364d07a",
           "1500": "16bbf3b9",
           "3000": "1617efde"
-        }
+        },
+        "svgHash": "fec428e5"
       }
     },
     "clubs": {
@@ -100,7 +106,8 @@
           "700": "35f443cb",
           "1500": "309408e0",
           "3000": "a8f3e0e7"
-        }
+        },
+        "svgHash": "0d7288ed"
       },
       "milan": {
         "slug": "milan",
@@ -114,7 +121,8 @@
           "700": "23ad6174",
           "1500": "6b4c62be",
           "3000": "8086191d"
-        }
+        },
+        "svgHash": "48563bac"
       },
       "inter": {
         "slug": "inter",
@@ -128,7 +136,8 @@
           "700": "305ef900",
           "1500": "d4ebfb95",
           "3000": "1dae7536"
-        }
+        },
+        "svgHash": "e78ecd78"
       },
       "napoli": {
         "slug": "napoli",
@@ -142,7 +151,8 @@
           "700": "8b5410b2",
           "1500": "3e57a185",
           "3000": "4ebad88c"
-        }
+        },
+        "svgHash": "6ddd6a01"
       },
       "roma": {
         "slug": "roma",
@@ -156,7 +166,8 @@
           "700": "00288a7d",
           "1500": "90753835",
           "3000": "c0050729"
-        }
+        },
+        "svgHash": "6dc4ef81"
       },
       "lazio": {
         "slug": "lazio",
@@ -170,7 +181,8 @@
           "700": "0926bd10",
           "1500": "b6301260",
           "3000": "94ec0682"
-        }
+        },
+        "svgHash": "dec4e5c9"
       },
       "fiorentina": {
         "slug": "fiorentina",
@@ -184,7 +196,8 @@
           "700": "a4632b82",
           "1500": "3a19a902",
           "3000": "d83994ad"
-        }
+        },
+        "svgHash": "9b99e157"
       },
       "atalanta": {
         "slug": "atalanta",
@@ -198,7 +211,8 @@
           "700": "55d9b635",
           "1500": "fff93c78",
           "3000": "8c6aa95c"
-        }
+        },
+        "svgHash": "cba0b439"
       },
       "bologna": {
         "slug": "bologna",
@@ -212,7 +226,8 @@
           "700": "577e3847",
           "1500": "92dd0e4c",
           "3000": "553a502d"
-        }
+        },
+        "svgHash": "2f94d248"
       },
       "cagliari": {
         "slug": "cagliari",
@@ -226,7 +241,8 @@
           "700": "36b537b2",
           "1500": "040c0e0d",
           "3000": "ad141491"
-        }
+        },
+        "svgHash": "052c6400"
       },
       "como-1907": {
         "slug": "como-1907",
@@ -240,7 +256,8 @@
           "700": "9113270a",
           "1500": "2337f58e",
           "3000": "a0ffc8de"
-        }
+        },
+        "svgHash": "268bc823"
       },
       "frosinone": {
         "slug": "frosinone",
@@ -254,7 +271,8 @@
           "700": "c62d1243",
           "1500": "d9a68220",
           "3000": "dd51dca1"
-        }
+        },
+        "svgHash": "41be7062"
       },
       "genoa": {
         "slug": "genoa",
@@ -268,7 +286,8 @@
           "700": "e9e4cc28",
           "1500": "d0ba6ce4",
           "3000": "3beec74c"
-        }
+        },
+        "svgHash": "b9b472dc"
       },
       "lecce": {
         "slug": "lecce",
@@ -282,7 +301,8 @@
           "700": "fa3a5ff0",
           "1500": "ee2489c4",
           "3000": "117eff2d"
-        }
+        },
+        "svgHash": "9e46ed78"
       },
       "monza": {
         "slug": "monza",
@@ -296,13 +316,15 @@
           "700": "6ecda2cb",
           "1500": "7f5ff4da",
           "3000": "2f65bf04"
-        }
+        },
+        "svgHash": "cc4b8ec8"
       },
       "parma": {
         "slug": "parma",
         "name": "Parma",
         "hash": "cdd09d90",
-        "league": "serie-a"
+        "league": "serie-a",
+        "svgHash": "e7f8a0b6"
       },
       "sassuolo": {
         "slug": "sassuolo",
@@ -316,7 +338,8 @@
           "700": "9531e689",
           "1500": "53f70920",
           "3000": "5fbcb606"
-        }
+        },
+        "svgHash": "a4321259"
       },
       "torino": {
         "slug": "torino",
@@ -330,7 +353,8 @@
           "700": "ce70f82c",
           "1500": "9469ee1c",
           "3000": "edc6e13d"
-        }
+        },
+        "svgHash": "43f4a214"
       },
       "udinese": {
         "slug": "udinese",
@@ -344,7 +368,8 @@
           "700": "dc92d43c",
           "1500": "e0c63894",
           "3000": "220abe2f"
-        }
+        },
+        "svgHash": "6f543ade"
       },
       "venezia": {
         "slug": "venezia",
@@ -358,7 +383,8 @@
           "700": "3fe6664e",
           "1500": "2d3706e2",
           "3000": "b9002328"
-        }
+        },
+        "svgHash": "8023897d"
       },
       "carrarese": {
         "slug": "carrarese",
@@ -372,7 +398,8 @@
           "700": "2ff21bf0",
           "1500": "d41c2be7",
           "3000": "eb1e7bbe"
-        }
+        },
+        "svgHash": "207acee6"
       },
       "catanzaro": {
         "slug": "catanzaro",
@@ -386,7 +413,8 @@
           "700": "9c9a9d57",
           "1500": "16896255",
           "3000": "65db4be5"
-        }
+        },
+        "svgHash": "f083d11e"
       },
       "cesena": {
         "slug": "cesena",
@@ -400,7 +428,8 @@
           "700": "117c648d",
           "1500": "7ec6e76c",
           "3000": "349196ac"
-        }
+        },
+        "svgHash": "f46c9bc1"
       },
       "cremonese": {
         "slug": "cremonese",
@@ -414,7 +443,8 @@
           "700": "d1134526",
           "1500": "dccb1bd2",
           "3000": "998e66c0"
-        }
+        },
+        "svgHash": "ac3a7f1e"
       },
       "empoli": {
         "slug": "empoli",
@@ -428,7 +458,8 @@
           "700": "46305e41",
           "1500": "ba34c4ff",
           "3000": "2ed5b552"
-        }
+        },
+        "svgHash": "4f283de5"
       },
       "juve-stabia": {
         "slug": "juve-stabia",
@@ -442,7 +473,8 @@
           "700": "f1e3d87d",
           "1500": "5507070f",
           "3000": "77d1fa69"
-        }
+        },
+        "svgHash": "a10e3e68"
       },
       "mantova-1911": {
         "slug": "mantova-1911",
@@ -456,7 +488,8 @@
           "700": "334841e8",
           "1500": "bd5a1590",
           "3000": "58a117a7"
-        }
+        },
+        "svgHash": "d21fd4f1"
       },
       "modena": {
         "slug": "modena",
@@ -470,19 +503,22 @@
           "700": "be3ead74",
           "1500": "d76ef820",
           "3000": "23a256f4"
-        }
+        },
+        "svgHash": "4aeb163e"
       },
       "padova": {
         "slug": "padova",
         "name": "Padova",
         "hash": "3576b2f0",
-        "league": "serie-b"
+        "league": "serie-b",
+        "svgHash": "df225f53"
       },
       "palermo": {
         "slug": "palermo",
         "name": "Palermo",
         "hash": "91059a99",
-        "league": "serie-b"
+        "league": "serie-b",
+        "svgHash": "354f899e"
       },
       "pisa": {
         "slug": "pisa",
@@ -496,7 +532,8 @@
           "700": "04d5b7d0",
           "1500": "f6f656f1",
           "3000": "e9f234b8"
-        }
+        },
+        "svgHash": "6cf4bf9e"
       },
       "sampdoria": {
         "slug": "sampdoria",
@@ -510,7 +547,8 @@
           "700": "ec919bdb",
           "1500": "82421bf6",
           "3000": "7c309871"
-        }
+        },
+        "svgHash": "14bae40a"
       },
       "suditrol": {
         "slug": "suditrol",
@@ -524,7 +562,8 @@
           "700": "a2ed73e7",
           "1500": "e8cbaa6d",
           "3000": "21bdbaad"
-        }
+        },
+        "svgHash": "e4959cb1"
       },
       "verona": {
         "slug": "verona",
@@ -538,7 +577,8 @@
           "700": "c7fac3dd",
           "1500": "9b0f2bae",
           "3000": "cb0032f5"
-        }
+        },
+        "svgHash": "ce838054"
       },
       "vicenza": {
         "slug": "vicenza",
@@ -552,7 +592,8 @@
           "700": "f256a311",
           "1500": "064ba40b",
           "3000": "c645015c"
-        }
+        },
+        "svgHash": "448841c7"
       },
       "us-avellino-1912": {
         "slug": "us-avellino-1912",
@@ -566,7 +607,8 @@
           "700": "8f0f489f",
           "1500": "f4ba0f4d",
           "3000": "6d4634ec"
-        }
+        },
+        "svgHash": "eae42202"
       },
       "virtus-entella": {
         "slug": "virtus-entella",
@@ -580,7 +622,8 @@
           "700": "a5eed5f2",
           "1500": "66f075eb",
           "3000": "ea3a3e1d"
-        }
+        },
+        "svgHash": "8a7758c2"
       },
       "arezzo": {
         "slug": "arezzo",
@@ -594,7 +637,8 @@
           "700": "973545fa",
           "1500": "fa2e58cf",
           "3000": "db2142dc"
-        }
+        },
+        "svgHash": "ab296ebb"
       },
       "ascoli": {
         "slug": "ascoli",
@@ -608,7 +652,8 @@
           "700": "8dfea86e",
           "1500": "daac7192",
           "3000": "2f244ade"
-        }
+        },
+        "svgHash": "ee27585f"
       },
       "benevento": {
         "slug": "benevento",
@@ -622,7 +667,8 @@
           "700": "69d830d1",
           "1500": "240b95cb",
           "3000": "d8ecc63b"
-        }
+        },
+        "svgHash": "4b011269"
       },
       "juventus-next-gen": {
         "slug": "juventus-next-gen",
@@ -636,7 +682,8 @@
           "700": "36c2e9c8",
           "1500": "6842d912",
           "3000": "b6928c0e"
-        }
+        },
+        "svgHash": "aae05439"
       },
       "bari": {
         "slug": "bari",
@@ -650,7 +697,8 @@
           "700": "2d0935eb",
           "1500": "44fd477c",
           "3000": "d9833ff8"
-        }
+        },
+        "svgHash": "683fde9c"
       },
       "carpi": {
         "slug": "carpi",
@@ -664,7 +712,8 @@
           "700": "7cc30e7f",
           "1500": "fb7497bb",
           "3000": "ac881ed9"
-        }
+        },
+        "svgHash": "9210e575"
       },
       "latina": {
         "slug": "latina",
@@ -678,7 +727,8 @@
           "700": "34437fdb",
           "1500": "fc27ac05",
           "3000": "fc8e512c"
-        }
+        },
+        "svgHash": "185c7844"
       },
       "lecco": {
         "slug": "lecco",
@@ -692,7 +742,8 @@
           "700": "4db3c0de",
           "1500": "daa755da",
           "3000": "847a9d9c"
-        }
+        },
+        "svgHash": "2403cb81"
       },
       "cittadella": {
         "slug": "cittadella",
@@ -706,7 +757,8 @@
           "700": "3a30ac5f",
           "1500": "954a9cc7",
           "3000": "cb612318"
-        }
+        },
+        "svgHash": "893e7463"
       },
       "alcione": {
         "slug": "alcione",
@@ -720,7 +772,8 @@
           "700": "f8625d85",
           "1500": "25ca887b",
           "3000": "cfe96638"
-        }
+        },
+        "svgHash": "c5286dd6"
       },
       "trento": {
         "slug": "trento",
@@ -734,7 +787,8 @@
           "700": "da51efa5",
           "1500": "5a699f07",
           "3000": "e3030e74"
-        }
+        },
+        "svgHash": "b9b32e4d"
       },
       "renate": {
         "slug": "renate",
@@ -748,7 +802,8 @@
           "700": "c96253c7",
           "1500": "ae383d21",
           "3000": "f7c6861e"
-        }
+        },
+        "svgHash": "09d05c1e"
       },
       "pro-vercelli": {
         "slug": "pro-vercelli",
@@ -762,7 +817,8 @@
           "700": "18dee487",
           "1500": "2cf122f4",
           "3000": "278a77f8"
-        }
+        },
+        "svgHash": "4e0ead06"
       },
       "giana-erminio": {
         "slug": "giana-erminio",
@@ -776,7 +832,8 @@
           "700": "58797bbe",
           "1500": "d242f213",
           "3000": "2a8e659a"
-        }
+        },
+        "svgHash": "7f6ec46c"
       },
       "arzignano-valchiampo": {
         "slug": "arzignano-valchiampo",
@@ -790,7 +847,8 @@
           "700": "18685802",
           "1500": "9cc1727e",
           "3000": "7ffbe13a"
-        }
+        },
+        "svgHash": "64db85a6"
       },
       "dolomiti-bellunesi": {
         "slug": "dolomiti-bellunesi",
@@ -804,7 +862,8 @@
           "700": "7e511823",
           "1500": "f8347916",
           "3000": "f518c48e"
-        }
+        },
+        "svgHash": "1b4267e8"
       },
       "lumezzane": {
         "slug": "lumezzane",
@@ -818,7 +877,8 @@
           "700": "4fb0e39e",
           "1500": "0b151216",
           "3000": "d9556c96"
-        }
+        },
+        "svgHash": "32aa1b53"
       },
       "ospitaletto": {
         "slug": "ospitaletto",
@@ -832,7 +892,8 @@
           "700": "9b5dd2c4",
           "1500": "f9520a11",
           "3000": "8cc68d1b"
-        }
+        },
+        "svgHash": "de50139e"
       },
       "novara": {
         "slug": "novara",
@@ -846,7 +907,8 @@
           "700": "31766eea",
           "1500": "f9a6a3c3",
           "3000": "44f23243"
-        }
+        },
+        "svgHash": "9afe8d3c"
       },
       "albinoleffe": {
         "slug": "albinoleffe",
@@ -860,7 +922,8 @@
           "700": "05507391",
           "1500": "c67933e7",
           "3000": "0d7ad81a"
-        }
+        },
+        "svgHash": "ac8488f9"
       },
       "pergolettese": {
         "slug": "pergolettese",
@@ -874,7 +937,8 @@
           "700": "21528424",
           "1500": "570e2227",
           "3000": "ee2dd7f2"
-        }
+        },
+        "svgHash": "3dd29b80"
       },
       "pescara": {
         "slug": "pescara",
@@ -888,7 +952,8 @@
           "700": "e6e7e25e",
           "1500": "989a9fe7",
           "3000": "281e7831"
-        }
+        },
+        "svgHash": "926b592c"
       },
       "reggiana": {
         "slug": "reggiana",
@@ -902,7 +967,8 @@
           "700": "37225726",
           "1500": "a4612e65",
           "3000": "a2471859"
-        }
+        },
+        "svgHash": "621869bf"
       },
       "spezia": {
         "slug": "spezia",
@@ -916,7 +982,8 @@
           "700": "781ba53b",
           "1500": "b208b1a6",
           "3000": "6d6e4669"
-        }
+        },
+        "svgHash": "27713df0"
       },
       "union-brescia": {
         "slug": "union-brescia",
@@ -930,7 +997,8 @@
           "700": "88902452",
           "1500": "0b3ccc89",
           "3000": "4aa68baf"
-        }
+        },
+        "svgHash": "9237cc19"
       },
       "ravenna": {
         "slug": "ravenna",
@@ -944,7 +1012,8 @@
           "700": "2c84a78b",
           "1500": "bbca8893",
           "3000": "6f291e6c"
-        }
+        },
+        "svgHash": "6180118b"
       },
       "pineto": {
         "slug": "pineto",
@@ -958,7 +1027,8 @@
           "700": "f3cf5a9c",
           "1500": "513f33ab",
           "3000": "33ac9f88"
-        }
+        },
+        "svgHash": "4b56e5d2"
       },
       "guidonia-montecelio": {
         "slug": "guidonia-montecelio",
@@ -972,7 +1042,8 @@
           "700": "e1764e20",
           "1500": "d3548ea9",
           "3000": "4059e841"
-        }
+        },
+        "svgHash": "ab2a989f"
       },
       "campobasso": {
         "slug": "campobasso",
@@ -986,7 +1057,8 @@
           "700": "14087d70",
           "1500": "a37ef622",
           "3000": "47900a45"
-        }
+        },
+        "svgHash": "e1b1a068"
       },
       "vis-pesaro": {
         "slug": "vis-pesaro",
@@ -1000,7 +1072,8 @@
           "700": "57b2b7b7",
           "1500": "1ac57d2a",
           "3000": "47867386"
-        }
+        },
+        "svgHash": "533a1bed"
       },
       "pianese": {
         "slug": "pianese",
@@ -1014,7 +1087,8 @@
           "700": "bb3117af",
           "1500": "8f75d44b",
           "3000": "b860726d"
-        }
+        },
+        "svgHash": "fe4af080"
       },
       "forli-fc": {
         "slug": "forli-fc",
@@ -1028,7 +1102,8 @@
           "700": "3f9becb5",
           "1500": "98977160",
           "3000": "0c6e01d9"
-        }
+        },
+        "svgHash": "cf2fc115"
       },
       "gubbio": {
         "slug": "gubbio",
@@ -1042,7 +1117,8 @@
           "700": "93abdf45",
           "1500": "4c92f61d",
           "3000": "ebe8861d"
-        }
+        },
+        "svgHash": "3a20a289"
       },
       "sambenedettese": {
         "slug": "sambenedettese",
@@ -1056,7 +1132,8 @@
           "700": "963f2924",
           "1500": "dcc3f744",
           "3000": "d1448fc7"
-        }
+        },
+        "svgHash": "2997c16a"
       },
       "perugia": {
         "slug": "perugia",
@@ -1070,7 +1147,8 @@
           "700": "76020a07",
           "1500": "3afc76a9",
           "3000": "05370593"
-        }
+        },
+        "svgHash": "e8a088a7"
       },
       "livorno": {
         "slug": "livorno",
@@ -1084,7 +1162,8 @@
           "700": "e0f00eec",
           "1500": "40b7b570",
           "3000": "18b55185"
-        }
+        },
+        "svgHash": "9ee60eaf"
       },
       "torres": {
         "slug": "torres",
@@ -1098,7 +1177,8 @@
           "700": "009a89fd",
           "1500": "c8823498",
           "3000": "13baad3b"
-        }
+        },
+        "svgHash": "486687ae"
       },
       "catania": {
         "slug": "catania",
@@ -1112,7 +1192,8 @@
           "700": "f24f1987",
           "1500": "a82ed206",
           "3000": "178380fc"
-        }
+        },
+        "svgHash": "d99e483f"
       },
       "casertana": {
         "slug": "casertana",
@@ -1126,7 +1207,8 @@
           "700": "9dc01802",
           "1500": "50443e9d",
           "3000": "6097fa9a"
-        }
+        },
+        "svgHash": "4751bee3"
       },
       "salernitana": {
         "slug": "salernitana",
@@ -1140,7 +1222,8 @@
           "700": "08f0c4cc",
           "1500": "b1b01ff6",
           "3000": "4b5d9686"
-        }
+        },
+        "svgHash": "42c50940"
       },
       "cosenza": {
         "slug": "cosenza",
@@ -1154,7 +1237,8 @@
           "700": "4a7360bd",
           "1500": "e2d7aad1",
           "3000": "d21e3e2d"
-        }
+        },
+        "svgHash": "f4a87f32"
       },
       "monopoli": {
         "slug": "monopoli",
@@ -1168,7 +1252,8 @@
           "700": "b1cef692",
           "1500": "5f494fb2",
           "3000": "eb6e3f79"
-        }
+        },
+        "svgHash": "9e57a385"
       },
       "crotone": {
         "slug": "crotone",
@@ -1182,7 +1267,8 @@
           "700": "67ee1d92",
           "1500": "b0550807",
           "3000": "5d387e5c"
-        }
+        },
+        "svgHash": "509b9177"
       },
       "audace-cerignola": {
         "slug": "audace-cerignola",
@@ -1196,7 +1282,8 @@
           "700": "c57a2490",
           "1500": "73ac4a90",
           "3000": "28134c0c"
-        }
+        },
+        "svgHash": "752ea52b"
       },
       "casarano": {
         "slug": "casarano",
@@ -1210,7 +1297,8 @@
           "700": "2447c450",
           "1500": "01fac158",
           "3000": "f4427bfe"
-        }
+        },
+        "svgHash": "3afdb1c3"
       },
       "potenza": {
         "slug": "potenza",
@@ -1224,7 +1312,8 @@
           "700": "3f2de5d5",
           "1500": "0515a006",
           "3000": "e2905cb7"
-        }
+        },
+        "svgHash": "31266f6a"
       },
       "sorrento": {
         "slug": "sorrento",
@@ -1238,7 +1327,8 @@
           "700": "ba8cb8a0",
           "1500": "ca4b2a74",
           "3000": "387024b6"
-        }
+        },
+        "svgHash": "1b0c094e"
       },
       "team-altamura": {
         "slug": "team-altamura",
@@ -1252,7 +1342,8 @@
           "700": "2d454408",
           "1500": "981b176f",
           "3000": "1b7c3183"
-        }
+        },
+        "svgHash": "539357c4"
       },
       "cavese": {
         "slug": "cavese",
@@ -1266,7 +1357,8 @@
           "700": "478f1fe4",
           "1500": "fda2738b",
           "3000": "228666b3"
-        }
+        },
+        "svgHash": "bf972a99"
       },
       "foggia": {
         "slug": "foggia",
@@ -1280,7 +1372,8 @@
           "700": "5b4f6113",
           "1500": "cde7d43a",
           "3000": "1069d19d"
-        }
+        },
+        "svgHash": "3ae73188"
       },
       "az-picerno": {
         "slug": "az-picerno",
@@ -1294,7 +1387,8 @@
           "700": "0d00a858",
           "1500": "eb7c7fec",
           "3000": "5ecb72f3"
-        }
+        },
+        "svgHash": "c5955210"
       },
       "giugliano": {
         "slug": "giugliano",
@@ -1308,7 +1402,8 @@
           "700": "434a67f4",
           "1500": "aa7c617a",
           "3000": "b3e4de30"
-        }
+        },
+        "svgHash": "1dc892b5"
       },
       "vado": {
         "slug": "vado",
@@ -1322,7 +1417,8 @@
           "700": "a15c32bc",
           "1500": "663ac33b",
           "3000": "b67563b9"
-        }
+        },
+        "svgHash": "1c5060c1"
       },
       "folgore-caratese": {
         "slug": "folgore-caratese",
@@ -1336,7 +1432,8 @@
           "700": "2acd0966",
           "1500": "8b5b21a7",
           "3000": "58fde2e1"
-        }
+        },
+        "svgHash": "8090928c"
       },
       "treviso": {
         "slug": "treviso",
@@ -1350,7 +1447,8 @@
           "700": "a33b8f22",
           "1500": "2f252926",
           "3000": "ccca3cbb"
-        }
+        },
+        "svgHash": "804ed3d0"
       },
       "desenzano": {
         "slug": "desenzano",
@@ -1364,7 +1462,8 @@
           "700": "17228cad",
           "1500": "2fb1749d",
           "3000": "1503fc3b"
-        }
+        },
+        "svgHash": "a4ea946e"
       },
       "grosseto": {
         "slug": "grosseto",
@@ -1378,7 +1477,8 @@
           "700": "3b53fb51",
           "1500": "afc5686f",
           "3000": "018cef90"
-        }
+        },
+        "svgHash": "11803eaf"
       },
       "ostiamare": {
         "slug": "ostiamare",
@@ -1392,7 +1492,8 @@
           "700": "9e790e8d",
           "1500": "f5885cc2",
           "3000": "85527dc9"
-        }
+        },
+        "svgHash": "da4abcaf"
       },
       "scafatese-calcio-1922": {
         "slug": "scafatese-calcio-1922",
@@ -1406,7 +1507,8 @@
           "700": "87f00473",
           "1500": "361666e5",
           "3000": "fe177eed"
-        }
+        },
+        "svgHash": "ddc30974"
       },
       "barletta-1922": {
         "slug": "barletta-1922",
@@ -1420,7 +1522,8 @@
           "700": "9fc84d19",
           "1500": "97b92fff",
           "3000": "b4d9310c"
-        }
+        },
+        "svgHash": "66ff5879"
       },
       "savoia-1908": {
         "slug": "savoia-1908",
@@ -1434,7 +1537,8 @@
           "700": "ad04f6b8",
           "1500": "9698c2f2",
           "3000": "062f5146"
-        }
+        },
+        "svgHash": "86da059a"
       },
       "chievo": {
         "slug": "chievo",
@@ -1448,7 +1552,8 @@
           "700": "b82cdebd",
           "1500": "4102b2a8",
           "3000": "19137280"
-        }
+        },
+        "svgHash": "876b12df"
       },
       "siena": {
         "slug": "siena",
@@ -1462,7 +1567,8 @@
           "700": "6cf44e2d",
           "1500": "11295f80",
           "3000": "75587c1e"
-        }
+        },
+        "svgHash": "e0c2d7ca"
       },
       "ligorna": {
         "slug": "ligorna",
@@ -1476,7 +1582,8 @@
           "700": "a75be0cb",
           "1500": "9d3bc137",
           "3000": "589002fe"
-        }
+        },
+        "svgHash": "06a50f78"
       },
       "sestri-levante": {
         "slug": "sestri-levante",
@@ -1490,7 +1597,8 @@
           "700": "b607b1e0",
           "1500": "ffaace48",
           "3000": "b5fba94d"
-        }
+        },
+        "svgHash": "0705d261"
       },
       "biellese": {
         "slug": "biellese",
@@ -1504,7 +1612,8 @@
           "700": "a3ee647c",
           "1500": "c98a3af1",
           "3000": "504e1d2c"
-        }
+        },
+        "svgHash": "a4acacf8"
       },
       "chisola": {
         "slug": "chisola",
@@ -1518,7 +1627,8 @@
           "700": "7c2cdf16",
           "1500": "22590b88",
           "3000": "a4d8d9c6"
-        }
+        },
+        "svgHash": "f35cc224"
       },
       "varese": {
         "slug": "varese",
@@ -1532,7 +1642,8 @@
           "700": "7200bd5e",
           "1500": "89fdb0fa",
           "3000": "4dbd0eb8"
-        }
+        },
+        "svgHash": "b2a31370"
       },
       "sanremese": {
         "slug": "sanremese",
@@ -1546,7 +1657,8 @@
           "700": "ce7d14b2",
           "1500": "b4595242",
           "3000": "b64e2a39"
-        }
+        },
+        "svgHash": "5eb01ee2"
       },
       "saluzzo": {
         "slug": "saluzzo",
@@ -1560,7 +1672,8 @@
           "700": "f4e35ed6",
           "1500": "6c8615b3",
           "3000": "06cd56b0"
-        }
+        },
+        "svgHash": "ecbb4050"
       },
       "valenzana-mado": {
         "slug": "valenzana-mado",
@@ -1574,7 +1687,8 @@
           "700": "c00b1d58",
           "1500": "6771ccf5",
           "3000": "4e464e3e"
-        }
+        },
+        "svgHash": "2139d670"
       },
       "cairese": {
         "slug": "cairese",
@@ -1588,7 +1702,8 @@
           "700": "e63730ed",
           "1500": "dad8fd14",
           "3000": "febf0cc2"
-        }
+        },
+        "svgHash": "d7e1a1b3"
       },
       "imperia": {
         "slug": "imperia",
@@ -1602,7 +1717,8 @@
           "700": "fab58087",
           "1500": "3e9dcc7c",
           "3000": "d665a753"
-        }
+        },
+        "svgHash": "cf493362"
       },
       "derthona": {
         "slug": "derthona",
@@ -1616,7 +1732,8 @@
           "700": "79eec39a",
           "1500": "6521f294",
           "3000": "a57c197d"
-        }
+        },
+        "svgHash": "39bcde29"
       },
       "club-milano": {
         "slug": "club-milano",
@@ -1630,7 +1747,8 @@
           "700": "baa35d73",
           "1500": "0c1bd47c",
           "3000": "24f7d328"
-        }
+        },
+        "svgHash": "6697a165"
       },
       "celle-varazze": {
         "slug": "celle-varazze",
@@ -1644,7 +1762,8 @@
           "700": "d2d63fe9",
           "1500": "fb7980dc",
           "3000": "9c9bd83f"
-        }
+        },
+        "svgHash": "5a333917"
       },
       "gozzano": {
         "slug": "gozzano",
@@ -1658,7 +1777,8 @@
           "700": "c8928037",
           "1500": "f25f4463",
           "3000": "e399ebdd"
-        }
+        },
+        "svgHash": "1f87c819"
       },
       "asti": {
         "slug": "asti",
@@ -1672,7 +1792,8 @@
           "700": "0da2c88c",
           "1500": "044cf411",
           "3000": "0bd8692c"
-        }
+        },
+        "svgHash": "9aee1591"
       },
       "lavagnese": {
         "slug": "lavagnese",
@@ -1686,7 +1807,8 @@
           "700": "2e3c2855",
           "1500": "d4f60a9b",
           "3000": "7f83496b"
-        }
+        },
+        "svgHash": "3ba23a4a"
       },
       "novaromentin": {
         "slug": "novaromentin",
@@ -1700,7 +1822,8 @@
           "700": "f3b2acd5",
           "1500": "534b32e5",
           "3000": "654ad2d0"
-        }
+        },
+        "svgHash": "2b7a4ef5"
       },
       "casatese-merate": {
         "slug": "casatese-merate",
@@ -1714,7 +1837,8 @@
           "700": "3c144178",
           "1500": "06562367",
           "3000": "7fb9c173"
-        }
+        },
+        "svgHash": "9b87f6dc"
       },
       "ac-leon": {
         "slug": "ac-leon",
@@ -1728,7 +1852,8 @@
           "700": "02d6d9f4",
           "1500": "ab87f906",
           "3000": "057e12fc"
-        }
+        },
+        "svgHash": "55add233"
       },
       "brusaporto": {
         "slug": "brusaporto",
@@ -1742,7 +1867,8 @@
           "700": "d9e799a6",
           "1500": "5f9efad2",
           "3000": "a543f2bc"
-        }
+        },
+        "svgHash": "079f2610"
       },
       "oltrepo-fbc": {
         "slug": "oltrepo-fbc",
@@ -1756,7 +1882,8 @@
           "700": "b3aa4f93",
           "1500": "6ba1d5b8",
           "3000": "dab5ef90"
-        }
+        },
+        "svgHash": "9af1f246"
       },
       "villa-valle": {
         "slug": "villa-valle",
@@ -1770,7 +1897,8 @@
           "700": "a09cbce1",
           "1500": "ac322389",
           "3000": "e81d25b3"
-        }
+        },
+        "svgHash": "30900134"
       },
       "scanzorosciate": {
         "slug": "scanzorosciate",
@@ -1784,7 +1912,8 @@
           "700": "412e59b7",
           "1500": "25980cb8",
           "3000": "7c5ad1da"
-        }
+        },
+        "svgHash": "f193f296"
       },
       "virtus-ciserano-bergamo-1909": {
         "slug": "virtus-ciserano-bergamo-1909",
@@ -1798,7 +1927,8 @@
           "700": "37951dc5",
           "1500": "ab3d28b9",
           "3000": "d4a74db2"
-        }
+        },
+        "svgHash": "7f9406c8"
       },
       "caldiero-terme": {
         "slug": "caldiero-terme",
@@ -1812,7 +1942,8 @@
           "700": "0f42648b",
           "1500": "1bbe56c2",
           "3000": "68925005"
-        }
+        },
+        "svgHash": "9b59508c"
       },
       "real-calepina": {
         "slug": "real-calepina",
@@ -1826,7 +1957,8 @@
           "700": "49575e75",
           "1500": "22655d72",
           "3000": "022fdd97"
-        }
+        },
+        "svgHash": "8b7ab636"
       },
       "castellanzese": {
         "slug": "castellanzese",
@@ -1840,7 +1972,8 @@
           "700": "775ced14",
           "1500": "517ad907",
           "3000": "fc75c1a2"
-        }
+        },
+        "svgHash": "c083f314"
       },
       "pavia-calcio-1911": {
         "slug": "pavia-calcio-1911",
@@ -1854,7 +1987,8 @@
           "700": "17fe157c",
           "1500": "0818f089",
           "3000": "ed708f2f"
-        }
+        },
+        "svgHash": "f69acfd6"
       },
       "breno": {
         "slug": "breno",
@@ -1868,7 +2002,8 @@
           "700": "c6929e6b",
           "1500": "693d1556",
           "3000": "9a4b0e8e"
-        }
+        },
+        "svgHash": "ab3fa7ba"
       },
       "varesina": {
         "slug": "varesina",
@@ -1882,7 +2017,8 @@
           "700": "a172cec4",
           "1500": "0e58286e",
           "3000": "2639e710"
-        }
+        },
+        "svgHash": "3b817c8d"
       },
       "sondrio-calcio": {
         "slug": "sondrio-calcio",
@@ -1896,7 +2032,8 @@
           "700": "1d4cffbb",
           "1500": "90e042ae",
           "3000": "9fcb110c"
-        }
+        },
+        "svgHash": "b9193f5c"
       },
       "avc-vogherese-1919": {
         "slug": "avc-vogherese-1919",
@@ -1910,7 +2047,8 @@
           "700": "48d04500",
           "1500": "2000eb77",
           "3000": "ba2c2dd1"
-        }
+        },
+        "svgHash": "009b1416"
       },
       "legnago-salus": {
         "slug": "legnago-salus",
@@ -1924,7 +2062,8 @@
           "700": "86229f11",
           "1500": "6369ac8e",
           "3000": "520f5817"
-        }
+        },
+        "svgHash": "e2002b2d"
       },
       "union-clodiense-chioggia": {
         "slug": "union-clodiense-chioggia",
@@ -1938,7 +2077,8 @@
           "700": "f202f549",
           "1500": "57434cfb",
           "3000": "eb3cb691"
-        }
+        },
+        "svgHash": "d27e9aea"
       },
       "brian-lignano": {
         "slug": "brian-lignano",
@@ -1952,7 +2092,8 @@
           "700": "794c4f3a",
           "1500": "c04ac545",
           "3000": "bf21291a"
-        }
+        },
+        "svgHash": "8f8fd87d"
       },
       "este": {
         "slug": "este",
@@ -1966,7 +2107,8 @@
           "700": "145f1af3",
           "1500": "32b90ac1",
           "3000": "53dd2ceb"
-        }
+        },
+        "svgHash": "b5eb0bee"
       },
       "mestre": {
         "slug": "mestre",
@@ -1980,7 +2122,8 @@
           "700": "16392550",
           "1500": "7ea33dbb",
           "3000": "cdc43590"
-        }
+        },
+        "svgHash": "740eebfa"
       },
       "cjarlins-muzane": {
         "slug": "cjarlins-muzane",
@@ -1994,7 +2137,8 @@
           "700": "5d6446d6",
           "1500": "a9806238",
           "3000": "fc6b21b1"
-        }
+        },
+        "svgHash": "0c60af26"
       },
       "bassano": {
         "slug": "bassano",
@@ -2008,7 +2152,8 @@
           "700": "3f9c5a19",
           "1500": "bb3f76e2",
           "3000": "3014989c"
-        }
+        },
+        "svgHash": "e435dc8a"
       },
       "conegliano": {
         "slug": "conegliano",
@@ -2022,7 +2167,8 @@
           "700": "0a4ea463",
           "1500": "07510d0e",
           "3000": "c03304be"
-        }
+        },
+        "svgHash": "452fb161"
       },
       "campodarsego": {
         "slug": "campodarsego",
@@ -2036,7 +2182,8 @@
           "700": "f4b23aed",
           "1500": "b53fde41",
           "3000": "99c0bbe1"
-        }
+        },
+        "svgHash": "375027c9"
       },
       "unione-la-rocca-altavilla": {
         "slug": "unione-la-rocca-altavilla",
@@ -2050,7 +2197,8 @@
           "700": "7d30570f",
           "1500": "09f9fce3",
           "3000": "d0a0edc2"
-        }
+        },
+        "svgHash": "5713cd73"
       },
       "luparense": {
         "slug": "luparense",
@@ -2064,7 +2212,8 @@
           "700": "1b4f4770",
           "1500": "ea6fd761",
           "3000": "0077a3c6"
-        }
+        },
+        "svgHash": "41adee5a"
       },
       "calvi-noale": {
         "slug": "calvi-noale",
@@ -2078,7 +2227,8 @@
           "700": "ffb5b499",
           "1500": "f762d4f4",
           "3000": "ed52e2fb"
-        }
+        },
+        "svgHash": "0c67062c"
       },
       "vigasio": {
         "slug": "vigasio",
@@ -2092,7 +2242,8 @@
           "700": "f6282dad",
           "1500": "30708c1f",
           "3000": "8d411738"
-        }
+        },
+        "svgHash": "4e742b51"
       },
       "san-luigi": {
         "slug": "san-luigi",
@@ -2106,7 +2257,8 @@
           "700": "407c59ff",
           "1500": "62b3d512",
           "3000": "44f3edff"
-        }
+        },
+        "svgHash": "95c96026"
       },
       "fc-obermais": {
         "slug": "fc-obermais",
@@ -2120,7 +2272,8 @@
           "700": "fc73501b",
           "1500": "67c3eff6",
           "3000": "6c9cd31b"
-        }
+        },
+        "svgHash": "be2a5f73"
       },
       "adriese": {
         "slug": "adriese",
@@ -2134,7 +2287,8 @@
           "700": "9c63757e",
           "1500": "386f6904",
           "3000": "56beaf1e"
-        }
+        },
+        "svgHash": "d6b1e4b7"
       },
       "portogruaro": {
         "slug": "portogruaro",
@@ -2148,7 +2302,8 @@
           "700": "2836b4d5",
           "1500": "7e5f6fdb",
           "3000": "e545ca3d"
-        }
+        },
+        "svgHash": "8a220dd7"
       },
       "lentigione": {
         "slug": "lentigione",
@@ -2162,7 +2317,8 @@
           "700": "bcd18285",
           "1500": "df1f9f93",
           "3000": "237b8b9a"
-        }
+        },
+        "svgHash": "e0f9ddcf"
       },
       "pistoiese": {
         "slug": "pistoiese",
@@ -2176,7 +2332,8 @@
           "700": "b5bd7bd9",
           "1500": "ec007f0a",
           "3000": "998b41fb"
-        }
+        },
+        "svgHash": "9bfc2a6f"
       },
       "piacenza": {
         "slug": "piacenza",
@@ -2190,7 +2347,8 @@
           "700": "ac7f678d",
           "1500": "2e45c9d5",
           "3000": "e752ce2c"
-        }
+        },
+        "svgHash": "eeb45326"
       },
       "pro-palazzolo": {
         "slug": "pro-palazzolo",
@@ -2204,7 +2362,8 @@
           "700": "7c06de93",
           "1500": "65600e86",
           "3000": "a5f5178a"
-        }
+        },
+        "svgHash": "1d37e6a9"
       },
       "pro-sesto": {
         "slug": "pro-sesto",
@@ -2218,7 +2377,8 @@
           "700": "08decfc6",
           "1500": "bba4c174",
           "3000": "8d5d9179"
-        }
+        },
+        "svgHash": "43c6e133"
       },
       "cittadella-vis-modena": {
         "slug": "cittadella-vis-modena",
@@ -2232,7 +2392,8 @@
           "700": "322e8b48",
           "1500": "e0e7841f",
           "3000": "17579034"
-        }
+        },
+        "svgHash": "febc1c98"
       },
       "rovato-vertovese": {
         "slug": "rovato-vertovese",
@@ -2246,7 +2407,8 @@
           "700": "a2e3da06",
           "1500": "0ec88f63",
           "3000": "22fb8278"
-        }
+        },
+        "svgHash": "02b31324"
       },
       "sangiuliano-city-nova": {
         "slug": "sangiuliano-city-nova",
@@ -2260,7 +2422,8 @@
           "700": "25c0ceb7",
           "1500": "aef8ffee",
           "3000": "6ac56db6"
-        }
+        },
+        "svgHash": "0e5e3f4a"
       },
       "crema": {
         "slug": "crema",
@@ -2274,7 +2437,8 @@
           "700": "733d86dc",
           "1500": "91cab555",
           "3000": "e059eccb"
-        }
+        },
+        "svgHash": "a8a631a3"
       },
       "sant-angelo": {
         "slug": "sant-angelo",
@@ -2288,7 +2452,8 @@
           "700": "b5533abc",
           "1500": "f5e2ec19",
           "3000": "137c3537"
-        }
+        },
+        "svgHash": "c4397013"
       },
       "progresso": {
         "slug": "progresso",
@@ -2302,7 +2467,8 @@
           "700": "a7b0b0c4",
           "1500": "6163205f",
           "3000": "d44d2ec6"
-        }
+        },
+        "svgHash": "12e5e7d8"
       },
       "correggese": {
         "slug": "correggese",
@@ -2316,7 +2482,8 @@
           "700": "f422afa1",
           "1500": "1a73aacc",
           "3000": "45723a90"
-        }
+        },
+        "svgHash": "3b8fa529"
       },
       "sasso-marconi": {
         "slug": "sasso-marconi",
@@ -2330,7 +2497,8 @@
           "700": "dcbc2a1a",
           "1500": "f53675ed",
           "3000": "b835ef97"
-        }
+        },
+        "svgHash": "023ce80a"
       },
       "imolese": {
         "slug": "imolese",
@@ -2344,7 +2512,8 @@
           "700": "c77d79e4",
           "1500": "1c3eeba8",
           "3000": "3bb69034"
-        }
+        },
+        "svgHash": "698782c4"
       },
       "tropical-coriano": {
         "slug": "tropical-coriano",
@@ -2358,7 +2527,8 @@
           "700": "cb9b9d56",
           "1500": "527306a4",
           "3000": "b16e6d4c"
-        }
+        },
+        "svgHash": "af9c3953"
       },
       "trevigliese": {
         "slug": "trevigliese",
@@ -2372,7 +2542,8 @@
           "700": "ca9294a2",
           "1500": "2c4df1d2",
           "3000": "2747d157"
-        }
+        },
+        "svgHash": "9a46437b"
       },
       "tuttocuoio": {
         "slug": "tuttocuoio",
@@ -2386,7 +2557,8 @@
           "700": "d4827432",
           "1500": "24e2e67f",
           "3000": "3b088ca1"
-        }
+        },
+        "svgHash": "a952dc76"
       },
       "tau-calcio-altopascio": {
         "slug": "tau-calcio-altopascio",
@@ -2400,7 +2572,8 @@
           "700": "2c953499",
           "1500": "94efd6c3",
           "3000": "8ae2ea4c"
-        }
+        },
+        "svgHash": "4b2bb7bb"
       },
       "prato": {
         "slug": "prato",
@@ -2414,7 +2587,8 @@
           "700": "313ec6e1",
           "1500": "f301c2e3",
           "3000": "d57d5d69"
-        }
+        },
+        "svgHash": "95e3697e"
       },
       "seravezza-pozzi": {
         "slug": "seravezza-pozzi",
@@ -2428,7 +2602,8 @@
           "700": "7e5c7ab4",
           "1500": "12f88fe2",
           "3000": "43a0855b"
-        }
+        },
+        "svgHash": "d003874d"
       },
       "terranuova-traiana": {
         "slug": "terranuova-traiana",
@@ -2442,7 +2617,8 @@
           "700": "0c842396",
           "1500": "b962a500",
           "3000": "863a23c2"
-        }
+        },
+        "svgHash": "7f694e57"
       },
       "foligno": {
         "slug": "foligno",
@@ -2456,7 +2632,8 @@
           "700": "b9f4d57b",
           "1500": "caebf8ec",
           "3000": "de742891"
-        }
+        },
+        "svgHash": "fc826335"
       },
       "scandicci": {
         "slug": "scandicci",
@@ -2470,7 +2647,8 @@
           "700": "526a5b7e",
           "1500": "b5ff4ecb",
           "3000": "a0ff453f"
-        }
+        },
+        "svgHash": "d3e6a425"
       },
       "aquila-montevarchi": {
         "slug": "aquila-montevarchi",
@@ -2484,7 +2662,8 @@
           "700": "72d0e8e8",
           "1500": "8fa1ec3f",
           "3000": "b397bfad"
-        }
+        },
+        "svgHash": "44c1f93a"
       },
       "trestina": {
         "slug": "trestina",
@@ -2498,7 +2677,8 @@
           "700": "8620b04f",
           "1500": "1f516cfb",
           "3000": "b748e899"
-        }
+        },
+        "svgHash": "69924ff5"
       },
       "ghiviborgo": {
         "slug": "ghiviborgo",
@@ -2512,7 +2692,8 @@
           "700": "9ba21912",
           "1500": "1e6d5b02",
           "3000": "23325b96"
-        }
+        },
+        "svgHash": "5d06f851"
       },
       "san-donato-tavarnelle": {
         "slug": "san-donato-tavarnelle",
@@ -2526,7 +2707,8 @@
           "700": "a65c83f3",
           "1500": "b8fb669b",
           "3000": "758bb8f1"
-        }
+        },
+        "svgHash": "faa00f98"
       },
       "orvietana": {
         "slug": "orvietana",
@@ -2540,7 +2722,8 @@
           "700": "fe9d8f9d",
           "1500": "99a6e302",
           "3000": "5dd08859"
-        }
+        },
+        "svgHash": "6496f681"
       },
       "follonica-gavorrano": {
         "slug": "follonica-gavorrano",
@@ -2554,7 +2737,8 @@
           "700": "4d85299e",
           "1500": "14230abd",
           "3000": "563310f1"
-        }
+        },
+        "svgHash": "1a85e09c"
       },
       "camaiore": {
         "slug": "camaiore",
@@ -2568,7 +2752,8 @@
           "700": "568a4b59",
           "1500": "b23449c6",
           "3000": "8d6cde79"
-        }
+        },
+        "svgHash": "256bccb3"
       },
       "poggibonsi": {
         "slug": "poggibonsi",
@@ -2582,7 +2767,8 @@
           "700": "54532248",
           "1500": "019c2c1e",
           "3000": "fc76a539"
-        }
+        },
+        "svgHash": "661b7e02"
       },
       "cannara": {
         "slug": "cannara",
@@ -2596,7 +2782,8 @@
           "700": "32abd017",
           "1500": "29181ecb",
           "3000": "24f6ba04"
-        }
+        },
+        "svgHash": "0c9a8bcf"
       },
       "vivi-altotevere-sansepolcro": {
         "slug": "vivi-altotevere-sansepolcro",
@@ -2610,7 +2797,8 @@
           "700": "db0bef3c",
           "1500": "f73de229",
           "3000": "a3f9c508"
-        }
+        },
+        "svgHash": "1b26668b"
       },
       "ancona": {
         "slug": "ancona",
@@ -2624,7 +2812,8 @@
           "700": "6dc243b1",
           "1500": "74f01afc",
           "3000": "108457bf"
-        }
+        },
+        "svgHash": "1982002a"
       },
       "teramo-calcio-1913": {
         "slug": "teramo-calcio-1913",
@@ -2638,7 +2827,8 @@
           "700": "edc903ac",
           "1500": "e3824e6b",
           "3000": "98217ac2"
-        }
+        },
+        "svgHash": "23559e3d"
       },
       "atletico-ascoli": {
         "slug": "atletico-ascoli",
@@ -2652,7 +2842,8 @@
           "700": "4c997b29",
           "1500": "0801a9fc",
           "3000": "84741ec7"
-        }
+        },
+        "svgHash": "65e2ddb5"
       },
       "notaresco-calcio-1924": {
         "slug": "notaresco-calcio-1924",
@@ -2666,7 +2857,8 @@
           "700": "dc1dbb44",
           "1500": "adee3f7e",
           "3000": "e29b58ca"
-        }
+        },
+        "svgHash": "4fe55045"
       },
       "laquila-1927": {
         "slug": "laquila-1927",
@@ -2680,7 +2872,8 @@
           "700": "daa90711",
           "1500": "8956f010",
           "3000": "28168461"
-        }
+        },
+        "svgHash": "ca12b90f"
       },
       "vigor-senigallia": {
         "slug": "vigor-senigallia",
@@ -2694,7 +2887,8 @@
           "700": "383e16b0",
           "1500": "ca546a3c",
           "3000": "2d6d7077"
-        }
+        },
+        "svgHash": "b07a2d95"
       },
       "giulianova-calcio-1924": {
         "slug": "giulianova-calcio-1924",
@@ -2708,7 +2902,8 @@
           "700": "bef60f9d",
           "1500": "786916ef",
           "3000": "6a10d886"
-        }
+        },
+        "svgHash": "9b5dea2a"
       },
       "fossombrone-calcio": {
         "slug": "fossombrone-calcio",
@@ -2722,7 +2917,8 @@
           "700": "ba4aa07d",
           "1500": "6e5f57f3",
           "3000": "2b57b536"
-        }
+        },
+        "svgHash": "1910f325"
       },
       "unipomezia-1938": {
         "slug": "unipomezia-1938",
@@ -2736,7 +2932,8 @@
           "700": "ea37c269",
           "1500": "54261891",
           "3000": "24dbe742"
-        }
+        },
+        "svgHash": "9ed15d18"
       },
       "termoli-calcio-1920": {
         "slug": "termoli-calcio-1920",
@@ -2750,7 +2947,8 @@
           "700": "f51d657a",
           "1500": "eeb0b3b6",
           "3000": "adee7561"
-        }
+        },
+        "svgHash": "47ca93e2"
       },
       "maceratese-1922": {
         "slug": "maceratese-1922",
@@ -2764,7 +2962,8 @@
           "700": "0542e90a",
           "1500": "138c4e89",
           "3000": "69da5d83"
-        }
+        },
+        "svgHash": "b1587e7e"
       },
       "sora-calcio-1907": {
         "slug": "sora-calcio-1907",
@@ -2778,7 +2977,8 @@
           "700": "821dacec",
           "1500": "c8678435",
           "3000": "6e362f36"
-        }
+        },
+        "svgHash": "98720001"
       },
       "chieti-fc-1922": {
         "slug": "chieti-fc-1922",
@@ -2792,7 +2992,8 @@
           "700": "2d98ef73",
           "1500": "ea68ebbd",
           "3000": "1b5844e8"
-        }
+        },
+        "svgHash": "29fabd8a"
       },
       "recanatese": {
         "slug": "recanatese",
@@ -2806,7 +3007,8 @@
           "700": "2e133354",
           "1500": "a802fba5",
           "3000": "6a3cb8b9"
-        }
+        },
+        "svgHash": "b05fd3a4"
       },
       "san-marino-calcio": {
         "slug": "san-marino-calcio",
@@ -2820,7 +3022,8 @@
           "700": "32360c82",
           "1500": "b2d9e88f",
           "3000": "d463186d"
-        }
+        },
+        "svgHash": "5b7631d4"
       },
       "castelfidardo-calcio": {
         "slug": "castelfidardo-calcio",
@@ -2834,7 +3037,8 @@
           "700": "3046fdb8",
           "1500": "dcf26640",
           "3000": "c17b79be"
-        }
+        },
+        "svgHash": "c070ae0b"
       },
       "sammaurese": {
         "slug": "sammaurese",
@@ -2848,7 +3052,8 @@
           "700": "635a9dc2",
           "1500": "4a260f43",
           "3000": "d828acfc"
-        }
+        },
+        "svgHash": "673a13ca"
       },
       "trastevere-calcio": {
         "slug": "trastevere-calcio",
@@ -2862,7 +3067,8 @@
           "700": "c468e1f1",
           "1500": "45ba09ad",
           "3000": "956c9d5c"
-        }
+        },
+        "svgHash": "46054635"
       },
       "monastir-1983": {
         "slug": "monastir-1983",
@@ -2876,7 +3082,8 @@
           "700": "d5098f95",
           "1500": "7e1b8dc1",
           "3000": "23608618"
-        }
+        },
+        "svgHash": "ce1267b0"
       },
       "flaminia-civita-castellana": {
         "slug": "flaminia-civita-castellana",
@@ -2890,7 +3097,8 @@
           "700": "a3c8a45e",
           "1500": "2f87fc93",
           "3000": "9e691d9a"
-        }
+        },
+        "svgHash": "99085826"
       },
       "cynthialbalonga": {
         "slug": "cynthialbalonga",
@@ -2904,7 +3112,8 @@
           "700": "72e7ad4c",
           "1500": "aba4a48e",
           "3000": "82575ff9"
-        }
+        },
+        "svgHash": "d601732b"
       },
       "sassari-calcio-latte-dolce": {
         "slug": "sassari-calcio-latte-dolce",
@@ -2918,7 +3127,8 @@
           "700": "80605fee",
           "1500": "a791d020",
           "3000": "2a36f95c"
-        }
+        },
+        "svgHash": "3dfbc0d7"
       },
       "valmontone-1921": {
         "slug": "valmontone-1921",
@@ -2932,7 +3142,8 @@
           "700": "98ab364e",
           "1500": "5e7910ac",
           "3000": "c6b91c9f"
-        }
+        },
+        "svgHash": "c2e5ca6c"
       },
       "nocerina-1910": {
         "slug": "nocerina-1910",
@@ -2946,7 +3157,8 @@
           "700": "f469f9b7",
           "1500": "7b48413e",
           "3000": "c95732ef"
-        }
+        },
+        "svgHash": "f249e5a3"
       },
       "cos-sarrabus-ogliastra": {
         "slug": "cos-sarrabus-ogliastra",
@@ -2960,7 +3172,8 @@
           "700": "a0bfac81",
           "1500": "6a71aaec",
           "3000": "c45b946e"
-        }
+        },
+        "svgHash": "fbc26b62"
       },
       "budoni-calcio": {
         "slug": "budoni-calcio",
@@ -2974,7 +3187,8 @@
           "700": "d2dfd502",
           "1500": "6d338d8b",
           "3000": "81d74407"
-        }
+        },
+        "svgHash": "ee37a8c6"
       },
       "us-palmese-1912": {
         "slug": "us-palmese-1912",
@@ -2988,7 +3202,8 @@
           "700": "c26f7b51",
           "1500": "f3520313",
           "3000": "0b2739f3"
-        }
+        },
+        "svgHash": "72cedf00"
       },
       "atletico-lodigiani": {
         "slug": "atletico-lodigiani",
@@ -3002,7 +3217,8 @@
           "700": "667062a7",
           "1500": "c26d6b4d",
           "3000": "72962e6f"
-        }
+        },
+        "svgHash": "6c51502b"
       },
       "ischia-calcio": {
         "slug": "ischia-calcio",
@@ -3016,7 +3232,8 @@
           "700": "fdd14174",
           "1500": "efb3bb52",
           "3000": "fd80583b"
-        }
+        },
+        "svgHash": "f1b8c6fe"
       },
       "anzio-calcio-1924": {
         "slug": "anzio-calcio-1924",
@@ -3030,7 +3247,8 @@
           "700": "9c7b083a",
           "1500": "35520b82",
           "3000": "d2a8cf6c"
-        }
+        },
+        "svgHash": "8be5eed3"
       },
       "real-monterotondo": {
         "slug": "real-monterotondo",
@@ -3044,7 +3262,8 @@
           "700": "f590a816",
           "1500": "7ab8537c",
           "3000": "14242191"
-        }
+        },
+        "svgHash": "072c6e8e"
       },
       "olbia-calcio-1905": {
         "slug": "olbia-calcio-1905",
@@ -3058,7 +3277,8 @@
           "700": "d9463c09",
           "1500": "918df844",
           "3000": "0fc19587"
-        }
+        },
+        "svgHash": "9f9370b4"
       },
       "montespaccato-calcio": {
         "slug": "montespaccato-calcio",
@@ -3072,7 +3292,8 @@
           "700": "a34ea874",
           "1500": "473fcf5c",
           "3000": "980dc0ed"
-        }
+        },
+        "svgHash": "b765a823"
       },
       "cassino-calcio-1924": {
         "slug": "cassino-calcio-1924",
@@ -3086,7 +3307,8 @@
           "700": "e236be6d",
           "1500": "9f951b1a",
           "3000": "dfafb16b"
-        }
+        },
+        "svgHash": "1163a12a"
       },
       "citta-di-fasano": {
         "slug": "citta-di-fasano",
@@ -3100,7 +3322,8 @@
           "700": "0bc5eb9a",
           "1500": "57ac8370",
           "3000": "a6b49d94"
-        }
+        },
+        "svgHash": "24b0f23f"
       },
       "martina-calcio-1947": {
         "slug": "martina-calcio-1947",
@@ -3114,7 +3337,8 @@
           "700": "8a13f78a",
           "1500": "1393eba0",
           "3000": "20adfbd2"
-        }
+        },
+        "svgHash": "74bead92"
       },
       "paganese-calcio-1926": {
         "slug": "paganese-calcio-1926",
@@ -3128,7 +3352,8 @@
           "700": "72fc8bc2",
           "1500": "c68e9de6",
           "3000": "5438ccab"
-        }
+        },
+        "svgHash": "6d7f4048"
       },
       "nardo": {
         "slug": "nardo",
@@ -3142,7 +3367,8 @@
           "700": "76645a27",
           "1500": "cf4bbdf2",
           "3000": "b24234c7"
-        }
+        },
+        "svgHash": "42bd1cfe"
       },
       "fbc-gravina": {
         "slug": "fbc-gravina",
@@ -3156,7 +3382,8 @@
           "700": "dddad6a6",
           "1500": "c324f983",
           "3000": "a0ecbc9c"
-        }
+        },
+        "svgHash": "c5250c80"
       },
       "afragolese-1944": {
         "slug": "afragolese-1944",
@@ -3170,7 +3397,8 @@
           "700": "07ba210b",
           "1500": "b7b6c2ec",
           "3000": "56d05d7c"
-        }
+        },
+        "svgHash": "e2da7160"
       },
       "fidelis-andria": {
         "slug": "fidelis-andria",
@@ -3184,7 +3412,8 @@
           "700": "3f454101",
           "1500": "1597f08c",
           "3000": "a9663b2b"
-        }
+        },
+        "svgHash": "c8380252"
       },
       "virtus-francavilla": {
         "slug": "virtus-francavilla",
@@ -3198,7 +3427,8 @@
           "700": "e9b18117",
           "1500": "259e5f02",
           "3000": "937057f4"
-        }
+        },
+        "svgHash": "155c06c9"
       },
       "real-normanna": {
         "slug": "real-normanna",
@@ -3212,7 +3442,8 @@
           "700": "ecd36570",
           "1500": "31e7b0c2",
           "3000": "01096b75"
-        }
+        },
+        "svgHash": "3fda63fe"
       },
       "fc-francavilla": {
         "slug": "fc-francavilla",
@@ -3226,7 +3457,8 @@
           "700": "4a75fa61",
           "1500": "643aa47d",
           "3000": "3046055d"
-        }
+        },
+        "svgHash": "6f8677d4"
       },
       "manfredonia-calcio": {
         "slug": "manfredonia-calcio",
@@ -3240,7 +3472,8 @@
           "700": "9bb5d933",
           "1500": "f71e0bac",
           "3000": "4d413ae1"
-        }
+        },
+        "svgHash": "b28f0d47"
       },
       "sarnese-1926": {
         "slug": "sarnese-1926",
@@ -3254,7 +3487,8 @@
           "700": "dc543864",
           "1500": "b4c239db",
           "3000": "b971acfa"
-        }
+        },
+        "svgHash": "088edc7c"
       },
       "nola-1925": {
         "slug": "nola-1925",
@@ -3268,7 +3502,8 @@
           "700": "68e78c41",
           "1500": "a2acbad7",
           "3000": "c9e8538a"
-        }
+        },
+        "svgHash": "6545f102"
       },
       "heraclea-calcio": {
         "slug": "heraclea-calcio",
@@ -3282,7 +3517,8 @@
           "700": "ae5e9bf9",
           "1500": "63356cbf",
           "3000": "155f2fd3"
-        }
+        },
+        "svgHash": "c8701ba4"
       },
       "fc-pompei": {
         "slug": "fc-pompei",
@@ -3296,7 +3532,8 @@
           "700": "ad1d571e",
           "1500": "638fb3d7",
           "3000": "f348bca5"
-        }
+        },
+        "svgHash": "3a34d6ae"
       },
       "ferrandina-17890": {
         "slug": "ferrandina-17890",
@@ -3310,7 +3547,8 @@
           "700": "09748b2f",
           "1500": "816c1741",
           "3000": "a1beea06"
-        }
+        },
+        "svgHash": "64629a56"
       },
       "acerrana-1926": {
         "slug": "acerrana-1926",
@@ -3324,7 +3562,8 @@
           "700": "32fe4cf5",
           "1500": "4a27094c",
           "3000": "23086206"
-        }
+        },
+        "svgHash": "3794f83e"
       },
       "nissa-fc": {
         "slug": "nissa-fc",
@@ -3338,7 +3577,8 @@
           "700": "95eaf83c",
           "1500": "95159fd9",
           "3000": "7bd53eb3"
-        }
+        },
+        "svgHash": "0558853a"
       },
       "reggina": {
         "slug": "reggina",
@@ -3352,7 +3592,8 @@
           "700": "edd9138d",
           "1500": "149029f0",
           "3000": "5d19e836"
-        }
+        },
+        "svgHash": "7393b569"
       },
       "athletic-club-palermo": {
         "slug": "athletic-club-palermo",
@@ -3366,7 +3607,8 @@
           "700": "a1a10727",
           "1500": "f4416dd6",
           "3000": "746db60e"
-        }
+        },
+        "svgHash": "bfd0d013"
       },
       "gelbison-cilento": {
         "slug": "gelbison-cilento",
@@ -3380,7 +3622,8 @@
           "700": "2b569b78",
           "1500": "caa915ca",
           "3000": "62438c17"
-        }
+        },
+        "svgHash": "3293e894"
       },
       "sambiase-calcio": {
         "slug": "sambiase-calcio",
@@ -3394,7 +3637,8 @@
           "700": "b244d934",
           "1500": "79a9d1d3",
           "3000": "3c6eb523"
-        }
+        },
+        "svgHash": "e648e5e6"
       },
       "igea-virtus-barcellona": {
         "slug": "igea-virtus-barcellona",
@@ -3408,7 +3652,8 @@
           "700": "6e860503",
           "1500": "286ba548",
           "3000": "7317b0c8"
-        }
+        },
+        "svgHash": "ac546a4a"
       },
       "milazzo": {
         "slug": "milazzo",
@@ -3422,7 +3667,8 @@
           "700": "7a0a387f",
           "1500": "68f5559c",
           "3000": "1b898b88"
-        }
+        },
+        "svgHash": "02c8ed74"
       },
       "gela-calcio": {
         "slug": "gela-calcio",
@@ -3436,7 +3682,8 @@
           "700": "46be0927",
           "1500": "e86f33aa",
           "3000": "3497b427"
-        }
+        },
+        "svgHash": "72ad8296"
       },
       "vigor-lamezia": {
         "slug": "vigor-lamezia",
@@ -3450,7 +3697,8 @@
           "700": "400e4637",
           "1500": "59b944ee",
           "3000": "36d57f20"
-        }
+        },
+        "svgHash": "6b1253ab"
       },
       "castrum-favara": {
         "slug": "castrum-favara",
@@ -3464,7 +3712,8 @@
           "700": "b8644aff",
           "1500": "e8569688",
           "3000": "206dae77"
-        }
+        },
+        "svgHash": "9fe9c147"
       },
       "enna-calcio": {
         "slug": "enna-calcio",
@@ -3478,7 +3727,8 @@
           "700": "95fb74b1",
           "1500": "ad5ff07e",
           "3000": "3675749a"
-        }
+        },
+        "svgHash": "c45b482d"
       },
       "vibonese": {
         "slug": "vibonese",
@@ -3492,7 +3742,8 @@
           "700": "5fc5f13b",
           "1500": "765cfd25",
           "3000": "36a2a4a1"
-        }
+        },
+        "svgHash": "28e7829c"
       },
       "ragusa-calcio": {
         "slug": "ragusa-calcio",
@@ -3506,7 +3757,8 @@
           "700": "cb00af11",
           "1500": "1f9eaa44",
           "3000": "379818fe"
-        }
+        },
+        "svgHash": "902723c0"
       },
       "acr-messina": {
         "slug": "acr-messina",
@@ -3520,7 +3772,8 @@
           "700": "591d7d5e",
           "1500": "26875d39",
           "3000": "99e25259"
-        }
+        },
+        "svgHash": "82f9fad8"
       },
       "acireale-calcio": {
         "slug": "acireale-calcio",
@@ -3534,7 +3787,8 @@
           "700": "5f80b95a",
           "1500": "64df64c9",
           "3000": "81800604"
-        }
+        },
+        "svgHash": "1d7b684e"
       },
       "sancataldese": {
         "slug": "sancataldese",
@@ -3548,7 +3802,8 @@
           "700": "8f969525",
           "1500": "7b1b896f",
           "3000": "f1bca63c"
-        }
+        },
+        "svgHash": "44bbfc3c"
       },
       "paterno-calcio": {
         "slug": "paterno-calcio",
@@ -3562,7 +3817,8 @@
           "700": "27f0cc37",
           "1500": "0b1deda8",
           "3000": "a3feb90d"
-        }
+        },
+        "svgHash": "90d68928"
       },
       "coppa-italia": {
         "slug": "coppa-italia",
@@ -3576,7 +3832,8 @@
           "700": "a62c208e",
           "1500": "5448be3f",
           "3000": "19f1e613"
-        }
+        },
+        "svgHash": "ee9bcd50"
       },
       "brescia": {
         "slug": "brescia",
@@ -3590,7 +3847,8 @@
           "700": "5bca74a6",
           "1500": "a843159e",
           "3000": "556a306d"
-        }
+        },
+        "svgHash": "c26bce37"
       },
       "feralpisalo": {
         "slug": "feralpisalo",
@@ -3604,7 +3862,8 @@
           "700": "c5159b11",
           "1500": "5dfae731",
           "3000": "68c15d76"
-        }
+        },
+        "svgHash": "2f6296e7"
       },
       "virtus-verona": {
         "slug": "virtus-verona",
@@ -3618,7 +3877,8 @@
           "700": "debf3ba0",
           "1500": "7290a6f1",
           "3000": "8f7ed90c"
-        }
+        },
+        "svgHash": "9953711a"
       },
       "pro-patria": {
         "slug": "pro-patria",
@@ -3632,7 +3892,8 @@
           "700": "b8142a6c",
           "1500": "d527dcd5",
           "3000": "fcac4b7a"
-        }
+        },
+        "svgHash": "05f8ac31"
       },
       "triestina": {
         "slug": "triestina",
@@ -3646,7 +3907,8 @@
           "700": "702182f7",
           "1500": "40cd6b55",
           "3000": "6d3f64c3"
-        }
+        },
+        "svgHash": "d8f93d85"
       },
       "ternana": {
         "slug": "ternana",
@@ -3660,7 +3922,8 @@
           "700": "dadc1049",
           "1500": "4022bb03",
           "3000": "b6f2aa4d"
-        }
+        },
+        "svgHash": "2131d13e"
       },
       "bra": {
         "slug": "bra",
@@ -3674,7 +3937,8 @@
           "700": "86af31fa",
           "1500": "15e31575",
           "3000": "11afbf8c"
-        }
+        },
+        "svgHash": "db3e861b"
       },
       "pontedera": {
         "slug": "pontedera",
@@ -3688,7 +3952,8 @@
           "700": "a3729690",
           "1500": "44147a73",
           "3000": "538baafd"
-        }
+        },
+        "svgHash": "65116785"
       },
       "siracusa": {
         "slug": "siracusa",
@@ -3702,7 +3967,8 @@
           "700": "67096bbf",
           "1500": "69cef14c",
           "3000": "123792a9"
-        }
+        },
+        "svgHash": "b64c49e4"
       },
       "trapani": {
         "slug": "trapani",
@@ -3716,7 +3982,8 @@
           "700": "05b49a8c",
           "1500": "b15f0f37",
           "3000": "106e124d"
-        }
+        },
+        "svgHash": "d8a69578"
       },
       "spal": {
         "slug": "spal",
@@ -3730,7 +3997,8 @@
           "700": "5725b76b",
           "1500": "423e880d",
           "3000": "d232cf82"
-        }
+        },
+        "svgHash": "4633c70d"
       },
       "ars-et-labor-ferrara-calcio": {
         "slug": "ars-et-labor-ferrara-calcio",
@@ -3744,7 +4012,8 @@
           "700": "f636de9a",
           "1500": "b8cce14f",
           "3000": "02eb0c01"
-        }
+        },
+        "svgHash": "4f4c754e"
       },
       "as-melfi": {
         "slug": "as-melfi",
@@ -3758,7 +4027,8 @@
           "700": "54425f16",
           "1500": "39bd63b2",
           "3000": "f392a3ba"
-        }
+        },
+        "svgHash": "41007d52"
       },
       "lucchese-1905": {
         "slug": "lucchese-1905",
@@ -3772,7 +4042,8 @@
           "700": "b2b69aa4",
           "1500": "6803fdba",
           "3000": "6739c4d3"
-        }
+        },
+        "svgHash": "f6771150"
       },
       "calcio-avola-1949": {
         "slug": "calcio-avola-1949",
@@ -3786,7 +4057,8 @@
           "700": "6f7d7f91",
           "1500": "9988301c",
           "3000": "587cb851"
-        }
+        },
+        "svgHash": "88239679"
       },
       "pordenone-fc": {
         "slug": "pordenone-fc",
@@ -3800,7 +4072,8 @@
           "700": "d11c6687",
           "1500": "ed7d0ad0",
           "3000": "74b5061f"
-        }
+        },
+        "svgHash": "29efdb28"
       },
       "agerola": {
         "slug": "agerola",
@@ -3814,7 +4087,8 @@
           "700": "6959cb7d",
           "1500": "ce691203",
           "3000": "15a415c4"
-        }
+        },
+        "svgHash": "7d08877a"
       },
       "galatina": {
         "slug": "galatina",
@@ -3828,7 +4102,8 @@
           "700": "96c521b2",
           "1500": "5dea1fa6",
           "3000": "23faf51e"
-        }
+        },
+        "svgHash": "b9a5a736"
       },
       "real-forio": {
         "slug": "real-forio",
@@ -3842,7 +4117,8 @@
           "700": "db5fa8ab",
           "1500": "15ac8443",
           "3000": "7c3a34d7"
-        }
+        },
+        "svgHash": "b6648e9c"
       },
       "toma-maglie": {
         "slug": "toma-maglie",
@@ -3856,7 +4132,8 @@
           "700": "c5d32cef",
           "1500": "668ab2b6",
           "3000": "44cf4b88"
-        }
+        },
+        "svgHash": "3b6f62d7"
       },
       "bisceglie": {
         "slug": "bisceglie",
@@ -3870,7 +4147,8 @@
           "700": "cfc28e2f",
           "1500": "e1c72672",
           "3000": "4e53caae"
-        }
+        },
+        "svgHash": "d73bd5f5"
       },
       "brindisi": {
         "slug": "brindisi",
@@ -3884,7 +4162,8 @@
           "700": "ff0c78cc",
           "1500": "10184497",
           "3000": "e3c0ea6c"
-        }
+        },
+        "svgHash": "ac30c70b"
       },
       "canosa": {
         "slug": "canosa",
@@ -3898,7 +4177,8 @@
           "700": "756351f4",
           "1500": "0e93e6f7",
           "3000": "951a7a37"
-        }
+        },
+        "svgHash": "d885e972"
       },
       "costa-d-amalfi": {
         "slug": "costa-d-amalfi",
@@ -3912,7 +4192,8 @@
           "700": "bb9841a8",
           "1500": "f45ae8a4",
           "3000": "e2b3c590"
-        }
+        },
+        "svgHash": "879844c3"
       },
       "pimonte": {
         "slug": "pimonte",
@@ -3926,7 +4207,8 @@
           "700": "e33d43ad",
           "1500": "576da0ac",
           "3000": "e4649287"
-        }
+        },
+        "svgHash": "f06ea94c"
       },
       "soccer-trani": {
         "slug": "soccer-trani",
@@ -3940,7 +4222,8 @@
           "700": "fabac480",
           "1500": "254f6d0c",
           "3000": "7fe95828"
-        }
+        },
+        "svgHash": "c1604452"
       },
       "taranto": {
         "slug": "taranto",
@@ -3954,7 +4237,8 @@
           "700": "91266295",
           "1500": "1eb921bf",
           "3000": "0060d5a6"
-        }
+        },
+        "svgHash": "f3aa812d"
       },
       "alghero": {
         "slug": "alghero",
@@ -3968,7 +4252,8 @@
           "700": "8a0622c9",
           "1500": "bab358cd",
           "3000": "92b4affb"
-        }
+        },
+        "svgHash": "af45bbba"
       },
       "battipagliese": {
         "slug": "battipagliese",
@@ -3982,7 +4267,8 @@
           "700": "a17cbe4b",
           "1500": "f54ec0fd",
           "3000": "4b3ca8bb"
-        }
+        },
+        "svgHash": "e5456ede"
       },
       "molfetta": {
         "slug": "molfetta",
@@ -3996,7 +4282,8 @@
           "700": "4bc69e78",
           "1500": "df0e00d2",
           "3000": "edb7881e"
-        }
+        },
+        "svgHash": "d5a2cf83"
       },
       "ilvamaddalena": {
         "slug": "ilvamaddalena",
@@ -4010,7 +4297,8 @@
           "700": "81df854a",
           "1500": "134717b2",
           "3000": "ae93abcf"
-        }
+        },
+        "svgHash": "5952c2d3"
       },
       "san-vito-positano": {
         "slug": "san-vito-positano",
@@ -4024,7 +4312,8 @@
           "700": "a92590a1",
           "1500": "388f09a2",
           "3000": "eee6021d"
-        }
+        },
+        "svgHash": "7bf54a54"
       },
       "bitonto": {
         "slug": "bitonto",
@@ -4038,7 +4327,8 @@
           "700": "0cfbdd51",
           "1500": "7abef764",
           "3000": "b3f6b5c7"
-        }
+        },
+        "svgHash": "c5defa31"
       },
       "squinzano": {
         "slug": "squinzano",
@@ -4052,7 +4342,8 @@
           "700": "5cfe5d86",
           "1500": "b19fc1be",
           "3000": "4bc137b3"
-        }
+        },
+        "svgHash": "46f94f24"
       },
       "taurisano": {
         "slug": "taurisano",
@@ -4066,7 +4357,8 @@
           "700": "223d67c0",
           "1500": "4ee61add",
           "3000": "023ed8ae"
-        }
+        },
+        "svgHash": "29ab7500"
       },
       "turris": {
         "slug": "turris",
@@ -4080,7 +4372,8 @@
           "700": "72246979",
           "1500": "8831e412",
           "3000": "fce1e5e0"
-        }
+        },
+        "svgHash": "c3c7fca9"
       },
       "ercolanese": {
         "slug": "ercolanese",
@@ -4094,7 +4387,8 @@
           "700": "1715482d",
           "1500": "758cad10",
           "3000": "13db6632"
-        }
+        },
+        "svgHash": "38d8ad26"
       },
       "matera": {
         "slug": "matera",
@@ -4108,7 +4402,8 @@
           "700": "2c4566b1",
           "1500": "b587dccd",
           "3000": "1ade9343"
-        }
+        },
+        "svgHash": "a5e8fd1b"
       },
       "portici": {
         "slug": "portici",
@@ -4122,7 +4417,8 @@
           "700": "1e8abaf4",
           "1500": "44c2d86c",
           "3000": "af876009"
-        }
+        },
+        "svgHash": "ab3889c8"
       },
       "sanseverinese": {
         "slug": "sanseverinese",
@@ -4136,7 +4432,8 @@
           "700": "14dcbb4e",
           "1500": "1998f637",
           "3000": "65f81dbf"
-        }
+        },
+        "svgHash": "4242bfa7"
       },
       "angri": {
         "slug": "angri",
@@ -4150,7 +4447,8 @@
           "700": "e140e976",
           "1500": "84b351d9",
           "3000": "6951f1a9"
-        }
+        },
+        "svgHash": "29290413"
       },
       "arzachena": {
         "slug": "arzachena",
@@ -4164,7 +4462,8 @@
           "700": "d10f2e70",
           "1500": "9d8027ca",
           "3000": "21dd51b6"
-        }
+        },
+        "svgHash": "410c8d60"
       },
       "ebolitana": {
         "slug": "ebolitana",
@@ -4178,7 +4477,8 @@
           "700": "836e93db",
           "1500": "851bf2f3",
           "3000": "0e597a3b"
-        }
+        },
+        "svgHash": "57d4358e"
       },
       "campagna": {
         "slug": "campagna",
@@ -4192,7 +4492,8 @@
           "700": "132b0be6",
           "1500": "4926a972",
           "3000": "5379544b"
-        }
+        },
+        "svgHash": "5355563f"
       },
       "polimnia": {
         "slug": "polimnia",
@@ -4206,7 +4507,8 @@
           "700": "57debe1a",
           "1500": "e5fbd09e",
           "3000": "660622c9"
-        }
+        },
+        "svgHash": "3377f0be"
       },
       "ugento": {
         "slug": "ugento",
@@ -4220,7 +4522,8 @@
           "700": "673158d7",
           "1500": "c4ea0b38",
           "3000": "04428471"
-        }
+        },
+        "svgHash": "a2e760ef"
       },
       "pomigliano": {
         "slug": "pomigliano",
@@ -4234,7 +4537,8 @@
           "700": "56313a04",
           "1500": "97911739",
           "3000": "737aa1a2"
-        }
+        },
+        "svgHash": "7043d619"
       },
       "real-bacoli-sibilla": {
         "slug": "real-bacoli-sibilla",
@@ -4248,7 +4552,8 @@
           "700": "0d87afa5",
           "1500": "6967d38c",
           "3000": "f4a06554"
-        }
+        },
+        "svgHash": "20fb6202"
       },
       "atletico-uri": {
         "slug": "atletico-uri",
@@ -4262,7 +4567,8 @@
           "700": "540cddb8",
           "1500": "20deaf59",
           "3000": "1cf4306b"
-        }
+        },
+        "svgHash": "86c25643"
       },
       "iglesias-calcio": {
         "slug": "iglesias-calcio",
@@ -4276,7 +4582,8 @@
           "700": "e9daac26",
           "1500": "8c96cf7f",
           "3000": "bd93ff77"
-        }
+        },
+        "svgHash": "68250e0c"
       },
       "ossese": {
         "slug": "ossese",
@@ -4290,7 +4597,8 @@
           "700": "3ef8b943",
           "1500": "b6a9ca23",
           "3000": "baec11e8"
-        }
+        },
+        "svgHash": "fc0299dd"
       },
       "polisportiva-gricignano": {
         "slug": "polisportiva-gricignano",
@@ -4304,7 +4612,8 @@
           "700": "1499b04d",
           "1500": "eba76aa0",
           "3000": "ba1ab79e"
-        }
+        },
+        "svgHash": "5a05e376"
       },
       "puteolana-1902": {
         "slug": "puteolana-1902",
@@ -4318,7 +4627,8 @@
           "700": "89bb2951",
           "1500": "6b211cb3",
           "3000": "137d4283"
-        }
+        },
+        "svgHash": "413c1bae"
       },
       "casoria-calcio": {
         "slug": "casoria-calcio",
@@ -4332,7 +4642,8 @@
           "700": "97f7ee05",
           "1500": "058b961d",
           "3000": "8267bd37"
-        }
+        },
+        "svgHash": "51c3dc03"
       },
       "salernum-baronissi": {
         "slug": "salernum-baronissi",
@@ -4346,7 +4657,8 @@
           "700": "8202d455",
           "1500": "b22ad669",
           "3000": "ef47aab0"
-        }
+        },
+        "svgHash": "b19d6f12"
       },
       "nuorese-calcio": {
         "slug": "nuorese-calcio",
@@ -4360,7 +4672,8 @@
           "700": "840b2a6d",
           "1500": "7c5db256",
           "3000": "6030933d"
-        }
+        },
+        "svgHash": "32b37521"
       },
       "brilla-campi": {
         "slug": "brilla-campi",
@@ -4374,7 +4687,8 @@
           "700": "b2444048",
           "1500": "006c72af",
           "3000": "ca60e9eb"
-        }
+        },
+        "svgHash": "9fb03527"
       },
       "us-tempio": {
         "slug": "us-tempio",
@@ -4388,7 +4702,8 @@
           "700": "4967626c",
           "1500": "2a32bff2",
           "3000": "7715d586"
-        }
+        },
+        "svgHash": "dc20f1ae"
       },
       "atletico-acquaviva": {
         "slug": "atletico-acquaviva",
@@ -4402,7 +4717,8 @@
           "700": "6eb697b8",
           "1500": "894d2186",
           "3000": "4c7f2446"
-        }
+        },
+        "svgHash": "50cee1a7"
       },
       "santa-maria-la-carita": {
         "slug": "santa-maria-la-carita",
@@ -4416,7 +4732,8 @@
           "700": "5e247b9f",
           "1500": "cf44886e",
           "3000": "2176d64b"
-        }
+        },
+        "svgHash": "a1a30931"
       },
       "eccellenza": {
         "slug": "eccellenza",
@@ -4430,7 +4747,8 @@
           "700": "2bfeb120",
           "1500": "97ce3220",
           "3000": "80cfe4a4"
-        }
+        },
+        "svgHash": "9e0587c9"
       },
       "promozione": {
         "slug": "promozione",
@@ -4444,7 +4762,8 @@
           "700": "86ce9b53",
           "1500": "89049a36",
           "3000": "79b73f9a"
-        }
+        },
+        "svgHash": "54e5b2be"
       },
       "us-agropoli": {
         "slug": "us-agropoli",
@@ -4458,7 +4777,8 @@
           "700": "9cb6bda3",
           "1500": "0a0c4777",
           "3000": "bbea8636"
-        }
+        },
+        "svgHash": "780a7622"
       },
       "polisportiva-santa-maria": {
         "slug": "polisportiva-santa-maria",
@@ -4472,7 +4792,8 @@
           "700": "cb76304b",
           "1500": "c35f0e8d",
           "3000": "eb58b858"
-        }
+        },
+        "svgHash": "a154c382"
       },
       "telese-terme": {
         "slug": "telese-terme",
@@ -4486,7 +4807,8 @@
           "700": "c4196db4",
           "1500": "794f45a8",
           "3000": "28097960"
-        }
+        },
+        "svgHash": "5d3c5229"
       },
       "citta-di-pontecagnano-faiano": {
         "slug": "citta-di-pontecagnano-faiano",
@@ -4500,7 +4822,8 @@
           "700": "d1e317a7",
           "1500": "e6931070",
           "3000": "e46c3570"
-        }
+        },
+        "svgHash": "c7af35b8"
       },
       "sant-antonio-abate": {
         "slug": "sant-antonio-abate",
@@ -4514,7 +4837,8 @@
           "700": "75b837c3",
           "1500": "c35c4811",
           "3000": "5bca43cc"
-        }
+        },
+        "svgHash": "15ec83c1"
       },
       "marsala": {
         "slug": "marsala",
@@ -4528,7 +4852,8 @@
           "700": "c7626846",
           "1500": "c47f2c6e",
           "3000": "f6baf0df"
-        }
+        },
+        "svgHash": "b0549ad6"
       },
       "niscemi-calcio": {
         "slug": "niscemi-calcio",
@@ -4542,7 +4867,8 @@
           "700": "0bdc2376",
           "1500": "302a9af3",
           "3000": "374e3062"
-        }
+        },
+        "svgHash": "9a91a665"
       },
       "kamarat": {
         "slug": "kamarat",
@@ -4556,7 +4882,8 @@
           "700": "c47787da",
           "1500": "ff1f3ff8",
           "3000": "64e0ad8c"
-        }
+        },
+        "svgHash": "d84a3c76"
       },
       "bitetto": {
         "slug": "bitetto",
@@ -4570,7 +4897,8 @@
           "700": "4ef70de9",
           "1500": "ba96e381",
           "3000": "05409d7f"
-        }
+        },
+        "svgHash": "f9ed558f"
       },
       "modica": {
         "slug": "modica",
@@ -4584,7 +4912,8 @@
           "700": "0c2c007d",
           "1500": "fc99af4e",
           "3000": "d46015b7"
-        }
+        },
+        "svgHash": "dd72f174"
       },
       "arboris-belli": {
         "slug": "arboris-belli",
@@ -4598,7 +4927,8 @@
           "700": "677b0d7e",
           "1500": "dc34893e",
           "3000": "bc24d24d"
-        }
+        },
+        "svgHash": "23afae25"
       },
       "marianella": {
         "slug": "marianella",
@@ -4612,7 +4942,8 @@
           "700": "34d8fe74",
           "1500": "d887eb1a",
           "3000": "aeb58b1c"
-        }
+        },
+        "svgHash": "01605f4e"
       },
       "citta-di-anagni": {
         "slug": "citta-di-anagni",
@@ -4626,7 +4957,8 @@
           "700": "6b39f23b",
           "1500": "5a047438",
           "3000": "4f379bd9"
-        }
+        },
+        "svgHash": "093ed552"
       },
       "akragas": {
         "slug": "akragas",
@@ -4640,7 +4972,8 @@
           "700": "203bbb19",
           "1500": "60596597",
           "3000": "7d04fe39"
-        }
+        },
+        "svgHash": "5f01623b"
       },
       "albanova": {
         "slug": "albanova",
@@ -4654,7 +4987,8 @@
           "700": "0a061a00",
           "1500": "e6b9fa09",
           "3000": "31f55964"
-        }
+        },
+        "svgHash": "7297e52b"
       },
       "antiochense": {
         "slug": "antiochense",
@@ -4668,7 +5002,8 @@
           "700": "65158381",
           "1500": "bcc1ea95",
           "3000": "f0afb9dd"
-        }
+        },
+        "svgHash": "cb8c0d8a"
       },
       "calcio-schio": {
         "slug": "calcio-schio",
@@ -4682,7 +5017,8 @@
           "700": "dd2a8ca5",
           "1500": "16e0c142",
           "3000": "b955474c"
-        }
+        },
+        "svgHash": "a64c36c8"
       },
       "lavarian-mortean-esperia": {
         "slug": "lavarian-mortean-esperia",
@@ -4696,7 +5032,8 @@
           "700": "59468ad4",
           "1500": "8a66c61b",
           "3000": "35a70094"
-        }
+        },
+        "svgHash": "beeea6da"
       },
       "sedriano": {
         "slug": "sedriano",
@@ -4710,7 +5047,8 @@
           "700": "0da97f85",
           "1500": "d541265b",
           "3000": "1a33c8bd"
-        }
+        },
+        "svgHash": "a531d0a6"
       },
       "ideale-bari": {
         "slug": "ideale-bari",
@@ -4724,7 +5062,8 @@
           "700": "27d098e9",
           "1500": "8082fe2f",
           "3000": "d6e70735"
-        }
+        },
+        "svgHash": "0fdb6642"
       },
       "sant-elena-quartu": {
         "slug": "sant-elena-quartu",
@@ -4738,7 +5077,8 @@
           "700": "db253e5e",
           "1500": "d2aae3dd",
           "3000": "2382dc5c"
-        }
+        },
+        "svgHash": "5948f78c"
       },
       "zeta-milano": {
         "slug": "zeta-milano",
@@ -4752,7 +5092,8 @@
           "700": "ae6dd030",
           "1500": "fa739445",
           "3000": "829d1562"
-        }
+        },
+        "svgHash": "25661a16"
       },
       "zeta-napoli": {
         "slug": "zeta-napoli",
@@ -4766,7 +5107,8 @@
           "700": "12dfd054",
           "1500": "833da6c8",
           "3000": "df9c5f2b"
-        }
+        },
+        "svgHash": "e48c2eff"
       },
       "alessandria": {
         "slug": "alessandria",
@@ -4780,7 +5122,8 @@
           "700": "0812b885",
           "1500": "b6dca475",
           "3000": "7fdaeda6"
-        }
+        },
+        "svgHash": "22a578d3"
       },
       "casale-1909": {
         "slug": "casale-1909",
@@ -4794,7 +5137,8 @@
           "700": "8d5d1489",
           "1500": "444fea81",
           "3000": "a3a548f2"
-        }
+        },
+        "svgHash": "38da71e7"
       },
       "uc-bisceglie": {
         "slug": "uc-bisceglie",
@@ -4808,7 +5152,8 @@
           "700": "228f9cf4",
           "1500": "86356265",
           "3000": "7772782f"
-        }
+        },
+        "svgHash": "39ce57bd"
       },
       "montesilvano": {
         "slug": "montesilvano",
@@ -4822,7 +5167,8 @@
           "700": "7185777a",
           "1500": "671d63da",
           "3000": "9113da68"
-        }
+        },
+        "svgHash": "ae355b98"
       },
       "santegidiese": {
         "slug": "santegidiese",
@@ -4836,7 +5182,15 @@
           "700": "04c633cf",
           "1500": "2df5c102",
           "3000": "9e03c7d0"
-        }
+        },
+        "svgHash": "65e4c3f5"
+      },
+      "millesimo": {
+        "slug": "millesimo",
+        "name": "Millesimo",
+        "hash": "a9c3a0dc",
+        "league": "serie-a",
+        "svgHash": "322001d8"
       }
     }
   }

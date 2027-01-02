@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "hong-kong",
     "iso2": "HK",
@@ -19,7 +19,8 @@
           "700": "f7e886f9",
           "1500": "777ca197",
           "3000": "a7a9148f"
-        }
+        },
+        "svgHash": "f65f4b33"
       },
       "hong-kong-national-team": {
         "slug": "hong-kong-national-team",
@@ -32,7 +33,8 @@
           "700": "4510c32f",
           "1500": "45637f27",
           "3000": "d344012f"
-        }
+        },
+        "svgHash": "ee5e8142"
       }
     },
     "clubs": {
@@ -48,7 +50,8 @@
           "700": "fd7aee57",
           "1500": "74b9f0c4",
           "3000": "d0adbe21"
-        }
+        },
+        "svgHash": "f7637bc2"
       },
       "lee-man-fc": {
         "slug": "lee-man-fc",
@@ -62,7 +65,8 @@
           "700": "fedb850e",
           "1500": "315556e2",
           "3000": "301344a8"
-        }
+        },
+        "svgHash": "88140c72"
       },
       "north-district": {
         "slug": "north-district",
@@ -76,7 +80,8 @@
           "700": "60c288ad",
           "1500": "a0c72f70",
           "3000": "81ad2ab1"
-        }
+        },
+        "svgHash": "d8839f47"
       },
       "tai-po": {
         "slug": "tai-po",
@@ -90,7 +95,8 @@
           "700": "dff39c04",
           "1500": "7589c0c5",
           "3000": "04295637"
-        }
+        },
+        "svgHash": "87cb4092"
       },
       "eastern-sports-club": {
         "slug": "eastern-sports-club",
@@ -104,7 +110,8 @@
           "700": "3c4d89ff",
           "1500": "5388ca91",
           "3000": "618aa055"
-        }
+        },
+        "svgHash": "22b032b5"
       },
       "kowloon-city": {
         "slug": "kowloon-city",
@@ -118,7 +125,8 @@
           "700": "48a27dd9",
           "1500": "75fa81fa",
           "3000": "5d40494a"
-        }
+        },
+        "svgHash": "8c9eabdc"
       },
       "eastern-district": {
         "slug": "eastern-district",
@@ -132,7 +140,8 @@
           "700": "f2699a5a",
           "1500": "e4d2d896",
           "3000": "0f74bbb5"
-        }
+        },
+        "svgHash": "b52d3e8a"
       },
       "southern-district": {
         "slug": "southern-district",
@@ -146,7 +155,8 @@
           "700": "81463cb1",
           "1500": "e31913e0",
           "3000": "784a9e13"
-        }
+        },
+        "svgHash": "dbd39d8a"
       },
       "hong-kong-rangers": {
         "slug": "hong-kong-rangers",
@@ -160,7 +170,8 @@
           "700": "0e33d3b0",
           "1500": "250295a4",
           "3000": "a3c42a48"
-        }
+        },
+        "svgHash": "f242c975"
       },
       "hong-kong-fc": {
         "slug": "hong-kong-fc",
@@ -174,7 +185,8 @@
           "700": "1d7f1a88",
           "1500": "c655e206",
           "3000": "88ef6ada"
-        }
+        },
+        "svgHash": "2b4a3b7f"
       }
     }
   }

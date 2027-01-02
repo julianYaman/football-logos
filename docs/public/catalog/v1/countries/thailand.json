@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "thailand",
     "iso2": "TH",
@@ -19,12 +19,14 @@
           "700": "b0bbfb19",
           "1500": "3069b0a9",
           "3000": "2b9bcd15"
-        }
+        },
+        "svgHash": "de428c4e"
       },
       "thailand-national-team": {
         "slug": "thailand-national-team",
         "name": "Thailand National Team",
-        "hash": "1148bc6e"
+        "hash": "1148bc6e",
+        "svgHash": "f6a9a48f"
       }
     },
     "clubs": {
@@ -40,7 +42,8 @@
           "700": "2c076749",
           "1500": "34dc821b",
           "3000": "20a4dbe1"
-        }
+        },
+        "svgHash": "bf7b2ad4"
       },
       "true-bangkok-united": {
         "slug": "true-bangkok-united",
@@ -54,7 +57,8 @@
           "700": "4cc14854",
           "1500": "4384a60b",
           "3000": "baec34ea"
-        }
+        },
+        "svgHash": "d89a421a"
       },
       "port-fc": {
         "slug": "port-fc",
@@ -68,7 +72,8 @@
           "700": "facbb94d",
           "1500": "6fedd27c",
           "3000": "ae2625da"
-        }
+        },
+        "svgHash": "fc5e92aa"
       },
       "bg-pathum-united": {
         "slug": "bg-pathum-united",
@@ -82,7 +87,8 @@
           "700": "c0fbb230",
           "1500": "4aa3a264",
           "3000": "dd475d1a"
-        }
+        },
+        "svgHash": "26fabe91"
       },
       "singha-chiangrai-united": {
         "slug": "singha-chiangrai-united",
@@ -96,7 +102,8 @@
           "700": "232e53d5",
           "1500": "81160244",
           "3000": "eb1ac8ff"
-        }
+        },
+        "svgHash": "712c1b78"
       },
       "chonburi-fc": {
         "slug": "chonburi-fc",
@@ -110,7 +117,8 @@
           "700": "b811b284",
           "1500": "930ef73b",
           "3000": "70257dfc"
-        }
+        },
+        "svgHash": "6afd4d2f"
       },
       "ayutthaya-united": {
         "slug": "ayutthaya-united",
@@ -124,7 +132,8 @@
           "700": "d9e8e587",
           "1500": "eade3907",
           "3000": "0dd8817e"
-        }
+        },
+        "svgHash": "61dfef8c"
       },
       "lamphun-warriors": {
         "slug": "lamphun-warriors",
@@ -138,7 +147,8 @@
           "700": "eed9b0b3",
           "1500": "45064939",
           "3000": "4b9d1c70"
-        }
+        },
+        "svgHash": "811ece02"
       },
       "pattani-fc": {
         "slug": "pattani-fc",
@@ -152,7 +162,8 @@
           "700": "cddb9c95",
           "1500": "f0235935",
           "3000": "c71fdef7"
-        }
+        },
+        "svgHash": "5a3dbbb8"
       },
       "prachuap-fc": {
         "slug": "prachuap-fc",
@@ -166,7 +177,8 @@
           "700": "2d5ddb1d",
           "1500": "0f2f5f79",
           "3000": "1a97aaac"
-        }
+        },
+        "svgHash": "ffea69e3"
       },
       "rasisalai-united": {
         "slug": "rasisalai-united",
@@ -180,7 +192,8 @@
           "700": "68a37cce",
           "1500": "75f132a5",
           "3000": "c78d5a32"
-        }
+        },
+        "svgHash": "cdc91ecf"
       },
       "ratchaburi-fc": {
         "slug": "ratchaburi-fc",
@@ -194,7 +207,8 @@
           "700": "93b97451",
           "1500": "b3ab116b",
           "3000": "60292fc4"
-        }
+        },
+        "svgHash": "c6e4d568"
       },
       "rayong-fc": {
         "slug": "rayong-fc",
@@ -208,7 +222,8 @@
           "700": "efb0886c",
           "1500": "a8667399",
           "3000": "547b5f3f"
-        }
+        },
+        "svgHash": "8fcea675"
       },
       "sisaket-united": {
         "slug": "sisaket-united",
@@ -222,7 +237,8 @@
           "700": "cb1df786",
           "1500": "105bb451",
           "3000": "a4df9b5a"
-        }
+        },
+        "svgHash": "40556b9e"
       },
       "sukhothai-fc": {
         "slug": "sukhothai-fc",
@@ -236,7 +252,8 @@
           "700": "5bab5501",
           "1500": "f965bad1",
           "3000": "0acbcc00"
-        }
+        },
+        "svgHash": "e25419ff"
       },
       "uthai-thani-fc": {
         "slug": "uthai-thani-fc",
@@ -250,7 +267,8 @@
           "700": "bd5926d3",
           "1500": "c0547435",
           "3000": "e6a04da6"
-        }
+        },
+        "svgHash": "ae00d474"
       }
     }
   }

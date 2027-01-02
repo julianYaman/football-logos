@@ -8,18 +8,19 @@ const input = { country: "DE", club: "bayern-munchen" };
 afterEach(() => vi.unstubAllGlobals());
 
 describe("PNG sources", () => {
-  it("uses the selected hash for clubs and default leagues", () => {
+  it("selects SVG and keeps the requested PNG size for fallback", () => {
     const record = resolveFootballLogo({ ...input, sourceSize: 128 });
-    expect(record.url).toContain(`/128x128/bayern-munchen.${record.hash}.png`);
-    expect(record.hash).not.toBe(resolveFootballLogo(input).hash);
-    expect(getFootballLogoUrl({ country: "DE", sourceSize: 256 })).toContain("/256x256/bundesliga.");
-    expect(getFootballLogoUrl(input)).toBe(getFootballLogoUrl({ ...input, sourceSize: 512 }));
+    expect(record.url).toBe(`https://images.football-logos.cc/germany/bayern-munchen.${record.hash}.svg`);
+    expect(record.fallbackUrl).toContain("/128x128/bayern-munchen.");
+    expect(resolveFootballLogo({ country: "DE", sourceSize: 256 }).fallbackUrl).toContain("/256x256/bundesliga.");
+    expect(getFootballLogoUrl(input)).toBe(record.url);
+    expect(resolveFootballLogo(input).fallbackUrl).toContain("/512x512/");
   });
 
   it("keeps variant hashes scoped to the requested logo and dimension", async () => {
     const data = {
       o: { id: input.club },
-      c: [{ id: input.club + "--white-monochrome", png: [{ dimension: 512 }], h: "abcd1234" }],
+      c: [{ id: input.club + "--white-monochrome", png: [{ dimension: 512 }], svg: {}, h: "abcd123400000000feedbeef" }],
       s: [{ id: input.club + "--gold", png: [{ dimension: 512 }, { dimension: 128 }], h: "1111111122222222" }],
     };
     const props = JSON.stringify({ categoryId: [0, "germany"], dataJson: [0, JSON.stringify(data)] });
@@ -27,7 +28,9 @@ describe("PNG sources", () => {
     vi.stubGlobal("fetch", fetch);
     const variants = await loadLogoVariants(input);
     expect(fetch).toHaveBeenCalledWith("https://football-logos.cc/germany/bayern-munchen/");
-    expect(getFootballLogoUrl({ ...input, variant: variants["white-monochrome"] })).toContain("--white-monochrome.abcd1234.png");
+    const white = resolveFootballLogo({ ...input, variant: variants["white-monochrome"] });
+    expect(white.url).toContain("--white-monochrome.feedbeef.svg");
+    expect(white.fallbackUrl).toContain("--white-monochrome.abcd1234.png");
     const variant = variants.gold;
     expect(getFootballLogoUrl({ ...input, variant, sourceSize: 128 })).toContain("/128x128/bayern-munchen--gold.22222222.png");
     expect(getFootballLogoUrl({ ...input, variant })).toContain("--gold.11111111.png");

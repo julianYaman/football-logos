@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "turks-and-caicos-islands",
     "iso2": "TC",
@@ -19,7 +19,8 @@
           "700": "649c22c9",
           "1500": "b265edb7",
           "3000": "1f4dadb2"
-        }
+        },
+        "svgHash": "dd30637f"
       }
     },
     "clubs": {}

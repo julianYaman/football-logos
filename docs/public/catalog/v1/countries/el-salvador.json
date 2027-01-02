@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "el-salvador",
     "iso2": "SV",
@@ -19,7 +19,8 @@
           "700": "8b750aa5",
           "1500": "4e71ad14",
           "3000": "2e1543ce"
-        }
+        },
+        "svgHash": "96927e21"
       },
       "salvadoran-football-federation": {
         "slug": "salvadoran-football-federation",
@@ -32,7 +33,8 @@
           "700": "423a2873",
           "1500": "4d7d9b26",
           "3000": "ee77f4af"
-        }
+        },
+        "svgHash": "57f66013"
       }
     },
     "clubs": {
@@ -48,7 +50,8 @@
           "700": "51d344fc",
           "1500": "c211a1ba",
           "3000": "9619c0a4"
-        }
+        },
+        "svgHash": "1f9d777b"
       },
       "alianza-fc": {
         "slug": "alianza-fc",
@@ -62,7 +65,8 @@
           "700": "7a674a5d",
           "1500": "4a886d37",
           "3000": "bf18cdd9"
-        }
+        },
+        "svgHash": "54ff91b9"
       },
       "cd-aguila": {
         "slug": "cd-aguila",
@@ -76,7 +80,8 @@
           "700": "9a75a5b4",
           "1500": "9fb4b2cd",
           "3000": "d11ccbfe"
-        }
+        },
+        "svgHash": "25c4bdb6"
       },
       "luis-angel-firpo": {
         "slug": "luis-angel-firpo",
@@ -90,7 +95,8 @@
           "700": "141bfc2a",
           "1500": "1a0fb38d",
           "3000": "0d002262"
-        }
+        },
+        "svgHash": "4278a393"
       },
       "isidro-metapan": {
         "slug": "isidro-metapan",
@@ -104,7 +110,8 @@
           "700": "1ef8f8a2",
           "1500": "2f642196",
           "3000": "d6becbdf"
-        }
+        },
+        "svgHash": "598ca9ae"
       }
     }
   }

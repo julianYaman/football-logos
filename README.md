@@ -6,7 +6,7 @@
 
 Hotlink football club and league crests from [football-logos.cc](https://football-logos.cc) in React, Vue, Svelte, Astro, or any framework.
 
-Pass a country and a club (or league). The package returns the public 512×512 PNG URL on `assets.football-logos.cc` by default. See [source sizes and color variants](docs/guide/functions/get-football-logo-url.md#source-size-and-color) for availability and CDN limitations.
+Pass a country and a club (or league). FootballLogo tries SVG first and retries once with a 512×512 PNG if the SVG fails. Logos without an SVG hash use PNG directly. For plain images, use `resolveFootballLogo()` and handle `fallbackUrl` on error. The URL-only helper cannot retry blocked requests. See [source sizes and color variants](docs/guide/functions/get-football-logo-url.md#source-size-and-color) for availability and CDN limitations.
 
 [Docs](https://football-logos.yamanlabs.com) · [Catalog](https://football-logos.yamanlabs.com/guide/catalog/clubs) · [Disclaimer](https://football-logos.yamanlabs.com/guide/disclaimer)
 

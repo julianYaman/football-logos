@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "iceland",
     "iso2": "IS",
@@ -19,7 +19,8 @@
           "700": "93854ac0",
           "1500": "3049372d",
           "3000": "e9e710f0"
-        }
+        },
+        "svgHash": "3a462dd2"
       },
       "iceland-national-team": {
         "slug": "iceland-national-team",
@@ -32,7 +33,8 @@
           "700": "678c55bf",
           "1500": "5e5f589d",
           "3000": "7d944075"
-        }
+        },
+        "svgHash": "a70d3d06"
       }
     },
     "clubs": {
@@ -48,7 +50,8 @@
           "700": "2bf4c541",
           "1500": "0663ad81",
           "3000": "feb875f5"
-        }
+        },
+        "svgHash": "3e40f050"
       },
       "fh": {
         "slug": "fh",
@@ -62,7 +65,8 @@
           "700": "20917335",
           "1500": "ce762cdf",
           "3000": "cfed4d17"
-        }
+        },
+        "svgHash": "d4ebcd52"
       },
       "fram": {
         "slug": "fram",
@@ -76,7 +80,8 @@
           "700": "18b6e1f3",
           "1500": "03632496",
           "3000": "c0246d29"
-        }
+        },
+        "svgHash": "1322ae24"
       },
       "ia": {
         "slug": "ia",
@@ -90,7 +95,8 @@
           "700": "e01f38f6",
           "1500": "50343b58",
           "3000": "c11aa386"
-        }
+        },
+        "svgHash": "6c75c2da"
       },
       "ibv": {
         "slug": "ibv",
@@ -104,7 +110,8 @@
           "700": "1f2bea92",
           "1500": "c9254edb",
           "3000": "f5131fa3"
-        }
+        },
+        "svgHash": "6646ddf2"
       },
       "ka": {
         "slug": "ka",
@@ -118,7 +125,8 @@
           "700": "2268accc",
           "1500": "11a3e044",
           "3000": "cfaff153"
-        }
+        },
+        "svgHash": "4949d14f"
       },
       "keflavik": {
         "slug": "keflavik",
@@ -132,7 +140,8 @@
           "700": "9995024d",
           "1500": "c400bb3d",
           "3000": "521bf548"
-        }
+        },
+        "svgHash": "ed1e8adb"
       },
       "kr": {
         "slug": "kr",
@@ -146,7 +155,8 @@
           "700": "104b9b59",
           "1500": "592c4774",
           "3000": "0d9387b5"
-        }
+        },
+        "svgHash": "d54f7053"
       },
       "stjarnan": {
         "slug": "stjarnan",
@@ -160,7 +170,8 @@
           "700": "909ba498",
           "1500": "931f37ba",
           "3000": "94805c2a"
-        }
+        },
+        "svgHash": "c168c086"
       },
       "thor": {
         "slug": "thor",
@@ -174,7 +185,8 @@
           "700": "f2a6b61f",
           "1500": "36dda9c0",
           "3000": "91f86b23"
-        }
+        },
+        "svgHash": "1e0d1965"
       },
       "valur": {
         "slug": "valur",
@@ -188,7 +200,8 @@
           "700": "4d01f061",
           "1500": "8ab7542b",
           "3000": "fcc9a7ce"
-        }
+        },
+        "svgHash": "f1089043"
       },
       "vikingur-r": {
         "slug": "vikingur-r",
@@ -202,7 +215,8 @@
           "700": "7b9197c4",
           "1500": "798a7096",
           "3000": "1c9fd12b"
-        }
+        },
+        "svgHash": "c457fab3"
       },
       "fjolnir": {
         "slug": "fjolnir",
@@ -216,7 +230,8 @@
           "700": "944f7415",
           "1500": "158c16d6",
           "3000": "b2522c37"
-        }
+        },
+        "svgHash": "4cf8734d"
       },
       "fylkir": {
         "slug": "fylkir",
@@ -230,7 +245,8 @@
           "700": "b4c3ca23",
           "1500": "ac076d39",
           "3000": "0d98437e"
-        }
+        },
+        "svgHash": "bdf95d12"
       },
       "grindavik": {
         "slug": "grindavik",
@@ -244,7 +260,8 @@
           "700": "7cf45aea",
           "1500": "fb5cd6ab",
           "3000": "e844331a"
-        }
+        },
+        "svgHash": "867b587a"
       },
       "grotta": {
         "slug": "grotta",
@@ -258,7 +275,8 @@
           "700": "c8c365d9",
           "1500": "3f29c5eb",
           "3000": "66ce360c"
-        }
+        },
+        "svgHash": "501c12de"
       },
       "hk": {
         "slug": "hk",
@@ -272,7 +290,8 @@
           "700": "974820e6",
           "1500": "d6248825",
           "3000": "540c1c98"
-        }
+        },
+        "svgHash": "1a69d8e2"
       },
       "kf": {
         "slug": "kf",
@@ -286,7 +305,8 @@
           "700": "8e54ba9d",
           "1500": "f236af3d",
           "3000": "3ba68e59"
-        }
+        },
+        "svgHash": "9529b470"
       },
       "volsungur": {
         "slug": "volsungur",
@@ -300,7 +320,8 @@
           "700": "100665ce",
           "1500": "c26c88c3",
           "3000": "5dabb98b"
-        }
+        },
+        "svgHash": "530b294c"
       },
       "vestri": {
         "slug": "vestri",
@@ -314,7 +335,8 @@
           "700": "80c5e255",
           "1500": "93e131ab",
           "3000": "0d706165"
-        }
+        },
+        "svgHash": "00e1d73e"
       },
       "afturelding": {
         "slug": "afturelding",
@@ -328,7 +350,8 @@
           "700": "f357c5fa",
           "1500": "ccb4c07b",
           "3000": "5cd93328"
-        }
+        },
+        "svgHash": "764abb4a"
       },
       "hottur": {
         "slug": "hottur",
@@ -342,7 +365,8 @@
           "700": "b544e4e2",
           "1500": "36952aa0",
           "3000": "079159a7"
-        }
+        },
+        "svgHash": "4608d804"
       },
       "leiknir-reykjavik": {
         "slug": "leiknir-reykjavik",
@@ -356,7 +380,8 @@
           "700": "f29c6a04",
           "1500": "d402ec36",
           "3000": "c7f835bd"
-        }
+        },
+        "svgHash": "100732cc"
       },
       "throttur-vogum": {
         "slug": "throttur-vogum",
@@ -370,7 +395,8 @@
           "700": "efbaaf51",
           "1500": "18fe609d",
           "3000": "c9cc7e9c"
-        }
+        },
+        "svgHash": "dfeb9306"
       },
       "vikingur-olafsvik": {
         "slug": "vikingur-olafsvik",
@@ -384,7 +410,8 @@
           "700": "e8e2ae86",
           "1500": "5f99c4e8",
           "3000": "7e167681"
-        }
+        },
+        "svgHash": "2be35e8d"
       },
       "ymir-kopavogur": {
         "slug": "ymir-kopavogur",
@@ -398,7 +425,8 @@
           "700": "c62899cb",
           "1500": "17bed452",
           "3000": "d850e5e0"
-        }
+        },
+        "svgHash": "3fc1f6b1"
       },
       "dalvik-reynir": {
         "slug": "dalvik-reynir",
@@ -412,7 +440,8 @@
           "700": "0ddbc63a",
           "1500": "4e3e8cae",
           "3000": "cde42061"
-        }
+        },
+        "svgHash": "3bf5759d"
       },
       "umf-sindri": {
         "slug": "umf-sindri",
@@ -426,7 +455,8 @@
           "700": "5c64fc08",
           "1500": "78a7011d",
           "3000": "67ef1925"
-        }
+        },
+        "svgHash": "aedfa2aa"
       },
       "alftanes": {
         "slug": "alftanes",
@@ -440,7 +470,8 @@
           "700": "f85c4a95",
           "1500": "d74f9c2a",
           "3000": "6b9bc4ea"
-        }
+        },
+        "svgHash": "4ba95763"
       }
     }
   }

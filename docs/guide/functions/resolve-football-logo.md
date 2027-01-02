@@ -1,6 +1,6 @@
 # resolveFootballLogo()
 
-Resolves a country and optional club to a crest record: slug, name, hash, PNG URL, and football-logos.cc page path.
+Resolves a country and optional club to a crest record: slug, name, primary hash, URL, optional PNG fallback, and football-logos.cc page path.
 
 ```ts
 import { resolveFootballLogo } from "football-logos";
@@ -24,10 +24,11 @@ function resolveFootballLogo(input: {
   hash: string;
   pagePath: string;
   url: string;
+  fallbackUrl?: string;
   league?: string;
 };
 ```
 
 Official names resolve as `club` as well as slugs. Nicknames do not.
 
-Throws `LogoResolveError` (`INVALID`, `NOT_FOUND`, or `AMBIGUOUS`) when the lookup fails. `url` is the same hashed PNG [`getFootballLogoUrl()`](./get-football-logo-url) returns.
+Throws `LogoResolveError` (`INVALID`, `NOT_FOUND`, or `AMBIGUOUS`) when the lookup fails. `url` is the same URL [`getFootballLogoUrl()`](./get-football-logo-url) returns.

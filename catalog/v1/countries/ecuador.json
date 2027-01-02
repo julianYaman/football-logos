@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "ecuador",
     "iso2": "EC",
@@ -11,7 +11,8 @@
         "slug": "liga-pro-serie-a",
         "name": "Liga Pro Serie A",
         "hash": "9a546764",
-        "code": "EC"
+        "code": "EC",
+        "svgHash": "13445908"
       },
       "liga-de-quito": {
         "slug": "liga-de-quito",
@@ -24,7 +25,8 @@
           "700": "367e7369",
           "1500": "b0cd4b40",
           "3000": "07b9daa9"
-        }
+        },
+        "svgHash": "d693633e"
       },
       "ecuador-national-team": {
         "slug": "ecuador-national-team",
@@ -37,7 +39,8 @@
           "700": "02108d33",
           "1500": "9587f28a",
           "3000": "27d695d5"
-        }
+        },
+        "svgHash": "adc91af2"
       }
     },
     "clubs": {
@@ -53,7 +56,8 @@
           "700": "7d495f01",
           "1500": "2dee09b7",
           "3000": "c851c40a"
-        }
+        },
+        "svgHash": "4aab98e0"
       },
       "barcelona-sc": {
         "slug": "barcelona-sc",
@@ -67,7 +71,8 @@
           "700": "6870779b",
           "1500": "f30b579b",
           "3000": "8ec1bda7"
-        }
+        },
+        "svgHash": "8c5dd19d"
       },
       "deportivo-cuenca": {
         "slug": "deportivo-cuenca",
@@ -81,19 +86,22 @@
           "700": "3a3a17f4",
           "1500": "da5cbd1c",
           "3000": "3e563031"
-        }
+        },
+        "svgHash": "178daab9"
       },
       "universidad-catolica-quito": {
         "slug": "universidad-catolica-quito",
         "name": "Universidad Católica",
         "hash": "56d48891",
-        "league": "liga-pro-serie-a"
+        "league": "liga-pro-serie-a",
+        "svgHash": "1bd61b60"
       },
       "orense": {
         "slug": "orense",
         "name": "Orense",
         "hash": "9564cb5b",
-        "league": "liga-pro-serie-a"
+        "league": "liga-pro-serie-a",
+        "svgHash": "49f7a236"
       },
       "aucas": {
         "slug": "aucas",
@@ -107,7 +115,8 @@
           "700": "a75bd752",
           "1500": "60263837",
           "3000": "b31c88db"
-        }
+        },
+        "svgHash": "295e28dc"
       },
       "emelec": {
         "slug": "emelec",
@@ -121,19 +130,22 @@
           "700": "32b866a4",
           "1500": "93f9eda1",
           "3000": "6d1f887a"
-        }
+        },
+        "svgHash": "c8031ce7"
       },
       "macara": {
         "slug": "macara",
         "name": "Macará",
         "hash": "1551613e",
-        "league": "liga-pro-serie-a"
+        "league": "liga-pro-serie-a",
+        "svgHash": "a5fec5bb"
       },
       "delfin": {
         "slug": "delfin",
         "name": "Delfín",
         "hash": "4e5fd46f",
-        "league": "liga-pro-serie-a"
+        "league": "liga-pro-serie-a",
+        "svgHash": "56448dbc"
       },
       "manta-fc": {
         "slug": "manta-fc",
@@ -147,7 +159,8 @@
           "700": "58ee59fe",
           "1500": "335dc6d5",
           "3000": "9ec498b2"
-        }
+        },
+        "svgHash": "e32dfc06"
       },
       "tecnico-universitario": {
         "slug": "tecnico-universitario",
@@ -161,7 +174,8 @@
           "700": "ddc1bf84",
           "1500": "1cceb2ca",
           "3000": "9b823ba1"
-        }
+        },
+        "svgHash": "8a494d6e"
       },
       "libertad": {
         "slug": "libertad",
@@ -175,7 +189,8 @@
           "700": "44849498",
           "1500": "cd752b54",
           "3000": "6cc5a97b"
-        }
+        },
+        "svgHash": "9ac52747"
       },
       "mushuc-runa": {
         "slug": "mushuc-runa",
@@ -189,7 +204,8 @@
           "700": "0c7b0923",
           "1500": "6a6f7d1f",
           "3000": "648d2ac6"
-        }
+        },
+        "svgHash": "ede69d35"
       },
       "guayaquil-city": {
         "slug": "guayaquil-city",
@@ -203,7 +219,8 @@
           "700": "8c2a6a39",
           "1500": "9cc0d926",
           "3000": "d997acb3"
-        }
+        },
+        "svgHash": "c88d5f74"
       },
       "leones-del-norte": {
         "slug": "leones-del-norte",
@@ -217,7 +234,8 @@
           "700": "fe92cfd5",
           "1500": "9eb6a93a",
           "3000": "243ebc4a"
-        }
+        },
+        "svgHash": "8f4a71b4"
       },
       "el-nacional": {
         "slug": "el-nacional",
@@ -231,7 +249,8 @@
           "700": "2fb65170",
           "1500": "54ab6139",
           "3000": "1eab13a8"
-        }
+        },
+        "svgHash": "f18e2fd5"
       },
       "vinotinto": {
         "slug": "vinotinto",
@@ -245,7 +264,8 @@
           "700": "8cac3d62",
           "1500": "0ca0633d",
           "3000": "796670d5"
-        }
+        },
+        "svgHash": "f56fefca"
       },
       "deportivo-quito": {
         "slug": "deportivo-quito",
@@ -259,7 +279,8 @@
           "700": "68295ba5",
           "1500": "42c44d21",
           "3000": "05c9471a"
-        }
+        },
+        "svgHash": "2f39fdb5"
       }
     }
   }

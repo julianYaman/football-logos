@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "portugal",
     "iso2": "PT",
@@ -19,7 +19,8 @@
           "700": "bedff667",
           "1500": "ed56678a",
           "3000": "4a41d5a0"
-        }
+        },
+        "svgHash": "75a133f4"
       },
       "liga-portugal-2": {
         "slug": "liga-portugal-2",
@@ -32,7 +33,8 @@
           "700": "1ef19ad5",
           "1500": "3ba67292",
           "3000": "1aebcb50"
-        }
+        },
+        "svgHash": "ff17dfc5"
       },
       "liga-3": {
         "slug": "liga-3",
@@ -45,7 +47,8 @@
           "700": "c969f820",
           "1500": "93855d09",
           "3000": "a290327c"
-        }
+        },
+        "svgHash": "45f81e20"
       },
       "campeonato-de-portugal": {
         "slug": "campeonato-de-portugal",
@@ -58,7 +61,8 @@
           "700": "b1580aef",
           "1500": "61c854ad",
           "3000": "a4713ad8"
-        }
+        },
+        "svgHash": "ed6c38b6"
       },
       "portuguese-football-federation": {
         "slug": "portuguese-football-federation",
@@ -76,7 +80,8 @@
           "700": "76659f8a",
           "1500": "a4cd8e64",
           "3000": "8d8fd16c"
-        }
+        },
+        "svgHash": "af030ec2"
       }
     },
     "clubs": {
@@ -84,7 +89,8 @@
         "slug": "sporting-cp",
         "name": "Sporting CP",
         "hash": "3a9545a0",
-        "league": "primeira-liga"
+        "league": "primeira-liga",
+        "svgHash": "48143197"
       },
       "benfica": {
         "slug": "benfica",
@@ -98,7 +104,8 @@
           "700": "373a95ac",
           "1500": "0e20d1a2",
           "3000": "26c35da1"
-        }
+        },
+        "svgHash": "82f75d68"
       },
       "fc-porto": {
         "slug": "fc-porto",
@@ -112,7 +119,8 @@
           "700": "67cd9d9f",
           "1500": "bef0a887",
           "3000": "527cb0ad"
-        }
+        },
+        "svgHash": "f91a5439"
       },
       "academico-de-viseu": {
         "slug": "academico-de-viseu",
@@ -126,7 +134,8 @@
           "700": "0f5337dd",
           "1500": "75885fc3",
           "3000": "18ce2728"
-        }
+        },
+        "svgHash": "14c9efd7"
       },
       "alverca": {
         "slug": "alverca",
@@ -140,19 +149,22 @@
           "700": "9116860c",
           "1500": "3a8c4cad",
           "3000": "93a827b8"
-        }
+        },
+        "svgHash": "d16eb93b"
       },
       "arouca": {
         "slug": "arouca",
         "name": "Arouca",
         "hash": "6eb8456e",
-        "league": "primeira-liga"
+        "league": "primeira-liga",
+        "svgHash": "b200ad00"
       },
       "casa-pia-ac": {
         "slug": "casa-pia-ac",
         "name": "Casa Pia AC",
         "hash": "ace42381",
-        "league": "primeira-liga"
+        "league": "primeira-liga",
+        "svgHash": "a9be7491"
       },
       "estrela-da-amadora": {
         "slug": "estrela-da-amadora",
@@ -166,7 +178,8 @@
           "700": "e7e0aba9",
           "1500": "32b5649a",
           "3000": "94464852"
-        }
+        },
+        "svgHash": "12a98727"
       },
       "estoril": {
         "slug": "estoril",
@@ -180,7 +193,8 @@
           "700": "a2b7ee22",
           "1500": "72c556cd",
           "3000": "119a9daf"
-        }
+        },
+        "svgHash": "3afc718d"
       },
       "famalicao": {
         "slug": "famalicao",
@@ -194,7 +208,8 @@
           "700": "7f6f8d77",
           "1500": "1dec14df",
           "3000": "70910e61"
-        }
+        },
+        "svgHash": "33646154"
       },
       "gil-vicente": {
         "slug": "gil-vicente",
@@ -208,7 +223,8 @@
           "700": "11411b19",
           "1500": "00888246",
           "3000": "8b10bda9"
-        }
+        },
+        "svgHash": "982ea07a"
       },
       "maritimo": {
         "slug": "maritimo",
@@ -222,13 +238,15 @@
           "700": "9143b3fc",
           "1500": "d3707b06",
           "3000": "d7d5f5f8"
-        }
+        },
+        "svgHash": "6e4eb46b"
       },
       "moreirense": {
         "slug": "moreirense",
         "name": "Moreirense",
         "hash": "9a455d5d",
-        "league": "primeira-liga"
+        "league": "primeira-liga",
+        "svgHash": "099dc513"
       },
       "nacional-da-madeira": {
         "slug": "nacional-da-madeira",
@@ -242,7 +260,8 @@
           "700": "ec293910",
           "1500": "dc86b182",
           "3000": "e28caf70"
-        }
+        },
+        "svgHash": "0c0afcc3"
       },
       "rio-ave": {
         "slug": "rio-ave",
@@ -256,7 +275,8 @@
           "700": "d5fb0948",
           "1500": "a1044fdb",
           "3000": "fc47beb4"
-        }
+        },
+        "svgHash": "1c1d1ab6"
       },
       "santa-clara": {
         "slug": "santa-clara",
@@ -270,13 +290,15 @@
           "700": "6db87169",
           "1500": "fae04370",
           "3000": "2ff45200"
-        }
+        },
+        "svgHash": "58b40c79"
       },
       "sc-braga": {
         "slug": "sc-braga",
         "name": "SC Braga",
         "hash": "e6c873a2",
-        "league": "primeira-liga"
+        "league": "primeira-liga",
+        "svgHash": "bfe8843e"
       },
       "vitoria-de-guimaraes": {
         "slug": "vitoria-de-guimaraes",
@@ -290,7 +312,8 @@
           "700": "f031ef13",
           "1500": "68114d60",
           "3000": "7809e073"
-        }
+        },
+        "svgHash": "6fb0bccc"
       },
       "academica-de-coimbra": {
         "slug": "academica-de-coimbra",
@@ -304,7 +327,8 @@
           "700": "79c63690",
           "1500": "e7db2072",
           "3000": "59ee5a81"
-        }
+        },
+        "svgHash": "e3b87554"
       },
       "amarante": {
         "slug": "amarante",
@@ -318,7 +342,8 @@
           "700": "5573811d",
           "1500": "57b2d1c1",
           "3000": "dfafc862"
-        }
+        },
+        "svgHash": "421ed876"
       },
       "avs-futebol-sad": {
         "slug": "avs-futebol-sad",
@@ -332,7 +357,8 @@
           "700": "5e6c87f3",
           "1500": "43098666",
           "3000": "d8a7e5f2"
-        }
+        },
+        "svgHash": "00adde3e"
       },
       "chaves": {
         "slug": "chaves",
@@ -346,7 +372,8 @@
           "700": "5ebce304",
           "1500": "8e29dc40",
           "3000": "dfc65fb9"
-        }
+        },
+        "svgHash": "a232cd12"
       },
       "farense": {
         "slug": "farense",
@@ -360,7 +387,8 @@
           "700": "2ce63044",
           "1500": "d7a69a5c",
           "3000": "41f0d341"
-        }
+        },
+        "svgHash": "208caaec"
       },
       "feirense": {
         "slug": "feirense",
@@ -374,7 +402,8 @@
           "700": "3e6f27d3",
           "1500": "9b617a27",
           "3000": "af381e77"
-        }
+        },
+        "svgHash": "5f800138"
       },
       "felgueiras": {
         "slug": "felgueiras",
@@ -388,7 +417,8 @@
           "700": "5a2b0739",
           "1500": "d30b9c5f",
           "3000": "e88bf7a1"
-        }
+        },
+        "svgHash": "39078db0"
       },
       "leiria": {
         "slug": "leiria",
@@ -402,7 +432,8 @@
           "700": "438640a3",
           "1500": "43d0c2c8",
           "3000": "b27813bf"
-        }
+        },
+        "svgHash": "369604a1"
       },
       "leixoes": {
         "slug": "leixoes",
@@ -416,13 +447,15 @@
           "700": "804ca808",
           "1500": "9494c28c",
           "3000": "61cec7d2"
-        }
+        },
+        "svgHash": "c098f27a"
       },
       "lusitania": {
         "slug": "lusitania",
         "name": "Lusitânia de Lourosa",
         "hash": "3e8fc427",
-        "league": "liga-portugal-2"
+        "league": "liga-portugal-2",
+        "svgHash": "aa75b29a"
       },
       "penafiel": {
         "slug": "penafiel",
@@ -436,7 +469,8 @@
           "700": "5004c82d",
           "1500": "410403b0",
           "3000": "ba1a8649"
-        }
+        },
+        "svgHash": "6fe73aee"
       },
       "portimonense": {
         "slug": "portimonense",
@@ -450,7 +484,8 @@
           "700": "32b7e47e",
           "1500": "3e02cf38",
           "3000": "a6015f4f"
-        }
+        },
+        "svgHash": "941069f7"
       },
       "tondela": {
         "slug": "tondela",
@@ -464,13 +499,15 @@
           "700": "720efb50",
           "1500": "95f8f2d1",
           "3000": "4f54c75e"
-        }
+        },
+        "svgHash": "e8595c87"
       },
       "torreense": {
         "slug": "torreense",
         "name": "S.C.U. Torreense",
         "hash": "fdcc5fe6",
-        "league": "liga-portugal-2"
+        "league": "liga-portugal-2",
+        "svgHash": "3720f59f"
       },
       "vizela": {
         "slug": "vizela",
@@ -484,7 +521,8 @@
           "700": "8d6a0b25",
           "1500": "5a1a1cc5",
           "3000": "763c24ba"
-        }
+        },
+        "svgHash": "ce16bc0f"
       },
       "ad-fafe": {
         "slug": "ad-fafe",
@@ -498,7 +536,8 @@
           "700": "fd93f687",
           "1500": "f8ee1c0f",
           "3000": "6efc8329"
-        }
+        },
+        "svgHash": "db55cca0"
       },
       "atletico-clube-de-portugal": {
         "slug": "atletico-clube-de-portugal",
@@ -512,7 +551,8 @@
           "700": "f38759e4",
           "1500": "11fd979f",
           "3000": "8b6bf997"
-        }
+        },
+        "svgHash": "a5612071"
       },
       "caldas": {
         "slug": "caldas",
@@ -526,7 +566,8 @@
           "700": "de5e58ac",
           "1500": "530a6087",
           "3000": "c29b4a91"
-        }
+        },
+        "svgHash": "1f43e2ae"
       },
       "covilha": {
         "slug": "covilha",
@@ -540,7 +581,8 @@
           "700": "2e9401eb",
           "1500": "9d6d94cb",
           "3000": "d9bd95a0"
-        }
+        },
+        "svgHash": "3d441620"
       },
       "lusitano-ginasio-clube": {
         "slug": "lusitano-ginasio-clube",
@@ -554,7 +596,8 @@
           "700": "42cc02a9",
           "1500": "43de1160",
           "3000": "0c659d40"
-        }
+        },
+        "svgHash": "368a7677"
       },
       "mafra": {
         "slug": "mafra",
@@ -568,7 +611,8 @@
           "700": "fdb76cf2",
           "1500": "28d169b6",
           "3000": "c80d63d8"
-        }
+        },
+        "svgHash": "3638ccd1"
       },
       "oliveirense": {
         "slug": "oliveirense",
@@ -582,7 +626,8 @@
           "700": "e3b495a7",
           "1500": "569f0de5",
           "3000": "da802c47"
-        }
+        },
+        "svgHash": "f95d563a"
       },
       "os-belenenses": {
         "slug": "os-belenenses",
@@ -596,7 +641,8 @@
           "700": "9217a97f",
           "1500": "7335fc2d",
           "3000": "7fa350de"
-        }
+        },
+        "svgHash": "dfbdc07f"
       },
       "pacos-ferreira": {
         "slug": "pacos-ferreira",
@@ -610,7 +656,8 @@
           "700": "669f511c",
           "1500": "229ddc43",
           "3000": "3892d2a0"
-        }
+        },
+        "svgHash": "cea51782"
       },
       "paredes": {
         "slug": "paredes",
@@ -624,7 +671,8 @@
           "700": "4a4ce247",
           "1500": "81ca42af",
           "3000": "14230942"
-        }
+        },
+        "svgHash": "d95a98ec"
       },
       "leca": {
         "slug": "leca",
@@ -638,7 +686,8 @@
           "700": "87dd2538",
           "1500": "bb85fc44",
           "3000": "adf1eba2"
-        }
+        },
+        "svgHash": "84e2a770"
       },
       "santarem": {
         "slug": "santarem",
@@ -652,7 +701,8 @@
           "700": "9b130a53",
           "1500": "87972394",
           "3000": "2caad201"
-        }
+        },
+        "svgHash": "21fd8a19"
       },
       "sao-joao-ver": {
         "slug": "sao-joao-ver",
@@ -666,7 +716,8 @@
           "700": "74aa4be3",
           "1500": "6c461ede",
           "3000": "d8e49ca3"
-        }
+        },
+        "svgHash": "9b11d8b9"
       },
       "trofense": {
         "slug": "trofense",
@@ -680,7 +731,8 @@
           "700": "bc7789a5",
           "1500": "feb8235b",
           "3000": "0f4fe7be"
-        }
+        },
+        "svgHash": "8ff192c2"
       },
       "varzim": {
         "slug": "varzim",
@@ -694,7 +746,8 @@
           "700": "79a71fea",
           "1500": "1ff0ca1e",
           "3000": "efc890bb"
-        }
+        },
+        "svgHash": "865cae7d"
       },
       "sc-vianense": {
         "slug": "sc-vianense",
@@ -708,7 +761,8 @@
           "700": "4683294b",
           "1500": "86eb7559",
           "3000": "4fa1ca27"
-        }
+        },
+        "svgHash": "9d6bc9b4"
       },
       "louletano-dc": {
         "slug": "louletano-dc",
@@ -722,7 +776,8 @@
           "700": "1032b34d",
           "1500": "79e6156b",
           "3000": "06070e03"
-        }
+        },
+        "svgHash": "fddb9ca6"
       },
       "ad-marco-09": {
         "slug": "ad-marco-09",
@@ -736,7 +791,8 @@
           "700": "3e432aa0",
           "1500": "d3073587",
           "3000": "814b8099"
-        }
+        },
+        "svgHash": "ef8cf3d1"
       },
       "vitoria-de-sernache": {
         "slug": "vitoria-de-sernache",
@@ -750,7 +806,8 @@
           "700": "bdb00aa9",
           "1500": "88835154",
           "3000": "ecbf8588"
-        }
+        },
+        "svgHash": "b198c073"
       },
       "alcochetense": {
         "slug": "alcochetense",
@@ -764,7 +821,8 @@
           "700": "f0ea959e",
           "1500": "e14f32af",
           "3000": "32b46be2"
-        }
+        },
+        "svgHash": "212c9c2c"
       },
       "beira-mar": {
         "slug": "beira-mar",
@@ -778,7 +836,8 @@
           "700": "7c128660",
           "1500": "ac00a55f",
           "3000": "6550a5ec"
-        }
+        },
+        "svgHash": "1a2c4eb4"
       },
       "cd-gouveia": {
         "slug": "cd-gouveia",
@@ -792,7 +851,8 @@
           "700": "0b71cae5",
           "1500": "5224d71e",
           "3000": "e1614f7a"
-        }
+        },
+        "svgHash": "fc2f49c2"
       },
       "cf-os-marialvas": {
         "slug": "cf-os-marialvas",
@@ -806,7 +866,8 @@
           "700": "685ede00",
           "1500": "15154457",
           "3000": "b3d571bd"
-        }
+        },
+        "svgHash": "2eec9bd2"
       },
       "rebordosa-ac": {
         "slug": "rebordosa-ac",
@@ -820,7 +881,8 @@
           "700": "9996ef19",
           "1500": "fbd8ca0e",
           "3000": "ba1ea203"
-        }
+        },
+        "svgHash": "044c3a3a"
       },
       "alpendorada": {
         "slug": "alpendorada",
@@ -834,7 +896,8 @@
           "700": "0516ef88",
           "1500": "60bf76b7",
           "3000": "81733156"
-        }
+        },
+        "svgHash": "d9d59d95"
       },
       "florgrade": {
         "slug": "florgrade",
@@ -848,7 +911,8 @@
           "700": "e3ed42a6",
           "1500": "b8730d17",
           "3000": "114719e1"
-        }
+        },
+        "svgHash": "44153d16"
       },
       "uniao-de-lamas": {
         "slug": "uniao-de-lamas",
@@ -862,7 +926,8 @@
           "700": "7b0a4c34",
           "1500": "328fafd3",
           "3000": "f8e38abf"
-        }
+        },
+        "svgHash": "5e49ae80"
       },
       "cd-cinfaes": {
         "slug": "cd-cinfaes",
@@ -876,7 +941,8 @@
           "700": "9c053e4d",
           "1500": "8ac514ef",
           "3000": "d8796232"
-        }
+        },
+        "svgHash": "5a57d04a"
       },
       "sc-vila-real": {
         "slug": "sc-vila-real",
@@ -890,7 +956,8 @@
           "700": "122af3cd",
           "1500": "eea3efc4",
           "3000": "8d82cbb3"
-        }
+        },
+        "svgHash": "0b904c01"
       },
       "anadia": {
         "slug": "anadia",
@@ -904,7 +971,8 @@
           "700": "2da8078a",
           "1500": "ca79b2b8",
           "3000": "4935596f"
-        }
+        },
+        "svgHash": "9ee115f8"
       },
       "aparecida": {
         "slug": "aparecida",
@@ -918,7 +986,8 @@
           "700": "95271859",
           "1500": "23ab5e6c",
           "3000": "d037d9d2"
-        }
+        },
+        "svgHash": "59fbce5a"
       },
       "gd-resende": {
         "slug": "gd-resende",
@@ -932,7 +1001,8 @@
           "700": "c31b45ab",
           "1500": "58627424",
           "3000": "50eb3c04"
-        }
+        },
+        "svgHash": "63832408"
       },
       "salgueiros": {
         "slug": "salgueiros",
@@ -946,7 +1016,8 @@
           "700": "b425d002",
           "1500": "cd8d9247",
           "3000": "dc1d82ba"
-        }
+        },
+        "svgHash": "317f5e2b"
       },
       "vila-mea": {
         "slug": "vila-mea",
@@ -960,7 +1031,8 @@
           "700": "667b6933",
           "1500": "55b1e04e",
           "3000": "a93316e7"
-        }
+        },
+        "svgHash": "0f4e701e"
       },
       "ad-limianos": {
         "slug": "ad-limianos",
@@ -974,7 +1046,8 @@
           "700": "5622b6f7",
           "1500": "4f3f8260",
           "3000": "7df35bb0"
-        }
+        },
+        "svgHash": "11573b92"
       },
       "braganca": {
         "slug": "braganca",
@@ -988,7 +1061,8 @@
           "700": "61155f58",
           "1500": "c864263c",
           "3000": "5070453b"
-        }
+        },
+        "svgHash": "eafe6c11"
       },
       "tirsense": {
         "slug": "tirsense",
@@ -1002,7 +1076,8 @@
           "700": "4970cd6c",
           "1500": "8747dc43",
           "3000": "a8cadf0e"
-        }
+        },
+        "svgHash": "ed537788"
       },
       "sc-mirandela": {
         "slug": "sc-mirandela",
@@ -1016,7 +1091,8 @@
           "700": "f472219d",
           "1500": "9d10dc15",
           "3000": "aff29e4e"
-        }
+        },
+        "svgHash": "b8631f39"
       },
       "celoricense": {
         "slug": "celoricense",
@@ -1030,7 +1106,8 @@
           "700": "a92a4709",
           "1500": "e091e64b",
           "3000": "1c54503e"
-        }
+        },
+        "svgHash": "a46bdbc2"
       },
       "camacha": {
         "slug": "camacha",
@@ -1044,7 +1121,8 @@
           "700": "8a9eaacf",
           "1500": "c8164194",
           "3000": "8b77c880"
-        }
+        },
+        "svgHash": "c72d3d84"
       },
       "ars-martinho": {
         "slug": "ars-martinho",
@@ -1058,7 +1136,8 @@
           "700": "97a4e74c",
           "1500": "caa35c79",
           "3000": "3218c374"
-        }
+        },
+        "svgHash": "1cac9956"
       },
       "brito-fc": {
         "slug": "brito-fc",
@@ -1072,7 +1151,8 @@
           "700": "364b84ad",
           "1500": "2440dee6",
           "3000": "a4e7bd47"
-        }
+        },
+        "svgHash": "c257fad2"
       },
       "cd-ribeira-brava": {
         "slug": "cd-ribeira-brava",
@@ -1086,7 +1166,8 @@
           "700": "a157683e",
           "1500": "43c36d62",
           "3000": "aaa49410"
-        }
+        },
+        "svgHash": "87c8e90a"
       },
       "vilaverdense-fc": {
         "slug": "vilaverdense-fc",
@@ -1100,7 +1181,8 @@
           "700": "eecdf050",
           "1500": "ee414bb6",
           "3000": "9d8c89c2"
-        }
+        },
+        "svgHash": "32e5aeb6"
       },
       "ad-machico": {
         "slug": "ad-machico",
@@ -1114,7 +1196,8 @@
           "700": "5dd5afc2",
           "1500": "5ff0c79f",
           "3000": "78c37b9a"
-        }
+        },
+        "svgHash": "2513dc98"
       },
       "moncao": {
         "slug": "moncao",
@@ -1128,7 +1211,8 @@
           "700": "afd993a0",
           "1500": "c898b12f",
           "3000": "dc8d0403"
-        }
+        },
+        "svgHash": "aff036f6"
       },
       "naval-1893": {
         "slug": "naval-1893",
@@ -1142,7 +1226,8 @@
           "700": "64a8b6f0",
           "1500": "33d86686",
           "3000": "36b505ef"
-        }
+        },
+        "svgHash": "20f4bed3"
       },
       "serpa": {
         "slug": "serpa",
@@ -1156,7 +1241,8 @@
           "700": "f36240c3",
           "1500": "fb572238",
           "3000": "a64a29a0"
-        }
+        },
+        "svgHash": "bcb54a59"
       },
       "sc-lusitania-acores": {
         "slug": "sc-lusitania-acores",
@@ -1170,7 +1256,8 @@
           "700": "20ce8d5d",
           "1500": "26f2e0cd",
           "3000": "83d1bdfb"
-        }
+        },
+        "svgHash": "9b94ffed"
       },
       "mortagua": {
         "slug": "mortagua",
@@ -1184,7 +1271,8 @@
           "700": "7a989c2e",
           "1500": "c2943fd9",
           "3000": "a315d380"
-        }
+        },
+        "svgHash": "e47a04db"
       },
       "ac-marinhense": {
         "slug": "ac-marinhense",
@@ -1198,7 +1286,8 @@
           "700": "6918fbf5",
           "1500": "4f095a0d",
           "3000": "6066a56c"
-        }
+        },
+        "svgHash": "d3bb3218"
       },
       "gd-lagoa": {
         "slug": "gd-lagoa",
@@ -1212,7 +1301,8 @@
           "700": "058251a7",
           "1500": "a4ba558c",
           "3000": "94e23fc9"
-        }
+        },
+        "svgHash": "af021fc0"
       },
       "gd-peniche": {
         "slug": "gd-peniche",
@@ -1226,7 +1316,8 @@
           "700": "101cb3a7",
           "1500": "8e367499",
           "3000": "afa10b09"
-        }
+        },
+        "svgHash": "e7d06368"
       },
       "oriental-de-lisboa": {
         "slug": "oriental-de-lisboa",
@@ -1240,7 +1331,8 @@
           "700": "4adabaad",
           "1500": "427105d1",
           "3000": "ceeca4ab"
-        }
+        },
+        "svgHash": "d36239e1"
       },
       "benfica-castelo-branco": {
         "slug": "benfica-castelo-branco",
@@ -1254,7 +1346,8 @@
           "700": "b6d7cb20",
           "1500": "c168c95b",
           "3000": "95ca5a6a"
-        }
+        },
+        "svgHash": "da499fb3"
       },
       "uniao-da-serra": {
         "slug": "uniao-da-serra",
@@ -1268,7 +1361,8 @@
           "700": "d47553ab",
           "1500": "de1f0542",
           "3000": "f2e97788"
-        }
+        },
+        "svgHash": "de402048"
       },
       "oliveira-hospital": {
         "slug": "oliveira-hospital",
@@ -1282,7 +1376,8 @@
           "700": "b817a741",
           "1500": "8e5c1023",
           "3000": "e8921287"
-        }
+        },
+        "svgHash": "c5db21f2"
       },
       "jd-lajense": {
         "slug": "jd-lajense",
@@ -1296,7 +1391,8 @@
           "700": "bacf99e3",
           "1500": "e56ac723",
           "3000": "e6fb7925"
-        }
+        },
+        "svgHash": "ac1ce262"
       },
       "fatima": {
         "slug": "fatima",
@@ -1310,7 +1406,8 @@
           "700": "34350946",
           "1500": "fe12934e",
           "3000": "37406944"
-        }
+        },
+        "svgHash": "611553ee"
       },
       "samora-correia": {
         "slug": "samora-correia",
@@ -1324,7 +1421,8 @@
           "700": "db140d4f",
           "1500": "f53de7be",
           "3000": "fe9a559e"
-        }
+        },
+        "svgHash": "41aa37d9"
       },
       "electrico-fc": {
         "slug": "electrico-fc",
@@ -1338,7 +1436,8 @@
           "700": "3ab298c9",
           "1500": "b307c1f9",
           "3000": "7e66e7d2"
-        }
+        },
+        "svgHash": "bbf2c7f6"
       },
       "atletico-malveira": {
         "slug": "atletico-malveira",
@@ -1352,7 +1451,8 @@
           "700": "f3de7dbc",
           "1500": "643a64c1",
           "3000": "fce22ded"
-        }
+        },
+        "svgHash": "0bee6ba5"
       },
       "juventude-evora": {
         "slug": "juventude-evora",
@@ -1366,7 +1466,8 @@
           "700": "3744df92",
           "1500": "a80746a1",
           "3000": "db238c2e"
-        }
+        },
+        "svgHash": "751c9d70"
       },
       "sintrense": {
         "slug": "sintrense",
@@ -1380,7 +1481,8 @@
           "700": "bfbabba7",
           "1500": "8593a110",
           "3000": "4ff5818b"
-        }
+        },
+        "svgHash": "c90106bc"
       },
       "o-elvas": {
         "slug": "o-elvas",
@@ -1394,7 +1496,8 @@
           "700": "6846e83c",
           "1500": "feca4bcc",
           "3000": "834e346c"
-        }
+        },
+        "svgHash": "339b6e3f"
       },
       "moncarapachense": {
         "slug": "moncarapachense",
@@ -1408,7 +1511,8 @@
           "700": "329e4cb6",
           "1500": "f905a192",
           "3000": "dc5fccfb"
-        }
+        },
+        "svgHash": "9f02c225"
       },
       "vasco-da-gama-vidigueira": {
         "slug": "vasco-da-gama-vidigueira",
@@ -1422,7 +1526,8 @@
           "700": "fc35584a",
           "1500": "9afe5b6b",
           "3000": "9dacf996"
-        }
+        },
+        "svgHash": "f7066bd9"
       },
       "uniao-futebol-comercio-e-industria": {
         "slug": "uniao-futebol-comercio-e-industria",
@@ -1436,7 +1541,8 @@
           "700": "436107cb",
           "1500": "ec2cee05",
           "3000": "948eefc7"
-        }
+        },
+        "svgHash": "548dac4e"
       },
       "taca-de-portugal": {
         "slug": "taca-de-portugal",
@@ -1450,7 +1556,8 @@
           "700": "5ace9934",
           "1500": "7de58926",
           "3000": "1db4d3a3"
-        }
+        },
+        "svgHash": "b566e9fa"
       },
       "academico-do-fundao": {
         "slug": "academico-do-fundao",
@@ -1464,7 +1571,8 @@
           "700": "1aa3ea06",
           "1500": "d9036242",
           "3000": "5197c116"
-        }
+        },
+        "svgHash": "49257064"
       },
       "aliados-lordelo": {
         "slug": "aliados-lordelo",
@@ -1478,7 +1586,8 @@
           "700": "9eb4d9f4",
           "1500": "2d67bc49",
           "3000": "8c8f0649"
-        }
+        },
+        "svgHash": "dd3bcaa9"
       },
       "amora": {
         "slug": "amora",
@@ -1492,7 +1601,8 @@
           "700": "9bc65db5",
           "1500": "fe1bef02",
           "3000": "13f5c475"
-        }
+        },
+        "svgHash": "4e615e23"
       },
       "boavista": {
         "slug": "boavista",
@@ -1506,7 +1616,8 @@
           "700": "fdc38923",
           "1500": "6ebfc08e",
           "3000": "00547dcf"
-        }
+        },
+        "svgHash": "da7aac2c"
       },
       "olhanense": {
         "slug": "olhanense",
@@ -1520,7 +1631,8 @@
           "700": "60a12d3f",
           "1500": "75c189ee",
           "3000": "4f89898f"
-        }
+        },
+        "svgHash": "4a613e2c"
       },
       "sanjoanense": {
         "slug": "sanjoanense",
@@ -1534,7 +1646,8 @@
           "700": "0cc697d7",
           "1500": "05546d8a",
           "3000": "ce69af13"
-        }
+        },
+        "svgHash": "272745f4"
       },
       "sc-regua": {
         "slug": "sc-regua",
@@ -1548,7 +1661,8 @@
           "700": "3526b019",
           "1500": "cb9b88ce",
           "3000": "e6eb2a04"
-        }
+        },
+        "svgHash": "48b49afb"
       },
       "su-1o-dezembro": {
         "slug": "su-1o-dezembro",
@@ -1562,7 +1676,8 @@
           "700": "c5010d46",
           "1500": "9471599e",
           "3000": "1b2db82b"
-        }
+        },
+        "svgHash": "1adbc3c5"
       },
       "vitoria-de-setubal": {
         "slug": "vitoria-de-setubal",
@@ -1576,7 +1691,8 @@
           "700": "23ddad31",
           "1500": "96fa53dc",
           "3000": "08485a7d"
-        }
+        },
+        "svgHash": "3011c51d"
       },
       "pescadores": {
         "slug": "pescadores",
@@ -1590,7 +1706,8 @@
           "700": "f2561952",
           "1500": "c828fbb8",
           "3000": "6a2be320"
-        }
+        },
+        "svgHash": "7c4a5523"
       },
       "barreirense": {
         "slug": "barreirense",
@@ -1604,7 +1721,8 @@
           "700": "26ece624",
           "1500": "787d8a53",
           "3000": "df9cefa7"
-        }
+        },
+        "svgHash": "1ab5cb94"
       },
       "gondomar-sc": {
         "slug": "gondomar-sc",
@@ -1618,7 +1736,8 @@
           "700": "f056ae9b",
           "1500": "3896d10c",
           "3000": "7e537241"
-        }
+        },
+        "svgHash": "c4d60d61"
       },
       "sc-espinho": {
         "slug": "sc-espinho",
@@ -1632,7 +1751,8 @@
           "700": "9de3cbe5",
           "1500": "6b381a72",
           "3000": "b7c24430"
-        }
+        },
+        "svgHash": "b72045ed"
       },
       "cova-da-piedade": {
         "slug": "cova-da-piedade",
@@ -1646,7 +1766,8 @@
           "700": "a613214e",
           "1500": "ebc99fad",
           "3000": "b9c23dd7"
-        }
+        },
+        "svgHash": "bdf3ee98"
       },
       "fabril-barreiro": {
         "slug": "fabril-barreiro",
@@ -1660,7 +1781,8 @@
           "700": "08044878",
           "1500": "ae325d94",
           "3000": "7e3ea18e"
-        }
+        },
+        "svgHash": "e410082e"
       },
       "sertanense": {
         "slug": "sertanense",
@@ -1674,7 +1796,8 @@
           "700": "294c200e",
           "1500": "7cf981d8",
           "3000": "33d89d9c"
-        }
+        },
+        "svgHash": "cc39cbe7"
       },
       "olimpico-do-montijo": {
         "slug": "olimpico-do-montijo",
@@ -1688,7 +1811,8 @@
           "700": "6285d907",
           "1500": "19d9cd40",
           "3000": "f80b6619"
-        }
+        },
+        "svgHash": "e8057486"
       },
       "uniao-1919": {
         "slug": "uniao-1919",
@@ -1702,7 +1826,8 @@
           "700": "c3ebdc47",
           "1500": "3cb4aee0",
           "3000": "0598125e"
-        }
+        },
+        "svgHash": "da6d9731"
       },
       "atletico-dos-arcos": {
         "slug": "atletico-dos-arcos",
@@ -1716,7 +1841,8 @@
           "700": "1e67368e",
           "1500": "4cf6594d",
           "3000": "8c22db6d"
-        }
+        },
+        "svgHash": "54910843"
       },
       "ad-esposende": {
         "slug": "ad-esposende",
@@ -1730,7 +1856,8 @@
           "700": "80cb406a",
           "1500": "96d2905e",
           "3000": "d675a276"
-        }
+        },
+        "svgHash": "099d6d89"
       },
       "cd-estarreja": {
         "slug": "cd-estarreja",
@@ -1744,7 +1871,8 @@
           "700": "ca0d6333",
           "1500": "594945d8",
           "3000": "95225a73"
-        }
+        },
+        "svgHash": "7efc1ec6"
       },
       "vilar-de-perdizes": {
         "slug": "vilar-de-perdizes",
@@ -1758,7 +1886,8 @@
           "700": "bcac7e15",
           "1500": "53cf3779",
           "3000": "215b6be7"
-        }
+        },
+        "svgHash": "8c7b0900"
       },
       "sc-rio-tinto": {
         "slug": "sc-rio-tinto",
@@ -1772,7 +1901,8 @@
           "700": "c6efc833",
           "1500": "55ae84a9",
           "3000": "e9ccb3eb"
-        }
+        },
+        "svgHash": "fe33083f"
       },
       "seixal-1925": {
         "slug": "seixal-1925",
@@ -1786,7 +1916,8 @@
           "700": "70d0826b",
           "1500": "45d391ed",
           "3000": "37f5ef99"
-        }
+        },
+        "svgHash": "681c556d"
       },
       "pevidem-sc": {
         "slug": "pevidem-sc",
@@ -1800,7 +1931,8 @@
           "700": "6c6a6b06",
           "1500": "2c33f8b5",
           "3000": "712c59d2"
-        }
+        },
+        "svgHash": "ee847de5"
       },
       "real-sc": {
         "slug": "real-sc",
@@ -1814,7 +1946,8 @@
           "700": "51c14487",
           "1500": "03a15210",
           "3000": "af1f33d7"
-        }
+        },
+        "svgHash": "ae31dceb"
       },
       "ar-porto-alto": {
         "slug": "ar-porto-alto",
@@ -1828,7 +1961,8 @@
           "700": "e9d13c91",
           "1500": "ce6f60fa",
           "3000": "6b952708"
-        }
+        },
+        "svgHash": "888d50e5"
       },
       "gs-loures": {
         "slug": "gs-loures",
@@ -1842,7 +1976,8 @@
           "700": "17f9c1b8",
           "1500": "65b7dd9f",
           "3000": "be7689a8"
-        }
+        },
+        "svgHash": "37db4afd"
       },
       "maia-lidador": {
         "slug": "maia-lidador",
@@ -1856,7 +1991,8 @@
           "700": "03e9ff7d",
           "1500": "ac896285",
           "3000": "a53b4b24"
-        }
+        },
+        "svgHash": "8ec2c52e"
       },
       "ermesinde-sc-1936": {
         "slug": "ermesinde-sc-1936",
@@ -1870,7 +2006,8 @@
           "700": "d2f7d42a",
           "1500": "35c327fe",
           "3000": "8922ee57"
-        }
+        },
+        "svgHash": "de10faff"
       },
       "arronches-e-benfica": {
         "slug": "arronches-e-benfica",
@@ -1884,7 +2021,8 @@
           "700": "d5914eba",
           "1500": "70e67a88",
           "3000": "5eca794d"
-        }
+        },
+        "svgHash": "69d40587"
       },
       "abrantes-e-benfica": {
         "slug": "abrantes-e-benfica",
@@ -1898,7 +2036,8 @@
           "700": "36e95d60",
           "1500": "eb1d16c8",
           "3000": "42eeed0f"
-        }
+        },
+        "svgHash": "dd1498d2"
       },
       "nisa-e-benfica": {
         "slug": "nisa-e-benfica",
@@ -1912,7 +2051,8 @@
           "700": "64918ae5",
           "1500": "ffb3e461",
           "3000": "b941c382"
-        }
+        },
+        "svgHash": "532a4935"
       },
       "afc-santa-marta-penaguiao": {
         "slug": "afc-santa-marta-penaguiao",
@@ -1926,7 +2066,8 @@
           "700": "a20ce362",
           "1500": "93b99c0c",
           "3000": "8e8a80ca"
-        }
+        },
+        "svgHash": "5e496ad6"
       },
       "gd-renascente-sao-teotonio": {
         "slug": "gd-renascente-sao-teotonio",
@@ -1940,7 +2081,8 @@
           "700": "762a11c8",
           "1500": "d4cbd245",
           "3000": "3e634ef6"
-        }
+        },
+        "svgHash": "98b02450"
       },
       "relampago-nogueirense": {
         "slug": "relampago-nogueirense",
@@ -1954,7 +2096,8 @@
           "700": "d88cb8c9",
           "1500": "61b9d0cd",
           "3000": "a363dd60"
-        }
+        },
+        "svgHash": "0c4e73d2"
       },
       "fc-carrazeda-de-ansiaes": {
         "slug": "fc-carrazeda-de-ansiaes",
@@ -1968,7 +2111,8 @@
           "700": "2c0054c2",
           "1500": "e032c2f5",
           "3000": "60a58cf7"
-        }
+        },
+        "svgHash": "629137c9"
       },
       "figueiro-dos-vinhos": {
         "slug": "figueiro-dos-vinhos",
@@ -1982,7 +2126,8 @@
           "700": "b2961957",
           "1500": "1a49e6e3",
           "3000": "b928a832"
-        }
+        },
+        "svgHash": "fcf113af"
       },
       "olivais-e-moscavide": {
         "slug": "olivais-e-moscavide",
@@ -1996,7 +2141,8 @@
           "700": "77db11f8",
           "1500": "36963d60",
           "3000": "91640048"
-        }
+        },
+        "svgHash": "c635bd65"
       },
       "santiago-mascotelos": {
         "slug": "santiago-mascotelos",
@@ -2010,7 +2156,8 @@
           "700": "52abcdc9",
           "1500": "b918686d",
           "3000": "7f65b1ba"
-        }
+        },
+        "svgHash": "b78188c9"
       },
       "cd-aves": {
         "slug": "cd-aves",
@@ -2024,7 +2171,8 @@
           "700": "bb4f31b2",
           "1500": "9b66d604",
           "3000": "9e1e8737"
-        }
+        },
+        "svgHash": "1c792fe6"
       },
       "gd-sesimbra": {
         "slug": "gd-sesimbra",
@@ -2038,7 +2186,8 @@
           "700": "7d57cfc2",
           "1500": "7b0f15db",
           "3000": "33ca4cd6"
-        }
+        },
+        "svgHash": "31127cfe"
       },
       "ud-sousense": {
         "slug": "ud-sousense",
@@ -2052,7 +2201,8 @@
           "700": "80b53bf2",
           "1500": "a0250eb7",
           "3000": "90f15d75"
-        }
+        },
+        "svgHash": "3b0445d9"
       },
       "pacos-de-brandao": {
         "slug": "pacos-de-brandao",
@@ -2066,7 +2216,8 @@
           "700": "f37d2aac",
           "1500": "066b8ffc",
           "3000": "ebc24ff7"
-        }
+        },
+        "svgHash": "37b9c6a7"
       },
       "ad-argoncilhe": {
         "slug": "ad-argoncilhe",
@@ -2080,7 +2231,8 @@
           "700": "a55419fd",
           "1500": "a8cc50ff",
           "3000": "b80259a5"
-        }
+        },
+        "svgHash": "e7a7c47b"
       },
       "carregosense": {
         "slug": "carregosense",
@@ -2094,7 +2246,8 @@
           "700": "a5024ef7",
           "1500": "5eca8bff",
           "3000": "2e52108d"
-        }
+        },
+        "svgHash": "333ae778"
       },
       "sc-coimbroes": {
         "slug": "sc-coimbroes",
@@ -2108,7 +2261,8 @@
           "700": "8f9e2a04",
           "1500": "ccfffbc4",
           "3000": "5a93cc60"
-        }
+        },
+        "svgHash": "0524874d"
       },
       "folgosa-da-maia": {
         "slug": "folgosa-da-maia",
@@ -2122,7 +2276,8 @@
           "700": "77ad7f64",
           "1500": "186e24c9",
           "3000": "f13551cc"
-        }
+        },
+        "svgHash": "f1ddd34b"
       },
       "fc-foz": {
         "slug": "fc-foz",
@@ -2136,7 +2291,8 @@
           "700": "fa952581",
           "1500": "b68e2e74",
           "3000": "814d4b91"
-        }
+        },
+        "svgHash": "86ebfa29"
       },
       "adc-lobao": {
         "slug": "adc-lobao",
@@ -2150,7 +2306,8 @@
           "700": "9db26596",
           "1500": "97dc7476",
           "3000": "bea913aa"
-        }
+        },
+        "svgHash": "58ce95f0"
       },
       "real-clube-nogueirense": {
         "slug": "real-clube-nogueirense",
@@ -2164,7 +2321,8 @@
           "700": "fb573f3f",
           "1500": "9a807edc",
           "3000": "890a4978"
-        }
+        },
+        "svgHash": "61619bf4"
       },
       "supertaca-candido-de-oliveira": {
         "slug": "supertaca-candido-de-oliveira",
@@ -2178,7 +2336,8 @@
           "700": "849ef28a",
           "1500": "36a5a9c8",
           "3000": "c3b0aa60"
-        }
+        },
+        "svgHash": "9cf2a422"
       },
       "aguias-da-musgueira": {
         "slug": "aguias-da-musgueira",
@@ -2192,7 +2351,8 @@
           "700": "80108204",
           "1500": "2ba84123",
           "3000": "08d8ea64"
-        }
+        },
+        "svgHash": "fe59635e"
       },
       "guarda-fc": {
         "slug": "guarda-fc",
@@ -2206,7 +2366,8 @@
           "700": "af48fdf5",
           "1500": "e625ae3b",
           "3000": "6bb38561"
-        }
+        },
+        "svgHash": "94c85019"
       },
       "maria-da-fonte": {
         "slug": "maria-da-fonte",
@@ -2220,7 +2381,8 @@
           "700": "c5ad082a",
           "1500": "c1dc5f59",
           "3000": "995177e2"
-        }
+        },
+        "svgHash": "c2cf84c1"
       },
       "estrela-da-calheta": {
         "slug": "estrela-da-calheta",
@@ -2234,7 +2396,8 @@
           "700": "52bd4bd9",
           "1500": "ca83fc69",
           "3000": "6cb9ba58"
-        }
+        },
+        "svgHash": "44148f10"
       },
       "ad-nogueirense": {
         "slug": "ad-nogueirense",
@@ -2248,7 +2411,8 @@
           "700": "df58657e",
           "1500": "4a3ff3b7",
           "3000": "fd4c1d0d"
-        }
+        },
+        "svgHash": "33de7406"
       },
       "b-sad": {
         "slug": "b-sad",
@@ -2262,7 +2426,8 @@
           "700": "a52716c4",
           "1500": "24a1d410",
           "3000": "9c4d1c35"
-        }
+        },
+        "svgHash": "4e7b9d2e"
       }
     }
   }

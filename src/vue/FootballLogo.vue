@@ -39,17 +39,27 @@ const resolved = computed(() => {
   }
 });
 
-const failed = ref(false);
-watch(() => resolved.value?.url, () => { failed.value = false; });
+const emit = defineEmits<{ (event: "error", error: Event): void }>();
+const src = ref<string>();
+watch(resolved, (logo) => { src.value = logo?.url; }, { immediate: true });
+
+function onError(event: Event) {
+  if (resolved.value?.fallbackUrl && src.value === resolved.value.url) {
+    src.value = resolved.value.fallbackUrl;
+    return;
+  }
+  src.value = undefined;
+  emit("error", event);
+}
 </script>
 
 <template>
   <img
-    v-if="resolved && !failed"
-    :key="resolved.url"
-    @error="failed = true"
+    v-if="resolved && src"
+    :key="src"
+    @error="onError"
     v-bind="attrs"
-    :src="resolved.url"
+    :src="src"
     :width="size"
     :height="size"
     :alt="alt ?? resolved.name"

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "palau",
     "iso2": "PW",
@@ -19,7 +19,8 @@
           "700": "2db16ceb",
           "1500": "7b0f51dd",
           "3000": "c63b8394"
-        }
+        },
+        "svgHash": "7e66f57c"
       }
     },
     "clubs": {}

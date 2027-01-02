@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "sierra-leone",
     "iso2": "SL",
@@ -19,7 +19,8 @@
           "700": "dc11c54b",
           "1500": "28510cbf",
           "3000": "a82bc41f"
-        }
+        },
+        "svgHash": "457917e1"
       }
     },
     "clubs": {}

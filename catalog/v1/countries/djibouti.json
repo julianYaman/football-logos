@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "djibouti",
     "iso2": "DJ",
@@ -19,7 +19,8 @@
           "700": "0b0fd509",
           "1500": "87ad77f4",
           "3000": "5e530ec9"
-        }
+        },
+        "svgHash": "f5cf96fc"
       }
     },
     "clubs": {}

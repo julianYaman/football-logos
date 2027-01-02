@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "bolivia",
     "iso2": "BO",
@@ -19,7 +19,8 @@
           "700": "a172b8c1",
           "1500": "4488ebb7",
           "3000": "fbdd2a56"
-        }
+        },
+        "svgHash": "d6023de0"
       },
       "bolivia-national-team": {
         "slug": "bolivia-national-team",
@@ -32,7 +33,8 @@
           "700": "fd8bc524",
           "1500": "2762cb79",
           "3000": "90ad3102"
-        }
+        },
+        "svgHash": "1318e28f"
       }
     },
     "clubs": {
@@ -48,7 +50,8 @@
           "700": "98f58b3d",
           "1500": "d109aa21",
           "3000": "8620167d"
-        }
+        },
+        "svgHash": "51686e4b"
       },
       "bolivar": {
         "slug": "bolivar",
@@ -62,7 +65,8 @@
           "700": "55220d23",
           "1500": "68ee342b",
           "3000": "ee78c213"
-        }
+        },
+        "svgHash": "fd367ea4"
       },
       "san-antonio-bulo-bulo": {
         "slug": "san-antonio-bulo-bulo",
@@ -76,7 +80,8 @@
           "700": "c3ca1a66",
           "1500": "2a82d4f7",
           "3000": "ae1fedff"
-        }
+        },
+        "svgHash": "b3656b96"
       },
       "nacional-potosi": {
         "slug": "nacional-potosi",
@@ -90,7 +95,8 @@
           "700": "f4ec2a60",
           "1500": "bb295408",
           "3000": "5d6d0d6c"
-        }
+        },
+        "svgHash": "16a92589"
       },
       "independiente-petrolero": {
         "slug": "independiente-petrolero",
@@ -104,7 +110,8 @@
           "700": "efa65f07",
           "1500": "318da1c8",
           "3000": "96ccbe0c"
-        }
+        },
+        "svgHash": "c0d7ebfb"
       },
       "aurora": {
         "slug": "aurora",
@@ -118,7 +125,8 @@
           "700": "f3410cca",
           "1500": "c60e4c9d",
           "3000": "7c6ed310"
-        }
+        },
+        "svgHash": "7d3c44bc"
       },
       "guabira": {
         "slug": "guabira",
@@ -132,7 +140,8 @@
           "700": "cc44860e",
           "1500": "9becb084",
           "3000": "3f0c20a0"
-        }
+        },
+        "svgHash": "ecd17b2f"
       },
       "gv-san-jose": {
         "slug": "gv-san-jose",
@@ -146,7 +155,8 @@
           "700": "bca6e4c0",
           "1500": "d923e232",
           "3000": "82fed3d1"
-        }
+        },
+        "svgHash": "db094d4f"
       },
       "real-oruro": {
         "slug": "real-oruro",
@@ -160,7 +170,8 @@
           "700": "3e565f86",
           "1500": "ca5ec1cb",
           "3000": "7d9a7b96"
-        }
+        },
+        "svgHash": "bedd7fe6"
       },
       "the-strongest": {
         "slug": "the-strongest",
@@ -174,7 +185,8 @@
           "700": "3bbcdc26",
           "1500": "81140066",
           "3000": "b7c4c825"
-        }
+        },
+        "svgHash": "0253b7ec"
       },
       "real-tomayapo": {
         "slug": "real-tomayapo",
@@ -188,7 +200,8 @@
           "700": "09e69cfe",
           "1500": "90a63b41",
           "3000": "f3e1d105"
-        }
+        },
+        "svgHash": "3fdc613c"
       },
       "blooming": {
         "slug": "blooming",
@@ -202,7 +215,8 @@
           "700": "57a8e131",
           "1500": "2d2f8e9f",
           "3000": "18b1fe32"
-        }
+        },
+        "svgHash": "7778794f"
       },
       "jorge-wilstermann": {
         "slug": "jorge-wilstermann",
@@ -216,7 +230,8 @@
           "700": "afc4fb7c",
           "1500": "4899c177",
           "3000": "f0da9b14"
-        }
+        },
+        "svgHash": "38df74c9"
       },
       "oriente-petrolero": {
         "slug": "oriente-petrolero",
@@ -230,7 +245,8 @@
           "700": "2d8225f4",
           "1500": "ffa8eda8",
           "3000": "5592708e"
-        }
+        },
+        "svgHash": "4e278de6"
       },
       "abb": {
         "slug": "abb",
@@ -244,7 +260,8 @@
           "700": "dd394dee",
           "1500": "3cc6174f",
           "3000": "cb545ab7"
-        }
+        },
+        "svgHash": "b83123c4"
       },
       "universitario-de-vinto": {
         "slug": "universitario-de-vinto",
@@ -258,7 +275,8 @@
           "700": "4680f1c6",
           "1500": "8e288c04",
           "3000": "8adb8941"
-        }
+        },
+        "svgHash": "6e333eb2"
       },
       "real-santa-cruz": {
         "slug": "real-santa-cruz",
@@ -272,7 +290,8 @@
           "700": "27501e93",
           "1500": "05c6e855",
           "3000": "5d806eac"
-        }
+        },
+        "svgHash": "56587e69"
       },
       "universitario-de-sucre": {
         "slug": "universitario-de-sucre",
@@ -286,7 +305,8 @@
           "700": "170e150a",
           "1500": "33422ca0",
           "3000": "52d5e340"
-        }
+        },
+        "svgHash": "3e3c4e7d"
       }
     }
   }

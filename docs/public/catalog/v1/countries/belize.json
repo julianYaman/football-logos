@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "belize",
     "iso2": "BZ",
@@ -19,7 +19,8 @@
           "700": "8c9058a6",
           "1500": "7b526ccc",
           "3000": "006631cb"
-        }
+        },
+        "svgHash": "3a487fc9"
       }
     },
     "clubs": {}

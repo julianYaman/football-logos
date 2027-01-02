@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "vatican-city",
     "iso2": "VA",
@@ -19,7 +19,8 @@
           "700": "58d0abab",
           "1500": "51cd01dc",
           "3000": "fec2d549"
-        }
+        },
+        "svgHash": "d7219543"
       }
     },
     "clubs": {}

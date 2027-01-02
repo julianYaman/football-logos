@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "palestine",
     "iso2": "PS",
@@ -19,7 +19,8 @@
           "700": "1d623c37",
           "1500": "baf84f85",
           "3000": "cd6d06e0"
-        }
+        },
+        "svgHash": "4b45196d"
       }
     },
     "clubs": {}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "australia",
     "iso2": "AU",
@@ -19,7 +19,8 @@
           "700": "9385bb3c",
           "1500": "6a62e024",
           "3000": "b2ac308a"
-        }
+        },
+        "svgHash": "a1472494"
       },
       "australia-national-team": {
         "slug": "australia-national-team",
@@ -32,7 +33,8 @@
           "700": "25ee3a16",
           "1500": "abfa2226",
           "3000": "00667685"
-        }
+        },
+        "svgHash": "37702c98"
       }
     },
     "clubs": {
@@ -48,7 +50,8 @@
           "700": "00b056f0",
           "1500": "b7a271e3",
           "3000": "7237a241"
-        }
+        },
+        "svgHash": "5b8aedc5"
       },
       "brisbane-roar": {
         "slug": "brisbane-roar",
@@ -62,7 +65,8 @@
           "700": "1a44f4c8",
           "1500": "5d6bda10",
           "3000": "ad954e9f"
-        }
+        },
+        "svgHash": "8f0e39ba"
       },
       "central-coast-mariners": {
         "slug": "central-coast-mariners",
@@ -76,13 +80,15 @@
           "700": "b3402318",
           "1500": "f6e05522",
           "3000": "f0304c10"
-        }
+        },
+        "svgHash": "aeae166c"
       },
       "macarthur-fc": {
         "slug": "macarthur-fc",
         "name": "Macarthur FC",
         "hash": "e34d86c9",
-        "league": "a-league"
+        "league": "a-league",
+        "svgHash": "3db97eb7"
       },
       "melbourne-city": {
         "slug": "melbourne-city",
@@ -96,7 +102,8 @@
           "700": "9de842bc",
           "1500": "b5eacaf1",
           "3000": "35df034d"
-        }
+        },
+        "svgHash": "5f881030"
       },
       "melbourne-victory": {
         "slug": "melbourne-victory",
@@ -110,7 +117,8 @@
           "700": "e101e7da",
           "1500": "343c7b1d",
           "3000": "9ba5dbdf"
-        }
+        },
+        "svgHash": "43687940"
       },
       "newcastle-jets": {
         "slug": "newcastle-jets",
@@ -124,7 +132,8 @@
           "700": "6094371d",
           "1500": "8854410f",
           "3000": "ca982b33"
-        }
+        },
+        "svgHash": "508de387"
       },
       "perth-glory": {
         "slug": "perth-glory",
@@ -138,7 +147,8 @@
           "700": "59947477",
           "1500": "221543b1",
           "3000": "b22909ea"
-        }
+        },
+        "svgHash": "b153a748"
       },
       "sydney-fc": {
         "slug": "sydney-fc",
@@ -152,7 +162,8 @@
           "700": "ff655cd4",
           "1500": "27656be3",
           "3000": "579df963"
-        }
+        },
+        "svgHash": "885de939"
       },
       "western-sydney-wanderers": {
         "slug": "western-sydney-wanderers",
@@ -166,7 +177,8 @@
           "700": "7ea1d868",
           "1500": "1f58301d",
           "3000": "67be5d20"
-        }
+        },
+        "svgHash": "369550fa"
       },
       "football-australia": {
         "slug": "football-australia",
@@ -180,7 +192,8 @@
           "700": "c82ce2c0",
           "1500": "40a2495b",
           "3000": "12ef66e6"
-        }
+        },
+        "svgHash": "1bc24095"
       },
       "canberra-united": {
         "slug": "canberra-united",
@@ -194,7 +207,8 @@
           "700": "484a610d",
           "1500": "2b8622d1",
           "3000": "fa7464f3"
-        }
+        },
+        "svgHash": "7efffa1e"
       },
       "western-united": {
         "slug": "western-united",
@@ -208,7 +222,8 @@
           "700": "e47e831a",
           "1500": "31a3ee7a",
           "3000": "bc379f42"
-        }
+        },
+        "svgHash": "660241cb"
       },
       "south-melbourne": {
         "slug": "south-melbourne",
@@ -222,7 +237,8 @@
           "700": "ba4a5fdd",
           "1500": "62d89e9f",
           "3000": "2a9504d7"
-        }
+        },
+        "svgHash": "72bce166"
       },
       "wollongong-wolves": {
         "slug": "wollongong-wolves",
@@ -236,7 +252,8 @@
           "700": "5c20d837",
           "1500": "9046d3f7",
           "3000": "c6b17fa2"
-        }
+        },
+        "svgHash": "01852e6f"
       },
       "gold-coast-united": {
         "slug": "gold-coast-united",
@@ -250,7 +267,8 @@
           "700": "b7ec003b",
           "1500": "e6a4d370",
           "3000": "2ebbd9a6"
-        }
+        },
+        "svgHash": "19bbc390"
       },
       "marconi-stallions": {
         "slug": "marconi-stallions",
@@ -264,7 +282,8 @@
           "700": "e67432f0",
           "1500": "57b74af5",
           "3000": "724b5434"
-        }
+        },
+        "svgHash": "81f13225"
       },
       "preston-lions": {
         "slug": "preston-lions",
@@ -278,7 +297,8 @@
           "700": "7a924276",
           "1500": "6ed06bca",
           "3000": "9e399f3d"
-        }
+        },
+        "svgHash": "a1c19e8c"
       },
       "sydney-united-58-fc": {
         "slug": "sydney-united-58-fc",
@@ -292,7 +312,8 @@
           "700": "207775a5",
           "1500": "a8b0dfd0",
           "3000": "6ae894d4"
-        }
+        },
+        "svgHash": "0259253b"
       },
       "bonnyrigg-white-eagles-fc": {
         "slug": "bonnyrigg-white-eagles-fc",
@@ -306,7 +327,8 @@
           "700": "1297d0c5",
           "1500": "25a82672",
           "3000": "9cffca09"
-        }
+        },
+        "svgHash": "51cfebc4"
       },
       "apia-leichhardt-fc": {
         "slug": "apia-leichhardt-fc",
@@ -320,7 +342,8 @@
           "700": "9ea6d2f7",
           "1500": "fe989834",
           "3000": "5e55bb37"
-        }
+        },
+        "svgHash": "d1f8c860"
       },
       "gladesville-ravens": {
         "slug": "gladesville-ravens",
@@ -334,7 +357,8 @@
           "700": "9b244033",
           "1500": "16357763",
           "3000": "f1aab8f8"
-        }
+        },
+        "svgHash": "64730e75"
       },
       "rydalmere-lions-fc": {
         "slug": "rydalmere-lions-fc",
@@ -348,7 +372,8 @@
           "700": "6c8478dc",
           "1500": "5595e4f0",
           "3000": "f04f66eb"
-        }
+        },
+        "svgHash": "627f4a6c"
       },
       "st-george-city-fa": {
         "slug": "st-george-city-fa",
@@ -362,7 +387,8 @@
           "700": "4ae35f91",
           "1500": "a7dba993",
           "3000": "6ce9c15e"
-        }
+        },
+        "svgHash": "9e64c196"
       },
       "bulls-fc-academy": {
         "slug": "bulls-fc-academy",
@@ -376,7 +402,8 @@
           "700": "625c8c9c",
           "1500": "5ddeb198",
           "3000": "e093dc0b"
-        }
+        },
+        "svgHash": "4c73e796"
       },
       "camden-tigers-fc": {
         "slug": "camden-tigers-fc",
@@ -390,7 +417,8 @@
           "700": "66ae707f",
           "1500": "02940613",
           "3000": "09b1b84c"
-        }
+        },
+        "svgHash": "f06e79e0"
       },
       "rockdale-ilinden-fc": {
         "slug": "rockdale-ilinden-fc",
@@ -404,7 +432,8 @@
           "700": "9c2ea745",
           "1500": "0a35a213",
           "3000": "418f9b47"
-        }
+        },
+        "svgHash": "5c13f49c"
       },
       "nws-spirit-fc": {
         "slug": "nws-spirit-fc",
@@ -418,7 +447,8 @@
           "700": "dd7c6167",
           "1500": "38aa69a1",
           "3000": "574b179f"
-        }
+        },
+        "svgHash": "14832eca"
       },
       "sd-raiders-fc": {
         "slug": "sd-raiders-fc",
@@ -432,7 +462,8 @@
           "700": "581b94aa",
           "1500": "b6d2ce0a",
           "3000": "9ae61223"
-        }
+        },
+        "svgHash": "b5541300"
       },
       "sutherland-sharks-fc": {
         "slug": "sutherland-sharks-fc",
@@ -446,7 +477,8 @@
           "700": "e2a81bf2",
           "1500": "ff0f4c53",
           "3000": "3df38f2f"
-        }
+        },
+        "svgHash": "2030e8cb"
       },
       "bankstown-united-fc": {
         "slug": "bankstown-united-fc",
@@ -460,7 +492,8 @@
           "700": "adb59bc6",
           "1500": "058475c7",
           "3000": "179ca50e"
-        }
+        },
+        "svgHash": "8d5c05a0"
       },
       "parramatta-fc": {
         "slug": "parramatta-fc",
@@ -474,7 +507,8 @@
           "700": "ab4730c4",
           "1500": "01d0a73d",
           "3000": "d27b0c52"
-        }
+        },
+        "svgHash": "625d6a76"
       },
       "sydney-olympic-fc": {
         "slug": "sydney-olympic-fc",
@@ -488,7 +522,8 @@
           "700": "41df4e79",
           "1500": "9de19e16",
           "3000": "73c2a3c1"
-        }
+        },
+        "svgHash": "a44b8c18"
       }
     }
   }

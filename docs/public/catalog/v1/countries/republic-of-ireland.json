@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "republic-of-ireland",
     "iso2": "IE",
@@ -19,7 +19,8 @@
           "700": "f980fd8a",
           "1500": "bbd4823a",
           "3000": "5a450c2e"
-        }
+        },
+        "svgHash": "46cad39b"
       },
       "league-of-ireland-first-division": {
         "slug": "league-of-ireland-first-division",
@@ -32,7 +33,8 @@
           "700": "0414aa86",
           "1500": "23aa443c",
           "3000": "a00e6712"
-        }
+        },
+        "svgHash": "98bb790e"
       },
       "republic-of-ireland-national-team": {
         "slug": "republic-of-ireland-national-team",
@@ -45,7 +47,8 @@
           "700": "91384398",
           "1500": "8f71fe62",
           "3000": "9204e518"
-        }
+        },
+        "svgHash": "30a6ed5d"
       },
       "league-of-ireland": {
         "slug": "league-of-ireland",
@@ -58,7 +61,8 @@
           "700": "3749c44d",
           "1500": "4d3d592e",
           "3000": "701762fc"
-        }
+        },
+        "svgHash": "5bdbaf47"
       }
     },
     "clubs": {
@@ -74,7 +78,8 @@
           "700": "c47b0c66",
           "1500": "5fd6756e",
           "3000": "0bd581a2"
-        }
+        },
+        "svgHash": "9fe8066d"
       },
       "derry-city": {
         "slug": "derry-city",
@@ -88,7 +93,8 @@
           "700": "a58f00b1",
           "1500": "9ffe157f",
           "3000": "f0229acc"
-        }
+        },
+        "svgHash": "3db650ba"
       },
       "drogheda-united": {
         "slug": "drogheda-united",
@@ -102,7 +108,8 @@
           "700": "713912de",
           "1500": "72afd65a",
           "3000": "65a1724e"
-        }
+        },
+        "svgHash": "90a28345"
       },
       "dundalk": {
         "slug": "dundalk",
@@ -116,7 +123,8 @@
           "700": "30275438",
           "1500": "98a6baaf",
           "3000": "d2f58daa"
-        }
+        },
+        "svgHash": "02bedec2"
       },
       "shamrock-rovers": {
         "slug": "shamrock-rovers",
@@ -130,7 +138,8 @@
           "700": "6e2680e6",
           "1500": "807932d8",
           "3000": "c7d7e423"
-        }
+        },
+        "svgHash": "be2a0644"
       },
       "shelbourne": {
         "slug": "shelbourne",
@@ -144,7 +153,8 @@
           "700": "5bd01772",
           "1500": "a5d174a6",
           "3000": "601db430"
-        }
+        },
+        "svgHash": "7c0a44d0"
       },
       "sligo-rovers": {
         "slug": "sligo-rovers",
@@ -158,7 +168,8 @@
           "700": "67290af5",
           "1500": "b4fb0aa4",
           "3000": "1f2abceb"
-        }
+        },
+        "svgHash": "8134239f"
       },
       "st-patricks-athletic": {
         "slug": "st-patricks-athletic",
@@ -172,7 +183,8 @@
           "700": "168302ee",
           "1500": "56959552",
           "3000": "d64a84f0"
-        }
+        },
+        "svgHash": "f97bab6a"
       },
       "waterford": {
         "slug": "waterford",
@@ -186,7 +198,8 @@
           "700": "4979e921",
           "1500": "629af793",
           "3000": "c17185c9"
-        }
+        },
+        "svgHash": "1ebbdab2"
       },
       "galway-united": {
         "slug": "galway-united",
@@ -200,7 +213,8 @@
           "700": "84faa7d8",
           "1500": "77b6eff4",
           "3000": "c5375658"
-        }
+        },
+        "svgHash": "006a3a4e"
       },
       "athlone-town": {
         "slug": "athlone-town",
@@ -214,7 +228,8 @@
           "700": "9c164451",
           "1500": "d4528f58",
           "3000": "1cc6220e"
-        }
+        },
+        "svgHash": "6cede7f8"
       },
       "cork-city": {
         "slug": "cork-city",
@@ -228,7 +243,8 @@
           "700": "16a30e46",
           "1500": "53aa7cb8",
           "3000": "56a8ed27"
-        }
+        },
+        "svgHash": "2d70e85d"
       },
       "finn-harps": {
         "slug": "finn-harps",
@@ -242,7 +258,8 @@
           "700": "c341d8c1",
           "1500": "a3fe9b97",
           "3000": "9ad1dd98"
-        }
+        },
+        "svgHash": "27c055cd"
       },
       "longford-town": {
         "slug": "longford-town",
@@ -256,7 +273,8 @@
           "700": "528fcecf",
           "1500": "4bc18e2c",
           "3000": "18e900bc"
-        }
+        },
+        "svgHash": "473298ff"
       },
       "ucd": {
         "slug": "ucd",
@@ -270,7 +288,8 @@
           "700": "e43fdade",
           "1500": "6bbcbc24",
           "3000": "b46ae913"
-        }
+        },
+        "svgHash": "a15eed87"
       },
       "wexford": {
         "slug": "wexford",
@@ -284,7 +303,8 @@
           "700": "deac6fed",
           "1500": "337842ec",
           "3000": "d8384b6b"
-        }
+        },
+        "svgHash": "7593133c"
       },
       "bray-wanderers": {
         "slug": "bray-wanderers",
@@ -298,7 +318,8 @@
           "700": "52b9195e",
           "1500": "f7bdb6f3",
           "3000": "d8d29f7b"
-        }
+        },
+        "svgHash": "9424ac21"
       },
       "cobh-ramblers": {
         "slug": "cobh-ramblers",
@@ -312,7 +333,8 @@
           "700": "2e8d19b1",
           "1500": "0c1f822d",
           "3000": "9dff2b12"
-        }
+        },
+        "svgHash": "7e608ff5"
       },
       "kerry": {
         "slug": "kerry",
@@ -326,7 +348,8 @@
           "700": "8bb9ba8f",
           "1500": "ab750670",
           "3000": "ee6b2663"
-        }
+        },
+        "svgHash": "90692310"
       },
       "treaty-united": {
         "slug": "treaty-united",
@@ -340,7 +363,8 @@
           "700": "17c3045e",
           "1500": "51a6c62e",
           "3000": "b17fdbee"
-        }
+        },
+        "svgHash": "14bc85b8"
       },
       "midleton": {
         "slug": "midleton",
@@ -354,7 +378,8 @@
           "700": "b9a5b901",
           "1500": "4d377c8b",
           "3000": "4ec62d08"
-        }
+        },
+        "svgHash": "3f92f7ef"
       },
       "pike-rovers": {
         "slug": "pike-rovers",
@@ -368,7 +393,8 @@
           "700": "22ba5e9f",
           "1500": "1805b8ee",
           "3000": "cfdb2126"
-        }
+        },
+        "svgHash": "3a3cbbb5"
       }
     }
   }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "latvia",
     "iso2": "LV",
@@ -19,7 +19,8 @@
           "700": "b17483a3",
           "1500": "bbf4676a",
           "3000": "85d4c306"
-        }
+        },
+        "svgHash": "2b382c60"
       },
       "latvia-national-team": {
         "slug": "latvia-national-team",
@@ -32,7 +33,8 @@
           "700": "fad575ef",
           "1500": "a662ef32",
           "3000": "78acea4f"
-        }
+        },
+        "svgHash": "40643ce5"
       }
     },
     "clubs": {
@@ -48,7 +50,8 @@
           "700": "c57da309",
           "1500": "3a31fd47",
           "3000": "42e98e95"
-        }
+        },
+        "svgHash": "55e97af7"
       },
       "daugavpils": {
         "slug": "daugavpils",
@@ -62,7 +65,8 @@
           "700": "a73a1241",
           "1500": "0cd22406",
           "3000": "ad7773b4"
-        }
+        },
+        "svgHash": "fea047b8"
       },
       "liepaja": {
         "slug": "liepaja",
@@ -76,7 +80,8 @@
           "700": "91b32139",
           "1500": "e2dc1f79",
           "3000": "3277effa"
-        }
+        },
+        "svgHash": "6b408f62"
       },
       "rfs": {
         "slug": "rfs",
@@ -90,7 +95,8 @@
           "700": "74113ca0",
           "1500": "2f146ce9",
           "3000": "ccb1bce7"
-        }
+        },
+        "svgHash": "7ac884b1"
       },
       "riga": {
         "slug": "riga",
@@ -104,7 +110,8 @@
           "700": "ee5a8968",
           "1500": "cb8666fa",
           "3000": "8051536e"
-        }
+        },
+        "svgHash": "2da160e4"
       },
       "sk-super-nova": {
         "slug": "sk-super-nova",
@@ -118,7 +125,8 @@
           "700": "8bf4160b",
           "1500": "6a3644e9",
           "3000": "80b558f9"
-        }
+        },
+        "svgHash": "af851900"
       },
       "tukums-2000": {
         "slug": "tukums-2000",
@@ -132,7 +140,8 @@
           "700": "c44bec23",
           "1500": "769ce99c",
           "3000": "fe082764"
-        }
+        },
+        "svgHash": "8b6250ac"
       },
       "jelgava": {
         "slug": "jelgava",
@@ -146,7 +155,8 @@
           "700": "e416c4e0",
           "1500": "a92ab3a3",
           "3000": "17c831df"
-        }
+        },
+        "svgHash": "65466dc7"
       },
       "grobina": {
         "slug": "grobina",
@@ -160,7 +170,8 @@
           "700": "f2f25b48",
           "1500": "6fd40790",
           "3000": "b14c1fc0"
-        }
+        },
+        "svgHash": "88c34741"
       },
       "ogre-united": {
         "slug": "ogre-united",
@@ -174,7 +185,8 @@
           "700": "96459a07",
           "1500": "723ff49b",
           "3000": "ea711aa0"
-        }
+        },
+        "svgHash": "6660a3d2"
       },
       "metta": {
         "slug": "metta",
@@ -188,7 +200,8 @@
           "700": "7744710a",
           "1500": "fc0e7d52",
           "3000": "3870abb2"
-        }
+        },
+        "svgHash": "4c0b76ef"
       },
       "rezeknes-bjss": {
         "slug": "rezeknes-bjss",
@@ -202,7 +215,8 @@
           "700": "e09e0fa6",
           "1500": "9da2f3ea",
           "3000": "5827fe09"
-        }
+        },
+        "svgHash": "6987f0d4"
       },
       "valmiera": {
         "slug": "valmiera",
@@ -216,7 +230,8 @@
           "700": "f4427723",
           "1500": "358c153a",
           "3000": "7bff565c"
-        }
+        },
+        "svgHash": "848d6677"
       },
       "fk-spartaks-jurmala": {
         "slug": "fk-spartaks-jurmala",
@@ -230,7 +245,8 @@
           "700": "0f5a51f6",
           "1500": "2c31b431",
           "3000": "5eeff66a"
-        }
+        },
+        "svgHash": "928cb960"
       },
       "fk-iecava": {
         "slug": "fk-iecava",
@@ -244,7 +260,8 @@
           "700": "354c7a82",
           "1500": "c517ea22",
           "3000": "4846ed49"
-        }
+        },
+        "svgHash": "b1ea6182"
       }
     }
   }

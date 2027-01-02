@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "netherlands",
     "iso2": "NL",
@@ -19,7 +19,8 @@
           "700": "846bf0f7",
           "1500": "f3b81d0c",
           "3000": "422574cb"
-        }
+        },
+        "svgHash": "ad2fe277"
       },
       "eerste-divisie": {
         "slug": "eerste-divisie",
@@ -32,7 +33,8 @@
           "700": "7625a293",
           "1500": "38cec981",
           "3000": "ee442597"
-        }
+        },
+        "svgHash": "45bea0eb"
       },
       "tweede-divisie": {
         "slug": "tweede-divisie",
@@ -45,7 +47,8 @@
           "700": "4cb47215",
           "1500": "9a258669",
           "3000": "e1b61e79"
-        }
+        },
+        "svgHash": "49d20770"
       },
       "dutch-national-team": {
         "slug": "dutch-national-team",
@@ -58,7 +61,8 @@
           "700": "a491365a",
           "1500": "a34ce2b6",
           "3000": "63d72491"
-        }
+        },
+        "svgHash": "d7e79246"
       },
       "knvb-cup": {
         "slug": "knvb-cup",
@@ -71,7 +75,8 @@
           "700": "a908d441",
           "1500": "f193b5c6",
           "3000": "3c3cc9c4"
-        }
+        },
+        "svgHash": "ab8b15ad"
       }
     },
     "clubs": {
@@ -87,7 +92,8 @@
           "700": "c5b68aa1",
           "1500": "235a2590",
           "3000": "043c1f9f"
-        }
+        },
+        "svgHash": "dc56b571"
       },
       "ajax": {
         "slug": "ajax",
@@ -101,7 +107,8 @@
           "700": "c59b8b0d",
           "1500": "ba64e68a",
           "3000": "eb203cd1"
-        }
+        },
+        "svgHash": "af88f51f"
       },
       "feyenoord": {
         "slug": "feyenoord",
@@ -115,7 +122,8 @@
           "700": "c90273fe",
           "1500": "6ee42168",
           "3000": "6265cdc4"
-        }
+        },
+        "svgHash": "fa15e46b"
       },
       "fc-utrecht": {
         "slug": "fc-utrecht",
@@ -129,7 +137,8 @@
           "700": "bc329b1a",
           "1500": "e2efd9f4",
           "3000": "033c0d14"
-        }
+        },
+        "svgHash": "2bb9e57c"
       },
       "az-alkmaar": {
         "slug": "az-alkmaar",
@@ -143,7 +152,8 @@
           "700": "68b9dc18",
           "1500": "8ae443c1",
           "3000": "de5f0c5e"
-        }
+        },
+        "svgHash": "36ff282a"
       },
       "twente": {
         "slug": "twente",
@@ -157,7 +167,8 @@
           "700": "807d68df",
           "1500": "ebf3d03a",
           "3000": "8f505269"
-        }
+        },
+        "svgHash": "479ac521"
       },
       "ado-den-haag": {
         "slug": "ado-den-haag",
@@ -171,7 +182,8 @@
           "700": "4df6982a",
           "1500": "11660ed1",
           "3000": "fb79f136"
-        }
+        },
+        "svgHash": "a2d5be75"
       },
       "excelsior-rotterdam": {
         "slug": "excelsior-rotterdam",
@@ -185,7 +197,8 @@
           "700": "44aa9e68",
           "1500": "8ed71923",
           "3000": "0e17247f"
-        }
+        },
+        "svgHash": "6ea25c27"
       },
       "telstar": {
         "slug": "telstar",
@@ -199,7 +212,8 @@
           "700": "e0e3c673",
           "1500": "14c48b9d",
           "3000": "9b9320cd"
-        }
+        },
+        "svgHash": "18525e66"
       },
       "fortuna-sittard": {
         "slug": "fortuna-sittard",
@@ -213,7 +227,8 @@
           "700": "f89fe0bc",
           "1500": "f8eede25",
           "3000": "5f4cd45b"
-        }
+        },
+        "svgHash": "a61b1e1b"
       },
       "go-ahead-eagles": {
         "slug": "go-ahead-eagles",
@@ -227,7 +242,8 @@
           "700": "089baf2e",
           "1500": "f23fb216",
           "3000": "22baea12"
-        }
+        },
+        "svgHash": "9a2b210f"
       },
       "fc-groningen": {
         "slug": "fc-groningen",
@@ -241,7 +257,8 @@
           "700": "aa28c722",
           "1500": "9a36d1f8",
           "3000": "5350a9f1"
-        }
+        },
+        "svgHash": "475fbbfd"
       },
       "sc-heerenveen": {
         "slug": "sc-heerenveen",
@@ -255,7 +272,8 @@
           "700": "744b5e07",
           "1500": "6fea520e",
           "3000": "0c91e5ee"
-        }
+        },
+        "svgHash": "53968b96"
       },
       "nec-nijmegen": {
         "slug": "nec-nijmegen",
@@ -269,7 +287,8 @@
           "700": "0e3e1d60",
           "1500": "2b23a93e",
           "3000": "a1d7226d"
-        }
+        },
+        "svgHash": "bfb5f63a"
       },
       "sparta-rotterdam": {
         "slug": "sparta-rotterdam",
@@ -283,7 +302,8 @@
           "700": "164afe8f",
           "1500": "9e85179e",
           "3000": "7f6fc6cb"
-        }
+        },
+        "svgHash": "3ea020e4"
       },
       "willem-ii": {
         "slug": "willem-ii",
@@ -297,7 +317,8 @@
           "700": "6ab86758",
           "1500": "18c35418",
           "3000": "dc66c575"
-        }
+        },
+        "svgHash": "c7241746"
       },
       "pec-zwolle": {
         "slug": "pec-zwolle",
@@ -311,7 +332,8 @@
           "700": "c01fb7b9",
           "1500": "ec48634c",
           "3000": "349e08c8"
-        }
+        },
+        "svgHash": "3e086728"
       },
       "sc-cambuur": {
         "slug": "sc-cambuur",
@@ -325,7 +347,8 @@
           "700": "726c5491",
           "1500": "558a2b37",
           "3000": "dd4593b6"
-        }
+        },
+        "svgHash": "caf85803"
       },
       "almere-city-fc": {
         "slug": "almere-city-fc",
@@ -339,7 +362,8 @@
           "700": "23018518",
           "1500": "340e41fb",
           "3000": "b95d63a7"
-        }
+        },
+        "svgHash": "bf5a951b"
       },
       "fc-emmen": {
         "slug": "fc-emmen",
@@ -353,7 +377,8 @@
           "700": "785067af",
           "1500": "e91a9740",
           "3000": "b17f4962"
-        }
+        },
+        "svgHash": "18481632"
       },
       "heracles-almelo": {
         "slug": "heracles-almelo",
@@ -367,7 +392,8 @@
           "700": "de050ffb",
           "1500": "67502a62",
           "3000": "c782374e"
-        }
+        },
+        "svgHash": "7a51c4b8"
       },
       "nac-breda": {
         "slug": "nac-breda",
@@ -381,7 +407,8 @@
           "700": "0d1d41d7",
           "1500": "f10df3d9",
           "3000": "1ec4c554"
-        }
+        },
+        "svgHash": "e22130c6"
       },
       "rkc-waalwijk": {
         "slug": "rkc-waalwijk",
@@ -395,7 +422,8 @@
           "700": "f0158091",
           "1500": "c4ff262c",
           "3000": "d9daf23f"
-        }
+        },
+        "svgHash": "fc092bbb"
       },
       "roda-jc-kerkrade": {
         "slug": "roda-jc-kerkrade",
@@ -409,7 +437,8 @@
           "700": "fa66a59c",
           "1500": "31b63e9b",
           "3000": "df55f2ac"
-        }
+        },
+        "svgHash": "4b8c00b6"
       },
       "top-oss": {
         "slug": "top-oss",
@@ -423,7 +452,8 @@
           "700": "0aea8c68",
           "1500": "21f95a19",
           "3000": "dff31431"
-        }
+        },
+        "svgHash": "783236db"
       },
       "vitesse": {
         "slug": "vitesse",
@@ -437,7 +467,8 @@
           "700": "05cf14a8",
           "1500": "6a980df2",
           "3000": "c420e0c8"
-        }
+        },
+        "svgHash": "830e400d"
       },
       "volendam": {
         "slug": "volendam",
@@ -451,7 +482,8 @@
           "700": "c433a0a7",
           "1500": "85985465",
           "3000": "52f1b644"
-        }
+        },
+        "svgHash": "a370f4af"
       },
       "vvv-venlo": {
         "slug": "vvv-venlo",
@@ -465,7 +497,8 @@
           "700": "4e4300e2",
           "1500": "58b88519",
           "3000": "154a8bfb"
-        }
+        },
+        "svgHash": "9895a132"
       },
       "de-graafschap": {
         "slug": "de-graafschap",
@@ -479,7 +512,8 @@
           "700": "ef9b9006",
           "1500": "a55b7591",
           "3000": "b382bcd2"
-        }
+        },
+        "svgHash": "52373ca7"
       },
       "fc-den-bosch": {
         "slug": "fc-den-bosch",
@@ -493,7 +527,8 @@
           "700": "bd452d11",
           "1500": "b9898d97",
           "3000": "aaf96913"
-        }
+        },
+        "svgHash": "6f812b35"
       },
       "fc-eindhoven": {
         "slug": "fc-eindhoven",
@@ -507,7 +542,8 @@
           "700": "381c8ead",
           "1500": "91a2d12c",
           "3000": "6d21a35b"
-        }
+        },
+        "svgHash": "67f1ab1f"
       },
       "fc-dordrecht": {
         "slug": "fc-dordrecht",
@@ -521,7 +557,8 @@
           "700": "e9c453e6",
           "1500": "f3b9fe2f",
           "3000": "35c9ff50"
-        }
+        },
+        "svgHash": "e0de65fd"
       },
       "helmond-sport": {
         "slug": "helmond-sport",
@@ -535,7 +572,8 @@
           "700": "90fb464a",
           "1500": "d2af932c",
           "3000": "3ecafafb"
-        }
+        },
+        "svgHash": "84b03286"
       },
       "mvv-maastricht": {
         "slug": "mvv-maastricht",
@@ -549,7 +587,8 @@
           "700": "d9696c5f",
           "1500": "e4c8f158",
           "3000": "de341038"
-        }
+        },
+        "svgHash": "48cafb41"
       },
       "de-treffers": {
         "slug": "de-treffers",
@@ -563,7 +602,8 @@
           "700": "d6416c84",
           "1500": "73aaac61",
           "3000": "6a938d96"
-        }
+        },
+        "svgHash": "1eb6977a"
       },
       "quick-boys": {
         "slug": "quick-boys",
@@ -577,7 +617,8 @@
           "700": "c32f3e01",
           "1500": "961736e7",
           "3000": "2e1f5b3e"
-        }
+        },
+        "svgHash": "89c6ee59"
       },
       "katwijk": {
         "slug": "katwijk",
@@ -591,7 +632,8 @@
           "700": "bdc4d862",
           "1500": "af5e48fd",
           "3000": "a86899ee"
-        }
+        },
+        "svgHash": "509a8cd7"
       },
       "sv-spakenburg": {
         "slug": "sv-spakenburg",
@@ -605,7 +647,8 @@
           "700": "188c0482",
           "1500": "1b16716f",
           "3000": "5fa4d473"
-        }
+        },
+        "svgHash": "37b8b856"
       },
       "kozakken-boys": {
         "slug": "kozakken-boys",
@@ -619,7 +662,8 @@
           "700": "fd042cbb",
           "1500": "e927559b",
           "3000": "de6e45cf"
-        }
+        },
+        "svgHash": "4949dd65"
       },
       "hhc-hardenberg": {
         "slug": "hhc-hardenberg",
@@ -633,7 +677,8 @@
           "700": "2e21d230",
           "1500": "af123236",
           "3000": "a55a0fc4"
-        }
+        },
+        "svgHash": "74356a62"
       },
       "hsv-hoek": {
         "slug": "hsv-hoek",
@@ -647,7 +692,8 @@
           "700": "962f32c6",
           "1500": "de0c1b8f",
           "3000": "f97b3e6a"
-        }
+        },
+        "svgHash": "189a99ff"
       },
       "bvv-barendrecht": {
         "slug": "bvv-barendrecht",
@@ -661,7 +707,8 @@
           "700": "5b05e173",
           "1500": "28bc8138",
           "3000": "46df6f18"
-        }
+        },
+        "svgHash": "7b63b8b1"
       },
       "rijnsburgse-boys": {
         "slug": "rijnsburgse-boys",
@@ -675,7 +722,8 @@
           "700": "3325d02d",
           "1500": "beb8de45",
           "3000": "ed0d6992"
-        }
+        },
+        "svgHash": "19dcddf0"
       },
       "koninklijke-hfc": {
         "slug": "koninklijke-hfc",
@@ -689,7 +737,8 @@
           "700": "b349a1f3",
           "1500": "161bb399",
           "3000": "b35ab7f4"
-        }
+        },
+        "svgHash": "8073609b"
       },
       "gvvv": {
         "slug": "gvvv",
@@ -703,7 +752,8 @@
           "700": "26d072fe",
           "1500": "9beb01b6",
           "3000": "134e584c"
-        }
+        },
+        "svgHash": "f04ff66b"
       },
       "ijsselmeervogels": {
         "slug": "ijsselmeervogels",
@@ -717,7 +767,8 @@
           "700": "f993447c",
           "1500": "a1cd8ee6",
           "3000": "44dd009f"
-        }
+        },
+        "svgHash": "7fbffadc"
       },
       "afc-amsterdam": {
         "slug": "afc-amsterdam",
@@ -731,7 +782,8 @@
           "700": "7590a4f9",
           "1500": "f1df1c37",
           "3000": "ea08f281"
-        }
+        },
+        "svgHash": "14005632"
       },
       "rkav-volendam": {
         "slug": "rkav-volendam",
@@ -745,7 +797,8 @@
           "700": "20d8a88e",
           "1500": "0b528015",
           "3000": "0f98bda8"
-        }
+        },
+        "svgHash": "9c4a9127"
       },
       "kloetinge": {
         "slug": "kloetinge",
@@ -759,7 +812,8 @@
           "700": "5bd0acd1",
           "1500": "53c10a60",
           "3000": "6cd14337"
-        }
+        },
+        "svgHash": "6788b8ac"
       },
       "rohda-raalte": {
         "slug": "rohda-raalte",
@@ -773,7 +827,8 @@
           "700": "d3987fee",
           "1500": "1310df27",
           "3000": "7bcf1531"
-        }
+        },
+        "svgHash": "47f662b7"
       },
       "knvb": {
         "slug": "knvb",
@@ -787,7 +842,8 @@
           "700": "68330b45",
           "1500": "8cb19552",
           "3000": "884672b9"
-        }
+        },
+        "svgHash": "796ae0d4"
       },
       "excelsior-maassluis": {
         "slug": "excelsior-maassluis",
@@ -801,7 +857,8 @@
           "700": "689b5ad0",
           "1500": "2e879d9f",
           "3000": "b29d91cb"
-        }
+        },
+        "svgHash": "96230c41"
       },
       "acv-assen": {
         "slug": "acv-assen",
@@ -815,7 +872,8 @@
           "700": "97a30233",
           "1500": "c1a4b5df",
           "3000": "4cee8c3f"
-        }
+        },
+        "svgHash": "c95de80f"
       },
       "afc-dws": {
         "slug": "afc-dws",
@@ -829,7 +887,8 @@
           "700": "726bd564",
           "1500": "e58c4304",
           "3000": "4f7b2693"
-        }
+        },
+        "svgHash": "ccc50a40"
       },
       "vv-heerjansdam": {
         "slug": "vv-heerjansdam",
@@ -843,7 +902,8 @@
           "700": "06407b58",
           "1500": "e873fd92",
           "3000": "8490e91c"
-        }
+        },
+        "svgHash": "33a4d4d7"
       },
       "gvv-unitas": {
         "slug": "gvv-unitas",
@@ -857,7 +917,8 @@
           "700": "1de7b746",
           "1500": "df685264",
           "3000": "48385006"
-        }
+        },
+        "svgHash": "718e3978"
       },
       "vv-una": {
         "slug": "vv-una",
@@ -871,7 +932,8 @@
           "700": "37ae0f01",
           "1500": "cabce36b",
           "3000": "05f5b0b9"
-        }
+        },
+        "svgHash": "35b044b7"
       },
       "stedoco": {
         "slug": "stedoco",
@@ -885,7 +947,8 @@
           "700": "fca952c9",
           "1500": "56eb95c2",
           "3000": "e868ba96"
-        }
+        },
+        "svgHash": "4ec117c9"
       },
       "svv-scheveningen": {
         "slug": "svv-scheveningen",
@@ -899,13 +962,15 @@
           "700": "cde9057c",
           "1500": "98c317fc",
           "3000": "290046e4"
-        }
+        },
+        "svgHash": "93226561"
       },
       "achilles-veen": {
         "slug": "achilles-veen",
         "league": "eredivisie",
         "name": "Achilles Veen",
-        "hash": "16d96ecc"
+        "hash": "16d96ecc",
+        "svgHash": "a52682d7"
       },
       "blauw-geel-38": {
         "slug": "blauw-geel-38",
@@ -919,13 +984,15 @@
           "700": "959ff03b",
           "1500": "a1ba2f3f",
           "3000": "e70c826a"
-        }
+        },
+        "svgHash": "eea27a7c"
       },
       "evv-echt": {
         "slug": "evv-echt",
         "league": "eredivisie",
         "name": "EVV Echt",
-        "hash": "814d2917"
+        "hash": "814d2917",
+        "svgHash": "5840ff58"
       },
       "fc-lisse": {
         "slug": "fc-lisse",
@@ -939,7 +1006,8 @@
           "700": "442097da",
           "1500": "a3468ee2",
           "3000": "5c50728c"
-        }
+        },
+        "svgHash": "4c938838"
       },
       "fc-rijnvogels": {
         "slug": "fc-rijnvogels",
@@ -953,7 +1021,8 @@
           "700": "51d91295",
           "1500": "1bf40be8",
           "3000": "8796e03f"
-        }
+        },
+        "svgHash": "eee20713"
       },
       "sv-poortugaal": {
         "slug": "sv-poortugaal",
@@ -967,7 +1036,8 @@
           "700": "4394c747",
           "1500": "91a4bb41",
           "3000": "fdbab43b"
-        }
+        },
+        "svgHash": "fbfe2cbf"
       },
       "togb": {
         "slug": "togb",
@@ -981,7 +1051,8 @@
           "700": "4ddd31a7",
           "1500": "9d6795ad",
           "3000": "960b8d41"
-        }
+        },
+        "svgHash": "688e51b5"
       },
       "udi-19": {
         "slug": "udi-19",
@@ -995,7 +1066,8 @@
           "700": "51f67996",
           "1500": "21bcb0d9",
           "3000": "b3f93727"
-        }
+        },
+        "svgHash": "997a7c08"
       },
       "vv-dongen": {
         "slug": "vv-dongen",
@@ -1009,7 +1081,8 @@
           "700": "7dd2dce6",
           "1500": "2b090e87",
           "3000": "71dad965"
-        }
+        },
+        "svgHash": "1f596e36"
       },
       "vv-gemert": {
         "slug": "vv-gemert",
@@ -1023,7 +1096,8 @@
           "700": "2235cfe0",
           "1500": "95457e48",
           "3000": "5a4bbe25"
-        }
+        },
+        "svgHash": "8d28544d"
       },
       "vv-goes": {
         "slug": "vv-goes",
@@ -1037,7 +1111,8 @@
           "700": "2014c9e9",
           "1500": "ca3dd319",
           "3000": "c163272a"
-        }
+        },
+        "svgHash": "c04a7505"
       },
       "vv-noordwijk": {
         "slug": "vv-noordwijk",
@@ -1051,7 +1126,8 @@
           "700": "c7f4ca0c",
           "1500": "76108e88",
           "3000": "3fbb38b3"
-        }
+        },
+        "svgHash": "bb2b9aa7"
       },
       "vv-zwaluwen": {
         "slug": "vv-zwaluwen",
@@ -1065,7 +1141,8 @@
           "700": "a2ec3952",
           "1500": "59d501f0",
           "3000": "5e0a3dfe"
-        }
+        },
+        "svgHash": "cef635c4"
       },
       "vvsb": {
         "slug": "vvsb",
@@ -1079,7 +1156,8 @@
           "700": "031e8379",
           "1500": "1645ff62",
           "3000": "12eb7f88"
-        }
+        },
+        "svgHash": "c49f6390"
       },
       "rksv-groene-ster": {
         "slug": "rksv-groene-ster",
@@ -1093,7 +1171,8 @@
           "700": "13d5aa88",
           "1500": "26021aba",
           "3000": "a58178ff"
-        }
+        },
+        "svgHash": "b891ea7f"
       },
       "jos-watergraafsmeer": {
         "slug": "jos-watergraafsmeer",
@@ -1107,7 +1186,8 @@
           "700": "5ae6e605",
           "1500": "dde2c2ba",
           "3000": "deadf167"
-        }
+        },
+        "svgHash": "441e0063"
       },
       "vv-gieten": {
         "slug": "vv-gieten",
@@ -1121,7 +1201,8 @@
           "700": "a343798f",
           "1500": "a630774a",
           "3000": "5b13d94c"
-        }
+        },
+        "svgHash": "755ec572"
       },
       "rbc-roosendaal": {
         "slug": "rbc-roosendaal",
@@ -1135,7 +1216,8 @@
           "700": "5cd5a60d",
           "1500": "04bb8467",
           "3000": "749e3ea1"
-        }
+        },
+        "svgHash": "6466b50a"
       },
       "asv-arkel": {
         "slug": "asv-arkel",
@@ -1149,7 +1231,8 @@
           "700": "9ea0c769",
           "1500": "3126c628",
           "3000": "9e293001"
-        }
+        },
+        "svgHash": "68ea7495"
       },
       "hvv-den-haag": {
         "slug": "hvv-den-haag",
@@ -1163,7 +1246,8 @@
           "700": "182f9663",
           "1500": "6d3983e6",
           "3000": "87ebcec6"
-        }
+        },
+        "svgHash": "1171ba3c"
       },
       "leerdam-sport-55": {
         "slug": "leerdam-sport-55",
@@ -1177,7 +1261,8 @@
           "700": "796d7f00",
           "1500": "babb0a68",
           "3000": "c23f9e53"
-        }
+        },
+        "svgHash": "fd76b39e"
       },
       "olympia-gouda": {
         "slug": "olympia-gouda",
@@ -1191,7 +1276,8 @@
           "700": "3c811a21",
           "1500": "8c3c30ee",
           "3000": "dae1a652"
-        }
+        },
+        "svgHash": "95e80580"
       },
       "sv-gouda": {
         "slug": "sv-gouda",
@@ -1205,7 +1291,8 @@
           "700": "ccb73c3d",
           "1500": "61ee9c91",
           "3000": "3d954785"
-        }
+        },
+        "svgHash": "81b1a663"
       },
       "sv-venray": {
         "slug": "sv-venray",
@@ -1219,7 +1306,8 @@
           "700": "64812670",
           "1500": "ce97d716",
           "3000": "1f484b32"
-        }
+        },
+        "svgHash": "b3b83064"
       },
       "vv-barneveld": {
         "slug": "vv-barneveld",
@@ -1233,7 +1321,8 @@
           "700": "1f0d83bd",
           "1500": "70476cfd",
           "3000": "4fed0ca4"
-        }
+        },
+        "svgHash": "986b8f52"
       },
       "vv-herovina": {
         "slug": "vv-herovina",
@@ -1247,7 +1336,8 @@
           "700": "1d826a77",
           "1500": "b98a1856",
           "3000": "97745553"
-        }
+        },
+        "svgHash": "48fcf217"
       },
       "vv-sliedrecht": {
         "slug": "vv-sliedrecht",
@@ -1261,7 +1351,8 @@
           "700": "bce2c629",
           "1500": "439888b9",
           "3000": "605073e9"
-        }
+        },
+        "svgHash": "386740f8"
       },
       "sdo-bussum": {
         "slug": "sdo-bussum",
@@ -1275,7 +1366,8 @@
           "700": "f4f7fb40",
           "1500": "8e2f6e1b",
           "3000": "eaac07f4"
-        }
+        },
+        "svgHash": "ec3c160d"
       },
       "fvv-foxhol": {
         "slug": "fvv-foxhol",
@@ -1289,7 +1381,8 @@
           "700": "de0154c1",
           "1500": "e9941654",
           "3000": "b4387a1e"
-        }
+        },
+        "svgHash": "ed1fa347"
       },
       "vv-molenschot": {
         "slug": "vv-molenschot",
@@ -1303,7 +1396,8 @@
           "700": "e6c213c6",
           "1500": "e4d6027c",
           "3000": "e0243ab9"
-        }
+        },
+        "svgHash": "fc4986b7"
       },
       "be-quick-28": {
         "slug": "be-quick-28",
@@ -1317,7 +1411,8 @@
           "700": "93453b2e",
           "1500": "dc26018d",
           "3000": "c7029958"
-        }
+        },
+        "svgHash": "78a6c17d"
       },
       "sv-huizen": {
         "slug": "sv-huizen",
@@ -1331,7 +1426,8 @@
           "700": "ac655752",
           "1500": "91205127",
           "3000": "26e5bd46"
-        }
+        },
+        "svgHash": "1fba7f65"
       },
       "fc-abcoude": {
         "slug": "fc-abcoude",
@@ -1345,7 +1441,8 @@
           "700": "db68c349",
           "1500": "c0025eb8",
           "3000": "e5f269d8"
-        }
+        },
+        "svgHash": "51cfcfa8"
       },
       "vv-hees": {
         "slug": "vv-hees",
@@ -1359,7 +1456,8 @@
           "700": "66eb7fbc",
           "1500": "1744ac01",
           "3000": "3779c53d"
-        }
+        },
+        "svgHash": "e5320121"
       },
       "rkvv-dia": {
         "slug": "rkvv-dia",
@@ -1373,7 +1471,8 @@
           "700": "d11eb318",
           "1500": "be441901",
           "3000": "39df395f"
-        }
+        },
+        "svgHash": "b3405e63"
       },
       "asc-de-volewijckers": {
         "slug": "asc-de-volewijckers",
@@ -1387,7 +1486,8 @@
           "700": "8e3925b7",
           "1500": "3805f8b3",
           "3000": "67c2a697"
-        }
+        },
+        "svgHash": "d8a3fc8d"
       },
       "cvv-vriendenschaar": {
         "slug": "cvv-vriendenschaar",
@@ -1401,7 +1501,8 @@
           "700": "b08eca4f",
           "1500": "32b6682f",
           "3000": "da85ce2f"
-        }
+        },
+        "svgHash": "965db267"
       },
       "sv-baarn": {
         "slug": "sv-baarn",
@@ -1415,7 +1516,8 @@
           "700": "7587349c",
           "1500": "58410c87",
           "3000": "f0b98382"
-        }
+        },
+        "svgHash": "44f18226"
       },
       "awc-wijchen": {
         "slug": "awc-wijchen",
@@ -1429,7 +1531,8 @@
           "700": "e2ed9010",
           "1500": "26519a15",
           "3000": "b7a331ba"
-        }
+        },
+        "svgHash": "3110ce41"
       },
       "usv-elinkwijk": {
         "slug": "usv-elinkwijk",
@@ -1443,7 +1546,8 @@
           "700": "40872692",
           "1500": "af33022b",
           "3000": "03c3c4e7"
-        }
+        },
+        "svgHash": "cc95f42e"
       },
       "vv-eemdijk": {
         "slug": "vv-eemdijk",
@@ -1457,7 +1561,8 @@
           "700": "1b3c7c0e",
           "1500": "b48e5f86",
           "3000": "bb936061"
-        }
+        },
+        "svgHash": "48640386"
       },
       "rkvv-sint-joost": {
         "slug": "rkvv-sint-joost",
@@ -1471,7 +1576,8 @@
           "700": "014f0be8",
           "1500": "0306eded",
           "3000": "f01710bb"
-        }
+        },
+        "svgHash": "83a21f2a"
       },
       "afc-34": {
         "slug": "afc-34",
@@ -1483,7 +1589,8 @@
         "slug": "dvva",
         "league": "eredivisie",
         "name": "DVVA",
-        "hash": "43f8bd72"
+        "hash": "43f8bd72",
+        "svgHash": "0f0f6e90"
       },
       "fc-aalsmeer": {
         "slug": "fc-aalsmeer",
@@ -1497,7 +1604,8 @@
           "700": "ff60aacd",
           "1500": "aaa5ccb6",
           "3000": "2c57f3ec"
-        }
+        },
+        "svgHash": "6c4a2d46"
       },
       "fc-uitgeest": {
         "slug": "fc-uitgeest",
@@ -1511,7 +1619,8 @@
           "700": "6fbc398a",
           "1500": "4d426dc2",
           "3000": "dd5d2819"
-        }
+        },
+        "svgHash": "279a2c58"
       },
       "hbc-heemstede": {
         "slug": "hbc-heemstede",
@@ -1525,7 +1634,8 @@
           "700": "9f7a483b",
           "1500": "417d0199",
           "3000": "a17723dc"
-        }
+        },
+        "svgHash": "1b6805c9"
       },
       "rkvv-dem": {
         "slug": "rkvv-dem",
@@ -1539,7 +1649,8 @@
           "700": "cd7cf50b",
           "1500": "6541de33",
           "3000": "59ec164b"
-        }
+        },
+        "svgHash": "ee8e6cbe"
       },
       "sv-hoofddorp": {
         "slug": "sv-hoofddorp",
@@ -1553,7 +1664,8 @@
           "700": "fbf3eb39",
           "1500": "c6066ace",
           "3000": "b8f95f56"
-        }
+        },
+        "svgHash": "ec6a0dda"
       },
       "vv-spijkenisse": {
         "slug": "vv-spijkenisse",
@@ -1567,7 +1679,8 @@
           "700": "0356a037",
           "1500": "b10f9df1",
           "3000": "fa8b4888"
-        }
+        },
+        "svgHash": "d116d8a5"
       },
       "de-jodan-boys": {
         "slug": "de-jodan-boys",
@@ -1581,7 +1694,8 @@
           "700": "30f788d0",
           "1500": "4e7115fe",
           "3000": "6a5a4cc0"
-        }
+        },
+        "svgHash": "321f217a"
       },
       "fc-s-gravenzande": {
         "slug": "fc-s-gravenzande",
@@ -1595,7 +1709,8 @@
           "700": "bee5e0ff",
           "1500": "5ee07ad7",
           "3000": "a4137cbf"
-        }
+        },
+        "svgHash": "9d55becf"
       },
       "vv-capelle": {
         "slug": "vv-capelle",
@@ -1609,7 +1724,8 @@
           "700": "f7ab788e",
           "1500": "e3bbcb84",
           "3000": "060e370f"
-        }
+        },
+        "svgHash": "6f22aa15"
       },
       "hv-cv-quick": {
         "slug": "hv-cv-quick",
@@ -1623,7 +1739,8 @@
           "700": "60272aa0",
           "1500": "63f1ac06",
           "3000": "8e5205c0"
-        }
+        },
+        "svgHash": "c3c93a7f"
       },
       "vv-valken-68": {
         "slug": "vv-valken-68",
@@ -1637,7 +1754,8 @@
           "700": "c4cda899",
           "1500": "4b89a8ec",
           "3000": "c6d017c1"
-        }
+        },
+        "svgHash": "b761a5d7"
       },
       "sdv-barneveld": {
         "slug": "sdv-barneveld",
@@ -1651,7 +1769,8 @@
           "700": "506c1e62",
           "1500": "0f60eb68",
           "3000": "3a3aefa2"
-        }
+        },
+        "svgHash": "138f4f4e"
       },
       "wv-hedw": {
         "slug": "wv-hedw",
@@ -1665,7 +1784,8 @@
           "700": "a007ef3b",
           "1500": "0fbd5e07",
           "3000": "c0bbd7da"
-        }
+        },
+        "svgHash": "cd873372"
       },
       "sv-arc": {
         "slug": "sv-arc",
@@ -1679,7 +1799,8 @@
           "700": "d97a5fb4",
           "1500": "c75382e1",
           "3000": "42ccdcb5"
-        }
+        },
+        "svgHash": "0edcf95b"
       },
       "hbs-craeyenhout": {
         "slug": "hbs-craeyenhout",
@@ -1693,7 +1814,8 @@
           "700": "459abd8a",
           "1500": "8cfe93ec",
           "3000": "c2e15b52"
-        }
+        },
+        "svgHash": "d6bc76a2"
       },
       "vv-smitshoek": {
         "slug": "vv-smitshoek",
@@ -1707,7 +1829,8 @@
           "700": "4f20049e",
           "1500": "e87f66ac",
           "3000": "32010c22"
-        }
+        },
+        "svgHash": "4b5cfe52"
       },
       "masv": {
         "slug": "masv",
@@ -1721,7 +1844,8 @@
           "700": "5adb165b",
           "1500": "42e0e025",
           "3000": "16dc20f2"
-        }
+        },
+        "svgHash": "2dd4f8d7"
       },
       "rkavv": {
         "slug": "rkavv",
@@ -1735,7 +1859,8 @@
           "700": "ba9976cc",
           "1500": "16790baf",
           "3000": "cdfde020"
-        }
+        },
+        "svgHash": "82e63f61"
       },
       "aswh": {
         "slug": "aswh",
@@ -1749,7 +1874,8 @@
           "700": "b3685e61",
           "1500": "0593a4f5",
           "3000": "0159ea11"
-        }
+        },
+        "svgHash": "e9aa91d8"
       },
       "xerxesdzb": {
         "slug": "xerxesdzb",
@@ -1763,7 +1889,8 @@
           "700": "3e3c6f82",
           "1500": "fffb9014",
           "3000": "47195782"
-        }
+        },
+        "svgHash": "ac6d4dda"
       },
       "rkvv-westlandia": {
         "slug": "rkvv-westlandia",
@@ -1777,7 +1904,8 @@
           "700": "1ff9312b",
           "1500": "133c20dd",
           "3000": "2a70d0d7"
-        }
+        },
+        "svgHash": "590528f4"
       },
       "vv-bennekom": {
         "slug": "vv-bennekom",
@@ -1791,7 +1919,8 @@
           "700": "1b698628",
           "1500": "aa8bcef7",
           "3000": "c7f94e92"
-        }
+        },
+        "svgHash": "2606bb3b"
       },
       "vv-arnemuiden": {
         "slug": "vv-arnemuiden",
@@ -1805,7 +1934,8 @@
           "700": "f212d148",
           "1500": "6848dddb",
           "3000": "e59bc620"
-        }
+        },
+        "svgHash": "24acdbb1"
       },
       "jvoz": {
         "slug": "jvoz",
@@ -1819,7 +1949,8 @@
           "700": "2c04767e",
           "1500": "4b6d929a",
           "3000": "edef7e95"
-        }
+        },
+        "svgHash": "05b5cd37"
       },
       "vv-yerseke": {
         "slug": "vv-yerseke",
@@ -1833,7 +1964,8 @@
           "700": "c9dda6dc",
           "1500": "8f62952d",
           "3000": "d6b6a3cf"
-        }
+        },
+        "svgHash": "ea9a8eeb"
       },
       "vc-vlissingen": {
         "slug": "vc-vlissingen",
@@ -1847,7 +1979,8 @@
           "700": "afcccab5",
           "1500": "f84065e5",
           "3000": "8af19130"
-        }
+        },
+        "svgHash": "4b911bc9"
       }
     }
   }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "norway",
     "iso2": "NO",
@@ -19,7 +19,8 @@
           "700": "66be932e",
           "1500": "1c6f7176",
           "3000": "d7c7361f"
-        }
+        },
+        "svgHash": "9ff9e53b"
       },
       "norwegian-first-division": {
         "slug": "norwegian-first-division",
@@ -32,7 +33,8 @@
           "700": "0924cea2",
           "1500": "305d88f9",
           "3000": "9601dd0c"
-        }
+        },
+        "svgHash": "6ae81217"
       },
       "norway-national-team": {
         "slug": "norway-national-team",
@@ -45,7 +47,8 @@
           "700": "485c6225",
           "1500": "28a2f277",
           "3000": "33b20231"
-        }
+        },
+        "svgHash": "783890c7"
       }
     },
     "clubs": {
@@ -61,7 +64,8 @@
           "700": "1588df07",
           "1500": "1b3ff2f2",
           "3000": "73d08398"
-        }
+        },
+        "svgHash": "1a383d24"
       },
       "bodo-glimt": {
         "slug": "bodo-glimt",
@@ -75,7 +79,8 @@
           "700": "e3727ba0",
           "1500": "1e2d214b",
           "3000": "a776009b"
-        }
+        },
+        "svgHash": "4408c585"
       },
       "brann": {
         "slug": "brann",
@@ -89,7 +94,8 @@
           "700": "48aa5213",
           "1500": "bead92dd",
           "3000": "64ef06f6"
-        }
+        },
+        "svgHash": "cd0e42e2"
       },
       "fredrikstad": {
         "slug": "fredrikstad",
@@ -103,7 +109,8 @@
           "700": "68131dba",
           "1500": "7671fbd0",
           "3000": "2ec263c5"
-        }
+        },
+        "svgHash": "ac4c3d3f"
       },
       "hamkam": {
         "slug": "hamkam",
@@ -117,7 +124,8 @@
           "700": "2a6aff26",
           "1500": "89962342",
           "3000": "dff5f496"
-        }
+        },
+        "svgHash": "10137ce9"
       },
       "kfum": {
         "slug": "kfum",
@@ -131,7 +139,8 @@
           "700": "1bc60442",
           "1500": "9f82c65b",
           "3000": "d43e05f9"
-        }
+        },
+        "svgHash": "9298784a"
       },
       "kristiansund": {
         "slug": "kristiansund",
@@ -145,7 +154,8 @@
           "700": "79e5007d",
           "1500": "1c17aa07",
           "3000": "9021c7e5"
-        }
+        },
+        "svgHash": "68111cbe"
       },
       "lillestrom": {
         "slug": "lillestrom",
@@ -159,7 +169,8 @@
           "700": "9191a09b",
           "1500": "e45f157b",
           "3000": "3b1fc8cc"
-        }
+        },
+        "svgHash": "3ba89be8"
       },
       "molde": {
         "slug": "molde",
@@ -173,7 +184,8 @@
           "700": "9925c281",
           "1500": "bbe87c40",
           "3000": "f54a0631"
-        }
+        },
+        "svgHash": "21cf5ca5"
       },
       "rosenborg": {
         "slug": "rosenborg",
@@ -187,7 +199,8 @@
           "700": "45ef22e0",
           "1500": "cc3a449a",
           "3000": "062efa58"
-        }
+        },
+        "svgHash": "01b37bac"
       },
       "sandefjord": {
         "slug": "sandefjord",
@@ -201,7 +214,8 @@
           "700": "849b567c",
           "1500": "b5942fa5",
           "3000": "cc5c3505"
-        }
+        },
+        "svgHash": "35d1bda5"
       },
       "sarpsborg": {
         "slug": "sarpsborg",
@@ -215,7 +229,8 @@
           "700": "c5f694de",
           "1500": "4a3e2122",
           "3000": "b64f39c9"
-        }
+        },
+        "svgHash": "17777a6d"
       },
       "start": {
         "slug": "start",
@@ -229,7 +244,8 @@
           "700": "bf9a9046",
           "1500": "de18d06e",
           "3000": "401d1764"
-        }
+        },
+        "svgHash": "bb74ab93"
       },
       "tromso": {
         "slug": "tromso",
@@ -243,7 +259,8 @@
           "700": "cc808135",
           "1500": "4e8c697a",
           "3000": "2f902891"
-        }
+        },
+        "svgHash": "3f88508a"
       },
       "valerenga": {
         "slug": "valerenga",
@@ -257,7 +274,8 @@
           "700": "f1fbb7c2",
           "1500": "a083699b",
           "3000": "365310d3"
-        }
+        },
+        "svgHash": "ee11c507"
       },
       "viking": {
         "slug": "viking",
@@ -271,7 +289,8 @@
           "700": "b9a7b8c7",
           "1500": "5cde2850",
           "3000": "8e7a5d70"
-        }
+        },
+        "svgHash": "eb7084fb"
       },
       "bryne": {
         "slug": "bryne",
@@ -285,7 +304,8 @@
           "700": "501d25aa",
           "1500": "9da33017",
           "3000": "e182f053"
-        }
+        },
+        "svgHash": "f9ba689c"
       },
       "hodd": {
         "slug": "hodd",
@@ -299,7 +319,8 @@
           "700": "d2321828",
           "1500": "6b1e2fc2",
           "3000": "cc384b99"
-        }
+        },
+        "svgHash": "2c78617b"
       },
       "haugesund": {
         "slug": "haugesund",
@@ -313,7 +334,8 @@
           "700": "774846fb",
           "1500": "ecc2c7ed",
           "3000": "339cc5ff"
-        }
+        },
+        "svgHash": "b39a09ec"
       },
       "kongsvinger": {
         "slug": "kongsvinger",
@@ -327,7 +349,8 @@
           "700": "6c41860c",
           "1500": "a4ffec07",
           "3000": "d3dcbf62"
-        }
+        },
+        "svgHash": "db9d2031"
       },
       "lyn": {
         "slug": "lyn",
@@ -341,7 +364,8 @@
           "700": "e9472793",
           "1500": "df27df1d",
           "3000": "dd2a6a69"
-        }
+        },
+        "svgHash": "1db927b6"
       },
       "moss": {
         "slug": "moss",
@@ -355,7 +379,8 @@
           "700": "17a823ce",
           "1500": "7c818808",
           "3000": "7fa355e3"
-        }
+        },
+        "svgHash": "18902d01"
       },
       "odd": {
         "slug": "odd",
@@ -369,7 +394,8 @@
           "700": "fff9bc65",
           "1500": "f4ae65d5",
           "3000": "1681daa0"
-        }
+        },
+        "svgHash": "4646632b"
       },
       "stabaek": {
         "slug": "stabaek",
@@ -383,7 +409,8 @@
           "700": "cb5a0df5",
           "1500": "86df50cb",
           "3000": "f984a959"
-        }
+        },
+        "svgHash": "e0adc479"
       },
       "stromsgodset": {
         "slug": "stromsgodset",
@@ -397,7 +424,8 @@
           "700": "6acd5aaf",
           "1500": "bb07eabf",
           "3000": "b83abe9b"
-        }
+        },
+        "svgHash": "b6e93a68"
       },
       "sandnes-ulf": {
         "slug": "sandnes-ulf",
@@ -411,7 +439,8 @@
           "700": "ba2e2a51",
           "1500": "3e0a35a8",
           "3000": "dd9c0a9e"
-        }
+        },
+        "svgHash": "d2a3bdc7"
       },
       "ranheim-fotball": {
         "slug": "ranheim-fotball",
@@ -425,7 +454,8 @@
           "700": "edc6e621",
           "1500": "99f2df73",
           "3000": "6837ecea"
-        }
+        },
+        "svgHash": "be8103cc"
       },
       "egersunds-ik": {
         "slug": "egersunds-ik",
@@ -439,7 +469,8 @@
           "700": "192ca4ef",
           "1500": "9d6ed2a3",
           "3000": "82bce735"
-        }
+        },
+        "svgHash": "4e2da96d"
       },
       "sogndal-fotball": {
         "slug": "sogndal-fotball",
@@ -453,7 +484,8 @@
           "700": "9a342f12",
           "1500": "c7f893d8",
           "3000": "c82c737c"
-        }
+        },
+        "svgHash": "6d7600ec"
       },
       "raufoss-il": {
         "slug": "raufoss-il",
@@ -467,7 +499,8 @@
           "700": "bb2e67b6",
           "1500": "fb367070",
           "3000": "a5148ca6"
-        }
+        },
+        "svgHash": "78a1324e"
       },
       "asane-fotball": {
         "slug": "asane-fotball",
@@ -481,7 +514,8 @@
           "700": "15f4d1e2",
           "1500": "413f5791",
           "3000": "2497f02f"
-        }
+        },
+        "svgHash": "64c06e1a"
       },
       "strommen-if": {
         "slug": "strommen-if",
@@ -495,7 +529,8 @@
           "700": "0dd8fca5",
           "1500": "fe83fa1e",
           "3000": "c80d5fa6"
-        }
+        },
+        "svgHash": "5f7dad55"
       },
       "jerv": {
         "slug": "jerv",
@@ -509,7 +544,8 @@
           "700": "21e06141",
           "1500": "4b15cbf5",
           "3000": "ef117e4b"
-        }
+        },
+        "svgHash": "a7e38a7d"
       },
       "mjondalen": {
         "slug": "mjondalen",
@@ -523,7 +559,8 @@
           "700": "3193e31e",
           "1500": "b32ca1ea",
           "3000": "c19b2da1"
-        }
+        },
+        "svgHash": "074c1851"
       },
       "skeid": {
         "slug": "skeid",
@@ -537,7 +574,8 @@
           "700": "18f4c0e9",
           "1500": "bef60c7a",
           "3000": "17ced488"
-        }
+        },
+        "svgHash": "3196d38f"
       },
       "alta-if": {
         "slug": "alta-if",
@@ -551,7 +589,8 @@
           "700": "f8e92172",
           "1500": "20009f4c",
           "3000": "698b9276"
-        }
+        },
+        "svgHash": "77934165"
       },
       "fagerborg-bk": {
         "slug": "fagerborg-bk",
@@ -565,7 +604,8 @@
           "700": "a1972ee6",
           "1500": "58fe8eb6",
           "3000": "c4fc098f"
-        }
+        },
+        "svgHash": "7017358d"
       },
       "follo-fk": {
         "slug": "follo-fk",
@@ -579,7 +619,8 @@
           "700": "58622878",
           "1500": "b90820ec",
           "3000": "66eaae32"
-        }
+        },
+        "svgHash": "c26a8ed4"
       },
       "gamle-oslo-fk": {
         "slug": "gamle-oslo-fk",
@@ -593,7 +634,8 @@
           "700": "135e14d4",
           "1500": "19ea9eab",
           "3000": "742c6ec0"
-        }
+        },
+        "svgHash": "d30eadf5"
       },
       "oslojuvelene-fk": {
         "slug": "oslojuvelene-fk",
@@ -607,7 +649,8 @@
           "700": "29ed8aeb",
           "1500": "e67c015e",
           "3000": "94c2b168"
-        }
+        },
+        "svgHash": "bfef49c5"
       },
       "teisen-if": {
         "slug": "teisen-if",
@@ -621,7 +664,8 @@
           "700": "710c2099",
           "1500": "9024a512",
           "3000": "af4581af"
-        }
+        },
+        "svgHash": "9e02b589"
       },
       "djerv-1919": {
         "slug": "djerv-1919",
@@ -635,7 +679,8 @@
           "700": "6cbbf6be",
           "1500": "d96b9f54",
           "3000": "879ef93b"
-        }
+        },
+        "svgHash": "bbbe1ff7"
       },
       "honefoss-bk": {
         "slug": "honefoss-bk",
@@ -649,7 +694,8 @@
           "700": "c28159c7",
           "1500": "a23afb95",
           "3000": "dcae102b"
-        }
+        },
+        "svgHash": "564a1d68"
       },
       "tromsdalen-uil": {
         "slug": "tromsdalen-uil",
@@ -663,7 +709,8 @@
           "700": "e97619bb",
           "1500": "9139f3c9",
           "3000": "33f4d84d"
-        }
+        },
+        "svgHash": "fe8ca552"
       },
       "grorud-il": {
         "slug": "grorud-il",
@@ -677,7 +724,8 @@
           "700": "5a4eec18",
           "1500": "bcf0d5d5",
           "3000": "32be8fd1"
-        }
+        },
+        "svgHash": "bca909bd"
       }
     }
   }

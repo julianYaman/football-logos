@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "sao-tome-and-principe",
     "iso2": "ST",
@@ -19,7 +19,8 @@
           "700": "fc8949c0",
           "1500": "bfc7f4b8",
           "3000": "4fd8014e"
-        }
+        },
+        "svgHash": "90244665"
       }
     },
     "clubs": {}

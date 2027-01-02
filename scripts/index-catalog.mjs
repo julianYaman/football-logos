@@ -10,6 +10,7 @@ import {
   applyNewLogos,
   classifyLogos,
   extract512Hash,
+  extractSvgHash,
   extractNewLogos,
   inferDefaultLeague,
   parseCountryPage,
@@ -317,6 +318,7 @@ async function fillMissingHashes(logos) {
     console.log(`Hash ${logo.country}/${logo.slug}…`);
     try {
       const html = await fetchText(url);
+      logo.svgHash ??= extractSvgHash(html, logo.slug);
       logo.hash = extract512Hash(html, logo.country, logo.slug);
     } catch (error) {
       console.warn(

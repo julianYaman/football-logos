@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "martinique",
     "iso2": "MQ",
@@ -19,7 +19,8 @@
           "700": "a617bfc4",
           "1500": "57439fdc",
           "3000": "1bbd68db"
-        }
+        },
+        "svgHash": "d9ef63ba"
       }
     },
     "clubs": {}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "poland",
     "iso2": "PL",
@@ -19,7 +19,8 @@
           "700": "007755e8",
           "1500": "720c715a",
           "3000": "0e4d06c1"
-        }
+        },
+        "svgHash": "853eae0c"
       },
       "1-liga": {
         "slug": "1-liga",
@@ -32,7 +33,8 @@
           "700": "41d6fa29",
           "1500": "c3871b6c",
           "3000": "166476dd"
-        }
+        },
+        "svgHash": "746288ab"
       },
       "poland-national-team": {
         "slug": "poland-national-team",
@@ -45,7 +47,8 @@
           "700": "072d6f0c",
           "1500": "c0fb5733",
           "3000": "3544f037"
-        }
+        },
+        "svgHash": "368fbfa1"
       },
       "polish-football-association": {
         "slug": "polish-football-association",
@@ -58,7 +61,8 @@
           "700": "7c122709",
           "1500": "71ec0900",
           "3000": "4ab32ecb"
-        }
+        },
+        "svgHash": "f7745217"
       }
     },
     "clubs": {
@@ -74,7 +78,8 @@
           "700": "12e6f4a0",
           "1500": "df2b6879",
           "3000": "5ebd216e"
-        }
+        },
+        "svgHash": "60143b2a"
       },
       "gornik-zabrze": {
         "slug": "gornik-zabrze",
@@ -88,7 +93,8 @@
           "700": "bf38c099",
           "1500": "d9dae98e",
           "3000": "5ff2fb50"
-        }
+        },
+        "svgHash": "7749c6aa"
       },
       "jagiellonia": {
         "slug": "jagiellonia",
@@ -102,7 +108,8 @@
           "700": "1b1d5c7c",
           "1500": "6848e31a",
           "3000": "20a37d90"
-        }
+        },
+        "svgHash": "6379f169"
       },
       "katowice": {
         "slug": "katowice",
@@ -116,7 +123,8 @@
           "700": "a492c3ac",
           "1500": "5e559958",
           "3000": "79712eb6"
-        }
+        },
+        "svgHash": "e90aa096"
       },
       "korona-kielce": {
         "slug": "korona-kielce",
@@ -130,7 +138,8 @@
           "700": "57f202cb",
           "1500": "d6475ecd",
           "3000": "f68eadf2"
-        }
+        },
+        "svgHash": "fbad40db"
       },
       "lech-poznan": {
         "slug": "lech-poznan",
@@ -144,7 +153,8 @@
           "700": "0d72e30f",
           "1500": "72f5ce3c",
           "3000": "ea363912"
-        }
+        },
+        "svgHash": "09159bfb"
       },
       "legia-warszawa": {
         "slug": "legia-warszawa",
@@ -158,7 +168,8 @@
           "700": "38dd0a45",
           "1500": "f288f658",
           "3000": "3621842f"
-        }
+        },
+        "svgHash": "be316cf2"
       },
       "motor-lublin": {
         "slug": "motor-lublin",
@@ -172,7 +183,8 @@
           "700": "03b2c22e",
           "1500": "31c2e006",
           "3000": "ba9f46f2"
-        }
+        },
+        "svgHash": "388eb11e"
       },
       "piast": {
         "slug": "piast",
@@ -186,7 +198,8 @@
           "700": "9c23a37c",
           "1500": "bd7e2859",
           "3000": "a4651dc0"
-        }
+        },
+        "svgHash": "1f89e222"
       },
       "pogon": {
         "slug": "pogon",
@@ -200,7 +213,8 @@
           "700": "d51e4fbf",
           "1500": "324dbadb",
           "3000": "67b0c626"
-        }
+        },
+        "svgHash": "816be985"
       },
       "radomiak": {
         "slug": "radomiak",
@@ -214,7 +228,8 @@
           "700": "5bb0236b",
           "1500": "cced3448",
           "3000": "a4411cfd"
-        }
+        },
+        "svgHash": "477485c7"
       },
       "rakow": {
         "slug": "rakow",
@@ -228,7 +243,8 @@
           "700": "23ec1038",
           "1500": "5f086870",
           "3000": "29c72cc5"
-        }
+        },
+        "svgHash": "2a7a3aed"
       },
       "slask": {
         "slug": "slask",
@@ -242,7 +258,8 @@
           "700": "6a6375aa",
           "1500": "fc5845bd",
           "3000": "2e226416"
-        }
+        },
+        "svgHash": "2f16ca86"
       },
       "widzew": {
         "slug": "widzew",
@@ -256,7 +273,8 @@
           "700": "a18321fd",
           "1500": "d721b848",
           "3000": "27c7592f"
-        }
+        },
+        "svgHash": "aaab872d"
       },
       "wisla-krakow": {
         "slug": "wisla-krakow",
@@ -270,7 +288,8 @@
           "700": "0d413d0d",
           "1500": "2c292621",
           "3000": "908c57e3"
-        }
+        },
+        "svgHash": "d5522d61"
       },
       "wisla-plock": {
         "slug": "wisla-plock",
@@ -284,7 +303,8 @@
           "700": "def302ee",
           "1500": "acb81ef9",
           "3000": "0e04a69b"
-        }
+        },
+        "svgHash": "dc32d118"
       },
       "zaglebie-lubin": {
         "slug": "zaglebie-lubin",
@@ -298,7 +318,8 @@
           "700": "f4dc57c0",
           "1500": "d0d41c0d",
           "3000": "e5ddea9c"
-        }
+        },
+        "svgHash": "f8d036ec"
       },
       "wieczysta-krakow": {
         "slug": "wieczysta-krakow",
@@ -312,7 +333,8 @@
           "700": "3d878ee6",
           "1500": "7bfd9f15",
           "3000": "44d89d48"
-        }
+        },
+        "svgHash": "cd840a99"
       },
       "arka": {
         "slug": "arka",
@@ -326,7 +348,8 @@
           "700": "0651ad59",
           "1500": "187c9401",
           "3000": "4373572e"
-        }
+        },
+        "svgHash": "5d498bec"
       },
       "bruk-bet-termalica-nieciecza": {
         "slug": "bruk-bet-termalica-nieciecza",
@@ -340,7 +363,8 @@
           "700": "e7374090",
           "1500": "2f450d68",
           "3000": "f805ce93"
-        }
+        },
+        "svgHash": "e7c2851e"
       },
       "lks-lodz": {
         "slug": "lks-lodz",
@@ -354,7 +378,8 @@
           "700": "13f32d7d",
           "1500": "9ebc1436",
           "3000": "fc6a55f3"
-        }
+        },
+        "svgHash": "84ebb05d"
       },
       "lechia": {
         "slug": "lechia",
@@ -368,7 +393,8 @@
           "700": "7234618a",
           "1500": "e2858afb",
           "3000": "bab59bb3"
-        }
+        },
+        "svgHash": "58474fbb"
       },
       "miedz": {
         "slug": "miedz",
@@ -382,7 +408,8 @@
           "700": "78a68567",
           "1500": "2eb4cd9f",
           "3000": "cea58e04"
-        }
+        },
+        "svgHash": "47a9d031"
       },
       "opole": {
         "slug": "opole",
@@ -396,7 +423,8 @@
           "700": "893745ae",
           "1500": "46e2e6cd",
           "3000": "4f4aeb56"
-        }
+        },
+        "svgHash": "53fb6469"
       },
       "podbeskidzie": {
         "slug": "podbeskidzie",
@@ -410,7 +438,8 @@
           "700": "eb2cb439",
           "1500": "7bf865d1",
           "3000": "dad4b3e7"
-        }
+        },
+        "svgHash": "f1d2ff84"
       },
       "polonia-bytom": {
         "slug": "polonia-bytom",
@@ -424,7 +453,8 @@
           "700": "792c2af4",
           "1500": "e38aa74e",
           "3000": "6ce355ef"
-        }
+        },
+        "svgHash": "4907a8fb"
       },
       "polonia-warszawa": {
         "slug": "polonia-warszawa",
@@ -438,7 +468,8 @@
           "700": "4e8ea363",
           "1500": "fb44a5a7",
           "3000": "6f3ceb52"
-        }
+        },
+        "svgHash": "0443ec75"
       },
       "stal-mielec": {
         "slug": "stal-mielec",
@@ -452,7 +483,8 @@
           "700": "51c42c3d",
           "1500": "d9791135",
           "3000": "1e7cbe84"
-        }
+        },
+        "svgHash": "f80b35f7"
       },
       "warta": {
         "slug": "warta",
@@ -466,7 +498,8 @@
           "700": "3ebdefda",
           "1500": "4d23371c",
           "3000": "8c92cc37"
-        }
+        },
+        "svgHash": "cf8bba03"
       },
       "chrobry-glogow": {
         "slug": "chrobry-glogow",
@@ -480,7 +513,8 @@
           "700": "eb7da93d",
           "1500": "e71f459b",
           "3000": "93507015"
-        }
+        },
+        "svgHash": "9e8f9140"
       },
       "ruch-chorzow": {
         "slug": "ruch-chorzow",
@@ -494,7 +528,8 @@
           "700": "ed26ed5f",
           "1500": "1eb2e894",
           "3000": "ceaccdea"
-        }
+        },
+        "svgHash": "a227c860"
       },
       "pogon-grodzisk-mazowiecki": {
         "slug": "pogon-grodzisk-mazowiecki",
@@ -508,7 +543,8 @@
           "700": "a464b13f",
           "1500": "214468bc",
           "3000": "444cd61b"
-        }
+        },
+        "svgHash": "d2644a0c"
       },
       "puszcza-niepolomice": {
         "slug": "puszcza-niepolomice",
@@ -522,7 +558,8 @@
           "700": "e71b1b86",
           "1500": "e38dc7b3",
           "3000": "4b597ff2"
-        }
+        },
+        "svgHash": "b90042b9"
       },
       "stal-rzeszow": {
         "slug": "stal-rzeszow",
@@ -536,7 +573,8 @@
           "700": "02b90488",
           "1500": "6b9c5041",
           "3000": "86882cb3"
-        }
+        },
+        "svgHash": "2368c8ed"
       },
       "pogon-siedlce": {
         "slug": "pogon-siedlce",
@@ -550,7 +588,8 @@
           "700": "a7d9023b",
           "1500": "0e900729",
           "3000": "3bf12313"
-        }
+        },
+        "svgHash": "18a844d5"
       },
       "unia-skierniewice": {
         "slug": "unia-skierniewice",
@@ -564,7 +603,8 @@
           "700": "e8787ebb",
           "1500": "11eb9333",
           "3000": "ec21a785"
-        }
+        },
+        "svgHash": "02e09bb2"
       },
       "hutnik": {
         "slug": "hutnik",
@@ -578,7 +618,8 @@
           "700": "bd01c2ef",
           "1500": "5c34e3b8",
           "3000": "6c57b961"
-        }
+        },
+        "svgHash": "05a1de67"
       },
       "tychy": {
         "slug": "tychy",
@@ -592,7 +633,8 @@
           "700": "f8fe5cbd",
           "1500": "d73ab741",
           "3000": "47c6e463"
-        }
+        },
+        "svgHash": "6a4ba2f8"
       },
       "gornik-leczna": {
         "slug": "gornik-leczna",
@@ -606,7 +648,8 @@
           "700": "b889a1a2",
           "1500": "0044a274",
           "3000": "7868ccc3"
-        }
+        },
+        "svgHash": "9b4e9740"
       },
       "znicz-pruszkow": {
         "slug": "znicz-pruszkow",
@@ -620,7 +663,8 @@
           "700": "8d40bcaf",
           "1500": "1dd0d328",
           "3000": "c5244c6e"
-        }
+        },
+        "svgHash": "82e62779"
       },
       "chojniczanka-chojnice": {
         "slug": "chojniczanka-chojnice",
@@ -634,7 +678,8 @@
           "700": "f5d6b863",
           "1500": "07dee3ce",
           "3000": "08495aef"
-        }
+        },
+        "svgHash": "5fc06ced"
       },
       "avia-swidnik": {
         "slug": "avia-swidnik",
@@ -648,7 +693,8 @@
           "700": "19a65691",
           "1500": "384d23ea",
           "3000": "281755f1"
-        }
+        },
+        "svgHash": "931080c5"
       },
       "lechia-zielona-gora": {
         "slug": "lechia-zielona-gora",
@@ -662,7 +708,8 @@
           "700": "6ff152bf",
           "1500": "c97f8844",
           "3000": "9362514f"
-        }
+        },
+        "svgHash": "1600605b"
       },
       "olimpia-grudziadz": {
         "slug": "olimpia-grudziadz",
@@ -676,7 +723,8 @@
           "700": "716642d9",
           "1500": "44b8b30a",
           "3000": "d8be2709"
-        }
+        },
+        "svgHash": "0cbd62f4"
       },
       "podhale-nowy-targ": {
         "slug": "podhale-nowy-targ",
@@ -690,7 +738,8 @@
           "700": "b08e9951",
           "1500": "708ebe94",
           "3000": "9e525372"
-        }
+        },
+        "svgHash": "2e990f16"
       },
       "rekord-bielsko-biala": {
         "slug": "rekord-bielsko-biala",
@@ -704,7 +753,8 @@
           "700": "fc331aad",
           "1500": "4e03f7d7",
           "3000": "2d734e39"
-        }
+        },
+        "svgHash": "cea8b104"
       },
       "resovia": {
         "slug": "resovia",
@@ -718,7 +768,8 @@
           "700": "bcb9c5ed",
           "1500": "3a30f68d",
           "3000": "7c354f04"
-        }
+        },
+        "svgHash": "a966f7ad"
       },
       "sandecja-nowy-sacz": {
         "slug": "sandecja-nowy-sacz",
@@ -732,7 +783,8 @@
           "700": "d5ce2f06",
           "1500": "9a68c865",
           "3000": "b6ade904"
-        }
+        },
+        "svgHash": "7c401c00"
       },
       "sokol-kleczew": {
         "slug": "sokol-kleczew",
@@ -746,7 +798,8 @@
           "700": "2c5043be",
           "1500": "f83fca25",
           "3000": "5607f0a9"
-        }
+        },
+        "svgHash": "87d3c870"
       },
       "stal-stalowa-wola": {
         "slug": "stal-stalowa-wola",
@@ -760,7 +813,8 @@
           "700": "e6a8268f",
           "1500": "bdc3f1f7",
           "3000": "f3947aaa"
-        }
+        },
+        "svgHash": "8d08e27c"
       },
       "swit-szczecin": {
         "slug": "swit-szczecin",
@@ -774,7 +828,8 @@
           "700": "9af821a7",
           "1500": "be590a0d",
           "3000": "6be9cef9"
-        }
+        },
+        "svgHash": "046d7b63"
       },
       "zawisza-bydgoszcz": {
         "slug": "zawisza-bydgoszcz",
@@ -788,7 +843,8 @@
           "700": "e11a9614",
           "1500": "6202d61c",
           "3000": "17b640f3"
-        }
+        },
+        "svgHash": "e1bfac63"
       }
     }
   }

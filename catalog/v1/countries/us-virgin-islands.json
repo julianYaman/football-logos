@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "us-virgin-islands",
     "iso2": "VI",
@@ -19,7 +19,8 @@
           "700": "98eded84",
           "1500": "e53c0e41",
           "3000": "8c63c8b1"
-        }
+        },
+        "svgHash": "6575e715"
       }
     },
     "clubs": {}

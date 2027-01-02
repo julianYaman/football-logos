@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "eritrea",
     "iso2": "ER",
@@ -19,7 +19,8 @@
           "700": "8cb5f20d",
           "1500": "5fc0ba5f",
           "3000": "5adb18ca"
-        }
+        },
+        "svgHash": "ae017f8d"
       }
     },
     "clubs": {}

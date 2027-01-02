@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "barbados",
     "iso2": "BB",
@@ -19,7 +19,8 @@
           "700": "ed5b22d1",
           "1500": "43872285",
           "3000": "79af3c69"
-        }
+        },
+        "svgHash": "686087f3"
       }
     },
     "clubs": {}

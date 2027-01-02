@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "estonia",
     "iso2": "EE",
@@ -19,7 +19,8 @@
           "700": "26aa543d",
           "1500": "1d77d75b",
           "3000": "90136232"
-        }
+        },
+        "svgHash": "c0a74249"
       },
       "estonia-national-team": {
         "slug": "estonia-national-team",
@@ -32,7 +33,8 @@
           "700": "a64454c3",
           "1500": "785d6fb6",
           "3000": "5c82452b"
-        }
+        },
+        "svgHash": "5b24cd4f"
       }
     },
     "clubs": {
@@ -48,7 +50,8 @@
           "700": "ee669746",
           "1500": "6278cdc0",
           "3000": "4585743f"
-        }
+        },
+        "svgHash": "f2b57c3d"
       },
       "kalju": {
         "slug": "kalju",
@@ -62,7 +65,8 @@
           "700": "c6513017",
           "1500": "78ff21ec",
           "3000": "325abd55"
-        }
+        },
+        "svgHash": "082d0067"
       },
       "kuressaare": {
         "slug": "kuressaare",
@@ -76,7 +80,8 @@
           "700": "78c6765f",
           "1500": "988ae7bb",
           "3000": "e4ebbb8a"
-        }
+        },
+        "svgHash": "4d417358"
       },
       "levadia": {
         "slug": "levadia",
@@ -90,7 +95,8 @@
           "700": "824bbd9f",
           "1500": "00bc2019",
           "3000": "74d4a39d"
-        }
+        },
+        "svgHash": "10dd8c70"
       },
       "paide": {
         "slug": "paide",
@@ -104,7 +110,8 @@
           "700": "2e75bc07",
           "1500": "969e2f1b",
           "3000": "00fa11e1"
-        }
+        },
+        "svgHash": "111c4e85"
       },
       "tammeka": {
         "slug": "tammeka",
@@ -118,7 +125,8 @@
           "700": "0cb8dd95",
           "1500": "51a43009",
           "3000": "36825e93"
-        }
+        },
+        "svgHash": "5a47ecd5"
       },
       "narva-trans": {
         "slug": "narva-trans",
@@ -132,7 +140,8 @@
           "700": "eb6ced12",
           "1500": "97a32b9d",
           "3000": "76c96837"
-        }
+        },
+        "svgHash": "117c0be9"
       },
       "vaprus": {
         "slug": "vaprus",
@@ -146,7 +155,8 @@
           "700": "3bdfe924",
           "1500": "ec6fff47",
           "3000": "204562c1"
-        }
+        },
+        "svgHash": "78f0b630"
       },
       "harju": {
         "slug": "harju",
@@ -160,7 +170,8 @@
           "700": "3fecfed9",
           "1500": "6990e06b",
           "3000": "00e0603c"
-        }
+        },
+        "svgHash": "29159999"
       },
       "nomme-united": {
         "slug": "nomme-united",
@@ -174,7 +185,8 @@
           "700": "9c3d6cc3",
           "1500": "fadf4678",
           "3000": "d86569d1"
-        }
+        },
+        "svgHash": "81cd4f45"
       },
       "kalev": {
         "slug": "kalev",
@@ -188,7 +200,8 @@
           "700": "6badf161",
           "1500": "519b2b9c",
           "3000": "651af5c5"
-        }
+        },
+        "svgHash": "bdd6ed18"
       },
       "legion": {
         "slug": "legion",
@@ -202,7 +215,8 @@
           "700": "f39ed3a3",
           "1500": "5b4d1f8d",
           "3000": "dbcc4e59"
-        }
+        },
+        "svgHash": "a7b03889"
       },
       "tulevik": {
         "slug": "tulevik",
@@ -216,7 +230,8 @@
           "700": "0f741c78",
           "1500": "6420192c",
           "3000": "54597621"
-        }
+        },
+        "svgHash": "165452a4"
       },
       "tartu-jk-welco": {
         "slug": "tartu-jk-welco",
@@ -230,7 +245,8 @@
           "700": "2b87ddd1",
           "1500": "8cc2b5a0",
           "3000": "9c1adcaf"
-        }
+        },
+        "svgHash": "befb4ddf"
       },
       "johvi-fc-phoenix": {
         "slug": "johvi-fc-phoenix",
@@ -244,7 +260,8 @@
           "700": "c5037397",
           "1500": "74ea691e",
           "3000": "3ef1d014"
-        }
+        },
+        "svgHash": "34dfba04"
       },
       "raasiku-fc-joker": {
         "slug": "raasiku-fc-joker",
@@ -258,7 +275,8 @@
           "700": "21cb54b2",
           "1500": "4d66ef15",
           "3000": "5613e341"
-        }
+        },
+        "svgHash": "36c4ee08"
       },
       "raplamaa-jk": {
         "slug": "raplamaa-jk",
@@ -272,7 +290,8 @@
           "700": "4bb7f876",
           "1500": "83c86216",
           "3000": "3e686dc4"
-        }
+        },
+        "svgHash": "f2b99f02"
       },
       "rumori-calcio": {
         "slug": "rumori-calcio",
@@ -286,7 +305,8 @@
           "700": "47568221",
           "1500": "c260b736",
           "3000": "a9a859ab"
-        }
+        },
+        "svgHash": "61c48c42"
       },
       "merkuur-juunior": {
         "slug": "merkuur-juunior",
@@ -300,7 +320,8 @@
           "700": "9886abe7",
           "1500": "dd7a773a",
           "3000": "8d7dc638"
-        }
+        },
+        "svgHash": "1aaf0b2e"
       }
     }
   }

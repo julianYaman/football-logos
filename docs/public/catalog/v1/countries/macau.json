@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "macau",
     "iso2": "MO",
@@ -11,7 +11,8 @@
         "slug": "macau-national-team",
         "name": "Macao National Team",
         "hash": "2cc629c8",
-        "code": "MO"
+        "code": "MO",
+        "svgHash": "577d394f"
       }
     },
     "clubs": {}

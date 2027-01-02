@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "st-kitts-and-nevis",
     "iso2": "KN",
@@ -19,7 +19,8 @@
           "700": "3084aeff",
           "1500": "1106f085",
           "3000": "ff6519e1"
-        }
+        },
+        "svgHash": "e4ae6432"
       }
     },
     "clubs": {}

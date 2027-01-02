@@ -3,12 +3,12 @@ import { describe, expect, it } from "vitest";
 import { FootballLogo } from "./FootballLogo.js";
 
 describe("FootballLogo (React)", () => {
-  it("renders a hashed PNG for a known club", () => {
+  it("renders a hashed SVG for a known club", () => {
     const html = renderToStaticMarkup(
       <FootballLogo country="germany" club="bayern-munchen" size={48} />,
     );
     expect(html).toContain(
-      "https://assets.football-logos.cc/logos/germany/512x512/bayern-munchen.",
+      "https://images.football-logos.cc/germany/bayern-munchen.",
     );
     expect(html).toContain('loading="lazy"');
     expect(html).toContain('width="48"');
@@ -18,7 +18,7 @@ describe("FootballLogo (React)", () => {
     const html = renderToStaticMarkup(
       <FootballLogo country="DE" size={32} sourceSize={128} />,
     );
-    expect(html).toContain("/128x128/bundesliga.");
+    expect(html).toContain("/germany/bundesliga.");
     expect(html).toContain('width="32"');
     expect(html).not.toContain("sourceSize");
   });

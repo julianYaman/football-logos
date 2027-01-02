@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "algeria",
     "iso2": "DZ",
@@ -19,7 +19,8 @@
           "700": "e88a00f6",
           "1500": "920bb844",
           "3000": "16e1f753"
-        }
+        },
+        "svgHash": "94500a36"
       },
       "algeria-national-team": {
         "slug": "algeria-national-team",
@@ -32,7 +33,8 @@
           "700": "4c3d5d41",
           "1500": "0dd94db2",
           "3000": "f24f535c"
-        }
+        },
+        "svgHash": "be42e6af"
       }
     },
     "clubs": {
@@ -48,7 +50,8 @@
           "700": "54ae53fb",
           "1500": "a0e1386d",
           "3000": "dd65a82c"
-        }
+        },
+        "svgHash": "6c5cf594"
       },
       "olympique-akbou": {
         "slug": "olympique-akbou",
@@ -62,7 +65,8 @@
           "700": "87a238f1",
           "1500": "068786fd",
           "3000": "15bd4f11"
-        }
+        },
+        "svgHash": "cf7daf0e"
       },
       "js-saoura": {
         "slug": "js-saoura",
@@ -76,7 +80,8 @@
           "700": "f6100013",
           "1500": "ffd15b11",
           "3000": "66b1c9a2"
-        }
+        },
+        "svgHash": "bf3df442"
       },
       "mc-oran": {
         "slug": "mc-oran",
@@ -90,7 +95,8 @@
           "700": "cab1dd2d",
           "1500": "703dbc9c",
           "3000": "735b47e0"
-        }
+        },
+        "svgHash": "9bde72db"
       },
       "es-ben-aknoun": {
         "slug": "es-ben-aknoun",
@@ -104,7 +110,8 @@
           "700": "4d1dd9f8",
           "1500": "5db9da9c",
           "3000": "2d0241ff"
-        }
+        },
+        "svgHash": "96fa4e61"
       },
       "js-kabylie": {
         "slug": "js-kabylie",
@@ -118,7 +125,8 @@
           "700": "e0e98850",
           "1500": "99c39806",
           "3000": "989c92f7"
-        }
+        },
+        "svgHash": "3c4a5217"
       },
       "mc-alger": {
         "slug": "mc-alger",
@@ -132,7 +140,8 @@
           "700": "913480d8",
           "1500": "173b5097",
           "3000": "22454cf0"
-        }
+        },
+        "svgHash": "d05f1759"
       },
       "cr-belouizdad": {
         "slug": "cr-belouizdad",
@@ -146,7 +155,8 @@
           "700": "d684c909",
           "1500": "e2fed5cd",
           "3000": "8c42e1ea"
-        }
+        },
+        "svgHash": "98e39fff"
       },
       "es-setif": {
         "slug": "es-setif",
@@ -160,7 +170,8 @@
           "700": "1318b7b9",
           "1500": "272be5fa",
           "3000": "5b319c42"
-        }
+        },
+        "svgHash": "2fc62aa9"
       },
       "aso-chlef": {
         "slug": "aso-chlef",
@@ -174,7 +185,8 @@
           "700": "6c81c7aa",
           "1500": "60c45c90",
           "3000": "aa1b15ab"
-        }
+        },
+        "svgHash": "5c89e44d"
       },
       "usm-alger": {
         "slug": "usm-alger",
@@ -188,7 +200,8 @@
           "700": "62ba5064",
           "1500": "b0379d5e",
           "3000": "94aa1b8c"
-        }
+        },
+        "svgHash": "78128dc8"
       },
       "mb-rouissat": {
         "slug": "mb-rouissat",
@@ -202,7 +215,8 @@
           "700": "781e4154",
           "1500": "63bbd8db",
           "3000": "52af405e"
-        }
+        },
+        "svgHash": "a48a7172"
       },
       "usm-khenchela": {
         "slug": "usm-khenchela",
@@ -216,7 +230,8 @@
           "700": "bfb598b5",
           "1500": "621a01ec",
           "3000": "f767e281"
-        }
+        },
+        "svgHash": "3ca52bbf"
       },
       "cr-temouchent": {
         "slug": "cr-temouchent",
@@ -230,7 +245,8 @@
           "700": "58ed983c",
           "1500": "0c77585e",
           "3000": "e3544b58"
-        }
+        },
+        "svgHash": "83a8466d"
       },
       "js-el-biar": {
         "slug": "js-el-biar",
@@ -244,7 +260,8 @@
           "700": "9984f1a7",
           "1500": "14e3bb1e",
           "3000": "8568f393"
-        }
+        },
+        "svgHash": "6f114c19"
       },
       "us-biskra": {
         "slug": "us-biskra",
@@ -258,7 +275,8 @@
           "700": "e64042d2",
           "1500": "9bf3fec9",
           "3000": "851c1692"
-        }
+        },
+        "svgHash": "224aabd0"
       },
       "mc-el-bayadh": {
         "slug": "mc-el-bayadh",
@@ -272,7 +290,8 @@
           "700": "e7692be1",
           "1500": "3494c537",
           "3000": "3caca16a"
-        }
+        },
+        "svgHash": "342874f0"
       },
       "es-mostaganem": {
         "slug": "es-mostaganem",
@@ -286,7 +305,8 @@
           "700": "df9cd250",
           "1500": "ce53bd1f",
           "3000": "ebb8ef9a"
-        }
+        },
+        "svgHash": "af113f8e"
       },
       "paradou-ac": {
         "slug": "paradou-ac",
@@ -300,7 +320,8 @@
           "700": "e95888b8",
           "1500": "af6edde7",
           "3000": "57099f46"
-        }
+        },
+        "svgHash": "fa4ebae4"
       },
       "sc-bel-abbes": {
         "slug": "sc-bel-abbes",
@@ -314,7 +335,8 @@
           "700": "746428f2",
           "1500": "3bdb6865",
           "3000": "75168e42"
-        }
+        },
+        "svgHash": "960d675c"
       }
     }
   }

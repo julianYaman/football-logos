@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "faroe-islands",
     "iso2": "FO",
@@ -19,7 +19,8 @@
           "700": "864fda7f",
           "1500": "db12b8f5",
           "3000": "a0bbb312"
-        }
+        },
+        "svgHash": "ea4a7c22"
       }
     },
     "clubs": {

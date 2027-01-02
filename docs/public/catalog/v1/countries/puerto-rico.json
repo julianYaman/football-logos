@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "puerto-rico",
     "iso2": "PR",
@@ -19,7 +19,8 @@
           "700": "e55185a5",
           "1500": "662c9915",
           "3000": "51a49445"
-        }
+        },
+        "svgHash": "adc6b112"
       },
       "puerto-rico-national-team": {
         "slug": "puerto-rico-national-team",
@@ -32,7 +33,8 @@
           "700": "fc696b46",
           "1500": "e8d1f459",
           "3000": "6f1d0ee0"
-        }
+        },
+        "svgHash": "61a1f080"
       }
     },
     "clubs": {
@@ -48,7 +50,8 @@
           "700": "c70d8fd3",
           "1500": "9d47b7d2",
           "3000": "0b323611"
-        }
+        },
+        "svgHash": "0f91fada"
       },
       "metropolitan-fa": {
         "slug": "metropolitan-fa",
@@ -62,7 +65,8 @@
           "700": "5a07b7a6",
           "1500": "dcf1ddd0",
           "3000": "3a90f06f"
-        }
+        },
+        "svgHash": "b9153fa2"
       },
       "ponce-fc": {
         "slug": "ponce-fc",
@@ -76,7 +80,8 @@
           "700": "c4c7270a",
           "1500": "b79e166b",
           "3000": "f3db76d8"
-        }
+        },
+        "svgHash": "9f8dbe32"
       },
       "puerto-rico-surf-sc": {
         "slug": "puerto-rico-surf-sc",
@@ -90,7 +95,8 @@
           "700": "9f0b4be3",
           "1500": "7f57d0be",
           "3000": "f3864792"
-        }
+        },
+        "svgHash": "722552ad"
       },
       "caguas-sporting-fc": {
         "slug": "caguas-sporting-fc",
@@ -104,7 +110,8 @@
           "700": "c18a415c",
           "1500": "a26ce28a",
           "3000": "461e20e5"
-        }
+        },
+        "svgHash": "7e54f8e3"
       },
       "san-juan-fc": {
         "slug": "san-juan-fc",
@@ -118,7 +125,8 @@
           "700": "cc17adde",
           "1500": "21cc5a01",
           "3000": "aa675b87"
-        }
+        },
+        "svgHash": "373f7bbb"
       },
       "ds-edusoccer": {
         "slug": "ds-edusoccer",
@@ -132,7 +140,8 @@
           "700": "b4798078",
           "1500": "483d3270",
           "3000": "05161c0b"
-        }
+        },
+        "svgHash": "b0faab1a"
       },
       "ef-taurinos-de-cayey": {
         "slug": "ef-taurinos-de-cayey",
@@ -146,7 +155,8 @@
           "700": "90682986",
           "1500": "78f26e6f",
           "3000": "4515e0ad"
-        }
+        },
+        "svgHash": "b07771f1"
       },
       "guayama-fc": {
         "slug": "guayama-fc",
@@ -160,7 +170,8 @@
           "700": "e3088800",
           "1500": "48a86057",
           "3000": "f8867985"
-        }
+        },
+        "svgHash": "eaabfe6e"
       },
       "guaynabo-fc": {
         "slug": "guaynabo-fc",
@@ -174,7 +185,8 @@
           "700": "ea5338e3",
           "1500": "a636639d",
           "3000": "b27c5984"
-        }
+        },
+        "svgHash": "d64fd1cd"
       },
       "fc-mayaguez": {
         "slug": "fc-mayaguez",
@@ -188,7 +200,8 @@
           "700": "9cfe12e1",
           "1500": "9173ddd3",
           "3000": "05a47dcd"
-        }
+        },
+        "svgHash": "b5fa542d"
       }
     }
   }

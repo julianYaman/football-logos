@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "tanzania",
     "iso2": "TZ",
@@ -19,7 +19,8 @@
           "700": "f4eaf6b7",
           "1500": "11d2c8ec",
           "3000": "674aa09e"
-        }
+        },
+        "svgHash": "7eccf67a"
       },
       "tanzania-national-team": {
         "slug": "tanzania-national-team",
@@ -32,7 +33,8 @@
           "700": "dcacec20",
           "1500": "a69ad535",
           "3000": "192ee647"
-        }
+        },
+        "svgHash": "7a6d0986"
       }
     },
     "clubs": {
@@ -48,7 +50,8 @@
           "700": "0d95104d",
           "1500": "f3bd614e",
           "3000": "79be7e58"
-        }
+        },
+        "svgHash": "4434b124"
       },
       "simba-sc": {
         "slug": "simba-sc",
@@ -62,7 +65,8 @@
           "700": "2e99c137",
           "1500": "8deb0810",
           "3000": "704fbc6d"
-        }
+        },
+        "svgHash": "b511a37f"
       },
       "azam-fc": {
         "slug": "azam-fc",
@@ -76,7 +80,8 @@
           "700": "b83a0c1f",
           "1500": "c64a2900",
           "3000": "b0a9785e"
-        }
+        },
+        "svgHash": "4bd8d1c8"
       },
       "singida-black-stars": {
         "slug": "singida-black-stars",
@@ -90,7 +95,8 @@
           "700": "e73caffe",
           "1500": "c9968f2c",
           "3000": "f2226993"
-        }
+        },
+        "svgHash": "1e830969"
       },
       "tra-united": {
         "slug": "tra-united",
@@ -104,7 +110,8 @@
           "700": "a657b583",
           "1500": "7241d694",
           "3000": "f83ac1a1"
-        }
+        },
+        "svgHash": "ffedf39b"
       },
       "jkt-tanzania": {
         "slug": "jkt-tanzania",
@@ -118,7 +125,8 @@
           "700": "2c935f71",
           "1500": "27ecc30d",
           "3000": "ea05bdd4"
-        }
+        },
+        "svgHash": "f2bb6548"
       },
       "pamba-jiji": {
         "slug": "pamba-jiji",
@@ -132,7 +140,8 @@
           "700": "1f1eab23",
           "1500": "d80ffc6d",
           "3000": "c492a5e0"
-        }
+        },
+        "svgHash": "9612830b"
       },
       "coastal-union": {
         "slug": "coastal-union",
@@ -146,7 +155,8 @@
           "700": "3fe9b7f4",
           "1500": "a1d38ac2",
           "3000": "dba608f2"
-        }
+        },
+        "svgHash": "c63c7d36"
       },
       "dodoma-jiji": {
         "slug": "dodoma-jiji",
@@ -160,7 +170,8 @@
           "700": "47243b1f",
           "1500": "3edcf9f6",
           "3000": "4b5bc246"
-        }
+        },
+        "svgHash": "6ae9573d"
       },
       "namungo-fc": {
         "slug": "namungo-fc",
@@ -174,7 +185,8 @@
           "700": "51d4d12e",
           "1500": "2a35e708",
           "3000": "6c5755b1"
-        }
+        },
+        "svgHash": "84d37afb"
       },
       "mashujaa-fc": {
         "slug": "mashujaa-fc",
@@ -188,7 +200,8 @@
           "700": "28fdbdbf",
           "1500": "11afa7d0",
           "3000": "47b7c3d1"
-        }
+        },
+        "svgHash": "2fd607de"
       },
       "fountain-gate-fc": {
         "slug": "fountain-gate-fc",
@@ -202,7 +215,8 @@
           "700": "0961aaa8",
           "1500": "1932a3cf",
           "3000": "1b0e3870"
-        }
+        },
+        "svgHash": "24af76be"
       },
       "mbeya-city": {
         "slug": "mbeya-city",
@@ -216,7 +230,8 @@
           "700": "9f017271",
           "1500": "201189e0",
           "3000": "42da9da1"
-        }
+        },
+        "svgHash": "bff18758"
       },
       "geita-gold-fc": {
         "slug": "geita-gold-fc",
@@ -230,7 +245,8 @@
           "700": "56952f79",
           "1500": "8937ce59",
           "3000": "120e3e7e"
-        }
+        },
+        "svgHash": "f6057732"
       },
       "kagera-sugar-fc": {
         "slug": "kagera-sugar-fc",
@@ -244,7 +260,8 @@
           "700": "665eabae",
           "1500": "e6ddebba",
           "3000": "8d2b9516"
-        }
+        },
+        "svgHash": "32e9d5a6"
       },
       "polisi-tanzania-fc": {
         "slug": "polisi-tanzania-fc",
@@ -258,7 +275,8 @@
           "700": "40ffda29",
           "1500": "f83f9da4",
           "3000": "69367c3d"
-        }
+        },
+        "svgHash": "3ac81b36"
       },
       "tanzania-prisons": {
         "slug": "tanzania-prisons",
@@ -272,7 +290,8 @@
           "700": "81adb94a",
           "1500": "2540cf87",
           "3000": "6bfcb897"
-        }
+        },
+        "svgHash": "30e18103"
       },
       "mtibwa-sugar": {
         "slug": "mtibwa-sugar",
@@ -286,7 +305,8 @@
           "700": "6e51e3d8",
           "1500": "5ae19f5b",
           "3000": "0450be7d"
-        }
+        },
+        "svgHash": "5176be8c"
       },
       "kmc-fc": {
         "slug": "kmc-fc",
@@ -300,7 +320,8 @@
           "700": "ddffdc02",
           "1500": "5dc11804",
           "3000": "3f2dd199"
-        }
+        },
+        "svgHash": "c657e397"
       }
     }
   }

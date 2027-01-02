@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "india",
     "iso2": "IN",
@@ -19,7 +19,8 @@
           "700": "09e49309",
           "1500": "2d4a23a0",
           "3000": "42994e2c"
-        }
+        },
+        "svgHash": "f5bd6a26"
       },
       "i-league-2": {
         "slug": "i-league-2",
@@ -32,12 +33,14 @@
           "700": "afce1062",
           "1500": "01c55ac2",
           "3000": "1def6f0d"
-        }
+        },
+        "svgHash": "8966c143"
       },
       "india-national-team": {
         "slug": "india-national-team",
         "name": "India National Team",
-        "hash": "81575a29"
+        "hash": "81575a29",
+        "svgHash": "0406539b"
       }
     },
     "clubs": {
@@ -53,7 +56,8 @@
           "700": "d6861338",
           "1500": "0b5d7d77",
           "3000": "2c537cbf"
-        }
+        },
+        "svgHash": "94e34301"
       },
       "fc-goa": {
         "slug": "fc-goa",
@@ -67,7 +71,8 @@
           "700": "26c3f9bf",
           "1500": "1bf438c6",
           "3000": "a24abbc3"
-        }
+        },
+        "svgHash": "31eeb604"
       },
       "bengaluru-fc": {
         "slug": "bengaluru-fc",
@@ -81,7 +86,8 @@
           "700": "69ee8697",
           "1500": "83b33737",
           "3000": "7237ae5b"
-        }
+        },
+        "svgHash": "2290b232"
       },
       "northeast-united-fc": {
         "slug": "northeast-united-fc",
@@ -95,7 +101,8 @@
           "700": "9fa9a0ac",
           "1500": "17de809a",
           "3000": "f6034583"
-        }
+        },
+        "svgHash": "0cfd1a42"
       },
       "jamshedpur-fc": {
         "slug": "jamshedpur-fc",
@@ -109,7 +116,8 @@
           "700": "b14ad707",
           "1500": "1df431d3",
           "3000": "d9c9799d"
-        }
+        },
+        "svgHash": "304d1eef"
       },
       "mumbai-city-fc": {
         "slug": "mumbai-city-fc",
@@ -123,7 +131,8 @@
           "700": "a48843b7",
           "1500": "e36b6d49",
           "3000": "4274d066"
-        }
+        },
+        "svgHash": "9cbd3eae"
       },
       "odisha-fc": {
         "slug": "odisha-fc",
@@ -137,7 +146,8 @@
           "700": "4842b67a",
           "1500": "f51b62a3",
           "3000": "563a056a"
-        }
+        },
+        "svgHash": "b7c3a262"
       },
       "kerala-blasters-fc": {
         "slug": "kerala-blasters-fc",
@@ -151,7 +161,8 @@
           "700": "1a3b8830",
           "1500": "7068ca37",
           "3000": "af2f4b7b"
-        }
+        },
+        "svgHash": "fff64d0e"
       },
       "east-bengal-fc": {
         "slug": "east-bengal-fc",
@@ -165,7 +176,8 @@
           "700": "adf22495",
           "1500": "9ff1b734",
           "3000": "2ca3395d"
-        }
+        },
+        "svgHash": "630da8c7"
       },
       "punjab-fc": {
         "slug": "punjab-fc",
@@ -179,7 +191,8 @@
           "700": "77b8d8a3",
           "1500": "6ebe3440",
           "3000": "dead0636"
-        }
+        },
+        "svgHash": "4cdc818d"
       },
       "chennaiyin-fc": {
         "slug": "chennaiyin-fc",
@@ -193,7 +206,8 @@
           "700": "c9e99cf6",
           "1500": "794b0e04",
           "3000": "acbbf539"
-        }
+        },
+        "svgHash": "f0eec4dc"
       },
       "hyderabad-fc": {
         "slug": "hyderabad-fc",
@@ -207,7 +221,8 @@
           "700": "164cb95e",
           "1500": "e3ba02ab",
           "3000": "4d445085"
-        }
+        },
+        "svgHash": "79a89d37"
       },
       "mohammedan-sc": {
         "slug": "mohammedan-sc",
@@ -221,7 +236,8 @@
           "700": "b610aaf2",
           "1500": "b9b5b946",
           "3000": "c9a39054"
-        }
+        },
+        "svgHash": "6dbd1db1"
       },
       "inter-kashi": {
         "slug": "inter-kashi",
@@ -235,7 +251,8 @@
           "700": "382780de",
           "1500": "33a9928f",
           "3000": "fac4df62"
-        }
+        },
+        "svgHash": "5b8eb377"
       },
       "delhi-fc": {
         "slug": "delhi-fc",
@@ -249,7 +266,8 @@
           "700": "db873423",
           "1500": "4e6d4a8a",
           "3000": "196e614c"
-        }
+        },
+        "svgHash": "6d3954e4"
       },
       "fc-bengaluru-united": {
         "slug": "fc-bengaluru-united",
@@ -263,7 +281,8 @@
           "700": "667f20e4",
           "1500": "e5d74259",
           "3000": "7d7d90b2"
-        }
+        },
+        "svgHash": "f0a56268"
       },
       "united-sc": {
         "slug": "united-sc",
@@ -277,7 +296,8 @@
           "700": "063bd52c",
           "1500": "38962f58",
           "3000": "7021f4ff"
-        }
+        },
+        "svgHash": "a637cdd1"
       },
       "sporting-club-bengaluru": {
         "slug": "sporting-club-bengaluru",
@@ -291,7 +311,8 @@
           "700": "0077b239",
           "1500": "3f8d6085",
           "3000": "270fb728"
-        }
+        },
+        "svgHash": "1f44a7ed"
       },
       "sporting-clube-de-goa": {
         "slug": "sporting-clube-de-goa",
@@ -305,7 +326,8 @@
           "700": "941e2200",
           "1500": "d3997ff0",
           "3000": "57242d5d"
-        }
+        },
+        "svgHash": "382ea6c5"
       },
       "karbi-anglong-morning-star": {
         "slug": "karbi-anglong-morning-star",
@@ -319,7 +341,8 @@
           "700": "3941f7ab",
           "1500": "7be46370",
           "3000": "dacb6856"
-        }
+        },
+        "svgHash": "9267f71e"
       },
       "sudeva-delhi": {
         "slug": "sudeva-delhi",
@@ -333,7 +356,8 @@
           "700": "68769dd1",
           "1500": "fc160eac",
           "3000": "a63831da"
-        }
+        },
+        "svgHash": "10aa206d"
       },
       "myj-gmsc": {
         "slug": "myj-gmsc",
@@ -347,7 +371,8 @@
           "700": "d14853a7",
           "1500": "e3602dcd",
           "3000": "5231f4be"
-        }
+        },
+        "svgHash": "3813ad5e"
       },
       "neroca-fc": {
         "slug": "neroca-fc",
@@ -361,7 +386,8 @@
           "700": "7001b17a",
           "1500": "fc1452df",
           "3000": "911bc168"
-        }
+        },
+        "svgHash": "16bd9375"
       },
       "churchill-brothers": {
         "slug": "churchill-brothers",
@@ -375,7 +401,8 @@
           "700": "05c50ca5",
           "1500": "76c0b04e",
           "3000": "03066c14"
-        }
+        },
+        "svgHash": "231a7b35"
       }
     }
   }

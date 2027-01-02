@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "zanzibar",
     "iso2": "ZAN",
@@ -19,7 +19,8 @@
           "700": "a193bd0f",
           "1500": "d19460ae",
           "3000": "8680a9d8"
-        }
+        },
+        "svgHash": "2bcec20f"
       }
     },
     "clubs": {}

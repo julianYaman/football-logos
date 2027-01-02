@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "tunisia",
     "iso2": "TN",
@@ -19,7 +19,8 @@
           "700": "ba9b3bb7",
           "1500": "8dc832e2",
           "3000": "815ebb33"
-        }
+        },
+        "svgHash": "c1179e10"
       },
       "tunisia-national-team": {
         "slug": "tunisia-national-team",
@@ -32,7 +33,8 @@
           "700": "55eea647",
           "1500": "0ae62b2f",
           "3000": "dc839871"
-        }
+        },
+        "svgHash": "ebb363e7"
       }
     },
     "clubs": {
@@ -48,7 +50,8 @@
           "700": "278797b9",
           "1500": "54933a19",
           "3000": "9e64dbdc"
-        }
+        },
+        "svgHash": "6f926d9d"
       },
       "club-africain": {
         "slug": "club-africain",
@@ -62,7 +65,8 @@
           "700": "e8b68c81",
           "1500": "5a4df64a",
           "3000": "e8f54fdb"
-        }
+        },
+        "svgHash": "0e8f24d6"
       },
       "cs-sfaxien": {
         "slug": "cs-sfaxien",
@@ -76,7 +80,8 @@
           "700": "a0c20fc4",
           "1500": "08520852",
           "3000": "89849f7f"
-        }
+        },
+        "svgHash": "44003c64"
       },
       "esperance": {
         "slug": "esperance",
@@ -90,7 +95,8 @@
           "700": "38b2d1b2",
           "1500": "68632709",
           "3000": "19957601"
-        }
+        },
+        "svgHash": "8c2acea0"
       },
       "js-el-omrane": {
         "slug": "js-el-omrane",
@@ -104,7 +110,8 @@
           "700": "1f98a034",
           "1500": "82272b70",
           "3000": "0351f0c5"
-        }
+        },
+        "svgHash": "98da8a0c"
       },
       "etoile-du-sahel": {
         "slug": "etoile-du-sahel",
@@ -118,7 +125,8 @@
           "700": "c9a8f029",
           "1500": "d4612824",
           "3000": "01cb08c2"
-        }
+        },
+        "svgHash": "a45b63d5"
       },
       "olympique-de-beja": {
         "slug": "olympique-de-beja",
@@ -132,13 +140,15 @@
           "700": "2e8e6b1e",
           "1500": "52fbec37",
           "3000": "ca22107a"
-        }
+        },
+        "svgHash": "56ed4de7"
       },
       "us-monastir": {
         "slug": "us-monastir",
         "name": "Union Sportive Monastirienne",
         "hash": "6c3d2c2c",
-        "league": "ligue-1"
+        "league": "ligue-1",
+        "svgHash": "706e3f37"
       },
       "ca-bizertin": {
         "slug": "ca-bizertin",
@@ -152,7 +162,8 @@
           "700": "c10293f6",
           "1500": "65af1ffe",
           "3000": "37eb89b9"
-        }
+        },
+        "svgHash": "1f95793e"
       },
       "ben-guerdane": {
         "slug": "ben-guerdane",
@@ -166,7 +177,8 @@
           "700": "adbcf1bc",
           "1500": "9d4eb554",
           "3000": "d75def40"
-        }
+        },
+        "svgHash": "fb11ec14"
       },
       "etoile-metlaoui": {
         "slug": "etoile-metlaoui",
@@ -180,7 +192,8 @@
           "700": "0d371da2",
           "1500": "d4e57a3a",
           "3000": "328fa9b1"
-        }
+        },
+        "svgHash": "32746f2e"
       },
       "avenir-de-la-marsa": {
         "slug": "avenir-de-la-marsa",
@@ -194,7 +207,8 @@
           "700": "5dd4e1e5",
           "1500": "ce71b276",
           "3000": "a88bad87"
-        }
+        },
+        "svgHash": "55984a3e"
       },
       "zarzis": {
         "slug": "zarzis",
@@ -208,7 +222,8 @@
           "700": "752fbb3b",
           "1500": "8582cc03",
           "3000": "29460aba"
-        }
+        },
+        "svgHash": "0cc3cde2"
       },
       "ps-sakiet-eddaier": {
         "slug": "ps-sakiet-eddaier",
@@ -222,7 +237,8 @@
           "700": "2c5ac959",
           "1500": "a3e4269c",
           "3000": "0fcc9961"
-        }
+        },
+        "svgHash": "48fbaeae"
       },
       "es-hammam-sousse": {
         "slug": "es-hammam-sousse",
@@ -236,7 +252,8 @@
           "700": "0f8f1e5c",
           "1500": "197657dc",
           "3000": "d8b2796e"
-        }
+        },
+        "svgHash": "801fd443"
       },
       "cs-hammam-lif": {
         "slug": "cs-hammam-lif",
@@ -250,7 +267,8 @@
           "700": "115ab6fe",
           "1500": "aa98d36b",
           "3000": "c2a6b532"
-        }
+        },
+        "svgHash": "6279df30"
       },
       "as-gabes": {
         "slug": "as-gabes",
@@ -264,7 +282,8 @@
           "700": "bfdde639",
           "1500": "dceba1fa",
           "3000": "3148eb22"
-        }
+        },
+        "svgHash": "ae2a1f01"
       },
       "js-kairouanaise": {
         "slug": "js-kairouanaise",
@@ -278,7 +297,8 @@
           "700": "f166f5fb",
           "1500": "d5c40801",
           "3000": "e5240f20"
-        }
+        },
+        "svgHash": "638e2a7c"
       },
       "as-soliman": {
         "slug": "as-soliman",
@@ -292,7 +312,8 @@
           "700": "57448f6f",
           "1500": "6d9ab2e3",
           "3000": "bbfa490d"
-        }
+        },
+        "svgHash": "ebeaab51"
       },
       "us-tataouine": {
         "slug": "us-tataouine",
@@ -306,7 +327,8 @@
           "700": "092d8eb2",
           "1500": "a4c460b0",
           "3000": "b858286d"
-        }
+        },
+        "svgHash": "39192897"
       }
     }
   }

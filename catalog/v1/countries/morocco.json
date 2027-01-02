@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "morocco",
     "iso2": "MA",
@@ -11,7 +11,8 @@
         "slug": "botola-pro",
         "name": "Botola Pro",
         "hash": "b4277f0c",
-        "code": "MA"
+        "code": "MA",
+        "svgHash": "47bbd3ea"
       },
       "morocco-national-team": {
         "slug": "morocco-national-team",
@@ -24,7 +25,8 @@
           "700": "9f36aa1b",
           "1500": "219ca75f",
           "3000": "97cc78d9"
-        }
+        },
+        "svgHash": "f32b74c9"
       }
     },
     "clubs": {
@@ -40,7 +42,8 @@
           "700": "c8979910",
           "1500": "9c5c1dee",
           "3000": "999cb49b"
-        }
+        },
+        "svgHash": "dc72725a"
       },
       "rs-berkane": {
         "slug": "rs-berkane",
@@ -54,7 +57,8 @@
           "700": "0ac78817",
           "1500": "fd6e0977",
           "3000": "b4c8522a"
-        }
+        },
+        "svgHash": "4e8b6eb9"
       },
       "as-far": {
         "slug": "as-far",
@@ -68,7 +72,8 @@
           "700": "9e21c90d",
           "1500": "5362ee4c",
           "3000": "9bbc0bcb"
-        }
+        },
+        "svgHash": "e6865a40"
       },
       "maghreb-of-fez": {
         "slug": "maghreb-of-fez",
@@ -82,7 +87,8 @@
           "700": "c5ebf8e3",
           "1500": "428657b6",
           "3000": "40746773"
-        }
+        },
+        "svgHash": "eb0dc9ac"
       },
       "raja-ca": {
         "slug": "raja-ca",
@@ -96,7 +102,8 @@
           "700": "69331a94",
           "1500": "ba14aabe",
           "3000": "c5ff5621"
-        }
+        },
+        "svgHash": "790bf26b"
       },
       "cod-meknes": {
         "slug": "cod-meknes",
@@ -110,7 +117,8 @@
           "700": "0a03aa8e",
           "1500": "c426f303",
           "3000": "7df41cab"
-        }
+        },
+        "svgHash": "ba360841"
       },
       "uts-rabat": {
         "slug": "uts-rabat",
@@ -124,7 +132,8 @@
           "700": "64ec52c7",
           "1500": "f1cf445b",
           "3000": "ff5249c5"
-        }
+        },
+        "svgHash": "3e80f092"
       },
       "fus-rabat": {
         "slug": "fus-rabat",
@@ -138,7 +147,8 @@
           "700": "0887aa0a",
           "1500": "7968471e",
           "3000": "b9aae882"
-        }
+        },
+        "svgHash": "cbb853df"
       },
       "hassania-agadir": {
         "slug": "hassania-agadir",
@@ -152,7 +162,8 @@
           "700": "2cfca3fb",
           "1500": "fc71e44b",
           "3000": "48a9de17"
-        }
+        },
+        "svgHash": "78f0596d"
       },
       "ir-tanger": {
         "slug": "ir-tanger",
@@ -166,7 +177,8 @@
           "700": "5bc60de1",
           "1500": "ba2e8bfb",
           "3000": "6d1af7cc"
-        }
+        },
+        "svgHash": "355bf2be"
       },
       "dh-jadida": {
         "slug": "dh-jadida",
@@ -180,7 +192,8 @@
           "700": "1b274fcf",
           "1500": "2b3dbbcd",
           "3000": "c5903447"
-        }
+        },
+        "svgHash": "2d6ab77e"
       },
       "rca-zemamra": {
         "slug": "rca-zemamra",
@@ -194,7 +207,8 @@
           "700": "8d8fed00",
           "1500": "7a883e86",
           "3000": "752058d5"
-        }
+        },
+        "svgHash": "662dc7ff"
       },
       "kac-marrakech": {
         "slug": "kac-marrakech",
@@ -208,7 +222,8 @@
           "700": "93b89bd9",
           "1500": "b1f2b06a",
           "3000": "5f67d2dd"
-        }
+        },
+        "svgHash": "a4358211"
       },
       "moghreb-tetouan": {
         "slug": "moghreb-tetouan",
@@ -222,7 +237,8 @@
           "700": "f4112476",
           "1500": "483ee3f2",
           "3000": "093a6893"
-        }
+        },
+        "svgHash": "0f7a5203"
       },
       "us-amal-tiznit": {
         "slug": "us-amal-tiznit",
@@ -236,7 +252,8 @@
           "700": "743b65df",
           "1500": "86c51b47",
           "3000": "d0e832a9"
-        }
+        },
+        "svgHash": "2aa490b4"
       },
       "widad-temara": {
         "slug": "widad-temara",
@@ -250,7 +267,8 @@
           "700": "4606ce7e",
           "1500": "c237af19",
           "3000": "f57e9784"
-        }
+        },
+        "svgHash": "96887426"
       },
       "olympique-dcheira": {
         "slug": "olympique-dcheira",
@@ -264,7 +282,8 @@
           "700": "71ff2d7d",
           "1500": "4620562f",
           "3000": "78757e93"
-        }
+        },
+        "svgHash": "bc1da4ac"
       },
       "olympic-club-safi": {
         "slug": "olympic-club-safi",
@@ -278,7 +297,8 @@
           "700": "3d58d54e",
           "1500": "63df01bb",
           "3000": "a8e07b91"
-        }
+        },
+        "svgHash": "9010ceea"
       },
       "union-yacoub-el-mansour": {
         "slug": "union-yacoub-el-mansour",
@@ -292,7 +312,8 @@
           "700": "7eae0f65",
           "1500": "952f12dc",
           "3000": "1c4bcf19"
-        }
+        },
+        "svgHash": "6577a8df"
       }
     }
   }

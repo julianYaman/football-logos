@@ -69,7 +69,7 @@ export function resolveFootballLogo(
       },
       catalog,
       input,
-      club.sizes,
+      club,
     );
   }
 
@@ -94,10 +94,7 @@ export function getFootballLogoUrl(
   input: LookupInput & { assetBase?: string },
   catalog: Catalog,
 ): string {
-  const record = resolveFootballLogo(input, catalog);
-  return input.assetBase
-    ? assetUrl(record, catalog, input, input.assetBase)
-    : record.url;
+  return resolveFootballLogo(input, catalog).url;
 }
 
 export function listCountries(catalog: Catalog) {
@@ -187,34 +184,35 @@ export function findCountry(
   return findCountryMatch(countryInput, catalog)?.country;
 }
 
-function assetUrl(
-  record: Pick<ResolvedLogo, "country" | "slug" | "hash">,
-  catalog: Catalog,
-  input: LookupInput,
-  assetBase?: string,
-): string {
-  const base = assetBase ?? catalog.assetBase ?? DEFAULT_ASSET_BASE;
-  const size = input.sourceSize ?? catalog.defaultSize ?? CDN_SIZE;
-  const suffix = input.variant ? `--${input.variant.style}` : "";
-  return `${base}/${record.country}/${size}x${size}/${record.slug}${suffix}.${record.hash}.png`;
-}
-
 function withUrl(
   record: Omit<ResolvedLogo, "url">,
   catalog: Catalog,
-  input: LookupInput,
-  sizes: LeagueRecord["sizes"],
+  input: LookupInput & { assetBase?: string },
+  source: Pick<LeagueRecord, "hash" | "sizes" | "svgHash">,
 ): ResolvedLogo {
-  const size = input.sourceSize ?? CDN_SIZE;
-  const variant = input.variant;
-  const hash = variant
-    ? variant.pagePath === record.pagePath && (size === CDN_SIZE ? variant.hash : variant.sizes?.[size])
-    : size === CDN_SIZE ? record.hash : sizes?.[size];
-  if (!hash) {
-    throw new LogoResolveError("NOT_FOUND", `No ${size}px ${variant?.style ?? "original"} PNG for ${record.pagePath}`);
+  const { variant } = input;
+  if (variant && variant.pagePath !== record.pagePath) {
+    throw new LogoResolveError("NOT_FOUND", `Invalid variant for ${record.pagePath}`);
   }
-  const selected = { ...record, hash };
-  return { ...selected, url: assetUrl(selected, catalog, input) };
+  const asset = variant ?? source;
+  const slug = variant ? `${record.slug}--${variant.style}` : record.slug;
+  const size = input.sourceSize ?? CDN_SIZE;
+  const pngHash = size === CDN_SIZE ? asset.hash : asset.sizes?.[size];
+  if (!pngHash && !asset.svgHash) {
+    throw new LogoResolveError("NOT_FOUND", `No ${size}px PNG for ${record.pagePath}`);
+  }
+  const base = input.assetBase ?? catalog.assetBase ?? DEFAULT_ASSET_BASE;
+  const dimension = pngHash ? size : CDN_SIZE;
+  const hash = pngHash || asset.hash;
+  const png = `${base}/${record.country}/${dimension}x${dimension}/${slug}.${hash}.png`;
+  if (!asset.svgHash) return { ...record, hash, url: png };
+
+  return {
+    ...record,
+    hash: asset.svgHash,
+    url: `${input.assetBase ?? "https://images.football-logos.cc"}/${record.country}/${slug}.${asset.svgHash}.svg`,
+    fallbackUrl: png,
+  };
 }
 
 function leagueLogo(
@@ -236,7 +234,7 @@ function leagueLogo(
     },
     catalog,
     input,
-    league.sizes,
+    league,
   );
 }
 

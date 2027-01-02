@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "bangladesh",
     "iso2": "BD",
@@ -19,7 +19,8 @@
           "700": "3fb3b7cf",
           "1500": "53881434",
           "3000": "034cd917"
-        }
+        },
+        "svgHash": "26499315"
       },
       "bangladesh-national-team": {
         "slug": "bangladesh-national-team",
@@ -32,7 +33,8 @@
           "700": "c44fc7ff",
           "1500": "76c0555d",
           "3000": "5bee96d5"
-        }
+        },
+        "svgHash": "1a984265"
       }
     },
     "clubs": {
@@ -48,7 +50,8 @@
           "700": "b4f2e137",
           "1500": "5f6a8ea2",
           "3000": "7e75561b"
-        }
+        },
+        "svgHash": "bfc9101d"
       },
       "mohammedan-sc": {
         "slug": "mohammedan-sc",
@@ -62,7 +65,8 @@
           "700": "946eebcb",
           "1500": "a4cd4f27",
           "3000": "5501c904"
-        }
+        },
+        "svgHash": "c7bf2b24"
       },
       "abahani-limited": {
         "slug": "abahani-limited",
@@ -76,7 +80,8 @@
           "700": "345fb3e8",
           "1500": "c0b5342c",
           "3000": "f4b67c6d"
-        }
+        },
+        "svgHash": "45bbc24d"
       },
       "arambagh-ks": {
         "slug": "arambagh-ks",
@@ -90,7 +95,8 @@
           "700": "7b455533",
           "1500": "6d25823f",
           "3000": "ff8fb463"
-        }
+        },
+        "svgHash": "edf59763"
       },
       "rahmatganj-mfs": {
         "slug": "rahmatganj-mfs",
@@ -104,7 +110,8 @@
           "700": "09c9badc",
           "1500": "2e0b9f7e",
           "3000": "a521262b"
-        }
+        },
+        "svgHash": "97606e0d"
       },
       "fakirerpool-ymc": {
         "slug": "fakirerpool-ymc",
@@ -118,7 +125,8 @@
           "700": "321512bf",
           "1500": "8aed4cc2",
           "3000": "7a1f3c8b"
-        }
+        },
+        "svgHash": "f4f721a1"
       },
       "bangladesh-police-fc": {
         "slug": "bangladesh-police-fc",
@@ -132,7 +140,8 @@
           "700": "055fb3cf",
           "1500": "8c9cc236",
           "3000": "dc840148"
-        }
+        },
+        "svgHash": "19c59edf"
       },
       "bashundhara-kings": {
         "slug": "bashundhara-kings",
@@ -146,7 +155,8 @@
           "700": "3fde8be0",
           "1500": "4c7a700b",
           "3000": "43c89276"
-        }
+        },
+        "svgHash": "2436168f"
       },
       "dhaka-wanderers": {
         "slug": "dhaka-wanderers",
@@ -160,7 +170,8 @@
           "700": "021bac56",
           "1500": "7cfb3397",
           "3000": "8115087d"
-        }
+        },
+        "svgHash": "14f3fc48"
       },
       "fortis-fc": {
         "slug": "fortis-fc",
@@ -174,7 +185,8 @@
           "700": "6a0aaaa6",
           "1500": "90de943e",
           "3000": "9018a63b"
-        }
+        },
+        "svgHash": "20dfff29"
       },
       "pwd-sports-club": {
         "slug": "pwd-sports-club",
@@ -188,7 +200,8 @@
           "700": "5ef330c4",
           "1500": "72c8d307",
           "3000": "84355397"
-        }
+        },
+        "svgHash": "81ad0088"
       },
       "chattogram-city-fc": {
         "slug": "chattogram-city-fc",
@@ -202,7 +215,8 @@
           "700": "266d7e99",
           "1500": "ed96f955",
           "3000": "ef970d0a"
-        }
+        },
+        "svgHash": "fa031885"
       },
       "city-club-dhaka": {
         "slug": "city-club-dhaka",
@@ -216,7 +230,8 @@
           "700": "c48944f7",
           "1500": "72da04db",
           "3000": "819b31ad"
-        }
+        },
+        "svgHash": "4c04680c"
       }
     }
   }

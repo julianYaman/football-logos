@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "curacao",
     "iso2": "CW",
@@ -19,7 +19,8 @@
           "700": "e9edccb9",
           "1500": "2798e991",
           "3000": "5c1237d0"
-        }
+        },
+        "svgHash": "793db2d2"
       }
     },
     "clubs": {
@@ -35,7 +36,8 @@
           "700": "fe100e29",
           "1500": "ea7e10b3",
           "3000": "cf0fe8d9"
-        }
+        },
+        "svgHash": "3b4ec82a"
       },
       "crksv-jong-holland": {
         "slug": "crksv-jong-holland",
@@ -49,7 +51,8 @@
           "700": "6a18d628",
           "1500": "1378132b",
           "3000": "38dc8aa1"
-        }
+        },
+        "svgHash": "a0a27c69"
       }
     }
   }

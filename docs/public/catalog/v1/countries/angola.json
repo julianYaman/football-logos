@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "angola",
     "iso2": "AO",
@@ -19,7 +19,8 @@
           "700": "46939cb8",
           "1500": "24586593",
           "3000": "c9129217"
-        }
+        },
+        "svgHash": "754110d0"
       }
     },
     "clubs": {
@@ -35,7 +36,8 @@
           "700": "a64abac8",
           "1500": "c7e557af",
           "3000": "d76e9d3f"
-        }
+        },
+        "svgHash": "d3e634df"
       },
       "primeiro-de-agosto": {
         "slug": "primeiro-de-agosto",
@@ -49,7 +51,8 @@
           "700": "7429ef6b",
           "1500": "5d6ed187",
           "3000": "12d5c2f7"
-        }
+        },
+        "svgHash": "fc947e5f"
       }
     }
   }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "kurdistan",
     "iso2": "KUR",
@@ -19,7 +19,8 @@
           "700": "816b8a8e",
           "1500": "19a4e580",
           "3000": "43378ac9"
-        }
+        },
+        "svgHash": "ab83198e"
       }
     },
     "clubs": {}

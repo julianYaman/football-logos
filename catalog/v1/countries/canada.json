@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "canada",
     "iso2": "CA",
@@ -19,7 +19,8 @@
           "700": "72076b5f",
           "1500": "d8802d74",
           "3000": "32fd4ba4"
-        }
+        },
+        "svgHash": "397e9569"
       },
       "canada-national-team": {
         "slug": "canada-national-team",
@@ -32,7 +33,8 @@
           "700": "05214b96",
           "1500": "59961a8a",
           "3000": "dd14725b"
-        }
+        },
+        "svgHash": "a04a75af"
       }
     },
     "clubs": {
@@ -48,7 +50,8 @@
           "700": "545033a5",
           "1500": "d1cc1cec",
           "3000": "bf7cb894"
-        }
+        },
+        "svgHash": "88bdb9dc"
       },
       "atletico-ottawa": {
         "slug": "atletico-ottawa",
@@ -62,7 +65,8 @@
           "700": "a5f3fa74",
           "1500": "55618a5d",
           "3000": "a91a1d87"
-        }
+        },
+        "svgHash": "99e9fc6a"
       },
       "cavalry": {
         "slug": "cavalry",
@@ -76,7 +80,8 @@
           "700": "40f0d3a9",
           "1500": "3402930c",
           "3000": "5696d093"
-        }
+        },
+        "svgHash": "174f1d0e"
       },
       "hfx-wanderers": {
         "slug": "hfx-wanderers",
@@ -90,7 +95,8 @@
           "700": "14e06935",
           "1500": "22a507bb",
           "3000": "6b0baca9"
-        }
+        },
+        "svgHash": "daa2d57b"
       },
       "pacific": {
         "slug": "pacific",
@@ -104,7 +110,8 @@
           "700": "86b6ee12",
           "1500": "72557c97",
           "3000": "8394ac73"
-        }
+        },
+        "svgHash": "d0af0b5c"
       },
       "vancouver-fc": {
         "slug": "vancouver-fc",
@@ -118,7 +125,8 @@
           "700": "3677b9c2",
           "1500": "ad14f77e",
           "3000": "7632bc43"
-        }
+        },
+        "svgHash": "f3804b81"
       },
       "fc-supra-du-quebec": {
         "slug": "fc-supra-du-quebec",
@@ -132,7 +140,8 @@
           "700": "483386fa",
           "1500": "96acf54c",
           "3000": "a002cb64"
-        }
+        },
+        "svgHash": "64301991"
       },
       "inter-toronto-fc": {
         "slug": "inter-toronto-fc",
@@ -146,7 +155,8 @@
           "700": "ddee78c4",
           "1500": "e8757cef",
           "3000": "e4469805"
-        }
+        },
+        "svgHash": "538a4048"
       },
       "york-united": {
         "slug": "york-united",
@@ -160,7 +170,8 @@
           "700": "1cfdc74a",
           "1500": "94d279e8",
           "3000": "13c84580"
-        }
+        },
+        "svgHash": "23df8590"
       },
       "valour": {
         "slug": "valour",
@@ -174,7 +185,8 @@
           "700": "30a3a2d2",
           "1500": "1ce2d476",
           "3000": "1255b3e3"
-        }
+        },
+        "svgHash": "995d1db9"
       },
       "calgary-wild-fc": {
         "slug": "calgary-wild-fc",
@@ -188,7 +200,8 @@
           "700": "9201375d",
           "1500": "9174332a",
           "3000": "c27e6f78"
-        }
+        },
+        "svgHash": "60022c3d"
       },
       "halifax-tides-fc": {
         "slug": "halifax-tides-fc",
@@ -202,7 +215,8 @@
           "700": "bc83e929",
           "1500": "09b8f246",
           "3000": "4d161eea"
-        }
+        },
+        "svgHash": "30dcfcec"
       },
       "montreal-roses-fc": {
         "slug": "montreal-roses-fc",
@@ -216,7 +230,8 @@
           "700": "5bf282fd",
           "1500": "1e77c92a",
           "3000": "79381966"
-        }
+        },
+        "svgHash": "43e71448"
       },
       "vancouver-rise-fc": {
         "slug": "vancouver-rise-fc",
@@ -230,7 +245,8 @@
           "700": "00446315",
           "1500": "5c1be4dd",
           "3000": "3e5b5015"
-        }
+        },
+        "svgHash": "38f990e3"
       }
     }
   }

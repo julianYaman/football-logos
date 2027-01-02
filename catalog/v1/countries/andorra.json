@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "andorra",
     "iso2": "AD",
@@ -19,7 +19,8 @@
           "700": "8ca6e05b",
           "1500": "a6b33475",
           "3000": "473afa0f"
-        }
+        },
+        "svgHash": "69775ef5"
       }
     },
     "clubs": {
@@ -47,7 +48,8 @@
           "700": "75c2d932",
           "1500": "088e6865",
           "3000": "cbffdca5"
-        }
+        },
+        "svgHash": "a213cb60"
       },
       "fc-santa-coloma": {
         "slug": "fc-santa-coloma",
@@ -61,7 +63,8 @@
           "700": "dfc52265",
           "1500": "3851efec",
           "3000": "8185664a"
-        }
+        },
+        "svgHash": "849ab90f"
       },
       "inter-escaldes": {
         "slug": "inter-escaldes",
@@ -75,7 +78,8 @@
           "700": "eadeced8",
           "1500": "f6492059",
           "3000": "003aeea0"
-        }
+        },
+        "svgHash": "ea333a87"
       },
       "ordino": {
         "slug": "ordino",
@@ -89,7 +93,8 @@
           "700": "136ea4f5",
           "1500": "61cd1c69",
           "3000": "5142c07b"
-        }
+        },
+        "svgHash": "86c66b05"
       },
       "penya-encarnada": {
         "slug": "penya-encarnada",
@@ -115,7 +120,8 @@
           "700": "fe078471",
           "1500": "6bda03e9",
           "3000": "400f4c8a"
-        }
+        },
+        "svgHash": "b9194277"
       },
       "ue-santa-coloma": {
         "slug": "ue-santa-coloma",
@@ -129,7 +135,8 @@
           "700": "55badd1d",
           "1500": "aa2786eb",
           "3000": "7843f426"
-        }
+        },
+        "svgHash": "7c538d46"
       },
       "fc-pas-de-la-casa": {
         "slug": "fc-pas-de-la-casa",
@@ -143,7 +150,8 @@
           "700": "5ebfa4b0",
           "1500": "f78c7234",
           "3000": "f4f02920"
-        }
+        },
+        "svgHash": "84fff5cb"
       },
       "cf-esperanca-d-andorra": {
         "slug": "cf-esperanca-d-andorra",
@@ -157,7 +165,8 @@
           "700": "73fe4eb6",
           "1500": "25b95f58",
           "3000": "771d75f4"
-        }
+        },
+        "svgHash": "55d8b70d"
       }
     }
   }

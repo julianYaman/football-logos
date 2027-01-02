@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "scotland",
     "iso2": "SCO",
@@ -19,7 +19,8 @@
           "700": "b3d4bdfb",
           "1500": "8b306aff",
           "3000": "025cb677"
-        }
+        },
+        "svgHash": "ffd96862"
       },
       "scottish-championship": {
         "slug": "scottish-championship",
@@ -32,7 +33,8 @@
           "700": "aa3079fe",
           "1500": "bef0bde8",
           "3000": "54eb1bc7"
-        }
+        },
+        "svgHash": "3450b9e6"
       },
       "scottish-league-one": {
         "slug": "scottish-league-one",
@@ -45,7 +47,8 @@
           "700": "ce3ff438",
           "1500": "5a0faf86",
           "3000": "23eae8bf"
-        }
+        },
+        "svgHash": "d3617362"
       },
       "scottish-league-two": {
         "slug": "scottish-league-two",
@@ -58,7 +61,8 @@
           "700": "de22c51e",
           "1500": "c90c92ca",
           "3000": "e7c81756"
-        }
+        },
+        "svgHash": "8c83997c"
       },
       "scotland-national-team": {
         "slug": "scotland-national-team",
@@ -71,7 +75,8 @@
           "700": "3b539c7f",
           "1500": "34c985b6",
           "3000": "61c38f82"
-        }
+        },
+        "svgHash": "cd410c23"
       },
       "scottish-football-association": {
         "slug": "scottish-football-association",
@@ -84,7 +89,8 @@
           "700": "2a0eb1d7",
           "1500": "0a9da2e4",
           "3000": "8af7c2aa"
-        }
+        },
+        "svgHash": "5b7b4dc2"
       }
     },
     "clubs": {
@@ -100,7 +106,8 @@
           "700": "fd08309e",
           "1500": "66db57b5",
           "3000": "1ea66c3e"
-        }
+        },
+        "svgHash": "a6eb3daf"
       },
       "rangers": {
         "slug": "rangers",
@@ -114,7 +121,8 @@
           "700": "d9d63b89",
           "1500": "98a4dd3f",
           "3000": "2057fe8d"
-        }
+        },
+        "svgHash": "4ec9c165"
       },
       "hibernian": {
         "slug": "hibernian",
@@ -128,7 +136,8 @@
           "700": "627cde68",
           "1500": "bcf22251",
           "3000": "c9d66e98"
-        }
+        },
+        "svgHash": "66183fd3"
       },
       "dundee-united": {
         "slug": "dundee-united",
@@ -142,7 +151,8 @@
           "700": "05a8c41b",
           "1500": "0d12b5e7",
           "3000": "f2e90560"
-        }
+        },
+        "svgHash": "e796e18f"
       },
       "aberdeen": {
         "slug": "aberdeen",
@@ -156,7 +166,8 @@
           "700": "05106814",
           "1500": "b8af02b2",
           "3000": "6def1647"
-        }
+        },
+        "svgHash": "ee933ff8"
       },
       "st-mirren": {
         "slug": "st-mirren",
@@ -170,7 +181,8 @@
           "700": "8134a511",
           "1500": "61eff02d",
           "3000": "58922ba1"
-        }
+        },
+        "svgHash": "dbe93358"
       },
       "hearts": {
         "slug": "hearts",
@@ -184,7 +196,8 @@
           "700": "3655c990",
           "1500": "59115ecc",
           "3000": "0d27f898"
-        }
+        },
+        "svgHash": "7bf1b733"
       },
       "motherwell": {
         "slug": "motherwell",
@@ -198,7 +211,8 @@
           "700": "e3c9a59c",
           "1500": "e8d3e850",
           "3000": "a547dd0b"
-        }
+        },
+        "svgHash": "589b0dae"
       },
       "kilmarnock": {
         "slug": "kilmarnock",
@@ -212,7 +226,8 @@
           "700": "fe2a8cc9",
           "1500": "4b1a2275",
           "3000": "dfaee491"
-        }
+        },
+        "svgHash": "ad570069"
       },
       "dundee": {
         "slug": "dundee",
@@ -226,7 +241,8 @@
           "700": "80ce5385",
           "1500": "b5099843",
           "3000": "af3ea154"
-        }
+        },
+        "svgHash": "5aea86af"
       },
       "st-johnstone": {
         "slug": "st-johnstone",
@@ -240,7 +256,8 @@
           "700": "a742b23c",
           "1500": "a8a79eb0",
           "3000": "b1496f6a"
-        }
+        },
+        "svgHash": "ee56d6ef"
       },
       "falkirk": {
         "slug": "falkirk",
@@ -254,7 +271,8 @@
           "700": "212448ba",
           "1500": "f986a901",
           "3000": "13078359"
-        }
+        },
+        "svgHash": "bf9f8d98"
       },
       "livingston": {
         "slug": "livingston",
@@ -268,7 +286,8 @@
           "700": "956f99fe",
           "1500": "a9c6437d",
           "3000": "5c20ca68"
-        }
+        },
+        "svgHash": "20a26487"
       },
       "arbroath": {
         "slug": "arbroath",
@@ -282,7 +301,8 @@
           "700": "eefd371c",
           "1500": "ed32a36c",
           "3000": "62523a41"
-        }
+        },
+        "svgHash": "3b84e6d7"
       },
       "ayr": {
         "slug": "ayr",
@@ -296,7 +316,8 @@
           "700": "26a6cdbf",
           "1500": "a46c8633",
           "3000": "b61f3f43"
-        }
+        },
+        "svgHash": "b026973e"
       },
       "dunfermline": {
         "slug": "dunfermline",
@@ -310,7 +331,8 @@
           "700": "b161df2d",
           "1500": "ccdf37d5",
           "3000": "0c5608ab"
-        }
+        },
+        "svgHash": "9d2c61f6"
       },
       "inverness": {
         "slug": "inverness",
@@ -324,7 +346,8 @@
           "700": "3df3d313",
           "1500": "0408080e",
           "3000": "a96b3736"
-        }
+        },
+        "svgHash": "5e495beb"
       },
       "morton": {
         "slug": "morton",
@@ -338,7 +361,8 @@
           "700": "ed67814b",
           "1500": "7649c4a8",
           "3000": "e672b5a9"
-        }
+        },
+        "svgHash": "47f87a1d"
       },
       "partick": {
         "slug": "partick",
@@ -352,7 +376,8 @@
           "700": "7d290692",
           "1500": "725f2d2a",
           "3000": "f54cc9a4"
-        }
+        },
+        "svgHash": "2d5ae441"
       },
       "queen-s-park": {
         "slug": "queen-s-park",
@@ -366,7 +391,8 @@
           "700": "fb31d098",
           "1500": "f27b3119",
           "3000": "bc409b2e"
-        }
+        },
+        "svgHash": "3e3e784f"
       },
       "raith": {
         "slug": "raith",
@@ -380,7 +406,8 @@
           "700": "a66e4d0c",
           "1500": "13c19b68",
           "3000": "c851492c"
-        }
+        },
+        "svgHash": "a6471d32"
       },
       "stenhousemuir": {
         "slug": "stenhousemuir",
@@ -394,7 +421,8 @@
           "700": "5c74c3e5",
           "1500": "91afb4c6",
           "3000": "70545922"
-        }
+        },
+        "svgHash": "3d038e7b"
       },
       "ross-county": {
         "slug": "ross-county",
@@ -408,7 +436,8 @@
           "700": "e9c43374",
           "1500": "415a2a93",
           "3000": "01b7aa86"
-        }
+        },
+        "svgHash": "687fddee"
       },
       "airdrieonians": {
         "slug": "airdrieonians",
@@ -422,7 +451,8 @@
           "700": "ec9c3a59",
           "1500": "b961b00e",
           "3000": "f57b510b"
-        }
+        },
+        "svgHash": "6dc57ac8"
       },
       "alloa-athletic": {
         "slug": "alloa-athletic",
@@ -436,7 +466,8 @@
           "700": "1339e060",
           "1500": "6be817f1",
           "3000": "fd7fe703"
-        }
+        },
+        "svgHash": "fd62a326"
       },
       "cove-rangers": {
         "slug": "cove-rangers",
@@ -450,7 +481,8 @@
           "700": "9c31b7d7",
           "1500": "e2dd7c35",
           "3000": "a4b00ce1"
-        }
+        },
+        "svgHash": "0248c06a"
       },
       "east-kilbride": {
         "slug": "east-kilbride",
@@ -464,7 +496,8 @@
           "700": "b76bdcb9",
           "1500": "d35d98dd",
           "3000": "fe497ed2"
-        }
+        },
+        "svgHash": "ef74165f"
       },
       "east-fife": {
         "slug": "east-fife",
@@ -478,7 +511,8 @@
           "700": "9f44c859",
           "1500": "d9e445a8",
           "3000": "95b9cdf3"
-        }
+        },
+        "svgHash": "934bb1ae"
       },
       "hamilton": {
         "slug": "hamilton",
@@ -492,7 +526,8 @@
           "700": "1772f51b",
           "1500": "a9ddc9da",
           "3000": "ca29dd68"
-        }
+        },
+        "svgHash": "66d91c9d"
       },
       "montrose": {
         "slug": "montrose",
@@ -506,7 +541,8 @@
           "700": "e1965070",
           "1500": "77ecd903",
           "3000": "38c09a15"
-        }
+        },
+        "svgHash": "39961459"
       },
       "peterhead": {
         "slug": "peterhead",
@@ -520,7 +556,8 @@
           "700": "e0a3505e",
           "1500": "634b74db",
           "3000": "c9435890"
-        }
+        },
+        "svgHash": "cb4e0b06"
       },
       "queen-of-the-south": {
         "slug": "queen-of-the-south",
@@ -534,7 +571,8 @@
           "700": "3487cd77",
           "1500": "9df8c4c8",
           "3000": "cfe05e53"
-        }
+        },
+        "svgHash": "cd3bcca2"
       },
       "annan-athletic": {
         "slug": "annan-athletic",
@@ -548,7 +586,8 @@
           "700": "016b5548",
           "1500": "2de4a499",
           "3000": "163b067b"
-        }
+        },
+        "svgHash": "06471ff6"
       },
       "clyde": {
         "slug": "clyde",
@@ -562,7 +601,8 @@
           "700": "8c96a151",
           "1500": "21dad2ea",
           "3000": "7124395b"
-        }
+        },
+        "svgHash": "44a130e0"
       },
       "dumbarton": {
         "slug": "dumbarton",
@@ -576,7 +616,8 @@
           "700": "7267dbdf",
           "1500": "8b08a5a2",
           "3000": "e25d6c26"
-        }
+        },
+        "svgHash": "5bb14a35"
       },
       "edinburgh-city": {
         "slug": "edinburgh-city",
@@ -590,7 +631,8 @@
           "700": "6b24ba3d",
           "1500": "8a2ec33e",
           "3000": "73e6d594"
-        }
+        },
+        "svgHash": "6b80327b"
       },
       "elgin": {
         "slug": "elgin",
@@ -604,7 +646,8 @@
           "700": "a435197d",
           "1500": "8d4a7250",
           "3000": "d520adec"
-        }
+        },
+        "svgHash": "7e01ffe7"
       },
       "forfar": {
         "slug": "forfar",
@@ -618,7 +661,8 @@
           "700": "dfa8b75a",
           "1500": "e45f329c",
           "3000": "f7702763"
-        }
+        },
+        "svgHash": "dab2e0b0"
       },
       "kelty-hearts": {
         "slug": "kelty-hearts",
@@ -632,7 +676,8 @@
           "700": "fe77deb7",
           "1500": "3ddf18db",
           "3000": "98b9b8e0"
-        }
+        },
+        "svgHash": "d00c8a53"
       },
       "spartans": {
         "slug": "spartans",
@@ -646,7 +691,8 @@
           "700": "21d08c40",
           "1500": "51c5ae2a",
           "3000": "34dab6fb"
-        }
+        },
+        "svgHash": "6dabbb91"
       },
       "stirling-albion": {
         "slug": "stirling-albion",
@@ -660,7 +706,8 @@
           "700": "46861160",
           "1500": "8cc9e48f",
           "3000": "2b2b6bc8"
-        }
+        },
+        "svgHash": "d4e5ddde"
       },
       "stranraer": {
         "slug": "stranraer",
@@ -674,7 +721,8 @@
           "700": "5d80886b",
           "1500": "33c6636a",
           "3000": "141eebd1"
-        }
+        },
+        "svgHash": "df5333b5"
       },
       "airdrie": {
         "slug": "airdrie",
@@ -688,7 +736,8 @@
           "700": "e1c312c1",
           "1500": "755af68e",
           "3000": "bf1fd297"
-        }
+        },
+        "svgHash": "dfa0c109"
       },
       "albion": {
         "slug": "albion",
@@ -702,7 +751,8 @@
           "700": "0996bc80",
           "1500": "f4fcd350",
           "3000": "600ae323"
-        }
+        },
+        "svgHash": "5bc7a686"
       },
       "brechin": {
         "slug": "brechin",
@@ -716,7 +766,8 @@
           "700": "80b320a3",
           "1500": "8e200d5b",
           "3000": "d633ffad"
-        }
+        },
+        "svgHash": "a8e72502"
       },
       "brora-rangers": {
         "slug": "brora-rangers",
@@ -730,7 +781,8 @@
           "700": "b4981e43",
           "1500": "9762904d",
           "3000": "51f4501e"
-        }
+        },
+        "svgHash": "a47a247e"
       },
       "buckie-thistle": {
         "slug": "buckie-thistle",
@@ -744,7 +796,8 @@
           "700": "2797c3a9",
           "1500": "f28cc5df",
           "3000": "e6544fca"
-        }
+        },
+        "svgHash": "e924bd12"
       },
       "cowdenbeath": {
         "slug": "cowdenbeath",
@@ -758,7 +811,8 @@
           "700": "0b2d9d9b",
           "1500": "189f6890",
           "3000": "a46e1e29"
-        }
+        },
+        "svgHash": "94657515"
       },
       "deveronvale": {
         "slug": "deveronvale",
@@ -772,7 +826,8 @@
           "700": "60d56421",
           "1500": "e5fdcb79",
           "3000": "c067d178"
-        }
+        },
+        "svgHash": "bbea574d"
       },
       "east-stirling": {
         "slug": "east-stirling",
@@ -786,7 +841,8 @@
           "700": "d6eb17c8",
           "1500": "52750bbd",
           "3000": "3ed4d3d9"
-        }
+        },
+        "svgHash": "ca4feafc"
       },
       "fort-william": {
         "slug": "fort-william",
@@ -800,7 +856,8 @@
           "700": "6662e275",
           "1500": "90b0ce95",
           "3000": "ff7ac63b"
-        }
+        },
+        "svgHash": "bd8fb3f2"
       },
       "gala-fairydean": {
         "slug": "gala-fairydean",
@@ -814,7 +871,8 @@
           "700": "7dbc8b8a",
           "1500": "73851932",
           "3000": "95e71ef3"
-        }
+        },
+        "svgHash": "893cd716"
       },
       "gretna": {
         "slug": "gretna",
@@ -828,7 +886,8 @@
           "700": "93026645",
           "1500": "040bade2",
           "3000": "2c647944"
-        }
+        },
+        "svgHash": "badc2569"
       },
       "gretna-2008": {
         "slug": "gretna-2008",
@@ -842,7 +901,8 @@
           "700": "24fc2fd5",
           "1500": "00dfa661",
           "3000": "f6e2cb92"
-        }
+        },
+        "svgHash": "4af07623"
       },
       "hawick-royal": {
         "slug": "hawick-royal",
@@ -856,7 +916,8 @@
           "700": "983b015e",
           "1500": "8a6d513f",
           "3000": "11890eb6"
-        }
+        },
+        "svgHash": "d91ec968"
       },
       "huntly": {
         "slug": "huntly",
@@ -870,7 +931,8 @@
           "700": "271ef3be",
           "1500": "cf890c10",
           "3000": "4c3c44e7"
-        }
+        },
+        "svgHash": "38d2e2c1"
       },
       "inverurie-loco-works": {
         "slug": "inverurie-loco-works",
@@ -884,7 +946,8 @@
           "700": "f7eb33cf",
           "1500": "20bf466d",
           "3000": "e6b4064e"
-        }
+        },
+        "svgHash": "4cea867b"
       },
       "lossiemouth": {
         "slug": "lossiemouth",
@@ -898,7 +961,8 @@
           "700": "7fe65702",
           "1500": "aa1f1ab3",
           "3000": "ab787ef4"
-        }
+        },
+        "svgHash": "6ee135b3"
       },
       "nairn-county": {
         "slug": "nairn-county",
@@ -912,7 +976,8 @@
           "700": "647dd40f",
           "1500": "1ad93070",
           "3000": "c00be7f6"
-        }
+        },
+        "svgHash": "e7e754e9"
       },
       "stirling-university-fc": {
         "slug": "stirling-university-fc",
@@ -926,7 +991,8 @@
           "700": "9125c8b9",
           "1500": "dfd206af",
           "3000": "9e124536"
-        }
+        },
+        "svgHash": "4ec13450"
       },
       "whitehill-welfare": {
         "slug": "whitehill-welfare",
@@ -940,7 +1006,8 @@
           "700": "c6463609",
           "1500": "721102a0",
           "3000": "14b4ac17"
-        }
+        },
+        "svgHash": "ecd2eca2"
       },
       "linlithgow-rose": {
         "slug": "linlithgow-rose",
@@ -954,7 +1021,8 @@
           "700": "b3e6e79d",
           "1500": "0060c402",
           "3000": "ea9ae7b1"
-        }
+        },
+        "svgHash": "f4d34732"
       },
       "bonnyrigg-rose": {
         "slug": "bonnyrigg-rose",
@@ -968,7 +1036,8 @@
           "700": "957c3434",
           "1500": "baaa7370",
           "3000": "b07a9fbe"
-        }
+        },
+        "svgHash": "0dfaaaca"
       },
       "fraserburgh": {
         "slug": "fraserburgh",
@@ -982,7 +1051,8 @@
           "700": "8516976f",
           "1500": "145c1f53",
           "3000": "bdeabbd9"
-        }
+        },
+        "svgHash": "1ca71f51"
       }
     }
   }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "hungary",
     "iso2": "HU",
@@ -19,7 +19,8 @@
           "700": "8bca1c5f",
           "1500": "bd684103",
           "3000": "82fce59e"
-        }
+        },
+        "svgHash": "fa01b89c"
       },
       "nemzeti-bajnoksag-2": {
         "slug": "nemzeti-bajnoksag-2",
@@ -32,7 +33,8 @@
           "700": "5d81776c",
           "1500": "1ce1fda6",
           "3000": "ae202504"
-        }
+        },
+        "svgHash": "9104e651"
       },
       "hungary-national-team": {
         "slug": "hungary-national-team",
@@ -45,7 +47,8 @@
           "700": "e67b975d",
           "1500": "59a1598b",
           "3000": "e8adad55"
-        }
+        },
+        "svgHash": "bda7475b"
       },
       "hungarian-football-federation": {
         "slug": "hungarian-football-federation",
@@ -58,7 +61,8 @@
           "700": "e49931d2",
           "1500": "63792d30",
           "3000": "cccf96be"
-        }
+        },
+        "svgHash": "3d00b945"
       }
     },
     "clubs": {
@@ -74,7 +78,8 @@
           "700": "941df103",
           "1500": "517ef33a",
           "3000": "98a575df"
-        }
+        },
+        "svgHash": "b231c9be"
       },
       "ferencvaros": {
         "slug": "ferencvaros",
@@ -88,7 +93,8 @@
           "700": "05a0fd53",
           "1500": "9964e366",
           "3000": "606f4776"
-        }
+        },
+        "svgHash": "f3436395"
       },
       "gyor": {
         "slug": "gyor",
@@ -102,7 +108,8 @@
           "700": "cb752bc2",
           "1500": "93d4e04b",
           "3000": "0ebfb7e7"
-        }
+        },
+        "svgHash": "eedf528e"
       },
       "honved": {
         "slug": "honved",
@@ -116,7 +123,8 @@
           "700": "a29dd66d",
           "1500": "266d8eca",
           "3000": "a70fbb06"
-        }
+        },
+        "svgHash": "47a86f5c"
       },
       "kisvarda": {
         "slug": "kisvarda",
@@ -130,7 +138,8 @@
           "700": "b89ce4f9",
           "1500": "c8d0123c",
           "3000": "5c1d65bb"
-        }
+        },
+        "svgHash": "90efa264"
       },
       "mtk": {
         "slug": "mtk",
@@ -144,7 +153,8 @@
           "700": "ce672b1c",
           "1500": "0d202450",
           "3000": "c3c8e4d8"
-        }
+        },
+        "svgHash": "3018441c"
       },
       "nyiregyhaza-spartacus": {
         "slug": "nyiregyhaza-spartacus",
@@ -158,7 +168,8 @@
           "700": "9424d5a0",
           "1500": "40b51bf6",
           "3000": "3194a7d3"
-        }
+        },
+        "svgHash": "b524eef4"
       },
       "paksi": {
         "slug": "paksi",
@@ -172,7 +183,8 @@
           "700": "e785317e",
           "1500": "d2aaa05f",
           "3000": "3fe673ca"
-        }
+        },
+        "svgHash": "07cce6cd"
       },
       "puskas-akademia": {
         "slug": "puskas-akademia",
@@ -186,7 +198,8 @@
           "700": "a57fad92",
           "1500": "cc957a1a",
           "3000": "6dcba653"
-        }
+        },
+        "svgHash": "aacbdd2a"
       },
       "ujpest": {
         "slug": "ujpest",
@@ -200,7 +213,8 @@
           "700": "50b2f736",
           "1500": "f0ed99ef",
           "3000": "17dd9f35"
-        }
+        },
+        "svgHash": "e2878934"
       },
       "vasas": {
         "slug": "vasas",
@@ -214,7 +228,8 @@
           "700": "98fccbb4",
           "1500": "e546cdc9",
           "3000": "83855ea4"
-        }
+        },
+        "svgHash": "ca3aaf06"
       },
       "zte": {
         "slug": "zte",
@@ -228,7 +243,8 @@
           "700": "19e79466",
           "1500": "7a40bb7c",
           "3000": "8a4e4ada"
-        }
+        },
+        "svgHash": "bda08247"
       },
       "ajka-fc": {
         "slug": "ajka-fc",
@@ -242,7 +258,8 @@
           "700": "4b63a71b",
           "1500": "49485bbc",
           "3000": "19fd4037"
-        }
+        },
+        "svgHash": "c15fd0a0"
       },
       "bekescsaba": {
         "slug": "bekescsaba",
@@ -256,7 +273,8 @@
           "700": "b2ee8b7c",
           "1500": "d757739a",
           "3000": "677ffd9e"
-        }
+        },
+        "svgHash": "71c10614"
       },
       "budafoki": {
         "slug": "budafoki",
@@ -270,7 +288,8 @@
           "700": "8b9c0fe3",
           "1500": "c2fe8efd",
           "3000": "37fff475"
-        }
+        },
+        "svgHash": "2286fb79"
       },
       "gyirmot": {
         "slug": "gyirmot",
@@ -284,7 +303,8 @@
           "700": "14f380c2",
           "1500": "5b2a37f4",
           "3000": "dfd6c73e"
-        }
+        },
+        "svgHash": "02cba0f8"
       },
       "kazincbarcikai": {
         "slug": "kazincbarcikai",
@@ -298,7 +318,8 @@
           "700": "8f10e109",
           "1500": "30861a49",
           "3000": "80db471f"
-        }
+        },
+        "svgHash": "d19c65ab"
       },
       "mezokovesd": {
         "slug": "mezokovesd",
@@ -312,7 +333,8 @@
           "700": "f92cd9f3",
           "1500": "2a2afa02",
           "3000": "d6677e07"
-        }
+        },
+        "svgHash": "5395edfc"
       },
       "soroksar-sc": {
         "slug": "soroksar-sc",
@@ -326,7 +348,8 @@
           "700": "578f0a8c",
           "1500": "e231dd7c",
           "3000": "530332c4"
-        }
+        },
+        "svgHash": "278d7253"
       },
       "szentlorinc-se": {
         "slug": "szentlorinc-se",
@@ -340,7 +363,8 @@
           "700": "0a618086",
           "1500": "601a1d22",
           "3000": "5be46c14"
-        }
+        },
+        "svgHash": "18e543c3"
       },
       "szeged-csanad-grosics-akademia": {
         "slug": "szeged-csanad-grosics-akademia",
@@ -354,7 +378,8 @@
           "700": "0b438778",
           "1500": "ad7f9491",
           "3000": "c2baff48"
-        }
+        },
+        "svgHash": "7a7e3c34"
       },
       "bvsc-zuglo": {
         "slug": "bvsc-zuglo",
@@ -368,7 +393,8 @@
           "700": "74690103",
           "1500": "260ab034",
           "3000": "8c648432"
-        }
+        },
+        "svgHash": "9c693db8"
       },
       "aqvital-fc-csakvar": {
         "slug": "aqvital-fc-csakvar",
@@ -382,7 +408,8 @@
           "700": "e5312152",
           "1500": "f8f7eb0b",
           "3000": "2a1a3331"
-        }
+        },
+        "svgHash": "d965758a"
       },
       "kozarmisleny-fc": {
         "slug": "kozarmisleny-fc",
@@ -396,7 +423,8 @@
           "700": "96b5facb",
           "1500": "0eb670c7",
           "3000": "a8c19b0e"
-        }
+        },
+        "svgHash": "9f006d0b"
       },
       "tatabanya": {
         "slug": "tatabanya",
@@ -410,7 +438,8 @@
           "700": "7c3f51fd",
           "1500": "e14f302a",
           "3000": "777231ee"
-        }
+        },
+        "svgHash": "df7c1ee0"
       },
       "budaors": {
         "slug": "budaors",
@@ -424,7 +453,8 @@
           "700": "f42a655c",
           "1500": "7a1a20b2",
           "3000": "df168e2d"
-        }
+        },
+        "svgHash": "b6396de9"
       },
       "diosgyor": {
         "slug": "diosgyor",
@@ -438,7 +468,8 @@
           "700": "88131a3e",
           "1500": "46e36107",
           "3000": "918c4ec7"
-        }
+        },
+        "svgHash": "b83b9cb5"
       },
       "dorogi-fc": {
         "slug": "dorogi-fc",
@@ -452,7 +483,8 @@
           "700": "c3dc0a01",
           "1500": "a574f519",
           "3000": "3ca9af58"
-        }
+        },
+        "svgHash": "622d8cf3"
       },
       "eger": {
         "slug": "eger",
@@ -466,7 +498,8 @@
           "700": "796f28d6",
           "1500": "f587d483",
           "3000": "fcb3f157"
-        }
+        },
+        "svgHash": "3a1d9398"
       },
       "elore": {
         "slug": "elore",
@@ -480,7 +513,8 @@
           "700": "23e2011a",
           "1500": "a862e8e4",
           "3000": "7b712c5f"
-        }
+        },
+        "svgHash": "373ec429"
       },
       "fehervar": {
         "slug": "fehervar",
@@ -500,7 +534,8 @@
           "700": "6f7dbafe",
           "1500": "efba5cf9",
           "3000": "f519891f"
-        }
+        },
+        "svgHash": "76acb10d"
       },
       "kecskemet": {
         "slug": "kecskemet",
@@ -514,7 +549,8 @@
           "700": "b9c4002c",
           "1500": "fe3d2c88",
           "3000": "1a9e3c4c"
-        }
+        },
+        "svgHash": "f8bf0e70"
       },
       "pecsi": {
         "slug": "pecsi",
@@ -528,7 +564,8 @@
           "700": "bd69c8f2",
           "1500": "b15c71a4",
           "3000": "6854a410"
-        }
+        },
+        "svgHash": "18f4644e"
       },
       "rakoczi": {
         "slug": "rakoczi",
@@ -542,7 +579,8 @@
           "700": "f4c332df",
           "1500": "4f8c5172",
           "3000": "a5ae9807"
-        }
+        },
+        "svgHash": "8948e45e"
       },
       "salgotarjan": {
         "slug": "salgotarjan",
@@ -556,7 +594,8 @@
           "700": "6b84129b",
           "1500": "c48cea94",
           "3000": "b7793e9f"
-        }
+        },
+        "svgHash": "9caa10ff"
       },
       "tiszakecskei-lc": {
         "slug": "tiszakecskei-lc",
@@ -570,7 +609,8 @@
           "700": "f54e4773",
           "1500": "86eb757f",
           "3000": "fcadedb7"
-        }
+        },
+        "svgHash": "197a375d"
       },
       "fc-nagykanizsa": {
         "slug": "fc-nagykanizsa",
@@ -584,7 +624,8 @@
           "700": "e9890170",
           "1500": "7ea5f1bc",
           "3000": "4a07fb92"
-        }
+        },
+        "svgHash": "c252ed5e"
       },
       "karcagi-sc": {
         "slug": "karcagi-sc",
@@ -598,7 +639,8 @@
           "700": "1ef09f1f",
           "1500": "5ba287a0",
           "3000": "8c4db1b9"
-        }
+        },
+        "svgHash": "ab445a69"
       },
       "fc-dunafoldvar": {
         "slug": "fc-dunafoldvar",
@@ -612,7 +654,8 @@
           "700": "5ebe6778",
           "1500": "b86afe6b",
           "3000": "5c67f412"
-        }
+        },
+        "svgHash": "4f8f9e34"
       },
       "bicskei-tc": {
         "slug": "bicskei-tc",
@@ -626,7 +669,8 @@
           "700": "9c0c7d04",
           "1500": "742e2c04",
           "3000": "9ab595e0"
-        }
+        },
+        "svgHash": "b7a3560b"
       }
     }
   }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "paraguay",
     "iso2": "PY",
@@ -19,7 +19,8 @@
           "700": "85bacbd9",
           "1500": "54030811",
           "3000": "3b49d0df"
-        }
+        },
+        "svgHash": "ea9c1c62"
       },
       "paraguay-national-team": {
         "slug": "paraguay-national-team",
@@ -32,7 +33,8 @@
           "700": "84c19057",
           "1500": "e593a7cf",
           "3000": "e79cc9b3"
-        }
+        },
+        "svgHash": "324b33bd"
       }
     },
     "clubs": {
@@ -48,7 +50,8 @@
           "700": "a948174b",
           "1500": "cc8b5968",
           "3000": "9bc2ca77"
-        }
+        },
+        "svgHash": "2a5041ba"
       },
       "guarani": {
         "slug": "guarani",
@@ -62,7 +65,8 @@
           "700": "5cd3e0f6",
           "1500": "c180db05",
           "3000": "a8f4ed5d"
-        }
+        },
+        "svgHash": "eb1d74d7"
       },
       "sportivo-luqueno": {
         "slug": "sportivo-luqueno",
@@ -76,7 +80,8 @@
           "700": "d3b8979a",
           "1500": "80aff1a0",
           "3000": "11aafea1"
-        }
+        },
+        "svgHash": "c51c1f8f"
       },
       "nacional": {
         "slug": "nacional",
@@ -90,7 +95,8 @@
           "700": "103bbf8b",
           "1500": "b2946670",
           "3000": "9232116a"
-        }
+        },
+        "svgHash": "1fec3d8c"
       },
       "trinidense": {
         "slug": "trinidense",
@@ -104,7 +110,8 @@
           "700": "25ef59b2",
           "1500": "13153da7",
           "3000": "0446f356"
-        }
+        },
+        "svgHash": "b511f083"
       },
       "libertad": {
         "slug": "libertad",
@@ -118,7 +125,8 @@
           "700": "222ae168",
           "1500": "e335e5a7",
           "3000": "900c550b"
-        }
+        },
+        "svgHash": "ece1c9d9"
       },
       "olimpia": {
         "slug": "olimpia",
@@ -132,7 +140,8 @@
           "700": "705e9c49",
           "1500": "9f04800c",
           "3000": "8524e857"
-        }
+        },
+        "svgHash": "524deb2c"
       },
       "2-de-mayo": {
         "slug": "2-de-mayo",
@@ -146,7 +155,8 @@
           "700": "ae6ed384",
           "1500": "a249fd47",
           "3000": "5839df87"
-        }
+        },
+        "svgHash": "8d820d31"
       },
       "rubio-nu": {
         "slug": "rubio-nu",
@@ -160,7 +170,8 @@
           "700": "084a2f6d",
           "1500": "118ab0ff",
           "3000": "b930012f"
-        }
+        },
+        "svgHash": "8f8fd116"
       },
       "sportivo-ameliano": {
         "slug": "sportivo-ameliano",
@@ -174,7 +185,8 @@
           "700": "f93791cb",
           "1500": "9d541c16",
           "3000": "d57c57eb"
-        }
+        },
+        "svgHash": "78f04b88"
       },
       "sportivo-san-lorenzo": {
         "slug": "sportivo-san-lorenzo",
@@ -188,7 +200,8 @@
           "700": "bde9fdd1",
           "1500": "f52c0324",
           "3000": "44820fbd"
-        }
+        },
+        "svgHash": "399c6c8d"
       },
       "deportivo-recoleta": {
         "slug": "deportivo-recoleta",
@@ -202,7 +215,8 @@
           "700": "b1f1ef59",
           "1500": "a66ee85b",
           "3000": "f37d18e9"
-        }
+        },
+        "svgHash": "be6582b3"
       },
       "general-caballero-jlm": {
         "slug": "general-caballero-jlm",
@@ -216,7 +230,8 @@
           "700": "bb143b81",
           "1500": "4898b20a",
           "3000": "22f12daf"
-        }
+        },
+        "svgHash": "e82896c9"
       },
       "club-atletico-tembetary": {
         "slug": "club-atletico-tembetary",
@@ -230,7 +245,8 @@
           "700": "2681432a",
           "1500": "4032e28e",
           "3000": "cfaf198c"
-        }
+        },
+        "svgHash": "307dc769"
       },
       "presidente-hayes": {
         "slug": "presidente-hayes",
@@ -244,7 +260,8 @@
           "700": "fc252f54",
           "1500": "5558bb0a",
           "3000": "72d34f5e"
-        }
+        },
+        "svgHash": "f57cc276"
       }
     }
   }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "romania",
     "iso2": "RO",
@@ -19,7 +19,8 @@
           "700": "79a0a87b",
           "1500": "5da8252d",
           "3000": "9fa952ec"
-        }
+        },
+        "svgHash": "97b4c4ce"
       },
       "romania-national-team": {
         "slug": "romania-national-team",
@@ -32,7 +33,8 @@
           "700": "2b331536",
           "1500": "24adedb0",
           "3000": "d29dfe82"
-        }
+        },
+        "svgHash": "317b22b2"
       }
     },
     "clubs": {
@@ -48,7 +50,8 @@
           "700": "10e7844e",
           "1500": "f3594adb",
           "3000": "a0302a26"
-        }
+        },
+        "svgHash": "968a8d28"
       },
       "botosani": {
         "slug": "botosani",
@@ -62,7 +65,8 @@
           "700": "a98c327d",
           "1500": "e6708165",
           "3000": "695a1c1e"
-        }
+        },
+        "svgHash": "dd717844"
       },
       "cfr-cluj": {
         "slug": "cfr-cluj",
@@ -76,7 +80,8 @@
           "700": "9f7b8a60",
           "1500": "872cb3c3",
           "3000": "66994ec8"
-        }
+        },
+        "svgHash": "8694c678"
       },
       "csikszereda": {
         "slug": "csikszereda",
@@ -90,7 +95,8 @@
           "700": "b9a628ba",
           "1500": "f964912c",
           "3000": "e98793d5"
-        }
+        },
+        "svgHash": "b3ac7f2b"
       },
       "dinamo-bucuresti": {
         "slug": "dinamo-bucuresti",
@@ -104,7 +110,8 @@
           "700": "8fd395bf",
           "1500": "6ae2aa03",
           "3000": "64f892d7"
-        }
+        },
+        "svgHash": "4e4d7e35"
       },
       "farul-constanta": {
         "slug": "farul-constanta",
@@ -118,7 +125,8 @@
           "700": "2950ecd2",
           "1500": "51103c20",
           "3000": "d29704f7"
-        }
+        },
+        "svgHash": "9efa3f4b"
       },
       "fcsb": {
         "slug": "fcsb",
@@ -132,7 +140,8 @@
           "700": "de3bdd93",
           "1500": "e94ef23e",
           "3000": "3747950d"
-        }
+        },
+        "svgHash": "981205b1"
       },
       "otelul": {
         "slug": "otelul",
@@ -146,7 +155,8 @@
           "700": "9445ddc4",
           "1500": "4a1476e2",
           "3000": "4c10b149"
-        }
+        },
+        "svgHash": "f1a03e1d"
       },
       "petrolul-ploiesti": {
         "slug": "petrolul-ploiesti",
@@ -160,7 +170,8 @@
           "700": "2165f1b7",
           "1500": "430a0723",
           "3000": "c8338537"
-        }
+        },
+        "svgHash": "d7ce782a"
       },
       "rapid-bucuresti": {
         "slug": "rapid-bucuresti",
@@ -174,7 +185,8 @@
           "700": "0a90bfb2",
           "1500": "0e0e409c",
           "3000": "537d9896"
-        }
+        },
+        "svgHash": "57f3a520"
       },
       "sepsi": {
         "slug": "sepsi",
@@ -188,7 +200,8 @@
           "700": "e17efb78",
           "1500": "6efa29d3",
           "3000": "db66461e"
-        }
+        },
+        "svgHash": "904c32a5"
       },
       "u-cluj": {
         "slug": "u-cluj",
@@ -202,7 +215,8 @@
           "700": "a8e9a471",
           "1500": "68c35678",
           "3000": "60f032df"
-        }
+        },
+        "svgHash": "03312b4f"
       },
       "u-craiova": {
         "slug": "u-craiova",
@@ -216,7 +230,8 @@
           "700": "ffa9872a",
           "1500": "91d5e80e",
           "3000": "958a6a18"
-        }
+        },
+        "svgHash": "d5540021"
       },
       "uta": {
         "slug": "uta",
@@ -230,7 +245,8 @@
           "700": "35297897",
           "1500": "f9350037",
           "3000": "f12e1770"
-        }
+        },
+        "svgHash": "c02abb90"
       },
       "voluntari": {
         "slug": "voluntari",
@@ -244,7 +260,8 @@
           "700": "db053951",
           "1500": "4042acc4",
           "3000": "08d6ffe3"
-        }
+        },
+        "svgHash": "e5c9007f"
       },
       "corvinul-hunedoara": {
         "slug": "corvinul-hunedoara",
@@ -258,7 +275,8 @@
           "700": "cf28f5ce",
           "1500": "ea015dd8",
           "3000": "61cec2f1"
-        }
+        },
+        "svgHash": "7fb62f8f"
       },
       "chindia-targoviste": {
         "slug": "chindia-targoviste",
@@ -272,7 +290,8 @@
           "700": "bf4699d6",
           "1500": "bf43227b",
           "3000": "f2b0f626"
-        }
+        },
+        "svgHash": "97ee2488"
       },
       "concordia": {
         "slug": "concordia",
@@ -286,7 +305,8 @@
           "700": "11ce6344",
           "1500": "52f7c067",
           "3000": "da5eb592"
-        }
+        },
+        "svgHash": "d486e5ea"
       },
       "dunarea-calarasi": {
         "slug": "dunarea-calarasi",
@@ -300,7 +320,8 @@
           "700": "38b75cff",
           "1500": "3ea44a98",
           "3000": "b5d5e0ed"
-        }
+        },
+        "svgHash": "72d11b40"
       },
       "hermannstadt": {
         "slug": "hermannstadt",
@@ -314,7 +335,8 @@
           "700": "1349612c",
           "1500": "8ee93238",
           "3000": "0b15e5b5"
-        }
+        },
+        "svgHash": "1c1d0858"
       },
       "metaloglobus": {
         "slug": "metaloglobus",
@@ -328,7 +350,8 @@
           "700": "f34eafdf",
           "1500": "77ff7c9d",
           "3000": "e42043aa"
-        }
+        },
+        "svgHash": "b6b2ef8f"
       },
       "poli-iasi": {
         "slug": "poli-iasi",
@@ -342,7 +365,8 @@
           "700": "25a127a9",
           "1500": "adbfafc9",
           "3000": "c4d13de9"
-        }
+        },
+        "svgHash": "a3c1e2fb"
       },
       "u-1948": {
         "slug": "u-1948",
@@ -356,7 +380,8 @@
           "700": "7be7cb8e",
           "1500": "a7b2c24e",
           "3000": "90673c0d"
-        }
+        },
+        "svgHash": "0ab64374"
       },
       "unirea-slobozia": {
         "slug": "unirea-slobozia",
@@ -370,7 +395,8 @@
           "700": "47c42796",
           "1500": "26598a5f",
           "3000": "274cfc7a"
-        }
+        },
+        "svgHash": "924fda96"
       },
       "fc-ariesul-turda": {
         "slug": "fc-ariesul-turda",
@@ -384,7 +410,8 @@
           "700": "557d6275",
           "1500": "fb89999a",
           "3000": "9ab68a73"
-        }
+        },
+        "svgHash": "ac7293b9"
       },
       "csa-steaua-bucuresti": {
         "slug": "csa-steaua-bucuresti",
@@ -398,7 +425,8 @@
           "700": "74c4078c",
           "1500": "8672bc81",
           "3000": "8893b2d9"
-        }
+        },
+        "svgHash": "fd20a315"
       },
       "cetatea-suceava": {
         "slug": "cetatea-suceava",
@@ -412,13 +440,15 @@
           "700": "f1ad4046",
           "1500": "4237a124",
           "3000": "b9686243"
-        }
+        },
+        "svgHash": "8a267872"
       },
       "inter-sibiu": {
         "slug": "inter-sibiu",
         "league": "superliga",
         "name": "Inter Sibiu",
-        "hash": "9cb60702"
+        "hash": "9cb60702",
+        "svgHash": "421024e9"
       },
       "fc-bacau": {
         "slug": "fc-bacau",
@@ -432,7 +462,8 @@
           "700": "a51fbd26",
           "1500": "5045f5e8",
           "3000": "b9044b58"
-        }
+        },
+        "svgHash": "99b42b52"
       },
       "sportul-studentesc": {
         "slug": "sportul-studentesc",
@@ -446,7 +477,8 @@
           "700": "77510804",
           "1500": "e4acf669",
           "3000": "569e340d"
-        }
+        },
+        "svgHash": "fb4c10b5"
       }
     }
   }

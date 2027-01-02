@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "costa-rica",
     "iso2": "CR",
@@ -19,7 +19,8 @@
           "700": "fcfbbe74",
           "1500": "1784061c",
           "3000": "7b2882a6"
-        }
+        },
+        "svgHash": "76cbc6f0"
       },
       "costa-rica-national-team": {
         "slug": "costa-rica-national-team",
@@ -32,7 +33,8 @@
           "700": "bbfa9909",
           "1500": "197511db",
           "3000": "4c750c01"
-        }
+        },
+        "svgHash": "28c440d1"
       }
     },
     "clubs": {
@@ -48,7 +50,8 @@
           "700": "cdd3bba4",
           "1500": "6bc0d929",
           "3000": "cd458ae1"
-        }
+        },
+        "svgHash": "eafd1921"
       },
       "herediano": {
         "slug": "herediano",
@@ -62,7 +65,8 @@
           "700": "67fc9cd5",
           "1500": "3b1f767d",
           "3000": "a3be3881"
-        }
+        },
+        "svgHash": "3e9ab827"
       },
       "deportivo-saprissa": {
         "slug": "deportivo-saprissa",
@@ -76,7 +80,8 @@
           "700": "dc9bb012",
           "1500": "fd52a4bf",
           "3000": "a57ea644"
-        }
+        },
+        "svgHash": "0a92e625"
       },
       "cs-cartagines": {
         "slug": "cs-cartagines",
@@ -90,7 +95,8 @@
           "700": "953bd21d",
           "1500": "63ea230b",
           "3000": "59a60dbf"
-        }
+        },
+        "svgHash": "bb701e9e"
       },
       "municipal-perez-zeledon": {
         "slug": "municipal-perez-zeledon",
@@ -104,7 +110,8 @@
           "700": "80435f9b",
           "1500": "fdcd025c",
           "3000": "fe863e3b"
-        }
+        },
+        "svgHash": "e75617fa"
       },
       "puntarenas": {
         "slug": "puntarenas",
@@ -118,7 +125,8 @@
           "700": "5d92ff41",
           "1500": "3aa4380c",
           "3000": "b7561e64"
-        }
+        },
+        "svgHash": "456a3652"
       },
       "sporting-san-jose": {
         "slug": "sporting-san-jose",
@@ -132,7 +140,8 @@
           "700": "04a20491",
           "1500": "9887ad6b",
           "3000": "aa3750e5"
-        }
+        },
+        "svgHash": "d5fd36a8"
       },
       "deportiva-san-carlos": {
         "slug": "deportiva-san-carlos",
@@ -146,7 +155,8 @@
           "700": "1b09aeed",
           "1500": "6cbdf569",
           "3000": "e6fab917"
-        }
+        },
+        "svgHash": "384ac1a1"
       },
       "escorpiones-de-belen": {
         "slug": "escorpiones-de-belen",
@@ -160,7 +170,8 @@
           "700": "1e2e7579",
           "1500": "9d2bebf3",
           "3000": "064dbecc"
-        }
+        },
+        "svgHash": "a700ebc1"
       },
       "inter-san-carlos": {
         "slug": "inter-san-carlos",
@@ -174,7 +185,8 @@
           "700": "42835907",
           "1500": "972a5f25",
           "3000": "a44f0838"
-        }
+        },
+        "svgHash": "aa9d341b"
       },
       "municipal-liberia": {
         "slug": "municipal-liberia",
@@ -188,7 +200,8 @@
           "700": "123e4040",
           "1500": "3c3551dd",
           "3000": "2b888632"
-        }
+        },
+        "svgHash": "06594077"
       },
       "guadalupe": {
         "slug": "guadalupe",
@@ -202,7 +215,8 @@
           "700": "281af81b",
           "1500": "b4cdc64d",
           "3000": "6918c55d"
-        }
+        },
+        "svgHash": "23483e1a"
       }
     }
   }

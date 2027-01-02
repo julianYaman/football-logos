@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "liechtenstein",
     "iso2": "LI",
@@ -19,7 +19,8 @@
           "700": "30c05cba",
           "1500": "92b68d30",
           "3000": "3c3471fc"
-        }
+        },
+        "svgHash": "fa576e40"
       }
     },
     "clubs": {
@@ -71,7 +72,8 @@
           "700": "a2cb81e6",
           "1500": "81c25d93",
           "3000": "873429f8"
-        }
+        },
+        "svgHash": "94ebfa15"
       }
     }
   }
