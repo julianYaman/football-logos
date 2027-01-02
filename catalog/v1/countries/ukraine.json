@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T13:14:43.431Z",
   "country": {
     "slug": "ukraine",
     "iso2": "UA",
@@ -566,6 +566,12 @@
           "1500": "6a17f6e1",
           "3000": "899d0fe6"
         }
+      },
+      "sk-vilkhivtsi": {
+        "slug": "sk-vilkhivtsi",
+        "name": "SC Vilkhivtsi",
+        "hash": "7470315b",
+        "league": "ukrainian-premier-league"
       }
     }
   }

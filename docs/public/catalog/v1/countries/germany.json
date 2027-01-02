@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T13:14:43.431Z",
   "country": {
     "slug": "germany",
     "iso2": "DE",
@@ -6382,6 +6382,24 @@
           "1500": "7b18a601",
           "3000": "42dd3d44"
         }
+      },
+      "efc-ruhla-08": {
+        "slug": "efc-ruhla-08",
+        "name": "EFC Ruhla 08",
+        "hash": "c482e718",
+        "league": "bundesliga"
+      },
+      "sc-freital": {
+        "slug": "sc-freital",
+        "name": "SC Freital",
+        "hash": "10a1dc17",
+        "league": "bundesliga"
+      },
+      "sv-empor-wanzleben": {
+        "slug": "sv-empor-wanzleben",
+        "name": "SV Empor Wanzleben",
+        "hash": "ca8e1bf4",
+        "league": "bundesliga"
       }
     }
   }

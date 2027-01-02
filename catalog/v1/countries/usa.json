@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T13:14:43.431Z",
   "country": {
     "slug": "usa",
     "iso2": "US",
@@ -2261,6 +2261,36 @@
           "1500": "365b4868",
           "3000": "6c5143cf"
         }
+      },
+      "northern-colorado-hailstorm-fc": {
+        "slug": "northern-colorado-hailstorm-fc",
+        "name": "Northern Colorado Hailstorm FC",
+        "hash": "fc7d6062",
+        "league": "mls"
+      },
+      "queensboro-fc": {
+        "slug": "queensboro-fc",
+        "name": "Queensboro FC",
+        "hash": "7f939cc6",
+        "league": "mls"
+      },
+      "rayo-okc": {
+        "slug": "rayo-okc",
+        "name": "Rayo OKC",
+        "hash": "bff4e303",
+        "league": "mls"
+      },
+      "reno-1868-fc": {
+        "slug": "reno-1868-fc",
+        "name": "Reno 1868 FC",
+        "hash": "a126a8a8",
+        "league": "mls"
+      },
+      "rio-grande-valley-fc-toros": {
+        "slug": "rio-grande-valley-fc-toros",
+        "name": "Rio Grande Valley FC Toros",
+        "hash": "ec863b8d",
+        "league": "mls"
       }
     }
   }

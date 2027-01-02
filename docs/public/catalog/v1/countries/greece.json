@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T13:14:43.431Z",
   "country": {
     "slug": "greece",
     "iso2": "GR",
@@ -1812,6 +1812,12 @@
           "1500": "f8012bcc",
           "3000": "658f3f00"
         }
+      },
+      "poseidon-nea-michaniona": {
+        "slug": "poseidon-nea-michaniona",
+        "name": "Poseidon Nea Michaniona",
+        "hash": "5e990931",
+        "league": "super-league-1"
       }
     }
   }
