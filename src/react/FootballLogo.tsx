@@ -57,7 +57,8 @@ export function FootballLogo({
   if (!record) return placeholder;
   return (
     <LogoImage
-      key={record.url}
+      key={record.url + (record.fallbackUrl ?? "")}
+      fallbackUrl={record.fallbackUrl}
       src={record.url}
       width={size}
       height={size}
@@ -73,12 +74,19 @@ export function FootballLogo({
 }
 
 // A new URL remounts this child, so a failed request cannot hide the next logo.
-function LogoImage({ fallback, onError, ...props }: ImgHTMLAttributes<HTMLImageElement> & {
+function LogoImage({ fallback, fallbackUrl, onError, ...props }: ImgHTMLAttributes<HTMLImageElement> & {
   fallback: ReactNode;
+  fallbackUrl?: string;
 }) {
+  const [retry, setRetry] = useState(false);
   const [failed, setFailed] = useState(false);
   if (failed) return fallback;
-  return <img {...props} onError={(event) => {
+  const src = retry ? fallbackUrl : props.src;
+  return <img {...props} key={src} src={src} onError={(event) => {
+    if (!retry && fallbackUrl) {
+      setRetry(true);
+      return;
+    }
     setFailed(true);
     onError?.(event);
   }} />;

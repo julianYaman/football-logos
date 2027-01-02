@@ -8,6 +8,7 @@ export type LogoVariant = {
   pagePath: string;
   style: LogoStyle;
   hash: string;
+  svgHash?: string;
   sizes?: Partial<Record<SourceSize, string>>;
 };
 
@@ -22,6 +23,7 @@ export type ClubRecord = {
   slug: string;
   name: string;
   hash: string;
+  svgHash?: string;
   sizes?: LogoVariant["sizes"];
   league: string;
 };
@@ -30,6 +32,7 @@ export type LeagueRecord = {
   slug: string;
   name: string;
   hash: string;
+  svgHash?: string;
   sizes?: LogoVariant["sizes"];
   code?: string;
 };
@@ -61,5 +64,6 @@ export type ResolvedLogo = {
   hash: string;
   pagePath: string;
   url: string;
+  fallbackUrl?: string;
   league?: string;
 };

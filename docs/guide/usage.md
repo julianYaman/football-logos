@@ -97,20 +97,23 @@ Browse the full [Leagues & Competitions](/guide/catalog/leagues) and [Clubs](/gu
 
 ## Without a wrapper
 
-Use `getFootballLogoUrl()` from the core package when you are not using React, Vue, Svelte, or Astro. It returns the public PNG URL; put that on an `img`. See [getFootballLogoUrl](/guide/functions/get-football-logo-url).
+Use `resolveFootballLogo()` to get both URLs. The SVG host can reject requests. Attach the error listener before setting the image source and retry at most once.
 
 ```ts
-import { getFootballLogoUrl } from "football-logos";
+import { resolveFootballLogo } from "football-logos";
 
-const src = getFootballLogoUrl({
-  country: "germany",
-  club: "bayern-munchen",
-});
+const logo = resolveFootballLogo({ country: "DE", club: "bayern-munchen" });
+const image = new Image(48, 48);
+image.alt = logo.name;
+const png = logo.fallbackUrl;
+if (png) {
+  image.addEventListener("error", () => { image.src = png; }, { once: true });
+}
+image.src = logo.url;
+document.body.append(image);
 ```
 
-```jsx
-<img src={src} width={48} height={48} alt="Bayern München" />
-```
+[`getFootballLogoUrl()`](/guide/functions/get-football-logo-url) returns only the primary URL.
 
 League badges use the same `club` attribute:
 
@@ -128,12 +131,12 @@ See [that page](/guide/functions/start-catalog-refresh) for how to implement it 
 
 ## Caching
 
-The `src` is a content-hashed PNG, so browsers can reuse it across page loads. `FootballLogo` sets `width`, `height`, `decoding="async"`, and `loading="lazy"` by default.
+The `src` is a content-hashed URL, so browsers can reuse it across page loads. `FootballLogo` sets `width`, `height`, `decoding="async"`, and `loading="lazy"` by default.
 
-Color variants (`black` / `white`) can come later as a `variant` prop, next to CSS `style`.
+The `sourceSize` prop controls PNG resolution only. SVG scales to the requested display size.
 
 ## Image failures
 
-FootballLogo shows the same fallback for an unknown logo and a failed PNG request. Changing the resolved URL gives the new image a fresh attempt. Resizing the displayed image alone keeps the fallback visible.
+FootballLogo first tries the SVG, then the matching PNG on error. Missing SVG metadata skips directly to PNG. An unknown logo or failed PNG shows the placeholder or custom fallback. Changing the resolved URL gives the new image a fresh attempt. Resizing the displayed image alone keeps the fallback visible.
 
 React accepts `fallback` (including `null`) and `onError`. Vue and Svelte expose a named `fallback` slot and support `@error` and `onerror` respectively. Astro uses its default slot. Its small client script replaces failed images, including failures before page initialization. With JavaScript disabled, the browser displays native alt text for failed requests.

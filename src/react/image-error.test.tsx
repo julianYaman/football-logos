@@ -12,6 +12,9 @@ it("handles an error once and recovers when the URL changes", () => {
     root.render(<FootballLogo country={country} fallback="Unavailable" onError={onError} />));
   render("DE");
   flushSync(() => host.querySelector("img")!.dispatchEvent(new Event("error")));
+  expect(host.querySelector("img")?.src).toContain("/512x512/");
+  expect(onError).not.toHaveBeenCalled();
+  flushSync(() => host.querySelector("img")!.dispatchEvent(new Event("error")));
   expect(host.textContent).toBe("Unavailable");
   expect(onError).toHaveBeenCalledTimes(1);
   render("ENG");

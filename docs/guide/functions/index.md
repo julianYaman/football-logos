@@ -2,7 +2,7 @@
 
 Import these from `football-logos` when you need a URL, a lookup result, or a catalog listing instead of `FootballLogo`.
 
-- [`getFootballLogoUrl`](./get-football-logo-url) — public 512×512 PNG URL
+- [`getFootballLogoUrl`](./get-football-logo-url) — preferred SVG or PNG URL
 - [`resolveFootballLogo`](./resolve-football-logo) — resolved crest record
 - [`hasLogo`](./has-logo) — boolean lookup
 - [`listCountries`](./list-countries) — catalogued countries

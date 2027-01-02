@@ -27,12 +27,14 @@ const {
 } = Astro.props;
 
 const placeholderStyle = `display:inline-block;width:${size}px;height:${size}px;border-radius:999px;background:color-mix(in srgb, currentColor 12%, transparent);`;
+let fallbackUrl: string | undefined;
 let src: string | null = null;
 let name = alt ?? "Unknown football logo";
 
 try {
   const record = resolveFootballLogo({ country, club, sourceSize, variant });
   src = record.url;
+  fallbackUrl = record.fallbackUrl;
   name = alt ?? record.name;
 } catch (error) {
   if (!(error instanceof LogoResolveError)) throw error;
@@ -42,6 +44,7 @@ try {
 {src && (
   <img
     data-football-logo
+    data-png-fallback={fallbackUrl}
     src={src}
     width={size}
     height={size}
@@ -67,6 +70,12 @@ try {
 
 <script>
   function showFallback(image: HTMLImageElement) {
+    if (image.dataset.pngFallback) {
+      const png = image.dataset.pngFallback;
+      delete image.dataset.pngFallback;
+      image.src = png;
+      return;
+    }
     const template = image.nextElementSibling;
     if (template instanceof HTMLTemplateElement && template.hasAttribute("data-logo-fallback")) {
       image.replaceWith(template.content);

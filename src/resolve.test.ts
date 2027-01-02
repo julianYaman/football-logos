@@ -103,6 +103,8 @@ describe("resolveFootballLogo", () => {
     expect(logo.kind).toBe("club");
     expect(logo.slug).toBe("bayern-munchen");
     expect(logo.hash).toBe("8eda8ecc");
+    expect(logo.url).toMatch(/8eda8ecc\.png$/);
+    expect(logo.fallbackUrl).toBeUndefined();
   });
 
   it("accepts ISO country codes and club names", () => {

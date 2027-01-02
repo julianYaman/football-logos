@@ -63,6 +63,12 @@ export function resolveLeagueSlug(sectionSlug, leagues, defaultLeague) {
   return withoutFootball ?? sectionSlug;
 }
 
+export function extractSvgHash(html, slug) {
+  for (const [tag, id] of html.matchAll(/<div\b[^>]*\bdata-logo-id="([^"]+)"[^>]*>/gi)) {
+    if (slug === id) return tag.match(/\bdata-svg-hash="([a-f0-9]{8})"/i)?.[1];
+  }
+}
+
 function sourceSizes(chunk) {
   const sizes = {};
   for (const [, dimension, hash] of chunk.matchAll(/value="(64|128|256|700|1500|3000)::([a-f0-9]+)"/gi)) {
@@ -105,6 +111,7 @@ export function extractLogos(html, countrySlug) {
       slug,
       name,
       hash,
+      svgHash: extractSvgHash(chunk, slug),
       ...sourceSizes(chunk),
       sectionSlug,
     });
@@ -132,6 +139,7 @@ export function classifyLogos(logos, spec) {
       slug: logo.slug,
       name,
       hash: logo.hash,
+      svgHash: logo.svgHash,
       sizes: logo.sizes,
     };
     const code =
@@ -155,6 +163,7 @@ export function classifyLogos(logos, spec) {
         slug: logo.slug,
         name,
         hash: logo.hash,
+        svgHash: logo.svgHash,
         sizes: logo.sizes,
         league: logo.sectionSlug,
       };
@@ -222,6 +231,7 @@ function logoFromChunk(chunk, fallbackSlug, directory) {
     slug,
     name: name || slug,
     hash: hash || "",
+    svgHash: extractSvgHash(chunk, slug),
     ...sourceSizes(chunk),
   };
 }
@@ -406,13 +416,14 @@ export function applyNewLogos(countries, logos, getSpec) {
       (!knownClub && (spec.allAsLeagues || isCompetitionSlug(logo.slug)));
 
     const prev = (asLeague ? existing.leagues : existing.clubs)[logo.slug];
+    const svgHash = logo.svgHash ?? (prev?.hash === logo.hash ? prev.svgHash : undefined);
     const sizes = logo.sizes ?? (prev?.hash === logo.hash ? prev.sizes : undefined);
     if (
-      prev && prev.hash === logo.hash && prev.name === name &&
+      prev && prev.hash === logo.hash && prev.name === name && prev.svgHash === svgHash &&
       JSON.stringify(prev.sizes) === JSON.stringify(sizes)
     ) continue;
 
-    const fields = { slug: logo.slug, name, hash: logo.hash, sizes };
+    const fields = { slug: logo.slug, name, hash: logo.hash, svgHash, sizes };
     if (asLeague) {
       const league = { ...prev, ...fields };
       const code =

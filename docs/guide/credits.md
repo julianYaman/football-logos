@@ -1,6 +1,6 @@
 # Credits
 
-Club, league, and federation artwork is hosted by [football-logos.cc](https://football-logos.cc). This package only resolves identifiers to those public PNG URLs.
+Club, league, and federation artwork is hosted by [football-logos.cc](https://football-logos.cc). This package only resolves identifiers to those public SVG and PNG URLs.
 
 **football-logos is not affiliated with football-logos.cc.**
 

@@ -4,7 +4,7 @@ import { describe, expect, it } from "vitest";
 import FootballLogo from "./FootballLogo.svelte";
 
 describe("FootballLogo (Svelte)", () => {
-  it("renders a hashed PNG for a known club", () => {
+  it("renders a hashed SVG for a known club", () => {
     const host = document.createElement("div");
     document.body.append(host);
     const app = mount(FootballLogo, {
@@ -13,7 +13,7 @@ describe("FootballLogo (Svelte)", () => {
     });
     const img = host.querySelector("img");
     expect(img?.getAttribute("src")).toContain(
-      "/germany/512x512/bayern-munchen.",
+      "/germany/bayern-munchen.",
     );
     expect(img?.getAttribute("loading")).toBe("lazy");
     unmount(app);
@@ -45,6 +45,10 @@ it("recovers after a failed image when the country changes", async () => {
     target,
     props: { get country() { return state.current; }, onerror: () => errors++ },
   });
+  target.querySelector("img")!.dispatchEvent(new Event("error"));
+  await tick();
+  expect(target.querySelector("img")?.src).toContain("/512x512/");
+  expect(errors).toBe(0);
   target.querySelector("img")!.dispatchEvent(new Event("error"));
   await tick();
   expect(target.querySelector("img")).toBeNull();

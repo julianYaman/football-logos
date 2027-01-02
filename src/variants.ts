@@ -24,7 +24,10 @@ export function parseVariants(html: string, pagePath: string, slug: string): Log
         const hash = item.h.slice(index * 8, index * 8 + 8);
         if (/^[a-f0-9]{8}$/.test(hash)) sizes[dimension] = hash;
       });
-      if (sizes[512]) variants[style] = { pagePath, style, hash: sizes[512], sizes };
+      // When SVG metadata is present the last packed hash belongs to the vector.
+      const svgHash = item.svg && /^[a-f0-9]+$/.test(item.h) && item.h.length === (item.png.length + 2) * 8
+        ? item.h.slice(-8) : undefined;
+      if (sizes[512]) variants[style] = { pagePath, style, hash: sizes[512], sizes, svgHash };
     }
     return variants;
   }

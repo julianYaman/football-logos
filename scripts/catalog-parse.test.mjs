@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import {
   applyNewLogos,
   extract512Hash,
+  extractSvgHash,
   extractNewLogos,
   parseNewLogoDate,
   recentNewLogos,
@@ -293,14 +294,26 @@ describe("extract512Hash", () => {
 });
 
 it("keeps source hashes within a card and drops stale sizes on replacement", () => {
-  const html = `<div data-logo-id="ligue-1"><a href="/france/ligue-1/"><h3>Ligue 1</h3></a>
+  const html = `<div data-logo-id="ligue-1" data-svg-hash="abcde123"><a href="/france/ligue-1/"><h3>Ligue 1</h3></a>
     <option value="512::aaaa"></option><option value="128::bbbb"></option></div>
     <div data-logo-id="other"><a href="/france/other/"><h3>Other</h3></a>
     <option value="512::cccc"></option><option value="64::dddd"></option></div>`;
   const logos = extractNewLogos(html, directory);
+  expect(logos[0].svgHash).toBe("abcde123");
+  expect(logos[1].svgHash).toBeUndefined();
   expect(logos[0].sizes).toEqual({ 128: "bbbb" });
   const first = applyNewLogos(countries, logos, getSpec).countries;
   expect(first.france.clubs.other.sizes).toEqual({ 64: "dddd" });
-  const updated = applyNewLogos(first, [{ ...logos[0], hash: "eeee", sizes: undefined }], getSpec);
+  const updated = applyNewLogos(first, [{ ...logos[0], hash: "eeee", sizes: undefined, svgHash: undefined }], getSpec);
+  expect(updated.countries.france.leagues["ligue-1"].svgHash).toBeUndefined();
   expect(updated.countries.france.leagues["ligue-1"].sizes).toBeUndefined();
+});
+
+it("matches an SVG hash only on the requested logo's download card", () => {
+  const html = `<div data-logo-id="other" data-svg-hash="deadbeef"></div>
+    <div data-logo-id="empty" data-svg-hash></div>
+    <div data-svg-hash="d955ad1f" data-logo-id="barcelona"></div>`;
+  expect(extractSvgHash(html, "barcelona")).toBe("d955ad1f");
+  expect(extractSvgHash(html, "empty")).toBeUndefined();
+  expect(extractSvgHash(html, "absent")).toBeUndefined();
 });
