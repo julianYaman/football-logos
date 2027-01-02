@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "dominican-republic",
     "iso2": "DO",
@@ -19,7 +19,8 @@
           "700": "67276647",
           "1500": "d96fcba8",
           "3000": "6e02ef04"
-        }
+        },
+        "svgHash": "7f98b5a6"
       },
       "liga-dominicana-de-futbol": {
         "slug": "liga-dominicana-de-futbol",
@@ -40,7 +41,8 @@
           "700": "b196ae3f",
           "1500": "6bed972f",
           "3000": "5e2e1ce5"
-        }
+        },
+        "svgHash": "f9bbbbda"
       },
       "cibao-fc": {
         "slug": "cibao-fc",
@@ -54,7 +56,8 @@
           "700": "18a55fe8",
           "1500": "bb6929e0",
           "3000": "c53ff347"
-        }
+        },
+        "svgHash": "c391f453"
       },
       "jarabacoa-fc": {
         "slug": "jarabacoa-fc",
@@ -74,7 +77,8 @@
           "700": "ca30ffe7",
           "1500": "6327880a",
           "3000": "73158e00"
-        }
+        },
+        "svgHash": "1c398f03"
       }
     }
   }

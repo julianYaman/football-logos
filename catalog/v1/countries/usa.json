@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T13:14:43.431Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "usa",
     "iso2": "US",
@@ -19,7 +19,8 @@
           "700": "c0d2b1af",
           "1500": "2211b328",
           "3000": "4d9a75fa"
-        }
+        },
+        "svgHash": "c0b5d41d"
       },
       "usl-championship": {
         "slug": "usl-championship",
@@ -32,7 +33,8 @@
           "700": "8ccfef76",
           "1500": "65455039",
           "3000": "b646c0a7"
-        }
+        },
+        "svgHash": "de0e5cda"
       },
       "usl-league-one": {
         "slug": "usl-league-one",
@@ -45,7 +47,8 @@
           "700": "a54a002e",
           "1500": "4d8349ae",
           "3000": "e1054df0"
-        }
+        },
+        "svgHash": "68038ec5"
       },
       "nwsl": {
         "slug": "nwsl",
@@ -58,7 +61,8 @@
           "700": "bbb51618",
           "1500": "d27bd819",
           "3000": "dd4201c1"
-        }
+        },
+        "svgHash": "b32c095c"
       },
       "usa-national-team": {
         "slug": "usa-national-team",
@@ -71,7 +75,8 @@
           "700": "c093768f",
           "1500": "e66d4bfb",
           "3000": "7161c0df"
-        }
+        },
+        "svgHash": "af8d2062"
       },
       "us-open-cup": {
         "slug": "us-open-cup",
@@ -84,7 +89,8 @@
           "700": "69791577",
           "1500": "5e9f4ce4",
           "3000": "5303418c"
-        }
+        },
+        "svgHash": "972ee2dc"
       },
       "usl-super-league": {
         "slug": "usl-super-league",
@@ -97,7 +103,8 @@
           "700": "4498579d",
           "1500": "ed3f5de1",
           "3000": "fb2c95ea"
-        }
+        },
+        "svgHash": "c6b3f768"
       },
       "mls-cup": {
         "slug": "mls-cup",
@@ -110,7 +117,8 @@
           "700": "dd16143a",
           "1500": "60a0c56f",
           "3000": "bfc11773"
-        }
+        },
+        "svgHash": "ef439e25"
       }
     },
     "clubs": {
@@ -126,7 +134,8 @@
           "700": "d52f72c3",
           "1500": "20a1249d",
           "3000": "f37a4c3a"
-        }
+        },
+        "svgHash": "daf0d278"
       },
       "austins-fc": {
         "slug": "austins-fc",
@@ -140,7 +149,8 @@
           "700": "1e525c50",
           "1500": "680303fe",
           "3000": "6a47bbf4"
-        }
+        },
+        "svgHash": "6e050e70"
       },
       "charlotte-fc": {
         "slug": "charlotte-fc",
@@ -154,7 +164,8 @@
           "700": "3b5fea7f",
           "1500": "727ebf21",
           "3000": "e58fe7f0"
-        }
+        },
+        "svgHash": "0845ddaa"
       },
       "chicago-fire-fc": {
         "slug": "chicago-fire-fc",
@@ -168,7 +179,8 @@
           "700": "a4b8ace1",
           "1500": "d1b774fd",
           "3000": "cce67595"
-        }
+        },
+        "svgHash": "eec42be6"
       },
       "fc-cincinnati": {
         "slug": "fc-cincinnati",
@@ -182,7 +194,8 @@
           "700": "c8f6f4e3",
           "1500": "f98019ff",
           "3000": "06015e12"
-        }
+        },
+        "svgHash": "e8b32f55"
       },
       "cf-montreal": {
         "slug": "cf-montreal",
@@ -196,7 +209,8 @@
           "700": "3abdd8c8",
           "1500": "2008852f",
           "3000": "e19e986c"
-        }
+        },
+        "svgHash": "2dd63e4e"
       },
       "colorado-rapids": {
         "slug": "colorado-rapids",
@@ -210,7 +224,8 @@
           "700": "e717870f",
           "1500": "04cb58d1",
           "3000": "5a87d228"
-        }
+        },
+        "svgHash": "7f9e5d88"
       },
       "columbus-crew": {
         "slug": "columbus-crew",
@@ -224,7 +239,8 @@
           "700": "2e45314b",
           "1500": "d30aab3d",
           "3000": "66bfd6af"
-        }
+        },
+        "svgHash": "41d7001d"
       },
       "dc-united": {
         "slug": "dc-united",
@@ -238,7 +254,8 @@
           "700": "65fe8c99",
           "1500": "a167e2c4",
           "3000": "be71cdbe"
-        }
+        },
+        "svgHash": "e3979416"
       },
       "fc-dallas": {
         "slug": "fc-dallas",
@@ -252,7 +269,8 @@
           "700": "88d53618",
           "1500": "381787db",
           "3000": "bc63a1bf"
-        }
+        },
+        "svgHash": "1879dfb8"
       },
       "houston-dynamo": {
         "slug": "houston-dynamo",
@@ -266,7 +284,8 @@
           "700": "6757b5e5",
           "1500": "7de1126f",
           "3000": "b948d2fb"
-        }
+        },
+        "svgHash": "a7cbe80b"
       },
       "sporting-kansas-city": {
         "slug": "sporting-kansas-city",
@@ -280,7 +299,8 @@
           "700": "d6f407bf",
           "1500": "50f2c3fc",
           "3000": "2a33b1da"
-        }
+        },
+        "svgHash": "f4bd9d96"
       },
       "la-galaxy": {
         "slug": "la-galaxy",
@@ -294,7 +314,8 @@
           "700": "25487379",
           "1500": "17febbfe",
           "3000": "5c424d81"
-        }
+        },
+        "svgHash": "4bb0cb01"
       },
       "los-angeles-fc": {
         "slug": "los-angeles-fc",
@@ -308,7 +329,8 @@
           "700": "450ed13c",
           "1500": "eaa4cc9b",
           "3000": "f3c9503c"
-        }
+        },
+        "svgHash": "8dab1dc3"
       },
       "inter-miami-cf": {
         "slug": "inter-miami-cf",
@@ -322,7 +344,8 @@
           "700": "aeb3f125",
           "1500": "a66b9496",
           "3000": "e1283466"
-        }
+        },
+        "svgHash": "ffcd192e"
       },
       "minnesota-united-fc": {
         "slug": "minnesota-united-fc",
@@ -336,7 +359,8 @@
           "700": "c57be709",
           "1500": "129d8f65",
           "3000": "ad5e04e5"
-        }
+        },
+        "svgHash": "cf4d782a"
       },
       "nashville-sc": {
         "slug": "nashville-sc",
@@ -350,7 +374,8 @@
           "700": "b5198306",
           "1500": "e85669b6",
           "3000": "9dbb224b"
-        }
+        },
+        "svgHash": "eff4c982"
       },
       "new-england-revolution": {
         "slug": "new-england-revolution",
@@ -364,7 +389,8 @@
           "700": "e1a200e5",
           "1500": "57a609d6",
           "3000": "ee1c7c73"
-        }
+        },
+        "svgHash": "7fd14fe7"
       },
       "new-york-red-bulls": {
         "slug": "new-york-red-bulls",
@@ -378,7 +404,8 @@
           "700": "60412ddd",
           "1500": "335249db",
           "3000": "d01afb11"
-        }
+        },
+        "svgHash": "afae4086"
       },
       "new-york-city-fc": {
         "slug": "new-york-city-fc",
@@ -392,7 +419,8 @@
           "700": "77068063",
           "1500": "1b7bba7c",
           "3000": "3fe9fcd7"
-        }
+        },
+        "svgHash": "25014c0f"
       },
       "orlando-city": {
         "slug": "orlando-city",
@@ -406,7 +434,8 @@
           "700": "9b3c0f8f",
           "1500": "cd4d4e6f",
           "3000": "c4f383a1"
-        }
+        },
+        "svgHash": "40bbfa97"
       },
       "philadelphia-union": {
         "slug": "philadelphia-union",
@@ -420,7 +449,8 @@
           "700": "367e10c3",
           "1500": "df147e50",
           "3000": "70d764af"
-        }
+        },
+        "svgHash": "9aba582f"
       },
       "portland-timbers": {
         "slug": "portland-timbers",
@@ -434,7 +464,8 @@
           "700": "86af1f9d",
           "1500": "4fa5ed44",
           "3000": "e96ce68f"
-        }
+        },
+        "svgHash": "72565443"
       },
       "real-salt-lake": {
         "slug": "real-salt-lake",
@@ -448,7 +479,8 @@
           "700": "10869aa0",
           "1500": "29bf988c",
           "3000": "11b345de"
-        }
+        },
+        "svgHash": "af9b8554"
       },
       "san-diego-fc": {
         "slug": "san-diego-fc",
@@ -462,7 +494,8 @@
           "700": "452527b3",
           "1500": "f61b2e96",
           "3000": "b3044a48"
-        }
+        },
+        "svgHash": "97ee8126"
       },
       "san-jose-earthquakes": {
         "slug": "san-jose-earthquakes",
@@ -476,7 +509,8 @@
           "700": "19337d35",
           "1500": "e2e0c844",
           "3000": "cf5f7836"
-        }
+        },
+        "svgHash": "67c93d77"
       },
       "seattle-sounders-fc": {
         "slug": "seattle-sounders-fc",
@@ -490,7 +524,8 @@
           "700": "652cd610",
           "1500": "34f2f2f5",
           "3000": "dfba307d"
-        }
+        },
+        "svgHash": "08a947a6"
       },
       "st-louis-city-sc": {
         "slug": "st-louis-city-sc",
@@ -504,7 +539,8 @@
           "700": "5c39c939",
           "1500": "14607a1b",
           "3000": "031fcea3"
-        }
+        },
+        "svgHash": "6c2f8ca6"
       },
       "toronto-fc": {
         "slug": "toronto-fc",
@@ -518,7 +554,8 @@
           "700": "337b898b",
           "1500": "b40e83da",
           "3000": "7663e749"
-        }
+        },
+        "svgHash": "d5ac15ce"
       },
       "vancouver-whitecaps-fc": {
         "slug": "vancouver-whitecaps-fc",
@@ -532,7 +569,8 @@
           "700": "303e3f51",
           "1500": "69598247",
           "3000": "28aca68f"
-        }
+        },
+        "svgHash": "7a6874ba"
       },
       "birmingham-legion-fc": {
         "slug": "birmingham-legion-fc",
@@ -546,7 +584,8 @@
           "700": "80248969",
           "1500": "01c6b5e8",
           "3000": "3761315b"
-        }
+        },
+        "svgHash": "02bd1db1"
       },
       "charleston-battery": {
         "slug": "charleston-battery",
@@ -560,7 +599,8 @@
           "700": "354f950d",
           "1500": "23d2b073",
           "3000": "eaa95687"
-        }
+        },
+        "svgHash": "beb535d9"
       },
       "fc-tulsa": {
         "slug": "fc-tulsa",
@@ -574,7 +614,8 @@
           "700": "90d20638",
           "1500": "3c634848",
           "3000": "cc442e9f"
-        }
+        },
+        "svgHash": "d77c3cfe"
       },
       "colorado-springs-switchbacks-fc": {
         "slug": "colorado-springs-switchbacks-fc",
@@ -588,7 +629,8 @@
           "700": "51b0256e",
           "1500": "77f2969c",
           "3000": "2c354853"
-        }
+        },
+        "svgHash": "d68e2373"
       },
       "detroit-city-fc": {
         "slug": "detroit-city-fc",
@@ -602,7 +644,8 @@
           "700": "41ea0854",
           "1500": "0ff932b7",
           "3000": "782a2a58"
-        }
+        },
+        "svgHash": "10e48dde"
       },
       "el-paso-locomotive-fc": {
         "slug": "el-paso-locomotive-fc",
@@ -616,7 +659,8 @@
           "700": "bd320893",
           "1500": "18f7e38c",
           "3000": "5238439b"
-        }
+        },
+        "svgHash": "90dd7426"
       },
       "hartford-athletic": {
         "slug": "hartford-athletic",
@@ -630,7 +674,8 @@
           "700": "cdbc0bf4",
           "1500": "77e378ea",
           "3000": "6bf7bd05"
-        }
+        },
+        "svgHash": "255f27fe"
       },
       "las-vegas-lights-fc": {
         "slug": "las-vegas-lights-fc",
@@ -644,7 +689,8 @@
           "700": "e9594438",
           "1500": "49c3ef9b",
           "3000": "0e5509a9"
-        }
+        },
+        "svgHash": "c06707ef"
       },
       "lexington-sc": {
         "slug": "lexington-sc",
@@ -658,7 +704,8 @@
           "700": "7f7dfff7",
           "1500": "8961b278",
           "3000": "131b440b"
-        }
+        },
+        "svgHash": "10e2f949"
       },
       "loudoun-united-fc": {
         "slug": "loudoun-united-fc",
@@ -672,7 +719,8 @@
           "700": "96984f36",
           "1500": "9f5b21cc",
           "3000": "c421e995"
-        }
+        },
+        "svgHash": "9c3c8146"
       },
       "louisville-city-fc": {
         "slug": "louisville-city-fc",
@@ -686,7 +734,8 @@
           "700": "005a757c",
           "1500": "77d456c6",
           "3000": "98b99fb6"
-        }
+        },
+        "svgHash": "c0fe60af"
       },
       "indy-eleven": {
         "slug": "indy-eleven",
@@ -700,7 +749,8 @@
           "700": "0e0783ec",
           "1500": "e9ac7542",
           "3000": "0414d0fa"
-        }
+        },
+        "svgHash": "63c65338"
       },
       "miami-fc": {
         "slug": "miami-fc",
@@ -714,7 +764,8 @@
           "700": "1230ddf7",
           "1500": "0dd41b28",
           "3000": "9ef45ef7"
-        }
+        },
+        "svgHash": "91b67cd7"
       },
       "monterey-bay-fc": {
         "slug": "monterey-bay-fc",
@@ -728,7 +779,8 @@
           "700": "32c221d1",
           "1500": "10979e40",
           "3000": "93621d50"
-        }
+        },
+        "svgHash": "d9a1d97f"
       },
       "new-mexico-united": {
         "slug": "new-mexico-united",
@@ -742,7 +794,8 @@
           "700": "946d0eb4",
           "1500": "0ccc6441",
           "3000": "2c8d40c7"
-        }
+        },
+        "svgHash": "0f6f6cf6"
       },
       "oakland-roots-sc": {
         "slug": "oakland-roots-sc",
@@ -756,7 +809,8 @@
           "700": "7b18482f",
           "1500": "c7f43cf0",
           "3000": "bbf4ec28"
-        }
+        },
+        "svgHash": "8cb3a434"
       },
       "orange-county-sc": {
         "slug": "orange-county-sc",
@@ -770,7 +824,8 @@
           "700": "5b4a6393",
           "1500": "c692fb4e",
           "3000": "2346db6b"
-        }
+        },
+        "svgHash": "e7720d3f"
       },
       "phoenix-rising-fc": {
         "slug": "phoenix-rising-fc",
@@ -784,7 +839,8 @@
           "700": "e04e284f",
           "1500": "b6adc43c",
           "3000": "75c34a98"
-        }
+        },
+        "svgHash": "abf12cfc"
       },
       "pittsburgh-riverhounds-sc": {
         "slug": "pittsburgh-riverhounds-sc",
@@ -798,7 +854,8 @@
           "700": "8d4679d9",
           "1500": "19fb722b",
           "3000": "ed7734c6"
-        }
+        },
+        "svgHash": "a07f5382"
       },
       "sacramento-republic-fc": {
         "slug": "sacramento-republic-fc",
@@ -812,7 +869,8 @@
           "700": "a3c6005d",
           "1500": "54fb5951",
           "3000": "2a745df6"
-        }
+        },
+        "svgHash": "43033c6e"
       },
       "san-antonio-fc": {
         "slug": "san-antonio-fc",
@@ -826,7 +884,8 @@
           "700": "d4af131c",
           "1500": "e666e927",
           "3000": "c3cd77fe"
-        }
+        },
+        "svgHash": "bfc10c11"
       },
       "brooklyn": {
         "slug": "brooklyn",
@@ -840,7 +899,8 @@
           "700": "98b0c27c",
           "1500": "ba2857b2",
           "3000": "6e81920e"
-        }
+        },
+        "svgHash": "d723a2bd"
       },
       "tampa-bay-rowdies": {
         "slug": "tampa-bay-rowdies",
@@ -854,7 +914,8 @@
           "700": "ff771c6f",
           "1500": "8d8f1201",
           "3000": "1a611cb0"
-        }
+        },
+        "svgHash": "55ce2d9b"
       },
       "rhode-island": {
         "slug": "rhode-island",
@@ -868,7 +929,8 @@
           "700": "623ff997",
           "1500": "c8b7cde5",
           "3000": "8664bee3"
-        }
+        },
+        "svgHash": "a02e5304"
       },
       "sporting-jax": {
         "slug": "sporting-jax",
@@ -882,7 +944,8 @@
           "700": "4654a4ea",
           "1500": "eef8caa9",
           "3000": "f4ca926e"
-        }
+        },
+        "svgHash": "43c419a5"
       },
       "union-omaha": {
         "slug": "union-omaha",
@@ -896,7 +959,8 @@
           "700": "900b4466",
           "1500": "3cc79853",
           "3000": "c4bbe496"
-        }
+        },
+        "svgHash": "92e92b99"
       },
       "one-knoxville": {
         "slug": "one-knoxville",
@@ -910,7 +974,8 @@
           "700": "4a5afca9",
           "1500": "b7f91423",
           "3000": "cc3eb8e0"
-        }
+        },
+        "svgHash": "3845eab7"
       },
       "charlotte-independence": {
         "slug": "charlotte-independence",
@@ -924,7 +989,8 @@
           "700": "ab1e7e49",
           "1500": "9d7d07c5",
           "3000": "ec53d1b7"
-        }
+        },
+        "svgHash": "300a831e"
       },
       "av-alta": {
         "slug": "av-alta",
@@ -938,7 +1004,8 @@
           "700": "8bbe69e3",
           "1500": "3db413cd",
           "3000": "42b7e363"
-        }
+        },
+        "svgHash": "4ee8ecd0"
       },
       "athletic-club-boise": {
         "slug": "athletic-club-boise",
@@ -952,7 +1019,8 @@
           "700": "14b5f226",
           "1500": "b9bab8dc",
           "3000": "1674e9f1"
-        }
+        },
+        "svgHash": "426cb2af"
       },
       "fort-wayne": {
         "slug": "fort-wayne",
@@ -966,7 +1034,8 @@
           "700": "992985fa",
           "1500": "c5bb9318",
           "3000": "31e9904a"
-        }
+        },
+        "svgHash": "c62fee49"
       },
       "forward-madison": {
         "slug": "forward-madison",
@@ -980,7 +1049,8 @@
           "700": "4e8d7d75",
           "1500": "04da16b5",
           "3000": "0367e981"
-        }
+        },
+        "svgHash": "cb85f6f0"
       },
       "spokane-velocity": {
         "slug": "spokane-velocity",
@@ -994,7 +1064,8 @@
           "700": "e1413877",
           "1500": "4910ddbf",
           "3000": "535b2e3f"
-        }
+        },
+        "svgHash": "33761424"
       },
       "fc-naples": {
         "slug": "fc-naples",
@@ -1008,7 +1079,8 @@
           "700": "1c0f7eef",
           "1500": "8305d76f",
           "3000": "1ccfb65f"
-        }
+        },
+        "svgHash": "65a65cc8"
       },
       "chattanooga-red-wolves": {
         "slug": "chattanooga-red-wolves",
@@ -1022,7 +1094,8 @@
           "700": "35870843",
           "1500": "680f2224",
           "3000": "234a4d0f"
-        }
+        },
+        "svgHash": "ccf5c5e7"
       },
       "sarasota-paradise": {
         "slug": "sarasota-paradise",
@@ -1036,7 +1109,8 @@
           "700": "42372f9a",
           "1500": "234a3cff",
           "3000": "218e5d4b"
-        }
+        },
+        "svgHash": "66d33b7e"
       },
       "westchester": {
         "slug": "westchester",
@@ -1050,7 +1124,8 @@
           "700": "c77cdd99",
           "1500": "fb855c45",
           "3000": "c9feeb47"
-        }
+        },
+        "svgHash": "806ce52e"
       },
       "portland-hearts-of-pine": {
         "slug": "portland-hearts-of-pine",
@@ -1064,7 +1139,8 @@
           "700": "c8cfca3e",
           "1500": "b705e6cd",
           "3000": "c6df4355"
-        }
+        },
+        "svgHash": "8f8a42a8"
       },
       "corpus-christi": {
         "slug": "corpus-christi",
@@ -1078,7 +1154,8 @@
           "700": "4d3ff8b6",
           "1500": "929f1f11",
           "3000": "988d8e14"
-        }
+        },
+        "svgHash": "bbe1d145"
       },
       "richmond-kickers": {
         "slug": "richmond-kickers",
@@ -1092,7 +1169,8 @@
           "700": "61fe6188",
           "1500": "ee5b1505",
           "3000": "b3414aca"
-        }
+        },
+        "svgHash": "02b986c6"
       },
       "greenville-triumph": {
         "slug": "greenville-triumph",
@@ -1106,7 +1184,8 @@
           "700": "810d514e",
           "1500": "2b4db0b7",
           "3000": "6f03f873"
-        }
+        },
+        "svgHash": "00601065"
       },
       "new-york-cosmos": {
         "slug": "new-york-cosmos",
@@ -1120,7 +1199,8 @@
           "700": "4aab3f6d",
           "1500": "97081922",
           "3000": "3b32467b"
-        }
+        },
+        "svgHash": "60fa2999"
       },
       "angel-city-fc": {
         "slug": "angel-city-fc",
@@ -1134,7 +1214,8 @@
           "700": "5fae1f13",
           "1500": "66c8408e",
           "3000": "cad9a0b6"
-        }
+        },
+        "svgHash": "53e63537"
       },
       "bay-fc": {
         "slug": "bay-fc",
@@ -1148,7 +1229,8 @@
           "700": "51a4d9b2",
           "1500": "bd26b829",
           "3000": "f2bd5ac5"
-        }
+        },
+        "svgHash": "90ab9100"
       },
       "boston-legacy-fc": {
         "slug": "boston-legacy-fc",
@@ -1162,7 +1244,8 @@
           "700": "3383dc93",
           "1500": "9aa29632",
           "3000": "c3e78788"
-        }
+        },
+        "svgHash": "554b8b42"
       },
       "chicago-stars-fc": {
         "slug": "chicago-stars-fc",
@@ -1176,7 +1259,8 @@
           "700": "f58e09f6",
           "1500": "934de3aa",
           "3000": "52fce012"
-        }
+        },
+        "svgHash": "dc58a6b1"
       },
       "denver-summit-fc": {
         "slug": "denver-summit-fc",
@@ -1190,7 +1274,8 @@
           "700": "78a6a5f5",
           "1500": "f8ed8808",
           "3000": "56641d27"
-        }
+        },
+        "svgHash": "988c24ca"
       },
       "houston-dash": {
         "slug": "houston-dash",
@@ -1204,7 +1289,8 @@
           "700": "57697c43",
           "1500": "37a8dace",
           "3000": "4baced94"
-        }
+        },
+        "svgHash": "58640cfc"
       },
       "kansas-city-current": {
         "slug": "kansas-city-current",
@@ -1218,7 +1304,8 @@
           "700": "270b0a59",
           "1500": "3c86ca42",
           "3000": "72422766"
-        }
+        },
+        "svgHash": "4175f349"
       },
       "gotham-fc": {
         "slug": "gotham-fc",
@@ -1232,7 +1319,8 @@
           "700": "c9306a24",
           "1500": "bd8c75ff",
           "3000": "2e2df04e"
-        }
+        },
+        "svgHash": "f8826fc6"
       },
       "north-carolina-courage": {
         "slug": "north-carolina-courage",
@@ -1246,13 +1334,15 @@
           "700": "dd25aa33",
           "1500": "d87d771d",
           "3000": "49ab5de9"
-        }
+        },
+        "svgHash": "74fc981d"
       },
       "orlando-pride": {
         "slug": "orlando-pride",
         "name": "Orlando Pride",
         "hash": "9d1875d2",
-        "league": "nwsl"
+        "league": "nwsl",
+        "svgHash": "e19ef014"
       },
       "portland-thorns-fc": {
         "slug": "portland-thorns-fc",
@@ -1266,7 +1356,8 @@
           "700": "ed76b457",
           "1500": "5a338d96",
           "3000": "c0896e4c"
-        }
+        },
+        "svgHash": "0e04907a"
       },
       "racing-louisville-fc": {
         "slug": "racing-louisville-fc",
@@ -1280,7 +1371,8 @@
           "700": "a457556c",
           "1500": "5213d991",
           "3000": "e392736a"
-        }
+        },
+        "svgHash": "d8e2cc2a"
       },
       "san-diego-wave-fc": {
         "slug": "san-diego-wave-fc",
@@ -1294,7 +1386,8 @@
           "700": "3d7e0ef4",
           "1500": "39e9cc6c",
           "3000": "ce432708"
-        }
+        },
+        "svgHash": "9007b2a6"
       },
       "seattle-reign-fc": {
         "slug": "seattle-reign-fc",
@@ -1308,7 +1401,8 @@
           "700": "533e0a92",
           "1500": "543a8c90",
           "3000": "06f93b26"
-        }
+        },
+        "svgHash": "6d9bb793"
       },
       "utah-royals-fc": {
         "slug": "utah-royals-fc",
@@ -1322,7 +1416,8 @@
           "700": "de6435e0",
           "1500": "41320585",
           "3000": "f18716f4"
-        }
+        },
+        "svgHash": "a950f273"
       },
       "washington-spirit": {
         "slug": "washington-spirit",
@@ -1336,7 +1431,8 @@
           "700": "aff04849",
           "1500": "f1688ad2",
           "3000": "ff675d5a"
-        }
+        },
+        "svgHash": "2883b129"
       },
       "north-carolina-fc": {
         "slug": "north-carolina-fc",
@@ -1350,7 +1446,8 @@
           "700": "3a4b3ae0",
           "1500": "9621a4fa",
           "3000": "a376642d"
-        }
+        },
+        "svgHash": "548023e0"
       },
       "ct-united-fc": {
         "slug": "ct-united-fc",
@@ -1364,7 +1461,8 @@
           "700": "1e1fd7b9",
           "1500": "a3135e4b",
           "3000": "de2cffb3"
-        }
+        },
+        "svgHash": "426a8c0b"
       },
       "huntsville-city-fc": {
         "slug": "huntsville-city-fc",
@@ -1378,7 +1476,8 @@
           "700": "0e4c8a53",
           "1500": "84e07bb6",
           "3000": "791e9c7e"
-        }
+        },
+        "svgHash": "b9e15c52"
       },
       "north-texas-sc": {
         "slug": "north-texas-sc",
@@ -1392,7 +1491,8 @@
           "700": "d0f37b40",
           "1500": "74ea92e7",
           "3000": "ef52661d"
-        }
+        },
+        "svgHash": "f0f9ba2b"
       },
       "sporting-kansas-city-ii": {
         "slug": "sporting-kansas-city-ii",
@@ -1406,7 +1506,8 @@
           "700": "1b643bf2",
           "1500": "b2ca9387",
           "3000": "b4316370"
-        }
+        },
+        "svgHash": "01daae64"
       },
       "tacoma-defiance": {
         "slug": "tacoma-defiance",
@@ -1420,7 +1521,8 @@
           "700": "52bd7600",
           "1500": "8493c27e",
           "3000": "66c05692"
-        }
+        },
+        "svgHash": "54e9f360"
       },
       "atlanta-united-2": {
         "slug": "atlanta-united-2",
@@ -1434,7 +1536,8 @@
           "700": "ed5f04e8",
           "1500": "d5dd70c0",
           "3000": "0b41b9cf"
-        }
+        },
+        "svgHash": "11f6b4b1"
       },
       "fc-cincinnati-2": {
         "slug": "fc-cincinnati-2",
@@ -1448,7 +1551,8 @@
           "700": "e925ca6e",
           "1500": "15da3933",
           "3000": "178837fb"
-        }
+        },
+        "svgHash": "6cb138a7"
       },
       "red-bull-new-york-ii": {
         "slug": "red-bull-new-york-ii",
@@ -1462,7 +1566,8 @@
           "700": "c597ab8d",
           "1500": "19dfeb53",
           "3000": "e3aae421"
-        }
+        },
+        "svgHash": "625355b1"
       },
       "real-monarchs": {
         "slug": "real-monarchs",
@@ -1476,7 +1581,8 @@
           "700": "a0fa7fbb",
           "1500": "eed1a5c4",
           "3000": "9158a316"
-        }
+        },
+        "svgHash": "c6840531"
       },
       "lafc-2": {
         "slug": "lafc-2",
@@ -1490,7 +1596,8 @@
           "700": "16113eda",
           "1500": "fcdd79e3",
           "3000": "bccdaa5a"
-        }
+        },
+        "svgHash": "2f0c0bba"
       },
       "memphis-901-fc": {
         "slug": "memphis-901-fc",
@@ -1504,7 +1611,8 @@
           "700": "205db28d",
           "1500": "1d653695",
           "3000": "60292630"
-        }
+        },
+        "svgHash": "48a76e5f"
       },
       "vice-city-club-de-futbol": {
         "slug": "vice-city-club-de-futbol",
@@ -1518,7 +1626,8 @@
           "700": "45544a52",
           "1500": "45c6c95d",
           "3000": "f47d6ffa"
-        }
+        },
+        "svgHash": "d5342baa"
       },
       "rockford-fc": {
         "slug": "rockford-fc",
@@ -1532,7 +1641,8 @@
           "700": "d087add1",
           "1500": "2ef2947f",
           "3000": "59cadd5f"
-        }
+        },
+        "svgHash": "156259c0"
       },
       "st-louis-development-academy": {
         "slug": "st-louis-development-academy",
@@ -1546,7 +1656,8 @@
           "700": "e1756ec5",
           "1500": "ed55d8a8",
           "3000": "ca9ab99f"
-        }
+        },
+        "svgHash": "296256c1"
       },
       "the-town-fc": {
         "slug": "the-town-fc",
@@ -1560,7 +1671,8 @@
           "700": "c3edbf36",
           "1500": "9e8b98df",
           "3000": "0b357644"
-        }
+        },
+        "svgHash": "bfe6a618"
       },
       "bohfs-st-louis": {
         "slug": "bohfs-st-louis",
@@ -1574,7 +1686,8 @@
           "700": "e6858a41",
           "1500": "04b85636",
           "3000": "82507461"
-        }
+        },
+        "svgHash": "e33d1629"
       },
       "chicago-house-ac": {
         "slug": "chicago-house-ac",
@@ -1588,7 +1701,8 @@
           "700": "5f21d073",
           "1500": "fb74df51",
           "3000": "32fa79aa"
-        }
+        },
+        "svgHash": "358cb045"
       },
       "players-development-academy": {
         "slug": "players-development-academy",
@@ -1602,7 +1716,8 @@
           "700": "52809a87",
           "1500": "66929f14",
           "3000": "11fb480f"
-        }
+        },
+        "svgHash": "8868f11b"
       },
       "ristozi-fc": {
         "slug": "ristozi-fc",
@@ -1616,7 +1731,8 @@
           "700": "05efbd94",
           "1500": "95abee2a",
           "3000": "b4c8fe6f"
-        }
+        },
+        "svgHash": "b9517709"
       },
       "union-10-fc": {
         "slug": "union-10-fc",
@@ -1630,7 +1746,8 @@
           "700": "fd49bc17",
           "1500": "16f6fcaf",
           "3000": "2d344a49"
-        }
+        },
+        "svgHash": "d41030c3"
       },
       "aledo-sc": {
         "slug": "aledo-sc",
@@ -1644,7 +1761,8 @@
           "700": "73c21138",
           "1500": "99a77763",
           "3000": "da3030d6"
-        }
+        },
+        "svgHash": "f3fd2c28"
       },
       "la-sol-athletics": {
         "slug": "la-sol-athletics",
@@ -1658,7 +1776,8 @@
           "700": "5fea0ea4",
           "1500": "cf528f33",
           "3000": "0f1829e2"
-        }
+        },
+        "svgHash": "b0dd2c08"
       },
       "futsoc": {
         "slug": "futsoc",
@@ -1672,7 +1791,8 @@
           "700": "0329d29b",
           "1500": "72b3048e",
           "3000": "4fdfec9e"
-        }
+        },
+        "svgHash": "cb4e740d"
       },
       "fort-worth-vaqueros-fc": {
         "slug": "fort-worth-vaqueros-fc",
@@ -1686,7 +1806,8 @@
           "700": "80201bb3",
           "1500": "a3ce6d82",
           "3000": "e908c1c2"
-        }
+        },
+        "svgHash": "2813cac1"
       },
       "jacksonville-armada-fc": {
         "slug": "jacksonville-armada-fc",
@@ -1700,7 +1821,8 @@
           "700": "e5d8a590",
           "1500": "1765c0a0",
           "3000": "bfb1c694"
-        }
+        },
+        "svgHash": "38426e0e"
       },
       "maryland-bobcats-fc": {
         "slug": "maryland-bobcats-fc",
@@ -1714,7 +1836,8 @@
           "700": "3285049a",
           "1500": "b4399799",
           "3000": "401622b8"
-        }
+        },
+        "svgHash": "25173386"
       },
       "west-chester-united-sc": {
         "slug": "west-chester-united-sc",
@@ -1728,7 +1851,8 @@
           "700": "2c57b0d6",
           "1500": "aea1d44b",
           "3000": "b7f759c8"
-        }
+        },
+        "svgHash": "122691ba"
       },
       "rkc-third-coast-fc": {
         "slug": "rkc-third-coast-fc",
@@ -1742,7 +1866,8 @@
           "700": "b358bc0d",
           "1500": "371c7512",
           "3000": "2ed2166c"
-        }
+        },
+        "svgHash": "8203d94b"
       },
       "mississippi-brilla-fc": {
         "slug": "mississippi-brilla-fc",
@@ -1756,7 +1881,8 @@
           "700": "34c2d65d",
           "1500": "6cf64a47",
           "3000": "efb5a551"
-        }
+        },
+        "svgHash": "706ea8f9"
       },
       "south-carolina-united-fc": {
         "slug": "south-carolina-united-fc",
@@ -1770,7 +1896,8 @@
           "700": "f59aaba3",
           "1500": "48c8307d",
           "3000": "82105c41"
-        }
+        },
+        "svgHash": "3a5e93a9"
       },
       "colorado-storm": {
         "slug": "colorado-storm",
@@ -1784,7 +1911,8 @@
           "700": "1b8b048f",
           "1500": "9f87aed6",
           "3000": "b3e2344f"
-        }
+        },
+        "svgHash": "b5255128"
       },
       "lancaster-inferno": {
         "slug": "lancaster-inferno",
@@ -1798,7 +1926,8 @@
           "700": "39961b72",
           "1500": "61c3fa48",
           "3000": "ac946e13"
-        }
+        },
+        "svgHash": "8c3d5aa9"
       },
       "sioux-falls-city-fc": {
         "slug": "sioux-falls-city-fc",
@@ -1812,7 +1941,8 @@
           "700": "11ec0abf",
           "1500": "c916de02",
           "3000": "daadead8"
-        }
+        },
+        "svgHash": "dd01a133"
       },
       "nevada-futbol-club": {
         "slug": "nevada-futbol-club",
@@ -1826,7 +1956,8 @@
           "700": "f3ac55b0",
           "1500": "b6c08a98",
           "3000": "0b6bb726"
-        }
+        },
+        "svgHash": "e16f2906"
       },
       "los-angeles-sc": {
         "slug": "los-angeles-sc",
@@ -1840,7 +1971,8 @@
           "700": "11e4e26c",
           "1500": "0153592d",
           "3000": "ef08e07f"
-        }
+        },
+        "svgHash": "cd3b6cc3"
       },
       "tennessee-sc": {
         "slug": "tennessee-sc",
@@ -1854,7 +1986,8 @@
           "700": "0bec6e0c",
           "1500": "413ac6c2",
           "3000": "8cbb7b5d"
-        }
+        },
+        "svgHash": "8593e6ab"
       },
       "lane-united-fc": {
         "slug": "lane-united-fc",
@@ -1868,7 +2001,8 @@
           "700": "e19b1388",
           "1500": "6d6f40b0",
           "3000": "1c364321"
-        }
+        },
+        "svgHash": "05329ac5"
       },
       "fc-tucson": {
         "slug": "fc-tucson",
@@ -1882,7 +2016,8 @@
           "700": "bec1b547",
           "1500": "52c45ffc",
           "3000": "b0da45fa"
-        }
+        },
+        "svgHash": "e0aeea29"
       },
       "dayton-dutch-lions-fc": {
         "slug": "dayton-dutch-lions-fc",
@@ -1896,7 +2031,8 @@
           "700": "333067a7",
           "1500": "f6e0b557",
           "3000": "d5a3a37f"
-        }
+        },
+        "svgHash": "a54c034b"
       },
       "portland-cherry-bombs-fc": {
         "slug": "portland-cherry-bombs-fc",
@@ -1910,7 +2046,8 @@
           "700": "87128757",
           "1500": "98bec376",
           "3000": "22452bce"
-        }
+        },
+        "svgHash": "1773ffd4"
       },
       "rally-madison-fc": {
         "slug": "rally-madison-fc",
@@ -1924,7 +2061,8 @@
           "700": "db3d3cdc",
           "1500": "ce20a0b1",
           "3000": "84b584ec"
-        }
+        },
+        "svgHash": "a83226ae"
       },
       "reading-united-ac": {
         "slug": "reading-united-ac",
@@ -1938,7 +2076,8 @@
           "700": "53efcce8",
           "1500": "eb3dc4f7",
           "3000": "28112052"
-        }
+        },
+        "svgHash": "c9dcdf95"
       },
       "chattanooga-fc": {
         "slug": "chattanooga-fc",
@@ -1952,7 +2091,8 @@
           "700": "3f26eb5d",
           "1500": "26756775",
           "3000": "19495766"
-        }
+        },
+        "svgHash": "8336926e"
       },
       "ventura-county-fusion": {
         "slug": "ventura-county-fusion",
@@ -1966,7 +2106,8 @@
           "700": "14b81d25",
           "1500": "29bb1cfc",
           "3000": "65b1fb2b"
-        }
+        },
+        "svgHash": "a3cc5711"
       },
       "forest-city-cleveland": {
         "slug": "forest-city-cleveland",
@@ -1980,7 +2121,8 @@
           "700": "924b401d",
           "1500": "6c6d9f93",
           "3000": "8e6e3dc2"
-        }
+        },
+        "svgHash": "f399b55e"
       },
       "port-st-lucie-sc": {
         "slug": "port-st-lucie-sc",
@@ -1994,7 +2136,8 @@
           "700": "6475885e",
           "1500": "79df9c8d",
           "3000": "d2bd66bd"
-        }
+        },
+        "svgHash": "19adcabe"
       },
       "south-georgia-tormenta-fc": {
         "slug": "south-georgia-tormenta-fc",
@@ -2008,7 +2151,8 @@
           "700": "5d1e5be1",
           "1500": "35ee38b3",
           "3000": "8aa26f94"
-        }
+        },
+        "svgHash": "81f34b4b"
       },
       "soccer-paradise-fc": {
         "slug": "soccer-paradise-fc",
@@ -2022,7 +2166,8 @@
           "700": "60ad43c1",
           "1500": "ffbae756",
           "3000": "1db8c5d8"
-        }
+        },
+        "svgHash": "30e779e3"
       },
       "kings-hammer-columbus": {
         "slug": "kings-hammer-columbus",
@@ -2036,7 +2181,8 @@
           "700": "5f60d5b8",
           "1500": "e4f07201",
           "3000": "2f178d9f"
-        }
+        },
+        "svgHash": "0e3c2ded"
       },
       "san-juan-sc": {
         "slug": "san-juan-sc",
@@ -2050,7 +2196,8 @@
           "700": "b8709e44",
           "1500": "7d2676a5",
           "3000": "2299aa2e"
-        }
+        },
+        "svgHash": "688cd77b"
       },
       "tacoma-stars": {
         "slug": "tacoma-stars",
@@ -2064,7 +2211,8 @@
           "700": "500dae01",
           "1500": "99be8974",
           "3000": "ff10ec19"
-        }
+        },
+        "svgHash": "46db7db0"
       },
       "austin-rise-fc": {
         "slug": "austin-rise-fc",
@@ -2078,7 +2226,8 @@
           "700": "299c959f",
           "1500": "391b84be",
           "3000": "84c34287"
-        }
+        },
+        "svgHash": "024929e4"
       },
       "ac-st-louis": {
         "slug": "ac-st-louis",
@@ -2092,7 +2241,8 @@
           "700": "2ab2136d",
           "1500": "bac63932",
           "3000": "3f77a3b8"
-        }
+        },
+        "svgHash": "8f0905f9"
       },
       "atlanta-silverbacks": {
         "slug": "atlanta-silverbacks",
@@ -2106,7 +2256,8 @@
           "700": "0ba3e3ab",
           "1500": "2eb2577a",
           "3000": "71a8221f"
-        }
+        },
+        "svgHash": "5773eba4"
       },
       "austin-bold-fc": {
         "slug": "austin-bold-fc",
@@ -2120,7 +2271,8 @@
           "700": "d1b03128",
           "1500": "ba0d7092",
           "3000": "8ff855b4"
-        }
+        },
+        "svgHash": "3026aa32"
       },
       "bethlehem-steel-fc": {
         "slug": "bethlehem-steel-fc",
@@ -2134,7 +2286,8 @@
           "700": "ff7f31e0",
           "1500": "1afcf75d",
           "3000": "cb720b47"
-        }
+        },
+        "svgHash": "909df238"
       },
       "central-valley-fuego-fc": {
         "slug": "central-valley-fuego-fc",
@@ -2148,7 +2301,8 @@
           "700": "bc044d95",
           "1500": "2987602e",
           "3000": "ddd42f21"
-        }
+        },
+        "svgHash": "d5e73261"
       },
       "cincinnati-kings": {
         "slug": "cincinnati-kings",
@@ -2162,7 +2316,8 @@
           "700": "8ecebf36",
           "1500": "675260d0",
           "3000": "3ba2fa00"
-        }
+        },
+        "svgHash": "12c62a97"
       },
       "cleveland-city-stars": {
         "slug": "cleveland-city-stars",
@@ -2176,7 +2331,8 @@
           "700": "23f52be7",
           "1500": "4d12519a",
           "3000": "00cc2f8e"
-        }
+        },
+        "svgHash": "9debc69f"
       },
       "fc-hasental": {
         "slug": "fc-hasental",
@@ -2190,7 +2346,8 @@
           "700": "4079bfac",
           "1500": "1097d6d6",
           "3000": "19ea7deb"
-        }
+        },
+        "svgHash": "8dfa6651"
       },
       "fort-lauderdale-strikers": {
         "slug": "fort-lauderdale-strikers",
@@ -2204,7 +2361,8 @@
           "700": "27dd5adf",
           "1500": "aec7d9b7",
           "3000": "e0c497f8"
-        }
+        },
+        "svgHash": "7b1995ef"
       },
       "fresno-fc": {
         "slug": "fresno-fc",
@@ -2218,7 +2376,8 @@
           "700": "8e4d3a38",
           "1500": "cc38e800",
           "3000": "ed9196e4"
-        }
+        },
+        "svgHash": "7735c871"
       },
       "grand-rapids-fc": {
         "slug": "grand-rapids-fc",
@@ -2232,7 +2391,8 @@
           "700": "c4d8bc18",
           "1500": "ccdc4b5c",
           "3000": "b3a0df4d"
-        }
+        },
+        "svgHash": "5c4f4a77"
       },
       "lansing-ignite-fc": {
         "slug": "lansing-ignite-fc",
@@ -2246,7 +2406,8 @@
           "700": "0f6b4d7f",
           "1500": "bcc9decf",
           "3000": "e03f6970"
-        }
+        },
+        "svgHash": "7e40a2b9"
       },
       "lansing-united": {
         "slug": "lansing-united",
@@ -2260,37 +2421,43 @@
           "700": "5f2a1b89",
           "1500": "365b4868",
           "3000": "6c5143cf"
-        }
+        },
+        "svgHash": "9011922b"
       },
       "northern-colorado-hailstorm-fc": {
         "slug": "northern-colorado-hailstorm-fc",
         "name": "Northern Colorado Hailstorm FC",
         "hash": "fc7d6062",
-        "league": "mls"
+        "league": "mls",
+        "svgHash": "f61ea592"
       },
       "queensboro-fc": {
         "slug": "queensboro-fc",
         "name": "Queensboro FC",
         "hash": "7f939cc6",
-        "league": "mls"
+        "league": "mls",
+        "svgHash": "a72fa099"
       },
       "rayo-okc": {
         "slug": "rayo-okc",
         "name": "Rayo OKC",
         "hash": "bff4e303",
-        "league": "mls"
+        "league": "mls",
+        "svgHash": "77e9ef05"
       },
       "reno-1868-fc": {
         "slug": "reno-1868-fc",
         "name": "Reno 1868 FC",
         "hash": "a126a8a8",
-        "league": "mls"
+        "league": "mls",
+        "svgHash": "0c127e63"
       },
       "rio-grande-valley-fc-toros": {
         "slug": "rio-grande-valley-fc-toros",
         "name": "Rio Grande Valley FC Toros",
         "hash": "ec863b8d",
-        "league": "mls"
+        "league": "mls",
+        "svgHash": "a13661fd"
       }
     }
   }

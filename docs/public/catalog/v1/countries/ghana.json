@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "ghana",
     "iso2": "GH",
@@ -19,7 +19,8 @@
           "700": "a917b218",
           "1500": "f3b29d9a",
           "3000": "980ee8c4"
-        }
+        },
+        "svgHash": "193aac04"
       },
       "ghana-national-team": {
         "slug": "ghana-national-team",
@@ -32,7 +33,8 @@
           "700": "e6bfb41d",
           "1500": "c5680848",
           "3000": "f288a094"
-        }
+        },
+        "svgHash": "da57b47b"
       }
     },
     "clubs": {
@@ -48,7 +50,8 @@
           "700": "0fa781a4",
           "1500": "fb783502",
           "3000": "e5056b73"
-        }
+        },
+        "svgHash": "f1b20d00"
       },
       "vision-fc": {
         "slug": "vision-fc",
@@ -62,7 +65,8 @@
           "700": "c5d5602b",
           "1500": "38fa5001",
           "3000": "a6cb2f4a"
-        }
+        },
+        "svgHash": "46f121fe"
       },
       "samartex": {
         "slug": "samartex",
@@ -76,7 +80,8 @@
           "700": "8052ca48",
           "1500": "cfc98fe7",
           "3000": "435802dc"
-        }
+        },
+        "svgHash": "ee93c7b9"
       },
       "bechem-united": {
         "slug": "bechem-united",
@@ -90,7 +95,8 @@
           "700": "e8dba8b0",
           "1500": "3d0fe794",
           "3000": "4174081e"
-        }
+        },
+        "svgHash": "fe063d52"
       },
       "basake-holy-stars": {
         "slug": "basake-holy-stars",
@@ -104,7 +110,8 @@
           "700": "ccba6e49",
           "1500": "66366e7f",
           "3000": "60990e61"
-        }
+        },
+        "svgHash": "ab5aede5"
       },
       "asante-kotoko": {
         "slug": "asante-kotoko",
@@ -118,7 +125,8 @@
           "700": "b6e19797",
           "1500": "780cd576",
           "3000": "e5dd6b95"
-        }
+        },
+        "svgHash": "e29f0cac"
       },
       "debibi-united": {
         "slug": "debibi-united",
@@ -132,7 +140,8 @@
           "700": "1810593a",
           "1500": "2052457a",
           "3000": "19677b3d"
-        }
+        },
+        "svgHash": "793ae0b0"
       },
       "ashantigold-04": {
         "slug": "ashantigold-04",
@@ -146,7 +155,8 @@
           "700": "937829d4",
           "1500": "03645d9f",
           "3000": "b3e8f89e"
-        }
+        },
+        "svgHash": "91f40dc7"
       },
       "port-city-fc": {
         "slug": "port-city-fc",
@@ -160,7 +170,8 @@
           "700": "51d524b0",
           "1500": "29d1c07b",
           "3000": "fa400119"
-        }
+        },
+        "svgHash": "6623ebee"
       },
       "aduana-stars": {
         "slug": "aduana-stars",
@@ -174,7 +185,8 @@
           "700": "7e6708ba",
           "1500": "b4d42e90",
           "3000": "f6abbdc1"
-        }
+        },
+        "svgHash": "f28324a3"
       },
       "heart-of-lions": {
         "slug": "heart-of-lions",
@@ -188,7 +200,8 @@
           "700": "6a013bfc",
           "1500": "88189319",
           "3000": "b29fb4bf"
-        }
+        },
+        "svgHash": "f753de9d"
       },
       "dreams-fc": {
         "slug": "dreams-fc",
@@ -202,7 +215,8 @@
           "700": "0a2840a3",
           "1500": "1cc3e54d",
           "3000": "8ad890b6"
-        }
+        },
+        "svgHash": "c94d69d1"
       },
       "medeama-sc": {
         "slug": "medeama-sc",
@@ -216,7 +230,8 @@
           "700": "b3798c10",
           "1500": "61c2dac2",
           "3000": "ffa16fd7"
-        }
+        },
+        "svgHash": "372dfb52"
       },
       "swedru-all-blacks": {
         "slug": "swedru-all-blacks",
@@ -230,7 +245,8 @@
           "700": "14526545",
           "1500": "75c80f3d",
           "3000": "f145c365"
-        }
+        },
+        "svgHash": "2d4e2059"
       },
       "bibiani-gold-stars": {
         "slug": "bibiani-gold-stars",
@@ -244,7 +260,8 @@
           "700": "1d93a0bc",
           "1500": "9927ccaf",
           "3000": "e05ca777"
-        }
+        },
+        "svgHash": "fa2b7e71"
       },
       "karela-united": {
         "slug": "karela-united",
@@ -258,7 +275,8 @@
           "700": "104e80de",
           "1500": "5ee6ba64",
           "3000": "6c5682b4"
-        }
+        },
+        "svgHash": "ee93b081"
       },
       "young-apostles": {
         "slug": "young-apostles",
@@ -272,7 +290,8 @@
           "700": "0c226362",
           "1500": "831f92ea",
           "3000": "c1f2d99e"
-        }
+        },
+        "svgHash": "1a8dd4f1"
       },
       "berekum-chelsea": {
         "slug": "berekum-chelsea",
@@ -286,7 +305,8 @@
           "700": "818dab9e",
           "1500": "e3d9d747",
           "3000": "d6fea4ed"
-        }
+        },
+        "svgHash": "53909c9c"
       }
     }
   }

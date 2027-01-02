@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "sweden",
     "iso2": "SE",
@@ -19,7 +19,8 @@
           "700": "fc94b578",
           "1500": "e7fc03e6",
           "3000": "02268512"
-        }
+        },
+        "svgHash": "a295ccc2"
       },
       "superettan": {
         "slug": "superettan",
@@ -32,7 +33,8 @@
           "700": "f9f32109",
           "1500": "8796f38b",
           "3000": "ea75cf70"
-        }
+        },
+        "svgHash": "9f81e3ba"
       },
       "sweden-national-team": {
         "slug": "sweden-national-team",
@@ -45,7 +47,8 @@
           "700": "5768c47a",
           "1500": "6051a047",
           "3000": "66cd6741"
-        }
+        },
+        "svgHash": "c0266329"
       }
     },
     "clubs": {
@@ -61,7 +64,8 @@
           "700": "9bb1c243",
           "1500": "896fe944",
           "3000": "380ccfe3"
-        }
+        },
+        "svgHash": "48768134"
       },
       "brommapojkarna": {
         "slug": "brommapojkarna",
@@ -75,7 +79,8 @@
           "700": "ad38d823",
           "1500": "76ff86a2",
           "3000": "be86b1c7"
-        }
+        },
+        "svgHash": "0849297c"
       },
       "degerfors": {
         "slug": "degerfors",
@@ -89,7 +94,8 @@
           "700": "29d3ac91",
           "1500": "34b3e3b4",
           "3000": "c9e8bdaa"
-        }
+        },
+        "svgHash": "dd76f937"
       },
       "djurgarden": {
         "slug": "djurgarden",
@@ -103,7 +109,8 @@
           "700": "f14c5070",
           "1500": "8b0380a1",
           "3000": "b60623f0"
-        }
+        },
+        "svgHash": "a59b1081"
       },
       "elfsborg": {
         "slug": "elfsborg",
@@ -117,7 +124,8 @@
           "700": "13c65cbe",
           "1500": "61e14696",
           "3000": "a0fc9e1d"
-        }
+        },
+        "svgHash": "e734d144"
       },
       "gais": {
         "slug": "gais",
@@ -131,7 +139,8 @@
           "700": "e4cb1a07",
           "1500": "968386e6",
           "3000": "a6f4ff5a"
-        }
+        },
+        "svgHash": "934ad353"
       },
       "goteborg": {
         "slug": "goteborg",
@@ -145,7 +154,8 @@
           "700": "7eebcd1f",
           "1500": "b49379fe",
           "3000": "7b04615e"
-        }
+        },
+        "svgHash": "7dbe0b90"
       },
       "hacken": {
         "slug": "hacken",
@@ -159,7 +169,8 @@
           "700": "0ba17e7a",
           "1500": "8b1dd979",
           "3000": "3445dedd"
-        }
+        },
+        "svgHash": "7b7ef6b2"
       },
       "halmstad": {
         "slug": "halmstad",
@@ -173,7 +184,8 @@
           "700": "6e3663f0",
           "1500": "f33ebc82",
           "3000": "93d87fde"
-        }
+        },
+        "svgHash": "b5abfaf7"
       },
       "hammarby": {
         "slug": "hammarby",
@@ -187,7 +199,8 @@
           "700": "a02d0956",
           "1500": "bf5c0370",
           "3000": "efb476e3"
-        }
+        },
+        "svgHash": "c269d32f"
       },
       "kalmar": {
         "slug": "kalmar",
@@ -201,7 +214,8 @@
           "700": "d95874fb",
           "1500": "5177ead0",
           "3000": "8b29a4c8"
-        }
+        },
+        "svgHash": "791223df"
       },
       "malmo": {
         "slug": "malmo",
@@ -215,7 +229,8 @@
           "700": "c72f044c",
           "1500": "f915f34b",
           "3000": "df557f0e"
-        }
+        },
+        "svgHash": "5258a3d6"
       },
       "mjallby": {
         "slug": "mjallby",
@@ -229,7 +244,8 @@
           "700": "e91d655c",
           "1500": "a0e1819a",
           "3000": "a0ff757a"
-        }
+        },
+        "svgHash": "271b8952"
       },
       "orgryte": {
         "slug": "orgryte",
@@ -243,7 +259,8 @@
           "700": "8f202647",
           "1500": "d87f0895",
           "3000": "164c5b0c"
-        }
+        },
+        "svgHash": "0e8df83c"
       },
       "sirius": {
         "slug": "sirius",
@@ -257,7 +274,8 @@
           "700": "72bf1c3b",
           "1500": "3d6c078c",
           "3000": "eda405ec"
-        }
+        },
+        "svgHash": "3aa26336"
       },
       "wasteras": {
         "slug": "wasteras",
@@ -271,7 +289,8 @@
           "700": "be435547",
           "1500": "5d1ba90b",
           "3000": "b96ce6a2"
-        }
+        },
+        "svgHash": "e662b1e2"
       },
       "brage": {
         "slug": "brage",
@@ -285,7 +304,8 @@
           "700": "4768ccc8",
           "1500": "0ffc6a2b",
           "3000": "3ca41cd5"
-        }
+        },
+        "svgHash": "41a0865e"
       },
       "falkenberg": {
         "slug": "falkenberg",
@@ -299,7 +319,8 @@
           "700": "d1801a07",
           "1500": "dbff1589",
           "3000": "44417db7"
-        }
+        },
+        "svgHash": "0a30c708"
       },
       "helsingborg": {
         "slug": "helsingborg",
@@ -313,7 +334,8 @@
           "700": "8fc15385",
           "1500": "9d6e6e75",
           "3000": "4b2683af"
-        }
+        },
+        "svgHash": "7685cea5"
       },
       "landskrona": {
         "slug": "landskrona",
@@ -327,7 +349,8 @@
           "700": "0abc0f8b",
           "1500": "485198ff",
           "3000": "078a5436"
-        }
+        },
+        "svgHash": "12f1d39a"
       },
       "norrkoping": {
         "slug": "norrkoping",
@@ -341,7 +364,8 @@
           "700": "292bfc77",
           "1500": "cdb5114b",
           "3000": "ef6648bc"
-        }
+        },
+        "svgHash": "8e426213"
       },
       "orebro": {
         "slug": "orebro",
@@ -355,7 +379,8 @@
           "700": "25248084",
           "1500": "0d852b02",
           "3000": "51ccf267"
-        }
+        },
+        "svgHash": "194df799"
       },
       "ostersund": {
         "slug": "ostersund",
@@ -369,7 +394,8 @@
           "700": "8344d723",
           "1500": "14ffb06d",
           "3000": "bd5489d7"
-        }
+        },
+        "svgHash": "364cc1f6"
       },
       "varnamo": {
         "slug": "varnamo",
@@ -383,7 +409,8 @@
           "700": "30d1ab4d",
           "1500": "bed4b115",
           "3000": "bf1add25"
-        }
+        },
+        "svgHash": "dd79561c"
       },
       "varbergs-bois": {
         "slug": "varbergs-bois",
@@ -397,7 +424,8 @@
           "700": "381d4556",
           "1500": "f88be1e0",
           "3000": "b2573455"
-        }
+        },
+        "svgHash": "8bbd25f5"
       },
       "nordic-united-fc": {
         "slug": "nordic-united-fc",
@@ -411,7 +439,8 @@
           "700": "40485d0c",
           "1500": "f15d8009",
           "3000": "f91877de"
-        }
+        },
+        "svgHash": "4a149e83"
       },
       "ik-oddevold": {
         "slug": "ik-oddevold",
@@ -425,7 +454,8 @@
           "700": "187c1433",
           "1500": "ab20d088",
           "3000": "19cb52dc"
-        }
+        },
+        "svgHash": "c4daee41"
       },
       "osters-if": {
         "slug": "osters-if",
@@ -439,7 +469,8 @@
           "700": "cc7f3757",
           "1500": "ba733bdf",
           "3000": "33a114a7"
-        }
+        },
+        "svgHash": "297850dd"
       },
       "sandvikens-if": {
         "slug": "sandvikens-if",
@@ -453,7 +484,8 @@
           "700": "4d8c389d",
           "1500": "687648ff",
           "3000": "16bda429"
-        }
+        },
+        "svgHash": "1dd249f4"
       },
       "ljungskile-sk": {
         "slug": "ljungskile-sk",
@@ -467,7 +499,8 @@
           "700": "894e0974",
           "1500": "c2dccdf7",
           "3000": "36af699c"
-        }
+        },
+        "svgHash": "14542163"
       },
       "norrby-if": {
         "slug": "norrby-if",
@@ -481,7 +514,8 @@
           "700": "e6b94636",
           "1500": "91beebf4",
           "3000": "7b96fcb0"
-        }
+        },
+        "svgHash": "47e0562c"
       },
       "gif-sundsvall": {
         "slug": "gif-sundsvall",
@@ -495,7 +529,8 @@
           "700": "c9f41645",
           "1500": "291f3c5d",
           "3000": "1644d0fb"
-        }
+        },
+        "svgHash": "f319f477"
       },
       "dalkurd": {
         "slug": "dalkurd",
@@ -509,7 +544,8 @@
           "700": "1ac33ab7",
           "1500": "40c6379f",
           "3000": "1b9efa9d"
-        }
+        },
+        "svgHash": "c5945089"
       },
       "gefle": {
         "slug": "gefle",
@@ -523,7 +559,8 @@
           "700": "36fb74f5",
           "1500": "ed2000df",
           "3000": "680b7776"
-        }
+        },
+        "svgHash": "e14a17d7"
       },
       "oster": {
         "slug": "oster",
@@ -543,7 +580,8 @@
           "700": "5d77fd9b",
           "1500": "c0ebdb0d",
           "3000": "db36d80d"
-        }
+        },
+        "svgHash": "6e20a4c7"
       },
       "atvidabergs-ff": {
         "slug": "atvidabergs-ff",
@@ -557,7 +595,8 @@
           "700": "01034eb8",
           "1500": "e0b6b79d",
           "3000": "1e19b7ed"
-        }
+        },
+        "svgHash": "a2dcf726"
       },
       "balinge-if": {
         "slug": "balinge-if",
@@ -571,7 +610,8 @@
           "700": "eed371a7",
           "1500": "1721ecb3",
           "3000": "e9e174cd"
-        }
+        },
+        "svgHash": "9eccfa43"
       },
       "fc-trollhattan": {
         "slug": "fc-trollhattan",
@@ -585,7 +625,8 @@
           "700": "fe43348c",
           "1500": "2984b25f",
           "3000": "f252b6d2"
-        }
+        },
+        "svgHash": "32c2b6d2"
       },
       "ifk-lidingo-fk": {
         "slug": "ifk-lidingo-fk",
@@ -599,7 +640,8 @@
           "700": "a15b4cc9",
           "1500": "29eeaefe",
           "3000": "ad9dc5f3"
-        }
+        },
+        "svgHash": "47a6c63e"
       },
       "ifk-lulea": {
         "slug": "ifk-lulea",
@@ -613,7 +655,8 @@
           "700": "fcfdf444",
           "1500": "0eff6aaf",
           "3000": "8cc9f854"
-        }
+        },
+        "svgHash": "cfe939e6"
       },
       "ifk-mora-fk": {
         "slug": "ifk-mora-fk",
@@ -627,7 +670,8 @@
           "700": "76bd4eb3",
           "1500": "eb2f1386",
           "3000": "16ce9ac0"
-        }
+        },
+        "svgHash": "65eac22f"
       },
       "ifk-stockholm": {
         "slug": "ifk-stockholm",
@@ -641,7 +685,8 @@
           "700": "06037af5",
           "1500": "a2789c02",
           "3000": "3593276b"
-        }
+        },
+        "svgHash": "f59ea42c"
       },
       "ifk-timra": {
         "slug": "ifk-timra",
@@ -655,7 +700,8 @@
           "700": "e749b118",
           "1500": "91fc6c26",
           "3000": "000f6896"
-        }
+        },
+        "svgHash": "d09e89d9"
       },
       "ifk-trelleborg": {
         "slug": "ifk-trelleborg",
@@ -669,7 +715,8 @@
           "700": "dd61a7a4",
           "1500": "22782b29",
           "3000": "dccb1b97"
-        }
+        },
+        "svgHash": "c0c483d9"
       },
       "ifk-uddevalla": {
         "slug": "ifk-uddevalla",
@@ -683,7 +730,8 @@
           "700": "12292d44",
           "1500": "1ff90d08",
           "3000": "a4f2378d"
-        }
+        },
+        "svgHash": "01bd23da"
       },
       "ifk-umea": {
         "slug": "ifk-umea",
@@ -697,7 +745,8 @@
           "700": "a39ef139",
           "1500": "a78ff49c",
           "3000": "b4b823ab"
-        }
+        },
+        "svgHash": "e25869ca"
       },
       "ifk-uppsala-fotboll": {
         "slug": "ifk-uppsala-fotboll",
@@ -711,7 +760,8 @@
           "700": "b39ba0b7",
           "1500": "cf33c923",
           "3000": "eade382c"
-        }
+        },
+        "svgHash": "38ce6cc5"
       },
       "jitex-bk": {
         "slug": "jitex-bk",
@@ -725,7 +775,8 @@
           "700": "26a4a938",
           "1500": "43a2fdb6",
           "3000": "8ff31c24"
-        }
+        },
+        "svgHash": "72b7488c"
       },
       "pitea-if-fotboll": {
         "slug": "pitea-if-fotboll",
@@ -739,7 +790,8 @@
           "700": "a24adc1a",
           "1500": "080b1f4c",
           "3000": "3916fbde"
-        }
+        },
+        "svgHash": "b2170c3e"
       },
       "sollentuna-fk": {
         "slug": "sollentuna-fk",
@@ -753,7 +805,8 @@
           "700": "a58bd836",
           "1500": "f4197084",
           "3000": "a18f5ce7"
-        }
+        },
+        "svgHash": "acc0aa00"
       },
       "torns-if": {
         "slug": "torns-if",
@@ -767,7 +820,8 @@
           "700": "9f12280b",
           "1500": "1a972080",
           "3000": "ec8dd51d"
-        }
+        },
+        "svgHash": "6f7fe8af"
       },
       "tvaakers-if": {
         "slug": "tvaakers-if",
@@ -781,7 +835,8 @@
           "700": "c0b7deb1",
           "1500": "507c0f01",
           "3000": "b66081cc"
-        }
+        },
+        "svgHash": "f531cc0b"
       },
       "vallentuna-bk": {
         "slug": "vallentuna-bk",
@@ -795,7 +850,8 @@
           "700": "ee626c51",
           "1500": "4329e1a9",
           "3000": "758c837e"
-        }
+        },
+        "svgHash": "38bce9f6"
       },
       "jonkopings-sodra-if": {
         "slug": "jonkopings-sodra-if",
@@ -809,7 +865,8 @@
           "700": "27e9fd09",
           "1500": "8811fd13",
           "3000": "7e4f1487"
-        }
+        },
+        "svgHash": "f7ae711b"
       },
       "ifk-berga": {
         "slug": "ifk-berga",
@@ -823,7 +880,8 @@
           "700": "c120ca5a",
           "1500": "89d13a52",
           "3000": "90539021"
-        }
+        },
+        "svgHash": "5344497c"
       },
       "umea-fc": {
         "slug": "umea-fc",
@@ -837,7 +895,8 @@
           "700": "ee28d7cc",
           "1500": "9e79a933",
           "3000": "1b83d8a2"
-        }
+        },
+        "svgHash": "b01c622a"
       },
       "syrianska-fc": {
         "slug": "syrianska-fc",
@@ -851,7 +910,8 @@
           "700": "91c81e52",
           "1500": "acb755c1",
           "3000": "6f2eaa15"
-        }
+        },
+        "svgHash": "59fcc4d1"
       },
       "assyriska-ff": {
         "slug": "assyriska-ff",
@@ -865,7 +925,8 @@
           "700": "2c2119b0",
           "1500": "a9545ca4",
           "3000": "27d6e5aa"
-        }
+        },
+        "svgHash": "94d3c4cf"
       },
       "afc-eskilstuna": {
         "slug": "afc-eskilstuna",
@@ -879,7 +940,8 @@
           "700": "c779b8bf",
           "1500": "863fd910",
           "3000": "abc67510"
-        }
+        },
+        "svgHash": "0e490520"
       },
       "linkoping-fc": {
         "slug": "linkoping-fc",
@@ -893,7 +955,8 @@
           "700": "820fa1d5",
           "1500": "5eea4640",
           "3000": "17c69f22"
-        }
+        },
+        "svgHash": "9a91c5d6"
       },
       "fc-rosengard": {
         "slug": "fc-rosengard",
@@ -907,7 +970,8 @@
           "700": "3f29d287",
           "1500": "b9e19d18",
           "3000": "48bdfde9"
-        }
+        },
+        "svgHash": "34aea215"
       },
       "alingsas-if": {
         "slug": "alingsas-if",
@@ -921,7 +985,8 @@
           "700": "e7ea42d5",
           "1500": "355008c0",
           "3000": "2d2b2832"
-        }
+        },
+        "svgHash": "8e93136b"
       },
       "if-karlstad-fotboll": {
         "slug": "if-karlstad-fotboll",
@@ -935,7 +1000,8 @@
           "700": "c0f26e0c",
           "1500": "2623ddad",
           "3000": "b91363c5"
-        }
+        },
+        "svgHash": "52900070"
       },
       "husqvarna-ff": {
         "slug": "husqvarna-ff",
@@ -949,7 +1015,8 @@
           "700": "b7ee91c8",
           "1500": "cd59b0ff",
           "3000": "4f871c67"
-        }
+        },
+        "svgHash": "579ccf3d"
       },
       "enskede-ik": {
         "slug": "enskede-ik",
@@ -963,7 +1030,8 @@
           "700": "4f53b60f",
           "1500": "f574cb8b",
           "3000": "03ded6aa"
-        }
+        },
+        "svgHash": "2ceb3be6"
       },
       "gamla-upsala-sk": {
         "slug": "gamla-upsala-sk",
@@ -977,7 +1045,8 @@
           "700": "1e49b1b7",
           "1500": "2ef0659d",
           "3000": "bbebcf83"
-        }
+        },
+        "svgHash": "b0e01138"
       },
       "ik-uppsala-fotboll": {
         "slug": "ik-uppsala-fotboll",
@@ -991,7 +1060,8 @@
           "700": "85416580",
           "1500": "8f0cefff",
           "3000": "137b956e"
-        }
+        },
+        "svgHash": "eee471ba"
       },
       "eskilstuna-united-dff": {
         "slug": "eskilstuna-united-dff",
@@ -1005,7 +1075,8 @@
           "700": "8d4e1a83",
           "1500": "312da559",
           "3000": "ac4ca66d"
-        }
+        },
+        "svgHash": "4ed997b3"
       },
       "vaxjo-dff": {
         "slug": "vaxjo-dff",
@@ -1019,7 +1090,8 @@
           "700": "8a6fc09e",
           "1500": "cfaaf8ee",
           "3000": "01aa212d"
-        }
+        },
+        "svgHash": "f8aa2155"
       },
       "kif-orebro": {
         "slug": "kif-orebro",
@@ -1033,7 +1105,8 @@
           "700": "397bd13d",
           "1500": "47759193",
           "3000": "dac99e8f"
-        }
+        },
+        "svgHash": "31b02519"
       },
       "umea-ik": {
         "slug": "umea-ik",
@@ -1047,7 +1120,8 @@
           "700": "a2005930",
           "1500": "8e708aa3",
           "3000": "cfe26edf"
-        }
+        },
+        "svgHash": "628e991d"
       },
       "rosengard-ff": {
         "slug": "rosengard-ff",
@@ -1061,7 +1135,8 @@
           "700": "53bc4c0d",
           "1500": "bf868854",
           "3000": "f899426d"
-        }
+        },
+        "svgHash": "a5d773b0"
       },
       "vittsjo-gik": {
         "slug": "vittsjo-gik",
@@ -1075,7 +1150,8 @@
           "700": "291453a5",
           "1500": "c1a02f09",
           "3000": "716fd48e"
-        }
+        },
+        "svgHash": "d4e94367"
       }
     }
   }

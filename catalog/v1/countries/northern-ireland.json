@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "northern-ireland",
     "iso2": "NIR",
@@ -19,7 +19,8 @@
           "700": "40e26b1a",
           "1500": "a8a2d42a",
           "3000": "63b274e4"
-        }
+        },
+        "svgHash": "af316d11"
       },
       "northern-ireland-national-team": {
         "slug": "northern-ireland-national-team",
@@ -32,7 +33,8 @@
           "700": "754e6417",
           "1500": "5f4683e9",
           "3000": "8088cab6"
-        }
+        },
+        "svgHash": "b94828f2"
       },
       "northern-ireland-football-league": {
         "slug": "northern-ireland-football-league",
@@ -45,7 +47,8 @@
           "700": "f665bb01",
           "1500": "b23a6bb2",
           "3000": "2021f8e8"
-        }
+        },
+        "svgHash": "76e7ccb5"
       }
     },
     "clubs": {
@@ -61,7 +64,8 @@
           "700": "4a012bcb",
           "1500": "c29075e0",
           "3000": "89305744"
-        }
+        },
+        "svgHash": "d2afdfc1"
       },
       "carrick": {
         "slug": "carrick",
@@ -75,7 +79,8 @@
           "700": "752c864c",
           "1500": "3a14289a",
           "3000": "96ca3cd3"
-        }
+        },
+        "svgHash": "7baaece1"
       },
       "cliftonville": {
         "slug": "cliftonville",
@@ -89,7 +94,8 @@
           "700": "b282c508",
           "1500": "bd9520ca",
           "3000": "6016d550"
-        }
+        },
+        "svgHash": "e277d766"
       },
       "coleraine": {
         "slug": "coleraine",
@@ -103,7 +109,8 @@
           "700": "ac6ed269",
           "1500": "3afc4799",
           "3000": "b32d0d89"
-        }
+        },
+        "svgHash": "9896921f"
       },
       "crusaders": {
         "slug": "crusaders",
@@ -117,7 +124,8 @@
           "700": "aed8be3f",
           "1500": "7e5b7ff7",
           "3000": "2490c110"
-        }
+        },
+        "svgHash": "10001f7f"
       },
       "dungannon": {
         "slug": "dungannon",
@@ -131,7 +139,8 @@
           "700": "15050cf9",
           "1500": "61dd79ba",
           "3000": "acf1b7c3"
-        }
+        },
+        "svgHash": "7a42e97a"
       },
       "glentoran": {
         "slug": "glentoran",
@@ -145,7 +154,8 @@
           "700": "27b51d07",
           "1500": "dadab6c9",
           "3000": "d86dc182"
-        }
+        },
+        "svgHash": "7188e800"
       },
       "larne": {
         "slug": "larne",
@@ -159,7 +169,8 @@
           "700": "9006fe67",
           "1500": "11bf1f3c",
           "3000": "027f4ea7"
-        }
+        },
+        "svgHash": "9b328d3f"
       },
       "linfield": {
         "slug": "linfield",
@@ -173,7 +184,8 @@
           "700": "0308d30d",
           "1500": "1362b0e4",
           "3000": "2c0ff9f9"
-        }
+        },
+        "svgHash": "da81175f"
       },
       "portadown": {
         "slug": "portadown",
@@ -187,7 +199,8 @@
           "700": "a18d4291",
           "1500": "fb1cc572",
           "3000": "ce51d304"
-        }
+        },
+        "svgHash": "691f2eef"
       },
       "ballymena-united": {
         "slug": "ballymena-united",
@@ -201,7 +214,8 @@
           "700": "ce488811",
           "1500": "9e09e2c5",
           "3000": "62bc0149"
-        }
+        },
+        "svgHash": "10741d41"
       },
       "limavady-united": {
         "slug": "limavady-united",
@@ -215,7 +229,8 @@
           "700": "c0e3b0ba",
           "1500": "80577929",
           "3000": "e2280419"
-        }
+        },
+        "svgHash": "6ef82589"
       },
       "ards": {
         "slug": "ards",
@@ -229,7 +244,8 @@
           "700": "99c04035",
           "1500": "bf95d6a3",
           "3000": "9df9eacb"
-        }
+        },
+        "svgHash": "ce2414a1"
       },
       "glenavon": {
         "slug": "glenavon",
@@ -243,7 +259,8 @@
           "700": "e0b25ece",
           "1500": "3767994e",
           "3000": "cd40b3fe"
-        }
+        },
+        "svgHash": "40d53baf"
       },
       "institute": {
         "slug": "institute",
@@ -257,7 +274,8 @@
           "700": "3ccb2fc3",
           "1500": "f49c7f1f",
           "3000": "1502bd0b"
-        }
+        },
+        "svgHash": "034a1615"
       },
       "newry": {
         "slug": "newry",
@@ -271,7 +289,8 @@
           "700": "028b60c9",
           "1500": "9b2c1585",
           "3000": "8c9c80de"
-        }
+        },
+        "svgHash": "30cffd17"
       },
       "warrenpoint": {
         "slug": "warrenpoint",
@@ -285,7 +304,8 @@
           "700": "702685f5",
           "1500": "e8ee4fe3",
           "3000": "a523cde8"
-        }
+        },
+        "svgHash": "787f7a7b"
       }
     }
   }

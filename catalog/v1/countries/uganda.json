@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "uganda",
     "iso2": "UG",
@@ -11,7 +11,8 @@
         "slug": "uganda-national-team",
         "name": "Uganda National Team",
         "hash": "54035583",
-        "code": "UG"
+        "code": "UG",
+        "svgHash": "f0e23c75"
       }
     },
     "clubs": {
@@ -27,7 +28,8 @@
           "700": "3ceda221",
           "1500": "a2eb17e0",
           "3000": "70478368"
-        }
+        },
+        "svgHash": "2acbd040"
       }
     }
   }

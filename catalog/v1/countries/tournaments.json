@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "tournaments",
     "iso2": "INT",
@@ -18,7 +18,8 @@
           "700": "7042846f",
           "1500": "31d2489d",
           "3000": "1fd75f2a"
-        }
+        },
+        "svgHash": "23c4ca19"
       },
       "uefa-champions-league": {
         "slug": "uefa-champions-league",
@@ -32,7 +33,8 @@
           "700": "c16cec3d",
           "1500": "47d48d4e",
           "3000": "9358bd1b"
-        }
+        },
+        "svgHash": "8f4e9184"
       },
       "uefa-europa-league": {
         "slug": "uefa-europa-league",
@@ -46,7 +48,8 @@
           "700": "cec59481",
           "1500": "a5dfd022",
           "3000": "6228e918"
-        }
+        },
+        "svgHash": "1866dc93"
       },
       "uefa-conference-league": {
         "slug": "uefa-conference-league",
@@ -60,7 +63,8 @@
           "700": "4a977457",
           "1500": "7fce1e15",
           "3000": "0e71c5d3"
-        }
+        },
+        "svgHash": "312b9d39"
       },
       "concacaf-nations-league": {
         "slug": "concacaf-nations-league",
@@ -73,7 +77,8 @@
           "700": "917767ee",
           "1500": "54bfa6c4",
           "3000": "ddc44c21"
-        }
+        },
+        "svgHash": "25be4631"
       },
       "conmebol-libertadores": {
         "slug": "conmebol-libertadores",
@@ -86,7 +91,8 @@
           "700": "6ee1ec59",
           "1500": "b8e838a6",
           "3000": "a4442c0e"
-        }
+        },
+        "svgHash": "f26ffbf6"
       },
       "conmebol-copa-sudamericana": {
         "slug": "conmebol-copa-sudamericana",
@@ -99,7 +105,8 @@
           "700": "f223c5ad",
           "1500": "1d4cf3df",
           "3000": "f66bd1b8"
-        }
+        },
+        "svgHash": "7d4f2ac8"
       },
       "uefa-womens-champions-league": {
         "slug": "uefa-womens-champions-league",
@@ -112,7 +119,8 @@
           "700": "b386ab02",
           "1500": "46f7797f",
           "3000": "8adf3450"
-        }
+        },
+        "svgHash": "2db1fcdd"
       },
       "fifa-womens-world-cup-2027": {
         "slug": "fifa-womens-world-cup-2027",
@@ -125,7 +133,8 @@
           "700": "54a2615d",
           "1500": "2b5966ac",
           "3000": "fa7eee9b"
-        }
+        },
+        "svgHash": "ae2ce5ba"
       },
       "fifa-asean-cup": {
         "slug": "fifa-asean-cup",
@@ -138,7 +147,8 @@
           "700": "333a4209",
           "1500": "48567513",
           "3000": "9b5b1297"
-        }
+        },
+        "svgHash": "9dd13a38"
       },
       "asean-championship": {
         "slug": "asean-championship",
@@ -151,7 +161,8 @@
           "700": "80880e44",
           "1500": "cfb6beb6",
           "3000": "2fbe7d73"
-        }
+        },
+        "svgHash": "ac1fc52e"
       },
       "afc-asian-cup": {
         "slug": "afc-asian-cup",
@@ -164,7 +175,8 @@
           "700": "e51b1ad8",
           "1500": "196d7687",
           "3000": "00af2704"
-        }
+        },
+        "svgHash": "ffe22cdc"
       },
       "leagues-cup": {
         "slug": "leagues-cup",
@@ -177,7 +189,8 @@
           "700": "d20bbcfe",
           "1500": "955757d6",
           "3000": "0f503094"
-        }
+        },
+        "svgHash": "064edbfc"
       },
       "uefa-euro-2028": {
         "slug": "uefa-euro-2028",
@@ -190,7 +203,8 @@
           "700": "803d4112",
           "1500": "4f407bae",
           "3000": "49d72cd7"
-        }
+        },
+        "svgHash": "288710db"
       },
       "caf-champions-league": {
         "slug": "caf-champions-league",
@@ -203,7 +217,8 @@
           "700": "0c7fa974",
           "1500": "a90d1738",
           "3000": "74486ab8"
-        }
+        },
+        "svgHash": "98c0534b"
       },
       "concacaf-champions-cup": {
         "slug": "concacaf-champions-cup",
@@ -216,7 +231,8 @@
           "700": "a1fdd22d",
           "1500": "ee6d5623",
           "3000": "e2d90785"
-        }
+        },
+        "svgHash": "b5d76fc1"
       },
       "uefa-super-cup": {
         "slug": "uefa-super-cup",
@@ -229,7 +245,8 @@
           "700": "73cc7e25",
           "1500": "7bae0811",
           "3000": "e87e694d"
-        }
+        },
+        "svgHash": "dbd7895c"
       },
       "fifa-intercontinental-cup": {
         "slug": "fifa-intercontinental-cup",
@@ -242,7 +259,8 @@
           "700": "bb1b0b16",
           "1500": "2286fe95",
           "3000": "6d5d0937"
-        }
+        },
+        "svgHash": "bd653cea"
       },
       "concacaf-w-champions-cup": {
         "slug": "concacaf-w-champions-cup",
@@ -255,7 +273,8 @@
           "700": "c1116978",
           "1500": "6c6ced52",
           "3000": "3db6e068"
-        }
+        },
+        "svgHash": "3a3bd865"
       },
       "concacaf-caribbean-cup": {
         "slug": "concacaf-caribbean-cup",
@@ -268,7 +287,8 @@
           "700": "fd55b592",
           "1500": "4b5c3c06",
           "3000": "f4b498ce"
-        }
+        },
+        "svgHash": "bbce1ce1"
       },
       "concacaf-central-american-cup": {
         "slug": "concacaf-central-american-cup",
@@ -281,7 +301,8 @@
           "700": "bf6ce4c5",
           "1500": "f176979d",
           "3000": "598227ae"
-        }
+        },
+        "svgHash": "9d147f14"
       },
       "arabian-gulf-cup": {
         "slug": "arabian-gulf-cup",
@@ -294,7 +315,8 @@
           "700": "5a07e0d9",
           "1500": "0f761c3d",
           "3000": "1feb8c90"
-        }
+        },
+        "svgHash": "e8af7af8"
       },
       "fifa-club-world-cup": {
         "slug": "fifa-club-world-cup",
@@ -307,7 +329,8 @@
           "700": "b9527d11",
           "1500": "c9aa0e87",
           "3000": "5bee06c4"
-        }
+        },
+        "svgHash": "6d0e0dc1"
       },
       "fifa-world-cup-2030": {
         "slug": "fifa-world-cup-2030",
@@ -320,7 +343,8 @@
           "700": "773a4f9e",
           "1500": "c6540b9b",
           "3000": "db3a6d4d"
-        }
+        },
+        "svgHash": "67268c27"
       },
       "fifa-world-cup-2022": {
         "slug": "fifa-world-cup-2022",
@@ -333,7 +357,8 @@
           "700": "5e0bdf6b",
           "1500": "28d82dd0",
           "3000": "5c793afe"
-        }
+        },
+        "svgHash": "7227c8e6"
       },
       "fifa-world-cup-2018": {
         "slug": "fifa-world-cup-2018",
@@ -346,7 +371,8 @@
           "700": "711246bd",
           "1500": "808991de",
           "3000": "f56c6495"
-        }
+        },
+        "svgHash": "d57e7e16"
       },
       "fifa-world-cup-2014": {
         "slug": "fifa-world-cup-2014",
@@ -359,7 +385,8 @@
           "700": "0e3a03d6",
           "1500": "9d9abbac",
           "3000": "cb5e9680"
-        }
+        },
+        "svgHash": "517236ae"
       },
       "fifa-world-cup-2010": {
         "slug": "fifa-world-cup-2010",
@@ -372,7 +399,8 @@
           "700": "4c1ef4c4",
           "1500": "c16fcf3c",
           "3000": "ccf11a94"
-        }
+        },
+        "svgHash": "b824a671"
       },
       "fifa-world-cup-2006": {
         "slug": "fifa-world-cup-2006",
@@ -385,7 +413,8 @@
           "700": "259d5779",
           "1500": "a43e23dc",
           "3000": "6df8033a"
-        }
+        },
+        "svgHash": "3d0ef703"
       },
       "fifa-world-cup-2002": {
         "slug": "fifa-world-cup-2002",
@@ -398,7 +427,8 @@
           "700": "476aa51e",
           "1500": "4916eff8",
           "3000": "438bf0fd"
-        }
+        },
+        "svgHash": "63abdf88"
       },
       "fifa-world-cup-1998": {
         "slug": "fifa-world-cup-1998",
@@ -411,7 +441,8 @@
           "700": "3ff7d7ee",
           "1500": "6432d4bd",
           "3000": "d2afdbfa"
-        }
+        },
+        "svgHash": "2e9fc353"
       },
       "fifa-world-cup-1994": {
         "slug": "fifa-world-cup-1994",
@@ -424,7 +455,8 @@
           "700": "77e87546",
           "1500": "a64f9da1",
           "3000": "176d15ff"
-        }
+        },
+        "svgHash": "aecd23bf"
       },
       "fifa-world-cup-1990": {
         "slug": "fifa-world-cup-1990",
@@ -437,7 +469,8 @@
           "700": "3c6c0f83",
           "1500": "ebbff1fe",
           "3000": "5a3e7f33"
-        }
+        },
+        "svgHash": "87677eef"
       },
       "fifa-world-cup-1986": {
         "slug": "fifa-world-cup-1986",
@@ -450,7 +483,8 @@
           "700": "738bd7eb",
           "1500": "6eb8e446",
           "3000": "9192bd0e"
-        }
+        },
+        "svgHash": "352bf7e1"
       },
       "fifa-world-cup-1982": {
         "slug": "fifa-world-cup-1982",
@@ -463,7 +497,8 @@
           "700": "153044d4",
           "1500": "ecdcd70a",
           "3000": "1f278e75"
-        }
+        },
+        "svgHash": "a1f2b94d"
       },
       "fifa-world-cup-1978": {
         "slug": "fifa-world-cup-1978",
@@ -476,7 +511,8 @@
           "700": "ca1f963f",
           "1500": "0298eb47",
           "3000": "e6b4df4e"
-        }
+        },
+        "svgHash": "27c5454f"
       },
       "fifa-world-cup-1974": {
         "slug": "fifa-world-cup-1974",
@@ -489,7 +525,8 @@
           "700": "3cb422d2",
           "1500": "20494bf2",
           "3000": "614de4c2"
-        }
+        },
+        "svgHash": "962a446b"
       },
       "fifa-world-cup-1970": {
         "slug": "fifa-world-cup-1970",
@@ -502,7 +539,8 @@
           "700": "b2f5544c",
           "1500": "7603cdf3",
           "3000": "b3dd5d32"
-        }
+        },
+        "svgHash": "bc29f6a0"
       },
       "fifa-world-cup-1966": {
         "slug": "fifa-world-cup-1966",
@@ -515,7 +553,8 @@
           "700": "8f7e9052",
           "1500": "f8b42484",
           "3000": "070e0116"
-        }
+        },
+        "svgHash": "484bbdad"
       },
       "fifa-world-cup-1962": {
         "slug": "fifa-world-cup-1962",
@@ -528,7 +567,8 @@
           "700": "d055d285",
           "1500": "ae703c37",
           "3000": "04ac40bf"
-        }
+        },
+        "svgHash": "fbe71253"
       },
       "fifa-world-cup-1958": {
         "slug": "fifa-world-cup-1958",
@@ -541,7 +581,8 @@
           "700": "b73a9aef",
           "1500": "1d56de6e",
           "3000": "1775741a"
-        }
+        },
+        "svgHash": "c34f6922"
       },
       "fifa-world-cup-1954": {
         "slug": "fifa-world-cup-1954",
@@ -554,7 +595,8 @@
           "700": "01fc9aff",
           "1500": "65a36015",
           "3000": "1ec94b77"
-        }
+        },
+        "svgHash": "440f82cb"
       },
       "fifa-world-cup-1950": {
         "slug": "fifa-world-cup-1950",
@@ -567,7 +609,8 @@
           "700": "12dfe285",
           "1500": "fa68520f",
           "3000": "a3237653"
-        }
+        },
+        "svgHash": "0e74e415"
       },
       "fifa-world-cup-1938": {
         "slug": "fifa-world-cup-1938",
@@ -580,7 +623,8 @@
           "700": "0b09e039",
           "1500": "e45b1697",
           "3000": "dd27fe81"
-        }
+        },
+        "svgHash": "e9412a27"
       },
       "fifa-world-cup-1934": {
         "slug": "fifa-world-cup-1934",
@@ -593,7 +637,8 @@
           "700": "95fce62d",
           "1500": "e6c74f2c",
           "3000": "dbf36311"
-        }
+        },
+        "svgHash": "be96beb3"
       },
       "fifa-world-cup-1930": {
         "slug": "fifa-world-cup-1930",
@@ -606,7 +651,8 @@
           "700": "cdb115d1",
           "1500": "bf2c47a7",
           "3000": "845e3cac"
-        }
+        },
+        "svgHash": "e73a2677"
       },
       "uefa-nations-league": {
         "slug": "uefa-nations-league",
@@ -619,7 +665,8 @@
           "700": "178b1e72",
           "1500": "8093bd39",
           "3000": "17122f9b"
-        }
+        },
+        "svgHash": "81af0d80"
       },
       "uefa-euro-2024": {
         "slug": "uefa-euro-2024",
@@ -632,7 +679,8 @@
           "700": "58440669",
           "1500": "34e73c25",
           "3000": "36fed5fd"
-        }
+        },
+        "svgHash": "4e8f166f"
       },
       "uefa-euro-2020": {
         "slug": "uefa-euro-2020",
@@ -645,7 +693,8 @@
           "700": "0ad0488e",
           "1500": "b7c25373",
           "3000": "69fbe05d"
-        }
+        },
+        "svgHash": "8fbd76b6"
       },
       "uefa-euro-2016": {
         "slug": "uefa-euro-2016",
@@ -658,7 +707,8 @@
           "700": "dadfe7b5",
           "1500": "431b3489",
           "3000": "dc12f29c"
-        }
+        },
+        "svgHash": "14f12c07"
       },
       "uefa-euro-2012": {
         "slug": "uefa-euro-2012",
@@ -671,7 +721,8 @@
           "700": "46dd3ec7",
           "1500": "6a8e9f1c",
           "3000": "74023d31"
-        }
+        },
+        "svgHash": "4f0c5608"
       },
       "uefa-euro-2008": {
         "slug": "uefa-euro-2008",
@@ -684,7 +735,8 @@
           "700": "6ae4200b",
           "1500": "a167b106",
           "3000": "e0953d46"
-        }
+        },
+        "svgHash": "6d58a482"
       },
       "uefa-euro-2004": {
         "slug": "uefa-euro-2004",
@@ -697,7 +749,8 @@
           "700": "83b47d88",
           "1500": "72162405",
           "3000": "80c8730c"
-        }
+        },
+        "svgHash": "6b98d1dd"
       },
       "uefa-euro-2000": {
         "slug": "uefa-euro-2000",
@@ -710,7 +763,8 @@
           "700": "3a95098f",
           "1500": "a48f7b06",
           "3000": "9dee097e"
-        }
+        },
+        "svgHash": "31d9a44a"
       },
       "conmebol-copa-america-2024": {
         "slug": "conmebol-copa-america-2024",
@@ -723,7 +777,8 @@
           "700": "4b3f575d",
           "1500": "5a0c5670",
           "3000": "53bb6769"
-        }
+        },
+        "svgHash": "82bd537e"
       },
       "conmebol-copa-america-2021": {
         "slug": "conmebol-copa-america-2021",
@@ -736,7 +791,8 @@
           "700": "27f24f6d",
           "1500": "efc32d81",
           "3000": "609cc0a0"
-        }
+        },
+        "svgHash": "2cf6f269"
       },
       "conmebol-copa-america-2019": {
         "slug": "conmebol-copa-america-2019",
@@ -749,7 +805,8 @@
           "700": "e63e2c03",
           "1500": "c7a58222",
           "3000": "7105e2cd"
-        }
+        },
+        "svgHash": "7bae1e3a"
       },
       "conmebol-copa-america-2016": {
         "slug": "conmebol-copa-america-2016",
@@ -762,7 +819,8 @@
           "700": "5ea2024c",
           "1500": "c284a030",
           "3000": "060c596a"
-        }
+        },
+        "svgHash": "b3e8aa61"
       },
       "conmebol-copa-america-2015": {
         "slug": "conmebol-copa-america-2015",
@@ -775,7 +833,8 @@
           "700": "627d5952",
           "1500": "68d90644",
           "3000": "96122313"
-        }
+        },
+        "svgHash": "2c9e2604"
       },
       "conmebol-copa-america-2011": {
         "slug": "conmebol-copa-america-2011",
@@ -788,7 +847,8 @@
           "700": "ad4a3f3f",
           "1500": "94adb348",
           "3000": "7ba32d51"
-        }
+        },
+        "svgHash": "3659450e"
       },
       "conmebol-copa-america-2007": {
         "slug": "conmebol-copa-america-2007",
@@ -801,7 +861,8 @@
           "700": "b3265dbe",
           "1500": "651a56be",
           "3000": "1f6bcf8e"
-        }
+        },
+        "svgHash": "ab4b7149"
       },
       "conmebol-copa-america-2004": {
         "slug": "conmebol-copa-america-2004",
@@ -814,7 +875,8 @@
           "700": "3ee21ec0",
           "1500": "ed99d3f0",
           "3000": "7947a012"
-        }
+        },
+        "svgHash": "4a1d14b5"
       },
       "conmebol-copa-america-2001": {
         "slug": "conmebol-copa-america-2001",
@@ -827,7 +889,8 @@
           "700": "03286a28",
           "1500": "152651d3",
           "3000": "a057dcb4"
-        }
+        },
+        "svgHash": "00ffda3e"
       },
       "conmebol-copa-america-1999": {
         "slug": "conmebol-copa-america-1999",
@@ -840,7 +903,8 @@
           "700": "9eccb952",
           "1500": "41955e81",
           "3000": "50d4dbcc"
-        }
+        },
+        "svgHash": "9f16dfe9"
       },
       "afc-champions-league-elite": {
         "slug": "afc-champions-league-elite",
@@ -853,7 +917,8 @@
           "700": "6893d842",
           "1500": "9c6ca166",
           "3000": "a9d00d33"
-        }
+        },
+        "svgHash": "3e4f598d"
       },
       "afc-champions-league-two": {
         "slug": "afc-champions-league-two",
@@ -866,7 +931,8 @@
           "700": "57cb8753",
           "1500": "b32c3409",
           "3000": "b8156497"
-        }
+        },
+        "svgHash": "258458ed"
       },
       "africa-cup-of-nations-2025": {
         "slug": "africa-cup-of-nations-2025",
@@ -879,7 +945,8 @@
           "700": "3c3d97a1",
           "1500": "20c0a5aa",
           "3000": "df1a2f18"
-        }
+        },
+        "svgHash": "46e063a4"
       },
       "fifa-arab-world-cup-2025": {
         "slug": "fifa-arab-world-cup-2025",
@@ -892,7 +959,8 @@
           "700": "6d506e53",
           "1500": "a18e7490",
           "3000": "c6bef8ad"
-        }
+        },
+        "svgHash": "0ac0b130"
       },
       "baltic-cup": {
         "slug": "baltic-cup",
@@ -905,7 +973,8 @@
           "700": "cd8ecb24",
           "1500": "dc448b8d",
           "3000": "2a6f5731"
-        }
+        },
+        "svgHash": "d7fb3de2"
       },
       "uefa-euro-1960": {
         "slug": "uefa-euro-1960",
@@ -918,7 +987,8 @@
           "700": "c023d4dd",
           "1500": "1e608eca",
           "3000": "ff7a8b57"
-        }
+        },
+        "svgHash": "715c0e39"
       },
       "uefa-euro-1964": {
         "slug": "uefa-euro-1964",
@@ -931,7 +1001,8 @@
           "700": "5a6192ec",
           "1500": "681761da",
           "3000": "84da0aa6"
-        }
+        },
+        "svgHash": "df4bd125"
       },
       "uefa-euro-1968": {
         "slug": "uefa-euro-1968",
@@ -944,7 +1015,8 @@
           "700": "1d2c5ca3",
           "1500": "8d534cdb",
           "3000": "10446f64"
-        }
+        },
+        "svgHash": "d14f7caa"
       },
       "uefa-euro-1972": {
         "slug": "uefa-euro-1972",
@@ -957,7 +1029,8 @@
           "700": "17649336",
           "1500": "40e67404",
           "3000": "b796a0e7"
-        }
+        },
+        "svgHash": "53830f5f"
       },
       "uefa-euro-1976": {
         "slug": "uefa-euro-1976",
@@ -970,7 +1043,8 @@
           "700": "b9e30487",
           "1500": "386f1bb6",
           "3000": "9b09b6c3"
-        }
+        },
+        "svgHash": "bbdabbf0"
       },
       "uefa-euro-1980": {
         "slug": "uefa-euro-1980",
@@ -983,7 +1057,8 @@
           "700": "4b016fd4",
           "1500": "af69ee59",
           "3000": "7e000326"
-        }
+        },
+        "svgHash": "affe6bcb"
       },
       "uefa-euro-1984": {
         "slug": "uefa-euro-1984",
@@ -996,7 +1071,8 @@
           "700": "dc118ac4",
           "1500": "8b50035a",
           "3000": "4fb0253c"
-        }
+        },
+        "svgHash": "c472ec6f"
       },
       "uefa-euro-1988": {
         "slug": "uefa-euro-1988",
@@ -1009,7 +1085,8 @@
           "700": "3647849e",
           "1500": "d42258cf",
           "3000": "c201c186"
-        }
+        },
+        "svgHash": "bd677267"
       },
       "uefa-euro-1992": {
         "slug": "uefa-euro-1992",
@@ -1022,7 +1099,8 @@
           "700": "f034a872",
           "1500": "91972b0c",
           "3000": "9021680f"
-        }
+        },
+        "svgHash": "636d98b7"
       },
       "uefa-euro-1996": {
         "slug": "uefa-euro-1996",
@@ -1035,7 +1113,8 @@
           "700": "ab5cab9f",
           "1500": "076fedb6",
           "3000": "adbadd20"
-        }
+        },
+        "svgHash": "c06cbaa0"
       },
       "conmebol-recopa": {
         "slug": "conmebol-recopa",
@@ -1048,7 +1127,8 @@
           "700": "f6378563",
           "1500": "9ef5b5b9",
           "3000": "274edb0b"
-        }
+        },
+        "svgHash": "e52b4e58"
       },
       "caf-super-cup": {
         "slug": "caf-super-cup",
@@ -1061,7 +1141,8 @@
           "700": "a2a8a634",
           "1500": "b364d34a",
           "3000": "19448e73"
-        }
+        },
+        "svgHash": "79f1f04d"
       },
       "caf-confederation-cup": {
         "slug": "caf-confederation-cup",
@@ -1074,7 +1155,8 @@
           "700": "cf4c2bc3",
           "1500": "ea2b14b0",
           "3000": "c524a8ff"
-        }
+        },
+        "svgHash": "57751ec1"
       }
     },
     "clubs": {}

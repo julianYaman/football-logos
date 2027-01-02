@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T13:14:43.431Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "nigeria",
     "iso2": "NG",
@@ -19,12 +19,14 @@
           "700": "2d75d589",
           "1500": "30e7ffec",
           "3000": "1e3b76a3"
-        }
+        },
+        "svgHash": "491a528f"
       },
       "nigeria-national-team": {
         "slug": "nigeria-national-team",
         "name": "Nigeria National Team",
-        "hash": "7422d443"
+        "hash": "7422d443",
+        "svgHash": "499ef056"
       }
     },
     "clubs": {
@@ -40,7 +42,8 @@
           "700": "1015f149",
           "1500": "67f33e38",
           "3000": "d884b5e9"
-        }
+        },
+        "svgHash": "0d7c8d30"
       },
       "rivers-united": {
         "slug": "rivers-united",
@@ -54,7 +57,8 @@
           "700": "8dbc35ba",
           "1500": "2c543155",
           "3000": "894e0aa9"
-        }
+        },
+        "svgHash": "b377fd23"
       },
       "shooting-stars": {
         "slug": "shooting-stars",
@@ -68,7 +72,8 @@
           "700": "4a5cba38",
           "1500": "2c44fcd4",
           "3000": "15f6d636"
-        }
+        },
+        "svgHash": "6846bb0f"
       },
       "ikorodu-city": {
         "slug": "ikorodu-city",
@@ -82,7 +87,8 @@
           "700": "54ff8a6f",
           "1500": "5cf79514",
           "3000": "274c99d7"
-        }
+        },
+        "svgHash": "db06ab1d"
       },
       "bendel-insurance": {
         "slug": "bendel-insurance",
@@ -96,7 +102,8 @@
           "700": "ab66229e",
           "1500": "91dbb5fa",
           "3000": "deeb099c"
-        }
+        },
+        "svgHash": "6efdc43c"
       },
       "nasarawa-united": {
         "slug": "nasarawa-united",
@@ -110,7 +117,8 @@
           "700": "9f58c27c",
           "1500": "a4351973",
           "3000": "db8de2ee"
-        }
+        },
+        "svgHash": "6669a337"
       },
       "abia-warriors": {
         "slug": "abia-warriors",
@@ -124,7 +132,8 @@
           "700": "de4af365",
           "1500": "bbeabba1",
           "3000": "fe6d96f6"
-        }
+        },
+        "svgHash": "c4608e92"
       },
       "barau-fc": {
         "slug": "barau-fc",
@@ -138,7 +147,8 @@
           "700": "f6bf5b2c",
           "1500": "8f318fad",
           "3000": "c5b33ff1"
-        }
+        },
+        "svgHash": "29fc0cca"
       },
       "katsina-united": {
         "slug": "katsina-united",
@@ -152,7 +162,8 @@
           "700": "1097c26c",
           "1500": "bf592062",
           "3000": "33874fec"
-        }
+        },
+        "svgHash": "2ba6b52a"
       },
       "plateau-united": {
         "slug": "plateau-united",
@@ -166,7 +177,8 @@
           "700": "52874b19",
           "1500": "84a6c20c",
           "3000": "21983a40"
-        }
+        },
+        "svgHash": "710f2c33"
       },
       "enyimba": {
         "slug": "enyimba",
@@ -180,7 +192,8 @@
           "700": "a765bfe6",
           "1500": "d304fecf",
           "3000": "2d28194a"
-        }
+        },
+        "svgHash": "3ce2ee53"
       },
       "kun-khalifat": {
         "slug": "kun-khalifat",
@@ -194,7 +207,8 @@
           "700": "21f4c3db",
           "1500": "619fc8de",
           "3000": "36651c4c"
-        }
+        },
+        "svgHash": "3fb38314"
       },
       "warri-wolves": {
         "slug": "warri-wolves",
@@ -208,7 +222,8 @@
           "700": "d0cec1cb",
           "1500": "0fc83489",
           "3000": "2215d6c4"
-        }
+        },
+        "svgHash": "ef080e3a"
       },
       "niger-tornadoes": {
         "slug": "niger-tornadoes",
@@ -222,7 +237,8 @@
           "700": "5076d801",
           "1500": "999ff88a",
           "3000": "4b70cf39"
-        }
+        },
+        "svgHash": "c5cbd7b8"
       },
       "kano-pillars": {
         "slug": "kano-pillars",
@@ -236,7 +252,8 @@
           "700": "7906a1d8",
           "1500": "9e1cb818",
           "3000": "2e17c94d"
-        }
+        },
+        "svgHash": "d4237286"
       },
       "kwara-united": {
         "slug": "kwara-united",
@@ -250,7 +267,8 @@
           "700": "04a35dbc",
           "1500": "4356c059",
           "3000": "ac979eb5"
-        }
+        },
+        "svgHash": "976ee0f3"
       },
       "remo-stars": {
         "slug": "remo-stars",
@@ -264,7 +282,8 @@
           "700": "e277e074",
           "1500": "2c6fc4dd",
           "3000": "3bac8a0d"
-        }
+        },
+        "svgHash": "75269e41"
       },
       "el-kanemi-warriors": {
         "slug": "el-kanemi-warriors",
@@ -278,7 +297,8 @@
           "700": "f77a8460",
           "1500": "9d06f2f5",
           "3000": "67108c74"
-        }
+        },
+        "svgHash": "49bdf601"
       },
       "bayelsa-united": {
         "slug": "bayelsa-united",
@@ -292,7 +312,8 @@
           "700": "9539de54",
           "1500": "a4207c1a",
           "3000": "02ffcd81"
-        }
+        },
+        "svgHash": "c28f57f3"
       },
       "wikki-tourists": {
         "slug": "wikki-tourists",
@@ -306,7 +327,8 @@
           "700": "de1fff54",
           "1500": "b8192243",
           "3000": "8b820f1b"
-        }
+        },
+        "svgHash": "7e14394f"
       },
       "heartland": {
         "slug": "heartland",
@@ -320,7 +342,8 @@
           "700": "3ebf0b9c",
           "1500": "518e3c69",
           "3000": "060999a1"
-        }
+        },
+        "svgHash": "0a5bf500"
       },
       "sunshine-stars": {
         "slug": "sunshine-stars",
@@ -334,7 +357,8 @@
           "700": "5f4c3a1a",
           "1500": "ba715f82",
           "3000": "37f747ae"
-        }
+        },
+        "svgHash": "7b49a275"
       },
       "kada-city": {
         "slug": "kada-city",
@@ -348,7 +372,8 @@
           "700": "41bd0d1e",
           "1500": "4bd23fde",
           "3000": "fe8b797c"
-        }
+        },
+        "svgHash": "f6019eb5"
       },
       "jigawa-golden-stars": {
         "slug": "jigawa-golden-stars",
@@ -362,7 +387,8 @@
           "700": "ff62feef",
           "1500": "426fa4d7",
           "3000": "0e608532"
-        }
+        },
+        "svgHash": "287fabcf"
       },
       "beyond-limits": {
         "slug": "beyond-limits",
@@ -376,7 +402,8 @@
           "700": "aed378b5",
           "1500": "f81b3b52",
           "3000": "78f32b03"
-        }
+        },
+        "svgHash": "f7661969"
       },
       "calabar-rovers": {
         "slug": "calabar-rovers",
@@ -390,13 +417,15 @@
           "700": "8ec4b1ef",
           "1500": "b728e7b3",
           "3000": "d073b8c8"
-        }
+        },
+        "svgHash": "bb33c939"
       },
       "adamawa-united": {
         "slug": "adamawa-united",
         "name": "Adamawa United",
         "hash": "2731a026",
-        "league": "nigeria-premier-football-league"
+        "league": "nigeria-premier-football-league",
+        "svgHash": "d5d9545d"
       }
     }
   }

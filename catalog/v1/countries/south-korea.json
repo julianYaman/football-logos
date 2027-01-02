@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "south-korea",
     "iso2": "KR",
@@ -19,7 +19,8 @@
           "700": "e050e629",
           "1500": "bd90f26f",
           "3000": "4ec263ee"
-        }
+        },
+        "svgHash": "9b865791"
       },
       "k-league-2": {
         "slug": "k-league-2",
@@ -32,7 +33,8 @@
           "700": "013c6bc3",
           "1500": "0f07293c",
           "3000": "e5236ef2"
-        }
+        },
+        "svgHash": "0c8c0a73"
       },
       "south-korea-national-team": {
         "slug": "south-korea-national-team",
@@ -45,7 +47,8 @@
           "700": "222b8234",
           "1500": "2081e769",
           "3000": "9aeae43d"
-        }
+        },
+        "svgHash": "cf750d60"
       }
     },
     "clubs": {
@@ -61,7 +64,8 @@
           "700": "44ed7d2b",
           "1500": "7149d680",
           "3000": "50567bcc"
-        }
+        },
+        "svgHash": "80766fd4"
       },
       "daejeon-hana-citizen": {
         "slug": "daejeon-hana-citizen",
@@ -75,7 +79,8 @@
           "700": "6f8881b0",
           "1500": "5938d422",
           "3000": "ce5f039a"
-        }
+        },
+        "svgHash": "e4e34e80"
       },
       "gimcheon-sangmu-fc": {
         "slug": "gimcheon-sangmu-fc",
@@ -89,7 +94,8 @@
           "700": "a6852237",
           "1500": "f8d39249",
           "3000": "7ff6d378"
-        }
+        },
+        "svgHash": "d148ff98"
       },
       "pohang-steelers": {
         "slug": "pohang-steelers",
@@ -103,7 +109,8 @@
           "700": "056e81ff",
           "1500": "f84f42cd",
           "3000": "71d95252"
-        }
+        },
+        "svgHash": "aff9c4bc"
       },
       "gwangju-fc": {
         "slug": "gwangju-fc",
@@ -117,7 +124,8 @@
           "700": "3bff9832",
           "1500": "a9c82e07",
           "3000": "0dd16076"
-        }
+        },
+        "svgHash": "76e52e7b"
       },
       "fc-seoul": {
         "slug": "fc-seoul",
@@ -131,7 +139,8 @@
           "700": "70158eb1",
           "1500": "823a8e04",
           "3000": "e2843429"
-        }
+        },
+        "svgHash": "afdaf3ff"
       },
       "ulsan-hd-fc": {
         "slug": "ulsan-hd-fc",
@@ -145,7 +154,8 @@
           "700": "a661a096",
           "1500": "7b2b1696",
           "3000": "8fe1e854"
-        }
+        },
+        "svgHash": "2e47cfd7"
       },
       "gangwon-fc": {
         "slug": "gangwon-fc",
@@ -159,7 +169,8 @@
           "700": "56804032",
           "1500": "9eae55a9",
           "3000": "bd23a78f"
-        }
+        },
+        "svgHash": "b2161b63"
       },
       "fc-anyang": {
         "slug": "fc-anyang",
@@ -173,7 +184,8 @@
           "700": "78b5b276",
           "1500": "0d8f9cd2",
           "3000": "369ffc1e"
-        }
+        },
+        "svgHash": "583112f6"
       },
       "jeju-sk-fc": {
         "slug": "jeju-sk-fc",
@@ -187,7 +199,8 @@
           "700": "c5bb565b",
           "1500": "32efcae4",
           "3000": "01d26578"
-        }
+        },
+        "svgHash": "9ccf7b7f"
       },
       "bucheon-fc-1995": {
         "slug": "bucheon-fc-1995",
@@ -201,7 +214,8 @@
           "700": "0c97b137",
           "1500": "bfb38fc4",
           "3000": "fc375625"
-        }
+        },
+        "svgHash": "016bf1dd"
       },
       "incheon-united": {
         "slug": "incheon-united",
@@ -215,7 +229,8 @@
           "700": "879c3d99",
           "1500": "f81e13ae",
           "3000": "6bbc164e"
-        }
+        },
+        "svgHash": "f0afb52f"
       },
       "suwon-fc": {
         "slug": "suwon-fc",
@@ -229,7 +244,8 @@
           "700": "d0a0188d",
           "1500": "b866b766",
           "3000": "15559462"
-        }
+        },
+        "svgHash": "62cf5a20"
       },
       "daegu-fc": {
         "slug": "daegu-fc",
@@ -243,7 +259,8 @@
           "700": "dac85929",
           "1500": "b5fd8d55",
           "3000": "3976402e"
-        }
+        },
+        "svgHash": "83ec3387"
       },
       "busan-ipark": {
         "slug": "busan-ipark",
@@ -257,7 +274,8 @@
           "700": "42b2b1aa",
           "1500": "efff3ee5",
           "3000": "68510644"
-        }
+        },
+        "svgHash": "b3e8ed6a"
       },
       "suwon-bluewings": {
         "slug": "suwon-bluewings",
@@ -271,7 +289,8 @@
           "700": "b9dbf553",
           "1500": "199a3f23",
           "3000": "88a4c593"
-        }
+        },
+        "svgHash": "a7d61623"
       },
       "seoul-e-land": {
         "slug": "seoul-e-land",
@@ -285,7 +304,8 @@
           "700": "fb643e30",
           "1500": "236fd595",
           "3000": "17ca499c"
-        }
+        },
+        "svgHash": "847f34ba"
       },
       "hwaseong": {
         "slug": "hwaseong",
@@ -299,7 +319,8 @@
           "700": "49b503cf",
           "1500": "6f80d203",
           "3000": "7f3df0f9"
-        }
+        },
+        "svgHash": "6fe05227"
       },
       "gimpo": {
         "slug": "gimpo",
@@ -313,7 +334,8 @@
           "700": "26d09d71",
           "1500": "00541887",
           "3000": "8b39c73b"
-        }
+        },
+        "svgHash": "48c977de"
       },
       "chungnam-asan": {
         "slug": "chungnam-asan",
@@ -327,7 +349,8 @@
           "700": "8fc1b041",
           "1500": "4ca0802a",
           "3000": "f38a2ebb"
-        }
+        },
+        "svgHash": "123f0a8c"
       },
       "cheonan-city": {
         "slug": "cheonan-city",
@@ -341,7 +364,8 @@
           "700": "49cbeb96",
           "1500": "b826a0f8",
           "3000": "767c7cfc"
-        }
+        },
+        "svgHash": "72f32e32"
       },
       "seongnam": {
         "slug": "seongnam",
@@ -355,7 +379,8 @@
           "700": "0eded1cf",
           "1500": "2bf4fd2e",
           "3000": "f799b077"
-        }
+        },
+        "svgHash": "b1e78cdc"
       },
       "gyeongnam": {
         "slug": "gyeongnam",
@@ -369,7 +394,8 @@
           "700": "ee7c70ab",
           "1500": "85a20be2",
           "3000": "af25ac38"
-        }
+        },
+        "svgHash": "47d78d38"
       },
       "paju-frontier": {
         "slug": "paju-frontier",
@@ -383,7 +409,8 @@
           "700": "2a97bab2",
           "1500": "ceb142a6",
           "3000": "ee046564"
-        }
+        },
+        "svgHash": "4fcc1488"
       },
       "yongin": {
         "slug": "yongin",
@@ -397,7 +424,8 @@
           "700": "9fb28a35",
           "1500": "20bb4a9c",
           "3000": "2edffcbd"
-        }
+        },
+        "svgHash": "9d6b5ebc"
       },
       "chungbuk-cheongju": {
         "slug": "chungbuk-cheongju",
@@ -411,7 +439,8 @@
           "700": "ea4cb31a",
           "1500": "a3d603ee",
           "3000": "312ce049"
-        }
+        },
+        "svgHash": "3f88207b"
       },
       "ansan-greeners": {
         "slug": "ansan-greeners",
@@ -425,7 +454,8 @@
           "700": "f8fa6f05",
           "1500": "cba10aae",
           "3000": "96d82331"
-        }
+        },
+        "svgHash": "da9d9346"
       },
       "jeonnam-dragons": {
         "slug": "jeonnam-dragons",
@@ -439,7 +469,8 @@
           "700": "d5c783ad",
           "1500": "34466c5a",
           "3000": "3ca4515c"
-        }
+        },
+        "svgHash": "00ea76e4"
       },
       "gimhae": {
         "slug": "gimhae",
@@ -453,7 +484,8 @@
           "700": "542f2857",
           "1500": "1561a89e",
           "3000": "610429d5"
-        }
+        },
+        "svgHash": "b76fad5d"
       }
     }
   }

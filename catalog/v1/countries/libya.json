@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "libya",
     "iso2": "LY",
@@ -19,7 +19,8 @@
           "700": "e4bdf198",
           "1500": "19b2af34",
           "3000": "a3451244"
-        }
+        },
+        "svgHash": "c6eef8f6"
       }
     },
     "clubs": {
@@ -35,7 +36,8 @@
           "700": "8e003b8e",
           "1500": "8b3520ce",
           "3000": "4e2b82a1"
-        }
+        },
+        "svgHash": "24a74637"
       },
       "al-akhdar": {
         "slug": "al-akhdar",
@@ -49,7 +51,8 @@
           "700": "1206e618",
           "1500": "ec8316c8",
           "3000": "bbcb3487"
-        }
+        },
+        "svgHash": "88a528e1"
       },
       "al-ittihad-tripoli": {
         "slug": "al-ittihad-tripoli",
@@ -63,7 +66,8 @@
           "700": "ff989c0e",
           "1500": "da225228",
           "3000": "b2ab79a3"
-        }
+        },
+        "svgHash": "cbe9d546"
       },
       "al-nasr-benghazi": {
         "slug": "al-nasr-benghazi",
@@ -77,7 +81,8 @@
           "700": "71186abf",
           "1500": "c0b88ff0",
           "3000": "18e35696"
-        }
+        },
+        "svgHash": "57c94b6f"
       }
     }
   }

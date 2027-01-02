@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "taiwan",
     "iso2": "TW",
@@ -18,7 +18,8 @@
           "700": "1b49bb6b",
           "1500": "543f2241",
           "3000": "4ee86df8"
-        }
+        },
+        "svgHash": "d77177c2"
       },
       "taiwan-football-premier-league": {
         "slug": "taiwan-football-premier-league",
@@ -32,7 +33,8 @@
           "700": "2dbc6498",
           "1500": "e3e22940",
           "3000": "6572b9f4"
-        }
+        },
+        "svgHash": "65e22682"
       }
     },
     "clubs": {
@@ -48,7 +50,8 @@
           "700": "8e156196",
           "1500": "84abf88a",
           "3000": "f6a46b21"
-        }
+        },
+        "svgHash": "ebd3a3c2"
       },
       "hang-yuan": {
         "slug": "hang-yuan",
@@ -62,7 +65,8 @@
           "700": "32724978",
           "1500": "6003eb7d",
           "3000": "2cf7b694"
-        }
+        },
+        "svgHash": "8126f87e"
       },
       "sunny-bank-ac-taipei": {
         "slug": "sunny-bank-ac-taipei",
@@ -76,7 +80,8 @@
           "700": "2ddc023c",
           "1500": "775f65ef",
           "3000": "ef4167ca"
-        }
+        },
+        "svgHash": "622b80a0"
       },
       "taichung-rock": {
         "slug": "taichung-rock",
@@ -90,7 +95,8 @@
           "700": "936d37ef",
           "1500": "478c5fdb",
           "3000": "f1071dc1"
-        }
+        },
+        "svgHash": "225ba9e1"
       },
       "taichung-futuro": {
         "slug": "taichung-futuro",
@@ -104,7 +110,8 @@
           "700": "a0dd6d4a",
           "1500": "55cc001c",
           "3000": "21aad6ab"
-        }
+        },
+        "svgHash": "cdf2bb35"
       },
       "tatung": {
         "slug": "tatung",
@@ -118,7 +125,8 @@
           "700": "9477e07d",
           "1500": "27dd9b56",
           "3000": "d02eaede"
-        }
+        },
+        "svgHash": "fa82a8b6"
       },
       "taipower": {
         "slug": "taipower",
@@ -132,7 +140,8 @@
           "700": "add803df",
           "1500": "c7a43a87",
           "3000": "3f2a9997"
-        }
+        },
+        "svgHash": "bc36d1bc"
       },
       "ming-chuan-university": {
         "slug": "ming-chuan-university",
@@ -146,7 +155,8 @@
           "700": "31bc0759",
           "1500": "9dd8cdf8",
           "3000": "f524ec2e"
-        }
+        },
+        "svgHash": "5c4d8ea0"
       }
     }
   }

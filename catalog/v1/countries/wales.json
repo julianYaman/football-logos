@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "wales",
     "iso2": "WAL",
@@ -19,7 +19,8 @@
           "700": "860a9793",
           "1500": "97a97d0f",
           "3000": "76253b64"
-        }
+        },
+        "svgHash": "e3c7f0be"
       },
       "cymru-north": {
         "slug": "cymru-north",
@@ -32,7 +33,8 @@
           "700": "bea7be32",
           "1500": "fb0963bc",
           "3000": "ca4fe4a3"
-        }
+        },
+        "svgHash": "f810ccab"
       },
       "cymru-south": {
         "slug": "cymru-south",
@@ -45,7 +47,8 @@
           "700": "37467136",
           "1500": "bc50ccd7",
           "3000": "500e54c0"
-        }
+        },
+        "svgHash": "6f87e7a9"
       },
       "wales-national-team": {
         "slug": "wales-national-team",
@@ -58,7 +61,8 @@
           "700": "4bf265c9",
           "1500": "68fd0e8f",
           "3000": "ed38f6ee"
-        }
+        },
+        "svgHash": "7e6b2d30"
       }
     },
     "clubs": {
@@ -74,7 +78,8 @@
           "700": "4acfa7a2",
           "1500": "d5dddc02",
           "3000": "99875cc9"
-        }
+        },
+        "svgHash": "9dc17517"
       },
       "penybont": {
         "slug": "penybont",
@@ -88,7 +93,8 @@
           "700": "37417664",
           "1500": "9451fef7",
           "3000": "36c9fa5c"
-        }
+        },
+        "svgHash": "24fb0db5"
       },
       "haverfordwest-county": {
         "slug": "haverfordwest-county",
@@ -102,7 +108,8 @@
           "700": "ecf657d1",
           "1500": "40d32b63",
           "3000": "8573ef38"
-        }
+        },
+        "svgHash": "e7cacf43"
       },
       "caernarfon-town": {
         "slug": "caernarfon-town",
@@ -116,7 +123,8 @@
           "700": "5f2994d8",
           "1500": "caf75a2c",
           "3000": "e6cb09aa"
-        }
+        },
+        "svgHash": "a811cd4f"
       },
       "cardiff-metropolitan-university": {
         "slug": "cardiff-metropolitan-university",
@@ -130,7 +138,8 @@
           "700": "b16921ba",
           "1500": "972cee4b",
           "3000": "4e87a9e0"
-        }
+        },
+        "svgHash": "df91bcc3"
       },
       "barry-town-united": {
         "slug": "barry-town-united",
@@ -144,7 +153,8 @@
           "700": "8609bbf3",
           "1500": "daa0838d",
           "3000": "e15a325e"
-        }
+        },
+        "svgHash": "b3f7cd21"
       },
       "connahs-quay-nomads": {
         "slug": "connahs-quay-nomads",
@@ -158,7 +168,8 @@
           "700": "ceaf3f63",
           "1500": "1a8530a1",
           "3000": "6c638f7f"
-        }
+        },
+        "svgHash": "e4a1e000"
       },
       "flint-town-united": {
         "slug": "flint-town-united",
@@ -172,7 +183,8 @@
           "700": "9eb20c3e",
           "1500": "bf1daeb7",
           "3000": "f30a0c1f"
-        }
+        },
+        "svgHash": "5adcca53"
       },
       "briton-ferry-llansawel": {
         "slug": "briton-ferry-llansawel",
@@ -186,7 +198,8 @@
           "700": "e83cbde7",
           "1500": "dd6195c0",
           "3000": "f7739c15"
-        }
+        },
+        "svgHash": "54167e50"
       },
       "broughton": {
         "slug": "broughton",
@@ -200,7 +213,8 @@
           "700": "cf440bc1",
           "1500": "f987abf5",
           "3000": "d313a4c8"
-        }
+        },
+        "svgHash": "453f72aa"
       },
       "colwyn-bay": {
         "slug": "colwyn-bay",
@@ -214,7 +228,8 @@
           "700": "75ecc6af",
           "1500": "79bcfecb",
           "3000": "9af3fcec"
-        }
+        },
+        "svgHash": "62e24e5d"
       },
       "holywell-town": {
         "slug": "holywell-town",
@@ -228,7 +243,8 @@
           "700": "9cc3649e",
           "1500": "58ff085f",
           "3000": "80823b29"
-        }
+        },
+        "svgHash": "8a94d1a1"
       },
       "llandudno": {
         "slug": "llandudno",
@@ -242,7 +258,8 @@
           "700": "7f8fd9fd",
           "1500": "671df717",
           "3000": "a1941692"
-        }
+        },
+        "svgHash": "3fcb07e4"
       },
       "ammanford-afc": {
         "slug": "ammanford-afc",
@@ -256,7 +273,8 @@
           "700": "7bcaff59",
           "1500": "4b3b19e9",
           "3000": "3bec44a6"
-        }
+        },
+        "svgHash": "f26aa14b"
       },
       "cambrian-united": {
         "slug": "cambrian-united",
@@ -270,7 +288,8 @@
           "700": "91e1c557",
           "1500": "095c5f80",
           "3000": "6a804ff9"
-        }
+        },
+        "svgHash": "3c40fd21"
       },
       "trefelin-bgc": {
         "slug": "trefelin-bgc",
@@ -284,7 +303,8 @@
           "700": "60ef65fa",
           "1500": "99c49c28",
           "3000": "968e4c4c"
-        }
+        },
+        "svgHash": "e99e4557"
       },
       "bala-town-fc": {
         "slug": "bala-town-fc",
@@ -298,7 +318,8 @@
           "700": "c09eeaaa",
           "1500": "1a345020",
           "3000": "55e401ba"
-        }
+        },
+        "svgHash": "a54bc3b6"
       },
       "newtown-afc": {
         "slug": "newtown-afc",
@@ -312,7 +333,8 @@
           "700": "518a807d",
           "1500": "8332bc7a",
           "3000": "4b950c7e"
-        }
+        },
+        "svgHash": "9e6a6578"
       },
       "bangor-1876": {
         "slug": "bangor-1876",
@@ -326,7 +348,8 @@
           "700": "78ec8bf0",
           "1500": "78637710",
           "3000": "7c8a53e7"
-        }
+        },
+        "svgHash": "f667f0f2"
       },
       "buckley-town": {
         "slug": "buckley-town",
@@ -340,7 +363,8 @@
           "700": "76dc64c1",
           "1500": "424d0601",
           "3000": "6a7890e7"
-        }
+        },
+        "svgHash": "8abb7e6a"
       },
       "caersws": {
         "slug": "caersws",
@@ -354,7 +378,8 @@
           "700": "bf4356c0",
           "1500": "0bd5d122",
           "3000": "be4c9224"
-        }
+        },
+        "svgHash": "c14c948c"
       },
       "gresford-athletic": {
         "slug": "gresford-athletic",
@@ -368,7 +393,8 @@
           "700": "8cfed1bd",
           "1500": "f961613d",
           "3000": "486ae718"
-        }
+        },
+        "svgHash": "c8524d63"
       },
       "guilsfield-fc": {
         "slug": "guilsfield-fc",
@@ -382,7 +408,8 @@
           "700": "c45d022b",
           "1500": "e46c339d",
           "3000": "7924b8a3"
-        }
+        },
+        "svgHash": "281e2a03"
       },
       "holyhead-hotspur": {
         "slug": "holyhead-hotspur",
@@ -396,7 +423,8 @@
           "700": "eb7f4d6d",
           "1500": "5659b3b0",
           "3000": "dad83b43"
-        }
+        },
+        "svgHash": "70dd516b"
       },
       "mold-alexandra": {
         "slug": "mold-alexandra",
@@ -410,7 +438,8 @@
           "700": "1f59a2c7",
           "1500": "94d60334",
           "3000": "cf4a5fcd"
-        }
+        },
+        "svgHash": "6020c535"
       },
       "penrhyncoch": {
         "slug": "penrhyncoch",
@@ -424,7 +453,8 @@
           "700": "40eda4a6",
           "1500": "4f55ecd6",
           "3000": "f53111bb"
-        }
+        },
+        "svgHash": "60d25414"
       },
       "porthmadog": {
         "slug": "porthmadog",
@@ -438,7 +468,8 @@
           "700": "7c712a62",
           "1500": "88713b47",
           "3000": "f2172071"
-        }
+        },
+        "svgHash": "57b20651"
       },
       "ruthin-town": {
         "slug": "ruthin-town",
@@ -452,7 +483,8 @@
           "700": "5e054b53",
           "1500": "95f3455f",
           "3000": "e2f9847a"
-        }
+        },
+        "svgHash": "d6513c2d"
       },
       "brickfield-rangers": {
         "slug": "brickfield-rangers",
@@ -466,7 +498,8 @@
           "700": "251aba32",
           "1500": "7a0fd741",
           "3000": "4bf0d002"
-        }
+        },
+        "svgHash": "356ea0a0"
       },
       "llanuwchllyn-fc": {
         "slug": "llanuwchllyn-fc",
@@ -480,7 +513,8 @@
           "700": "d0eedc11",
           "1500": "a13756a1",
           "3000": "d1333482"
-        }
+        },
+        "svgHash": "e7023e32"
       },
       "rhyl-1879": {
         "slug": "rhyl-1879",
@@ -494,7 +528,8 @@
           "700": "be78872c",
           "1500": "58af86a6",
           "3000": "3a93e3f1"
-        }
+        },
+        "svgHash": "0f398ac9"
       },
       "denbigh-town": {
         "slug": "denbigh-town",
@@ -508,7 +543,8 @@
           "700": "fb4ae6fc",
           "1500": "4262583b",
           "3000": "eaeef07c"
-        }
+        },
+        "svgHash": "e8cd65d0"
       },
       "aberystwyth-town": {
         "slug": "aberystwyth-town",
@@ -522,7 +558,8 @@
           "700": "09474a65",
           "1500": "149fa459",
           "3000": "22729484"
-        }
+        },
+        "svgHash": "7534b46c"
       },
       "afan-lido": {
         "slug": "afan-lido",
@@ -536,7 +573,8 @@
           "700": "123f1726",
           "1500": "360e434a",
           "3000": "4d2ce598"
-        }
+        },
+        "svgHash": "fd5e6466"
       },
       "caerau-ely": {
         "slug": "caerau-ely",
@@ -550,7 +588,8 @@
           "700": "8e01f164",
           "1500": "c23d5941",
           "3000": "e1382a2b"
-        }
+        },
+        "svgHash": "6b25cf51"
       },
       "carmarthen": {
         "slug": "carmarthen",
@@ -564,7 +603,8 @@
           "700": "6e2829a0",
           "1500": "dc9c086d",
           "3000": "5f30222e"
-        }
+        },
+        "svgHash": "ab637a98"
       },
       "llanelli-town": {
         "slug": "llanelli-town",
@@ -578,7 +618,8 @@
           "700": "364d982b",
           "1500": "22138b3c",
           "3000": "351035f9"
-        }
+        },
+        "svgHash": "8f82c3f7"
       },
       "llantwit-major-fc": {
         "slug": "llantwit-major-fc",
@@ -592,7 +633,8 @@
           "700": "e5a8c051",
           "1500": "dd187ad0",
           "3000": "8813449c"
-        }
+        },
+        "svgHash": "1bda76d3"
       },
       "pontypridd-united": {
         "slug": "pontypridd-united",
@@ -606,7 +648,8 @@
           "700": "51b295c8",
           "1500": "0c20b604",
           "3000": "0beef79f"
-        }
+        },
+        "svgHash": "91acfd67"
       },
       "baglan-dragons": {
         "slug": "baglan-dragons",
@@ -620,7 +663,8 @@
           "700": "e16fbe28",
           "1500": "529dc6b7",
           "3000": "f910f06c"
-        }
+        },
+        "svgHash": "fd6de310"
       },
       "caerphilly-athletic": {
         "slug": "caerphilly-athletic",
@@ -634,7 +678,8 @@
           "700": "907916eb",
           "1500": "ace87aea",
           "3000": "4861f86c"
-        }
+        },
+        "svgHash": "07914f83"
       },
       "cardiff-draconians": {
         "slug": "cardiff-draconians",
@@ -648,7 +693,8 @@
           "700": "2c0eb654",
           "1500": "0714fce8",
           "3000": "77cbb00d"
-        }
+        },
+        "svgHash": "169de6ef"
       },
       "newport-city": {
         "slug": "newport-city",
@@ -662,7 +708,8 @@
           "700": "4507ccc4",
           "1500": "2451a3a2",
           "3000": "85202ad0"
-        }
+        },
+        "svgHash": "bc9821b5"
       },
       "pontardawe-town": {
         "slug": "pontardawe-town",
@@ -676,7 +723,8 @@
           "700": "33b23eab",
           "1500": "e61c9b95",
           "3000": "61f85e63"
-        }
+        },
+        "svgHash": "c6546545"
       },
       "pure-swansea": {
         "slug": "pure-swansea",
@@ -690,7 +738,8 @@
           "700": "3ddeadca",
           "1500": "ed3bec69",
           "3000": "eba4d31b"
-        }
+        },
+        "svgHash": "9da6fa0f"
       },
       "treowen-stars": {
         "slug": "treowen-stars",
@@ -704,7 +753,8 @@
           "700": "5d6366cd",
           "1500": "8176afd1",
           "3000": "f24ae85e"
-        }
+        },
+        "svgHash": "67c22ab3"
       },
       "trethomas-bluebirds": {
         "slug": "trethomas-bluebirds",
@@ -718,7 +768,8 @@
           "700": "922dcb7e",
           "1500": "6d0c8844",
           "3000": "d4b26094"
-        }
+        },
+        "svgHash": "4976f6d8"
       },
       "ynyshir-albions": {
         "slug": "ynyshir-albions",
@@ -732,7 +783,8 @@
           "700": "6d730c23",
           "1500": "c837f96e",
           "3000": "07057320"
-        }
+        },
+        "svgHash": "c04b77dd"
       },
       "corwen": {
         "slug": "corwen",
@@ -758,7 +810,8 @@
           "700": "f28283dc",
           "1500": "2044fdee",
           "3000": "09ab66a2"
-        }
+        },
+        "svgHash": "71e59ef0"
       },
       "cwmbran-celtic": {
         "slug": "cwmbran-celtic",
@@ -772,7 +825,8 @@
           "700": "0daf64bd",
           "1500": "ecc2fd19",
           "3000": "ac0866c3"
-        }
+        },
+        "svgHash": "2b036fe7"
       },
       "goytre-united": {
         "slug": "goytre-united",
@@ -786,7 +840,8 @@
           "700": "71e81ba7",
           "1500": "b49e7606",
           "3000": "3cba0306"
-        }
+        },
+        "svgHash": "347f5ce7"
       },
       "llangefni": {
         "slug": "llangefni",
@@ -812,7 +867,8 @@
           "700": "a6b01101",
           "1500": "b9c325ac",
           "3000": "ae01b3db"
-        }
+        },
+        "svgHash": "a7ed15ea"
       },
       "prestatyn-town": {
         "slug": "prestatyn-town",
@@ -826,7 +882,8 @@
           "700": "ec075f7f",
           "1500": "692ec0d9",
           "3000": "8ba4b785"
-        }
+        },
+        "svgHash": "20a72861"
       },
       "merthyr-town": {
         "slug": "merthyr-town",
@@ -840,7 +897,8 @@
           "700": "a9558610",
           "1500": "0d3497d0",
           "3000": "3a7d8304"
-        }
+        },
+        "svgHash": "f16b07c4"
       },
       "chirk-aaa": {
         "slug": "chirk-aaa",
@@ -854,7 +912,8 @@
           "700": "6abd06ae",
           "1500": "5a96d93b",
           "3000": "b637b0fb"
-        }
+        },
+        "svgHash": "ce5d9e28"
       }
     }
   }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T13:14:43.431Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "germany",
     "iso2": "DE",
@@ -19,7 +19,8 @@
           "700": "dd519ce6",
           "1500": "77719ba2",
           "3000": "e21fa951"
-        }
+        },
+        "svgHash": "662d2cbd"
       },
       "2-bundesliga": {
         "slug": "2-bundesliga",
@@ -33,7 +34,8 @@
           "700": "e2512d8d",
           "1500": "a2e42082",
           "3000": "198d3a60"
-        }
+        },
+        "svgHash": "68bf2a45"
       },
       "3-liga": {
         "slug": "3-liga",
@@ -46,7 +48,8 @@
           "700": "6188a003",
           "1500": "9ac4d1e4",
           "3000": "21bd9504"
-        }
+        },
+        "svgHash": "8aed5edc"
       },
       "regionalliga-nord": {
         "slug": "regionalliga-nord",
@@ -59,7 +62,8 @@
           "700": "1b37c8dd",
           "1500": "bc297edd",
           "3000": "b07d01d2"
-        }
+        },
+        "svgHash": "a9523d85"
       },
       "regionalliga-nordost": {
         "slug": "regionalliga-nordost",
@@ -72,7 +76,8 @@
           "700": "94d2b5e4",
           "1500": "7e09974e",
           "3000": "2f9a5503"
-        }
+        },
+        "svgHash": "a735f7a6"
       },
       "regionalliga-west": {
         "slug": "regionalliga-west",
@@ -85,7 +90,8 @@
           "700": "8dd23279",
           "1500": "2d899052",
           "3000": "9024d3cd"
-        }
+        },
+        "svgHash": "db13ecad"
       },
       "regionalliga-sudwest": {
         "slug": "regionalliga-sudwest",
@@ -98,7 +104,8 @@
           "700": "7ad3d389",
           "1500": "0e4a2679",
           "3000": "0a00d3ca"
-        }
+        },
+        "svgHash": "f4eff7ad"
       },
       "regionalliga-bayern": {
         "slug": "regionalliga-bayern",
@@ -111,7 +118,8 @@
           "700": "44e96741",
           "1500": "ea3c7aa9",
           "3000": "a80f99b7"
-        }
+        },
+        "svgHash": "639c3948"
       },
       "germany-national-team": {
         "slug": "germany-national-team",
@@ -124,7 +132,8 @@
           "700": "11d44e81",
           "1500": "0c1f52af",
           "3000": "6ca797da"
-        }
+        },
+        "svgHash": "ea93fe48"
       },
       "dfb-german-football-association": {
         "slug": "dfb-german-football-association",
@@ -137,7 +146,8 @@
           "700": "d362eb03",
           "1500": "c355fbca",
           "3000": "f86d6b1e"
-        }
+        },
+        "svgHash": "b9c697c2"
       },
       "dfb-pokal": {
         "slug": "dfb-pokal",
@@ -150,7 +160,8 @@
           "700": "97dbec3a",
           "1500": "368025c3",
           "3000": "1791727d"
-        }
+        },
+        "svgHash": "fab1ab6b"
       },
       "franz-beckenbauer-supercup": {
         "slug": "franz-beckenbauer-supercup",
@@ -163,7 +174,8 @@
           "700": "8b104317",
           "1500": "3048fb86",
           "3000": "3ae0011d"
-        }
+        },
+        "svgHash": "26d50e2c"
       }
     },
     "clubs": {
@@ -179,7 +191,8 @@
           "700": "90b9d770",
           "1500": "1eac18e8",
           "3000": "9fede68b"
-        }
+        },
+        "svgHash": "3249740f"
       },
       "borussia-dortmund": {
         "slug": "borussia-dortmund",
@@ -193,7 +206,8 @@
           "700": "c2e456ab",
           "1500": "145250de",
           "3000": "3db721e7"
-        }
+        },
+        "svgHash": "47638ae5"
       },
       "rb-leipzig": {
         "slug": "rb-leipzig",
@@ -207,7 +221,8 @@
           "700": "4948a7be",
           "1500": "ea056608",
           "3000": "255a01c6"
-        }
+        },
+        "svgHash": "f7e9b747"
       },
       "bayer-leverkusen": {
         "slug": "bayer-leverkusen",
@@ -221,7 +236,8 @@
           "700": "7c4c95f5",
           "1500": "ada32552",
           "3000": "c97133e5"
-        }
+        },
+        "svgHash": "292c0812"
       },
       "eintracht-frankfurt": {
         "slug": "eintracht-frankfurt",
@@ -235,7 +251,8 @@
           "700": "28da30fd",
           "1500": "7c29dd10",
           "3000": "66345e6c"
-        }
+        },
+        "svgHash": "548a9d56"
       },
       "union-berlin": {
         "slug": "union-berlin",
@@ -249,7 +266,8 @@
           "700": "621cc16d",
           "1500": "c52a8c27",
           "3000": "01182605"
-        }
+        },
+        "svgHash": "329a32fe"
       },
       "schalke-04": {
         "slug": "schalke-04",
@@ -263,7 +281,8 @@
           "700": "a2412c18",
           "1500": "1bf03bd5",
           "3000": "3ee58ef4"
-        }
+        },
+        "svgHash": "ac4fd2c4"
       },
       "hamburger-sv": {
         "slug": "hamburger-sv",
@@ -277,7 +296,8 @@
           "700": "761202ca",
           "1500": "4429099c",
           "3000": "ee347e34"
-        }
+        },
+        "svgHash": "22c86879"
       },
       "augsburg": {
         "slug": "augsburg",
@@ -291,7 +311,8 @@
           "700": "e3fa9cb8",
           "1500": "d9c1d8e1",
           "3000": "adddb1a7"
-        }
+        },
+        "svgHash": "c4a4f14f"
       },
       "werder-bremen": {
         "slug": "werder-bremen",
@@ -305,7 +326,8 @@
           "700": "cf26bff4",
           "1500": "1f55046e",
           "3000": "4c17cc4d"
-        }
+        },
+        "svgHash": "9cdf2052"
       },
       "freiburg": {
         "slug": "freiburg",
@@ -319,7 +341,8 @@
           "700": "d230478e",
           "1500": "54adc1be",
           "3000": "6936c6e9"
-        }
+        },
+        "svgHash": "640979ef"
       },
       "hoffenheim": {
         "slug": "hoffenheim",
@@ -333,7 +356,8 @@
           "700": "b7d2b115",
           "1500": "2f2360de",
           "3000": "02a614cd"
-        }
+        },
+        "svgHash": "8ea06b7a"
       },
       "koln": {
         "slug": "koln",
@@ -347,7 +371,8 @@
           "700": "455c33da",
           "1500": "a7446cd4",
           "3000": "908f7e30"
-        }
+        },
+        "svgHash": "60ece515"
       },
       "mainz-05": {
         "slug": "mainz-05",
@@ -361,7 +386,8 @@
           "700": "7a2b4739",
           "1500": "8c9e3bc2",
           "3000": "77f3a70e"
-        }
+        },
+        "svgHash": "96ac878e"
       },
       "borussia-monchengladbach": {
         "slug": "borussia-monchengladbach",
@@ -375,7 +401,8 @@
           "700": "1cc352e0",
           "1500": "b7e9b162",
           "3000": "432db4cd"
-        }
+        },
+        "svgHash": "1031405e"
       },
       "paderborn": {
         "slug": "paderborn",
@@ -389,7 +416,8 @@
           "700": "47be2a08",
           "1500": "9cefca17",
           "3000": "c37b5061"
-        }
+        },
+        "svgHash": "867856fc"
       },
       "sv-elversberg": {
         "slug": "sv-elversberg",
@@ -403,7 +431,8 @@
           "700": "bef66ef1",
           "1500": "a3127b4f",
           "3000": "8ee1165a"
-        }
+        },
+        "svgHash": "c5763eb1"
       },
       "vfb-stuttgart": {
         "slug": "vfb-stuttgart",
@@ -417,7 +446,8 @@
           "700": "384702b0",
           "1500": "f5cd8411",
           "3000": "596a7017"
-        }
+        },
+        "svgHash": "f7cc3e2c"
       },
       "arminia-bielefeld": {
         "slug": "arminia-bielefeld",
@@ -431,7 +461,8 @@
           "700": "01a1de7f",
           "1500": "0d6a00f5",
           "3000": "912489a0"
-        }
+        },
+        "svgHash": "ea0b6893"
       },
       "vfl-bochum": {
         "slug": "vfl-bochum",
@@ -445,7 +476,8 @@
           "700": "e06527fb",
           "1500": "80b48071",
           "3000": "840d6408"
-        }
+        },
+        "svgHash": "cdfa4ed5"
       },
       "darmstadt": {
         "slug": "darmstadt",
@@ -459,7 +491,8 @@
           "700": "5e74cce4",
           "1500": "9d66c765",
           "3000": "64da1d04"
-        }
+        },
+        "svgHash": "95b514d3"
       },
       "dynamo-dresden": {
         "slug": "dynamo-dresden",
@@ -473,7 +506,8 @@
           "700": "a7603b81",
           "1500": "8cddabe4",
           "3000": "d75910bf"
-        }
+        },
+        "svgHash": "102a7ab2"
       },
       "energie-cottbus": {
         "slug": "energie-cottbus",
@@ -487,7 +521,8 @@
           "700": "2a7075f6",
           "1500": "c4106e24",
           "3000": "3304273a"
-        }
+        },
+        "svgHash": "474416a8"
       },
       "eintracht-braunschweig": {
         "slug": "eintracht-braunschweig",
@@ -501,7 +536,8 @@
           "700": "7359c8c2",
           "1500": "7ca513ef",
           "3000": "5fd3af3e"
-        }
+        },
+        "svgHash": "886fa3a0"
       },
       "spvgg-greuther-furth": {
         "slug": "spvgg-greuther-furth",
@@ -515,7 +551,8 @@
           "700": "a9ae0ed8",
           "1500": "c140a149",
           "3000": "7ece923c"
-        }
+        },
+        "svgHash": "183a6043"
       },
       "hannover-96": {
         "slug": "hannover-96",
@@ -529,7 +566,8 @@
           "700": "876a74ae",
           "1500": "600c304d",
           "3000": "d8a1f2ab"
-        }
+        },
+        "svgHash": "664aae3a"
       },
       "fc-heidenheim": {
         "slug": "fc-heidenheim",
@@ -543,7 +581,8 @@
           "700": "7e4154f6",
           "1500": "102ae86d",
           "3000": "b7ce063c"
-        }
+        },
+        "svgHash": "b5133247"
       },
       "hertha-bsc": {
         "slug": "hertha-bsc",
@@ -557,7 +596,8 @@
           "700": "0958e49a",
           "1500": "e1e27349",
           "3000": "42929ecc"
-        }
+        },
+        "svgHash": "99cbb777"
       },
       "holstein-kiel": {
         "slug": "holstein-kiel",
@@ -571,7 +611,8 @@
           "700": "08dcf4a5",
           "1500": "278dbec8",
           "3000": "3c8912f9"
-        }
+        },
+        "svgHash": "a394ef1d"
       },
       "fc-kaiserslautern": {
         "slug": "fc-kaiserslautern",
@@ -585,7 +626,8 @@
           "700": "810f9984",
           "1500": "5ca3bfa5",
           "3000": "639702c3"
-        }
+        },
+        "svgHash": "1f2103bd"
       },
       "karlsruher": {
         "slug": "karlsruher",
@@ -599,7 +641,8 @@
           "700": "134fffa3",
           "1500": "f11e9333",
           "3000": "b080917e"
-        }
+        },
+        "svgHash": "528290bc"
       },
       "1-fc-magdeburg": {
         "slug": "1-fc-magdeburg",
@@ -613,7 +656,8 @@
           "700": "6bc6a596",
           "1500": "30674987",
           "3000": "b1d8f3dd"
-        }
+        },
+        "svgHash": "10fceeb9"
       },
       "fc-nurnberg": {
         "slug": "fc-nurnberg",
@@ -627,7 +671,8 @@
           "700": "f1aef004",
           "1500": "1fc7e589",
           "3000": "0c13732c"
-        }
+        },
+        "svgHash": "76f9e659"
       },
       "osnabruck": {
         "slug": "osnabruck",
@@ -641,7 +686,8 @@
           "700": "860ece04",
           "1500": "51aba282",
           "3000": "8fccbd59"
-        }
+        },
+        "svgHash": "70620f84"
       },
       "st-pauli": {
         "slug": "st-pauli",
@@ -655,7 +701,8 @@
           "700": "60a426c3",
           "1500": "4603e7f7",
           "3000": "0f878d38"
-        }
+        },
+        "svgHash": "6bfa821a"
       },
       "wolfsburg": {
         "slug": "wolfsburg",
@@ -669,7 +716,8 @@
           "700": "b0537927",
           "1500": "addfa528",
           "3000": "9c3ec8ef"
-        }
+        },
+        "svgHash": "e7996c38"
       },
       "alemannia-aachen": {
         "slug": "alemannia-aachen",
@@ -683,7 +731,8 @@
           "700": "b0a2d029",
           "1500": "c8e2af94",
           "3000": "4ac57217"
-        }
+        },
+        "svgHash": "e17035ee"
       },
       "fortuna-dusseldorf": {
         "slug": "fortuna-dusseldorf",
@@ -697,7 +746,8 @@
           "700": "64ec2bb0",
           "1500": "0aaa0376",
           "3000": "0c81e29e"
-        }
+        },
+        "svgHash": "13796aba"
       },
       "essen": {
         "slug": "essen",
@@ -711,7 +761,8 @@
           "700": "a39bfa4c",
           "1500": "9adb1d5a",
           "3000": "675d1cff"
-        }
+        },
+        "svgHash": "bdd8a3d8"
       },
       "hansa-rostock": {
         "slug": "hansa-rostock",
@@ -725,7 +776,8 @@
           "700": "7fb30c10",
           "1500": "5e31ba1c",
           "3000": "30db4dfb"
-        }
+        },
+        "svgHash": "a7e78186"
       },
       "ingolstadt": {
         "slug": "ingolstadt",
@@ -739,7 +791,8 @@
           "700": "4b605023",
           "1500": "51c65b9f",
           "3000": "9f6305ee"
-        }
+        },
+        "svgHash": "81ba9708"
       },
       "jahn": {
         "slug": "jahn",
@@ -753,7 +806,8 @@
           "700": "944ea6d5",
           "1500": "6958ed81",
           "3000": "37d45ba4"
-        }
+        },
+        "svgHash": "d017ab3d"
       },
       "msv-duisburg": {
         "slug": "msv-duisburg",
@@ -767,7 +821,8 @@
           "700": "eeb4b975",
           "1500": "2fcab56d",
           "3000": "e133ad2c"
-        }
+        },
+        "svgHash": "e981f12c"
       },
       "fc-viktoria-koln": {
         "slug": "fc-viktoria-koln",
@@ -781,7 +836,8 @@
           "700": "acc0f0e8",
           "1500": "045af369",
           "3000": "6925fc28"
-        }
+        },
+        "svgHash": "9629ad8f"
       },
       "preussen-munster": {
         "slug": "preussen-munster",
@@ -795,7 +851,8 @@
           "700": "07c7cac8",
           "1500": "5f55a60a",
           "3000": "2d20fdac"
-        }
+        },
+        "svgHash": "ff024cf3"
       },
       "saarbrucken": {
         "slug": "saarbrucken",
@@ -809,7 +866,8 @@
           "700": "c2e9094e",
           "1500": "e30eabe7",
           "3000": "73eb8b07"
-        }
+        },
+        "svgHash": "be4cdc17"
       },
       "sc-verl": {
         "slug": "sc-verl",
@@ -823,7 +881,8 @@
           "700": "21a8982d",
           "1500": "692be90d",
           "3000": "43bc22bd"
-        }
+        },
+        "svgHash": "1a64fa2a"
       },
       "sv-waldhof-mannheim": {
         "slug": "sv-waldhof-mannheim",
@@ -837,7 +896,8 @@
           "700": "823a6299",
           "1500": "b6e9e060",
           "3000": "0913fb72"
-        }
+        },
+        "svgHash": "7d724e8e"
       },
       "tsv-havelse": {
         "slug": "tsv-havelse",
@@ -851,7 +911,8 @@
           "700": "b4b20ff7",
           "1500": "23502110",
           "3000": "b1232f2c"
-        }
+        },
+        "svgHash": "6b8e2f63"
       },
       "wiesbaden": {
         "slug": "wiesbaden",
@@ -865,7 +926,8 @@
           "700": "6385b887",
           "1500": "a941ddee",
           "3000": "ca3580dc"
-        }
+        },
+        "svgHash": "79f41bac"
       },
       "wurzburger-kickers": {
         "slug": "wurzburger-kickers",
@@ -879,7 +941,8 @@
           "700": "2ace34c8",
           "1500": "9f139d9d",
           "3000": "122d8bfb"
-        }
+        },
+        "svgHash": "c055fab8"
       },
       "meppen": {
         "slug": "meppen",
@@ -893,7 +956,8 @@
           "700": "70ab69cc",
           "1500": "166a88e8",
           "3000": "f5393c7b"
-        }
+        },
+        "svgHash": "9ca9cf50"
       },
       "fortuna-koln": {
         "slug": "fortuna-koln",
@@ -907,7 +971,8 @@
           "700": "199df14d",
           "1500": "0493e8fa",
           "3000": "78d0cef7"
-        }
+        },
+        "svgHash": "c973d74e"
       },
       "sg-sonnenhof-grossaspach": {
         "slug": "sg-sonnenhof-grossaspach",
@@ -921,7 +986,8 @@
           "700": "04a54331",
           "1500": "d0ad5e8d",
           "3000": "6e1aee13"
-        }
+        },
+        "svgHash": "9fc5dd6f"
       },
       "sv-drochtersen-assel": {
         "slug": "sv-drochtersen-assel",
@@ -935,7 +1001,8 @@
           "700": "11df7f1c",
           "1500": "7f8cfe49",
           "3000": "d41b0ab8"
-        }
+        },
+        "svgHash": "16aa2e75"
       },
       "vfb-lubeck": {
         "slug": "vfb-lubeck",
@@ -949,7 +1016,8 @@
           "700": "903ad220",
           "1500": "76ccef05",
           "3000": "9901dff6"
-        }
+        },
+        "svgHash": "cdf24b0c"
       },
       "kickers-emden": {
         "slug": "kickers-emden",
@@ -963,7 +1031,8 @@
           "700": "f8d7a411",
           "1500": "0ce5c996",
           "3000": "843ca096"
-        }
+        },
+        "svgHash": "2d266170"
       },
       "bremer-sv": {
         "slug": "bremer-sv",
@@ -977,7 +1046,8 @@
           "700": "87b2f434",
           "1500": "4530a8d2",
           "3000": "0299b1f7"
-        }
+        },
+        "svgHash": "3cc5199d"
       },
       "vfb-oldenburg": {
         "slug": "vfb-oldenburg",
@@ -991,7 +1061,8 @@
           "700": "049bb5b3",
           "1500": "8cfb71fb",
           "3000": "642f2af4"
-        }
+        },
+        "svgHash": "e69ca540"
       },
       "ssv-jeddeloh-ii": {
         "slug": "ssv-jeddeloh-ii",
@@ -1005,7 +1076,8 @@
           "700": "9554df5f",
           "1500": "76918cbc",
           "3000": "b7bdd0a8"
-        }
+        },
+        "svgHash": "5d9e4c09"
       },
       "sc-weiche-flensburg-08": {
         "slug": "sc-weiche-flensburg-08",
@@ -1019,7 +1091,8 @@
           "700": "bfe13d1c",
           "1500": "943d0aff",
           "3000": "c4905374"
-        }
+        },
+        "svgHash": "a709e170"
       },
       "fsv-schoningen-2011": {
         "slug": "fsv-schoningen-2011",
@@ -1033,7 +1106,8 @@
           "700": "804c1112",
           "1500": "58ad7252",
           "3000": "35bb91ec"
-        }
+        },
+        "svgHash": "e05be78d"
       },
       "eintracht-norderstedt": {
         "slug": "eintracht-norderstedt",
@@ -1047,7 +1121,8 @@
           "700": "4d0e27cf",
           "1500": "bd04d549",
           "3000": "97daefac"
-        }
+        },
+        "svgHash": "bfd84150"
       },
       "1-fc-phonix-lubeck": {
         "slug": "1-fc-phonix-lubeck",
@@ -1061,7 +1136,8 @@
           "700": "42a8107f",
           "1500": "ec927008",
           "3000": "b49533b7"
-        }
+        },
+        "svgHash": "27ba0d1f"
       },
       "hsc-hannover": {
         "slug": "hsc-hannover",
@@ -1075,7 +1151,8 @@
           "700": "8e4e3ef2",
           "1500": "37cc4e3c",
           "3000": "5cc99931"
-        }
+        },
+        "svgHash": "3275ab34"
       },
       "eimsbutteler-tv": {
         "slug": "eimsbutteler-tv",
@@ -1089,7 +1166,8 @@
           "700": "623de573",
           "1500": "5e098f3e",
           "3000": "dd95afe2"
-        }
+        },
+        "svgHash": "05d75db6"
       },
       "atlas-delmenhorst": {
         "slug": "atlas-delmenhorst",
@@ -1103,7 +1181,8 @@
           "700": "875952bd",
           "1500": "9ed5a90d",
           "3000": "77d1b630"
-        }
+        },
+        "svgHash": "53f79424"
       },
       "sv-todesfelde": {
         "slug": "sv-todesfelde",
@@ -1117,7 +1196,8 @@
           "700": "a97b8ed3",
           "1500": "32fd47cf",
           "3000": "c48aa620"
-        }
+        },
+        "svgHash": "127b120b"
       },
       "erzgebirge": {
         "slug": "erzgebirge",
@@ -1131,7 +1211,8 @@
           "700": "ba21857a",
           "1500": "e185215b",
           "3000": "9f4e9d2b"
-        }
+        },
+        "svgHash": "2bb9ad08"
       },
       "hallescher": {
         "slug": "hallescher",
@@ -1145,7 +1226,8 @@
           "700": "3d272ec7",
           "1500": "c9c6fc51",
           "3000": "2cfab44f"
-        }
+        },
+        "svgHash": "16a27185"
       },
       "jena": {
         "slug": "jena",
@@ -1159,7 +1241,8 @@
           "700": "8f94b9e3",
           "1500": "abde7694",
           "3000": "d05de341"
-        }
+        },
+        "svgHash": "4e97348b"
       },
       "1-fc-lokomotive-leipzig": {
         "slug": "1-fc-lokomotive-leipzig",
@@ -1173,7 +1256,8 @@
           "700": "78128ef2",
           "1500": "349e7739",
           "3000": "16140dd5"
-        }
+        },
+        "svgHash": "4adbac05"
       },
       "rot-weiss-erfurt": {
         "slug": "rot-weiss-erfurt",
@@ -1187,7 +1271,8 @@
           "700": "40710e91",
           "1500": "4515c9c9",
           "3000": "30b695a8"
-        }
+        },
+        "svgHash": "d03c73ae"
       },
       "bfc-dynamo": {
         "slug": "bfc-dynamo",
@@ -1201,7 +1286,8 @@
           "700": "7aa1b4b0",
           "1500": "67341810",
           "3000": "cfd34a8f"
-        }
+        },
+        "svgHash": "00dba41f"
       },
       "fsv-zwickau": {
         "slug": "fsv-zwickau",
@@ -1215,7 +1301,8 @@
           "700": "cc3fae50",
           "1500": "369c16a1",
           "3000": "4c35bac4"
-        }
+        },
+        "svgHash": "bde70542"
       },
       "chemnitzer": {
         "slug": "chemnitzer",
@@ -1229,7 +1316,8 @@
           "700": "915d89a8",
           "1500": "29c050a4",
           "3000": "badd9c44"
-        }
+        },
+        "svgHash": "f54f5005"
       },
       "fsv-luckenwalde": {
         "slug": "fsv-luckenwalde",
@@ -1243,7 +1331,8 @@
           "700": "37b22daf",
           "1500": "5ba3b599",
           "3000": "93a45095"
-        }
+        },
+        "svgHash": "d8e72ab6"
       },
       "bsg-chemie-leipzig": {
         "slug": "bsg-chemie-leipzig",
@@ -1257,7 +1346,8 @@
           "700": "aa1a9347",
           "1500": "9f17c239",
           "3000": "321d7807"
-        }
+        },
+        "svgHash": "ecb450d6"
       },
       "greifswalder": {
         "slug": "greifswalder",
@@ -1271,7 +1361,8 @@
           "700": "e7184d65",
           "1500": "725bfd65",
           "3000": "d5369a39"
-        }
+        },
+        "svgHash": "fe6ea5fd"
       },
       "sv-babelsberg-03": {
         "slug": "sv-babelsberg-03",
@@ -1285,7 +1376,8 @@
           "700": "546bcae2",
           "1500": "cdf93853",
           "3000": "d9755eea"
-        }
+        },
+        "svgHash": "b0e2454a"
       },
       "bfc-preussen": {
         "slug": "bfc-preussen",
@@ -1299,7 +1391,8 @@
           "700": "fff0286b",
           "1500": "d7c6b4d1",
           "3000": "c53591ec"
-        }
+        },
+        "svgHash": "c97a22f3"
       },
       "vsg-altglienicke": {
         "slug": "vsg-altglienicke",
@@ -1313,7 +1406,8 @@
           "700": "0a87c767",
           "1500": "c248e7fa",
           "3000": "88d442ea"
-        }
+        },
+        "svgHash": "8dcf2628"
       },
       "rsv-eintracht-1949": {
         "slug": "rsv-eintracht-1949",
@@ -1327,7 +1421,8 @@
           "700": "4dc57b68",
           "1500": "cc07eb16",
           "3000": "07abcdeb"
-        }
+        },
+        "svgHash": "4546e84a"
       },
       "tasmania-berlin": {
         "slug": "tasmania-berlin",
@@ -1341,7 +1436,8 @@
           "700": "99295489",
           "1500": "87e080d6",
           "3000": "d2fd50b2"
-        }
+        },
+        "svgHash": "992c5eff"
       },
       "rot-weiss-oberhausen": {
         "slug": "rot-weiss-oberhausen",
@@ -1355,7 +1451,8 @@
           "700": "e8142c46",
           "1500": "42a76118",
           "3000": "9d61e7ef"
-        }
+        },
+        "svgHash": "d948118c"
       },
       "sportfreunde-siegen": {
         "slug": "sportfreunde-siegen",
@@ -1369,7 +1466,8 @@
           "700": "324caf18",
           "1500": "dc1ab847",
           "3000": "e393f3e1"
-        }
+        },
+        "svgHash": "c721f1b5"
       },
       "bonner-sc": {
         "slug": "bonner-sc",
@@ -1383,7 +1481,8 @@
           "700": "b853cd11",
           "1500": "3ff2d2a2",
           "3000": "7983badb"
-        }
+        },
+        "svgHash": "d044852d"
       },
       "sportfreunde-lotte": {
         "slug": "sportfreunde-lotte",
@@ -1397,7 +1496,8 @@
           "700": "e71bf22e",
           "1500": "d542e900",
           "3000": "2e2cf412"
-        }
+        },
+        "svgHash": "6a39d30f"
       },
       "sc-wiedenbruck": {
         "slug": "sc-wiedenbruck",
@@ -1411,7 +1511,8 @@
           "700": "a7eeb0ab",
           "1500": "b3af37f9",
           "3000": "eaf123a6"
-        }
+        },
+        "svgHash": "1c823611"
       },
       "sv-rodinghausen": {
         "slug": "sv-rodinghausen",
@@ -1425,7 +1526,8 @@
           "700": "d428c017",
           "1500": "a488e58e",
           "3000": "b27c5e4a"
-        }
+        },
+        "svgHash": "70a69aa8"
       },
       "fc-bocholt": {
         "slug": "fc-bocholt",
@@ -1439,7 +1541,8 @@
           "700": "0aa651f5",
           "1500": "f3276b00",
           "3000": "1abde145"
-        }
+        },
+        "svgHash": "24f06493"
       },
       "fc-gutersloh": {
         "slug": "fc-gutersloh",
@@ -1453,7 +1556,8 @@
           "700": "7a1a9ab3",
           "1500": "7a33e491",
           "3000": "4a14b13c"
-        }
+        },
+        "svgHash": "79a886ad"
       },
       "bergisch-gladbach-09": {
         "slug": "bergisch-gladbach-09",
@@ -1467,7 +1571,8 @@
           "700": "769b0e12",
           "1500": "e6527994",
           "3000": "a03a5fa4"
-        }
+        },
+        "svgHash": "bf466c69"
       },
       "vfb-hilden": {
         "slug": "vfb-hilden",
@@ -1481,7 +1586,8 @@
           "700": "8a6a7f58",
           "1500": "0f7ef4b2",
           "3000": "3bd259da"
-        }
+        },
+        "svgHash": "e0d1c309"
       },
       "wattenscheid-09": {
         "slug": "wattenscheid-09",
@@ -1495,7 +1601,8 @@
           "700": "bea4b6a0",
           "1500": "f88d9314",
           "3000": "2fd9ffc1"
-        }
+        },
+        "svgHash": "64fe9331"
       },
       "westfalia-rhynern": {
         "slug": "westfalia-rhynern",
@@ -1509,7 +1616,8 @@
           "700": "f0505de7",
           "1500": "19e06757",
           "3000": "44129451"
-        }
+        },
+        "svgHash": "1401b805"
       },
       "ssv-ulm-1846": {
         "slug": "ssv-ulm-1846",
@@ -1523,7 +1631,8 @@
           "700": "1d8941b7",
           "1500": "4779b2eb",
           "3000": "31f869e7"
-        }
+        },
+        "svgHash": "ad078679"
       },
       "sv-sandhausen": {
         "slug": "sv-sandhausen",
@@ -1537,7 +1646,8 @@
           "700": "5c8c272a",
           "1500": "39e080ef",
           "3000": "759a5267"
-        }
+        },
+        "svgHash": "00966981"
       },
       "sgv-freiberg": {
         "slug": "sgv-freiberg",
@@ -1551,7 +1661,8 @@
           "700": "401117a2",
           "1500": "8f45716a",
           "3000": "6786e61c"
-        }
+        },
+        "svgHash": "0003f49d"
       },
       "stuttgarter-kickers": {
         "slug": "stuttgarter-kickers",
@@ -1565,7 +1676,8 @@
           "700": "bc7e1b16",
           "1500": "9d8c84fe",
           "3000": "c5a86019"
-        }
+        },
+        "svgHash": "c506cdf7"
       },
       "fc-08-homburg": {
         "slug": "fc-08-homburg",
@@ -1579,7 +1691,8 @@
           "700": "fc66c6a6",
           "1500": "2b35aae5",
           "3000": "c336647b"
-        }
+        },
+        "svgHash": "fc28afe4"
       },
       "sg-barockstadt-fulda-lehnerz": {
         "slug": "sg-barockstadt-fulda-lehnerz",
@@ -1593,7 +1706,8 @@
           "700": "da3b897e",
           "1500": "b6e514c2",
           "3000": "acd0b73a"
-        }
+        },
+        "svgHash": "a8226b15"
       },
       "fc-astoria-walldorf": {
         "slug": "fc-astoria-walldorf",
@@ -1607,7 +1721,8 @@
           "700": "cae4fc64",
           "1500": "7b1472fb",
           "3000": "0c3bf703"
-        }
+        },
+        "svgHash": "fdcf9f80"
       },
       "fsv-frankfurt": {
         "slug": "fsv-frankfurt",
@@ -1621,7 +1736,8 @@
           "700": "5aef94f0",
           "1500": "e3f6127c",
           "3000": "9b98b1d1"
-        }
+        },
+        "svgHash": "8994b890"
       },
       "ksv-hessen-kassel": {
         "slug": "ksv-hessen-kassel",
@@ -1635,7 +1751,8 @@
           "700": "58133b35",
           "1500": "6c046a75",
           "3000": "0a9d1931"
-        }
+        },
+        "svgHash": "c4890cda"
       },
       "kickers-offenbach": {
         "slug": "kickers-offenbach",
@@ -1649,7 +1766,8 @@
           "700": "5b4549ba",
           "1500": "4900529a",
           "3000": "9df21762"
-        }
+        },
+        "svgHash": "c19fd57d"
       },
       "eintracht-trier": {
         "slug": "eintracht-trier",
@@ -1663,7 +1781,8 @@
           "700": "c5a2b447",
           "1500": "8480c13b",
           "3000": "fc708dbf"
-        }
+        },
+        "svgHash": "f16fc11d"
       },
       "tsv-steinbach-haiger": {
         "slug": "tsv-steinbach-haiger",
@@ -1677,7 +1796,8 @@
           "700": "0086e9bf",
           "1500": "9ea6f632",
           "3000": "5ef78855"
-        }
+        },
+        "svgHash": "be656e53"
       },
       "vfr-aalen": {
         "slug": "vfr-aalen",
@@ -1691,7 +1811,8 @@
           "700": "801a912d",
           "1500": "3b32350c",
           "3000": "3c1185e6"
-        }
+        },
+        "svgHash": "c58cdc83"
       },
       "vfr-mannheim": {
         "slug": "vfr-mannheim",
@@ -1705,7 +1826,8 @@
           "700": "a9c0fd66",
           "1500": "bb2ecd62",
           "3000": "8ef64f40"
-        }
+        },
+        "svgHash": "4689ae43"
       },
       "1-fc-schweinfurt-05": {
         "slug": "1-fc-schweinfurt-05",
@@ -1719,7 +1841,8 @@
           "700": "a2cd2da2",
           "1500": "28ba7a20",
           "3000": "2c685bb6"
-        }
+        },
+        "svgHash": "510cc494"
       },
       "tsv-1860-munchen": {
         "slug": "tsv-1860-munchen",
@@ -1733,7 +1856,8 @@
           "700": "1d1d6d8f",
           "1500": "51576b20",
           "3000": "d03c4305"
-        }
+        },
+        "svgHash": "47b67d09"
       },
       "spvgg-unterhaching": {
         "slug": "spvgg-unterhaching",
@@ -1747,7 +1871,8 @@
           "700": "41da8215",
           "1500": "2ccc8e5b",
           "3000": "9fc4b9f8"
-        }
+        },
+        "svgHash": "b790abb1"
       },
       "fv-illertissen": {
         "slug": "fv-illertissen",
@@ -1761,7 +1886,8 @@
           "700": "6365b00e",
           "1500": "81025186",
           "3000": "de7fdb52"
-        }
+        },
+        "svgHash": "08bf2796"
       },
       "vfb-eichstatt": {
         "slug": "vfb-eichstatt",
@@ -1775,7 +1901,8 @@
           "700": "5689c1bc",
           "1500": "12b654f2",
           "3000": "0fd1d3a9"
-        }
+        },
+        "svgHash": "a973c261"
       },
       "tsv-aubstadt": {
         "slug": "tsv-aubstadt",
@@ -1789,7 +1916,8 @@
           "700": "5c11a769",
           "1500": "1c090fb3",
           "3000": "1be7d6ed"
-        }
+        },
+        "svgHash": "728a7e06"
       },
       "djk-vilzing": {
         "slug": "djk-vilzing",
@@ -1803,7 +1931,8 @@
           "700": "b5b8e021",
           "1500": "a342d335",
           "3000": "f095df68"
-        }
+        },
+        "svgHash": "e5d1aab7"
       },
       "wacker-burghausen": {
         "slug": "wacker-burghausen",
@@ -1817,7 +1946,8 @@
           "700": "514f5c77",
           "1500": "d2aada0c",
           "3000": "1a997a77"
-        }
+        },
+        "svgHash": "a443eb19"
       },
       "spvgg-ansbach": {
         "slug": "spvgg-ansbach",
@@ -1831,7 +1961,8 @@
           "700": "b4d62616",
           "1500": "5b6d34d1",
           "3000": "e36ca8ba"
-        }
+        },
+        "svgHash": "66c51ffd"
       },
       "tsv-buchbach": {
         "slug": "tsv-buchbach",
@@ -1845,7 +1976,8 @@
           "700": "701faff9",
           "1500": "5ac6f645",
           "3000": "98a450d3"
-        }
+        },
+        "svgHash": "e0ffce9c"
       },
       "spvgg-bayreuth": {
         "slug": "spvgg-bayreuth",
@@ -1859,7 +1991,8 @@
           "700": "475b44f6",
           "1500": "c73c8086",
           "3000": "6fe26cf1"
-        }
+        },
+        "svgHash": "bf85d099"
       },
       "fc-memmingen": {
         "slug": "fc-memmingen",
@@ -1873,7 +2006,8 @@
           "700": "60a13aac",
           "1500": "d343884c",
           "3000": "f9c587f0"
-        }
+        },
+        "svgHash": "5e8abe2f"
       },
       "tsv-schwaben-augsburg": {
         "slug": "tsv-schwaben-augsburg",
@@ -1887,7 +2021,8 @@
           "700": "77772739",
           "1500": "90707c9d",
           "3000": "0e881619"
-        }
+        },
+        "svgHash": "9249802d"
       },
       "sc-eltersdorf": {
         "slug": "sc-eltersdorf",
@@ -1901,7 +2036,8 @@
           "700": "af7e09b5",
           "1500": "4fc2fbe6",
           "3000": "5d64ee21"
-        }
+        },
+        "svgHash": "68033db9"
       },
       "tsv-landsberg": {
         "slug": "tsv-landsberg",
@@ -1915,7 +2051,8 @@
           "700": "7abb1928",
           "1500": "308b609c",
           "3000": "f6f5d155"
-        }
+        },
+        "svgHash": "9d3a6d9f"
       },
       "fc-viktoria-1889-berlin": {
         "slug": "fc-viktoria-1889-berlin",
@@ -1929,7 +2066,8 @@
           "700": "5919c094",
           "1500": "773d7404",
           "3000": "7eec8937"
-        }
+        },
+        "svgHash": "92b4b202"
       },
       "blau-weiss-lohne": {
         "slug": "blau-weiss-lohne",
@@ -1943,7 +2081,8 @@
           "700": "48c381b8",
           "1500": "c7a41ea8",
           "3000": "7b87e992"
-        }
+        },
+        "svgHash": "6c51d12e"
       },
       "altona-93": {
         "slug": "altona-93",
@@ -1957,7 +2096,8 @@
           "700": "d486259a",
           "1500": "f90431d9",
           "3000": "720f4224"
-        }
+        },
+        "svgHash": "68545b0c"
       },
       "zfc-meuselwitz": {
         "slug": "zfc-meuselwitz",
@@ -1971,7 +2111,8 @@
           "700": "82f86cff",
           "1500": "931364af",
           "3000": "8e8cf548"
-        }
+        },
+        "svgHash": "970edf7b"
       },
       "fc-eilenburg": {
         "slug": "fc-eilenburg",
@@ -1985,7 +2126,8 @@
           "700": "9c2ccc16",
           "1500": "1c471120",
           "3000": "ef88de16"
-        }
+        },
+        "svgHash": "ea8f7d6d"
       },
       "hertha-zehlendorf": {
         "slug": "hertha-zehlendorf",
@@ -1999,7 +2141,8 @@
           "700": "0ccebbd3",
           "1500": "2c4d81a8",
           "3000": "f9a5d49f"
-        }
+        },
+        "svgHash": "1b1d8bda"
       },
       "ssvg-velbert-02": {
         "slug": "ssvg-velbert-02",
@@ -2013,7 +2156,8 @@
           "700": "8ddd6628",
           "1500": "21c34bbe",
           "3000": "03c5a914"
-        }
+        },
+        "svgHash": "eed51c1f"
       },
       "wuppertaler-sv": {
         "slug": "wuppertaler-sv",
@@ -2027,7 +2171,8 @@
           "700": "cc306ff8",
           "1500": "54d320a3",
           "3000": "27ef21d7"
-        }
+        },
+        "svgHash": "86a9fef2"
       },
       "bayern-alzenau": {
         "slug": "bayern-alzenau",
@@ -2041,7 +2186,8 @@
           "700": "d823436a",
           "1500": "1af2eb45",
           "3000": "8c52f50a"
-        }
+        },
+        "svgHash": "f18dfdf6"
       },
       "tsv-schott-mainz": {
         "slug": "tsv-schott-mainz",
@@ -2055,7 +2201,8 @@
           "700": "4e919a27",
           "1500": "d9ad510d",
           "3000": "5d8487dc"
-        }
+        },
+        "svgHash": "012d3708"
       },
       "tsg-balingen": {
         "slug": "tsg-balingen",
@@ -2069,7 +2216,8 @@
           "700": "7d92a480",
           "1500": "1e73ce6f",
           "3000": "6024d7b6"
-        }
+        },
+        "svgHash": "1d0910d7"
       },
       "bahlinger-sc": {
         "slug": "bahlinger-sc",
@@ -2083,7 +2231,8 @@
           "700": "21240c6c",
           "1500": "8830aff0",
           "3000": "db541d8e"
-        }
+        },
+        "svgHash": "5ae1562f"
       },
       "viktoria-aschaffenburg": {
         "slug": "viktoria-aschaffenburg",
@@ -2097,7 +2246,8 @@
           "700": "aa6966b0",
           "1500": "29d1f5a2",
           "3000": "b73effa3"
-        }
+        },
+        "svgHash": "161e1d86"
       },
       "spvgg-hankofen-hailing": {
         "slug": "spvgg-hankofen-hailing",
@@ -2111,7 +2261,8 @@
           "700": "6dabee2c",
           "1500": "6f86718b",
           "3000": "7b04fe66"
-        }
+        },
+        "svgHash": "30443fb1"
       },
       "djk-teutonia-st-toenis": {
         "slug": "djk-teutonia-st-toenis",
@@ -2125,7 +2276,8 @@
           "700": "c325596c",
           "1500": "b251ff66",
           "3000": "bd1c4e03"
-        }
+        },
+        "svgHash": "b024d827"
       },
       "lueneburger-sk-hansa": {
         "slug": "lueneburger-sk-hansa",
@@ -2139,7 +2291,8 @@
           "700": "93526310",
           "1500": "38ab3bbd",
           "3000": "d7c68c85"
-        }
+        },
+        "svgHash": "bb2ba264"
       },
       "sv-hemelingen": {
         "slug": "sv-hemelingen",
@@ -2153,7 +2306,8 @@
           "700": "f6cd746f",
           "1500": "244878ae",
           "3000": "e3c32b9b"
-        }
+        },
+        "svgHash": "161e410e"
       },
       "vfb-krieschow": {
         "slug": "vfb-krieschow",
@@ -2167,7 +2321,8 @@
           "700": "5b0cfb0e",
           "1500": "2b948b99",
           "3000": "5d656ab6"
-        }
+        },
+        "svgHash": "684d6c7f"
       },
       "arminia-hannover": {
         "slug": "arminia-hannover",
@@ -2181,7 +2336,8 @@
           "700": "b0dcfbce",
           "1500": "4a3877fb",
           "3000": "651c0f4a"
-        }
+        },
+        "svgHash": "493ac7d1"
       },
       "borussia-neunkirchen": {
         "slug": "borussia-neunkirchen",
@@ -2195,7 +2351,8 @@
           "700": "3828f5fb",
           "1500": "5a486e59",
           "3000": "57b035e9"
-        }
+        },
+        "svgHash": "1fd31d6e"
       },
       "kfc-uerdingen-05": {
         "slug": "kfc-uerdingen-05",
@@ -2209,7 +2366,8 @@
           "700": "cae9b75b",
           "1500": "16efd24d",
           "3000": "39ca3759"
-        }
+        },
+        "svgHash": "1d8ab162"
       },
       "1-cfr-pforzheim": {
         "slug": "1-cfr-pforzheim",
@@ -2223,7 +2381,8 @@
           "700": "5c8728b9",
           "1500": "39970543",
           "3000": "2b2c7079"
-        }
+        },
+        "svgHash": "91e04f9f"
       },
       "1-fc-gera-03": {
         "slug": "1-fc-gera-03",
@@ -2237,7 +2396,8 @@
           "700": "fd0e96bd",
           "1500": "9993e930",
           "3000": "0de82bde"
-        }
+        },
+        "svgHash": "46979a4a"
       },
       "1-fc-lok-stendal": {
         "slug": "1-fc-lok-stendal",
@@ -2251,7 +2411,8 @@
           "700": "41e3118b",
           "1500": "7cb725a5",
           "3000": "127a9f84"
-        }
+        },
+        "svgHash": "b5f7b57e"
       },
       "1-fc-passau": {
         "slug": "1-fc-passau",
@@ -2265,7 +2426,8 @@
           "700": "48b507f5",
           "1500": "c7456e64",
           "3000": "a30edae4"
-        }
+        },
+        "svgHash": "1398e67b"
       },
       "1-fc-romonta-amsdorf": {
         "slug": "1-fc-romonta-amsdorf",
@@ -2279,7 +2441,8 @@
           "700": "ee31aa0e",
           "1500": "ea5f2d91",
           "3000": "7a9df405"
-        }
+        },
+        "svgHash": "1f7a54ab"
       },
       "1-fc-spich": {
         "slug": "1-fc-spich",
@@ -2293,7 +2456,8 @@
           "700": "ad106851",
           "1500": "a59b6df9",
           "3000": "59af0c02"
-        }
+        },
+        "svgHash": "172b6133"
       },
       "1-fc-union-solingen": {
         "slug": "1-fc-union-solingen",
@@ -2307,7 +2471,8 @@
           "700": "c9e7a0b8",
           "1500": "66d8339e",
           "3000": "5f032bae"
-        }
+        },
+        "svgHash": "40e3926a"
       },
       "1-fc-zeitz": {
         "slug": "1-fc-zeitz",
@@ -2321,7 +2486,8 @@
           "700": "70d9d342",
           "1500": "6290dfc3",
           "3000": "8f3bb6f5"
-        }
+        },
+        "svgHash": "2c294395"
       },
       "1-sc-feucht": {
         "slug": "1-sc-feucht",
@@ -2335,7 +2501,8 @@
           "700": "e22633b9",
           "1500": "6c0e901f",
           "3000": "f6b42578"
-        }
+        },
+        "svgHash": "acb2d718"
       },
       "asv-burglengenfeld": {
         "slug": "asv-burglengenfeld",
@@ -2349,7 +2516,8 @@
           "700": "d6828fac",
           "1500": "3017872f",
           "3000": "4a34e012"
-        }
+        },
+        "svgHash": "3a73ff7e"
       },
       "asv-herzogenaurach": {
         "slug": "asv-herzogenaurach",
@@ -2363,7 +2531,8 @@
           "700": "f273c220",
           "1500": "a3845a5a",
           "3000": "bc0b519c"
-        }
+        },
+        "svgHash": "edfc9cea"
       },
       "bfc-alemannia-90": {
         "slug": "bfc-alemannia-90",
@@ -2377,7 +2546,8 @@
           "700": "e81fb21f",
           "1500": "bf88c314",
           "3000": "3071427f"
-        }
+        },
+        "svgHash": "92019db1"
       },
       "bischofswerdaer-fv-08": {
         "slug": "bischofswerdaer-fv-08",
@@ -2391,7 +2561,8 @@
           "700": "160352cb",
           "1500": "3fe4d0d9",
           "3000": "648681eb"
-        }
+        },
+        "svgHash": "8b90a661"
       },
       "borussia-droschede": {
         "slug": "borussia-droschede",
@@ -2405,7 +2576,8 @@
           "700": "3fb766c1",
           "1500": "24e595f7",
           "3000": "b9833bfa"
-        }
+        },
+        "svgHash": "06c709b2"
       },
       "bsv-eintracht-sondershausen": {
         "slug": "bsv-eintracht-sondershausen",
@@ -2419,7 +2591,8 @@
           "700": "d165533f",
           "1500": "5094fc36",
           "3000": "0da06d0f"
-        }
+        },
+        "svgHash": "bb848b15"
       },
       "cothener-fc-germania-03": {
         "slug": "cothener-fc-germania-03",
@@ -2433,7 +2606,8 @@
           "700": "04e6747e",
           "1500": "ed2e8743",
           "3000": "4f9c51e8"
-        }
+        },
+        "svgHash": "946110fd"
       },
       "dresdner-sc": {
         "slug": "dresdner-sc",
@@ -2447,7 +2621,8 @@
           "700": "232ec6b6",
           "1500": "1649638a",
           "3000": "415abf4b"
-        }
+        },
+        "svgHash": "aee2ecb1"
       },
       "eutin-08": {
         "slug": "eutin-08",
@@ -2461,7 +2636,8 @@
           "700": "9d2021f8",
           "1500": "3e2e51ff",
           "3000": "3704d055"
-        }
+        },
+        "svgHash": "eb288274"
       },
       "fc-brucken": {
         "slug": "fc-brucken",
@@ -2475,7 +2651,8 @@
           "700": "2a56c02b",
           "1500": "6c3366be",
           "3000": "29aa2939"
-        }
+        },
+        "svgHash": "574cf110"
       },
       "fc-dresden": {
         "slug": "fc-dresden",
@@ -2489,7 +2666,8 @@
           "700": "41591ee3",
           "1500": "d118d9d0",
           "3000": "101c491e"
-        }
+        },
+        "svgHash": "f6df9003"
       },
       "fc-einheit-wernigerode": {
         "slug": "fc-einheit-wernigerode",
@@ -2503,7 +2681,8 @@
           "700": "b6553bd8",
           "1500": "e769e5f7",
           "3000": "d8fc71c3"
-        }
+        },
+        "svgHash": "026d88fd"
       },
       "fc-eintracht-rheine": {
         "slug": "fc-eintracht-rheine",
@@ -2517,7 +2696,8 @@
           "700": "2cc1efbc",
           "1500": "a02e424e",
           "3000": "c4866cba"
-        }
+        },
+        "svgHash": "2026e239"
       },
       "fc-hertha-munchen": {
         "slug": "fc-hertha-munchen",
@@ -2531,7 +2711,8 @@
           "700": "8569f4f7",
           "1500": "1d8f14e0",
           "3000": "9ff8a9c5"
-        }
+        },
+        "svgHash": "ec5019bb"
       },
       "fsv-08-bietigheim-bissingen": {
         "slug": "fsv-08-bietigheim-bissingen",
@@ -2545,7 +2726,8 @@
           "700": "18d2104d",
           "1500": "40fcac5b",
           "3000": "ab3173c3"
-        }
+        },
+        "svgHash": "6c5f9e7f"
       },
       "fsv-1926-fernwald": {
         "slug": "fsv-1926-fernwald",
@@ -2559,7 +2741,8 @@
           "700": "efec0ab0",
           "1500": "c90c754e",
           "3000": "f2705a9a"
-        }
+        },
+        "svgHash": "afe64765"
       },
       "fsv-hettstedt": {
         "slug": "fsv-hettstedt",
@@ -2573,7 +2756,8 @@
           "700": "d5845d90",
           "1500": "2008227b",
           "3000": "d1e04cc6"
-        }
+        },
+        "svgHash": "d3c725e7"
       },
       "germania-wernigerode": {
         "slug": "germania-wernigerode",
@@ -2587,7 +2771,8 @@
           "700": "8fb94307",
           "1500": "de66d786",
           "3000": "65937470"
-        }
+        },
+        "svgHash": "87a7830e"
       },
       "hasper-sv": {
         "slug": "hasper-sv",
@@ -2601,7 +2786,8 @@
           "700": "7a375741",
           "1500": "55691700",
           "3000": "c883811d"
-        }
+        },
+        "svgHash": "eb596d6b"
       },
       "ludwigshafener-sc": {
         "slug": "ludwigshafener-sc",
@@ -2615,7 +2801,8 @@
           "700": "68c9f3da",
           "1500": "e9902f66",
           "3000": "5bfbde8f"
-        }
+        },
+        "svgHash": "d472c8e6"
       },
       "osc-bremerhaven": {
         "slug": "osc-bremerhaven",
@@ -2629,7 +2816,8 @@
           "700": "5cf975e9",
           "1500": "369f0a25",
           "3000": "ebe3da87"
-        }
+        },
+        "svgHash": "8488ff62"
       },
       "prenzlauer-sv-rot-weiss": {
         "slug": "prenzlauer-sv-rot-weiss",
@@ -2643,7 +2831,8 @@
           "700": "f7af99f9",
           "1500": "7ae111b3",
           "3000": "e514f4c8"
-        }
+        },
+        "svgHash": "e45c9c19"
       },
       "sc-07-idar-oberstein": {
         "slug": "sc-07-idar-oberstein",
@@ -2657,7 +2846,8 @@
           "700": "04357ef6",
           "1500": "7ffa7f3f",
           "3000": "5a521d60"
-        }
+        },
+        "svgHash": "b41f15a1"
       },
       "sc-condor-hamburg": {
         "slug": "sc-condor-hamburg",
@@ -2671,7 +2861,8 @@
           "700": "0eb589b1",
           "1500": "d0cf2518",
           "3000": "4ae583d8"
-        }
+        },
+        "svgHash": "7cccbef0"
       },
       "sc-union-nettetal": {
         "slug": "sc-union-nettetal",
@@ -2685,7 +2876,8 @@
           "700": "5706fb29",
           "1500": "b4ce179a",
           "3000": "9577f316"
-        }
+        },
+        "svgHash": "0c281fb2"
       },
       "schwarz-weiss-essen": {
         "slug": "schwarz-weiss-essen",
@@ -2699,7 +2891,8 @@
           "700": "012be11b",
           "1500": "72d4d434",
           "3000": "58c52e9f"
-        }
+        },
+        "svgHash": "0015d9b8"
       },
       "sd-croatia-berlin": {
         "slug": "sd-croatia-berlin",
@@ -2713,7 +2906,8 @@
           "700": "85c4da91",
           "1500": "8c065163",
           "3000": "367a7beb"
-        }
+        },
+        "svgHash": "ea413f07"
       },
       "sgs-essen": {
         "slug": "sgs-essen",
@@ -2727,7 +2921,8 @@
           "700": "ae30b2b7",
           "1500": "6285aaa3",
           "3000": "9ba65d58"
-        }
+        },
+        "svgHash": "97925b13"
       },
       "sportfreunde-ricklingen": {
         "slug": "sportfreunde-ricklingen",
@@ -2741,7 +2936,8 @@
           "700": "dc7e2639",
           "1500": "54cde955",
           "3000": "d79a43c8"
-        }
+        },
+        "svgHash": "38936792"
       },
       "spvgg-burgbrohl": {
         "slug": "spvgg-burgbrohl",
@@ -2755,7 +2951,8 @@
           "700": "25381d22",
           "1500": "a1e694f5",
           "3000": "384b82ad"
-        }
+        },
+        "svgHash": "de957744"
       },
       "spvgg-egc-wirges": {
         "slug": "spvgg-egc-wirges",
@@ -2769,7 +2966,8 @@
           "700": "4c111432",
           "1500": "caecf846",
           "3000": "9167335f"
-        }
+        },
+        "svgHash": "ecd95ad0"
       },
       "spvgg-vreden": {
         "slug": "spvgg-vreden",
@@ -2783,7 +2981,8 @@
           "700": "6f5cf44f",
           "1500": "9b1f8232",
           "3000": "88f5675e"
-        }
+        },
+        "svgHash": "93fcb018"
       },
       "spvgg-weiden": {
         "slug": "spvgg-weiden",
@@ -2797,7 +2996,8 @@
           "700": "9e50a529",
           "1500": "fc3143bc",
           "3000": "9cab5727"
-        }
+        },
+        "svgHash": "eb44e24d"
       },
       "stuttgarter-sc": {
         "slug": "stuttgarter-sc",
@@ -2811,7 +3011,8 @@
           "700": "690aaa9f",
           "1500": "d1a73905",
           "3000": "e49a43eb"
-        }
+        },
+        "svgHash": "e23d34e6"
       },
       "sus-stadtlohn": {
         "slug": "sus-stadtlohn",
@@ -2825,7 +3026,8 @@
           "700": "64604d69",
           "1500": "df8e3152",
           "3000": "f87194b2"
-        }
+        },
+        "svgHash": "c8ac0b43"
       },
       "sv-bevern": {
         "slug": "sv-bevern",
@@ -2839,7 +3041,8 @@
           "700": "72859721",
           "1500": "4fb39e8b",
           "3000": "d9e70337"
-        }
+        },
+        "svgHash": "eaa4dd14"
       },
       "sv-blau-weiss-zorbau": {
         "slug": "sv-blau-weiss-zorbau",
@@ -2853,7 +3056,8 @@
           "700": "936ac0eb",
           "1500": "8f00440a",
           "3000": "f9cd1ff6"
-        }
+        },
+        "svgHash": "fd6b9ebb"
       },
       "sv-bohlen": {
         "slug": "sv-bohlen",
@@ -2867,7 +3071,8 @@
           "700": "0a7ac572",
           "1500": "069c1f7b",
           "3000": "f5e50088"
-        }
+        },
+        "svgHash": "9aa88781"
       },
       "sv-curslack-neuengamme": {
         "slug": "sv-curslack-neuengamme",
@@ -2881,7 +3086,8 @@
           "700": "6f5421ab",
           "1500": "f0616671",
           "3000": "524da184"
-        }
+        },
+        "svgHash": "fa535f99"
       },
       "sv-eintracht-hohkeppel": {
         "slug": "sv-eintracht-hohkeppel",
@@ -2895,7 +3101,8 @@
           "700": "1b25a56d",
           "1500": "585222d0",
           "3000": "a390df51"
-        }
+        },
+        "svgHash": "4c3045f4"
       },
       "sv-fellbach": {
         "slug": "sv-fellbach",
@@ -2909,7 +3116,8 @@
           "700": "0ef695e3",
           "1500": "d567d518",
           "3000": "68e9cecc"
-        }
+        },
+        "svgHash": "032bb0b7"
       },
       "sv-gonsenheim": {
         "slug": "sv-gonsenheim",
@@ -2923,7 +3131,8 @@
           "700": "e4110210",
           "1500": "3b93f6ae",
           "3000": "e2744b06"
-        }
+        },
+        "svgHash": "8cdd4a4b"
       },
       "sv-heimstetten": {
         "slug": "sv-heimstetten",
@@ -2937,7 +3146,8 @@
           "700": "c43f1e8c",
           "1500": "4eb2d79e",
           "3000": "453e984d"
-        }
+        },
+        "svgHash": "c43b1933"
       },
       "sv-linden-07": {
         "slug": "sv-linden-07",
@@ -2951,7 +3161,8 @@
           "700": "9e5d2885",
           "1500": "ac6f0ce3",
           "3000": "3d6c994d"
-        }
+        },
+        "svgHash": "2b7cf968"
       },
       "sv-linx": {
         "slug": "sv-linx",
@@ -2965,7 +3176,8 @@
           "700": "ec37cfd1",
           "1500": "b1a96518",
           "3000": "f22af224"
-        }
+        },
+        "svgHash": "d5cb472c"
       },
       "sv-lippstadt-08": {
         "slug": "sv-lippstadt-08",
@@ -2979,7 +3191,8 @@
           "700": "4016cc57",
           "1500": "11b93800",
           "3000": "c9588602"
-        }
+        },
+        "svgHash": "e74f9a70"
       },
       "sv-motor-altenburg": {
         "slug": "sv-motor-altenburg",
@@ -2993,7 +3206,8 @@
           "700": "5e3f0dfe",
           "1500": "8d908064",
           "3000": "e2cc1d07"
-        }
+        },
+        "svgHash": "c1d34394"
       },
       "sv-wesseling": {
         "slug": "sv-wesseling",
@@ -3007,7 +3221,8 @@
           "700": "208a66da",
           "1500": "77c31b32",
           "3000": "3835fc7f"
-        }
+        },
+        "svgHash": "1b331dea"
       },
       "tsg-concordia-schonkirchen": {
         "slug": "tsg-concordia-schonkirchen",
@@ -3021,7 +3236,8 @@
           "700": "65057173",
           "1500": "d59fed28",
           "3000": "041bfed7"
-        }
+        },
+        "svgHash": "ddbbdf7e"
       },
       "tsg-sprockhovel": {
         "slug": "tsg-sprockhovel",
@@ -3035,7 +3251,8 @@
           "700": "c32b3b04",
           "1500": "5f6c4167",
           "3000": "58c7b303"
-        }
+        },
+        "svgHash": "6cbad70b"
       },
       "tsg-weinheim": {
         "slug": "tsg-weinheim",
@@ -3049,7 +3266,8 @@
           "700": "086af348",
           "1500": "07985481",
           "3000": "5d864317"
-        }
+        },
+        "svgHash": "58dda839"
       },
       "tsv-chemie-premnitz": {
         "slug": "tsv-chemie-premnitz",
@@ -3063,7 +3281,8 @@
           "700": "bc1329a5",
           "1500": "bc399486",
           "3000": "f9ffa85f"
-        }
+        },
+        "svgHash": "bc6837cc"
       },
       "tsv-crailsheim": {
         "slug": "tsv-crailsheim",
@@ -3077,7 +3296,8 @@
           "700": "835bb574",
           "1500": "f2b209e2",
           "3000": "170d520a"
-        }
+        },
+        "svgHash": "333901ee"
       },
       "tsv-mannheim": {
         "slug": "tsv-mannheim",
@@ -3091,7 +3311,8 @@
           "700": "75d9dc2a",
           "1500": "10634e54",
           "3000": "4e1916ec"
-        }
+        },
+        "svgHash": "95e1da43"
       },
       "tsv-reinbek": {
         "slug": "tsv-reinbek",
@@ -3105,7 +3326,8 @@
           "700": "f5c886a7",
           "1500": "8ce873d5",
           "3000": "5cb17413"
-        }
+        },
+        "svgHash": "d849b0ef"
       },
       "tsv-sasel": {
         "slug": "tsv-sasel",
@@ -3119,7 +3341,8 @@
           "700": "18af5efd",
           "1500": "56a7da22",
           "3000": "17da5ebb"
-        }
+        },
+        "svgHash": "16559ab5"
       },
       "tsv-verden": {
         "slug": "tsv-verden",
@@ -3133,7 +3356,8 @@
           "700": "805e09c8",
           "1500": "6fb206fc",
           "3000": "5e4e90a5"
-        }
+        },
+        "svgHash": "c02a29b1"
       },
       "turkgucu-munchen": {
         "slug": "turkgucu-munchen",
@@ -3147,7 +3371,8 @@
           "700": "daf771ee",
           "1500": "9e3688bc",
           "3000": "c6b36318"
-        }
+        },
+        "svgHash": "bc766c3e"
       },
       "tus-bersenbruck": {
         "slug": "tus-bersenbruck",
@@ -3161,7 +3386,8 @@
           "700": "aa3d52bd",
           "1500": "5af66627",
           "3000": "fdb967df"
-        }
+        },
+        "svgHash": "a7e664c7"
       },
       "tus-erndtebruck": {
         "slug": "tus-erndtebruck",
@@ -3175,7 +3401,8 @@
           "700": "1621f379",
           "1500": "3629691b",
           "3000": "ee991ec3"
-        }
+        },
+        "svgHash": "e6485afc"
       },
       "tus-hohenhaus": {
         "slug": "tus-hohenhaus",
@@ -3189,7 +3416,8 @@
           "700": "eb9ef8ad",
           "1500": "ce78eedb",
           "3000": "f409b55f"
-        }
+        },
+        "svgHash": "1feed30e"
       },
       "tus-jollenbeck": {
         "slug": "tus-jollenbeck",
@@ -3203,7 +3431,8 @@
           "700": "68d1f672",
           "1500": "779c64ed",
           "3000": "adb92534"
-        }
+        },
+        "svgHash": "961f8c90"
       },
       "tvd-velbert": {
         "slug": "tvd-velbert",
@@ -3217,7 +3446,8 @@
           "700": "1036a074",
           "1500": "45406002",
           "3000": "42b9cf80"
-        }
+        },
+        "svgHash": "6ce6dc7b"
       },
       "union-1861-schonebeck": {
         "slug": "union-1861-schonebeck",
@@ -3231,7 +3461,8 @@
           "700": "756f7ba6",
           "1500": "037b506f",
           "3000": "e4d31561"
-        }
+        },
+        "svgHash": "5ce32f6a"
       },
       "vfb-auerbach": {
         "slug": "vfb-auerbach",
@@ -3245,7 +3476,8 @@
           "700": "f762a729",
           "1500": "1ce0bf89",
           "3000": "0d1707e3"
-        }
+        },
+        "svgHash": "86bf18a0"
       },
       "vfb-hermsdorf": {
         "slug": "vfb-hermsdorf",
@@ -3259,7 +3491,8 @@
           "700": "16c26092",
           "1500": "c663e6c0",
           "3000": "05b3ada8"
-        }
+        },
+        "svgHash": "9e178b00"
       },
       "vfl-frohnlach": {
         "slug": "vfl-frohnlach",
@@ -3273,7 +3506,8 @@
           "700": "2f272a4d",
           "1500": "6fe3ec70",
           "3000": "7d1498d1"
-        }
+        },
+        "svgHash": "27c41d67"
       },
       "vfl-oldenburg": {
         "slug": "vfl-oldenburg",
@@ -3287,7 +3521,8 @@
           "700": "29dedd25",
           "1500": "de4d9a6b",
           "3000": "1ab46a3f"
-        }
+        },
+        "svgHash": "04eccf28"
       },
       "vorwarts-spoho-koln": {
         "slug": "vorwarts-spoho-koln",
@@ -3301,7 +3536,8 @@
           "700": "275d5af1",
           "1500": "ee8ae31c",
           "3000": "d00b843a"
-        }
+        },
+        "svgHash": "2d9116f5"
       },
       "hebc": {
         "slug": "hebc",
@@ -3315,7 +3551,8 @@
           "700": "db64b59e",
           "1500": "59ae00fc",
           "3000": "8c0332ef"
-        }
+        },
+        "svgHash": "04413f06"
       },
       "blankenburger-fv": {
         "slug": "blankenburger-fv",
@@ -3329,7 +3566,8 @@
           "700": "a3472334",
           "1500": "eb077b67",
           "3000": "081547ff"
-        }
+        },
+        "svgHash": "feb74dc9"
       },
       "sc-alemannia-lendersdorf": {
         "slug": "sc-alemannia-lendersdorf",
@@ -3343,7 +3581,8 @@
           "700": "518bd18d",
           "1500": "96c3fc56",
           "3000": "7a54c0fb"
-        }
+        },
+        "svgHash": "8dc6dc7d"
       },
       "grunauer-bc-1917": {
         "slug": "grunauer-bc-1917",
@@ -3357,7 +3596,8 @@
           "700": "05c6fd9d",
           "1500": "f2a50bcb",
           "3000": "eebf2f84"
-        }
+        },
+        "svgHash": "d936361d"
       },
       "sg-dynamo-schwerin": {
         "slug": "sg-dynamo-schwerin",
@@ -3371,7 +3611,8 @@
           "700": "e4363cb3",
           "1500": "c6c65aeb",
           "3000": "7b65ce61"
-        }
+        },
+        "svgHash": "587b0234"
       },
       "sc-koln-bruck-07": {
         "slug": "sc-koln-bruck-07",
@@ -3385,7 +3626,8 @@
           "700": "e633eadb",
           "1500": "fefb53d6",
           "3000": "2a0b2ed4"
-        }
+        },
+        "svgHash": "3d984425"
       },
       "sv-1914-eilendorf": {
         "slug": "sv-1914-eilendorf",
@@ -3399,7 +3641,8 @@
           "700": "d850795c",
           "1500": "8d8fa65c",
           "3000": "826e0776"
-        }
+        },
+        "svgHash": "7eea2057"
       },
       "sfc-stern-1900": {
         "slug": "sfc-stern-1900",
@@ -3413,7 +3656,8 @@
           "700": "7cd7ecff",
           "1500": "0bca4563",
           "3000": "3a69e8ea"
-        }
+        },
+        "svgHash": "1ad9e32d"
       },
       "sv-hermsdorf": {
         "slug": "sv-hermsdorf",
@@ -3427,7 +3671,8 @@
           "700": "5855ef31",
           "1500": "3ff48630",
           "3000": "dc706a3c"
-        }
+        },
+        "svgHash": "1ce08b54"
       },
       "sv-breinig": {
         "slug": "sv-breinig",
@@ -3441,7 +3686,8 @@
           "700": "6cbd90fc",
           "1500": "45ee53f6",
           "3000": "9e72f996"
-        }
+        },
+        "svgHash": "c6fff619"
       },
       "turkiyemspor-berlin": {
         "slug": "turkiyemspor-berlin",
@@ -3455,7 +3701,8 @@
           "700": "93499ecf",
           "1500": "bd8cfe4e",
           "3000": "677bd9ff"
-        }
+        },
+        "svgHash": "8ded7860"
       },
       "asc-09-dortmund": {
         "slug": "asc-09-dortmund",
@@ -3469,7 +3716,8 @@
           "700": "dfd96486",
           "1500": "3ea08066",
           "3000": "84e76dbd"
-        }
+        },
+        "svgHash": "d8c0584f"
       },
       "tsv-1860-rosenheim": {
         "slug": "tsv-1860-rosenheim",
@@ -3483,7 +3731,8 @@
           "700": "8875fc3b",
           "1500": "a44aae86",
           "3000": "e94fd80f"
-        }
+        },
+        "svgHash": "5751ec28"
       },
       "tsv-grossbardorf": {
         "slug": "tsv-grossbardorf",
@@ -3497,7 +3746,8 @@
           "700": "7ff9aee8",
           "1500": "04233f7e",
           "3000": "8aa3290d"
-        }
+        },
+        "svgHash": "51859cf8"
       },
       "fv-bad-vilbel": {
         "slug": "fv-bad-vilbel",
@@ -3511,7 +3761,8 @@
           "700": "5f9536b7",
           "1500": "babebca7",
           "3000": "b58b6157"
-        }
+        },
+        "svgHash": "6e66f417"
       },
       "vfr-07-limburg": {
         "slug": "vfr-07-limburg",
@@ -3525,7 +3776,8 @@
           "700": "d1b54b79",
           "1500": "f7d9e991",
           "3000": "f148a58b"
-        }
+        },
+        "svgHash": "f0b67817"
       },
       "freiburger-fc": {
         "slug": "freiburger-fc",
@@ -3539,7 +3791,8 @@
           "700": "38cdb67f",
           "1500": "dab017d5",
           "3000": "71e29627"
-        }
+        },
+        "svgHash": "e96cb013"
       },
       "vfl-rheinbach": {
         "slug": "vfl-rheinbach",
@@ -3553,7 +3806,8 @@
           "700": "f868489c",
           "1500": "16e5b3f3",
           "3000": "cb3f65ca"
-        }
+        },
+        "svgHash": "29dbc3e4"
       },
       "sv-fortuna-magdeburg": {
         "slug": "sv-fortuna-magdeburg",
@@ -3567,7 +3821,8 @@
           "700": "2e815e5d",
           "1500": "a92a50f2",
           "3000": "4f3649df"
-        }
+        },
+        "svgHash": "785b4ee9"
       },
       "rot-weiss-ahlen": {
         "slug": "rot-weiss-ahlen",
@@ -3581,7 +3836,8 @@
           "700": "95065f14",
           "1500": "05468c7b",
           "3000": "684b2dd8"
-        }
+        },
+        "svgHash": "47773a7d"
       },
       "fc-epe": {
         "slug": "fc-epe",
@@ -3595,7 +3851,8 @@
           "700": "e7aeb791",
           "1500": "66b0e40d",
           "3000": "a8e5c067"
-        }
+        },
+        "svgHash": "d5084106"
       },
       "tus-dassendorf": {
         "slug": "tus-dassendorf",
@@ -3609,7 +3866,8 @@
           "700": "ad4f97e6",
           "1500": "27c4444f",
           "3000": "825e0da8"
-        }
+        },
+        "svgHash": "e3555c31"
       },
       "fc-08-villingen": {
         "slug": "fc-08-villingen",
@@ -3623,7 +3881,8 @@
           "700": "b7435866",
           "1500": "6278d292",
           "3000": "0aeb7f62"
-        }
+        },
+        "svgHash": "28250826"
       },
       "vfb-gaggenau": {
         "slug": "vfb-gaggenau",
@@ -3637,7 +3896,8 @@
           "700": "b94af82a",
           "1500": "76e415ae",
           "3000": "d1229b44"
-        }
+        },
+        "svgHash": "5bec74bf"
       },
       "leher-turnerschaft": {
         "slug": "leher-turnerschaft",
@@ -3651,7 +3911,8 @@
           "700": "638992ac",
           "1500": "282cb193",
           "3000": "9037cfaf"
-        }
+        },
+        "svgHash": "335badf8"
       },
       "sv-schalding-heining": {
         "slug": "sv-schalding-heining",
@@ -3665,7 +3926,8 @@
           "700": "f1738b09",
           "1500": "190e6f67",
           "3000": "c090b148"
-        }
+        },
+        "svgHash": "b48c20a3"
       },
       "sv-buchonia-flieden": {
         "slug": "sv-buchonia-flieden",
@@ -3679,7 +3941,8 @@
           "700": "b7c0b634",
           "1500": "ab49c1ee",
           "3000": "cc98cb81"
-        }
+        },
+        "svgHash": "2adfd107"
       },
       "hamborn-07": {
         "slug": "hamborn-07",
@@ -3693,7 +3956,8 @@
           "700": "9c33b3ff",
           "1500": "1648145c",
           "3000": "5ac93f24"
-        }
+        },
+        "svgHash": "3b38e0f6"
       },
       "karlsruher-fv": {
         "slug": "karlsruher-fv",
@@ -3707,7 +3971,8 @@
           "700": "ba292ce9",
           "1500": "4b13dd11",
           "3000": "b9b083c2"
-        }
+        },
+        "svgHash": "62b89b30"
       },
       "tsv-milbertshofen": {
         "slug": "tsv-milbertshofen",
@@ -3721,7 +3986,8 @@
           "700": "9ec9ca84",
           "1500": "5fb33d8a",
           "3000": "9bf87fbb"
-        }
+        },
+        "svgHash": "c54be1a1"
       },
       "sv-rugenbergen": {
         "slug": "sv-rugenbergen",
@@ -3735,7 +4001,8 @@
           "700": "f10157ef",
           "1500": "9beca674",
           "3000": "01796385"
-        }
+        },
+        "svgHash": "5dc4ac0c"
       },
       "sv-lichtenberg-47": {
         "slug": "sv-lichtenberg-47",
@@ -3749,7 +4016,8 @@
           "700": "66b3ba08",
           "1500": "ee4b9c81",
           "3000": "d7049b9d"
-        }
+        },
+        "svgHash": "94793144"
       },
       "sv-wehen-wiesbaden": {
         "slug": "sv-wehen-wiesbaden",
@@ -3763,7 +4031,8 @@
           "700": "bf698665",
           "1500": "bec48bf7",
           "3000": "42e9ae79"
-        }
+        },
+        "svgHash": "b0b027b1"
       },
       "1-fc-greiz": {
         "slug": "1-fc-greiz",
@@ -3777,7 +4046,8 @@
           "700": "a4085528",
           "1500": "864eb075",
           "3000": "39b7b0e8"
-        }
+        },
+        "svgHash": "08f3167c"
       },
       "vfb-possneck": {
         "slug": "vfb-possneck",
@@ -3791,7 +4061,8 @@
           "700": "d5a63bc1",
           "1500": "11022d45",
           "3000": "b72386c7"
-        }
+        },
+        "svgHash": "c9abae2f"
       },
       "fc-eintracht-bamberg": {
         "slug": "fc-eintracht-bamberg",
@@ -3805,7 +4076,8 @@
           "700": "dd995acf",
           "1500": "f681f691",
           "3000": "60ec6b45"
-        }
+        },
+        "svgHash": "59bc42bb"
       },
       "sv-seligenporten": {
         "slug": "sv-seligenporten",
@@ -3819,7 +4091,8 @@
           "700": "68d40a8a",
           "1500": "44ef0f0a",
           "3000": "fbf5d171"
-        }
+        },
+        "svgHash": "a313f6f9"
       },
       "svn-zweibrucken": {
         "slug": "svn-zweibrucken",
@@ -3833,7 +4106,8 @@
           "700": "9c8dd25f",
           "1500": "be9542d9",
           "3000": "8262a4a7"
-        }
+        },
+        "svgHash": "f8023258"
       },
       "hassia-bingen": {
         "slug": "hassia-bingen",
@@ -3847,7 +4121,8 @@
           "700": "4ea72064",
           "1500": "32391e71",
           "3000": "e6a40eec"
-        }
+        },
+        "svgHash": "0e7225f5"
       },
       "mulheimer-sv-06": {
         "slug": "mulheimer-sv-06",
@@ -3861,7 +4136,8 @@
           "700": "569b759a",
           "1500": "a0e82b84",
           "3000": "15ed13c8"
-        }
+        },
+        "svgHash": "e94bd8e7"
       },
       "sc-siemensstadt": {
         "slug": "sc-siemensstadt",
@@ -3875,7 +4151,8 @@
           "700": "cdeb927b",
           "1500": "7003b594",
           "3000": "2d053027"
-        }
+        },
+        "svgHash": "0362f9c5"
       },
       "djk-germania-gladbeck": {
         "slug": "djk-germania-gladbeck",
@@ -3889,7 +4166,8 @@
           "700": "87f04152",
           "1500": "bfb2b59c",
           "3000": "1c35a3ad"
-        }
+        },
+        "svgHash": "177badc3"
       },
       "hammer-spvg": {
         "slug": "hammer-spvg",
@@ -3903,7 +4181,8 @@
           "700": "87fb481d",
           "1500": "41ea3d34",
           "3000": "92d1584e"
-        }
+        },
+        "svgHash": "1b10674e"
       },
       "sc-pfullendorf": {
         "slug": "sc-pfullendorf",
@@ -3917,7 +4196,8 @@
           "700": "5f81d485",
           "1500": "1814af4a",
           "3000": "878dd81d"
-        }
+        },
+        "svgHash": "b353481f"
       },
       "fv-ravensburg": {
         "slug": "fv-ravensburg",
@@ -3931,7 +4211,8 @@
           "700": "729ca23e",
           "1500": "4cd19ce5",
           "3000": "9bfb6243"
-        }
+        },
+        "svgHash": "fecd87e3"
       },
       "magdeburger-ffc": {
         "slug": "magdeburger-ffc",
@@ -3945,7 +4226,8 @@
           "700": "02774190",
           "1500": "1d21956e",
           "3000": "957a47e4"
-        }
+        },
+        "svgHash": "129e5ebc"
       },
       "turu-dusseldorf": {
         "slug": "turu-dusseldorf",
@@ -3959,7 +4241,8 @@
           "700": "2428d804",
           "1500": "ab61684f",
           "3000": "f4d0044b"
-        }
+        },
+        "svgHash": "934087e1"
       },
       "1-fc-trogen": {
         "slug": "1-fc-trogen",
@@ -3973,7 +4256,8 @@
           "700": "1dc2731d",
           "1500": "eafbaf40",
           "3000": "2491d901"
-        }
+        },
+        "svgHash": "4252772b"
       },
       "fv-daxlanden": {
         "slug": "fv-daxlanden",
@@ -3987,7 +4271,8 @@
           "700": "3c88cdb6",
           "1500": "7b0333e0",
           "3000": "48991b60"
-        }
+        },
+        "svgHash": "fe4c772a"
       },
       "sv-oberachern": {
         "slug": "sv-oberachern",
@@ -4001,7 +4286,8 @@
           "700": "74fae8ba",
           "1500": "e8426c59",
           "3000": "802549e8"
-        }
+        },
+        "svgHash": "1f7ae402"
       },
       "fsc-lohfelden": {
         "slug": "fsc-lohfelden",
@@ -4015,7 +4301,8 @@
           "700": "1f78c1f1",
           "1500": "434fad3a",
           "3000": "b7402e31"
-        }
+        },
+        "svgHash": "85c71b50"
       },
       "fc-teutonia-05-ottensen": {
         "slug": "fc-teutonia-05-ottensen",
@@ -4029,7 +4316,8 @@
           "700": "52c50b25",
           "1500": "0fe653c6",
           "3000": "fe1df33d"
-        }
+        },
+        "svgHash": "7a0a8039"
       },
       "fv-lorrach-brombach": {
         "slug": "fv-lorrach-brombach",
@@ -4043,7 +4331,8 @@
           "700": "2ba89acf",
           "1500": "83b0d0eb",
           "3000": "54d5bb5b"
-        }
+        },
+        "svgHash": "b0ff703c"
       },
       "hunfelder-sv": {
         "slug": "hunfelder-sv",
@@ -4057,7 +4346,8 @@
           "700": "f1abc778",
           "1500": "a810c0f3",
           "3000": "f8d174c3"
-        }
+        },
+        "svgHash": "f4e09378"
       },
       "ssv-markranstadt": {
         "slug": "ssv-markranstadt",
@@ -4071,7 +4361,8 @@
           "700": "54059af6",
           "1500": "e29ef7bf",
           "3000": "12316a16"
-        }
+        },
+        "svgHash": "7f19a02c"
       },
       "fsv-07-lauscha": {
         "slug": "fsv-07-lauscha",
@@ -4085,7 +4376,8 @@
           "700": "8d007e57",
           "1500": "1834e2eb",
           "3000": "6ea58911"
-        }
+        },
+        "svgHash": "3241756f"
       },
       "1-fc-langen": {
         "slug": "1-fc-langen",
@@ -4099,7 +4391,8 @@
           "700": "a77dbca3",
           "1500": "259c2981",
           "3000": "908273b9"
-        }
+        },
+        "svgHash": "40f42f0a"
       },
       "1-fc-pforzheim": {
         "slug": "1-fc-pforzheim",
@@ -4113,7 +4406,8 @@
           "700": "000e910b",
           "1500": "c5768331",
           "3000": "f409d010"
-        }
+        },
+        "svgHash": "f791a843"
       },
       "borussia-freialdenhoven": {
         "slug": "borussia-freialdenhoven",
@@ -4127,7 +4421,8 @@
           "700": "705da6b3",
           "1500": "7e3d98ee",
           "3000": "a289e74b"
-        }
+        },
+        "svgHash": "0dffff00"
       },
       "fc-buderich": {
         "slug": "fc-buderich",
@@ -4141,7 +4436,8 @@
           "700": "728f8a31",
           "1500": "0892430c",
           "3000": "d19a6db6"
-        }
+        },
+        "svgHash": "6b02ad44"
       },
       "sc-victoria-hamburg": {
         "slug": "sc-victoria-hamburg",
@@ -4155,7 +4451,8 @@
           "700": "66425ab2",
           "1500": "32191db7",
           "3000": "4ce48d24"
-        }
+        },
+        "svgHash": "c892b2c6"
       },
       "1-fc-duren": {
         "slug": "1-fc-duren",
@@ -4169,7 +4466,8 @@
           "700": "2e217ae4",
           "1500": "37d5174e",
           "3000": "8b2a6027"
-        }
+        },
+        "svgHash": "787f10ec"
       },
       "1-goppinger-sv": {
         "slug": "1-goppinger-sv",
@@ -4183,7 +4481,8 @@
           "700": "e76142c8",
           "1500": "430dd205",
           "3000": "bbb4060e"
-        }
+        },
+        "svgHash": "f58b40f1"
       },
       "tus-untereschbach": {
         "slug": "tus-untereschbach",
@@ -4197,7 +4496,8 @@
           "700": "791b067f",
           "1500": "a9458858",
           "3000": "0af4ff91"
-        }
+        },
+        "svgHash": "22c00f3d"
       },
       "esv-olympia-koln": {
         "slug": "esv-olympia-koln",
@@ -4211,7 +4511,8 @@
           "700": "d77b5670",
           "1500": "702cfd71",
           "3000": "c0a2c732"
-        }
+        },
+        "svgHash": "d6066312"
       },
       "sc-1903-weimar": {
         "slug": "sc-1903-weimar",
@@ -4225,7 +4526,8 @@
           "700": "e04cc907",
           "1500": "49c71534",
           "3000": "5362735c"
-        }
+        },
+        "svgHash": "3aeaf148"
       },
       "sv-yesilyurt-berlin": {
         "slug": "sv-yesilyurt-berlin",
@@ -4239,7 +4541,8 @@
           "700": "31bb5fa7",
           "1500": "93c3494d",
           "3000": "1b0ac9a8"
-        }
+        },
+        "svgHash": "da8742a7"
       },
       "vfl-germania-leer": {
         "slug": "vfl-germania-leer",
@@ -4253,7 +4556,8 @@
           "700": "eda943a7",
           "1500": "654c8888",
           "3000": "13106d9d"
-        }
+        },
+        "svgHash": "de96cbc5"
       },
       "sc-borea-dresden": {
         "slug": "sc-borea-dresden",
@@ -4267,7 +4571,8 @@
           "700": "cd6924f3",
           "1500": "87ad8d8e",
           "3000": "45c9403f"
-        }
+        },
+        "svgHash": "d29bd430"
       },
       "tsv-gnarrenburg": {
         "slug": "tsv-gnarrenburg",
@@ -4281,7 +4586,8 @@
           "700": "9922d040",
           "1500": "3066dc08",
           "3000": "025a2c11"
-        }
+        },
+        "svgHash": "a0e60775"
       },
       "1-fc-eislingen": {
         "slug": "1-fc-eislingen",
@@ -4295,7 +4601,8 @@
           "700": "5edbf317",
           "1500": "dfe88268",
           "3000": "fc9bba95"
-        }
+        },
+        "svgHash": "fdf4b5e6"
       },
       "sv-dessau-05": {
         "slug": "sv-dessau-05",
@@ -4309,7 +4616,8 @@
           "700": "cc2bafc9",
           "1500": "d69509db",
           "3000": "0eddc330"
-        }
+        },
+        "svgHash": "a6140465"
       },
       "sv-rot-weiss-hadamar": {
         "slug": "sv-rot-weiss-hadamar",
@@ -4323,7 +4631,8 @@
           "700": "416fb6d3",
           "1500": "d8b19b6c",
           "3000": "2f3dac96"
-        }
+        },
+        "svgHash": "08783094"
       },
       "bsc-freiberg": {
         "slug": "bsc-freiberg",
@@ -4337,7 +4646,8 @@
           "700": "5c3e9d99",
           "1500": "8943bc56",
           "3000": "2aec2296"
-        }
+        },
+        "svgHash": "c6fe446e"
       },
       "fc-gundelfingen": {
         "slug": "fc-gundelfingen",
@@ -4351,7 +4661,8 @@
           "700": "e9536b79",
           "1500": "7398ce88",
           "3000": "96aac74a"
-        }
+        },
+        "svgHash": "071e66a5"
       },
       "sg-empor-klein-wanzleben": {
         "slug": "sg-empor-klein-wanzleben",
@@ -4365,7 +4676,8 @@
           "700": "9683d954",
           "1500": "ed6dcd0a",
           "3000": "840a5656"
-        }
+        },
+        "svgHash": "b05c5dc6"
       },
       "vfb-eppingen": {
         "slug": "vfb-eppingen",
@@ -4379,7 +4691,8 @@
           "700": "542c6765",
           "1500": "b54bb459",
           "3000": "e618f66f"
-        }
+        },
+        "svgHash": "6f1d1054"
       },
       "1-fc-kaan-marienborn": {
         "slug": "1-fc-kaan-marienborn",
@@ -4393,7 +4706,8 @@
           "700": "9974110d",
           "1500": "b3e2950a",
           "3000": "ef2ec948"
-        }
+        },
+        "svgHash": "b2f78d4b"
       },
       "asv-cham": {
         "slug": "asv-cham",
@@ -4407,7 +4721,8 @@
           "700": "6af5b3d4",
           "1500": "0f2f3d41",
           "3000": "e5590534"
-        }
+        },
+        "svgHash": "a29877da"
       },
       "csc-03-kassel": {
         "slug": "csc-03-kassel",
@@ -4421,7 +4736,8 @@
           "700": "f8f29c26",
           "1500": "ac23f9ce",
           "3000": "42db833b"
-        }
+        },
+        "svgHash": "a6aa6fc7"
       },
       "inter-turkspor-kiel": {
         "slug": "inter-turkspor-kiel",
@@ -4435,7 +4751,8 @@
           "700": "0115a63a",
           "1500": "a09c0015",
           "3000": "e0f2d5a4"
-        }
+        },
+        "svgHash": "096cfa82"
       },
       "fsv-eibau": {
         "slug": "fsv-eibau",
@@ -4449,7 +4766,8 @@
           "700": "e4db3ab3",
           "1500": "32698bd2",
           "3000": "38530797"
-        }
+        },
+        "svgHash": "587ffadd"
       },
       "spvgg-bayern-hof": {
         "slug": "spvgg-bayern-hof",
@@ -4463,7 +4781,8 @@
           "700": "843a5949",
           "1500": "c57bb816",
           "3000": "82fb264f"
-        }
+        },
+        "svgHash": "1542946c"
       },
       "sv-alemannia-waldalgesheim": {
         "slug": "sv-alemannia-waldalgesheim",
@@ -4477,7 +4796,8 @@
           "700": "7699f4d2",
           "1500": "74c71a9a",
           "3000": "43460c0c"
-        }
+        },
+        "svgHash": "1e6a0548"
       },
       "viktoria-goch": {
         "slug": "viktoria-goch",
@@ -4491,7 +4811,8 @@
           "700": "8d2373b4",
           "1500": "b931df92",
           "3000": "71cb2e37"
-        }
+        },
+        "svgHash": "2c450970"
       },
       "bsc-kickers-1900": {
         "slug": "bsc-kickers-1900",
@@ -4505,7 +4826,8 @@
           "700": "9cdecaf1",
           "1500": "aab166c9",
           "3000": "b4438db9"
-        }
+        },
+        "svgHash": "05b8a865"
       },
       "fsv-wacker-90-nordhausen": {
         "slug": "fsv-wacker-90-nordhausen",
@@ -4519,7 +4841,8 @@
           "700": "8e461cd6",
           "1500": "341cd503",
           "3000": "e5d8e2b4"
-        }
+        },
+        "svgHash": "0a75620d"
       },
       "rhenania-wurselen": {
         "slug": "rhenania-wurselen",
@@ -4533,7 +4856,8 @@
           "700": "c1d50a82",
           "1500": "7c9e2f23",
           "3000": "e7977143"
-        }
+        },
+        "svgHash": "70d35845"
       },
       "asv-botnang": {
         "slug": "asv-botnang",
@@ -4547,7 +4871,8 @@
           "700": "a029a697",
           "1500": "d6e20566",
           "3000": "64df24d9"
-        }
+        },
+        "svgHash": "43838c32"
       },
       "skv-rutesheim": {
         "slug": "skv-rutesheim",
@@ -4561,7 +4886,8 @@
           "700": "dabb992a",
           "1500": "7654eabd",
           "3000": "a7b037c7"
-        }
+        },
+        "svgHash": "057c0f0e"
       },
       "vfl-08-vichttal": {
         "slug": "vfl-08-vichttal",
@@ -4575,7 +4901,8 @@
           "700": "59c0703b",
           "1500": "209cc621",
           "3000": "070d9e8f"
-        }
+        },
+        "svgHash": "c358b28f"
       },
       "fsv-krumhermersdorf": {
         "slug": "fsv-krumhermersdorf",
@@ -4589,7 +4916,8 @@
           "700": "ffbecbb9",
           "1500": "9e8d3cbb",
           "3000": "74004412"
-        }
+        },
+        "svgHash": "e424a044"
       },
       "tus-bovinghausen": {
         "slug": "tus-bovinghausen",
@@ -4603,7 +4931,8 @@
           "700": "06ab0ee2",
           "1500": "265fff91",
           "3000": "11e48419"
-        }
+        },
+        "svgHash": "c5414cd0"
       },
       "fk-pirmasens": {
         "slug": "fk-pirmasens",
@@ -4617,7 +4946,8 @@
           "700": "e8593172",
           "1500": "3b75e62f",
           "3000": "9e1bada6"
-        }
+        },
+        "svgHash": "48c2ff8d"
       },
       "sg-rotation-leipzig": {
         "slug": "sg-rotation-leipzig",
@@ -4631,7 +4961,8 @@
           "700": "0a87e5ab",
           "1500": "a3ab33e8",
           "3000": "d500ca41"
-        }
+        },
+        "svgHash": "613422ec"
       },
       "vfr-garching": {
         "slug": "vfr-garching",
@@ -4645,7 +4976,8 @@
           "700": "d28edc4e",
           "1500": "37867915",
           "3000": "5e0c3656"
-        }
+        },
+        "svgHash": "290d75a7"
       },
       "dgf-flensborg": {
         "slug": "dgf-flensborg",
@@ -4659,7 +4991,8 @@
           "700": "3ae367d1",
           "1500": "fe13d213",
           "3000": "c8a6ba02"
-        }
+        },
+        "svgHash": "6bba709b"
       },
       "heider-sv": {
         "slug": "heider-sv",
@@ -4673,7 +5006,8 @@
           "700": "51e4f6fa",
           "1500": "b6695372",
           "3000": "e465d9a8"
-        }
+        },
+        "svgHash": "8a8712e3"
       },
       "sc-roland-beckum": {
         "slug": "sc-roland-beckum",
@@ -4687,7 +5021,8 @@
           "700": "8344b7b0",
           "1500": "618c33e6",
           "3000": "7304fdc2"
-        }
+        },
+        "svgHash": "d746e204"
       },
       "vfb-germania-halberstadt": {
         "slug": "vfb-germania-halberstadt",
@@ -4701,7 +5036,8 @@
           "700": "7db6bcba",
           "1500": "abc3fe74",
           "3000": "0c81d080"
-        }
+        },
+        "svgHash": "16ad4443"
       },
       "1-fc-eschborn": {
         "slug": "1-fc-eschborn",
@@ -4715,7 +5051,8 @@
           "700": "648e6a9e",
           "1500": "252fa6bd",
           "3000": "1d6446f5"
-        }
+        },
+        "svgHash": "a5825f8c"
       },
       "buxtehuder-sv": {
         "slug": "buxtehuder-sv",
@@ -4729,7 +5066,8 @@
           "700": "93bd208d",
           "1500": "6cd5418c",
           "3000": "1c2b9198"
-        }
+        },
+        "svgHash": "50dc8fed"
       },
       "frisia-wilhelmshaven": {
         "slug": "frisia-wilhelmshaven",
@@ -4743,7 +5081,8 @@
           "700": "63acc70d",
           "1500": "6ceea2e7",
           "3000": "b6bba056"
-        }
+        },
+        "svgHash": "e8f8906e"
       },
       "spvg-steinhagen": {
         "slug": "spvg-steinhagen",
@@ -4757,7 +5096,8 @@
           "700": "be6b924e",
           "1500": "937b565f",
           "3000": "9fb7cade"
-        }
+        },
+        "svgHash": "3a3ff097"
       },
       "sportfreunde-dorfmerkingen": {
         "slug": "sportfreunde-dorfmerkingen",
@@ -4771,7 +5111,8 @@
           "700": "fc1b5164",
           "1500": "c8fa2211",
           "3000": "8ac4d753"
-        }
+        },
+        "svgHash": "6dfdf2dc"
       },
       "tsv-haunstetten": {
         "slug": "tsv-haunstetten",
@@ -4785,7 +5126,8 @@
           "700": "00428031",
           "1500": "8caff078",
           "3000": "10c69e04"
-        }
+        },
+        "svgHash": "7f52b53a"
       },
       "tus-sennelager": {
         "slug": "tus-sennelager",
@@ -4799,7 +5141,8 @@
           "700": "343acbd6",
           "1500": "5083c27b",
           "3000": "0b5731ae"
-        }
+        },
+        "svgHash": "c9affb4b"
       },
       "fc-angeln-02": {
         "slug": "fc-angeln-02",
@@ -4813,7 +5156,8 @@
           "700": "971f64bb",
           "1500": "e0dc40da",
           "3000": "e970e313"
-        }
+        },
+        "svgHash": "1e30873d"
       },
       "fc-oberlausitz-neugersdorf": {
         "slug": "fc-oberlausitz-neugersdorf",
@@ -4827,7 +5171,8 @@
           "700": "f7d87535",
           "1500": "8ac0cd61",
           "3000": "af94aa00"
-        }
+        },
+        "svgHash": "ae7ab78a"
       },
       "fsv-salmrohr": {
         "slug": "fsv-salmrohr",
@@ -4841,7 +5186,8 @@
           "700": "d4fdd8a5",
           "1500": "da40836f",
           "3000": "37f7c643"
-        }
+        },
+        "svgHash": "46d2b529"
       },
       "1-fc-frankfurt": {
         "slug": "1-fc-frankfurt",
@@ -4855,7 +5201,8 @@
           "700": "fe37c3e9",
           "1500": "d23ec280",
           "3000": "cee16ac2"
-        }
+        },
+        "svgHash": "68e06e72"
       },
       "tsv-1861-nordlingen": {
         "slug": "tsv-1861-nordlingen",
@@ -4869,7 +5216,8 @@
           "700": "be74ab04",
           "1500": "0d30f420",
           "3000": "69e87551"
-        }
+        },
+        "svgHash": "97e1eb64"
       },
       "tsv-schmiden": {
         "slug": "tsv-schmiden",
@@ -4883,7 +5231,8 @@
           "700": "61b545f6",
           "1500": "e53b3571",
           "3000": "677e4400"
-        }
+        },
+        "svgHash": "be24cf0a"
       },
       "vfl-wolbeck": {
         "slug": "vfl-wolbeck",
@@ -4897,7 +5246,8 @@
           "700": "b54a0c9a",
           "1500": "7be46f0b",
           "3000": "533e6fda"
-        }
+        },
+        "svgHash": "a4d16d5d"
       },
       "ahrensburger-tsv": {
         "slug": "ahrensburger-tsv",
@@ -4911,7 +5261,8 @@
           "700": "e6832a49",
           "1500": "efce8fd5",
           "3000": "b957990c"
-        }
+        },
+        "svgHash": "e55cb931"
       },
       "berolina-stralau": {
         "slug": "berolina-stralau",
@@ -4925,7 +5276,8 @@
           "700": "ab8e47a9",
           "1500": "03c07536",
           "3000": "1cde11a4"
-        }
+        },
+        "svgHash": "c06b7152"
       },
       "spvg-frechen-20": {
         "slug": "spvg-frechen-20",
@@ -4939,7 +5291,8 @@
           "700": "33c42f79",
           "1500": "19813785",
           "3000": "679141d3"
-        }
+        },
+        "svgHash": "c0555399"
       },
       "sc-halberg-brebach": {
         "slug": "sc-halberg-brebach",
@@ -4953,7 +5306,8 @@
           "700": "3dea276d",
           "1500": "a6ba27aa",
           "3000": "d1d7a9e0"
-        }
+        },
+        "svgHash": "91051d9e"
       },
       "sc-munchen-von-1906": {
         "slug": "sc-munchen-von-1906",
@@ -4967,7 +5321,8 @@
           "700": "42099b65",
           "1500": "f2fc8977",
           "3000": "2610f38c"
-        }
+        },
+        "svgHash": "ed19e07f"
       },
       "sv-concordia-plauen": {
         "slug": "sv-concordia-plauen",
@@ -4981,7 +5336,8 @@
           "700": "27c24164",
           "1500": "acc1f62e",
           "3000": "20d99520"
-        }
+        },
+        "svgHash": "15f4e718"
       },
       "bfc-germania-1888": {
         "slug": "bfc-germania-1888",
@@ -4995,7 +5351,8 @@
           "700": "948e7e83",
           "1500": "9a9c32b8",
           "3000": "58427faa"
-        }
+        },
+        "svgHash": "10951a64"
       },
       "bsg-stahl-brandenburg": {
         "slug": "bsg-stahl-brandenburg",
@@ -5009,7 +5366,8 @@
           "700": "d34df473",
           "1500": "df7f6eb5",
           "3000": "8ed68798"
-        }
+        },
+        "svgHash": "7c6bae32"
       },
       "djk-don-bosco-bamberg": {
         "slug": "djk-don-bosco-bamberg",
@@ -5023,7 +5381,8 @@
           "700": "01903ea9",
           "1500": "7643b966",
           "3000": "b94cb364"
-        }
+        },
+        "svgHash": "7179aaa0"
       },
       "hsv-barmbek-uhlenhorst": {
         "slug": "hsv-barmbek-uhlenhorst",
@@ -5037,7 +5396,8 @@
           "700": "eff2fcad",
           "1500": "f4f7dd95",
           "3000": "c024b7fa"
-        }
+        },
+        "svgHash": "da4322eb"
       },
       "msv-eisleben": {
         "slug": "msv-eisleben",
@@ -5051,7 +5411,8 @@
           "700": "88c4e46e",
           "1500": "707ee9ce",
           "3000": "c175f005"
-        }
+        },
+        "svgHash": "15dd32ba"
       },
       "tus-koln-rrh-1874": {
         "slug": "tus-koln-rrh-1874",
@@ -5065,7 +5426,8 @@
           "700": "3dfb6895",
           "1500": "011d225b",
           "3000": "f6882a26"
-        }
+        },
+        "svgHash": "5382cd23"
       },
       "bv-cloppenburg": {
         "slug": "bv-cloppenburg",
@@ -5079,7 +5441,8 @@
           "700": "d8c9a384",
           "1500": "cc0d7f55",
           "3000": "0fd6582c"
-        }
+        },
+        "svgHash": "454c1176"
       },
       "wandsbeker-tsv-concordia": {
         "slug": "wandsbeker-tsv-concordia",
@@ -5093,7 +5456,8 @@
           "700": "cdc17527",
           "1500": "195003ae",
           "3000": "f0dbd07a"
-        }
+        },
+        "svgHash": "06c455b7"
       },
       "1-fc-hassfurt": {
         "slug": "1-fc-hassfurt",
@@ -5107,7 +5471,8 @@
           "700": "2dd16f63",
           "1500": "5f8cb4b6",
           "3000": "5ded1abb"
-        }
+        },
+        "svgHash": "c84b8d21"
       },
       "sv-unter-flockenbach": {
         "slug": "sv-unter-flockenbach",
@@ -5121,7 +5486,8 @@
           "700": "36d1d181",
           "1500": "102d6f3e",
           "3000": "830c7693"
-        }
+        },
+        "svgHash": "a67f9986"
       },
       "tsv-schwabmunchen": {
         "slug": "tsv-schwabmunchen",
@@ -5135,7 +5501,8 @@
           "700": "ff18085b",
           "1500": "38e5ab44",
           "3000": "d80e82ca"
-        }
+        },
+        "svgHash": "7f93d3b6"
       },
       "niendorfer-tsv": {
         "slug": "niendorfer-tsv",
@@ -5149,7 +5516,8 @@
           "700": "5a5a0f3d",
           "1500": "f359471d",
           "3000": "2d60a175"
-        }
+        },
+        "svgHash": "a642920d"
       },
       "fc-schuttorf-09": {
         "slug": "fc-schuttorf-09",
@@ -5163,7 +5531,8 @@
           "700": "032361a0",
           "1500": "e967f053",
           "3000": "5b62dd86"
-        }
+        },
+        "svgHash": "a28eeb78"
       },
       "tus-koblenz": {
         "slug": "tus-koblenz",
@@ -5177,7 +5546,8 @@
           "700": "dbaa7b9c",
           "1500": "4ab1e2e0",
           "3000": "7db4afe1"
-        }
+        },
+        "svgHash": "1f2e43a9"
       },
       "tv-herkenrath": {
         "slug": "tv-herkenrath",
@@ -5191,7 +5561,8 @@
           "700": "8009c1c8",
           "1500": "0148ef83",
           "3000": "2ee2c567"
-        }
+        },
+        "svgHash": "131642fb"
       },
       "tsv-buchholz-08": {
         "slug": "tsv-buchholz-08",
@@ -5205,7 +5576,8 @@
           "700": "a7ce986b",
           "1500": "1a68d1ed",
           "3000": "e4a24881"
-        }
+        },
+        "svgHash": "ef540461"
       },
       "eintracht-bad-kreuznach": {
         "slug": "eintracht-bad-kreuznach",
@@ -5219,7 +5591,8 @@
           "700": "d4975339",
           "1500": "03d11120",
           "3000": "8f9e9b9e"
-        }
+        },
+        "svgHash": "4c0b7c15"
       },
       "sc-waldgirmes": {
         "slug": "sc-waldgirmes",
@@ -5233,7 +5606,8 @@
           "700": "17408381",
           "1500": "e1108c16",
           "3000": "31ce6265"
-        }
+        },
+        "svgHash": "bd8cc411"
       },
       "ksv-vatan-sport-bremen": {
         "slug": "ksv-vatan-sport-bremen",
@@ -5247,7 +5621,8 @@
           "700": "5dea7348",
           "1500": "6d000986",
           "3000": "9d08540a"
-        }
+        },
+        "svgHash": "12249a91"
       },
       "eichholzer-sv": {
         "slug": "eichholzer-sv",
@@ -5261,7 +5636,8 @@
           "700": "1cdc8832",
           "1500": "b1b82bf2",
           "3000": "e51ab18a"
-        }
+        },
+        "svgHash": "0ce4ca91"
       },
       "sc-koln-mulheim-nord": {
         "slug": "sc-koln-mulheim-nord",
@@ -5275,7 +5651,8 @@
           "700": "c475a84e",
           "1500": "89848f5a",
           "3000": "20df0b78"
-        }
+        },
+        "svgHash": "e5160d79"
       },
       "tv-nellingen": {
         "slug": "tv-nellingen",
@@ -5289,7 +5666,8 @@
           "700": "007cc29b",
           "1500": "529a2aca",
           "3000": "88d6911b"
-        }
+        },
+        "svgHash": "39aa8522"
       },
       "vfb-kirchhellen": {
         "slug": "vfb-kirchhellen",
@@ -5303,7 +5681,8 @@
           "700": "6ff09d11",
           "1500": "cf78390b",
           "3000": "95b792f8"
-        }
+        },
+        "svgHash": "56028a35"
       },
       "heidelberger-sc": {
         "slug": "heidelberger-sc",
@@ -5317,7 +5696,8 @@
           "700": "6d9861e6",
           "1500": "1ea62308",
           "3000": "d6e9fc75"
-        }
+        },
+        "svgHash": "e56cd396"
       },
       "vfl-meiningen-04": {
         "slug": "vfl-meiningen-04",
@@ -5331,7 +5711,8 @@
           "700": "d511161b",
           "1500": "c455fedc",
           "3000": "2860d00b"
-        }
+        },
+        "svgHash": "b908828c"
       },
       "fc-giessen": {
         "slug": "fc-giessen",
@@ -5345,7 +5726,8 @@
           "700": "100cd20d",
           "1500": "aee0c9a3",
           "3000": "1b5389ba"
-        }
+        },
+        "svgHash": "4a21d0de"
       },
       "fv-groditz-1911": {
         "slug": "fv-groditz-1911",
@@ -5359,7 +5741,8 @@
           "700": "bacc2680",
           "1500": "1b177ad3",
           "3000": "f1007a52"
-        }
+        },
+        "svgHash": "2485b483"
       },
       "bfc-nordiska-1913": {
         "slug": "bfc-nordiska-1913",
@@ -5373,7 +5756,8 @@
           "700": "222816e6",
           "1500": "20ba22f4",
           "3000": "c9139683"
-        }
+        },
+        "svgHash": "c04e1a1f"
       },
       "budelsdorfer-tsv": {
         "slug": "budelsdorfer-tsv",
@@ -5387,7 +5771,8 @@
           "700": "7bc3d891",
           "1500": "f0db2e83",
           "3000": "38747098"
-        }
+        },
+        "svgHash": "76e85c78"
       },
       "fc-pipinsried": {
         "slug": "fc-pipinsried",
@@ -5401,7 +5786,8 @@
           "700": "d240eac1",
           "1500": "baac09d3",
           "3000": "3271b31f"
-        }
+        },
+        "svgHash": "17cf8eda"
       },
       "sv-eintracht-nordhorn": {
         "slug": "sv-eintracht-nordhorn",
@@ -5415,7 +5801,8 @@
           "700": "7b297dd2",
           "1500": "53aa01af",
           "3000": "0d850dc0"
-        }
+        },
+        "svgHash": "2a5034df"
       },
       "1-fc-normannia-gmund": {
         "slug": "1-fc-normannia-gmund",
@@ -5429,7 +5816,8 @@
           "700": "eebd27b0",
           "1500": "9bcc4e03",
           "3000": "61194965"
-        }
+        },
+        "svgHash": "afd9f283"
       },
       "fc-wangen-05": {
         "slug": "fc-wangen-05",
@@ -5443,7 +5831,8 @@
           "700": "7b92cb91",
           "1500": "8965d452",
           "3000": "d4e3d42b"
-        }
+        },
+        "svgHash": "3b3b8f61"
       },
       "fc-anker-wismar": {
         "slug": "fc-anker-wismar",
@@ -5457,7 +5846,8 @@
           "700": "2616416d",
           "1500": "2976a121",
           "3000": "6b13b408"
-        }
+        },
+        "svgHash": "30d81572"
       },
       "sv-eichede": {
         "slug": "sv-eichede",
@@ -5471,7 +5861,8 @@
           "700": "c4bd9615",
           "1500": "417e723b",
           "3000": "7f1ad7dd"
-        }
+        },
+        "svgHash": "e6de4ef2"
       },
       "tsb-schwabisch-gmund": {
         "slug": "tsb-schwabisch-gmund",
@@ -5485,7 +5876,8 @@
           "700": "d5ce3c28",
           "1500": "8b7f6e92",
           "3000": "a539ea1a"
-        }
+        },
+        "svgHash": "1b7bb943"
       },
       "blau-weiss-bruhl": {
         "slug": "blau-weiss-bruhl",
@@ -5499,7 +5891,8 @@
           "700": "321940b5",
           "1500": "ef1b38de",
           "3000": "8f294570"
-        }
+        },
+        "svgHash": "aa3ff97b"
       },
       "rsv-waltersdorf-09": {
         "slug": "rsv-waltersdorf-09",
@@ -5513,7 +5906,8 @@
           "700": "feb4e5f8",
           "1500": "97d13865",
           "3000": "831241c4"
-        }
+        },
+        "svgHash": "9f963edd"
       },
       "sv-deutz-05": {
         "slug": "sv-deutz-05",
@@ -5527,7 +5921,8 @@
           "700": "9f450cd1",
           "1500": "5e01b014",
           "3000": "2aa27ed5"
-        }
+        },
+        "svgHash": "943cf48b"
       },
       "dsc-wanne-eickel": {
         "slug": "dsc-wanne-eickel",
@@ -5541,7 +5936,8 @@
           "700": "8e0e3737",
           "1500": "d1d1df38",
           "3000": "dc958592"
-        }
+        },
+        "svgHash": "e249c5ac"
       },
       "fc-eddersheim": {
         "slug": "fc-eddersheim",
@@ -5555,7 +5951,8 @@
           "700": "66d00c2c",
           "1500": "64d67703",
           "3000": "8ed76c39"
-        }
+        },
+        "svgHash": "dc459107"
       },
       "schwarz-weiss-sende": {
         "slug": "schwarz-weiss-sende",
@@ -5569,7 +5966,8 @@
           "700": "a85e794e",
           "1500": "021fe34a",
           "3000": "2e0f1d57"
-        }
+        },
+        "svgHash": "80d2d6d4"
       },
       "sv-straelen": {
         "slug": "sv-straelen",
@@ -5583,7 +5981,8 @@
           "700": "13455659",
           "1500": "65a6a8bb",
           "3000": "a3020dba"
-        }
+        },
+        "svgHash": "61d32bd0"
       },
       "germania-brotzingen": {
         "slug": "germania-brotzingen",
@@ -5597,7 +5996,8 @@
           "700": "206de05e",
           "1500": "aa9b0194",
           "3000": "f0b6bb28"
-        }
+        },
+        "svgHash": "65544a87"
       },
       "sv-bavenstedt": {
         "slug": "sv-bavenstedt",
@@ -5611,7 +6011,8 @@
           "700": "eecdad1a",
           "1500": "12f7bdfa",
           "3000": "f3e2df0c"
-        }
+        },
+        "svgHash": "34854c81"
       },
       "tsg-calbe": {
         "slug": "tsg-calbe",
@@ -5625,7 +6026,8 @@
           "700": "40363fc2",
           "1500": "a5383232",
           "3000": "b676ba19"
-        }
+        },
+        "svgHash": "0aa580d3"
       },
       "tsg-giengen": {
         "slug": "tsg-giengen",
@@ -5639,7 +6041,8 @@
           "700": "0bc0a226",
           "1500": "077841a8",
           "3000": "8c0f142b"
-        }
+        },
+        "svgHash": "9e4e4eb3"
       },
       "tsv-hertha-walheim": {
         "slug": "tsv-hertha-walheim",
@@ -5653,7 +6056,8 @@
           "700": "b236c463",
           "1500": "9234534a",
           "3000": "c25d5f1d"
-        }
+        },
+        "svgHash": "70dd03a6"
       },
       "chemnitzer-psv": {
         "slug": "chemnitzer-psv",
@@ -5667,7 +6071,8 @@
           "700": "e332d111",
           "1500": "b2480198",
           "3000": "10ce6b95"
-        }
+        },
+        "svgHash": "27783c91"
       },
       "spvg-schonnebeck": {
         "slug": "spvg-schonnebeck",
@@ -5681,7 +6086,8 @@
           "700": "74749441",
           "1500": "6f12556e",
           "3000": "f8212bc2"
-        }
+        },
+        "svgHash": "457253e4"
       },
       "tsv-altenholz": {
         "slug": "tsv-altenholz",
@@ -5695,7 +6101,8 @@
           "700": "6955b986",
           "1500": "1bf9acc7",
           "3000": "2596e8a7"
-        }
+        },
+        "svgHash": "74407a5d"
       },
       "tsv-kornburg": {
         "slug": "tsv-kornburg",
@@ -5709,7 +6116,8 @@
           "700": "fdc778d9",
           "1500": "da16b081",
           "3000": "11eb258b"
-        }
+        },
+        "svgHash": "bb6643dd"
       },
       "1-ffc-turbine-potsdam": {
         "slug": "1-ffc-turbine-potsdam",
@@ -5723,7 +6131,8 @@
           "700": "5c7d5c76",
           "1500": "70eb1d3c",
           "3000": "17e077ce"
-        }
+        },
+        "svgHash": "e1aa071b"
       },
       "fsv-spandauer-kickers": {
         "slug": "fsv-spandauer-kickers",
@@ -5737,7 +6146,8 @@
           "700": "7d99938e",
           "1500": "31b663cf",
           "3000": "248f1ae2"
-        }
+        },
+        "svgHash": "e88aeebf"
       },
       "spvg-olpe": {
         "slug": "spvg-olpe",
@@ -5751,7 +6161,8 @@
           "700": "1862b332",
           "1500": "5b009069",
           "3000": "c9525590"
-        }
+        },
+        "svgHash": "02c733b7"
       },
       "sv-stahl-thale": {
         "slug": "sv-stahl-thale",
@@ -5765,7 +6176,8 @@
           "700": "233947c0",
           "1500": "5180877e",
           "3000": "ecfb9ef7"
-        }
+        },
+        "svgHash": "48ae3dea"
       },
       "1-fc-nordenham": {
         "slug": "1-fc-nordenham",
@@ -5779,7 +6191,8 @@
           "700": "780f2ede",
           "1500": "af47707e",
           "3000": "63553747"
-        }
+        },
+        "svgHash": "d06f44b6"
       },
       "bielefelder-tg": {
         "slug": "bielefelder-tg",
@@ -5793,7 +6206,8 @@
           "700": "114c2973",
           "1500": "0b0f5b1f",
           "3000": "e87e0a66"
-        }
+        },
+        "svgHash": "66c2405a"
       },
       "sc-poppenbuttel": {
         "slug": "sc-poppenbuttel",
@@ -5807,7 +6221,8 @@
           "700": "e626c354",
           "1500": "b160b43e",
           "3000": "68c7dfe0"
-        }
+        },
+        "svgHash": "65438575"
       },
       "vfb-friedrichshafen": {
         "slug": "vfb-friedrichshafen",
@@ -5821,7 +6236,8 @@
           "700": "6c97f3d2",
           "1500": "4970c426",
           "3000": "581aa105"
-        }
+        },
+        "svgHash": "a1b2baf8"
       },
       "sv-polizei-hamburg": {
         "slug": "sv-polizei-hamburg",
@@ -5835,7 +6251,8 @@
           "700": "f9cb3702",
           "1500": "471fabca",
           "3000": "f89221d8"
-        }
+        },
+        "svgHash": "0b25706d"
       },
       "tsv-weisstal": {
         "slug": "tsv-weisstal",
@@ -5849,7 +6266,8 @@
           "700": "7efd1572",
           "1500": "5d0a3cc1",
           "3000": "8aec2146"
-        }
+        },
+        "svgHash": "0cf5839b"
       },
       "sc-hessen-dreieich": {
         "slug": "sc-hessen-dreieich",
@@ -5863,7 +6281,8 @@
           "700": "db02b962",
           "1500": "e723e954",
           "3000": "392cb1f9"
-        }
+        },
+        "svgHash": "bc183b3f"
       },
       "sc-westend-1901": {
         "slug": "sc-westend-1901",
@@ -5877,7 +6296,8 @@
           "700": "a2ac4c51",
           "1500": "c94f8f98",
           "3000": "9a2218af"
-        }
+        },
+        "svgHash": "4f7a2917"
       },
       "sv-schermbeck": {
         "slug": "sv-schermbeck",
@@ -5891,7 +6311,8 @@
           "700": "6370db24",
           "1500": "7bab00e2",
           "3000": "7c5b6376"
-        }
+        },
+        "svgHash": "c7353a17"
       },
       "vfb-speldorf": {
         "slug": "vfb-speldorf",
@@ -5905,7 +6326,8 @@
           "700": "9b9fefad",
           "1500": "9cc1f5a8",
           "3000": "40ec63bf"
-        }
+        },
+        "svgHash": "cdd1dcac"
       },
       "fc-oberneuland": {
         "slug": "fc-oberneuland",
@@ -5919,7 +6341,8 @@
           "700": "f43a9f2b",
           "1500": "5b223dd0",
           "3000": "2287926e"
-        }
+        },
+        "svgHash": "788c1ae1"
       },
       "sc-leichlingen": {
         "slug": "sc-leichlingen",
@@ -5933,7 +6356,8 @@
           "700": "34528e25",
           "1500": "21e12219",
           "3000": "3d27cbe6"
-        }
+        },
+        "svgHash": "41aae691"
       },
       "sv-neuhof": {
         "slug": "sv-neuhof",
@@ -5947,7 +6371,8 @@
           "700": "94ef82d7",
           "1500": "c53c73b2",
           "3000": "000aba13"
-        }
+        },
+        "svgHash": "823272fc"
       },
       "sva-bad-hersfeld": {
         "slug": "sva-bad-hersfeld",
@@ -5961,7 +6386,8 @@
           "700": "b8b6d31e",
           "1500": "a05a9948",
           "3000": "4f82b72f"
-        }
+        },
+        "svgHash": "f8d392d6"
       },
       "1-ffv-erfurt": {
         "slug": "1-ffv-erfurt",
@@ -5975,7 +6401,8 @@
           "700": "266fbd3e",
           "1500": "7a74e505",
           "3000": "d888f59c"
-        }
+        },
+        "svgHash": "f6fb87d3"
       },
       "fc-ismaning": {
         "slug": "fc-ismaning",
@@ -5989,7 +6416,8 @@
           "700": "3baa058a",
           "1500": "3fb0cdc7",
           "3000": "f12c156a"
-        }
+        },
+        "svgHash": "4c929d6f"
       },
       "sc-viktoria-griesheim": {
         "slug": "sc-viktoria-griesheim",
@@ -6003,7 +6431,8 @@
           "700": "0bf2fd8e",
           "1500": "53d5ce7e",
           "3000": "2e474dbe"
-        }
+        },
+        "svgHash": "b1065ce5"
       },
       "vfl-06-saalfeld": {
         "slug": "vfl-06-saalfeld",
@@ -6017,7 +6446,8 @@
           "700": "df622773",
           "1500": "a2b1d9a4",
           "3000": "a6be3f67"
-        }
+        },
+        "svgHash": "b727e752"
       },
       "fc-coburg": {
         "slug": "fc-coburg",
@@ -6031,7 +6461,8 @@
           "700": "bf0a0eee",
           "1500": "f9b4468a",
           "3000": "f7d2e696"
-        }
+        },
+        "svgHash": "26e07759"
       },
       "herforder-sv": {
         "slug": "herforder-sv",
@@ -6045,7 +6476,8 @@
           "700": "395a6c4e",
           "1500": "3c8ee7e6",
           "3000": "e24388e6"
-        }
+        },
+        "svgHash": "b308ff28"
       },
       "bsv-cottbus-ost": {
         "slug": "bsv-cottbus-ost",
@@ -6059,7 +6491,8 @@
           "700": "3d45b514",
           "1500": "23c8f1cb",
           "3000": "62797500"
-        }
+        },
+        "svgHash": "ae61f453"
       },
       "sv-wiesbaden": {
         "slug": "sv-wiesbaden",
@@ -6073,7 +6506,8 @@
           "700": "43abcd18",
           "1500": "5eb2f24e",
           "3000": "89d3ef3c"
-        }
+        },
+        "svgHash": "c83c50ec"
       },
       "vfr-neumunster": {
         "slug": "vfr-neumunster",
@@ -6087,7 +6521,8 @@
           "700": "9964a499",
           "1500": "13dcb0e0",
           "3000": "ad4b7667"
-        }
+        },
+        "svgHash": "e52736e6"
       },
       "sv-viktoria-preussen-07-frankfurt": {
         "slug": "sv-viktoria-preussen-07-frankfurt",
@@ -6101,7 +6536,8 @@
           "700": "a50a7f9f",
           "1500": "0f788805",
           "3000": "b4ec9af1"
-        }
+        },
+        "svgHash": "548f8f7a"
       },
       "tsv-victoria-clarholz": {
         "slug": "tsv-victoria-clarholz",
@@ -6115,7 +6551,8 @@
           "700": "0932c5f2",
           "1500": "297b587d",
           "3000": "9546fdb6"
-        }
+        },
+        "svgHash": "27ca9fcb"
       },
       "tus-ennepetal": {
         "slug": "tus-ennepetal",
@@ -6129,7 +6566,8 @@
           "700": "6d426e57",
           "1500": "575d769d",
           "3000": "11cb0f3c"
-        }
+        },
+        "svgHash": "a8cd84ab"
       },
       "sv-09-arnstadt": {
         "slug": "sv-09-arnstadt",
@@ -6143,7 +6581,8 @@
           "700": "9fd268ad",
           "1500": "bacf7dac",
           "3000": "89b6c841"
-        }
+        },
+        "svgHash": "124108dd"
       },
       "sc-hassel": {
         "slug": "sc-hassel",
@@ -6157,7 +6596,8 @@
           "700": "7a4a3d2d",
           "1500": "adecb049",
           "3000": "2f312c4f"
-        }
+        },
+        "svgHash": "2bc3f2db"
       },
       "fsv-neunkirchen-seelscheid": {
         "slug": "fsv-neunkirchen-seelscheid",
@@ -6171,7 +6611,8 @@
           "700": "3c581acb",
           "1500": "5e71c010",
           "3000": "bc4ccd1f"
-        }
+        },
+        "svgHash": "d83f3f26"
       },
       "sg-finnentrop-bamenohl": {
         "slug": "sg-finnentrop-bamenohl",
@@ -6185,7 +6626,8 @@
           "700": "1bcbdc25",
           "1500": "1dbc16dd",
           "3000": "1d9cd17e"
-        }
+        },
+        "svgHash": "42de903a"
       },
       "tennis-borussia-berlin": {
         "slug": "tennis-borussia-berlin",
@@ -6199,7 +6641,8 @@
           "700": "6b7459af",
           "1500": "c36fc25f",
           "3000": "55858e95"
-        }
+        },
+        "svgHash": "ac747316"
       },
       "sc-klinge-seckach": {
         "slug": "sc-klinge-seckach",
@@ -6213,7 +6656,8 @@
           "700": "15090d8c",
           "1500": "7d3d2a99",
           "3000": "3c8ef990"
-        }
+        },
+        "svgHash": "06f8de84"
       },
       "fc-kray": {
         "slug": "fc-kray",
@@ -6227,7 +6671,8 @@
           "700": "cbc5c3b9",
           "1500": "f078191c",
           "3000": "58076dce"
-        }
+        },
+        "svgHash": "8598f21f"
       },
       "msv-normannia-08": {
         "slug": "msv-normannia-08",
@@ -6241,7 +6686,8 @@
           "700": "a431ec65",
           "1500": "22f0eb35",
           "3000": "d8cc9c75"
-        }
+        },
+        "svgHash": "d8b9c979"
       },
       "sc-hauenstein": {
         "slug": "sc-hauenstein",
@@ -6255,7 +6701,8 @@
           "700": "d95ff46f",
           "1500": "a588e6a6",
           "3000": "cb14dd58"
-        }
+        },
+        "svgHash": "8091889c"
       },
       "tsv-essingen": {
         "slug": "tsv-essingen",
@@ -6269,7 +6716,8 @@
           "700": "3cd3583c",
           "1500": "4314bfb5",
           "3000": "0ee09c14"
-        }
+        },
+        "svgHash": "ce85198f"
       },
       "fc-teutonia-weiden": {
         "slug": "fc-teutonia-weiden",
@@ -6283,7 +6731,8 @@
           "700": "ff3fab95",
           "1500": "1cfffe35",
           "3000": "3860a386"
-        }
+        },
+        "svgHash": "7ffff2fb"
       },
       "hombrucher-sv-09-72": {
         "slug": "hombrucher-sv-09-72",
@@ -6297,7 +6746,8 @@
           "700": "7c45a4fe",
           "1500": "f85e8ea5",
           "3000": "ca5d0814"
-        }
+        },
+        "svgHash": "ae165b25"
       },
       "sv-lurup": {
         "slug": "sv-lurup",
@@ -6311,7 +6761,8 @@
           "700": "fde31ff7",
           "1500": "1a445c4a",
           "3000": "db875783"
-        }
+        },
+        "svgHash": "006d2ca4"
       },
       "tsg-thannhausen": {
         "slug": "tsg-thannhausen",
@@ -6325,7 +6776,8 @@
           "700": "43767de4",
           "1500": "c4c0308c",
           "3000": "3d22104b"
-        }
+        },
+        "svgHash": "543c057f"
       },
       "tsv-emmelshausen": {
         "slug": "tsv-emmelshausen",
@@ -6339,7 +6791,8 @@
           "700": "4ae61c31",
           "1500": "1c0094c5",
           "3000": "0ad50cca"
-        }
+        },
+        "svgHash": "b96f3d08"
       },
       "fc-wegberg-beeck": {
         "slug": "fc-wegberg-beeck",
@@ -6353,7 +6806,8 @@
           "700": "3f760dae",
           "1500": "454f3dfc",
           "3000": "ee74054d"
-        }
+        },
+        "svgHash": "f9defe85"
       },
       "sc-spelle-venhaus": {
         "slug": "sc-spelle-venhaus",
@@ -6367,7 +6821,8 @@
           "700": "13609c93",
           "1500": "5e53cb7d",
           "3000": "3d8c1a5e"
-        }
+        },
+        "svgHash": "e5f29ee1"
       },
       "fsv-wacker-03-gotha": {
         "slug": "fsv-wacker-03-gotha",
@@ -6381,25 +6836,29 @@
           "700": "1c5c2a21",
           "1500": "7b18a601",
           "3000": "42dd3d44"
-        }
+        },
+        "svgHash": "c2dbb4a1"
       },
       "efc-ruhla-08": {
         "slug": "efc-ruhla-08",
         "name": "EFC Ruhla 08",
         "hash": "c482e718",
-        "league": "bundesliga"
+        "league": "bundesliga",
+        "svgHash": "173e35c2"
       },
       "sc-freital": {
         "slug": "sc-freital",
         "name": "SC Freital",
         "hash": "10a1dc17",
-        "league": "bundesliga"
+        "league": "bundesliga",
+        "svgHash": "601ea3b9"
       },
       "sv-empor-wanzleben": {
         "slug": "sv-empor-wanzleben",
         "name": "SV Empor Wanzleben",
         "hash": "ca8e1bf4",
-        "league": "bundesliga"
+        "league": "bundesliga",
+        "svgHash": "c264b65f"
       }
     }
   }

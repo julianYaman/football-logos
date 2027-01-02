@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "georgia",
     "iso2": "GE",
@@ -19,7 +19,8 @@
           "700": "485c4f4f",
           "1500": "902f77b7",
           "3000": "ffa69350"
-        }
+        },
+        "svgHash": "3434ba6f"
       },
       "georgia-national-team": {
         "slug": "georgia-national-team",
@@ -32,7 +33,8 @@
           "700": "b6995fde",
           "1500": "c576c286",
           "3000": "d2f55941"
-        }
+        },
+        "svgHash": "ff21defd"
       }
     },
     "clubs": {
@@ -48,7 +50,8 @@
           "700": "227559c3",
           "1500": "e9bbe453",
           "3000": "86b49bd5"
-        }
+        },
+        "svgHash": "7389be8b"
       },
       "dinamo-batumi": {
         "slug": "dinamo-batumi",
@@ -62,7 +65,8 @@
           "700": "2e385481",
           "1500": "eca17c82",
           "3000": "583d3846"
-        }
+        },
+        "svgHash": "655e9e49"
       },
       "dinamo-tbilisi": {
         "slug": "dinamo-tbilisi",
@@ -76,7 +80,8 @@
           "700": "83de7315",
           "1500": "c6c2ed80",
           "3000": "f48d5296"
-        }
+        },
+        "svgHash": "8653cda6"
       },
       "gagra": {
         "slug": "gagra",
@@ -90,7 +95,8 @@
           "700": "9106c994",
           "1500": "fe81758b",
           "3000": "f619e492"
-        }
+        },
+        "svgHash": "5424b856"
       },
       "iberia": {
         "slug": "iberia",
@@ -104,7 +110,8 @@
           "700": "236a6e8e",
           "1500": "65d7fe64",
           "3000": "38b03074"
-        }
+        },
+        "svgHash": "870b363f"
       },
       "torpedo-kutaisi": {
         "slug": "torpedo-kutaisi",
@@ -118,7 +125,8 @@
           "700": "053a24ad",
           "1500": "7f862d2a",
           "3000": "a024017e"
-        }
+        },
+        "svgHash": "b17a42d0"
       },
       "spaeri": {
         "slug": "spaeri",
@@ -132,7 +140,8 @@
           "700": "5856f7c9",
           "1500": "793bc26f",
           "3000": "90346a70"
-        }
+        },
+        "svgHash": "186c1f65"
       },
       "meshakhte-tkibuli": {
         "slug": "meshakhte-tkibuli",
@@ -146,7 +155,8 @@
           "700": "f901e27a",
           "1500": "6a365a02",
           "3000": "dc79b296"
-        }
+        },
+        "svgHash": "4e4d0407"
       },
       "samgurali": {
         "slug": "samgurali",
@@ -160,7 +170,8 @@
           "700": "22727432",
           "1500": "6a025fba",
           "3000": "4d4d6435"
-        }
+        },
+        "svgHash": "a26c855e"
       },
       "rustavi": {
         "slug": "rustavi",
@@ -174,7 +185,8 @@
           "700": "971e36e1",
           "1500": "04bd9511",
           "3000": "e2d5df86"
-        }
+        },
+        "svgHash": "01f72f77"
       },
       "chikhura": {
         "slug": "chikhura",
@@ -188,7 +200,8 @@
           "700": "11e1cbbe",
           "1500": "1fa922fa",
           "3000": "ac17468b"
-        }
+        },
+        "svgHash": "2843a58d"
       },
       "kolkheti": {
         "slug": "kolkheti",
@@ -202,7 +215,8 @@
           "700": "4dc5fdb5",
           "1500": "583d5cff",
           "3000": "47a43814"
-        }
+        },
+        "svgHash": "7d0d5000"
       },
       "locomotive-tbilisi": {
         "slug": "locomotive-tbilisi",
@@ -216,7 +230,8 @@
           "700": "fab6a0e6",
           "1500": "7b43d907",
           "3000": "e5bccf07"
-        }
+        },
+        "svgHash": "a2aba266"
       },
       "merani": {
         "slug": "merani",
@@ -230,7 +245,8 @@
           "700": "4dc8e01a",
           "1500": "126068ce",
           "3000": "85522626"
-        }
+        },
+        "svgHash": "37fb39b1"
       },
       "norchi-dinamoeli": {
         "slug": "norchi-dinamoeli",
@@ -244,7 +260,8 @@
           "700": "a0808bca",
           "1500": "5b0aaf71",
           "3000": "d7669d1b"
-        }
+        },
+        "svgHash": "81ad85c4"
       },
       "samtredia": {
         "slug": "samtredia",
@@ -258,7 +275,8 @@
           "700": "b2f0fd53",
           "1500": "608fc702",
           "3000": "f36803f2"
-        }
+        },
+        "svgHash": "438bea05"
       },
       "sioni": {
         "slug": "sioni",
@@ -272,7 +290,8 @@
           "700": "97065529",
           "1500": "de5343e7",
           "3000": "fbcb93bf"
-        }
+        },
+        "svgHash": "1b90e4cb"
       },
       "telavi": {
         "slug": "telavi",
@@ -286,7 +305,8 @@
           "700": "861ac64e",
           "1500": "93a2321a",
           "3000": "ca423cd1"
-        }
+        },
+        "svgHash": "87a7dc6f"
       },
       "wit-georgia": {
         "slug": "wit-georgia",
@@ -300,7 +320,8 @@
           "700": "203538c2",
           "1500": "71102677",
           "3000": "d5f03a8d"
-        }
+        },
+        "svgHash": "c2ca0196"
       },
       "zestafoni": {
         "slug": "zestafoni",
@@ -314,7 +335,8 @@
           "700": "619a8343",
           "1500": "80316d3f",
           "3000": "b0946bcd"
-        }
+        },
+        "svgHash": "f26a1d28"
       },
       "fc-tskhinvali": {
         "slug": "fc-tskhinvali",
@@ -328,7 +350,8 @@
           "700": "7003b786",
           "1500": "487c6e51",
           "3000": "ed0b12e2"
-        }
+        },
+        "svgHash": "11265ca2"
       },
       "fc-spartaki-tbilisi": {
         "slug": "fc-spartaki-tbilisi",
@@ -342,7 +365,8 @@
           "700": "9c0f78b7",
           "1500": "a9b31971",
           "3000": "9e5a98a6"
-        }
+        },
+        "svgHash": "6f80329d"
       }
     }
   }

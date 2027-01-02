@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "austria",
     "iso2": "AT",
@@ -19,7 +19,8 @@
           "700": "91fe2840",
           "1500": "018870a7",
           "3000": "002585a3"
-        }
+        },
+        "svgHash": "f0d392e5"
       },
       "2-liga": {
         "slug": "2-liga",
@@ -32,7 +33,8 @@
           "700": "74d63ce2",
           "1500": "936286d8",
           "3000": "8bfc71d4"
-        }
+        },
+        "svgHash": "cab4940f"
       },
       "austria-national-team": {
         "slug": "austria-national-team",
@@ -45,7 +47,8 @@
           "700": "b6833989",
           "1500": "2fadbe4e",
           "3000": "d4a026b8"
-        }
+        },
+        "svgHash": "c99e4ea5"
       }
     },
     "clubs": {
@@ -61,7 +64,8 @@
           "700": "9939d54b",
           "1500": "3d6b4e1a",
           "3000": "4bd84cf5"
-        }
+        },
+        "svgHash": "151b2065"
       },
       "austria-wien": {
         "slug": "austria-wien",
@@ -75,7 +79,8 @@
           "700": "0ae6d659",
           "1500": "32c22479",
           "3000": "0b8da789"
-        }
+        },
+        "svgHash": "6e3153d5"
       },
       "grazer-ak": {
         "slug": "grazer-ak",
@@ -89,7 +94,8 @@
           "700": "e89e65ae",
           "1500": "785fa61e",
           "3000": "95b12c13"
-        }
+        },
+        "svgHash": "d9a6bb7e"
       },
       "hartberg": {
         "slug": "hartberg",
@@ -103,7 +109,8 @@
           "700": "951e9905",
           "1500": "315e7e79",
           "3000": "0ce3406b"
-        }
+        },
+        "svgHash": "a7539890"
       },
       "lask": {
         "slug": "lask",
@@ -117,7 +124,8 @@
           "700": "a362c52e",
           "1500": "31701bc3",
           "3000": "78f888e6"
-        }
+        },
+        "svgHash": "57363891"
       },
       "lustenau": {
         "slug": "lustenau",
@@ -131,7 +139,8 @@
           "700": "4c08e0f2",
           "1500": "94235114",
           "3000": "a0271395"
-        }
+        },
+        "svgHash": "ad6e61f3"
       },
       "ried": {
         "slug": "ried",
@@ -145,7 +154,8 @@
           "700": "c226a344",
           "1500": "77bf2e1a",
           "3000": "0cb0044a"
-        }
+        },
+        "svgHash": "457cf4dd"
       },
       "salzburg": {
         "slug": "salzburg",
@@ -159,7 +169,8 @@
           "700": "132f2a54",
           "1500": "f0af30d9",
           "3000": "2aa65186"
-        }
+        },
+        "svgHash": "d8eafb02"
       },
       "rapid-vienna": {
         "slug": "rapid-vienna",
@@ -173,7 +184,8 @@
           "700": "cf6135e9",
           "1500": "04ac297b",
           "3000": "11b4f54f"
-        }
+        },
+        "svgHash": "0bebcd5f"
       },
       "sturm-graz": {
         "slug": "sturm-graz",
@@ -187,7 +199,8 @@
           "700": "1fdeeab4",
           "1500": "a67c9799",
           "3000": "627b715f"
-        }
+        },
+        "svgHash": "89e077b6"
       },
       "tirol": {
         "slug": "tirol",
@@ -201,7 +214,8 @@
           "700": "e7926efb",
           "1500": "644cc681",
           "3000": "fc58f6cc"
-        }
+        },
+        "svgHash": "18dd7be8"
       },
       "wolfsberg": {
         "slug": "wolfsberg",
@@ -215,7 +229,8 @@
           "700": "68d40103",
           "1500": "e6f46320",
           "3000": "e68d625d"
-        }
+        },
+        "svgHash": "cac16a1d"
       },
       "admira": {
         "slug": "admira",
@@ -229,7 +244,8 @@
           "700": "eca5760a",
           "1500": "3a78539c",
           "3000": "dde8e88d"
-        }
+        },
+        "svgHash": "b6294250"
       },
       "amstetten": {
         "slug": "amstetten",
@@ -243,7 +259,8 @@
           "700": "17263c14",
           "1500": "acc3ab94",
           "3000": "01c1a059"
-        }
+        },
+        "svgHash": "2887dee6"
       },
       "bw-linz": {
         "slug": "bw-linz",
@@ -257,7 +274,8 @@
           "700": "17735746",
           "1500": "4f8f93e9",
           "3000": "bbf71f93"
-        }
+        },
+        "svgHash": "a4eaf5e1"
       },
       "first-vienna": {
         "slug": "first-vienna",
@@ -271,7 +289,8 @@
           "700": "7a25be70",
           "1500": "3e236418",
           "3000": "f344374e"
-        }
+        },
+        "svgHash": "5ed08531"
       },
       "kapfenberg": {
         "slug": "kapfenberg",
@@ -285,7 +304,8 @@
           "700": "651693f1",
           "1500": "90a00a9f",
           "3000": "1a22ca30"
-        }
+        },
+        "svgHash": "a4549859"
       },
       "st-polten": {
         "slug": "st-polten",
@@ -299,7 +319,8 @@
           "700": "f71c1187",
           "1500": "890c245c",
           "3000": "9db186c6"
-        }
+        },
+        "svgHash": "3e970829"
       },
       "floridsdorfer-ac": {
         "slug": "floridsdorfer-ac",
@@ -313,7 +334,8 @@
           "700": "3b176be0",
           "1500": "206a0340",
           "3000": "92eb0d8c"
-        }
+        },
+        "svgHash": "cdd987b9"
       },
       "fc-liefering": {
         "slug": "fc-liefering",
@@ -327,7 +349,8 @@
           "700": "108520c3",
           "1500": "0ded62da",
           "3000": "dcf29ecd"
-        }
+        },
+        "svgHash": "a8e39151"
       },
       "sv-austria-salzburg": {
         "slug": "sv-austria-salzburg",
@@ -341,7 +364,8 @@
           "700": "8c82364f",
           "1500": "e351d7e0",
           "3000": "2b618315"
-        }
+        },
+        "svgHash": "ea107b5d"
       },
       "fc-hertha-wels": {
         "slug": "fc-hertha-wels",
@@ -355,7 +379,8 @@
           "700": "f6c886e5",
           "1500": "47470aa4",
           "3000": "79794950"
-        }
+        },
+        "svgHash": "bf632f49"
       },
       "sw-bregenz": {
         "slug": "sw-bregenz",
@@ -369,7 +394,8 @@
           "700": "dd1c0760",
           "1500": "e8d9c5d7",
           "3000": "716c10b5"
-        }
+        },
+        "svgHash": "f58965c6"
       },
       "fc-wacker-innsbruck": {
         "slug": "fc-wacker-innsbruck",
@@ -383,7 +409,8 @@
           "700": "5b0f4963",
           "1500": "3e90c3c8",
           "3000": "d8c0aeda"
-        }
+        },
+        "svgHash": "8020bf6a"
       },
       "ask-voitsberg": {
         "slug": "ask-voitsberg",
@@ -397,7 +424,8 @@
           "700": "64f2a2d2",
           "1500": "08addec5",
           "3000": "6769722d"
-        }
+        },
+        "svgHash": "50eba5e5"
       },
       "horn": {
         "slug": "horn",
@@ -411,7 +439,8 @@
           "700": "4a19d574",
           "1500": "313feea3",
           "3000": "67958418"
-        }
+        },
+        "svgHash": "40215580"
       },
       "klagenfurt": {
         "slug": "klagenfurt",
@@ -425,7 +454,8 @@
           "700": "b8077f77",
           "1500": "a36c274a",
           "3000": "4db96580"
-        }
+        },
+        "svgHash": "554ff7e4"
       },
       "neusiedl": {
         "slug": "neusiedl",
@@ -439,7 +469,8 @@
           "700": "d963c093",
           "1500": "0439b555",
           "3000": "dfeac26c"
-        }
+        },
+        "svgHash": "3b176719"
       },
       "schwaz": {
         "slug": "schwaz",
@@ -453,7 +484,8 @@
           "700": "77967e03",
           "1500": "a334ae2e",
           "3000": "b8106116"
-        }
+        },
+        "svgHash": "0bfe69a0"
       },
       "team-fur-wien": {
         "slug": "team-fur-wien",
@@ -467,7 +499,8 @@
           "700": "09aab28d",
           "1500": "799ec3c9",
           "3000": "36e11bfc"
-        }
+        },
+        "svgHash": "25ac91a9"
       },
       "union-gurten": {
         "slug": "union-gurten",
@@ -481,7 +514,8 @@
           "700": "464495aa",
           "1500": "43300552",
           "3000": "357a5d87"
-        }
+        },
+        "svgHash": "e67be3b8"
       },
       "wiener-viktoria": {
         "slug": "wiener-viktoria",
@@ -495,7 +529,8 @@
           "700": "c4b54694",
           "1500": "b39356c4",
           "3000": "db4c00e3"
-        }
+        },
+        "svgHash": "aef52bb4"
       },
       "sv-stripfing": {
         "slug": "sv-stripfing",
@@ -509,7 +544,8 @@
           "700": "7faa4f41",
           "1500": "c2557b70",
           "3000": "9a3b1fa7"
-        }
+        },
+        "svgHash": "6a54c8f2"
       },
       "sv-mattersburg": {
         "slug": "sv-mattersburg",
@@ -523,7 +559,8 @@
           "700": "e727e331",
           "1500": "7bb6e696",
           "3000": "8f4a2836"
-        }
+        },
+        "svgHash": "cc844c23"
       },
       "sv-grodig": {
         "slug": "sv-grodig",
@@ -537,7 +574,8 @@
           "700": "c1484ebd",
           "1500": "d3539302",
           "3000": "386643fd"
-        }
+        },
+        "svgHash": "4460f537"
       }
     }
   }

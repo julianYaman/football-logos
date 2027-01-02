@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "central-african-republic",
     "iso2": "CF",
@@ -19,7 +19,8 @@
           "700": "092c434b",
           "1500": "5b42b4af",
           "3000": "8902ea67"
-        }
+        },
+        "svgHash": "221f1c11"
       }
     },
     "clubs": {}

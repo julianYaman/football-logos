@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "slovakia",
     "iso2": "SK",
@@ -19,7 +19,8 @@
           "700": "a99a3f18",
           "1500": "14ba18d9",
           "3000": "d40a69c4"
-        }
+        },
+        "svgHash": "29be7a66"
       },
       "slovakia-national-team": {
         "slug": "slovakia-national-team",
@@ -48,7 +49,8 @@
           "700": "7d97e053",
           "1500": "ad1222f7",
           "3000": "df9ad9d4"
-        }
+        },
+        "svgHash": "be402479"
       },
       "komarno": {
         "slug": "komarno",
@@ -62,7 +64,8 @@
           "700": "8471d924",
           "1500": "2699a20f",
           "3000": "5ed830d5"
-        }
+        },
+        "svgHash": "500bbf45"
       },
       "kosice": {
         "slug": "kosice",
@@ -76,7 +79,8 @@
           "700": "1129ae56",
           "1500": "5a557f3d",
           "3000": "ad4567d2"
-        }
+        },
+        "svgHash": "affc4cf3"
       },
       "zemplin-michalovce": {
         "slug": "zemplin-michalovce",
@@ -90,7 +94,8 @@
           "700": "5911d7b1",
           "1500": "a0dfbe54",
           "3000": "6ddbcc92"
-        }
+        },
+        "svgHash": "8ba3aca7"
       },
       "podbrezova": {
         "slug": "podbrezova",
@@ -104,7 +109,8 @@
           "700": "df0ed50c",
           "1500": "0a15ed85",
           "3000": "fd5206ab"
-        }
+        },
+        "svgHash": "b53b3916"
       },
       "ruzomberok": {
         "slug": "ruzomberok",
@@ -118,7 +124,8 @@
           "700": "6c10c942",
           "1500": "6afbc797",
           "3000": "da00cda5"
-        }
+        },
+        "svgHash": "b619a2bf"
       },
       "s-bratislava": {
         "slug": "s-bratislava",
@@ -132,7 +139,8 @@
           "700": "2c8ce08e",
           "1500": "506a4949",
           "3000": "776d5c24"
-        }
+        },
+        "svgHash": "fc672688"
       },
       "skalica": {
         "slug": "skalica",
@@ -146,7 +154,8 @@
           "700": "f12bd1be",
           "1500": "ddbd66d8",
           "3000": "b1a7e9df"
-        }
+        },
+        "svgHash": "82288fba"
       },
       "spartak-trnava": {
         "slug": "spartak-trnava",
@@ -160,7 +169,8 @@
           "700": "f754f2ce",
           "1500": "3ebabb91",
           "3000": "d766a183"
-        }
+        },
+        "svgHash": "6e01e277"
       },
       "trencin": {
         "slug": "trencin",
@@ -174,7 +184,8 @@
           "700": "be2a8106",
           "1500": "ad5bfeb9",
           "3000": "8a3cbee6"
-        }
+        },
+        "svgHash": "70f5499e"
       },
       "zilina": {
         "slug": "zilina",
@@ -188,7 +199,8 @@
           "700": "e6b35831",
           "1500": "e7a3d866",
           "3000": "588a2eb0"
-        }
+        },
+        "svgHash": "f58ffce2"
       },
       "dukla-banska-bystrica": {
         "slug": "dukla-banska-bystrica",
@@ -202,7 +214,8 @@
           "700": "73a45fe3",
           "1500": "7084f6a9",
           "3000": "f2c9595c"
-        }
+        },
+        "svgHash": "76289080"
       },
       "nitra": {
         "slug": "nitra",
@@ -216,7 +229,8 @@
           "700": "904ea517",
           "1500": "a13975c0",
           "3000": "cd0e81c8"
-        }
+        },
+        "svgHash": "59c68579"
       },
       "pohronie": {
         "slug": "pohronie",
@@ -230,7 +244,8 @@
           "700": "ff5a2d7d",
           "1500": "4a471f5a",
           "3000": "aaac7a23"
-        }
+        },
+        "svgHash": "93df3574"
       },
       "puchov": {
         "slug": "puchov",
@@ -244,7 +259,8 @@
           "700": "dd6c4125",
           "1500": "0e30b25e",
           "3000": "8138848d"
-        }
+        },
+        "svgHash": "63531303"
       },
       "sered": {
         "slug": "sered",
@@ -258,7 +274,8 @@
           "700": "03ccb206",
           "1500": "7c4bb9c3",
           "3000": "0ac39ff0"
-        }
+        },
+        "svgHash": "50e31090"
       },
       "spartak-myjava": {
         "slug": "spartak-myjava",
@@ -272,7 +289,8 @@
           "700": "f281f043",
           "1500": "a081d4c5",
           "3000": "458921f6"
-        }
+        },
+        "svgHash": "f5ef9231"
       },
       "tatran": {
         "slug": "tatran",
@@ -286,7 +304,8 @@
           "700": "f5229cb4",
           "1500": "8083cfab",
           "3000": "a62a90ab"
-        }
+        },
+        "svgHash": "9123dbf0"
       },
       "zlate-moravce": {
         "slug": "zlate-moravce",
@@ -300,7 +319,8 @@
           "700": "07d17e79",
           "1500": "66c3057c",
           "3000": "d239d956"
-        }
+        },
+        "svgHash": "c23c1ebe"
       }
     }
   }

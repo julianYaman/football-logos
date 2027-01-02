@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "seychelles",
     "iso2": "SC",
@@ -19,7 +19,8 @@
           "700": "83d1a945",
           "1500": "17dd38b1",
           "3000": "f5ec75c8"
-        }
+        },
+        "svgHash": "bd8ea549"
       }
     },
     "clubs": {}

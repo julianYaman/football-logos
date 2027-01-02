@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "england",
     "iso2": "ENG",
@@ -19,7 +19,8 @@
           "700": "ee1e9b08",
           "1500": "4d68127f",
           "3000": "9d50dbcd"
-        }
+        },
+        "svgHash": "fab9e7d4"
       },
       "efl-championship": {
         "slug": "efl-championship",
@@ -33,7 +34,8 @@
           "700": "59bb7d97",
           "1500": "c50fa46f",
           "3000": "6a69d300"
-        }
+        },
+        "svgHash": "18944673"
       },
       "efl-league-one": {
         "slug": "efl-league-one",
@@ -46,7 +48,8 @@
           "700": "22db0245",
           "1500": "59c51464",
           "3000": "d74c91be"
-        }
+        },
+        "svgHash": "971c9ece"
       },
       "efl-league-two": {
         "slug": "efl-league-two",
@@ -59,7 +62,8 @@
           "700": "e37d5ec5",
           "1500": "3afec297",
           "3000": "54d0672f"
-        }
+        },
+        "svgHash": "70bd2f2f"
       },
       "national-league": {
         "slug": "national-league",
@@ -72,7 +76,8 @@
           "700": "5d22b0fd",
           "1500": "4def4935",
           "3000": "98051ab0"
-        }
+        },
+        "svgHash": "212031cc"
       },
       "national-league-north": {
         "slug": "national-league-north",
@@ -85,7 +90,8 @@
           "700": "c9dcd25e",
           "1500": "513080e3",
           "3000": "7e627535"
-        }
+        },
+        "svgHash": "ac1a0228"
       },
       "national-league-south": {
         "slug": "national-league-south",
@@ -98,7 +104,8 @@
           "700": "65e0806d",
           "1500": "cd299dac",
           "3000": "92a2a091"
-        }
+        },
+        "svgHash": "eff9dcad"
       },
       "isthmian-league": {
         "slug": "isthmian-league",
@@ -111,7 +118,8 @@
           "700": "b91ac402",
           "1500": "a027e5c1",
           "3000": "9eb424ed"
-        }
+        },
+        "svgHash": "74c2e255"
       },
       "northern-premier-league": {
         "slug": "northern-premier-league",
@@ -124,7 +132,8 @@
           "700": "100ec9d5",
           "1500": "af35a768",
           "3000": "579f9656"
-        }
+        },
+        "svgHash": "80512efb"
       },
       "southern-football-league-premier-south": {
         "slug": "southern-football-league-premier-south",
@@ -137,7 +146,8 @@
           "700": "24fc012a",
           "1500": "a24bbfc3",
           "3000": "7fb50043"
-        }
+        },
+        "svgHash": "ca3c9607"
       },
       "southern-football-league-premier-central": {
         "slug": "southern-football-league-premier-central",
@@ -150,7 +160,8 @@
           "700": "4dd67a3c",
           "1500": "2a9758e7",
           "3000": "278288cb"
-        }
+        },
+        "svgHash": "3709aaff"
       },
       "southern-football-league-division-one-central": {
         "slug": "southern-football-league-division-one-central",
@@ -163,12 +174,14 @@
           "700": "a74ab550",
           "1500": "a84312c0",
           "3000": "9bc4c4b8"
-        }
+        },
+        "svgHash": "9c32e151"
       },
       "england-national-team": {
         "slug": "england-national-team",
         "name": "England National Team",
-        "hash": "daba5ba0"
+        "hash": "daba5ba0",
+        "svgHash": "539ee868"
       },
       "english-football-league": {
         "slug": "english-football-league",
@@ -181,7 +194,8 @@
           "700": "d6efffe4",
           "1500": "9a9beb55",
           "3000": "90656430"
-        }
+        },
+        "svgHash": "c8135bfd"
       },
       "emirates-fa-cup": {
         "slug": "emirates-fa-cup",
@@ -194,7 +208,8 @@
           "700": "34212029",
           "1500": "59d820fb",
           "3000": "81681638"
-        }
+        },
+        "svgHash": "f9d04c2d"
       },
       "efl-cup": {
         "slug": "efl-cup",
@@ -207,7 +222,8 @@
           "700": "09d6ba91",
           "1500": "02ea7da4",
           "3000": "f29aa705"
-        }
+        },
+        "svgHash": "b9c1128c"
       },
       "fa-community-shield": {
         "slug": "fa-community-shield",
@@ -220,7 +236,8 @@
           "700": "6c1793a2",
           "1500": "8c01b463",
           "3000": "f1db289f"
-        }
+        },
+        "svgHash": "91ba37bf"
       },
       "efl-trophy": {
         "slug": "efl-trophy",
@@ -233,7 +250,8 @@
           "700": "b9ea66e8",
           "1500": "f6a5cea5",
           "3000": "a86be362"
-        }
+        },
+        "svgHash": "f36ec603"
       }
     },
     "clubs": {
@@ -249,7 +267,8 @@
           "700": "cfdaf053",
           "1500": "d4144b2a",
           "3000": "8677127c"
-        }
+        },
+        "svgHash": "941cd8b6"
       },
       "aston-villa": {
         "slug": "aston-villa",
@@ -263,7 +282,8 @@
           "700": "1c2803fb",
           "1500": "5265a6b0",
           "3000": "21bea872"
-        }
+        },
+        "svgHash": "3d9f2e1d"
       },
       "chelsea": {
         "slug": "chelsea",
@@ -277,7 +297,8 @@
           "700": "a22ea19b",
           "1500": "450170ff",
           "3000": "68d53d02"
-        }
+        },
+        "svgHash": "68512658"
       },
       "everton": {
         "slug": "everton",
@@ -291,7 +312,8 @@
           "700": "05c044b8",
           "1500": "61ae3574",
           "3000": "cdb8afdb"
-        }
+        },
+        "svgHash": "9a4c4a48"
       },
       "liverpool": {
         "slug": "liverpool",
@@ -305,7 +327,8 @@
           "700": "868c28cb",
           "1500": "d03fd250",
           "3000": "abccda5c"
-        }
+        },
+        "svgHash": "b130c6a1"
       },
       "manchester-city": {
         "slug": "manchester-city",
@@ -319,7 +342,8 @@
           "700": "73ad38e1",
           "1500": "8d2b6688",
           "3000": "580cf965"
-        }
+        },
+        "svgHash": "cc69fbbd"
       },
       "manchester-united": {
         "slug": "manchester-united",
@@ -333,19 +357,22 @@
           "700": "7e7044cd",
           "1500": "104c5aa9",
           "3000": "d2e20c7b"
-        }
+        },
+        "svgHash": "1102d912"
       },
       "newcastle": {
         "slug": "newcastle",
         "name": "Newcastle",
         "hash": "9d4dbaa7",
-        "league": "english-premier-league"
+        "league": "english-premier-league",
+        "svgHash": "1b9a6b3a"
       },
       "tottenham": {
         "slug": "tottenham",
         "name": "Tottenham",
         "hash": "e9f48315",
-        "league": "english-premier-league"
+        "league": "english-premier-league",
+        "svgHash": "0d6d888d"
       },
       "bournemouth": {
         "slug": "bournemouth",
@@ -359,7 +386,8 @@
           "700": "8709638a",
           "1500": "5d240278",
           "3000": "629ff9dd"
-        }
+        },
+        "svgHash": "9f20fbfa"
       },
       "brentford": {
         "slug": "brentford",
@@ -373,7 +401,8 @@
           "700": "378eed77",
           "1500": "b03197ef",
           "3000": "39774b51"
-        }
+        },
+        "svgHash": "15df433a"
       },
       "brighton": {
         "slug": "brighton",
@@ -387,13 +416,15 @@
           "700": "0b088155",
           "1500": "f54f0b50",
           "3000": "355242fd"
-        }
+        },
+        "svgHash": "15a3cedb"
       },
       "coventry-city": {
         "slug": "coventry-city",
         "name": "Coventry City",
         "hash": "7985d41e",
-        "league": "english-premier-league"
+        "league": "english-premier-league",
+        "svgHash": "a2b850bf"
       },
       "crystal-palace": {
         "slug": "crystal-palace",
@@ -407,7 +438,8 @@
           "700": "85debfe9",
           "1500": "e3552a3a",
           "3000": "c8888527"
-        }
+        },
+        "svgHash": "8b1d2077"
       },
       "fulham": {
         "slug": "fulham",
@@ -421,7 +453,8 @@
           "700": "328af448",
           "1500": "92113b10",
           "3000": "7d91de94"
-        }
+        },
+        "svgHash": "3f4dea97"
       },
       "hull-city": {
         "slug": "hull-city",
@@ -435,7 +468,8 @@
           "700": "ca756d94",
           "1500": "15626b30",
           "3000": "50453759"
-        }
+        },
+        "svgHash": "66235343"
       },
       "ipswich": {
         "slug": "ipswich",
@@ -449,7 +483,8 @@
           "700": "b79854fa",
           "1500": "1c5f7c35",
           "3000": "ef18df2a"
-        }
+        },
+        "svgHash": "8ec8087d"
       },
       "leeds-united": {
         "slug": "leeds-united",
@@ -463,7 +498,8 @@
           "700": "38e6a1e3",
           "1500": "7a40d61b",
           "3000": "1c719dc3"
-        }
+        },
+        "svgHash": "ea2e2c2c"
       },
       "nottingham-forest": {
         "slug": "nottingham-forest",
@@ -477,7 +513,8 @@
           "700": "0594f24a",
           "1500": "e15fcde1",
           "3000": "84fbc04b"
-        }
+        },
+        "svgHash": "88dccdb9"
       },
       "sunderland": {
         "slug": "sunderland",
@@ -491,7 +528,8 @@
           "700": "0bcaf622",
           "1500": "4cec0d39",
           "3000": "2cdb4f61"
-        }
+        },
+        "svgHash": "36ff1a44"
       },
       "west-ham": {
         "slug": "west-ham",
@@ -505,7 +543,8 @@
           "700": "f5e80dff",
           "1500": "f014677a",
           "3000": "bbd8419f"
-        }
+        },
+        "svgHash": "1719fd16"
       },
       "birmingham": {
         "slug": "birmingham",
@@ -519,7 +558,8 @@
           "700": "1a0c83ec",
           "1500": "a03d7341",
           "3000": "7c1d4bde"
-        }
+        },
+        "svgHash": "cb7b7733"
       },
       "blackburn-rovers": {
         "slug": "blackburn-rovers",
@@ -533,7 +573,8 @@
           "700": "dd1f6b6b",
           "1500": "9753d478",
           "3000": "ece2c86e"
-        }
+        },
+        "svgHash": "d7286a22"
       },
       "bolton": {
         "slug": "bolton",
@@ -547,7 +588,8 @@
           "700": "ef0a1fe7",
           "1500": "2b624032",
           "3000": "6b23b6f4"
-        }
+        },
+        "svgHash": "8d737b18"
       },
       "bristol-city": {
         "slug": "bristol-city",
@@ -561,7 +603,8 @@
           "700": "7c79175f",
           "1500": "5f7f1fd3",
           "3000": "0af9f4fc"
-        }
+        },
+        "svgHash": "2e413d46"
       },
       "burnley": {
         "slug": "burnley",
@@ -575,7 +618,8 @@
           "700": "2c75b6ce",
           "1500": "ca981a69",
           "3000": "d0f07780"
-        }
+        },
+        "svgHash": "9d491cad"
       },
       "cardiff-city": {
         "slug": "cardiff-city",
@@ -589,7 +633,8 @@
           "700": "651749dc",
           "1500": "3d5ebaba",
           "3000": "8ec171c3"
-        }
+        },
+        "svgHash": "4e5d2d59"
       },
       "charlton": {
         "slug": "charlton",
@@ -603,7 +648,8 @@
           "700": "84523257",
           "1500": "c049501b",
           "3000": "efb5f660"
-        }
+        },
+        "svgHash": "47761c03"
       },
       "derby-county": {
         "slug": "derby-county",
@@ -617,7 +663,8 @@
           "700": "707fb42c",
           "1500": "7b9e3833",
           "3000": "1f719ad0"
-        }
+        },
+        "svgHash": "36e2233e"
       },
       "lincoln-city": {
         "slug": "lincoln-city",
@@ -631,7 +678,8 @@
           "700": "7952f8a6",
           "1500": "e50a74a8",
           "3000": "2d206127"
-        }
+        },
+        "svgHash": "307ea7c8"
       },
       "middlesbrough": {
         "slug": "middlesbrough",
@@ -645,7 +693,8 @@
           "700": "8e803a82",
           "1500": "20488c14",
           "3000": "7a667d74"
-        }
+        },
+        "svgHash": "18295feb"
       },
       "millwall": {
         "slug": "millwall",
@@ -659,7 +708,8 @@
           "700": "b51d7c25",
           "1500": "247dc0c7",
           "3000": "83d0ca90"
-        }
+        },
+        "svgHash": "c34b0682"
       },
       "norwich-city": {
         "slug": "norwich-city",
@@ -673,7 +723,8 @@
           "700": "3191afbd",
           "1500": "c5752aff",
           "3000": "f8fd5a67"
-        }
+        },
+        "svgHash": "f7a3f5a2"
       },
       "portsmouth": {
         "slug": "portsmouth",
@@ -687,7 +738,8 @@
           "700": "c0660ba1",
           "1500": "641e57e5",
           "3000": "600e84b2"
-        }
+        },
+        "svgHash": "3b631549"
       },
       "preston-north-end": {
         "slug": "preston-north-end",
@@ -701,7 +753,8 @@
           "700": "a99f39c7",
           "1500": "652c04f0",
           "3000": "c553263f"
-        }
+        },
+        "svgHash": "a4751e0c"
       },
       "queens-park-rangers": {
         "slug": "queens-park-rangers",
@@ -715,7 +768,8 @@
           "700": "9d2d70b0",
           "1500": "4405eb83",
           "3000": "1ec3c691"
-        }
+        },
+        "svgHash": "92c64240"
       },
       "sheffield-united": {
         "slug": "sheffield-united",
@@ -729,7 +783,8 @@
           "700": "5f3c0f3a",
           "1500": "7adf8cd6",
           "3000": "c3cd57d8"
-        }
+        },
+        "svgHash": "c71f29f2"
       },
       "southampton": {
         "slug": "southampton",
@@ -743,7 +798,8 @@
           "700": "8661fcd8",
           "1500": "a461171e",
           "3000": "16f2b080"
-        }
+        },
+        "svgHash": "8edcde3d"
       },
       "stoke-city": {
         "slug": "stoke-city",
@@ -757,7 +813,8 @@
           "700": "4e291497",
           "1500": "049d00e1",
           "3000": "bcc8a174"
-        }
+        },
+        "svgHash": "a3ed962e"
       },
       "swansea-city": {
         "slug": "swansea-city",
@@ -771,7 +828,8 @@
           "700": "9faadb0e",
           "1500": "fff229fe",
           "3000": "6270b3f8"
-        }
+        },
+        "svgHash": "832309fa"
       },
       "watford": {
         "slug": "watford",
@@ -785,7 +843,8 @@
           "700": "3ad9e703",
           "1500": "25412912",
           "3000": "7f301811"
-        }
+        },
+        "svgHash": "a7601e46"
       },
       "west-bromwich-albion": {
         "slug": "west-bromwich-albion",
@@ -799,7 +858,8 @@
           "700": "239d8196",
           "1500": "929ac1c8",
           "3000": "f4d41f4c"
-        }
+        },
+        "svgHash": "3cadce38"
       },
       "wolves": {
         "slug": "wolves",
@@ -813,7 +873,8 @@
           "700": "11d21e73",
           "1500": "7d27a880",
           "3000": "277b13e0"
-        }
+        },
+        "svgHash": "bd899437"
       },
       "wrexham": {
         "slug": "wrexham",
@@ -827,13 +888,15 @@
           "700": "1bf80bbb",
           "1500": "eaf0e9de",
           "3000": "3869b383"
-        }
+        },
+        "svgHash": "5d24b07a"
       },
       "afc-wimbledon": {
         "slug": "afc-wimbledon",
         "name": "AFC Wimbledon",
         "hash": "a950c036",
-        "league": "efl-league-one"
+        "league": "efl-league-one",
+        "svgHash": "36223012"
       },
       "barnsley": {
         "slug": "barnsley",
@@ -847,7 +910,8 @@
           "700": "6998131b",
           "1500": "5db30d1c",
           "3000": "04d71199"
-        }
+        },
+        "svgHash": "6eda84fd"
       },
       "blackpool": {
         "slug": "blackpool",
@@ -861,13 +925,15 @@
           "700": "12b48b1e",
           "1500": "ff35a1f7",
           "3000": "820fd663"
-        }
+        },
+        "svgHash": "79384e4c"
       },
       "bradford": {
         "slug": "bradford",
         "name": "Bradford City",
         "hash": "3b81b49c",
-        "league": "efl-league-one"
+        "league": "efl-league-one",
+        "svgHash": "fcd79973"
       },
       "bromley": {
         "slug": "bromley",
@@ -881,7 +947,8 @@
           "700": "ced2dddc",
           "1500": "e4b6d3cd",
           "3000": "46f61765"
-        }
+        },
+        "svgHash": "e48c5d07"
       },
       "burton": {
         "slug": "burton",
@@ -895,7 +962,8 @@
           "700": "5049d89d",
           "1500": "1c17f44a",
           "3000": "b040af32"
-        }
+        },
+        "svgHash": "e3c24baa"
       },
       "cambridge-united": {
         "slug": "cambridge-united",
@@ -909,7 +977,8 @@
           "700": "5eec8b36",
           "1500": "76b7c19a",
           "3000": "fcdfd22c"
-        }
+        },
+        "svgHash": "9e179369"
       },
       "doncaster-rovers": {
         "slug": "doncaster-rovers",
@@ -923,7 +992,8 @@
           "700": "1274e1f7",
           "1500": "0767b318",
           "3000": "e41712e6"
-        }
+        },
+        "svgHash": "9459a983"
       },
       "huddersfield": {
         "slug": "huddersfield",
@@ -937,7 +1007,8 @@
           "700": "f923ac1c",
           "1500": "98494bf6",
           "3000": "fe12809e"
-        }
+        },
+        "svgHash": "12111ca9"
       },
       "leicester": {
         "slug": "leicester",
@@ -951,7 +1022,8 @@
           "700": "89779459",
           "1500": "56d11a8c",
           "3000": "69b192b9"
-        }
+        },
+        "svgHash": "e8a782c4"
       },
       "leyton-orient": {
         "slug": "leyton-orient",
@@ -965,7 +1037,8 @@
           "700": "2a1f421b",
           "1500": "7c3c5e15",
           "3000": "60ba5ffb"
-        }
+        },
+        "svgHash": "db53642a"
       },
       "luton-town": {
         "slug": "luton-town",
@@ -979,7 +1052,8 @@
           "700": "6c728045",
           "1500": "4004105f",
           "3000": "97d809f1"
-        }
+        },
+        "svgHash": "4cfc330e"
       },
       "mansfield": {
         "slug": "mansfield",
@@ -993,7 +1067,8 @@
           "700": "eccfc124",
           "1500": "97083cc4",
           "3000": "f88ca665"
-        }
+        },
+        "svgHash": "45a8dcbd"
       },
       "mk-dons": {
         "slug": "mk-dons",
@@ -1007,7 +1082,8 @@
           "700": "8b3ddd71",
           "1500": "db84d106",
           "3000": "0d1b598b"
-        }
+        },
+        "svgHash": "9cc089eb"
       },
       "notts-county": {
         "slug": "notts-county",
@@ -1021,7 +1097,8 @@
           "700": "d6850575",
           "1500": "c3714891",
           "3000": "9255d243"
-        }
+        },
+        "svgHash": "38324b28"
       },
       "oxford-united": {
         "slug": "oxford-united",
@@ -1035,7 +1112,8 @@
           "700": "37eaccc0",
           "1500": "5d3f4f3a",
           "3000": "5574d377"
-        }
+        },
+        "svgHash": "9a6e9502"
       },
       "peterborough": {
         "slug": "peterborough",
@@ -1049,7 +1127,8 @@
           "700": "01110ad5",
           "1500": "6501293d",
           "3000": "372b6323"
-        }
+        },
+        "svgHash": "f2b09f40"
       },
       "plymouth-argyle": {
         "slug": "plymouth-argyle",
@@ -1063,7 +1142,8 @@
           "700": "07c1d2ac",
           "1500": "79d2ba7c",
           "3000": "5f314c8d"
-        }
+        },
+        "svgHash": "10d6a79a"
       },
       "reading": {
         "slug": "reading",
@@ -1077,7 +1157,8 @@
           "700": "905092d0",
           "1500": "8957b8ae",
           "3000": "0b82a39e"
-        }
+        },
+        "svgHash": "d8b79236"
       },
       "sheffield-wednesday": {
         "slug": "sheffield-wednesday",
@@ -1091,7 +1172,8 @@
           "700": "efc49221",
           "1500": "6896e88a",
           "3000": "7dfb9a59"
-        }
+        },
+        "svgHash": "a025421a"
       },
       "stevenage": {
         "slug": "stevenage",
@@ -1105,7 +1187,8 @@
           "700": "d5c8b3c8",
           "1500": "5b1564e6",
           "3000": "41547234"
-        }
+        },
+        "svgHash": "38bae6e8"
       },
       "stockport-county": {
         "slug": "stockport-county",
@@ -1119,7 +1202,8 @@
           "700": "9b094327",
           "1500": "b0c130e9",
           "3000": "6d14c76d"
-        }
+        },
+        "svgHash": "62fce0de"
       },
       "wigan": {
         "slug": "wigan",
@@ -1133,7 +1217,8 @@
           "700": "497a406a",
           "1500": "1d98db08",
           "3000": "c8a4a4a1"
-        }
+        },
+        "svgHash": "3dc43380"
       },
       "wycombe": {
         "slug": "wycombe",
@@ -1147,7 +1232,8 @@
           "700": "dc49bcad",
           "1500": "bdfe92d4",
           "3000": "06017f43"
-        }
+        },
+        "svgHash": "e71fd0cf"
       },
       "accrington": {
         "slug": "accrington",
@@ -1161,7 +1247,8 @@
           "700": "e875991f",
           "1500": "cff6a51f",
           "3000": "419d983f"
-        }
+        },
+        "svgHash": "6718c0f7"
       },
       "barnet": {
         "slug": "barnet",
@@ -1175,7 +1262,8 @@
           "700": "24aa3224",
           "1500": "d5fb6167",
           "3000": "45b2d7d1"
-        }
+        },
+        "svgHash": "e485369b"
       },
       "bristol-rovers": {
         "slug": "bristol-rovers",
@@ -1189,7 +1277,8 @@
           "700": "5f0909a2",
           "1500": "4156ad57",
           "3000": "f710db8f"
-        }
+        },
+        "svgHash": "ac0df0cc"
       },
       "chesterfield": {
         "slug": "chesterfield",
@@ -1203,7 +1292,8 @@
           "700": "81b6937e",
           "1500": "448b446f",
           "3000": "2f63e24a"
-        }
+        },
+        "svgHash": "830a0647"
       },
       "cheltenham": {
         "slug": "cheltenham",
@@ -1217,7 +1307,8 @@
           "700": "a5db31bf",
           "1500": "cd73902d",
           "3000": "cbe900d1"
-        }
+        },
+        "svgHash": "efb155fe"
       },
       "colchester": {
         "slug": "colchester",
@@ -1231,7 +1322,8 @@
           "700": "3c39be93",
           "1500": "fe136fc6",
           "3000": "f7e3d203"
-        }
+        },
+        "svgHash": "520579cf"
       },
       "crawley-town": {
         "slug": "crawley-town",
@@ -1245,13 +1337,15 @@
           "700": "5cd6b2f0",
           "1500": "e7740ac3",
           "3000": "d963ed04"
-        }
+        },
+        "svgHash": "65a9a592"
       },
       "crewe": {
         "slug": "crewe",
         "name": "Crewe Alexandra",
         "hash": "fdea6f6a",
-        "league": "efl-league-two"
+        "league": "efl-league-two",
+        "svgHash": "78ee8d13"
       },
       "exeter": {
         "slug": "exeter",
@@ -1265,7 +1359,8 @@
           "700": "204aaa1d",
           "1500": "84ae55b7",
           "3000": "43cbb918"
-        }
+        },
+        "svgHash": "60dbb6ce"
       },
       "fleetwood-town": {
         "slug": "fleetwood-town",
@@ -1279,7 +1374,8 @@
           "700": "0979e97e",
           "1500": "97d77dfe",
           "3000": "7a2b95fc"
-        }
+        },
+        "svgHash": "faccea2f"
       },
       "gillingham": {
         "slug": "gillingham",
@@ -1293,7 +1389,8 @@
           "700": "ff00ff52",
           "1500": "0d29417f",
           "3000": "ab948f4f"
-        }
+        },
+        "svgHash": "0172c0f1"
       },
       "grimsby": {
         "slug": "grimsby",
@@ -1307,7 +1404,8 @@
           "700": "2b0e7bd1",
           "1500": "9cec61b7",
           "3000": "d07d2c8f"
-        }
+        },
+        "svgHash": "ff6d0464"
       },
       "newport": {
         "slug": "newport",
@@ -1321,7 +1419,8 @@
           "700": "fa6f7e56",
           "1500": "d682888c",
           "3000": "06ed2ada"
-        }
+        },
+        "svgHash": "73266e5c"
       },
       "northampton": {
         "slug": "northampton",
@@ -1335,7 +1434,8 @@
           "700": "f9fa9c96",
           "1500": "259ebb42",
           "3000": "fabd1bf1"
-        }
+        },
+        "svgHash": "4db2085c"
       },
       "oldham": {
         "slug": "oldham",
@@ -1349,7 +1449,8 @@
           "700": "2ed82911",
           "1500": "7e670fee",
           "3000": "c9c8aced"
-        }
+        },
+        "svgHash": "33550f29"
       },
       "port-vale": {
         "slug": "port-vale",
@@ -1363,7 +1464,8 @@
           "700": "627eb2f0",
           "1500": "5b88e9b4",
           "3000": "ce68ccc8"
-        }
+        },
+        "svgHash": "c28f28a5"
       },
       "rochdale": {
         "slug": "rochdale",
@@ -1377,7 +1479,8 @@
           "700": "067d797f",
           "1500": "83cc02da",
           "3000": "47a49f10"
-        }
+        },
+        "svgHash": "2ba9711d"
       },
       "rotherham": {
         "slug": "rotherham",
@@ -1391,7 +1494,8 @@
           "700": "5ecdf884",
           "1500": "795b1581",
           "3000": "8d735640"
-        }
+        },
+        "svgHash": "6f10d78b"
       },
       "salford-city": {
         "slug": "salford-city",
@@ -1405,7 +1509,8 @@
           "700": "36038209",
           "1500": "38e86bd0",
           "3000": "2a839b4c"
-        }
+        },
+        "svgHash": "c40b51c0"
       },
       "shrewsbury": {
         "slug": "shrewsbury",
@@ -1419,7 +1524,8 @@
           "700": "b46eea8b",
           "1500": "c89faf29",
           "3000": "1ea2fc9f"
-        }
+        },
+        "svgHash": "4f427748"
       },
       "swindon-town": {
         "slug": "swindon-town",
@@ -1433,7 +1539,8 @@
           "700": "d59c742b",
           "1500": "1f3b2d19",
           "3000": "dbe6f2b0"
-        }
+        },
+        "svgHash": "b8e3fdcc"
       },
       "tranmere": {
         "slug": "tranmere",
@@ -1447,7 +1554,8 @@
           "700": "fae8b954",
           "1500": "1430995f",
           "3000": "4aed1f96"
-        }
+        },
+        "svgHash": "00637b34"
       },
       "walsall": {
         "slug": "walsall",
@@ -1461,7 +1569,8 @@
           "700": "79f6ba28",
           "1500": "5de67d3c",
           "3000": "2d0e838b"
-        }
+        },
+        "svgHash": "78cc4f4e"
       },
       "york": {
         "slug": "york",
@@ -1475,7 +1584,8 @@
           "700": "6ed1b103",
           "1500": "fce74183",
           "3000": "efb306fd"
-        }
+        },
+        "svgHash": "551be9e0"
       },
       "afc-fylde": {
         "slug": "afc-fylde",
@@ -1489,7 +1599,8 @@
           "700": "f87f290d",
           "1500": "f77547f1",
           "3000": "693d9497"
-        }
+        },
+        "svgHash": "8e3328d7"
       },
       "aldershot-town": {
         "slug": "aldershot-town",
@@ -1503,7 +1614,8 @@
           "700": "bf4390f3",
           "1500": "cc2a03fe",
           "3000": "0ea57211"
-        }
+        },
+        "svgHash": "a879f2c7"
       },
       "altrincham": {
         "slug": "altrincham",
@@ -1517,7 +1629,8 @@
           "700": "95e2671f",
           "1500": "a416feb4",
           "3000": "aec7addc"
-        }
+        },
+        "svgHash": "74c7fbde"
       },
       "barrow": {
         "slug": "barrow",
@@ -1531,7 +1644,8 @@
           "700": "9793b7ad",
           "1500": "0da11950",
           "3000": "81d96362"
-        }
+        },
+        "svgHash": "99f4be8e"
       },
       "boreham-wood": {
         "slug": "boreham-wood",
@@ -1545,7 +1659,8 @@
           "700": "8f5b11ed",
           "1500": "d6ee8470",
           "3000": "58ba89a9"
-        }
+        },
+        "svgHash": "47c92ae3"
       },
       "boston-united": {
         "slug": "boston-united",
@@ -1559,7 +1674,8 @@
           "700": "fbd441fe",
           "1500": "a06e6005",
           "3000": "7d2e9368"
-        }
+        },
+        "svgHash": "9bc28b73"
       },
       "carlisle": {
         "slug": "carlisle",
@@ -1573,7 +1689,8 @@
           "700": "4a33a605",
           "1500": "74f47f41",
           "3000": "13315db1"
-        }
+        },
+        "svgHash": "f4370677"
       },
       "eastleigh": {
         "slug": "eastleigh",
@@ -1587,7 +1704,8 @@
           "700": "f9cf907b",
           "1500": "9a341587",
           "3000": "ecdeb9a6"
-        }
+        },
+        "svgHash": "cec17b8c"
       },
       "forest-green-rovers": {
         "slug": "forest-green-rovers",
@@ -1601,7 +1719,8 @@
           "700": "2e67367b",
           "1500": "a35ee97a",
           "3000": "32006fae"
-        }
+        },
+        "svgHash": "c99d7b21"
       },
       "gateshead": {
         "slug": "gateshead",
@@ -1615,7 +1734,8 @@
           "700": "01a01d97",
           "1500": "b51d0187",
           "3000": "eb0379e7"
-        }
+        },
+        "svgHash": "459c4a9d"
       },
       "halifax-town": {
         "slug": "halifax-town",
@@ -1629,7 +1749,8 @@
           "700": "84fbccab",
           "1500": "e86b84d1",
           "3000": "cdf4ff4f"
-        }
+        },
+        "svgHash": "3c54f040"
       },
       "harrogate-town": {
         "slug": "harrogate-town",
@@ -1643,7 +1764,8 @@
           "700": "42c28e5a",
           "1500": "979a86e0",
           "3000": "ebc74598"
-        }
+        },
+        "svgHash": "c0baaa09"
       },
       "hartlepool": {
         "slug": "hartlepool",
@@ -1657,7 +1779,8 @@
           "700": "b4cc3de9",
           "1500": "8bc98f93",
           "3000": "70d44252"
-        }
+        },
+        "svgHash": "ddfcc41a"
       },
       "scunthorpe": {
         "slug": "scunthorpe",
@@ -1671,7 +1794,8 @@
           "700": "ab3b2989",
           "1500": "6691d346",
           "3000": "89919ac8"
-        }
+        },
+        "svgHash": "166ea879"
       },
       "southend": {
         "slug": "southend",
@@ -1685,7 +1809,8 @@
           "700": "26fd493e",
           "1500": "02f1fd45",
           "3000": "5764d441"
-        }
+        },
+        "svgHash": "70121547"
       },
       "sutton-united": {
         "slug": "sutton-united",
@@ -1699,7 +1824,8 @@
           "700": "e961b61f",
           "1500": "726cd425",
           "3000": "d1e16e14"
-        }
+        },
+        "svgHash": "15f5b83d"
       },
       "solihull-moors": {
         "slug": "solihull-moors",
@@ -1713,7 +1839,8 @@
           "700": "4894bf89",
           "1500": "c083dd78",
           "3000": "c9d2040d"
-        }
+        },
+        "svgHash": "c34cf1c5"
       },
       "tamworth": {
         "slug": "tamworth",
@@ -1727,7 +1854,8 @@
           "700": "06503e56",
           "1500": "73ee89d7",
           "3000": "e65f3351"
-        }
+        },
+        "svgHash": "331dd04d"
       },
       "wealdstone": {
         "slug": "wealdstone",
@@ -1741,7 +1869,8 @@
           "700": "7f539cf8",
           "1500": "75688ab2",
           "3000": "5b87edf7"
-        }
+        },
+        "svgHash": "cbc41e15"
       },
       "woking": {
         "slug": "woking",
@@ -1755,7 +1884,8 @@
           "700": "96a2b76c",
           "1500": "0a96b3a5",
           "3000": "eb944c2a"
-        }
+        },
+        "svgHash": "07c1fdec"
       },
       "yeovil": {
         "slug": "yeovil",
@@ -1769,7 +1899,8 @@
           "700": "902984bb",
           "1500": "54e5e3a6",
           "3000": "cc163aee"
-        }
+        },
+        "svgHash": "a75627ce"
       },
       "kidderminster-harriers": {
         "slug": "kidderminster-harriers",
@@ -1783,7 +1914,8 @@
           "700": "4dad1132",
           "1500": "65eb1358",
           "3000": "f8e0f62c"
-        }
+        },
+        "svgHash": "446355dc"
       },
       "hornchurch": {
         "slug": "hornchurch",
@@ -1797,7 +1929,8 @@
           "700": "5ec6b175",
           "1500": "f0d28804",
           "3000": "f51d8779"
-        }
+        },
+        "svgHash": "19b5c32c"
       },
       "worthing": {
         "slug": "worthing",
@@ -1811,7 +1944,8 @@
           "700": "e8ecd8a8",
           "1500": "45e58eba",
           "3000": "afa9e52b"
-        }
+        },
+        "svgHash": "c6b0542c"
       },
       "afc-telford-united": {
         "slug": "afc-telford-united",
@@ -1825,7 +1959,8 @@
           "700": "0fa38b27",
           "1500": "259b58f5",
           "3000": "2c047662"
-        }
+        },
+        "svgHash": "82281f6c"
       },
       "brackley-town": {
         "slug": "brackley-town",
@@ -1839,7 +1974,8 @@
           "700": "a18d288c",
           "1500": "adcdd2e7",
           "3000": "e30ca4d9"
-        }
+        },
+        "svgHash": "a93e2c72"
       },
       "buxton": {
         "slug": "buxton",
@@ -1853,7 +1989,8 @@
           "700": "92a13f69",
           "1500": "cec14939",
           "3000": "e269e390"
-        }
+        },
+        "svgHash": "6b9eb023"
       },
       "chester-fc": {
         "slug": "chester-fc",
@@ -1867,7 +2004,8 @@
           "700": "ae3da3f4",
           "1500": "58573dd1",
           "3000": "6413b790"
-        }
+        },
+        "svgHash": "c29abc56"
       },
       "macclesfield": {
         "slug": "macclesfield",
@@ -1881,7 +2019,8 @@
           "700": "ee92f2db",
           "1500": "cd25c9d5",
           "3000": "9e4ff4d1"
-        }
+        },
+        "svgHash": "37fca3d4"
       },
       "morecambe": {
         "slug": "morecambe",
@@ -1895,7 +2034,8 @@
           "700": "1aca740d",
           "1500": "c55b6c7d",
           "3000": "be0aec7e"
-        }
+        },
+        "svgHash": "646990cf"
       },
       "spennymoor-town": {
         "slug": "spennymoor-town",
@@ -1909,7 +2049,8 @@
           "700": "9b2b40df",
           "1500": "0459b2ac",
           "3000": "ae7fce67"
-        }
+        },
+        "svgHash": "b77abcc0"
       },
       "south-shields": {
         "slug": "south-shields",
@@ -1923,7 +2064,8 @@
           "700": "02b4ecb1",
           "1500": "4d9f7cc3",
           "3000": "58892e18"
-        }
+        },
+        "svgHash": "fceb4c12"
       },
       "darlington": {
         "slug": "darlington",
@@ -1937,7 +2079,8 @@
           "700": "7b64843e",
           "1500": "857052fc",
           "3000": "194064f0"
-        }
+        },
+        "svgHash": "800df41a"
       },
       "radcliffe": {
         "slug": "radcliffe",
@@ -1951,7 +2094,8 @@
           "700": "504b93b2",
           "1500": "b8ef32dc",
           "3000": "d456c805"
-        }
+        },
+        "svgHash": "2312bba0"
       },
       "scarborough-athletic": {
         "slug": "scarborough-athletic",
@@ -1965,7 +2109,8 @@
           "700": "63b9bb92",
           "1500": "57c0ae8c",
           "3000": "1e70be2a"
-        }
+        },
+        "svgHash": "36796929"
       },
       "marine": {
         "slug": "marine",
@@ -1979,7 +2124,8 @@
           "700": "59bcd257",
           "1500": "7485af6b",
           "3000": "45fd1c1f"
-        }
+        },
+        "svgHash": "d2f86e99"
       },
       "chorley": {
         "slug": "chorley",
@@ -1993,7 +2139,8 @@
           "700": "ee9674e8",
           "1500": "511263c7",
           "3000": "69cc978c"
-        }
+        },
+        "svgHash": "6cc7422d"
       },
       "bedford-town": {
         "slug": "bedford-town",
@@ -2007,7 +2154,8 @@
           "700": "fcd90da8",
           "1500": "527209d5",
           "3000": "dd625cfa"
-        }
+        },
+        "svgHash": "da4097de"
       },
       "worksop-town": {
         "slug": "worksop-town",
@@ -2021,7 +2169,8 @@
           "700": "bc2cbcaf",
           "1500": "2ea952c7",
           "3000": "63000353"
-        }
+        },
+        "svgHash": "d0ac9004"
       },
       "southport": {
         "slug": "southport",
@@ -2035,7 +2184,8 @@
           "700": "1d0e587e",
           "1500": "ee598644",
           "3000": "324b231b"
-        }
+        },
+        "svgHash": "92c04059"
       },
       "kings-lynn-town": {
         "slug": "kings-lynn-town",
@@ -2049,7 +2199,8 @@
           "700": "e784e028",
           "1500": "6e30e371",
           "3000": "13e66584"
-        }
+        },
+        "svgHash": "be68e5ea"
       },
       "oxford-city": {
         "slug": "oxford-city",
@@ -2063,7 +2214,8 @@
           "700": "f003da7f",
           "1500": "0fe00a24",
           "3000": "ee127328"
-        }
+        },
+        "svgHash": "08753481"
       },
       "hereford-fc": {
         "slug": "hereford-fc",
@@ -2077,7 +2229,8 @@
           "700": "ee8d1259",
           "1500": "7694d8ce",
           "3000": "f4f13c9c"
-        }
+        },
+        "svgHash": "121c80d0"
       },
       "hednesford-town": {
         "slug": "hednesford-town",
@@ -2091,7 +2244,8 @@
           "700": "5e842185",
           "1500": "e15bfebb",
           "3000": "237cc9a1"
-        }
+        },
+        "svgHash": "47efeeb8"
       },
       "harborough-town": {
         "slug": "harborough-town",
@@ -2105,7 +2259,8 @@
           "700": "503aaa2f",
           "1500": "cb640a34",
           "3000": "8a09d793"
-        }
+        },
+        "svgHash": "04d296ad"
       },
       "hebburn-town": {
         "slug": "hebburn-town",
@@ -2119,7 +2274,8 @@
           "700": "c1239db0",
           "1500": "9cbfe348",
           "3000": "0bcb1919"
-        }
+        },
+        "svgHash": "d94adf87"
       },
       "spalding-united": {
         "slug": "spalding-united",
@@ -2133,7 +2289,8 @@
           "700": "3b14191f",
           "1500": "7a2d3f6a",
           "3000": "88f361f1"
-        }
+        },
+        "svgHash": "bbd9c2d2"
       },
       "afc-totton": {
         "slug": "afc-totton",
@@ -2147,7 +2304,8 @@
           "700": "b9fccd49",
           "1500": "1e848cab",
           "3000": "2b70d9d5"
-        }
+        },
+        "svgHash": "73e940b5"
       },
       "braintree-town": {
         "slug": "braintree-town",
@@ -2161,7 +2319,8 @@
           "700": "5dec23c9",
           "1500": "5b743f9b",
           "3000": "08bbd6ae"
-        }
+        },
+        "svgHash": "b52f9155"
       },
       "chelmsford-city": {
         "slug": "chelmsford-city",
@@ -2175,7 +2334,8 @@
           "700": "0d2b0665",
           "1500": "529e10ce",
           "3000": "3534e6fc"
-        }
+        },
+        "svgHash": "f710433f"
       },
       "chesham": {
         "slug": "chesham",
@@ -2189,7 +2349,8 @@
           "700": "72bb677e",
           "1500": "3afafe57",
           "3000": "29c81b39"
-        }
+        },
+        "svgHash": "b6ad7ace"
       },
       "dover-athletic": {
         "slug": "dover-athletic",
@@ -2203,7 +2364,8 @@
           "700": "f50dfc75",
           "1500": "e0a56659",
           "3000": "29c50a8a"
-        }
+        },
+        "svgHash": "e11394c4"
       },
       "ebbsfleet-united": {
         "slug": "ebbsfleet-united",
@@ -2217,7 +2379,8 @@
           "700": "59d85c0a",
           "1500": "229f162c",
           "3000": "c6bc8266"
-        }
+        },
+        "svgHash": "256b6070"
       },
       "hemel-hempstead-town": {
         "slug": "hemel-hempstead-town",
@@ -2231,7 +2394,8 @@
           "700": "17af5303",
           "1500": "2b931d86",
           "3000": "978f23fe"
-        }
+        },
+        "svgHash": "3ae07608"
       },
       "maidenhead": {
         "slug": "maidenhead",
@@ -2245,7 +2409,8 @@
           "700": "8a06b58b",
           "1500": "39723348",
           "3000": "0f2a2d02"
-        }
+        },
+        "svgHash": "d552aa5f"
       },
       "maidstone": {
         "slug": "maidstone",
@@ -2259,7 +2424,8 @@
           "700": "883e2307",
           "1500": "84004be6",
           "3000": "4f880044"
-        }
+        },
+        "svgHash": "70b49246"
       },
       "slough-town": {
         "slug": "slough-town",
@@ -2273,7 +2439,8 @@
           "700": "db2a1c7f",
           "1500": "1f29813a",
           "3000": "73650e34"
-        }
+        },
+        "svgHash": "ad8eef63"
       },
       "torquay-united": {
         "slug": "torquay-united",
@@ -2287,7 +2454,8 @@
           "700": "11e956a0",
           "1500": "7b9e1655",
           "3000": "7db2f2eb"
-        }
+        },
+        "svgHash": "cfa8e2ea"
       },
       "truro-city": {
         "slug": "truro-city",
@@ -2301,7 +2469,8 @@
           "700": "1852c429",
           "1500": "86ff6b62",
           "3000": "e20a5877"
-        }
+        },
+        "svgHash": "8435afe1"
       },
       "weston-super-mare": {
         "slug": "weston-super-mare",
@@ -2315,7 +2484,8 @@
           "700": "a934eeba",
           "1500": "b672fbdb",
           "3000": "f574415e"
-        }
+        },
+        "svgHash": "975d47a2"
       },
       "dorking-wanderers": {
         "slug": "dorking-wanderers",
@@ -2329,7 +2499,8 @@
           "700": "a22e8cd3",
           "1500": "841f5990",
           "3000": "67f7d04d"
-        }
+        },
+        "svgHash": "5c0941c8"
       },
       "horsham": {
         "slug": "horsham",
@@ -2343,7 +2514,8 @@
           "700": "9b65e53c",
           "1500": "a32455e1",
           "3000": "57c6409b"
-        }
+        },
+        "svgHash": "6509fc44"
       },
       "dagenham-and-redbridge": {
         "slug": "dagenham-and-redbridge",
@@ -2357,7 +2529,8 @@
           "700": "bc223c22",
           "1500": "e94e616a",
           "3000": "54319984"
-        }
+        },
+        "svgHash": "91686e04"
       },
       "tonbridge-angels": {
         "slug": "tonbridge-angels",
@@ -2371,7 +2544,8 @@
           "700": "5ef5e962",
           "1500": "af95cd15",
           "3000": "6528643a"
-        }
+        },
+        "svgHash": "c47fcfdc"
       },
       "salisbury": {
         "slug": "salisbury",
@@ -2385,7 +2559,8 @@
           "700": "199c8fd0",
           "1500": "be8b2011",
           "3000": "26f6480f"
-        }
+        },
+        "svgHash": "f9c21bee"
       },
       "hampton-and-richmond": {
         "slug": "hampton-and-richmond",
@@ -2399,7 +2574,8 @@
           "700": "f4a21583",
           "1500": "0eaa82fe",
           "3000": "40fd6d43"
-        }
+        },
+        "svgHash": "20529a96"
       },
       "farnborough": {
         "slug": "farnborough",
@@ -2413,7 +2589,8 @@
           "700": "8b3e04a6",
           "1500": "2b7399af",
           "3000": "7c967217"
-        }
+        },
+        "svgHash": "9fb229ec"
       },
       "billericay-town": {
         "slug": "billericay-town",
@@ -2427,7 +2604,8 @@
           "700": "b21ed9b0",
           "1500": "341db7b1",
           "3000": "90a2c949"
-        }
+        },
+        "svgHash": "7eead127"
       },
       "farnham-town": {
         "slug": "farnham-town",
@@ -2441,7 +2619,8 @@
           "700": "d575a2ef",
           "1500": "28e8d415",
           "3000": "f25d5275"
-        }
+        },
+        "svgHash": "96d1e7f1"
       },
       "folkestone-invicta": {
         "slug": "folkestone-invicta",
@@ -2455,7 +2634,8 @@
           "700": "e20b5640",
           "1500": "d8d8f1f8",
           "3000": "3d2afae8"
-        }
+        },
+        "svgHash": "d09d3597"
       },
       "walton-hersham": {
         "slug": "walton-hersham",
@@ -2469,7 +2649,8 @@
           "700": "b00d85f2",
           "1500": "198787a6",
           "3000": "db32e8f4"
-        }
+        },
+        "svgHash": "be7e5c4e"
       },
       "chatham-town": {
         "slug": "chatham-town",
@@ -2483,7 +2664,8 @@
           "700": "2074d67b",
           "1500": "872b55dd",
           "3000": "087df4df"
-        }
+        },
+        "svgHash": "79c00fbf"
       },
       "st-albans-city": {
         "slug": "st-albans-city",
@@ -2497,7 +2679,8 @@
           "700": "cedc7a97",
           "1500": "bfc3c25a",
           "3000": "bff6599b"
-        }
+        },
+        "svgHash": "92aa7e76"
       },
       "whitehawk": {
         "slug": "whitehawk",
@@ -2511,7 +2694,8 @@
           "700": "af025bc2",
           "1500": "61dd5407",
           "3000": "69e16dbf"
-        }
+        },
+        "svgHash": "c128efe8"
       },
       "enfield-town": {
         "slug": "enfield-town",
@@ -2525,7 +2709,8 @@
           "700": "bf8655a6",
           "1500": "782ab082",
           "3000": "720d6c54"
-        }
+        },
+        "svgHash": "01b57cd3"
       },
       "eastbourne-borough": {
         "slug": "eastbourne-borough",
@@ -2539,7 +2724,8 @@
           "700": "13e74129",
           "1500": "43c4e8fe",
           "3000": "d2f9e408"
-        }
+        },
+        "svgHash": "9dde2fd2"
       },
       "carshalton-athletic": {
         "slug": "carshalton-athletic",
@@ -2553,7 +2739,8 @@
           "700": "2a5ddd37",
           "1500": "233693ec",
           "3000": "4b5ed430"
-        }
+        },
+        "svgHash": "dd6ecefe"
       },
       "aveley": {
         "slug": "aveley",
@@ -2567,7 +2754,8 @@
           "700": "4d299ee3",
           "1500": "4f5e5036",
           "3000": "6c4e367d"
-        }
+        },
+        "svgHash": "798ac7e3"
       },
       "brentwood-town": {
         "slug": "brentwood-town",
@@ -2581,7 +2769,8 @@
           "700": "16d8146a",
           "1500": "45ebeb21",
           "3000": "f0aad23e"
-        }
+        },
+        "svgHash": "7263c76e"
       },
       "burgess-hill-town": {
         "slug": "burgess-hill-town",
@@ -2595,7 +2784,8 @@
           "700": "ec5cc3e1",
           "1500": "ba45e721",
           "3000": "dbb89076"
-        }
+        },
+        "svgHash": "7e0a36ad"
       },
       "cheshunt": {
         "slug": "cheshunt",
@@ -2609,7 +2799,8 @@
           "700": "8d2f354d",
           "1500": "bad46692",
           "3000": "5806c11b"
-        }
+        },
+        "svgHash": "5d42d63c"
       },
       "cray-wanderers": {
         "slug": "cray-wanderers",
@@ -2623,7 +2814,8 @@
           "700": "795fb818",
           "1500": "bee5fe53",
           "3000": "6f4ce15d"
-        }
+        },
+        "svgHash": "11051da7"
       },
       "dartford": {
         "slug": "dartford",
@@ -2637,7 +2829,8 @@
           "700": "2c33705c",
           "1500": "46e46610",
           "3000": "70f7dbc4"
-        }
+        },
+        "svgHash": "662efb9c"
       },
       "dulwich-hamlet": {
         "slug": "dulwich-hamlet",
@@ -2651,7 +2844,8 @@
           "700": "17d1898a",
           "1500": "e3a42a34",
           "3000": "b6d1a6f5"
-        }
+        },
+        "svgHash": "5818be66"
       },
       "leatherhead": {
         "slug": "leatherhead",
@@ -2665,7 +2859,8 @@
           "700": "1dabd760",
           "1500": "35a5ba01",
           "3000": "deae91d3"
-        }
+        },
+        "svgHash": "e01d64b9"
       },
       "lewes": {
         "slug": "lewes",
@@ -2679,7 +2874,8 @@
           "700": "a6272a3e",
           "1500": "989eada5",
           "3000": "201f26a4"
-        }
+        },
+        "svgHash": "d1907037"
       },
       "maldon-tiptree": {
         "slug": "maldon-tiptree",
@@ -2693,7 +2889,8 @@
           "700": "1f68ff8c",
           "1500": "23beb550",
           "3000": "e7fa8b37"
-        }
+        },
+        "svgHash": "978edec5"
       },
       "ramsgate": {
         "slug": "ramsgate",
@@ -2707,7 +2904,8 @@
           "700": "0efa1a18",
           "1500": "d329ce18",
           "3000": "3ff6adca"
-        }
+        },
+        "svgHash": "201fa8e5"
       },
       "stanway-rovers": {
         "slug": "stanway-rovers",
@@ -2721,7 +2919,8 @@
           "700": "f08d644b",
           "1500": "204cb3b0",
           "3000": "e699747c"
-        }
+        },
+        "svgHash": "94c1cb76"
       },
       "three-bridges": {
         "slug": "three-bridges",
@@ -2735,7 +2934,8 @@
           "700": "b65ad48f",
           "1500": "84546f3a",
           "3000": "f1e1ed0c"
-        }
+        },
+        "svgHash": "7fb18fd1"
       },
       "welling-united": {
         "slug": "welling-united",
@@ -2749,7 +2949,8 @@
           "700": "20678eb5",
           "1500": "a896033f",
           "3000": "976a470b"
-        }
+        },
+        "svgHash": "bf21c56b"
       },
       "afc-whyteleafe": {
         "slug": "afc-whyteleafe",
@@ -2763,7 +2964,8 @@
           "700": "d8786fa8",
           "1500": "bcead3ac",
           "3000": "023da23e"
-        }
+        },
+        "svgHash": "c32babb9"
       },
       "wingate-finchley": {
         "slug": "wingate-finchley",
@@ -2777,7 +2979,8 @@
           "700": "0e23d7bf",
           "1500": "85434d20",
           "3000": "12abf59a"
-        }
+        },
+        "svgHash": "60b417cb"
       },
       "bury": {
         "slug": "bury",
@@ -2791,7 +2994,8 @@
           "700": "8e323874",
           "1500": "82957fa5",
           "3000": "d23267be"
-        }
+        },
+        "svgHash": "ab47a0f0"
       },
       "gainsborough-trinity": {
         "slug": "gainsborough-trinity",
@@ -2805,7 +3009,8 @@
           "700": "1acd9f05",
           "1500": "f04bfb60",
           "3000": "9f0da066"
-        }
+        },
+        "svgHash": "8340584b"
       },
       "united-of-manchester": {
         "slug": "united-of-manchester",
@@ -2819,7 +3024,8 @@
           "700": "a2fb249f",
           "1500": "b7e3a985",
           "3000": "c0e815b9"
-        }
+        },
+        "svgHash": "29a1aca3"
       },
       "curzon-ashton": {
         "slug": "curzon-ashton",
@@ -2833,7 +3039,8 @@
           "700": "bdeab4ed",
           "1500": "a9741be6",
           "3000": "c5ca7c98"
-        }
+        },
+        "svgHash": "b4ff689f"
       },
       "alfreton-town": {
         "slug": "alfreton-town",
@@ -2847,7 +3054,8 @@
           "700": "65910471",
           "1500": "14fdc70a",
           "3000": "96a49745"
-        }
+        },
+        "svgHash": "02d7d3e2"
       },
       "ashton-united": {
         "slug": "ashton-united",
@@ -2861,7 +3069,8 @@
           "700": "e8d4c69b",
           "1500": "3c6d8030",
           "3000": "10a5266f"
-        }
+        },
+        "svgHash": "24ca372b"
       },
       "avro-fc": {
         "slug": "avro-fc",
@@ -2875,7 +3084,8 @@
           "700": "108612b4",
           "1500": "10d398d3",
           "3000": "5431d884"
-        }
+        },
+        "svgHash": "8c9b0242"
       },
       "bamber-bridge": {
         "slug": "bamber-bridge",
@@ -2889,7 +3099,8 @@
           "700": "b8c3f4df",
           "1500": "c051792b",
           "3000": "2f0cf168"
-        }
+        },
+        "svgHash": "84bfc704"
       },
       "cleethorpes-town": {
         "slug": "cleethorpes-town",
@@ -2903,7 +3114,8 @@
           "700": "9c1b02be",
           "1500": "6b83bf12",
           "3000": "42fad6a7"
-        }
+        },
+        "svgHash": "5d504029"
       },
       "emley-afc": {
         "slug": "emley-afc",
@@ -2917,7 +3129,8 @@
           "700": "e8f92fe2",
           "1500": "9ed242c8",
           "3000": "63331811"
-        }
+        },
+        "svgHash": "de483dda"
       },
       "guiseley-afc": {
         "slug": "guiseley-afc",
@@ -2931,7 +3144,8 @@
           "700": "6d5c23e1",
           "1500": "085eba73",
           "3000": "2855dfb1"
-        }
+        },
+        "svgHash": "944e0cc7"
       },
       "hyde-united": {
         "slug": "hyde-united",
@@ -2945,7 +3159,8 @@
           "700": "81734d6d",
           "1500": "893bca36",
           "3000": "e6a86f5d"
-        }
+        },
+        "svgHash": "bfa9b8e9"
       },
       "ilkeston-town": {
         "slug": "ilkeston-town",
@@ -2959,7 +3174,8 @@
           "700": "658aff7c",
           "1500": "411ce40e",
           "3000": "358ae8a5"
-        }
+        },
+        "svgHash": "0f9ea3ee"
       },
       "lancaster-city": {
         "slug": "lancaster-city",
@@ -2973,7 +3189,8 @@
           "700": "35ca3d03",
           "1500": "6846e745",
           "3000": "71563dc2"
-        }
+        },
+        "svgHash": "4c244ed9"
       },
       "leek-town": {
         "slug": "leek-town",
@@ -2987,7 +3204,8 @@
           "700": "1e69c8c1",
           "1500": "a67e8921",
           "3000": "75dfde4b"
-        }
+        },
+        "svgHash": "6a8ed7bb"
       },
       "quorn": {
         "slug": "quorn",
@@ -3001,7 +3219,8 @@
           "700": "77f55597",
           "1500": "4bb9949b",
           "3000": "3e9f91f1"
-        }
+        },
+        "svgHash": "70876369"
       },
       "redcar-athletic": {
         "slug": "redcar-athletic",
@@ -3015,7 +3234,8 @@
           "700": "f66d9126",
           "1500": "899eebc8",
           "3000": "e14468b4"
-        }
+        },
+        "svgHash": "56d2742f"
       },
       "stockton-town": {
         "slug": "stockton-town",
@@ -3029,7 +3249,8 @@
           "700": "02bdc43c",
           "1500": "947a73d4",
           "3000": "74cdc82e"
-        }
+        },
+        "svgHash": "2f0a8e20"
       },
       "warrington-rylands": {
         "slug": "warrington-rylands",
@@ -3043,7 +3264,8 @@
           "700": "b6fe153d",
           "1500": "2cb119e8",
           "3000": "f7553ebd"
-        }
+        },
+        "svgHash": "2cadb598"
       },
       "warrington-town": {
         "slug": "warrington-town",
@@ -3057,7 +3279,8 @@
           "700": "0104ba9d",
           "1500": "893c67ca",
           "3000": "e6470be5"
-        }
+        },
+        "svgHash": "54d1d18a"
       },
       "whitby-town": {
         "slug": "whitby-town",
@@ -3071,7 +3294,8 @@
           "700": "3821aa2e",
           "1500": "7a9c6fda",
           "3000": "154357fd"
-        }
+        },
+        "svgHash": "e7bb01d8"
       },
       "workington-afc": {
         "slug": "workington-afc",
@@ -3085,7 +3309,8 @@
           "700": "bc57a64f",
           "1500": "b832e04e",
           "3000": "5608f04e"
-        }
+        },
+        "svgHash": "c6db9f9c"
       },
       "bath-city": {
         "slug": "bath-city",
@@ -3099,7 +3324,8 @@
           "700": "83459e62",
           "1500": "047bfcb5",
           "3000": "1487fc65"
-        }
+        },
+        "svgHash": "9e571c62"
       },
       "chippenham-town": {
         "slug": "chippenham-town",
@@ -3113,7 +3339,8 @@
           "700": "bc6aeb41",
           "1500": "c1d5f94d",
           "3000": "3ce3658c"
-        }
+        },
+        "svgHash": "427b6202"
       },
       "sholing-fc": {
         "slug": "sholing-fc",
@@ -3127,7 +3354,8 @@
           "700": "74c71acd",
           "1500": "c76e3a52",
           "3000": "9dd4e239"
-        }
+        },
+        "svgHash": "edc59c81"
       },
       "frome-town": {
         "slug": "frome-town",
@@ -3141,7 +3369,8 @@
           "700": "acacd268",
           "1500": "55f19d84",
           "3000": "b37e0530"
-        }
+        },
+        "svgHash": "742dd08b"
       },
       "chertsey-town": {
         "slug": "chertsey-town",
@@ -3155,7 +3384,8 @@
           "700": "a77587d4",
           "1500": "6c8d6787",
           "3000": "5abf0342"
-        }
+        },
+        "svgHash": "0cbfee00"
       },
       "uxbridge": {
         "slug": "uxbridge",
@@ -3169,7 +3399,8 @@
           "700": "0fdb0fb5",
           "1500": "04ae4cbf",
           "3000": "9d52eaf3"
-        }
+        },
+        "svgHash": "f4866f44"
       },
       "hanworth-villa": {
         "slug": "hanworth-villa",
@@ -3183,7 +3414,8 @@
           "700": "adc33a3d",
           "1500": "6a98d3bf",
           "3000": "066e561f"
-        }
+        },
+        "svgHash": "fdeafaec"
       },
       "plymouth-parkway": {
         "slug": "plymouth-parkway",
@@ -3197,7 +3429,8 @@
           "700": "1791cae9",
           "1500": "8f7467b3",
           "3000": "cf8fbd6b"
-        }
+        },
+        "svgHash": "bd85989f"
       },
       "hanwell-town": {
         "slug": "hanwell-town",
@@ -3211,7 +3444,8 @@
           "700": "27cde4db",
           "1500": "5272860b",
           "3000": "fa90c9d3"
-        }
+        },
+        "svgHash": "4474b7b5"
       },
       "yate-town": {
         "slug": "yate-town",
@@ -3225,7 +3459,8 @@
           "700": "067ff3b5",
           "1500": "4cfdfe4d",
           "3000": "ff43c467"
-        }
+        },
+        "svgHash": "38ddd671"
       },
       "taunton-town": {
         "slug": "taunton-town",
@@ -3239,7 +3474,8 @@
           "700": "47627d07",
           "1500": "91109a26",
           "3000": "390ff368"
-        }
+        },
+        "svgHash": "bfbbd719"
       },
       "chichester-city": {
         "slug": "chichester-city",
@@ -3253,7 +3489,8 @@
           "700": "ffeb94c6",
           "1500": "c406b6a1",
           "3000": "3aa477c4"
-        }
+        },
+        "svgHash": "46e3b9d5"
       },
       "poole-town": {
         "slug": "poole-town",
@@ -3267,7 +3504,8 @@
           "700": "1302a219",
           "1500": "417414f6",
           "3000": "0fc2416b"
-        }
+        },
+        "svgHash": "9b315b27"
       },
       "berkhamsted": {
         "slug": "berkhamsted",
@@ -3281,7 +3519,8 @@
           "700": "de6ef170",
           "1500": "c636ae0e",
           "3000": "8ae7c87a"
-        }
+        },
+        "svgHash": "392d08cc"
       },
       "evesham-united": {
         "slug": "evesham-united",
@@ -3295,7 +3534,8 @@
           "700": "2872e1ce",
           "1500": "7a903859",
           "3000": "2d1207e1"
-        }
+        },
+        "svgHash": "fec41e47"
       },
       "bracknell-town": {
         "slug": "bracknell-town",
@@ -3309,7 +3549,8 @@
           "700": "8d375ffc",
           "1500": "f09a071a",
           "3000": "34994c12"
-        }
+        },
+        "svgHash": "a58df654"
       },
       "malvern-town": {
         "slug": "malvern-town",
@@ -3323,7 +3564,8 @@
           "700": "b4c47273",
           "1500": "ec977b96",
           "3000": "44ca2c65"
-        }
+        },
+        "svgHash": "f81d45ca"
       },
       "gloucester-city": {
         "slug": "gloucester-city",
@@ -3337,7 +3579,8 @@
           "700": "103bb79d",
           "1500": "a1ad07b3",
           "3000": "66626372"
-        }
+        },
+        "svgHash": "7627b6a6"
       },
       "gosport-borough": {
         "slug": "gosport-borough",
@@ -3351,7 +3594,8 @@
           "700": "78c62865",
           "1500": "ad122ebb",
           "3000": "c928e282"
-        }
+        },
+        "svgHash": "48ac0d12"
       },
       "basingstoke-town": {
         "slug": "basingstoke-town",
@@ -3365,7 +3609,8 @@
           "700": "3bd89fb2",
           "1500": "0713ff06",
           "3000": "9940b578"
-        }
+        },
+        "svgHash": "31237729"
       },
       "wimborne-town": {
         "slug": "wimborne-town",
@@ -3379,7 +3624,8 @@
           "700": "3c5f458c",
           "1500": "9d61ee14",
           "3000": "de6aadfc"
-        }
+        },
+        "svgHash": "12250949"
       },
       "havant-and-waterlooville": {
         "slug": "havant-and-waterlooville",
@@ -3393,7 +3639,8 @@
           "700": "b34cffd8",
           "1500": "47979a83",
           "3000": "db524302"
-        }
+        },
+        "svgHash": "dd03f24d"
       },
       "peterborough-sports": {
         "slug": "peterborough-sports",
@@ -3407,7 +3654,8 @@
           "700": "f5912002",
           "1500": "84e2b18d",
           "3000": "759f5a68"
-        }
+        },
+        "svgHash": "c697c2fe"
       },
       "leamington": {
         "slug": "leamington",
@@ -3421,7 +3669,8 @@
           "700": "ab90b227",
           "1500": "897d9456",
           "3000": "247115dc"
-        }
+        },
+        "svgHash": "86df1641"
       },
       "real-bedford": {
         "slug": "real-bedford",
@@ -3435,7 +3684,8 @@
           "700": "3e259c11",
           "1500": "2175ec81",
           "3000": "6752bd37"
-        }
+        },
+        "svgHash": "1fb0ea97"
       },
       "bury-town": {
         "slug": "bury-town",
@@ -3449,7 +3699,8 @@
           "700": "b219c6cf",
           "1500": "6d25b4e2",
           "3000": "f777b3f0"
-        }
+        },
+        "svgHash": "ff2e6b28"
       },
       "kettering-town": {
         "slug": "kettering-town",
@@ -3463,7 +3714,8 @@
           "700": "a15b1ebc",
           "1500": "02d5fd00",
           "3000": "367d11a7"
-        }
+        },
+        "svgHash": "fa9c59a9"
       },
       "alvechurch": {
         "slug": "alvechurch",
@@ -3477,7 +3729,8 @@
           "700": "09e77a34",
           "1500": "a1392961",
           "3000": "08051777"
-        }
+        },
+        "svgHash": "8ae65d81"
       },
       "stourbridge": {
         "slug": "stourbridge",
@@ -3491,7 +3744,8 @@
           "700": "181c19f2",
           "1500": "9988aab6",
           "3000": "7587ee2f"
-        }
+        },
+        "svgHash": "6afffea3"
       },
       "bromsgrove-sporting": {
         "slug": "bromsgrove-sporting",
@@ -3505,7 +3759,8 @@
           "700": "f17b7d20",
           "1500": "8712dfb1",
           "3000": "00c97a85"
-        }
+        },
+        "svgHash": "6b7baed6"
       },
       "rushall-olympic": {
         "slug": "rushall-olympic",
@@ -3519,7 +3774,8 @@
           "700": "5e0fbf36",
           "1500": "d95f3a27",
           "3000": "267f0975"
-        }
+        },
+        "svgHash": "442b9b60"
       },
       "anstey-nomads": {
         "slug": "anstey-nomads",
@@ -3533,7 +3789,8 @@
           "700": "ee410bd8",
           "1500": "d60daa7a",
           "3000": "2c95a209"
-        }
+        },
+        "svgHash": "45c0ffff"
       },
       "leighton-town": {
         "slug": "leighton-town",
@@ -3547,7 +3804,8 @@
           "700": "41e516ff",
           "1500": "3f40c881",
           "3000": "42d22a7c"
-        }
+        },
+        "svgHash": "dde7933e"
       },
       "leiston": {
         "slug": "leiston",
@@ -3561,7 +3819,8 @@
           "700": "23c0a7a6",
           "1500": "fccf2536",
           "3000": "5f04192d"
-        }
+        },
+        "svgHash": "f86fd188"
       },
       "racing-club-warwick": {
         "slug": "racing-club-warwick",
@@ -3575,7 +3834,8 @@
           "700": "d98c1d54",
           "1500": "351f2fb0",
           "3000": "d312ad91"
-        }
+        },
+        "svgHash": "202d538a"
       },
       "banbury-united": {
         "slug": "banbury-united",
@@ -3589,7 +3849,8 @@
           "700": "bc3e3b87",
           "1500": "30d12f2d",
           "3000": "18100ead"
-        }
+        },
+        "svgHash": "6ad151d1"
       },
       "redditch-united": {
         "slug": "redditch-united",
@@ -3603,7 +3864,8 @@
           "700": "e664665b",
           "1500": "8e7fd973",
           "3000": "fe63071a"
-        }
+        },
+        "svgHash": "34b606c6"
       },
       "halesowen-town": {
         "slug": "halesowen-town",
@@ -3617,7 +3879,8 @@
           "700": "043166e8",
           "1500": "7ec96a8f",
           "3000": "c6c7cd6d"
-        }
+        },
+        "svgHash": "90e65450"
       },
       "needham-market": {
         "slug": "needham-market",
@@ -3631,7 +3894,8 @@
           "700": "54ef974d",
           "1500": "63757b5b",
           "3000": "50537413"
-        }
+        },
+        "svgHash": "364533bd"
       },
       "stratford-town": {
         "slug": "stratford-town",
@@ -3645,7 +3909,8 @@
           "700": "a521e827",
           "1500": "57caf898",
           "3000": "4553ff39"
-        }
+        },
+        "svgHash": "4c66cb59"
       },
       "hitchin-town": {
         "slug": "hitchin-town",
@@ -3659,7 +3924,8 @@
           "700": "be0acaf8",
           "1500": "0d355de0",
           "3000": "ab71245d"
-        }
+        },
+        "svgHash": "88d92206"
       },
       "worcester-city": {
         "slug": "worcester-city",
@@ -3673,7 +3939,8 @@
           "700": "24a8004f",
           "1500": "4e28f4bf",
           "3000": "2eaa7c68"
-        }
+        },
+        "svgHash": "9ec6b069"
       },
       "bishops-stortford": {
         "slug": "bishops-stortford",
@@ -3687,7 +3954,8 @@
           "700": "127a0f7b",
           "1500": "6ad19262",
           "3000": "9915aa5e"
-        }
+        },
+        "svgHash": "d957c27d"
       },
       "stamford-afc": {
         "slug": "stamford-afc",
@@ -3701,7 +3969,8 @@
           "700": "940e7e37",
           "1500": "dc7a3876",
           "3000": "1215021b"
-        }
+        },
+        "svgHash": "af02e204"
       },
       "didcot-town": {
         "slug": "didcot-town",
@@ -3715,7 +3984,8 @@
           "700": "e279e4a3",
           "1500": "f21a92d7",
           "3000": "59ababdd"
-        }
+        },
+        "svgHash": "fcbcb904"
       },
       "biggleswade-fc": {
         "slug": "biggleswade-fc",
@@ -3729,7 +3999,8 @@
           "700": "b08d531c",
           "1500": "c0a97e4f",
           "3000": "4cec5d9a"
-        }
+        },
+        "svgHash": "27ce4c5e"
       },
       "hadley": {
         "slug": "hadley",
@@ -3743,7 +4014,8 @@
           "700": "074a9c83",
           "1500": "3a8c7a50",
           "3000": "88cfd3cf"
-        }
+        },
+        "svgHash": "fabf7dd6"
       },
       "hertford-town": {
         "slug": "hertford-town",
@@ -3757,7 +4029,8 @@
           "700": "410a7cc0",
           "1500": "e83ede37",
           "3000": "48979e1d"
-        }
+        },
+        "svgHash": "152bf809"
       },
       "royston-town": {
         "slug": "royston-town",
@@ -3771,7 +4044,8 @@
           "700": "12ad1201",
           "1500": "3ee58679",
           "3000": "b431ee38"
-        }
+        },
+        "svgHash": "b0fb34f5"
       },
       "stotfold": {
         "slug": "stotfold",
@@ -3785,7 +4059,8 @@
           "700": "375d08a8",
           "1500": "c8be283f",
           "3000": "775f6b09"
-        }
+        },
+        "svgHash": "ef5b9430"
       },
       "thame-united": {
         "slug": "thame-united",
@@ -3799,7 +4074,8 @@
           "700": "71c56b00",
           "1500": "3cc503d3",
           "3000": "be74ecbf"
-        }
+        },
+        "svgHash": "d0a94bb0"
       },
       "waltham-abbey": {
         "slug": "waltham-abbey",
@@ -3813,7 +4089,8 @@
           "700": "39fe320d",
           "1500": "27fef12a",
           "3000": "4bc50780"
-        }
+        },
+        "svgHash": "a5e16619"
       },
       "aylesbury-united": {
         "slug": "aylesbury-united",
@@ -3827,7 +4104,8 @@
           "700": "9c1423f9",
           "1500": "cb7ba437",
           "3000": "dd6cec5e"
-        }
+        },
+        "svgHash": "1aaf4313"
       },
       "barton-rovers": {
         "slug": "barton-rovers",
@@ -3841,7 +4119,8 @@
           "700": "4a659db4",
           "1500": "f6ae0e45",
           "3000": "e3ad8ed9"
-        }
+        },
+        "svgHash": "78b74811"
       },
       "beaconsfield-town": {
         "slug": "beaconsfield-town",
@@ -3855,7 +4134,8 @@
           "700": "cb1aab9a",
           "1500": "349654bb",
           "3000": "886d4434"
-        }
+        },
+        "svgHash": "04ca2f29"
       },
       "biggleswade-town": {
         "slug": "biggleswade-town",
@@ -3869,7 +4149,8 @@
           "700": "5e2b6c53",
           "1500": "7af1c283",
           "3000": "3b376522"
-        }
+        },
+        "svgHash": "b18e8b4b"
       },
       "flackwell-heath": {
         "slug": "flackwell-heath",
@@ -3883,7 +4164,8 @@
           "700": "3f129eba",
           "1500": "f4845a88",
           "3000": "2d612f08"
-        }
+        },
+        "svgHash": "4b1c9610"
       },
       "haringey-borough": {
         "slug": "haringey-borough",
@@ -3897,7 +4179,8 @@
           "700": "834467bc",
           "1500": "8f89332c",
           "3000": "bf4ee397"
-        }
+        },
+        "svgHash": "11b9e097"
       },
       "leverstock-green": {
         "slug": "leverstock-green",
@@ -3911,7 +4194,8 @@
           "700": "d62f2db7",
           "1500": "6851808a",
           "3000": "0e836cd6"
-        }
+        },
+        "svgHash": "22e5af3a"
       },
       "london-lions": {
         "slug": "london-lions",
@@ -3925,7 +4209,8 @@
           "700": "0c9909a4",
           "1500": "e5c15f8c",
           "3000": "e7799ac5"
-        }
+        },
+        "svgHash": "3f97438e"
       },
       "marlow": {
         "slug": "marlow",
@@ -3939,7 +4224,8 @@
           "700": "caf53246",
           "1500": "46ca6cce",
           "3000": "6c61fd19"
-        }
+        },
+        "svgHash": "fa93009f"
       },
       "milton-keynes-irish": {
         "slug": "milton-keynes-irish",
@@ -3953,7 +4239,8 @@
           "700": "682863b6",
           "1500": "f9ef1bc1",
           "3000": "35b12d7d"
-        }
+        },
+        "svgHash": "4c10480f"
       },
       "potters-bar-town": {
         "slug": "potters-bar-town",
@@ -3967,7 +4254,8 @@
           "700": "a0a32713",
           "1500": "bfe84571",
           "3000": "3de75734"
-        }
+        },
+        "svgHash": "02bdb2cc"
       },
       "ware": {
         "slug": "ware",
@@ -3981,7 +4269,8 @@
           "700": "cb5af7fb",
           "1500": "93a86106",
           "3000": "28c47c8f"
-        }
+        },
+        "svgHash": "c2e5597b"
       },
       "welwyn-garden-city": {
         "slug": "welwyn-garden-city",
@@ -3995,7 +4284,8 @@
           "700": "1f8e58bd",
           "1500": "4218c5ee",
           "3000": "9aa62afb"
-        }
+        },
+        "svgHash": "03573c77"
       },
       "winslow-united": {
         "slug": "winslow-united",
@@ -4009,7 +4299,8 @@
           "700": "51731c7b",
           "1500": "c570be3a",
           "3000": "bbdf96f5"
-        }
+        },
+        "svgHash": "addd2aed"
       },
       "barwell": {
         "slug": "barwell",
@@ -4023,7 +4314,8 @@
           "700": "e3f8781f",
           "1500": "f31037cc",
           "3000": "94d11dcc"
-        }
+        },
+        "svgHash": "720d3d5d"
       },
       "northwich-victoria": {
         "slug": "northwich-victoria",
@@ -4037,7 +4329,8 @@
           "700": "528f81d3",
           "1500": "ca9af28c",
           "3000": "4f661f54"
-        }
+        },
+        "svgHash": "4cde7ee6"
       },
       "afc-richmond": {
         "slug": "afc-richmond",
@@ -4051,7 +4344,8 @@
           "700": "979cf9bd",
           "1500": "a149c140",
           "3000": "e8347236"
-        }
+        },
+        "svgHash": "4d6c945f"
       },
       "hashtag-united": {
         "slug": "hashtag-united",
@@ -4065,7 +4359,8 @@
           "700": "5409e181",
           "1500": "f99adeb8",
           "3000": "d1580d8a"
-        }
+        },
+        "svgHash": "c6069e30"
       },
       "st-helens-town": {
         "slug": "st-helens-town",
@@ -4079,7 +4374,8 @@
           "700": "9948f584",
           "1500": "ecc0fb22",
           "3000": "253f955e"
-        }
+        },
+        "svgHash": "54689af9"
       },
       "fc-st-helens": {
         "slug": "fc-st-helens",
@@ -4093,7 +4389,8 @@
           "700": "2c88cf76",
           "1500": "a84f56c4",
           "3000": "88ba01bc"
-        }
+        },
+        "svgHash": "43c4d616"
       },
       "pilkington": {
         "slug": "pilkington",
@@ -4107,7 +4404,8 @@
           "700": "39604f5e",
           "1500": "e311e8a9",
           "3000": "67d29321"
-        }
+        },
+        "svgHash": "7dcedce8"
       },
       "diss-town": {
         "slug": "diss-town",
@@ -4121,7 +4419,8 @@
           "700": "e8dacaad",
           "1500": "0da31f9a",
           "3000": "36475efa"
-        }
+        },
+        "svgHash": "1d54c7ad"
       },
       "stansted-fc": {
         "slug": "stansted-fc",
@@ -4135,7 +4434,8 @@
           "700": "17e0992d",
           "1500": "a7fefbcf",
           "3000": "67b22ea6"
-        }
+        },
+        "svgHash": "bf35b9e0"
       },
       "romford-fc": {
         "slug": "romford-fc",
@@ -4149,7 +4449,8 @@
           "700": "a6302ec3",
           "1500": "eab90397",
           "3000": "c44f43e9"
-        }
+        },
+        "svgHash": "46c7014b"
       },
       "afc-stoneham": {
         "slug": "afc-stoneham",
@@ -4163,7 +4464,8 @@
           "700": "bbe984fa",
           "1500": "ede4051e",
           "3000": "bfdd1526"
-        }
+        },
+        "svgHash": "752a60c2"
       },
       "whitley-bay-fc": {
         "slug": "whitley-bay-fc",
@@ -4177,7 +4479,8 @@
           "700": "e5d4291c",
           "1500": "5a5311cf",
           "3000": "a66cf02e"
-        }
+        },
+        "svgHash": "4bce5979"
       },
       "ascot-united-fc": {
         "slug": "ascot-united-fc",
@@ -4191,7 +4494,8 @@
           "700": "fe6103a0",
           "1500": "71f84055",
           "3000": "990ae273"
-        }
+        },
+        "svgHash": "defd3eca"
       },
       "shaftesbury-fc": {
         "slug": "shaftesbury-fc",
@@ -4205,7 +4509,8 @@
           "700": "13f5f6bb",
           "1500": "814ef589",
           "3000": "9cafcbbc"
-        }
+        },
+        "svgHash": "d944c2c9"
       },
       "abbey-rangers": {
         "slug": "abbey-rangers",
@@ -4219,7 +4524,8 @@
           "700": "03fc99e5",
           "1500": "5f7c56e6",
           "3000": "055f87af"
-        }
+        },
+        "svgHash": "4e440034"
       },
       "afc-sudbury": {
         "slug": "afc-sudbury",
@@ -4233,7 +4539,8 @@
           "700": "81c03d92",
           "1500": "4ffb2160",
           "3000": "f1faaf6f"
-        }
+        },
+        "svgHash": "126d740f"
       },
       "ashford-town-middlesex": {
         "slug": "ashford-town-middlesex",
@@ -4247,7 +4554,8 @@
           "700": "4ae1080e",
           "1500": "853162f0",
           "3000": "29c976ab"
-        }
+        },
+        "svgHash": "3685d0dd"
       },
       "barton-town": {
         "slug": "barton-town",
@@ -4261,7 +4569,8 @@
           "700": "7263308b",
           "1500": "a7bba5b7",
           "3000": "8361fc5a"
-        }
+        },
+        "svgHash": "7a53483c"
       },
       "bewdley-town": {
         "slug": "bewdley-town",
@@ -4275,7 +4584,8 @@
           "700": "6ff5068b",
           "1500": "785e46ed",
           "3000": "7abfe5f9"
-        }
+        },
+        "svgHash": "57d3c13d"
       },
       "blyth-spartans": {
         "slug": "blyth-spartans",
@@ -4289,7 +4599,8 @@
           "700": "97a79da0",
           "1500": "a0f0a0bf",
           "3000": "5e8ce7cb"
-        }
+        },
+        "svgHash": "8d201001"
       },
       "brighouse-town": {
         "slug": "brighouse-town",
@@ -4303,7 +4614,8 @@
           "700": "9faa99a9",
           "1500": "e8c485c6",
           "3000": "5c2e7a90"
-        }
+        },
+        "svgHash": "24900777"
       },
       "canvey-island": {
         "slug": "canvey-island",
@@ -4317,7 +4629,8 @@
           "700": "4474c0ef",
           "1500": "7476fc29",
           "3000": "fb559fb5"
-        }
+        },
+        "svgHash": "6ef1f110"
       },
       "carlton-town": {
         "slug": "carlton-town",
@@ -4331,7 +4644,8 @@
           "700": "34c2ccf4",
           "1500": "12ab4811",
           "3000": "61802eb0"
-        }
+        },
+        "svgHash": "7a58eb54"
       },
       "chipstead": {
         "slug": "chipstead",
@@ -4345,7 +4659,8 @@
           "700": "6293cffc",
           "1500": "b921e2c7",
           "3000": "bf3adb55"
-        }
+        },
+        "svgHash": "f36f936d"
       },
       "cockfosters": {
         "slug": "cockfosters",
@@ -4359,7 +4674,8 @@
           "700": "12c68248",
           "1500": "914420fa",
           "3000": "2bf3744a"
-        }
+        },
+        "svgHash": "c83b0d01"
       },
       "coggeshall-town": {
         "slug": "coggeshall-town",
@@ -4373,7 +4689,8 @@
           "700": "6721c0b8",
           "1500": "7dd4bbff",
           "3000": "a5586964"
-        }
+        },
+        "svgHash": "3d54daf2"
       },
       "concord-rangers": {
         "slug": "concord-rangers",
@@ -4387,7 +4704,8 @@
           "700": "320bcbc4",
           "1500": "6be5aace",
           "3000": "8bc17b80"
-        }
+        },
+        "svgHash": "602fb914"
       },
       "cray-valley-paper-mills": {
         "slug": "cray-valley-paper-mills",
@@ -4401,7 +4719,8 @@
           "700": "d1e9d6de",
           "1500": "e97ab538",
           "3000": "f2b0b87a"
-        }
+        },
+        "svgHash": "9dd68768"
       },
       "crowborough-athletic": {
         "slug": "crowborough-athletic",
@@ -4415,7 +4734,8 @@
           "700": "035d212e",
           "1500": "db718e7a",
           "3000": "4304e7ab"
-        }
+        },
+        "svgHash": "a5941b49"
       },
       "east-grinstead-town": {
         "slug": "east-grinstead-town",
@@ -4429,7 +4749,8 @@
           "700": "aaea7d0c",
           "1500": "914292cc",
           "3000": "a598555d"
-        }
+        },
+        "svgHash": "be8f06a7"
       },
       "erith-and-belvedere": {
         "slug": "erith-and-belvedere",
@@ -4443,7 +4764,8 @@
           "700": "bf7520ea",
           "1500": "8e4b66b2",
           "3000": "faaf1814"
-        }
+        },
+        "svgHash": "3d3ffcfc"
       },
       "exeter-city-women": {
         "slug": "exeter-city-women",
@@ -4463,7 +4785,8 @@
           "700": "abb6d39d",
           "1500": "9b02c5f1",
           "3000": "1a342462"
-        }
+        },
+        "svgHash": "445efc2d"
       },
       "frickley-athletic": {
         "slug": "frickley-athletic",
@@ -4477,7 +4800,8 @@
           "700": "ef83b9ed",
           "1500": "bcfc3a6e",
           "3000": "beab7114"
-        }
+        },
+        "svgHash": "54aba74e"
       },
       "grimsby-borough": {
         "slug": "grimsby-borough",
@@ -4491,7 +4815,8 @@
           "700": "27dfadf2",
           "1500": "a07c498e",
           "3000": "d2328bc8"
-        }
+        },
+        "svgHash": "6ce1adb5"
       },
       "harlow-town": {
         "slug": "harlow-town",
@@ -4505,7 +4830,8 @@
           "700": "0b110e4a",
           "1500": "56d9be50",
           "3000": "e182a0c3"
-        }
+        },
+        "svgHash": "9c148000"
       },
       "hassocks": {
         "slug": "hassocks",
@@ -4519,7 +4845,8 @@
           "700": "0e3d8873",
           "1500": "f0413e30",
           "3000": "11fdd00d"
-        }
+        },
+        "svgHash": "d3d0d498"
       },
       "hayes-and-yeading-united": {
         "slug": "hayes-and-yeading-united",
@@ -4533,7 +4860,8 @@
           "700": "7f29702d",
           "1500": "5e18e3a4",
           "3000": "11e51d8c"
-        }
+        },
+        "svgHash": "d86b3ccb"
       },
       "herne-bay": {
         "slug": "herne-bay",
@@ -4547,7 +4875,8 @@
           "700": "9c079e86",
           "1500": "531b7f63",
           "3000": "646e385c"
-        }
+        },
+        "svgHash": "f36fce91"
       },
       "heybridge-swifts": {
         "slug": "heybridge-swifts",
@@ -4561,7 +4890,8 @@
           "700": "16dabd3b",
           "1500": "64a42fcf",
           "3000": "6323a9c4"
-        }
+        },
+        "svgHash": "1c9549a5"
       },
       "highgate-united": {
         "slug": "highgate-united",
@@ -4575,7 +4905,8 @@
           "700": "06c167e5",
           "1500": "e77567f1",
           "3000": "951aedf3"
-        }
+        },
+        "svgHash": "f3df6b46"
       },
       "hinckley-afc": {
         "slug": "hinckley-afc",
@@ -4589,7 +4920,8 @@
           "700": "e09d09d6",
           "1500": "8549723c",
           "3000": "b38bd49d"
-        }
+        },
+        "svgHash": "92c4f357"
       },
       "hucknall-town": {
         "slug": "hucknall-town",
@@ -4603,7 +4935,8 @@
           "700": "fdb7eecd",
           "1500": "e1ebe7cb",
           "3000": "141189b9"
-        }
+        },
+        "svgHash": "63216fb6"
       },
       "ilford": {
         "slug": "ilford",
@@ -4617,7 +4950,8 @@
           "700": "6455e187",
           "1500": "87814d1c",
           "3000": "e377b125"
-        }
+        },
+        "svgHash": "7df1724e"
       },
       "kidsgrove-athletic": {
         "slug": "kidsgrove-athletic",
@@ -4631,7 +4965,8 @@
           "700": "3f1b75e2",
           "1500": "f96567e5",
           "3000": "f1002d63"
-        }
+        },
+        "svgHash": "2caecf4a"
       },
       "liversedge": {
         "slug": "liversedge",
@@ -4645,7 +4980,8 @@
           "700": "c20f5dbe",
           "1500": "e0915457",
           "3000": "2261c1fa"
-        }
+        },
+        "svgHash": "a89ac3bb"
       },
       "london-city-lionesses": {
         "slug": "london-city-lionesses",
@@ -4659,7 +4995,8 @@
           "700": "a4b32d15",
           "1500": "cc6239cf",
           "3000": "4110d20b"
-        }
+        },
+        "svgHash": "056de767"
       },
       "margate": {
         "slug": "margate",
@@ -4673,7 +5010,8 @@
           "700": "31dff07a",
           "1500": "41bc8f66",
           "3000": "5462f78b"
-        }
+        },
+        "svgHash": "7b33073f"
       },
       "matlock-town": {
         "slug": "matlock-town",
@@ -4687,7 +5025,8 @@
           "700": "cd7c8297",
           "1500": "7adf2bd8",
           "3000": "c352538b"
-        }
+        },
+        "svgHash": "2fc652b4"
       },
       "molesey": {
         "slug": "molesey",
@@ -4701,7 +5040,8 @@
           "700": "f6067d75",
           "1500": "eb2f955d",
           "3000": "c811fd31"
-        }
+        },
+        "svgHash": "abd3569e"
       },
       "mousehole": {
         "slug": "mousehole",
@@ -4715,7 +5055,8 @@
           "700": "2c2bb3b4",
           "1500": "32e8a3a3",
           "3000": "8ff82414"
-        }
+        },
+        "svgHash": "fdddd082"
       },
       "newhaven": {
         "slug": "newhaven",
@@ -4729,7 +5070,8 @@
           "700": "bc572e11",
           "1500": "e07eead5",
           "3000": "9159b22e"
-        }
+        },
+        "svgHash": "5981e8b6"
       },
       "newton-aycliffe": {
         "slug": "newton-aycliffe",
@@ -4743,7 +5085,8 @@
           "700": "2d727828",
           "1500": "fa8a34d5",
           "3000": "f23f540d"
-        }
+        },
+        "svgHash": "8050983e"
       },
       "northampton-on-chenecks": {
         "slug": "northampton-on-chenecks",
@@ -4757,7 +5100,8 @@
           "700": "4bd36d9f",
           "1500": "1a5d0a29",
           "3000": "fefd8b5f"
-        }
+        },
+        "svgHash": "65d384ea"
       },
       "okehampton-argyle": {
         "slug": "okehampton-argyle",
@@ -4771,7 +5115,8 @@
           "700": "950aea7c",
           "1500": "6a2fed1b",
           "3000": "f797ffdd"
-        }
+        },
+        "svgHash": "f31b537a"
       },
       "ossett-united": {
         "slug": "ossett-united",
@@ -4785,7 +5130,8 @@
           "700": "2b9c2a93",
           "1500": "c9f74100",
           "3000": "4e9d16ee"
-        }
+        },
+        "svgHash": "2a2d88b6"
       },
       "paulton-rovers": {
         "slug": "paulton-rovers",
@@ -4799,7 +5145,8 @@
           "700": "6b975a17",
           "1500": "d3c82e89",
           "3000": "f48ae897"
-        }
+        },
+        "svgHash": "26e2bdf0"
       },
       "peacehaven-and-telscombe": {
         "slug": "peacehaven-and-telscombe",
@@ -4813,7 +5160,8 @@
           "700": "16966e1a",
           "1500": "02780a28",
           "3000": "2986faa8"
-        }
+        },
+        "svgHash": "1262bce7"
       },
       "pickering-town": {
         "slug": "pickering-town",
@@ -4827,7 +5175,8 @@
           "700": "d4f94df2",
           "1500": "5e6b912f",
           "3000": "237d6b91"
-        }
+        },
+        "svgHash": "c6aa2eef"
       },
       "royal-wootton-bassett-town": {
         "slug": "royal-wootton-bassett-town",
@@ -4841,7 +5190,8 @@
           "700": "93b441fc",
           "1500": "1af0af22",
           "3000": "cf279db7"
-        }
+        },
+        "svgHash": "237f2256"
       },
       "rugby-town": {
         "slug": "rugby-town",
@@ -4855,7 +5205,8 @@
           "700": "909de222",
           "1500": "e84e8936",
           "3000": "81bd0f31"
-        }
+        },
+        "svgHash": "9a650d45"
       },
       "sittingbourne": {
         "slug": "sittingbourne",
@@ -4869,7 +5220,8 @@
           "700": "17784b05",
           "1500": "dfd02ac4",
           "3000": "8b5dda8a"
-        }
+        },
+        "svgHash": "33650550"
       },
       "southall": {
         "slug": "southall",
@@ -4883,7 +5235,8 @@
           "700": "73a0acef",
           "1500": "1e49d2ac",
           "3000": "19747da3"
-        }
+        },
+        "svgHash": "748ff609"
       },
       "st-ives-town": {
         "slug": "st-ives-town",
@@ -4897,7 +5250,8 @@
           "700": "edadf16d",
           "1500": "14b1c5e1",
           "3000": "2e714071"
-        }
+        },
+        "svgHash": "1a2ae306"
       },
       "stocksbridge-park-steels": {
         "slug": "stocksbridge-park-steels",
@@ -4911,7 +5265,8 @@
           "700": "8fb82961",
           "1500": "e2c60cfa",
           "3000": "3693a22e"
-        }
+        },
+        "svgHash": "81ca90d9"
       },
       "sutton-coldfield-town": {
         "slug": "sutton-coldfield-town",
@@ -4925,7 +5280,8 @@
           "700": "48fc3d33",
           "1500": "eec43f16",
           "3000": "b74c1af2"
-        }
+        },
+        "svgHash": "0717265b"
       },
       "westbury-united": {
         "slug": "westbury-united",
@@ -4939,7 +5295,8 @@
           "700": "674de5b8",
           "1500": "39b19157",
           "3000": "15db5cad"
-        }
+        },
+        "svgHash": "cbe4b038"
       },
       "whitstable-town": {
         "slug": "whitstable-town",
@@ -4953,7 +5310,8 @@
           "700": "06d3b893",
           "1500": "87452748",
           "3000": "657f78b4"
-        }
+        },
+        "svgHash": "ba7074f4"
       },
       "willand-rovers": {
         "slug": "willand-rovers",
@@ -4967,7 +5325,8 @@
           "700": "2dc54f37",
           "1500": "43cba098",
           "3000": "95733aa3"
-        }
+        },
+        "svgHash": "3ff35108"
       },
       "witham-town": {
         "slug": "witham-town",
@@ -4981,7 +5340,8 @@
           "700": "2a796284",
           "1500": "27f9889d",
           "3000": "2ff697aa"
-        }
+        },
+        "svgHash": "feba9d44"
       },
       "woodford-town": {
         "slug": "woodford-town",
@@ -4995,7 +5355,8 @@
           "700": "c0625bf6",
           "1500": "25336b6f",
           "3000": "0af50e0b"
-        }
+        },
+        "svgHash": "b422606d"
       },
       "fleet-town": {
         "slug": "fleet-town",
@@ -5009,7 +5370,8 @@
           "700": "50a0ded3",
           "1500": "1c31c319",
           "3000": "f94e57b3"
-        }
+        },
+        "svgHash": "1d0e7cbd"
       },
       "bishop-auckland": {
         "slug": "bishop-auckland",
@@ -5023,7 +5385,8 @@
           "700": "5971c0d9",
           "1500": "f0a2878d",
           "3000": "aea8dae9"
-        }
+        },
+        "svgHash": "c55aa9df"
       },
       "wimbledon-fc": {
         "slug": "wimbledon-fc",
@@ -5037,7 +5400,8 @@
           "700": "b48c7a3e",
           "1500": "f8fd6ba9",
           "3000": "be19f41e"
-        }
+        },
+        "svgHash": "412ebf37"
       },
       "stafford-rangers": {
         "slug": "stafford-rangers",
@@ -5051,7 +5415,8 @@
           "700": "cb1c7c70",
           "1500": "fd471e84",
           "3000": "b24a514f"
-        }
+        },
+        "svgHash": "9a4a6f05"
       }
     }
   }

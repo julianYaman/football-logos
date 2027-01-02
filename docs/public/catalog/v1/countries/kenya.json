@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "kenya",
     "iso2": "KE",
@@ -19,7 +19,8 @@
           "700": "fd346d13",
           "1500": "6d9d1d7d",
           "3000": "baf63bdd"
-        }
+        },
+        "svgHash": "1fe18eb2"
       }
     },
     "clubs": {
@@ -35,7 +36,8 @@
           "700": "863e24f1",
           "1500": "bb0bf276",
           "3000": "adc2214b"
-        }
+        },
+        "svgHash": "633b01cd"
       },
       "afc-leopards": {
         "slug": "afc-leopards",
@@ -49,7 +51,8 @@
           "700": "ff7715d6",
           "1500": "48850bfb",
           "3000": "04dcab8c"
-        }
+        },
+        "svgHash": "32a77ea0"
       }
     }
   }

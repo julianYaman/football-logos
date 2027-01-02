@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "bulgaria",
     "iso2": "BG",
@@ -19,7 +19,8 @@
           "700": "ab260f73",
           "1500": "75fd5f44",
           "3000": "29081ffa"
-        }
+        },
+        "svgHash": "3f91c0a4"
       },
       "bulgaria-national-team": {
         "slug": "bulgaria-national-team",
@@ -32,7 +33,8 @@
           "700": "ca389292",
           "1500": "09378956",
           "3000": "b1f724e6"
-        }
+        },
+        "svgHash": "e67aebff"
       }
     },
     "clubs": {
@@ -48,7 +50,8 @@
           "700": "85699dac",
           "1500": "e4ae837d",
           "3000": "c6afbb48"
-        }
+        },
+        "svgHash": "826c74ff"
       },
       "botev-plovdiv": {
         "slug": "botev-plovdiv",
@@ -62,7 +65,8 @@
           "700": "710b18ac",
           "1500": "9451e9e9",
           "3000": "74844573"
-        }
+        },
+        "svgHash": "bbf48848"
       },
       "botev-vratsa": {
         "slug": "botev-vratsa",
@@ -76,7 +80,8 @@
           "700": "dc833d2e",
           "1500": "2e5d6ce1",
           "3000": "d6ba2881"
-        }
+        },
+        "svgHash": "0d27e5c4"
       },
       "cherno-more": {
         "slug": "cherno-more",
@@ -90,7 +95,8 @@
           "700": "84b2613f",
           "1500": "54cd01c4",
           "3000": "865e0d1f"
-        }
+        },
+        "svgHash": "40a89c23"
       },
       "cska-1948": {
         "slug": "cska-1948",
@@ -104,7 +110,8 @@
           "700": "22886870",
           "1500": "7f3cbbb4",
           "3000": "aaa59efb"
-        }
+        },
+        "svgHash": "ced3daa3"
       },
       "cska-sofia": {
         "slug": "cska-sofia",
@@ -118,7 +125,8 @@
           "700": "04789141",
           "1500": "f4f63462",
           "3000": "d00165bc"
-        }
+        },
+        "svgHash": "3c5d4902"
       },
       "dunav": {
         "slug": "dunav",
@@ -132,7 +140,8 @@
           "700": "ff4c74d0",
           "1500": "13b177f6",
           "3000": "bf9e43dc"
-        }
+        },
+        "svgHash": "1ccd63e6"
       },
       "levski": {
         "slug": "levski",
@@ -146,7 +155,8 @@
           "700": "8652f60e",
           "1500": "ebc9b2a8",
           "3000": "4e76a04b"
-        }
+        },
+        "svgHash": "3a07116e"
       },
       "lokomotiv-plovdiv": {
         "slug": "lokomotiv-plovdiv",
@@ -160,7 +170,8 @@
           "700": "ffee3f51",
           "1500": "639fda5a",
           "3000": "e20e34a4"
-        }
+        },
+        "svgHash": "6a2e3efa"
       },
       "lokomotiv-sofia": {
         "slug": "lokomotiv-sofia",
@@ -174,7 +185,8 @@
           "700": "5559143b",
           "1500": "9031ee59",
           "3000": "9da9c01a"
-        }
+        },
+        "svgHash": "0494fcb2"
       },
       "ludogorets": {
         "slug": "ludogorets",
@@ -188,7 +200,8 @@
           "700": "2f6d3f87",
           "1500": "520481fb",
           "3000": "60d702f9"
-        }
+        },
+        "svgHash": "45b7defb"
       },
       "septemvri": {
         "slug": "septemvri",
@@ -202,7 +215,8 @@
           "700": "8a64278f",
           "1500": "34173301",
           "3000": "e12ae225"
-        }
+        },
+        "svgHash": "b7ebed62"
       },
       "slavia-sofia": {
         "slug": "slavia-sofia",
@@ -216,7 +230,8 @@
           "700": "85c2a760",
           "1500": "5b154d0c",
           "3000": "1e6125ef"
-        }
+        },
+        "svgHash": "c15da1af"
       },
       "spartak-varna": {
         "slug": "spartak-varna",
@@ -230,7 +245,8 @@
           "700": "33f37c48",
           "1500": "27a15346",
           "3000": "22c3826f"
-        }
+        },
+        "svgHash": "cf1db71d"
       },
       "beroe": {
         "slug": "beroe",
@@ -244,7 +260,8 @@
           "700": "22b53d18",
           "1500": "c77e3f37",
           "3000": "e540b36c"
-        }
+        },
+        "svgHash": "34e3bfc8"
       },
       "etar": {
         "slug": "etar",
@@ -258,7 +275,8 @@
           "700": "6f90aaef",
           "1500": "92a9d025",
           "3000": "ebd59ee1"
-        }
+        },
+        "svgHash": "93a055f3"
       },
       "hebar": {
         "slug": "hebar",
@@ -272,7 +290,8 @@
           "700": "210e0978",
           "1500": "45c969a1",
           "3000": "b6f913f1"
-        }
+        },
+        "svgHash": "b95b9173"
       },
       "litex": {
         "slug": "litex",
@@ -286,7 +305,8 @@
           "700": "9ad047f3",
           "1500": "1095be70",
           "3000": "3c0778ab"
-        }
+        },
+        "svgHash": "ebe7c5a4"
       },
       "lovech": {
         "slug": "lovech",
@@ -300,7 +320,8 @@
           "700": "a4b515c9",
           "1500": "9e8bf1de",
           "3000": "d4b8bdd3"
-        }
+        },
+        "svgHash": "c327ae17"
       },
       "marek": {
         "slug": "marek",
@@ -314,7 +335,8 @@
           "700": "643dfa27",
           "1500": "353467f8",
           "3000": "7defa52f"
-        }
+        },
+        "svgHash": "6f7df255"
       },
       "montana": {
         "slug": "montana",
@@ -328,7 +350,8 @@
           "700": "cc1659b8",
           "1500": "6497d1eb",
           "3000": "b28e4fc0"
-        }
+        },
+        "svgHash": "fd4a10ef"
       },
       "neftochimic": {
         "slug": "neftochimic",
@@ -342,7 +365,8 @@
           "700": "5ca2bd80",
           "1500": "9bf072a3",
           "3000": "523c02ff"
-        }
+        },
+        "svgHash": "9210799c"
       },
       "pfc-dobrudzha-dobrich": {
         "slug": "pfc-dobrudzha-dobrich",
@@ -356,7 +380,8 @@
           "700": "8825ea05",
           "1500": "6a14e155",
           "3000": "6eb14ddc"
-        }
+        },
+        "svgHash": "e578006f"
       },
       "pirin": {
         "slug": "pirin",
@@ -370,7 +395,8 @@
           "700": "b4b2ebb1",
           "1500": "c3477034",
           "3000": "c89002d9"
-        }
+        },
+        "svgHash": "2183dd37"
       }
     }
   }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "lebanon",
     "iso2": "LB",
@@ -19,7 +19,8 @@
           "700": "92afc4df",
           "1500": "3b324821",
           "3000": "1609efc6"
-        }
+        },
+        "svgHash": "cdcb0516"
       }
     },
     "clubs": {}

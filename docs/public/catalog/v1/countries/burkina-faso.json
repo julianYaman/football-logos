@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "burkina-faso",
     "iso2": "BF",
@@ -19,7 +19,8 @@
           "700": "4a20f0a9",
           "1500": "47967fd9",
           "3000": "dd8ce550"
-        }
+        },
+        "svgHash": "5fea64e3"
       }
     },
     "clubs": {}

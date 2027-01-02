@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "serbia",
     "iso2": "RS",
@@ -19,7 +19,8 @@
           "700": "4783d3d9",
           "1500": "c38a227c",
           "3000": "169ce9da"
-        }
+        },
+        "svgHash": "d8884a68"
       },
       "serbia-national-team": {
         "slug": "serbia-national-team",
@@ -32,7 +33,8 @@
           "700": "4048be37",
           "1500": "67b0539c",
           "3000": "305556bc"
-        }
+        },
+        "svgHash": "cd7a65e2"
       }
     },
     "clubs": {
@@ -48,7 +50,8 @@
           "700": "ef1327d5",
           "1500": "4501615b",
           "3000": "eec2559d"
-        }
+        },
+        "svgHash": "1f7c6d80"
       },
       "cukaricki": {
         "slug": "cukaricki",
@@ -62,7 +65,8 @@
           "700": "023c97a3",
           "1500": "80fcad0e",
           "3000": "c23b98ac"
-        }
+        },
+        "svgHash": "85287b86"
       },
       "imt": {
         "slug": "imt",
@@ -76,7 +80,8 @@
           "700": "533cd895",
           "1500": "b156562f",
           "3000": "ffcf1785"
-        }
+        },
+        "svgHash": "234d98d9"
       },
       "macva-sabac": {
         "slug": "macva-sabac",
@@ -90,7 +95,8 @@
           "700": "4d668d54",
           "1500": "a2645e72",
           "3000": "1dd88c0a"
-        }
+        },
+        "svgHash": "c9d3d06a"
       },
       "mladost-lucani": {
         "slug": "mladost-lucani",
@@ -104,7 +110,8 @@
           "700": "d8e0aadf",
           "1500": "2bdcfa62",
           "3000": "d226ca1c"
-        }
+        },
+        "svgHash": "e0f560fe"
       },
       "novi-pazar": {
         "slug": "novi-pazar",
@@ -118,7 +125,8 @@
           "700": "fbc85de2",
           "1500": "aa5ebf0d",
           "3000": "d4fca25c"
-        }
+        },
+        "svgHash": "76d55ca8"
       },
       "ofk-beograd": {
         "slug": "ofk-beograd",
@@ -132,7 +140,8 @@
           "700": "acc55fd0",
           "1500": "38df9ea5",
           "3000": "4d8ec180"
-        }
+        },
+        "svgHash": "c6b150fd"
       },
       "partizan": {
         "slug": "partizan",
@@ -146,7 +155,8 @@
           "700": "75e87f74",
           "1500": "5de0eb7f",
           "3000": "d67015ee"
-        }
+        },
+        "svgHash": "af419f9c"
       },
       "radnicki-1923": {
         "slug": "radnicki-1923",
@@ -160,7 +170,8 @@
           "700": "d1aad4b5",
           "1500": "0150f1e1",
           "3000": "5de70ea9"
-        }
+        },
+        "svgHash": "532ac800"
       },
       "radnicki-nis": {
         "slug": "radnicki-nis",
@@ -174,7 +185,8 @@
           "700": "51b24cad",
           "1500": "78c175c3",
           "3000": "bb969950"
-        }
+        },
+        "svgHash": "3d0abf73"
       },
       "radnik-surdulica": {
         "slug": "radnik-surdulica",
@@ -188,7 +200,8 @@
           "700": "cae2a73a",
           "1500": "cb6ff003",
           "3000": "f442f231"
-        }
+        },
+        "svgHash": "3a405ae2"
       },
       "vojvodina": {
         "slug": "vojvodina",
@@ -202,7 +215,8 @@
           "700": "7d4bef07",
           "1500": "52d9f6a5",
           "3000": "92fa0a17"
-        }
+        },
+        "svgHash": "f6f2bdc0"
       },
       "zeleznicar-pancevo": {
         "slug": "zeleznicar-pancevo",
@@ -216,7 +230,8 @@
           "700": "6e3e50f5",
           "1500": "b7aa22d0",
           "3000": "266bf309"
-        }
+        },
+        "svgHash": "a4b0f443"
       },
       "fk-zemun": {
         "slug": "fk-zemun",
@@ -230,7 +245,8 @@
           "700": "0ed2cdb0",
           "1500": "698f5915",
           "3000": "4cc92383"
-        }
+        },
+        "svgHash": "c07e2a8e"
       },
       "indjija": {
         "slug": "indjija",
@@ -244,7 +260,8 @@
           "700": "43e516a5",
           "1500": "0682655a",
           "3000": "06005da9"
-        }
+        },
+        "svgHash": "806d2a6f"
       },
       "javor": {
         "slug": "javor",
@@ -258,7 +275,8 @@
           "700": "b530ee45",
           "1500": "cdbfe3e4",
           "3000": "31dc6256"
-        }
+        },
+        "svgHash": "d37bd215"
       },
       "metalac": {
         "slug": "metalac",
@@ -272,7 +290,8 @@
           "700": "bbdb99e8",
           "1500": "224aff53",
           "3000": "c5a471e3"
-        }
+        },
+        "svgHash": "d283cd26"
       },
       "napredak": {
         "slug": "napredak",
@@ -286,7 +305,8 @@
           "700": "1c1e2f01",
           "1500": "8279f467",
           "3000": "6ec03d37"
-        }
+        },
+        "svgHash": "35270249"
       },
       "sloboda-uzice": {
         "slug": "sloboda-uzice",
@@ -300,7 +320,8 @@
           "700": "180cce97",
           "1500": "7b591bbd",
           "3000": "7c21fb70"
-        }
+        },
+        "svgHash": "9ea9a0d8"
       },
       "spartak-subotica": {
         "slug": "spartak-subotica",
@@ -314,7 +335,8 @@
           "700": "0ff73c0f",
           "1500": "dce75e02",
           "3000": "dd9de609"
-        }
+        },
+        "svgHash": "cd14cab4"
       },
       "tsc": {
         "slug": "tsc",
@@ -328,7 +350,8 @@
           "700": "d6508944",
           "1500": "10554c0b",
           "3000": "08b10bec"
-        }
+        },
+        "svgHash": "55ffd980"
       },
       "vozdovac": {
         "slug": "vozdovac",
@@ -342,7 +365,8 @@
           "700": "690d74e1",
           "1500": "b70e04c5",
           "3000": "0db33655"
-        }
+        },
+        "svgHash": "f21dfb53"
       },
       "fk-teleoptik": {
         "slug": "fk-teleoptik",
@@ -356,7 +380,8 @@
           "700": "99cbf65e",
           "1500": "da6c1389",
           "3000": "aacf83c9"
-        }
+        },
+        "svgHash": "34df0b6c"
       },
       "fk-jedinstvo-ub": {
         "slug": "fk-jedinstvo-ub",
@@ -370,7 +395,8 @@
           "700": "ca602417",
           "1500": "279e0e1e",
           "3000": "ef992b77"
-        }
+        },
+        "svgHash": "745d897c"
       }
     }
   }

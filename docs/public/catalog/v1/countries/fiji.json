@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "fiji",
     "iso2": "FJ",
@@ -19,7 +19,8 @@
           "700": "7e01c205",
           "1500": "7f88230e",
           "3000": "179f5b7d"
-        }
+        },
+        "svgHash": "e1cbcfda"
       }
     },
     "clubs": {}

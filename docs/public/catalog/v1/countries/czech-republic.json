@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "czech-republic",
     "iso2": "CZ",
@@ -19,7 +19,8 @@
           "700": "6b13494d",
           "1500": "d1fda7ad",
           "3000": "de761f0e"
-        }
+        },
+        "svgHash": "19365050"
       },
       "chance-narodni-liga": {
         "slug": "chance-narodni-liga",
@@ -32,7 +33,8 @@
           "700": "bd6168fe",
           "1500": "7f9e4cb6",
           "3000": "8601dab2"
-        }
+        },
+        "svgHash": "f85bfd02"
       },
       "czech-republic-national-team": {
         "slug": "czech-republic-national-team",
@@ -45,7 +47,8 @@
           "700": "73ca646b",
           "1500": "885f7471",
           "3000": "21fba22b"
-        }
+        },
+        "svgHash": "6fe4ba35"
       },
       "czech-republic-football-association": {
         "slug": "czech-republic-football-association",
@@ -58,7 +61,8 @@
           "700": "6aedb5ab",
           "1500": "3c325f06",
           "3000": "70e07a2a"
-        }
+        },
+        "svgHash": "afcb1915"
       }
     },
     "clubs": {
@@ -74,7 +78,8 @@
           "700": "914ccfbe",
           "1500": "22fe6b7e",
           "3000": "c3e2832b"
-        }
+        },
+        "svgHash": "c726315a"
       },
       "bohemians-praha": {
         "slug": "bohemians-praha",
@@ -88,7 +93,8 @@
           "700": "6514d986",
           "1500": "a0307e7f",
           "3000": "938a66ae"
-        }
+        },
+        "svgHash": "2c8d8656"
       },
       "zbrojovka-brno": {
         "slug": "zbrojovka-brno",
@@ -102,7 +108,8 @@
           "700": "7adb3c7d",
           "1500": "b8863064",
           "3000": "6b5a2547"
-        }
+        },
+        "svgHash": "5bb2394d"
       },
       "hradec-kralove": {
         "slug": "hradec-kralove",
@@ -116,7 +123,8 @@
           "700": "431f945b",
           "1500": "ad98d5e8",
           "3000": "dc205812"
-        }
+        },
+        "svgHash": "8dbd35fd"
       },
       "jablonec": {
         "slug": "jablonec",
@@ -130,7 +138,8 @@
           "700": "78566e74",
           "1500": "984b98b9",
           "3000": "4377eae8"
-        }
+        },
+        "svgHash": "7fb49ad1"
       },
       "liberec": {
         "slug": "liberec",
@@ -144,7 +153,8 @@
           "700": "65a53d57",
           "1500": "3262c251",
           "3000": "4b503567"
-        }
+        },
+        "svgHash": "d2334cf1"
       },
       "mlada-boleslav": {
         "slug": "mlada-boleslav",
@@ -158,7 +168,8 @@
           "700": "91cb1a0b",
           "1500": "c76687f3",
           "3000": "8520cf58"
-        }
+        },
+        "svgHash": "59b8ed70"
       },
       "olomouc": {
         "slug": "olomouc",
@@ -172,7 +183,8 @@
           "700": "08755586",
           "1500": "bf6011fa",
           "3000": "9d12df6e"
-        }
+        },
+        "svgHash": "3fbf1cc7"
       },
       "pardubice": {
         "slug": "pardubice",
@@ -186,7 +198,8 @@
           "700": "80f87a54",
           "1500": "4cef66c0",
           "3000": "4eb5e870"
-        }
+        },
+        "svgHash": "9286dfd7"
       },
       "slavia-praha": {
         "slug": "slavia-praha",
@@ -200,7 +213,8 @@
           "700": "87069829",
           "1500": "8b22b81e",
           "3000": "d965cb90"
-        }
+        },
+        "svgHash": "b5420726"
       },
       "slovacko": {
         "slug": "slovacko",
@@ -214,7 +228,8 @@
           "700": "ed7acfe7",
           "1500": "24bc026c",
           "3000": "bf3a09a2"
-        }
+        },
+        "svgHash": "206dda0d"
       },
       "sparta-praha": {
         "slug": "sparta-praha",
@@ -228,7 +243,8 @@
           "700": "51d33be1",
           "1500": "47c5f852",
           "3000": "73467250"
-        }
+        },
+        "svgHash": "ff0c0f01"
       },
       "teplice": {
         "slug": "teplice",
@@ -242,7 +258,8 @@
           "700": "21e520fd",
           "1500": "9b63527f",
           "3000": "1ed06616"
-        }
+        },
+        "svgHash": "66d22592"
       },
       "viktoria-plzen": {
         "slug": "viktoria-plzen",
@@ -256,7 +273,8 @@
           "700": "d2b3c70b",
           "1500": "05eafdc2",
           "3000": "fb517986"
-        }
+        },
+        "svgHash": "cff7cf63"
       },
       "zlin": {
         "slug": "zlin",
@@ -270,7 +288,8 @@
           "700": "ff81a7e0",
           "1500": "21fed338",
           "3000": "8b1eaeb1"
-        }
+        },
+        "svgHash": "a012d0ed"
       },
       "artis-brno": {
         "slug": "artis-brno",
@@ -284,7 +303,8 @@
           "700": "b503c6f2",
           "1500": "da87bda7",
           "3000": "2b32faed"
-        }
+        },
+        "svgHash": "7ab1e019"
       },
       "dukla": {
         "slug": "dukla",
@@ -298,7 +318,8 @@
           "700": "fa5b80f5",
           "1500": "264bce79",
           "3000": "ac0f8732"
-        }
+        },
+        "svgHash": "c41de86e"
       },
       "fotbal-trinec": {
         "slug": "fotbal-trinec",
@@ -312,7 +333,8 @@
           "700": "4e93daf0",
           "1500": "af2e7e80",
           "3000": "029ede20"
-        }
+        },
+        "svgHash": "325c8dc9"
       },
       "jihlava": {
         "slug": "jihlava",
@@ -326,7 +348,8 @@
           "700": "94870b19",
           "1500": "07de2cc5",
           "3000": "c873bf78"
-        }
+        },
+        "svgHash": "0c7e3042"
       },
       "karvina": {
         "slug": "karvina",
@@ -340,7 +363,8 @@
           "700": "749c26e7",
           "1500": "cbf728a5",
           "3000": "2bfc0126"
-        }
+        },
+        "svgHash": "00ed0897"
       },
       "opava": {
         "slug": "opava",
@@ -354,7 +378,8 @@
           "700": "e03efc36",
           "1500": "396577d8",
           "3000": "08783693"
-        }
+        },
+        "svgHash": "5fb75070"
       },
       "pribram": {
         "slug": "pribram",
@@ -368,7 +393,8 @@
           "700": "15ae494a",
           "1500": "c2366226",
           "3000": "7113a33a"
-        }
+        },
+        "svgHash": "8a8e8fc3"
       },
       "prostejov": {
         "slug": "prostejov",
@@ -382,7 +408,8 @@
           "700": "a16e56d4",
           "1500": "99901b55",
           "3000": "d522deee"
-        }
+        },
+        "svgHash": "a25390a5"
       },
       "zizkov": {
         "slug": "zizkov",
@@ -396,7 +423,8 @@
           "700": "7fc2d2ac",
           "1500": "bdf484cc",
           "3000": "89d341ec"
-        }
+        },
+        "svgHash": "9fac3dae"
       },
       "usti-nad-labem": {
         "slug": "usti-nad-labem",
@@ -410,7 +438,8 @@
           "700": "abaaf92b",
           "1500": "4864153c",
           "3000": "856c65b2"
-        }
+        },
+        "svgHash": "f0e48cfc"
       },
       "sk-kladno": {
         "slug": "sk-kladno",
@@ -424,7 +453,8 @@
           "700": "df3dc932",
           "1500": "f59cce88",
           "3000": "d0d846d2"
-        }
+        },
+        "svgHash": "5687fd6e"
       },
       "sellier-bellot-vlasim": {
         "slug": "sellier-bellot-vlasim",
@@ -438,7 +468,8 @@
           "700": "c0c657ec",
           "1500": "31c8a068",
           "3000": "70bf8c65"
-        }
+        },
+        "svgHash": "ccc0b754"
       },
       "arsenal-ceska-lipa": {
         "slug": "arsenal-ceska-lipa",
@@ -452,7 +483,8 @@
           "700": "f2ec99bc",
           "1500": "5fe6e1b9",
           "3000": "1884ad74"
-        }
+        },
+        "svgHash": "9a0f8ba9"
       },
       "hanacka-slavia-kromeriz": {
         "slug": "hanacka-slavia-kromeriz",
@@ -466,7 +498,8 @@
           "700": "1d63d916",
           "1500": "d267c3d6",
           "3000": "a9fd02eb"
-        }
+        },
+        "svgHash": "78fdec72"
       },
       "taborsko": {
         "slug": "taborsko",
@@ -480,7 +513,8 @@
           "700": "3fe4938e",
           "1500": "d1490c42",
           "3000": "9f9f8fb7"
-        }
+        },
+        "svgHash": "7e678887"
       },
       "ceske-budejovice": {
         "slug": "ceske-budejovice",
@@ -494,7 +528,8 @@
           "700": "31f2a1f7",
           "1500": "3aa71230",
           "3000": "41f060be"
-        }
+        },
+        "svgHash": "1c5d5197"
       },
       "chrudim": {
         "slug": "chrudim",
@@ -508,7 +543,8 @@
           "700": "cb943735",
           "1500": "0267b440",
           "3000": "136d0713"
-        }
+        },
+        "svgHash": "1ee53d63"
       },
       "jiskra-domazlice": {
         "slug": "jiskra-domazlice",
@@ -522,7 +558,8 @@
           "700": "81c01491",
           "1500": "60af80ff",
           "3000": "42f2801e"
-        }
+        },
+        "svgHash": "c253f16a"
       },
       "pisek": {
         "slug": "pisek",
@@ -536,7 +573,8 @@
           "700": "5a35978f",
           "1500": "3c296204",
           "3000": "2d329ce3"
-        }
+        },
+        "svgHash": "b3346ccf"
       },
       "rosice": {
         "slug": "rosice",
@@ -550,7 +588,8 @@
           "700": "950f881b",
           "1500": "98d89417",
           "3000": "a2c99ba9"
-        }
+        },
+        "svgHash": "5339ef51"
       },
       "varnsdorf": {
         "slug": "varnsdorf",
@@ -564,7 +603,8 @@
           "700": "64375216",
           "1500": "6932e833",
           "3000": "cc811fca"
-        }
+        },
+        "svgHash": "e4b23abb"
       },
       "unicov": {
         "slug": "unicov",
@@ -578,7 +618,8 @@
           "700": "705bfb0f",
           "1500": "22b025d6",
           "3000": "779c1639"
-        }
+        },
+        "svgHash": "cb8bcf82"
       },
       "fk-frydek-mistek": {
         "slug": "fk-frydek-mistek",
@@ -592,7 +633,8 @@
           "700": "8c8a74af",
           "1500": "e53f4c4f",
           "3000": "7b42c279"
-        }
+        },
+        "svgHash": "24baed21"
       }
     }
   }

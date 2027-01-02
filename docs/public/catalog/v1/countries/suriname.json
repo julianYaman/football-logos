@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "suriname",
     "iso2": "SR",
@@ -19,7 +19,8 @@
           "700": "ca8f9c90",
           "1500": "54fcf577",
           "3000": "1ad2cd6f"
-        }
+        },
+        "svgHash": "84468d97"
       }
     },
     "clubs": {
@@ -35,7 +36,8 @@
           "700": "d40b3bae",
           "1500": "627582ac",
           "3000": "a78fa357"
-        }
+        },
+        "svgHash": "f2f282fe"
       },
       "sv-flora": {
         "slug": "sv-flora",
@@ -49,7 +51,8 @@
           "700": "1aed8a4f",
           "1500": "8ad9c7b1",
           "3000": "93e03666"
-        }
+        },
+        "svgHash": "0f27817c"
       },
       "sv-notch": {
         "slug": "sv-notch",
@@ -63,7 +66,8 @@
           "700": "d839dadc",
           "1500": "79401c1a",
           "3000": "a97cd90d"
-        }
+        },
+        "svgHash": "d32cb146"
       },
       "sv-robinhood": {
         "slug": "sv-robinhood",
@@ -77,13 +81,15 @@
           "700": "e6cd9351",
           "1500": "d7886de2",
           "3000": "db225437"
-        }
+        },
+        "svgHash": "93e1bf25"
       },
       "sv-voorwaarts": {
         "slug": "sv-voorwaarts",
         "league": "suriname-national-team",
         "name": "SV Voorwaarts",
-        "hash": "eb04b6aa"
+        "hash": "eb04b6aa",
+        "svgHash": "ab725a88"
       }
     }
   }

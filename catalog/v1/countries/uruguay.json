@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "uruguay",
     "iso2": "UY",
@@ -19,7 +19,8 @@
           "700": "cc5adf5d",
           "1500": "2b36ada7",
           "3000": "3ddff585"
-        }
+        },
+        "svgHash": "d2bc83ae"
       },
       "segunda-division": {
         "slug": "segunda-division",
@@ -32,7 +33,8 @@
           "700": "7ef32e20",
           "1500": "fdfea6b6",
           "3000": "67075b7b"
-        }
+        },
+        "svgHash": "5ee17e6f"
       },
       "uruguay-national-team": {
         "slug": "uruguay-national-team",
@@ -45,7 +47,8 @@
           "700": "d4efefc9",
           "1500": "cebe78ec",
           "3000": "61b9c098"
-        }
+        },
+        "svgHash": "f11a3bcb"
       }
     },
     "clubs": {
@@ -61,7 +64,8 @@
           "700": "54a4e22b",
           "1500": "fbcfdc22",
           "3000": "5d6040e0"
-        }
+        },
+        "svgHash": "48c2d606"
       },
       "defensor-sporting": {
         "slug": "defensor-sporting",
@@ -75,7 +79,8 @@
           "700": "0917c4c9",
           "1500": "29efc4b1",
           "3000": "169c67dc"
-        }
+        },
+        "svgHash": "fb99f566"
       },
       "montevideo-wanderers": {
         "slug": "montevideo-wanderers",
@@ -89,7 +94,8 @@
           "700": "50e2a2d3",
           "1500": "be9ede9b",
           "3000": "3ead64e3"
-        }
+        },
+        "svgHash": "41e38c18"
       },
       "liverpool": {
         "slug": "liverpool",
@@ -103,7 +109,8 @@
           "700": "6496f104",
           "1500": "5f13754a",
           "3000": "b80bef35"
-        }
+        },
+        "svgHash": "25ec15ff"
       },
       "cerro": {
         "slug": "cerro",
@@ -117,7 +124,8 @@
           "700": "dc4d84fb",
           "1500": "17224d11",
           "3000": "5557ac4f"
-        }
+        },
+        "svgHash": "32353ae8"
       },
       "cerro-largo": {
         "slug": "cerro-largo",
@@ -131,7 +139,8 @@
           "700": "5d92c6b8",
           "1500": "8ddaea36",
           "3000": "2e0a2b74"
-        }
+        },
+        "svgHash": "16b83e39"
       },
       "nacional": {
         "slug": "nacional",
@@ -145,7 +154,8 @@
           "700": "5581de6c",
           "1500": "cb8b210e",
           "3000": "89f2344d"
-        }
+        },
+        "svgHash": "8040f59d"
       },
       "juventud": {
         "slug": "juventud",
@@ -159,7 +169,8 @@
           "700": "09dcf206",
           "1500": "fbe0d57d",
           "3000": "0d354701"
-        }
+        },
+        "svgHash": "116bc53d"
       },
       "racing-montevideo": {
         "slug": "racing-montevideo",
@@ -173,7 +184,8 @@
           "700": "351219ee",
           "1500": "d0ba2437",
           "3000": "b6840017"
-        }
+        },
+        "svgHash": "4bc3b994"
       },
       "danubio": {
         "slug": "danubio",
@@ -187,7 +199,8 @@
           "700": "a3ca8d7d",
           "1500": "f8c65628",
           "3000": "c65c5b30"
-        }
+        },
+        "svgHash": "a1d71199"
       },
       "boston-river": {
         "slug": "boston-river",
@@ -201,7 +214,8 @@
           "700": "4bafe886",
           "1500": "667a48ac",
           "3000": "5ffa0e07"
-        }
+        },
+        "svgHash": "7539a202"
       },
       "progreso": {
         "slug": "progreso",
@@ -215,7 +229,8 @@
           "700": "78a76d65",
           "1500": "58cceae9",
           "3000": "23f8e5ba"
-        }
+        },
+        "svgHash": "7cb35e8c"
       },
       "montevideo-city-torque": {
         "slug": "montevideo-city-torque",
@@ -229,7 +244,8 @@
           "700": "cf65ee58",
           "1500": "ce28fe9b",
           "3000": "4c63855a"
-        }
+        },
+        "svgHash": "ff73b16b"
       },
       "deportivo-maldonado": {
         "slug": "deportivo-maldonado",
@@ -243,7 +259,8 @@
           "700": "0d40c159",
           "1500": "c1a90eea",
           "3000": "c13df69e"
-        }
+        },
+        "svgHash": "7ecffcf1"
       },
       "central-espanol": {
         "slug": "central-espanol",
@@ -257,7 +274,8 @@
           "700": "3e3105f2",
           "1500": "d23e9db0",
           "3000": "a1b805b4"
-        }
+        },
+        "svgHash": "b5c40565"
       },
       "albion": {
         "slug": "albion",
@@ -271,7 +289,8 @@
           "700": "37894cae",
           "1500": "7b17f33a",
           "3000": "3bb1bbee"
-        }
+        },
+        "svgHash": "b372872c"
       },
       "plaza-colonia": {
         "slug": "plaza-colonia",
@@ -285,7 +304,8 @@
           "700": "95ccf282",
           "1500": "f4104125",
           "3000": "6aa41d09"
-        }
+        },
+        "svgHash": "83d1db75"
       },
       "river-plate": {
         "slug": "river-plate",
@@ -299,7 +319,8 @@
           "700": "15da3335",
           "1500": "9827ff14",
           "3000": "e88fe199"
-        }
+        },
+        "svgHash": "eb3604a7"
       },
       "miramar-misiones": {
         "slug": "miramar-misiones",
@@ -313,7 +334,8 @@
           "700": "d3ae6503",
           "1500": "abbae1b2",
           "3000": "2d9bf351"
-        }
+        },
+        "svgHash": "1de37372"
       },
       "atenas-de-san-carlos": {
         "slug": "atenas-de-san-carlos",
@@ -327,7 +349,8 @@
           "700": "96072e3c",
           "1500": "c078463a",
           "3000": "1789c615"
-        }
+        },
+        "svgHash": "3978dd29"
       },
       "cerrito": {
         "slug": "cerrito",
@@ -341,7 +364,8 @@
           "700": "aaeb40c7",
           "1500": "6d907679",
           "3000": "30f33f01"
-        }
+        },
+        "svgHash": "74465a95"
       },
       "fenix": {
         "slug": "fenix",
@@ -355,7 +379,8 @@
           "700": "6f3d6806",
           "1500": "ba38ad65",
           "3000": "3c5c3278"
-        }
+        },
+        "svgHash": "991e7335"
       },
       "oriental-de-la-paz": {
         "slug": "oriental-de-la-paz",
@@ -369,7 +394,8 @@
           "700": "c0d73ef8",
           "1500": "d90a226f",
           "3000": "a29cecc8"
-        }
+        },
+        "svgHash": "3d4161d6"
       },
       "colon-fc": {
         "slug": "colon-fc",
@@ -383,7 +409,8 @@
           "700": "2b772ea5",
           "1500": "e061386e",
           "3000": "98d204d3"
-        }
+        },
+        "svgHash": "d38d09a9"
       },
       "rentistas": {
         "slug": "rentistas",
@@ -397,7 +424,8 @@
           "700": "bbb9e307",
           "1500": "628a701a",
           "3000": "1113d22b"
-        }
+        },
+        "svgHash": "9e854733"
       },
       "huracan-fc": {
         "slug": "huracan-fc",
@@ -411,7 +439,8 @@
           "700": "f54bfddd",
           "1500": "208c5813",
           "3000": "e05f2f30"
-        }
+        },
+        "svgHash": "f0db1ed4"
       },
       "uruguay-montevideo": {
         "slug": "uruguay-montevideo",
@@ -425,7 +454,8 @@
           "700": "a9466e4f",
           "1500": "0e17001a",
           "3000": "b27b2ffa"
-        }
+        },
+        "svgHash": "1082b0fc"
       },
       "la-luz": {
         "slug": "la-luz",
@@ -439,7 +469,8 @@
           "700": "9e8ce640",
           "1500": "13b78f28",
           "3000": "9e991d63"
-        }
+        },
+        "svgHash": "bf04e1d4"
       },
       "tacuarembo-fc": {
         "slug": "tacuarembo-fc",
@@ -453,7 +484,8 @@
           "700": "115c9062",
           "1500": "110f8dfa",
           "3000": "adcd24f6"
-        }
+        },
+        "svgHash": "e9d94f5d"
       },
       "paysandu-fc": {
         "slug": "paysandu-fc",
@@ -467,7 +499,8 @@
           "700": "bec00a67",
           "1500": "77f0f1cb",
           "3000": "aaf5db65"
-        }
+        },
+        "svgHash": "aa17bad4"
       },
       "canadian-sc": {
         "slug": "canadian-sc",
@@ -481,7 +514,8 @@
           "700": "c150f6cd",
           "1500": "d6caa095",
           "3000": "361be312"
-        }
+        },
+        "svgHash": "def16772"
       },
       "rampla-juniors": {
         "slug": "rampla-juniors",
@@ -495,7 +529,8 @@
           "700": "3942e107",
           "1500": "2b9795c8",
           "3000": "170dd6ca"
-        }
+        },
+        "svgHash": "b41de63f"
       },
       "sud-america": {
         "slug": "sud-america",
@@ -509,7 +544,8 @@
           "700": "f93c94b7",
           "1500": "4bbcc41f",
           "3000": "b70ab3f7"
-        }
+        },
+        "svgHash": "ba277158"
       }
     }
   }

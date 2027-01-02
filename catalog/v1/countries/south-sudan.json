@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "south-sudan",
     "iso2": "SS",
@@ -19,7 +19,8 @@
           "700": "075c202c",
           "1500": "f589f079",
           "3000": "d7a5f3cf"
-        }
+        },
+        "svgHash": "1a6e1c5a"
       }
     },
     "clubs": {}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "chile",
     "iso2": "CL",
@@ -19,7 +19,8 @@
           "700": "02cf91d1",
           "1500": "fd0cc67c",
           "3000": "eb843fea"
-        }
+        },
+        "svgHash": "8cd8fa79"
       },
       "liga-de-ascenso": {
         "slug": "liga-de-ascenso",
@@ -32,7 +33,8 @@
           "700": "55959e06",
           "1500": "0d17c154",
           "3000": "90ad6fc6"
-        }
+        },
+        "svgHash": "0c359ea0"
       },
       "chile-national-team": {
         "slug": "chile-national-team",
@@ -45,7 +47,8 @@
           "700": "2025127c",
           "1500": "be506f25",
           "3000": "9e06b89e"
-        }
+        },
+        "svgHash": "b2b3eea8"
       }
     },
     "clubs": {
@@ -61,7 +64,8 @@
           "700": "e6a6cd42",
           "1500": "9d78dd7f",
           "3000": "d0dde5aa"
-        }
+        },
+        "svgHash": "e3744a7c"
       },
       "audax-italiano": {
         "slug": "audax-italiano",
@@ -75,7 +79,8 @@
           "700": "67499fd9",
           "1500": "dd048f9e",
           "3000": "21eac2aa"
-        }
+        },
+        "svgHash": "3a8f9778"
       },
       "universidad-de-chile": {
         "slug": "universidad-de-chile",
@@ -89,7 +94,8 @@
           "700": "bd4ee916",
           "1500": "bcafa00a",
           "3000": "7a20685d"
-        }
+        },
+        "svgHash": "28c82276"
       },
       "palestino": {
         "slug": "palestino",
@@ -103,7 +109,8 @@
           "700": "b02a2a1c",
           "1500": "66ebd5ae",
           "3000": "654ab0fa"
-        }
+        },
+        "svgHash": "c1e5f99e"
       },
       "ohiggins": {
         "slug": "ohiggins",
@@ -117,7 +124,8 @@
           "700": "92ccb4bf",
           "1500": "7371f3b0",
           "3000": "eaa20e68"
-        }
+        },
+        "svgHash": "13ba6bfb"
       },
       "universidad-catolica": {
         "slug": "universidad-catolica",
@@ -131,7 +139,8 @@
           "700": "2bb85d83",
           "1500": "5f82b9c5",
           "3000": "d14b2808"
-        }
+        },
+        "svgHash": "c7b7a8c5"
       },
       "cobresal": {
         "slug": "cobresal",
@@ -145,7 +154,8 @@
           "700": "6aa8c560",
           "1500": "b03d9699",
           "3000": "f1e5cdac"
-        }
+        },
+        "svgHash": "86c450fc"
       },
       "union-la-calera": {
         "slug": "union-la-calera",
@@ -159,13 +169,15 @@
           "700": "4d36459d",
           "1500": "fe68eb78",
           "3000": "f8ad2ba3"
-        }
+        },
+        "svgHash": "34cc77b6"
       },
       "colo-colo": {
         "slug": "colo-colo",
         "name": "Colo Colo",
         "hash": "b227626f",
-        "league": "liga-de-primera"
+        "league": "liga-de-primera",
+        "svgHash": "94bc5d92"
       },
       "huachipato": {
         "slug": "huachipato",
@@ -179,7 +191,8 @@
           "700": "ae172e10",
           "1500": "72231054",
           "3000": "13b60176"
-        }
+        },
+        "svgHash": "7d348fd5"
       },
       "la-serena": {
         "slug": "la-serena",
@@ -193,7 +206,8 @@
           "700": "24d95847",
           "1500": "8440882c",
           "3000": "1c96dfe0"
-        }
+        },
+        "svgHash": "5d8529fa"
       },
       "nublense": {
         "slug": "nublense",
@@ -207,7 +221,8 @@
           "700": "14d335c5",
           "1500": "4bf4474c",
           "3000": "a941cfbe"
-        }
+        },
+        "svgHash": "7e2e9232"
       },
       "everton": {
         "slug": "everton",
@@ -221,7 +236,8 @@
           "700": "3ea24a71",
           "1500": "6c574e7e",
           "3000": "4ad6342f"
-        }
+        },
+        "svgHash": "9172ce90"
       },
       "deportes-limache": {
         "slug": "deportes-limache",
@@ -235,7 +251,8 @@
           "700": "cd634681",
           "1500": "11a30c0f",
           "3000": "6ea77034"
-        }
+        },
+        "svgHash": "5262a085"
       },
       "universidad-de-concepcion": {
         "slug": "universidad-de-concepcion",
@@ -249,7 +266,8 @@
           "700": "b663a5e0",
           "1500": "b1557c75",
           "3000": "fc1eb7b0"
-        }
+        },
+        "svgHash": "e1fec977"
       },
       "deportes-concepcion": {
         "slug": "deportes-concepcion",
@@ -263,7 +281,8 @@
           "700": "cd3e21b4",
           "1500": "569d23ad",
           "3000": "11dc03f1"
-        }
+        },
+        "svgHash": "ac562371"
       },
       "union-espanola": {
         "slug": "union-espanola",
@@ -277,7 +296,8 @@
           "700": "8c7ae743",
           "1500": "626a7c72",
           "3000": "8acba2b9"
-        }
+        },
+        "svgHash": "36eb26c9"
       },
       "deportes-iquique": {
         "slug": "deportes-iquique",
@@ -291,7 +311,8 @@
           "700": "737cb84a",
           "1500": "21cdcd61",
           "3000": "73d12c1f"
-        }
+        },
+        "svgHash": "0e1dc01d"
       },
       "rangers-de-talca": {
         "slug": "rangers-de-talca",
@@ -305,7 +326,8 @@
           "700": "49ba31d3",
           "1500": "0990542d",
           "3000": "b624a786"
-        }
+        },
+        "svgHash": "c681a6c1"
       },
       "cobreloa": {
         "slug": "cobreloa",
@@ -319,7 +341,8 @@
           "700": "53d065e2",
           "1500": "bd873fca",
           "3000": "5cb75674"
-        }
+        },
+        "svgHash": "aa3c4f72"
       },
       "santiago-wanderers": {
         "slug": "santiago-wanderers",
@@ -333,7 +356,8 @@
           "700": "e9a9977c",
           "1500": "f8329cb8",
           "3000": "30497e84"
-        }
+        },
+        "svgHash": "86e6f966"
       },
       "deportes-antofagasta": {
         "slug": "deportes-antofagasta",
@@ -347,7 +371,8 @@
           "700": "41f4f288",
           "1500": "f766c5c6",
           "3000": "19551adb"
-        }
+        },
+        "svgHash": "379c4142"
       },
       "magallanes": {
         "slug": "magallanes",
@@ -361,7 +386,8 @@
           "700": "6f0cee63",
           "1500": "b99331d5",
           "3000": "20dc8d93"
-        }
+        },
+        "svgHash": "8150d849"
       },
       "san-luis-de-quillota": {
         "slug": "san-luis-de-quillota",
@@ -375,7 +401,8 @@
           "700": "f7c517cf",
           "1500": "1b9b9aa6",
           "3000": "7aa2f542"
-        }
+        },
+        "svgHash": "afcf7774"
       },
       "deportes-puerto-montt": {
         "slug": "deportes-puerto-montt",
@@ -389,7 +416,8 @@
           "700": "d554df4a",
           "1500": "86eaf610",
           "3000": "f1467b62"
-        }
+        },
+        "svgHash": "9dc4b80f"
       },
       "deportes-recoleta": {
         "slug": "deportes-recoleta",
@@ -403,7 +431,8 @@
           "700": "ebc6c0fa",
           "1500": "cb2c4285",
           "3000": "e0cf881b"
-        }
+        },
+        "svgHash": "44fb40d3"
       },
       "san-marcos-de-arica": {
         "slug": "san-marcos-de-arica",
@@ -417,7 +446,8 @@
           "700": "b29d349e",
           "1500": "44e239e2",
           "3000": "736e4c30"
-        }
+        },
+        "svgHash": "521f46ca"
       },
       "deportes-copiapo": {
         "slug": "deportes-copiapo",
@@ -431,7 +461,8 @@
           "700": "4c2391eb",
           "1500": "c180d03a",
           "3000": "c6ed1859"
-        }
+        },
+        "svgHash": "ade65762"
       },
       "deportes-temuco": {
         "slug": "deportes-temuco",
@@ -445,7 +476,8 @@
           "700": "19530b95",
           "1500": "81e83ac2",
           "3000": "fe3e1c78"
-        }
+        },
+        "svgHash": "14e38519"
       },
       "curico-unido": {
         "slug": "curico-unido",
@@ -459,7 +491,8 @@
           "700": "2fb2e6f4",
           "1500": "a889c660",
           "3000": "10a29825"
-        }
+        },
+        "svgHash": "1f3e05f6"
       },
       "union-san-felipe": {
         "slug": "union-san-felipe",
@@ -473,7 +506,8 @@
           "700": "c83c383d",
           "1500": "bb338584",
           "3000": "c02f184c"
-        }
+        },
+        "svgHash": "5012a2d5"
       },
       "deportes-santa-cruz": {
         "slug": "deportes-santa-cruz",
@@ -487,7 +521,8 @@
           "700": "f5087ae3",
           "1500": "7d02706b",
           "3000": "09c6cbfc"
-        }
+        },
+        "svgHash": "144d8f5c"
       },
       "independiente-cauquenes": {
         "slug": "independiente-cauquenes",
@@ -501,7 +536,8 @@
           "700": "83fe732e",
           "1500": "37fc4571",
           "3000": "92753af2"
-        }
+        },
+        "svgHash": "91e6a682"
       },
       "colchagua": {
         "slug": "colchagua",
@@ -515,7 +551,8 @@
           "700": "76ec42a5",
           "1500": "130fc662",
           "3000": "7ad9a63c"
-        }
+        },
+        "svgHash": "dda7a18e"
       },
       "deportes-iberia": {
         "slug": "deportes-iberia",
@@ -529,7 +566,8 @@
           "700": "300ac56a",
           "1500": "46e97dfe",
           "3000": "6162d9d2"
-        }
+        },
+        "svgHash": "45fe838f"
       },
       "deportes-rengo": {
         "slug": "deportes-rengo",
@@ -543,7 +581,8 @@
           "700": "224c5d03",
           "1500": "de4226f8",
           "3000": "aab0350e"
-        }
+        },
+        "svgHash": "7303ef0c"
       },
       "general-velasquez": {
         "slug": "general-velasquez",
@@ -557,7 +596,8 @@
           "700": "e0a83059",
           "1500": "9708660f",
           "3000": "7b26ec17"
-        }
+        },
+        "svgHash": "ce609809"
       },
       "real-san-joaquin": {
         "slug": "real-san-joaquin",
@@ -571,7 +611,8 @@
           "700": "f06d7666",
           "1500": "dff565d1",
           "3000": "22672e07"
-        }
+        },
+        "svgHash": "121df3d8"
       },
       "santiago-morning": {
         "slug": "santiago-morning",
@@ -585,7 +626,8 @@
           "700": "e29a02c5",
           "1500": "c42c5a22",
           "3000": "7f9271fa"
-        }
+        },
+        "svgHash": "1b72100d"
       },
       "copa-chile": {
         "slug": "copa-chile",
@@ -599,7 +641,8 @@
           "700": "dff5c1d8",
           "1500": "1d23880b",
           "3000": "3673196f"
-        }
+        },
+        "svgHash": "8eb97a5d"
       }
     }
   }

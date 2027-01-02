@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T13:14:43.431Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "brazil",
     "iso2": "BR",
@@ -19,7 +19,8 @@
           "700": "7d78c4af",
           "1500": "5cf5c902",
           "3000": "74461dd6"
-        }
+        },
+        "svgHash": "70dcf863"
       },
       "brazilian-serie-b": {
         "slug": "brazilian-serie-b",
@@ -32,7 +33,8 @@
           "700": "8483c142",
           "1500": "6af58caa",
           "3000": "363ff299"
-        }
+        },
+        "svgHash": "c7e13ac6"
       },
       "brazilian-serie-c": {
         "slug": "brazilian-serie-c",
@@ -45,7 +47,8 @@
           "700": "81968f68",
           "1500": "a6edfbcf",
           "3000": "1e07c54e"
-        }
+        },
+        "svgHash": "4583d1d2"
       },
       "brazilian-serie-d": {
         "slug": "brazilian-serie-d",
@@ -58,7 +61,8 @@
           "700": "869d9825",
           "1500": "11988725",
           "3000": "2ca21536"
-        }
+        },
+        "svgHash": "07d3a579"
       },
       "brazil-national-team": {
         "slug": "brazil-national-team",
@@ -71,7 +75,8 @@
           "700": "caceec49",
           "1500": "85d32216",
           "3000": "52842f3d"
-        }
+        },
+        "svgHash": "da85c6e1"
       }
     },
     "clubs": {
@@ -87,13 +92,15 @@
           "700": "3c940eca",
           "1500": "38705958",
           "3000": "028c21b8"
-        }
+        },
+        "svgHash": "433e6d73"
       },
       "atletico-mineiro": {
         "slug": "atletico-mineiro",
         "name": "Atlético Mineiro",
         "hash": "da10887f",
-        "league": "brazilian-serie-a"
+        "league": "brazilian-serie-a",
+        "svgHash": "fecc13ad"
       },
       "bahia": {
         "slug": "bahia",
@@ -107,13 +114,15 @@
           "700": "e1395749",
           "1500": "406c80c7",
           "3000": "feeba17f"
-        }
+        },
+        "svgHash": "4916b15f"
       },
       "clube-do-remo": {
         "slug": "clube-do-remo",
         "name": "Clube do Remo",
         "hash": "cdcb5e8e",
-        "league": "brazilian-serie-a"
+        "league": "brazilian-serie-a",
+        "svgHash": "cc114563"
       },
       "botafogo": {
         "slug": "botafogo",
@@ -127,13 +136,15 @@
           "700": "c4e2a3c5",
           "1500": "fd9f548d",
           "3000": "a21bfb9c"
-        }
+        },
+        "svgHash": "f1ac1921"
       },
       "chapecoense": {
         "slug": "chapecoense",
         "name": "Chapecoense",
         "hash": "d48c11b9",
-        "league": "brazilian-serie-a"
+        "league": "brazilian-serie-a",
+        "svgHash": "0aff0b2d"
       },
       "corinthians": {
         "slug": "corinthians",
@@ -147,7 +158,8 @@
           "700": "cb37c755",
           "1500": "689ec041",
           "3000": "94597c2d"
-        }
+        },
+        "svgHash": "4ae97974"
       },
       "coritiba": {
         "slug": "coritiba",
@@ -161,13 +173,15 @@
           "700": "c4a44bb1",
           "1500": "d65cdfa0",
           "3000": "5200e55d"
-        }
+        },
+        "svgHash": "f803b5ff"
       },
       "cruzeiro": {
         "slug": "cruzeiro",
         "name": "Cruzeiro",
         "hash": "553140bb",
-        "league": "brazilian-serie-a"
+        "league": "brazilian-serie-a",
+        "svgHash": "97a8fdb2"
       },
       "flamengo": {
         "slug": "flamengo",
@@ -181,7 +195,8 @@
           "700": "776b574d",
           "1500": "9c5e3332",
           "3000": "ee0cbf06"
-        }
+        },
+        "svgHash": "73505f83"
       },
       "fluminense": {
         "slug": "fluminense",
@@ -195,7 +210,8 @@
           "700": "25435daf",
           "1500": "21ef58d1",
           "3000": "a9f25f22"
-        }
+        },
+        "svgHash": "65ec6269"
       },
       "gremio": {
         "slug": "gremio",
@@ -209,7 +225,8 @@
           "700": "615cef98",
           "1500": "e8c992c0",
           "3000": "97214ee0"
-        }
+        },
+        "svgHash": "aed2783b"
       },
       "internacional": {
         "slug": "internacional",
@@ -223,13 +240,15 @@
           "700": "3585d508",
           "1500": "319b9dc2",
           "3000": "0fe94517"
-        }
+        },
+        "svgHash": "d00fbe43"
       },
       "mirassol": {
         "slug": "mirassol",
         "name": "Mirassol",
         "hash": "2e37e77a",
-        "league": "brazilian-serie-a"
+        "league": "brazilian-serie-a",
+        "svgHash": "c399d2b5"
       },
       "palmeiras": {
         "slug": "palmeiras",
@@ -243,7 +262,8 @@
           "700": "2e8b6843",
           "1500": "e2be744c",
           "3000": "5adb9f9b"
-        }
+        },
+        "svgHash": "db100631"
       },
       "rb-bragantino": {
         "slug": "rb-bragantino",
@@ -257,7 +277,8 @@
           "700": "f30e620c",
           "1500": "9d5e0067",
           "3000": "d5680d54"
-        }
+        },
+        "svgHash": "c9f4d29a"
       },
       "sao-paulo": {
         "slug": "sao-paulo",
@@ -271,13 +292,15 @@
           "700": "87943454",
           "1500": "84a524e3",
           "3000": "c5c8ec67"
-        }
+        },
+        "svgHash": "85419b82"
       },
       "santos": {
         "slug": "santos",
         "name": "Santos FC",
         "hash": "f310d725",
-        "league": "brazilian-serie-a"
+        "league": "brazilian-serie-a",
+        "svgHash": "c6edc410"
       },
       "vasco-da-gama": {
         "slug": "vasco-da-gama",
@@ -291,13 +314,15 @@
           "700": "78b15337",
           "1500": "c7245b3e",
           "3000": "4f3a6571"
-        }
+        },
+        "svgHash": "ece3c314"
       },
       "vitoria": {
         "slug": "vitoria",
         "name": "Vitória",
         "hash": "0c401ef5",
-        "league": "brazilian-serie-a"
+        "league": "brazilian-serie-a",
+        "svgHash": "0d013e99"
       },
       "america-mineiro": {
         "slug": "america-mineiro",
@@ -311,7 +336,8 @@
           "700": "89685dac",
           "1500": "5daeb51f",
           "3000": "5378c053"
-        }
+        },
+        "svgHash": "5198b3e7"
       },
       "athletic": {
         "slug": "athletic",
@@ -325,7 +351,8 @@
           "700": "9f09aa77",
           "1500": "24a45d88",
           "3000": "12f69c33"
-        }
+        },
+        "svgHash": "5c883ff4"
       },
       "atletico-goianiense": {
         "slug": "atletico-goianiense",
@@ -339,7 +366,8 @@
           "700": "bddac467",
           "1500": "1ec31f5e",
           "3000": "bdb71ff5"
-        }
+        },
+        "svgHash": "1c00de59"
       },
       "avai": {
         "slug": "avai",
@@ -353,7 +381,8 @@
           "700": "61137d55",
           "1500": "a993e9d9",
           "3000": "c86b95bf"
-        }
+        },
+        "svgHash": "e1201ac0"
       },
       "botafogo-sp": {
         "slug": "botafogo-sp",
@@ -367,7 +396,8 @@
           "700": "5b7e8bb3",
           "1500": "3b5c1c77",
           "3000": "da0556ce"
-        }
+        },
+        "svgHash": "3fdb0a0f"
       },
       "ceara": {
         "slug": "ceara",
@@ -381,7 +411,8 @@
           "700": "76058858",
           "1500": "2fc2a0b6",
           "3000": "64ed7438"
-        }
+        },
+        "svgHash": "ea971362"
       },
       "crb": {
         "slug": "crb",
@@ -395,13 +426,15 @@
           "700": "23bbb9c2",
           "1500": "dac43045",
           "3000": "cfef8906"
-        }
+        },
+        "svgHash": "8414d635"
       },
       "criciuma": {
         "slug": "criciuma",
         "name": "Criciúma",
         "hash": "10d1303b",
-        "league": "brazilian-serie-b"
+        "league": "brazilian-serie-b",
+        "svgHash": "f9544a24"
       },
       "cuiaba": {
         "slug": "cuiaba",
@@ -415,7 +448,8 @@
           "700": "b1490990",
           "1500": "b72d27d6",
           "3000": "061fabe2"
-        }
+        },
+        "svgHash": "1c9e40a4"
       },
       "fortaleza": {
         "slug": "fortaleza",
@@ -429,7 +463,8 @@
           "700": "b0aa0e9c",
           "1500": "e603dd38",
           "3000": "d0a1f6f2"
-        }
+        },
+        "svgHash": "ff8312e4"
       },
       "goias": {
         "slug": "goias",
@@ -443,7 +478,8 @@
           "700": "737efc88",
           "1500": "3c5d81cd",
           "3000": "10415aac"
-        }
+        },
+        "svgHash": "b82eb81f"
       },
       "londrina": {
         "slug": "londrina",
@@ -457,7 +493,8 @@
           "700": "87afbee1",
           "1500": "427cd731",
           "3000": "80b5727e"
-        }
+        },
+        "svgHash": "403bd5cc"
       },
       "juventude": {
         "slug": "juventude",
@@ -471,7 +508,8 @@
           "700": "5cee27ae",
           "1500": "4459defe",
           "3000": "91c0ae05"
-        }
+        },
+        "svgHash": "3d6aeb26"
       },
       "nautico": {
         "slug": "nautico",
@@ -485,7 +523,8 @@
           "700": "b6200943",
           "1500": "aaf2edca",
           "3000": "d172fb51"
-        }
+        },
+        "svgHash": "293d1770"
       },
       "novorizontino": {
         "slug": "novorizontino",
@@ -499,7 +538,8 @@
           "700": "58f79a6e",
           "1500": "0d158590",
           "3000": "ff90a8b5"
-        }
+        },
+        "svgHash": "50300edc"
       },
       "operario-ferroviario": {
         "slug": "operario-ferroviario",
@@ -513,13 +553,15 @@
           "700": "5cb1e150",
           "1500": "74223dbc",
           "3000": "ce045380"
-        }
+        },
+        "svgHash": "82cf1d57"
       },
       "ponte-preta": {
         "slug": "ponte-preta",
         "name": "Ponte Preta",
         "hash": "a461a44c",
-        "league": "brazilian-serie-b"
+        "league": "brazilian-serie-b",
+        "svgHash": "c2c38a92"
       },
       "sao-bernardo": {
         "slug": "sao-bernardo",
@@ -533,7 +575,8 @@
           "700": "469ae35c",
           "1500": "77e20aa9",
           "3000": "55b16349"
-        }
+        },
+        "svgHash": "34147f6a"
       },
       "sport-recife": {
         "slug": "sport-recife",
@@ -547,7 +590,8 @@
           "700": "2655ece9",
           "1500": "6af854c7",
           "3000": "3cbe948d"
-        }
+        },
+        "svgHash": "19579999"
       },
       "vila-nova": {
         "slug": "vila-nova",
@@ -561,7 +605,8 @@
           "700": "69d803d9",
           "1500": "d289512b",
           "3000": "e23b79fa"
-        }
+        },
+        "svgHash": "d00df8c0"
       },
       "amazonas": {
         "slug": "amazonas",
@@ -575,7 +620,8 @@
           "700": "d435555a",
           "1500": "a0a806a0",
           "3000": "29d1cd19"
-        }
+        },
+        "svgHash": "2ec761db"
       },
       "ferroviaria": {
         "slug": "ferroviaria",
@@ -589,7 +635,8 @@
           "700": "ee71494b",
           "1500": "098f33ed",
           "3000": "7ac8f1de"
-        }
+        },
+        "svgHash": "1006620d"
       },
       "paysandu": {
         "slug": "paysandu",
@@ -603,7 +650,8 @@
           "700": "97eecef1",
           "1500": "4ff5e0ca",
           "3000": "d3c7567d"
-        }
+        },
+        "svgHash": "0c971ee3"
       },
       "volta-redonda": {
         "slug": "volta-redonda",
@@ -617,7 +665,8 @@
           "700": "9e002e7b",
           "1500": "ad62bddf",
           "3000": "f085e4b0"
-        }
+        },
+        "svgHash": "e7b50280"
       },
       "itabaiana": {
         "slug": "itabaiana",
@@ -631,7 +680,8 @@
           "700": "d5e947da",
           "1500": "1fc0185f",
           "3000": "1f787292"
-        }
+        },
+        "svgHash": "f3968b15"
       },
       "anapolis": {
         "slug": "anapolis",
@@ -645,13 +695,15 @@
           "700": "6340f789",
           "1500": "468880e1",
           "3000": "c8cb6140"
-        }
+        },
+        "svgHash": "fc10f342"
       },
       "barra": {
         "slug": "barra",
         "name": "Barra",
         "hash": "89fab286",
-        "league": "brazilian-serie-c"
+        "league": "brazilian-serie-c",
+        "svgHash": "62d87399"
       },
       "botafogo-pb": {
         "slug": "botafogo-pb",
@@ -665,7 +717,8 @@
           "700": "cd294317",
           "1500": "f503047f",
           "3000": "897c1fc2"
-        }
+        },
+        "svgHash": "2998e854"
       },
       "brusque": {
         "slug": "brusque",
@@ -679,7 +732,8 @@
           "700": "5511cc9f",
           "1500": "2d44c5d3",
           "3000": "2cb42461"
-        }
+        },
+        "svgHash": "a5cb8b9d"
       },
       "caxias": {
         "slug": "caxias",
@@ -693,7 +747,8 @@
           "700": "87683e4f",
           "1500": "bb32286e",
           "3000": "3096a2b1"
-        }
+        },
+        "svgHash": "23095f4f"
       },
       "confianca": {
         "slug": "confianca",
@@ -707,7 +762,8 @@
           "700": "5fd4e2d0",
           "1500": "e8003149",
           "3000": "90bff01b"
-        }
+        },
+        "svgHash": "a122ca0a"
       },
       "figueirense": {
         "slug": "figueirense",
@@ -721,7 +777,8 @@
           "700": "6e4e3630",
           "1500": "8b8c1344",
           "3000": "e28d7d4d"
-        }
+        },
+        "svgHash": "f1dac69f"
       },
       "floresta": {
         "slug": "floresta",
@@ -735,7 +792,8 @@
           "700": "f5b8e67a",
           "1500": "cca61fa4",
           "3000": "5101caed"
-        }
+        },
+        "svgHash": "57410b0b"
       },
       "inter-de-limeira": {
         "slug": "inter-de-limeira",
@@ -749,7 +807,8 @@
           "700": "052ad3c9",
           "1500": "986ab25f",
           "3000": "7f467dd5"
-        }
+        },
+        "svgHash": "7a85c9c3"
       },
       "ituano": {
         "slug": "ituano",
@@ -763,13 +822,15 @@
           "700": "2f59703e",
           "1500": "a1a06460",
           "3000": "f92069dc"
-        }
+        },
+        "svgHash": "133a46be"
       },
       "maranhao": {
         "slug": "maranhao",
         "name": "Maranhão",
         "hash": "2d42d260",
-        "league": "brazilian-serie-c"
+        "league": "brazilian-serie-c",
+        "svgHash": "b6beffcb"
       },
       "maringa": {
         "slug": "maringa",
@@ -783,7 +844,8 @@
           "700": "ca053062",
           "1500": "b501854d",
           "3000": "d6601260"
-        }
+        },
+        "svgHash": "2a26fe29"
       },
       "santa-cruz": {
         "slug": "santa-cruz",
@@ -797,7 +859,8 @@
           "700": "dec0f5ff",
           "1500": "7f7d0120",
           "3000": "72dd6e85"
-        }
+        },
+        "svgHash": "e9695809"
       },
       "ypiranga": {
         "slug": "ypiranga",
@@ -811,7 +874,8 @@
           "700": "121585e7",
           "1500": "08938ace",
           "3000": "7c15bffd"
-        }
+        },
+        "svgHash": "1e642e78"
       },
       "guarani": {
         "slug": "guarani",
@@ -825,7 +889,8 @@
           "700": "afd314ce",
           "1500": "3fd47462",
           "3000": "c9611b27"
-        }
+        },
+        "svgHash": "56d81a6c"
       },
       "nacional-am": {
         "slug": "nacional-am",
@@ -839,7 +904,8 @@
           "700": "aa54e40a",
           "1500": "84c689e8",
           "3000": "c7bdac3b"
-        }
+        },
+        "svgHash": "754888df"
       },
       "manauara": {
         "slug": "manauara",
@@ -853,7 +919,8 @@
           "700": "cf8ca82f",
           "1500": "fa9a8cf5",
           "3000": "7fd65d77"
-        }
+        },
+        "svgHash": "60109994"
       },
       "sao-raimundo-rr": {
         "slug": "sao-raimundo-rr",
@@ -867,7 +934,8 @@
           "700": "98fc977b",
           "1500": "7c286cd5",
           "3000": "bf41451d"
-        }
+        },
+        "svgHash": "f9a079be"
       },
       "manaus": {
         "slug": "manaus",
@@ -881,7 +949,8 @@
           "700": "2b5d81f0",
           "1500": "ca2d3abb",
           "3000": "0115a074"
-        }
+        },
+        "svgHash": "affd2d2d"
       },
       "gremio-atletico-sampaio": {
         "slug": "gremio-atletico-sampaio",
@@ -895,7 +964,8 @@
           "700": "fcf1c01a",
           "1500": "756ff2ac",
           "3000": "ccbb9a23"
-        }
+        },
+        "svgHash": "ff78a08d"
       },
       "monte-roraima": {
         "slug": "monte-roraima",
@@ -909,7 +979,8 @@
           "700": "03cd524e",
           "1500": "0dc17b30",
           "3000": "f4c880ab"
-        }
+        },
+        "svgHash": "e06f7982"
       },
       "porto-velho": {
         "slug": "porto-velho",
@@ -923,7 +994,8 @@
           "700": "b560f3ea",
           "1500": "8c49e5c3",
           "3000": "5ee93adc"
-        }
+        },
+        "svgHash": "95a8e558"
       },
       "araguaina": {
         "slug": "araguaina",
@@ -937,7 +1009,8 @@
           "700": "469013e4",
           "1500": "36506659",
           "3000": "f3349c24"
-        }
+        },
+        "svgHash": "5124b290"
       },
       "guapore": {
         "slug": "guapore",
@@ -951,7 +1024,8 @@
           "700": "fb955764",
           "1500": "28c49ff2",
           "3000": "441a06d9"
-        }
+        },
+        "svgHash": "fbc1bee7"
       },
       "independencia-ac": {
         "slug": "independencia-ac",
@@ -965,7 +1039,8 @@
           "700": "c4e57851",
           "1500": "571c6be4",
           "3000": "54d82fe5"
-        }
+        },
+        "svgHash": "c19dea27"
       },
       "galvez": {
         "slug": "galvez",
@@ -979,7 +1054,8 @@
           "700": "a1e7e88d",
           "1500": "8b5737b7",
           "3000": "6d42787f"
-        }
+        },
+        "svgHash": "8da72ab9"
       },
       "humaita-ac": {
         "slug": "humaita-ac",
@@ -993,7 +1069,8 @@
           "700": "bf6d9cf7",
           "1500": "6915acfd",
           "3000": "cb398863"
-        }
+        },
+        "svgHash": "a826c2f1"
       },
       "gama": {
         "slug": "gama",
@@ -1007,7 +1084,8 @@
           "700": "c7592aa4",
           "1500": "9f33501e",
           "3000": "df9b8473"
-        }
+        },
+        "svgHash": "f679a06c"
       },
       "luverdense": {
         "slug": "luverdense",
@@ -1021,7 +1099,8 @@
           "700": "dc71e0c4",
           "1500": "8330cabd",
           "3000": "8b92cada"
-        }
+        },
+        "svgHash": "b6f2a5bc"
       },
       "aparecidense": {
         "slug": "aparecidense",
@@ -1035,7 +1114,8 @@
           "700": "c9783bb2",
           "1500": "436a7c86",
           "3000": "e28e66ca"
-        }
+        },
+        "svgHash": "e29cc851"
       },
       "brasiliense": {
         "slug": "brasiliense",
@@ -1049,7 +1129,8 @@
           "700": "f0e85301",
           "1500": "39099b40",
           "3000": "da54612e"
-        }
+        },
+        "svgHash": "6dfc7b5d"
       },
       "primavera": {
         "slug": "primavera",
@@ -1063,7 +1144,8 @@
           "700": "74d207eb",
           "1500": "c416fb2c",
           "3000": "e36e413d"
-        }
+        },
+        "svgHash": "8f028305"
       },
       "inhumas": {
         "slug": "inhumas",
@@ -1077,7 +1159,8 @@
           "700": "4105deec",
           "1500": "dc3c5e19",
           "3000": "8bd65460"
-        }
+        },
+        "svgHash": "7472c0e4"
       },
       "capital-cf": {
         "slug": "capital-cf",
@@ -1091,7 +1174,8 @@
           "700": "ff7ea45a",
           "1500": "a1a53eaf",
           "3000": "3b78bec4"
-        }
+        },
+        "svgHash": "d95cbbb7"
       },
       "goiatuba": {
         "slug": "goiatuba",
@@ -1105,7 +1189,8 @@
           "700": "b67e8789",
           "1500": "307fe37e",
           "3000": "d0ae5962"
-        }
+        },
+        "svgHash": "3ddf360c"
       },
       "mixto": {
         "slug": "mixto",
@@ -1119,7 +1204,8 @@
           "700": "907746e2",
           "1500": "22c8666a",
           "3000": "c60ea7bd"
-        }
+        },
+        "svgHash": "ed64ced8"
       },
       "operario-varzea-grandense": {
         "slug": "operario-varzea-grandense",
@@ -1133,7 +1219,8 @@
           "700": "253f6334",
           "1500": "272a2bf1",
           "3000": "15064a59"
-        }
+        },
+        "svgHash": "4f4c0bf5"
       },
       "uniao-rondonopolis": {
         "slug": "uniao-rondonopolis",
@@ -1147,7 +1234,8 @@
           "700": "4ace726e",
           "1500": "2aadf69d",
           "3000": "32125f8a"
-        }
+        },
+        "svgHash": "f7dc2b83"
       },
       "ceilandia": {
         "slug": "ceilandia",
@@ -1161,7 +1249,8 @@
           "700": "9d5edd5c",
           "1500": "5b1a063d",
           "3000": "72900b0f"
-        }
+        },
+        "svgHash": "b6f513c8"
       },
       "imperatriz": {
         "slug": "imperatriz",
@@ -1175,7 +1264,8 @@
           "700": "369c3edf",
           "1500": "eff66a49",
           "3000": "9b847ee4"
-        }
+        },
+        "svgHash": "fee8954e"
       },
       "trem": {
         "slug": "trem",
@@ -1189,7 +1279,8 @@
           "700": "ad0923df",
           "1500": "b0fcbc0b",
           "3000": "954d9f8c"
-        }
+        },
+        "svgHash": "be8c708a"
       },
       "aguia-de-maraba": {
         "slug": "aguia-de-maraba",
@@ -1203,7 +1294,8 @@
           "700": "7f9508bc",
           "1500": "a9adf4fd",
           "3000": "09f3f698"
-        }
+        },
+        "svgHash": "9ca34908"
       },
       "tuna-luso": {
         "slug": "tuna-luso",
@@ -1217,7 +1309,8 @@
           "700": "7e7b3f7a",
           "1500": "a064f1b8",
           "3000": "b93422c5"
-        }
+        },
+        "svgHash": "94e8a886"
       },
       "tocantinopolis": {
         "slug": "tocantinopolis",
@@ -1231,7 +1324,8 @@
           "700": "2da49083",
           "1500": "318df6d3",
           "3000": "a2e65477"
-        }
+        },
+        "svgHash": "9a1656c3"
       },
       "oratorio": {
         "slug": "oratorio",
@@ -1245,7 +1339,8 @@
           "700": "4ec32521",
           "1500": "c0af72aa",
           "3000": "529e1975"
-        }
+        },
+        "svgHash": "1326d3e1"
       },
       "maracana": {
         "slug": "maracana",
@@ -1259,7 +1354,8 @@
           "700": "18b69502",
           "1500": "91ec6f58",
           "3000": "e12e6b4c"
-        }
+        },
+        "svgHash": "edb86c3d"
       },
       "iguatu": {
         "slug": "iguatu",
@@ -1273,7 +1369,8 @@
           "700": "c4c1ad09",
           "1500": "0a6582f4",
           "3000": "bdc7a955"
-        }
+        },
+        "svgHash": "03d214b6"
       },
       "iape": {
         "slug": "iape",
@@ -1287,7 +1384,8 @@
           "700": "528d170a",
           "1500": "ea6b919f",
           "3000": "8ba0d219"
-        }
+        },
+        "svgHash": "775406dd"
       },
       "sampaio-correa": {
         "slug": "sampaio-correa",
@@ -1301,7 +1399,8 @@
           "700": "d4b29471",
           "1500": "d4451fda",
           "3000": "7e7ad259"
-        }
+        },
+        "svgHash": "4e280278"
       },
       "moto-club-sao-luis": {
         "slug": "moto-club-sao-luis",
@@ -1315,7 +1414,8 @@
           "700": "3d27f76d",
           "1500": "bfafa2a1",
           "3000": "804f3a0d"
-        }
+        },
+        "svgHash": "0fcfa001"
       },
       "parnahyba": {
         "slug": "parnahyba",
@@ -1329,7 +1429,8 @@
           "700": "401ea299",
           "1500": "2c51ec7d",
           "3000": "44f6c6bd"
-        }
+        },
+        "svgHash": "43b98d70"
       },
       "fluminense-pi": {
         "slug": "fluminense-pi",
@@ -1343,7 +1444,8 @@
           "700": "759d6101",
           "1500": "1196932f",
           "3000": "aec5f9cd"
-        }
+        },
+        "svgHash": "68d7d53a"
       },
       "piaui": {
         "slug": "piaui",
@@ -1357,7 +1459,8 @@
           "700": "88945bc6",
           "1500": "49b41bcd",
           "3000": "83624772"
-        }
+        },
+        "svgHash": "c8ffcba2"
       },
       "ferroviario-ce": {
         "slug": "ferroviario-ce",
@@ -1371,7 +1474,8 @@
           "700": "2c64a451",
           "1500": "5d2cc5c6",
           "3000": "414eae2f"
-        }
+        },
+        "svgHash": "6047676e"
       },
       "altos": {
         "slug": "altos",
@@ -1385,7 +1489,8 @@
           "700": "c6ee62f2",
           "1500": "17916f27",
           "3000": "321900c4"
-        }
+        },
+        "svgHash": "ae98c616"
       },
       "atletico-cearense": {
         "slug": "atletico-cearense",
@@ -1399,7 +1504,8 @@
           "700": "82726b02",
           "1500": "b7252065",
           "3000": "c6d6660c"
-        }
+        },
+        "svgHash": "b8092db3"
       },
       "tirol": {
         "slug": "tirol",
@@ -1413,7 +1519,8 @@
           "700": "1be4d69a",
           "1500": "79686929",
           "3000": "428586ba"
-        }
+        },
+        "svgHash": "408bd995"
       },
       "america-rn": {
         "slug": "america-rn",
@@ -1427,7 +1534,8 @@
           "700": "a6b4beff",
           "1500": "db1d5f67",
           "3000": "c14f9385"
-        }
+        },
+        "svgHash": "a2d4f790"
       },
       "maguary-pe": {
         "slug": "maguary-pe",
@@ -1441,7 +1549,8 @@
           "700": "17d7315d",
           "1500": "d231dec5",
           "3000": "1df0f41f"
-        }
+        },
+        "svgHash": "353a5178"
       },
       "abc": {
         "slug": "abc",
@@ -1455,7 +1564,8 @@
           "700": "9a745131",
           "1500": "0c29365d",
           "3000": "250a8238"
-        }
+        },
+        "svgHash": "c228e815"
       },
       "sousa": {
         "slug": "sousa",
@@ -1469,7 +1579,8 @@
           "700": "9975e730",
           "1500": "2a2715b9",
           "3000": "998bf280"
-        }
+        },
+        "svgHash": "046f09e9"
       },
       "central-pe": {
         "slug": "central-pe",
@@ -1483,7 +1594,8 @@
           "700": "c91595e2",
           "1500": "41f492df",
           "3000": "9ff3a2a4"
-        }
+        },
+        "svgHash": "68bc5752"
       },
       "laguna-rn": {
         "slug": "laguna-rn",
@@ -1497,7 +1609,8 @@
           "700": "0aee2f03",
           "1500": "5c1f567f",
           "3000": "f5771efd"
-        }
+        },
+        "svgHash": "43730b01"
       },
       "treze": {
         "slug": "treze",
@@ -1511,7 +1624,8 @@
           "700": "55f18fd3",
           "1500": "de25f90f",
           "3000": "fffcef83"
-        }
+        },
+        "svgHash": "e4c7d68c"
       },
       "sergipe": {
         "slug": "sergipe",
@@ -1525,7 +1639,8 @@
           "700": "c2f55fbf",
           "1500": "10bf827e",
           "3000": "584795b9"
-        }
+        },
+        "svgHash": "29092f01"
       },
       "serra-branca": {
         "slug": "serra-branca",
@@ -1539,7 +1654,8 @@
           "700": "73a0a5a3",
           "1500": "a57aa35c",
           "3000": "18fa8c47"
-        }
+        },
+        "svgHash": "aae22f46"
       },
       "lagarto": {
         "slug": "lagarto",
@@ -1553,7 +1669,8 @@
           "700": "67b58658",
           "1500": "a7634fd0",
           "3000": "da920895"
-        }
+        },
+        "svgHash": "7cc2d0e7"
       },
       "retro": {
         "slug": "retro",
@@ -1567,7 +1684,8 @@
           "700": "039fab4b",
           "1500": "d8a19152",
           "3000": "c04e62dd"
-        }
+        },
+        "svgHash": "2e12d702"
       },
       "decisao": {
         "slug": "decisao",
@@ -1581,7 +1699,8 @@
           "700": "f13fb16e",
           "1500": "a112ce3c",
           "3000": "591dc818"
-        }
+        },
+        "svgHash": "9d00c7de"
       },
       "csa": {
         "slug": "csa",
@@ -1595,7 +1714,8 @@
           "700": "2cf265ce",
           "1500": "c2419073",
           "3000": "0540db47"
-        }
+        },
+        "svgHash": "246435f3"
       },
       "juazeirense": {
         "slug": "juazeirense",
@@ -1609,7 +1729,8 @@
           "700": "0df2ca83",
           "1500": "1df41cef",
           "3000": "4ca1691a"
-        }
+        },
+        "svgHash": "d05b81a7"
       },
       "asa": {
         "slug": "asa",
@@ -1623,7 +1744,8 @@
           "700": "27f46fa4",
           "1500": "866aabfd",
           "3000": "71e817f5"
-        }
+        },
+        "svgHash": "25c2c4d6"
       },
       "jacuipense": {
         "slug": "jacuipense",
@@ -1637,7 +1759,8 @@
           "700": "cdb2e255",
           "1500": "f33bb864",
           "3000": "a8d88737"
-        }
+        },
+        "svgHash": "bdd9fc93"
       },
       "cse": {
         "slug": "cse",
@@ -1651,7 +1774,8 @@
           "700": "ce7ac827",
           "1500": "8582d92f",
           "3000": "71f9e68b"
-        }
+        },
+        "svgHash": "f0406cb1"
       },
       "atletico-de-alagoinhas": {
         "slug": "atletico-de-alagoinhas",
@@ -1665,7 +1789,8 @@
           "700": "927acbb6",
           "1500": "3553a7ea",
           "3000": "39ce5109"
-        }
+        },
+        "svgHash": "927d158c"
       },
       "uberlandia": {
         "slug": "uberlandia",
@@ -1679,7 +1804,8 @@
           "700": "b6151a23",
           "1500": "94587aa8",
           "3000": "3e4ed05a"
-        }
+        },
+        "svgHash": "a21fb829"
       },
       "betim": {
         "slug": "betim",
@@ -1693,7 +1819,8 @@
           "700": "10e75926",
           "1500": "f6efa1fe",
           "3000": "e3bd8bf7"
-        }
+        },
+        "svgHash": "f53c5ab0"
       },
       "crac": {
         "slug": "crac",
@@ -1707,7 +1834,8 @@
           "700": "7f30bbc5",
           "1500": "b3e64eb6",
           "3000": "b891dee4"
-        }
+        },
+        "svgHash": "3d17ddb5"
       },
       "ivinhema": {
         "slug": "ivinhema",
@@ -1721,7 +1849,8 @@
           "700": "99731d8a",
           "1500": "ca6d72ce",
           "3000": "c10f3ef8"
-        }
+        },
+        "svgHash": "7f946758"
       },
       "abecat-ouvidorense": {
         "slug": "abecat-ouvidorense",
@@ -1735,7 +1864,8 @@
           "700": "6214f2e8",
           "1500": "7ef12392",
           "3000": "d4a53138"
-        }
+        },
+        "svgHash": "95c26738"
       },
       "operario-ms": {
         "slug": "operario-ms",
@@ -1749,7 +1879,8 @@
           "700": "33bf1adc",
           "1500": "34666118",
           "3000": "edb56799"
-        }
+        },
+        "svgHash": "10d966c3"
       },
       "democrata-gv": {
         "slug": "democrata-gv",
@@ -1763,7 +1894,8 @@
           "700": "c2af088c",
           "1500": "37b37051",
           "3000": "26b17350"
-        }
+        },
+        "svgHash": "42837773"
       },
       "tombense": {
         "slug": "tombense",
@@ -1777,7 +1909,8 @@
           "700": "6e1646b6",
           "1500": "b195a952",
           "3000": "1d1def1f"
-        }
+        },
+        "svgHash": "2024ae67"
       },
       "vitoria-es": {
         "slug": "vitoria-es",
@@ -1791,7 +1924,8 @@
           "700": "7e4646c9",
           "1500": "c7ea02a9",
           "3000": "5ac238de"
-        }
+        },
+        "svgHash": "a49cf0f9"
       },
       "rio-branco-es": {
         "slug": "rio-branco-es",
@@ -1805,7 +1939,8 @@
           "700": "b248ea71",
           "1500": "48047aeb",
           "3000": "deef4554"
-        }
+        },
+        "svgHash": "c28160e2"
       },
       "porto-ba": {
         "slug": "porto-ba",
@@ -1819,7 +1954,8 @@
           "700": "114dbd8f",
           "1500": "e56e3587",
           "3000": "7195914a"
-        }
+        },
+        "svgHash": "91072166"
       },
       "real-noroeste": {
         "slug": "real-noroeste",
@@ -1833,7 +1969,8 @@
           "700": "7dd7667f",
           "1500": "cfce88a2",
           "3000": "416ab88c"
-        }
+        },
+        "svgHash": "6a59b99b"
       },
       "portuguesa": {
         "slug": "portuguesa",
@@ -1847,7 +1984,8 @@
           "700": "6da8e896",
           "1500": "54cc500d",
           "3000": "f636cd8e"
-        }
+        },
+        "svgHash": "af1901b1"
       },
       "agua-santa": {
         "slug": "agua-santa",
@@ -1861,7 +1999,8 @@
           "700": "0b3791e2",
           "1500": "a08fa4e0",
           "3000": "da21069f"
-        }
+        },
+        "svgHash": "41285396"
       },
       "portuguesa-rj": {
         "slug": "portuguesa-rj",
@@ -1875,7 +2014,8 @@
           "700": "e342eeed",
           "1500": "07150e95",
           "3000": "6b34d2e7"
-        }
+        },
+        "svgHash": "991403d4"
       },
       "america-rj": {
         "slug": "america-rj",
@@ -1889,7 +2029,8 @@
           "700": "d8446fdf",
           "1500": "0cd7bf6d",
           "3000": "ea3250c9"
-        }
+        },
+        "svgHash": "40827439"
       },
       "madureira": {
         "slug": "madureira",
@@ -1903,7 +2044,8 @@
           "700": "ad576967",
           "1500": "ad02d7fa",
           "3000": "892ba846"
-        }
+        },
+        "svgHash": "4a974543"
       },
       "pouso-alegre": {
         "slug": "pouso-alegre",
@@ -1917,7 +2059,8 @@
           "700": "85045133",
           "1500": "2c109edc",
           "3000": "ef94a857"
-        }
+        },
+        "svgHash": "1f1e7d56"
       },
       "xv-de-piracicaba": {
         "slug": "xv-de-piracicaba",
@@ -1931,7 +2074,8 @@
           "700": "d0047ee0",
           "1500": "013d90c1",
           "3000": "7f1baa1d"
-        }
+        },
+        "svgHash": "afef9da4"
       },
       "noroeste": {
         "slug": "noroeste",
@@ -1945,7 +2089,8 @@
           "700": "dd255d98",
           "1500": "44453912",
           "3000": "cd211e97"
-        }
+        },
+        "svgHash": "a97a26d9"
       },
       "velo-clube": {
         "slug": "velo-clube",
@@ -1959,7 +2104,8 @@
           "700": "33b51a08",
           "1500": "9cf7d6f2",
           "3000": "6af2e2a9"
-        }
+        },
+        "svgHash": "a792b061"
       },
       "sampaio-correa-rj": {
         "slug": "sampaio-correa-rj",
@@ -1973,7 +2119,8 @@
           "700": "7dfcc301",
           "1500": "f4857a54",
           "3000": "d6b44568"
-        }
+        },
+        "svgHash": "7ce3b363"
       },
       "nova-iguacu": {
         "slug": "nova-iguacu",
@@ -1987,7 +2134,8 @@
           "700": "c1664d9d",
           "1500": "2ab05f68",
           "3000": "859a9501"
-        }
+        },
+        "svgHash": "40f3d661"
       },
       "marica": {
         "slug": "marica",
@@ -2001,7 +2149,8 @@
           "700": "575b4c19",
           "1500": "03aa1608",
           "3000": "62494479"
-        }
+        },
+        "svgHash": "117cf779"
       },
       "santa-catarina": {
         "slug": "santa-catarina",
@@ -2015,7 +2164,8 @@
           "700": "80932de8",
           "1500": "a70bf5d1",
           "3000": "ac26ddf2"
-        }
+        },
+        "svgHash": "9ffc6947"
       },
       "cianorte": {
         "slug": "cianorte",
@@ -2029,7 +2179,8 @@
           "700": "b4bce48b",
           "1500": "baf6c405",
           "3000": "9ec37770"
-        }
+        },
+        "svgHash": "3496e0d1"
       },
       "fc-cascavel": {
         "slug": "fc-cascavel",
@@ -2043,7 +2194,8 @@
           "700": "83bda8b6",
           "1500": "3efdcf70",
           "3000": "ca6c3218"
-        }
+        },
+        "svgHash": "1126ab65"
       },
       "sao-luiz": {
         "slug": "sao-luiz",
@@ -2057,7 +2209,8 @@
           "700": "22928afc",
           "1500": "7804eea0",
           "3000": "a86983d0"
-        }
+        },
+        "svgHash": "c4c33488"
       },
       "joinville": {
         "slug": "joinville",
@@ -2071,7 +2224,8 @@
           "700": "d6f74fec",
           "1500": "996d821e",
           "3000": "4c7de12d"
-        }
+        },
+        "svgHash": "3c65adf4"
       },
       "guarany-de-bage": {
         "slug": "guarany-de-bage",
@@ -2085,7 +2239,8 @@
           "700": "c1ca842b",
           "1500": "ab910a10",
           "3000": "bccd6746"
-        }
+        },
+        "svgHash": "11910dae"
       },
       "blumenau": {
         "slug": "blumenau",
@@ -2099,7 +2254,8 @@
           "700": "7461ade9",
           "1500": "cea11645",
           "3000": "4dec6ad6"
-        }
+        },
+        "svgHash": "7194a5ca"
       },
       "marcilio-dias": {
         "slug": "marcilio-dias",
@@ -2113,7 +2269,8 @@
           "700": "29307a4b",
           "1500": "e6914be8",
           "3000": "570fc060"
-        }
+        },
+        "svgHash": "d838b08f"
       },
       "sao-joseense": {
         "slug": "sao-joseense",
@@ -2127,7 +2284,8 @@
           "700": "755b3936",
           "1500": "cf0fcdf1",
           "3000": "d4997142"
-        }
+        },
+        "svgHash": "4d34af6a"
       },
       "sao-jose-rs": {
         "slug": "sao-jose-rs",
@@ -2141,7 +2299,8 @@
           "700": "7fef3330",
           "1500": "bf25c539",
           "3000": "91b5d184"
-        }
+        },
+        "svgHash": "757fc073"
       },
       "brasil-de-pelotas": {
         "slug": "brasil-de-pelotas",
@@ -2155,7 +2314,8 @@
           "700": "7a2ad104",
           "1500": "f9e296ce",
           "3000": "8c5742b6"
-        }
+        },
+        "svgHash": "5bd09968"
       },
       "azuriz": {
         "slug": "azuriz",
@@ -2169,7 +2329,8 @@
           "700": "75998bd9",
           "1500": "d31d3171",
           "3000": "0aab496a"
-        }
+        },
+        "svgHash": "3e061e70"
       },
       "copa-do-brasil": {
         "slug": "copa-do-brasil",
@@ -2183,7 +2344,8 @@
           "700": "c59f4865",
           "1500": "b467a942",
           "3000": "3f1597b3"
-        }
+        },
+        "svgHash": "38906abe"
       },
       "copa-do-nordeste": {
         "slug": "copa-do-nordeste",
@@ -2197,7 +2359,8 @@
           "700": "8d807fe0",
           "1500": "f4d3cdf7",
           "3000": "7d167f4c"
-        }
+        },
+        "svgHash": "040a8e36"
       },
       "varzea-grande": {
         "slug": "varzea-grande",
@@ -2211,7 +2374,8 @@
           "700": "1e99ce9d",
           "1500": "0f3a51ca",
           "3000": "a634f7d9"
-        }
+        },
+        "svgHash": "bc533a81"
       },
       "alegrense": {
         "slug": "alegrense",
@@ -2225,7 +2389,8 @@
           "700": "5c0607cb",
           "1500": "741f2a58",
           "3000": "9cdeb1a5"
-        }
+        },
+        "svgHash": "0230753f"
       },
       "america-go": {
         "slug": "america-go",
@@ -2239,7 +2404,8 @@
           "700": "fda4a642",
           "1500": "ba25a03a",
           "3000": "e997f716"
-        }
+        },
+        "svgHash": "38ecb2a9"
       },
       "america-pe": {
         "slug": "america-pe",
@@ -2253,7 +2419,8 @@
           "700": "812bad5f",
           "1500": "1ff729ba",
           "3000": "f5ab2a54"
-        }
+        },
+        "svgHash": "45c08532"
       },
       "america-de-joinville": {
         "slug": "america-de-joinville",
@@ -2267,7 +2434,8 @@
           "700": "dd3cbdce",
           "1500": "58dca90b",
           "3000": "168aecff"
-        }
+        },
+        "svgHash": "8d451a0f"
       },
       "anapolina": {
         "slug": "anapolina",
@@ -2281,7 +2449,8 @@
           "700": "b1c3f885",
           "1500": "50f85ea8",
           "3000": "7f0ba49f"
-        }
+        },
+        "svgHash": "bcc1b8b7"
       },
       "caldense": {
         "slug": "caldense",
@@ -2295,7 +2464,8 @@
           "700": "cbcf1c34",
           "1500": "1137e2cd",
           "3000": "936453af"
-        }
+        },
+        "svgHash": "362317b8"
       },
       "bahia-de-feira": {
         "slug": "bahia-de-feira",
@@ -2309,7 +2479,8 @@
           "700": "7f9c29bd",
           "1500": "1aadb887",
           "3000": "4b670826"
-        }
+        },
+        "svgHash": "9cd254ca"
       },
       "cabofriense": {
         "slug": "cabofriense",
@@ -2323,7 +2494,8 @@
           "700": "c82e8ae3",
           "1500": "d646b542",
           "3000": "a0c14408"
-        }
+        },
+        "svgHash": "b2d19432"
       },
       "atletico-acreano": {
         "slug": "atletico-acreano",
@@ -2337,7 +2509,8 @@
           "700": "404d3cfe",
           "1500": "598dafa8",
           "3000": "8946f1e7"
-        }
+        },
+        "svgHash": "521804f1"
       },
       "bangu": {
         "slug": "bangu",
@@ -2351,7 +2524,8 @@
           "700": "0360d9bc",
           "1500": "6d77c691",
           "3000": "e62491f4"
-        }
+        },
+        "svgHash": "eaa13cd0"
       },
       "boa-esporte": {
         "slug": "boa-esporte",
@@ -2365,7 +2539,8 @@
           "700": "70ee3949",
           "1500": "bdbf1468",
           "3000": "781f202c"
-        }
+        },
+        "svgHash": "9e3a4cd0"
       },
       "campinense": {
         "slug": "campinense",
@@ -2379,7 +2554,8 @@
           "700": "23ec1890",
           "1500": "7b7fdbda",
           "3000": "72a7ad7b"
-        }
+        },
+        "svgHash": "39413b83"
       },
       "campo-grande-rj": {
         "slug": "campo-grande-rj",
@@ -2393,7 +2569,8 @@
           "700": "536abc5c",
           "1500": "f5775adf",
           "3000": "deff619c"
-        }
+        },
+        "svgHash": "bd23ce19"
       },
       "15-de-novembro": {
         "slug": "15-de-novembro",
@@ -2407,7 +2584,8 @@
           "700": "fce065dd",
           "1500": "7f0e1ac3",
           "3000": "02cfc94f"
-        }
+        },
+        "svgHash": "ca24c101"
       },
       "juventus-da-mooca": {
         "slug": "juventus-da-mooca",
@@ -2421,7 +2599,8 @@
           "700": "811d2b32",
           "1500": "ece70bf0",
           "3000": "5b84070b"
-        }
+        },
+        "svgHash": "7a78e66f"
       },
       "taquaritinga": {
         "slug": "taquaritinga",
@@ -2435,7 +2614,8 @@
           "700": "5ba05197",
           "1500": "01a49165",
           "3000": "1b2ab51f"
-        }
+        },
+        "svgHash": "d9a37cb7"
       },
       "ypiranga-sp": {
         "slug": "ypiranga-sp",
@@ -2449,7 +2629,8 @@
           "700": "43f203b0",
           "1500": "011951ee",
           "3000": "4ffc0d9e"
-        }
+        },
+        "svgHash": "09b0c697"
       },
       "esportivo-bento-goncalves": {
         "slug": "esportivo-bento-goncalves",
@@ -2463,7 +2644,8 @@
           "700": "8f5543d5",
           "1500": "880c0729",
           "3000": "60c0a2ac"
-        }
+        },
+        "svgHash": "c14d18f0"
       },
       "lajeadense": {
         "slug": "lajeadense",
@@ -2477,7 +2659,8 @@
           "700": "14987319",
           "1500": "e7399c5b",
           "3000": "18d2c03b"
-        }
+        },
+        "svgHash": "8070a448"
       },
       "internacional-de-lages": {
         "slug": "internacional-de-lages",
@@ -2491,7 +2674,8 @@
           "700": "a7be958f",
           "1500": "41ac86bb",
           "3000": "412b961b"
-        }
+        },
+        "svgHash": "1caee6e5"
       },
       "taubate": {
         "slug": "taubate",
@@ -2505,7 +2689,8 @@
           "700": "d7b423cb",
           "1500": "e672d255",
           "3000": "6a1623ba"
-        }
+        },
+        "svgHash": "2e6c59a0"
       },
       "goiania": {
         "slug": "goiania",
@@ -2519,7 +2704,8 @@
           "700": "6c95d5a1",
           "1500": "8ee19588",
           "3000": "aef46c15"
-        }
+        },
+        "svgHash": "7a56ce23"
       },
       "santanense": {
         "slug": "santanense",
@@ -2533,7 +2719,8 @@
           "700": "c4e2deac",
           "1500": "ba1c682d",
           "3000": "cbd444f1"
-        }
+        },
+        "svgHash": "827b8ed6"
       },
       "olimpico-se": {
         "slug": "olimpico-se",
@@ -2547,7 +2734,8 @@
           "700": "72873a81",
           "1500": "eed2ee41",
           "3000": "f6c7abbe"
-        }
+        },
+        "svgHash": "2bf54149"
       },
       "sul-america-am": {
         "slug": "sul-america-am",
@@ -2561,7 +2749,8 @@
           "700": "56b25320",
           "1500": "ef98ded8",
           "3000": "3e1d6a96"
-        }
+        },
+        "svgHash": "fa17ec36"
       },
       "villa-nova-mg": {
         "slug": "villa-nova-mg",
@@ -2575,7 +2764,8 @@
           "700": "7621c1a9",
           "1500": "946460c6",
           "3000": "e1b4f24b"
-        }
+        },
+        "svgHash": "badd3485"
       },
       "marilia": {
         "slug": "marilia",
@@ -2589,7 +2779,8 @@
           "700": "bb99004f",
           "1500": "7dd77996",
           "3000": "448675ad"
-        }
+        },
+        "svgHash": "8120c9b4"
       },
       "abaete": {
         "slug": "abaete",
@@ -2603,7 +2794,8 @@
           "700": "c9b214ef",
           "1500": "023ac964",
           "3000": "acbb2ffa"
-        }
+        },
+        "svgHash": "51881278"
       },
       "metropolitano": {
         "slug": "metropolitano",
@@ -2617,7 +2809,8 @@
           "700": "09c7565f",
           "1500": "3bb9f99e",
           "3000": "f395441c"
-        }
+        },
+        "svgHash": "640f8d04"
       },
       "atletico-gloriense": {
         "slug": "atletico-gloriense",
@@ -2631,13 +2824,15 @@
           "700": "b5a34338",
           "1500": "b6045edb",
           "3000": "9755cbbe"
-        }
+        },
+        "svgHash": "6e72c92b"
       },
       "adesg": {
         "slug": "adesg",
         "name": "ADESG",
         "hash": "b477a3a4",
-        "league": ""
+        "league": "",
+        "svgHash": "e70bf23f"
       },
       "holanda-am": {
         "slug": "holanda-am",
@@ -2651,7 +2846,8 @@
           "700": "56a25b3c",
           "1500": "31d78316",
           "3000": "cf49932d"
-        }
+        },
+        "svgHash": "b5652b7d"
       },
       "osasco-sporting": {
         "slug": "osasco-sporting",
@@ -2665,7 +2861,8 @@
           "700": "a1a7f788",
           "1500": "9dad1415",
           "3000": "67287b9e"
-        }
+        },
+        "svgHash": "7acb3b3d"
       },
       "macae": {
         "slug": "macae",
@@ -2679,7 +2876,8 @@
           "700": "4db19bb8",
           "1500": "78a709af",
           "3000": "25b023ee"
-        }
+        },
+        "svgHash": "36f67fbf"
       },
       "paulista": {
         "slug": "paulista",
@@ -2693,7 +2891,8 @@
           "700": "7afc3487",
           "1500": "32507f7d",
           "3000": "c454e6a5"
-        }
+        },
+        "svgHash": "39088c4c"
       },
       "vitoria-da-conquista": {
         "slug": "vitoria-da-conquista",
@@ -2707,7 +2906,8 @@
           "700": "f895642f",
           "1500": "285cc0cd",
           "3000": "c093837d"
-        }
+        },
+        "svgHash": "06644493"
       },
       "real-brasilia": {
         "slug": "real-brasilia",
@@ -2721,7 +2921,8 @@
           "700": "e8d7094d",
           "1500": "59e5993d",
           "3000": "24319ec5"
-        }
+        },
+        "svgHash": "d4fddcd6"
       },
       "passo-fundo": {
         "slug": "passo-fundo",
@@ -2735,7 +2936,8 @@
           "700": "5109a9e3",
           "1500": "96bbf1aa",
           "3000": "c903bf14"
-        }
+        },
+        "svgHash": "6bf03815"
       },
       "guarani-mg": {
         "slug": "guarani-mg",
@@ -2749,7 +2951,8 @@
           "700": "ad6e7061",
           "1500": "82ffc035",
           "3000": "fcbeaf82"
-        }
+        },
+        "svgHash": "d7294201"
       },
       "itapirense": {
         "slug": "itapirense",
@@ -2763,7 +2966,8 @@
           "700": "428ea52c",
           "1500": "415ccbb6",
           "3000": "006ca5ee"
-        }
+        },
+        "svgHash": "ee0d0723"
       },
       "aracatuba": {
         "slug": "aracatuba",
@@ -2777,7 +2981,8 @@
           "700": "814e9f05",
           "1500": "f4670ba4",
           "3000": "c8a801b8"
-        }
+        },
+        "svgHash": "d1f3d123"
       },
       "araxa": {
         "slug": "araxa",
@@ -2791,7 +2996,8 @@
           "700": "940767f6",
           "1500": "03de3166",
           "3000": "ccde0f24"
-        }
+        },
+        "svgHash": "6bc6afeb"
       },
       "barretos": {
         "slug": "barretos",
@@ -2805,7 +3011,8 @@
           "700": "df90314f",
           "1500": "98a71172",
           "3000": "7fd1c85d"
-        }
+        },
+        "svgHash": "22582f15"
       },
       "bage": {
         "slug": "bage",
@@ -2819,7 +3026,8 @@
           "700": "f3fcdb37",
           "1500": "3176d005",
           "3000": "d51668ba"
-        }
+        },
+        "svgHash": "25ece804"
       },
       "america-sp": {
         "slug": "america-sp",
@@ -2833,7 +3041,8 @@
           "700": "c63cac1c",
           "1500": "51a9e84a",
           "3000": "c676a319"
-        }
+        },
+        "svgHash": "4f9bb234"
       },
       "america-am": {
         "slug": "america-am",
@@ -2847,7 +3056,8 @@
           "700": "e4f525b1",
           "1500": "ea474132",
           "3000": "eeb7e083"
-        }
+        },
+        "svgHash": "ac79a1bb"
       },
       "novo-hamburgo": {
         "slug": "novo-hamburgo",
@@ -2861,7 +3071,8 @@
           "700": "0f43f552",
           "1500": "efb471fd",
           "3000": "e95caf5c"
-        }
+        },
+        "svgHash": "a0831c6f"
       },
       "cruzeiro-women": {
         "slug": "cruzeiro-women",
@@ -2881,7 +3092,8 @@
           "700": "1dc6536f",
           "1500": "68a0c22d",
           "3000": "d99c193f"
-        }
+        },
+        "svgHash": "84709a1d"
       },
       "avenida": {
         "slug": "avenida",
@@ -2895,7 +3107,8 @@
           "700": "b0fb738c",
           "1500": "54bfbecd",
           "3000": "936d2066"
-        }
+        },
+        "svgHash": "03fe720a"
       },
       "monsoon": {
         "slug": "monsoon",
@@ -2909,7 +3122,8 @@
           "700": "e33991ef",
           "1500": "bc045979",
           "3000": "66d36b99"
-        }
+        },
+        "svgHash": "59f6d9bd"
       },
       "internacional-santa-maria": {
         "slug": "internacional-santa-maria",
@@ -2923,7 +3137,8 @@
           "700": "59dc091c",
           "1500": "339d1e2b",
           "3000": "11794e3e"
-        }
+        },
+        "svgHash": "3c9cd3d0"
       },
       "boavista-rj": {
         "slug": "boavista-rj",
@@ -2937,7 +3152,8 @@
           "700": "09e43196",
           "1500": "f48d258a",
           "3000": "8efcf549"
-        }
+        },
+        "svgHash": "ddf5f695"
       },
       "urt": {
         "slug": "urt",
@@ -2951,7 +3167,8 @@
           "700": "e1448343",
           "1500": "c78db551",
           "3000": "622c4e9c"
-        }
+        },
+        "svgHash": "5ee41672"
       },
       "north-esporte-clube": {
         "slug": "north-esporte-clube",
@@ -2965,7 +3182,8 @@
           "700": "e50efe21",
           "1500": "3b5ba1d7",
           "3000": "98e00147"
-        }
+        },
+        "svgHash": "65f67952"
       },
       "itabirito": {
         "slug": "itabirito",
@@ -2985,7 +3203,8 @@
           "700": "49d38127",
           "1500": "8be5103c",
           "3000": "90c7f811"
-        }
+        },
+        "svgHash": "7e8aebc5"
       },
       "centro-oeste": {
         "slug": "centro-oeste",
@@ -2999,7 +3218,8 @@
           "700": "f7860417",
           "1500": "97783dfa",
           "3000": "9c54781d"
-        }
+        },
+        "svgHash": "8dadb96d"
       },
       "andraus": {
         "slug": "andraus",
@@ -3013,7 +3233,8 @@
           "700": "5d5191fb",
           "1500": "11812188",
           "3000": "2e8e556b"
-        }
+        },
+        "svgHash": "4329b3d5"
       },
       "foz-do-iguacu": {
         "slug": "foz-do-iguacu",
@@ -3027,7 +3248,8 @@
           "700": "0acfee16",
           "1500": "c06f498a",
           "3000": "d9ee89fc"
-        }
+        },
+        "svgHash": "4273c3a1"
       },
       "galo-maringa": {
         "slug": "galo-maringa",
@@ -3041,7 +3263,8 @@
           "700": "6a68919a",
           "1500": "a3425594",
           "3000": "760993f5"
-        }
+        },
+        "svgHash": "2d5125ad"
       },
       "icasa": {
         "slug": "icasa",
@@ -3055,7 +3278,8 @@
           "700": "f4b47a9b",
           "1500": "4d620435",
           "3000": "205784ff"
-        }
+        },
+        "svgHash": "231b65ad"
       },
       "jequie": {
         "slug": "jequie",
@@ -3069,7 +3293,8 @@
           "700": "e07bd284",
           "1500": "1fe5ce75",
           "3000": "3051fccc"
-        }
+        },
+        "svgHash": "137c1ef2"
       },
       "barcelona-de-ilheus": {
         "slug": "barcelona-de-ilheus",
@@ -3083,7 +3308,8 @@
           "700": "c459866f",
           "1500": "d81bc316",
           "3000": "6ecba3f9"
-        }
+        },
+        "svgHash": "06a0f9e1"
       },
       "galicia": {
         "slug": "galicia",
@@ -3097,7 +3323,8 @@
           "700": "b52b6bdc",
           "1500": "52ab4d0e",
           "3000": "7098cbed"
-        }
+        },
+        "svgHash": "e439aa7c"
       },
       "concordia": {
         "slug": "concordia",
@@ -3111,7 +3338,8 @@
           "700": "f17597df",
           "1500": "af812ed8",
           "3000": "6a2449a0"
-        }
+        },
+        "svgHash": "71e7e4a0"
       },
       "camboriu": {
         "slug": "camboriu",
@@ -3125,7 +3353,8 @@
           "700": "80ea33ea",
           "1500": "cbcf2bd4",
           "3000": "dbbcba5d"
-        }
+        },
+        "svgHash": "02f1bc53"
       },
       "ipanema-ac": {
         "slug": "ipanema-ac",
@@ -3139,7 +3368,8 @@
           "700": "0d4cb488",
           "1500": "ec7504de",
           "3000": "6facea5f"
-        }
+        },
+        "svgHash": "cfed98c7"
       },
       "carlos-renaux": {
         "slug": "carlos-renaux",
@@ -3153,7 +3383,8 @@
           "700": "654e83e6",
           "1500": "72b804dc",
           "3000": "0704c115"
-        }
+        },
+        "svgHash": "a8b2a69c"
       },
       "centro-esportivo-olhodaguense": {
         "slug": "centro-esportivo-olhodaguense",
@@ -3167,7 +3398,8 @@
           "700": "2f5ccf0d",
           "1500": "bd2b0576",
           "3000": "d4103791"
-        }
+        },
+        "svgHash": "8d00ee33"
       },
       "horizonte": {
         "slug": "horizonte",
@@ -3181,7 +3413,8 @@
           "700": "e1de51b1",
           "1500": "01c82409",
           "3000": "0e201803"
-        }
+        },
+        "svgHash": "1832e8db"
       },
       "eco-osasco": {
         "slug": "eco-osasco",
@@ -3195,7 +3428,8 @@
           "700": "87f94695",
           "1500": "391ce0e7",
           "3000": "0a58ecaa"
-        }
+        },
+        "svgHash": "fcb1022a"
       },
       "quixada": {
         "slug": "quixada",
@@ -3209,7 +3443,8 @@
           "700": "aa422e53",
           "1500": "ca23045e",
           "3000": "3dc52c84"
-        }
+        },
+        "svgHash": "27a10863"
       },
       "dimensao-saude": {
         "slug": "dimensao-saude",
@@ -3223,7 +3458,8 @@
           "700": "92c932d3",
           "1500": "9917b7ed",
           "3000": "a14fdcc4"
-        }
+        },
+        "svgHash": "14c72e5d"
       },
       "goytacaz-fc": {
         "slug": "goytacaz-fc",
@@ -3237,7 +3473,8 @@
           "700": "819622f8",
           "1500": "b81b0751",
           "3000": "e9b9d0fc"
-        }
+        },
+        "svgHash": "a822e893"
       },
       "parana-clube": {
         "slug": "parana-clube",
@@ -3251,7 +3488,8 @@
           "700": "7e998625",
           "1500": "c4112e7d",
           "3000": "051cf43b"
-        }
+        },
+        "svgHash": "76dfedbd"
       },
       "rio-branco-ac": {
         "slug": "rio-branco-ac",
@@ -3265,7 +3503,8 @@
           "700": "04ca6fbd",
           "1500": "6898b850",
           "3000": "44e2e65a"
-        }
+        },
+        "svgHash": "06c5d431"
       },
       "matonense": {
         "slug": "matonense",
@@ -3279,7 +3518,8 @@
           "700": "c0a82576",
           "1500": "e9309574",
           "3000": "4bff431d"
-        }
+        },
+        "svgHash": "b8769082"
       },
       "brasilia-fc": {
         "slug": "brasilia-fc",
@@ -3293,7 +3533,8 @@
           "700": "4120b824",
           "1500": "c0befe62",
           "3000": "7e0c2a5b"
-        }
+        },
+        "svgHash": "cee30411"
       },
       "fast-clube": {
         "slug": "fast-clube",
@@ -3307,7 +3548,8 @@
           "700": "071324cf",
           "1500": "2e7f2f1b",
           "3000": "f9ffcab3"
-        }
+        },
+        "svgHash": "67b17222"
       },
       "feira-fc": {
         "slug": "feira-fc",
@@ -3321,7 +3563,8 @@
           "700": "93a8f23c",
           "1500": "d69dba98",
           "3000": "bb7f9811"
-        }
+        },
+        "svgHash": "23b3d789"
       },
       "fluminense-de-feira": {
         "slug": "fluminense-de-feira",
@@ -3335,7 +3578,8 @@
           "700": "64307d58",
           "1500": "2c56aec0",
           "3000": "a5b70271"
-        }
+        },
+        "svgHash": "ac9f618a"
       },
       "independente-ap": {
         "slug": "independente-ap",
@@ -3349,7 +3593,8 @@
           "700": "2e182330",
           "1500": "3a26b20d",
           "3000": "0ccb4e23"
-        }
+        },
+        "svgHash": "69dffb94"
       },
       "macapa": {
         "slug": "macapa",
@@ -3363,7 +3608,8 @@
           "700": "427188bf",
           "1500": "d4c7b18a",
           "3000": "12cd84a7"
-        }
+        },
+        "svgHash": "f3f1f99c"
       },
       "paranavai": {
         "slug": "paranavai",
@@ -3377,7 +3623,8 @@
           "700": "71ea42ed",
           "1500": "a2d96e59",
           "3000": "8490b87b"
-        }
+        },
+        "svgHash": "aa281699"
       },
       "princesa-do-solimoes": {
         "slug": "princesa-do-solimoes",
@@ -3391,7 +3638,8 @@
           "700": "6f330844",
           "1500": "a097f3c9",
           "3000": "4273cc00"
-        }
+        },
+        "svgHash": "586167c0"
       },
       "rio-negro-am": {
         "slug": "rio-negro-am",
@@ -3405,7 +3653,8 @@
           "700": "7796d4c3",
           "1500": "a8a0ab60",
           "3000": "615f8d96"
-        }
+        },
+        "svgHash": "ceb6f485"
       },
       "sao-francisco-ac": {
         "slug": "sao-francisco-ac",
@@ -3419,7 +3668,8 @@
           "700": "9a0b54a7",
           "1500": "034fdda0",
           "3000": "4baa47cc"
-        }
+        },
+        "svgHash": "9c190338"
       },
       "sao-jose-ap": {
         "slug": "sao-jose-ap",
@@ -3433,7 +3683,8 @@
           "700": "3b30d5b1",
           "1500": "b1d61bca",
           "3000": "68bd8d7a"
-        }
+        },
+        "svgHash": "67676890"
       },
       "ypiranga-ap": {
         "slug": "ypiranga-ap",
@@ -3447,7 +3698,8 @@
           "700": "ea8a8a12",
           "1500": "00ba6126",
           "3000": "61087e95"
-        }
+        },
+        "svgHash": "f75ac92c"
       },
       "zumbi": {
         "slug": "zumbi",
@@ -3461,7 +3713,8 @@
           "700": "357822e5",
           "1500": "5e41d706",
           "3000": "e67ef8db"
-        }
+        },
+        "svgHash": "8b7cecb8"
       },
       "bataguassu": {
         "slug": "bataguassu",
@@ -3475,7 +3728,8 @@
           "700": "d1643f83",
           "1500": "0a81bee4",
           "3000": "16670115"
-        }
+        },
+        "svgHash": "bcf29af7"
       },
       "democrata-sl": {
         "slug": "democrata-sl",
@@ -3489,7 +3743,8 @@
           "700": "908165de",
           "1500": "008c82ab",
           "3000": "0770ffbc"
-        }
+        },
+        "svgHash": "8883331a"
       },
       "desportiva-ferroviaria": {
         "slug": "desportiva-ferroviaria",
@@ -3503,7 +3758,8 @@
           "700": "a3eb7edd",
           "1500": "c1793511",
           "3000": "5c72997f"
-        }
+        },
+        "svgHash": "30badbf1"
       },
       "fc-pantanal": {
         "slug": "fc-pantanal",
@@ -3517,7 +3773,8 @@
           "700": "cd115e97",
           "1500": "4a3f6069",
           "3000": "e377d280"
-        }
+        },
+        "svgHash": "0b37ba3f"
       },
       "gremio-anapolis": {
         "slug": "gremio-anapolis",
@@ -3537,7 +3794,8 @@
           "700": "8f40555d",
           "1500": "21973e6f",
           "3000": "6f8a6362"
-        }
+        },
+        "svgHash": "d486aaf3"
       },
       "nova-mutum": {
         "slug": "nova-mutum",
@@ -3551,7 +3809,8 @@
           "700": "c71819a4",
           "1500": "102cc07e",
           "3000": "2488ad85"
-        }
+        },
+        "svgHash": "48a99306"
       },
       "patrocinense": {
         "slug": "patrocinense",
@@ -3565,7 +3824,8 @@
           "700": "3c5fc874",
           "1500": "949cbf1d",
           "3000": "82f9e534"
-        }
+        },
+        "svgHash": "732ca235"
       },
       "porto-vitoria": {
         "slug": "porto-vitoria",
@@ -3579,7 +3839,8 @@
           "700": "3cf3d891",
           "1500": "26f5a77a",
           "3000": "e9f262a8"
-        }
+        },
+        "svgHash": "5158f8b0"
       },
       "rio-branco-vn": {
         "slug": "rio-branco-vn",
@@ -3593,7 +3854,8 @@
           "700": "af12840f",
           "1500": "2b52a43a",
           "3000": "3d20544a"
-        }
+        },
+        "svgHash": "d3656bdf"
       },
       "tuntum": {
         "slug": "tuntum",
@@ -3607,7 +3869,8 @@
           "700": "a01264e5",
           "1500": "9972d327",
           "3000": "9a332799"
-        }
+        },
+        "svgHash": "d043ace5"
       },
       "ca-cambe": {
         "slug": "ca-cambe",
@@ -3621,7 +3884,8 @@
           "700": "b32d7b9c",
           "1500": "ae667415",
           "3000": "46f9d656"
-        }
+        },
+        "svgHash": "da15e29c"
       },
       "cameta": {
         "slug": "cameta",
@@ -3635,7 +3899,8 @@
           "700": "b696bfce",
           "1500": "10ad2858",
           "3000": "10e55d38"
-        }
+        },
+        "svgHash": "4c48679f"
       },
       "castanhal": {
         "slug": "castanhal",
@@ -3649,7 +3914,8 @@
           "700": "ab192709",
           "1500": "60296a52",
           "3000": "009221a4"
-        }
+        },
+        "svgHash": "a25cabfc"
       },
       "gremio-maringa": {
         "slug": "gremio-maringa",
@@ -3669,7 +3935,8 @@
           "700": "69b32c1a",
           "1500": "3c54a6b9",
           "3000": "d5e23d2e"
-        }
+        },
+        "svgHash": "8d50d148"
       },
       "j-malucelli": {
         "slug": "j-malucelli",
@@ -3683,7 +3950,8 @@
           "700": "09c8559e",
           "1500": "8a9ff4df",
           "3000": "6d726f2a"
-        }
+        },
+        "svgHash": "ad446c9a"
       },
       "nacional-de-patos": {
         "slug": "nacional-de-patos",
@@ -3697,7 +3965,8 @@
           "700": "243e3d47",
           "1500": "1b99cb14",
           "3000": "34bcdaac"
-        }
+        },
+        "svgHash": "e9ccf1af"
       },
       "nacional-pr": {
         "slug": "nacional-pr",
@@ -3711,7 +3980,8 @@
           "700": "eec7ab29",
           "1500": "d5cf632a",
           "3000": "b5173b2e"
-        }
+        },
+        "svgHash": "00ea4748"
       },
       "oeste-brasil-fc": {
         "slug": "oeste-brasil-fc",
@@ -3725,7 +3995,8 @@
           "700": "fb2ec3c8",
           "1500": "f5f74f7e",
           "3000": "917963f6"
-        }
+        },
+        "svgHash": "52cbbc2d"
       },
       "pstc": {
         "slug": "pstc",
@@ -3739,7 +4010,8 @@
           "700": "e2cdf2be",
           "1500": "cc7235c1",
           "3000": "272ef4ac"
-        }
+        },
+        "svgHash": "58dafbbf"
       },
       "supercopa-rei": {
         "slug": "supercopa-rei",
@@ -3753,7 +4025,8 @@
           "700": "da29c4e7",
           "1500": "b078c1af",
           "3000": "d722e13c"
-        }
+        },
+        "svgHash": "af77e91a"
       },
       "vasco-ac": {
         "slug": "vasco-ac",
@@ -3767,7 +4040,8 @@
           "700": "b27f4014",
           "1500": "739c70c1",
           "3000": "d648b31b"
-        }
+        },
+        "svgHash": "3acb39d6"
       },
       "santa-cruz-ac": {
         "slug": "santa-cruz-ac",
@@ -3781,7 +4055,8 @@
           "700": "36ba0673",
           "1500": "2b417ec4",
           "3000": "59ce380e"
-        }
+        },
+        "svgHash": "3f3036f3"
       },
       "club-athletico-paulistano": {
         "slug": "club-athletico-paulistano",
@@ -3795,7 +4070,8 @@
           "700": "08927522",
           "1500": "8f009b45",
           "3000": "9da68e5f"
-        }
+        },
+        "svgHash": "c2cc4704"
       },
       "jabaquara": {
         "slug": "jabaquara",
@@ -3809,7 +4085,8 @@
           "700": "3ea50d1f",
           "1500": "33986156",
           "3000": "c11a27b0"
-        }
+        },
+        "svgHash": "d8017c2b"
       },
       "portuguesa-santista": {
         "slug": "portuguesa-santista",
@@ -3823,7 +4100,8 @@
           "700": "6268c4bc",
           "1500": "ba77962d",
           "3000": "18f53deb"
-        }
+        },
+        "svgHash": "f780f8cb"
       },
       "sao-bento": {
         "slug": "sao-bento",
@@ -3837,7 +4115,8 @@
           "700": "bed1ea28",
           "1500": "074d949a",
           "3000": "5bf91f0d"
-        }
+        },
+        "svgHash": "0f998d05"
       },
       "bonsucesso": {
         "slug": "bonsucesso",
@@ -3851,7 +4130,8 @@
           "700": "54f5a5e4",
           "1500": "9e9d2ed3",
           "3000": "b5e251cb"
-        }
+        },
+        "svgHash": "77182ad8"
       },
       "olaria": {
         "slug": "olaria",
@@ -3865,7 +4145,8 @@
           "700": "a28057b6",
           "1500": "6f1afe39",
           "3000": "f83ddda0"
-        }
+        },
+        "svgHash": "77ecd488"
       },
       "sao-cristovao": {
         "slug": "sao-cristovao",
@@ -3879,7 +4160,8 @@
           "700": "cb1fcb72",
           "1500": "136a1e54",
           "3000": "1207e9cb"
-        }
+        },
+        "svgHash": "529b33ad"
       },
       "xv-de-jau": {
         "slug": "xv-de-jau",
@@ -3893,7 +4175,8 @@
           "700": "9bfaf969",
           "1500": "b5528e1f",
           "3000": "ed9cd4f1"
-        }
+        },
+        "svgHash": "a7a8b8f3"
       },
       "tubarao": {
         "slug": "tubarao",
@@ -3907,7 +4190,8 @@
           "700": "6e027ce9",
           "1500": "34b129f5",
           "3000": "6d58a41a"
-        }
+        },
+        "svgHash": "5749b178"
       },
       "porto-pe": {
         "slug": "porto-pe",
@@ -3921,7 +4205,8 @@
           "700": "186f355c",
           "1500": "cac896cc",
           "3000": "212c2032"
-        }
+        },
+        "svgHash": "c56b2672"
       },
       "atletico-roraima": {
         "slug": "atletico-roraima",
@@ -3935,7 +4220,8 @@
           "700": "1aeb913a",
           "1500": "48815368",
           "3000": "2999f11c"
-        }
+        },
+        "svgHash": "ef50a99a"
       },
       "santos-ap": {
         "slug": "santos-ap",
@@ -3949,7 +4235,8 @@
           "700": "2420f3b1",
           "1500": "62c925b2",
           "3000": "1da639f9"
-        }
+        },
+        "svgHash": "4730cd5a"
       },
       "aimore": {
         "slug": "aimore",
@@ -3963,7 +4250,8 @@
           "700": "5abc66f2",
           "1500": "6e89f754",
           "3000": "40cc85df"
-        }
+        },
+        "svgHash": "eaeaf06d"
       },
       "comercial-ms": {
         "slug": "comercial-ms",
@@ -3977,7 +4265,8 @@
           "700": "ae111d93",
           "1500": "5102140a",
           "3000": "b93ab983"
-        }
+        },
+        "svgHash": "df99d9c1"
       },
       "itabuna": {
         "slug": "itabuna",
@@ -3991,7 +4280,8 @@
           "700": "7ebc40dd",
           "1500": "d44baae2",
           "3000": "9ae23313"
-        }
+        },
+        "svgHash": "2a7a1991"
       },
       "toledo-ec": {
         "slug": "toledo-ec",
@@ -4005,7 +4295,8 @@
           "700": "1eb7e525",
           "1500": "31ce16ab",
           "3000": "f12d8110"
-        }
+        },
+        "svgHash": "ca961d4e"
       },
       "america-teofilo-otoni": {
         "slug": "america-teofilo-otoni",
@@ -4019,7 +4310,8 @@
           "700": "b17a0d4b",
           "1500": "7c46c543",
           "3000": "48e79912"
-        }
+        },
+        "svgHash": "d35379b7"
       },
       "placido-de-castro": {
         "slug": "placido-de-castro",
@@ -4033,7 +4325,8 @@
           "700": "98e2682c",
           "1500": "ba93acba",
           "3000": "802fcc06"
-        }
+        },
+        "svgHash": "7eaaecbf"
       },
       "palmas": {
         "slug": "palmas",
@@ -4047,7 +4340,8 @@
           "700": "dc724d22",
           "1500": "4b0e33ab",
           "3000": "e0c8d743"
-        }
+        },
+        "svgHash": "812ea0d2"
       },
       "auto-esporte-pb": {
         "slug": "auto-esporte-pb",
@@ -4061,7 +4355,8 @@
           "700": "ff5e0794",
           "1500": "5aad9d8f",
           "3000": "92d27f41"
-        }
+        },
+        "svgHash": "3ff89d36"
       },
       "alecrim": {
         "slug": "alecrim",
@@ -4075,7 +4370,8 @@
           "700": "ad250eac",
           "1500": "a269c432",
           "3000": "beb6d6ff"
-        }
+        },
+        "svgHash": "fda26687"
       },
       "salgueiro": {
         "slug": "salgueiro",
@@ -4089,7 +4385,8 @@
           "700": "27065228",
           "1500": "24eb22da",
           "3000": "958ba688"
-        }
+        },
+        "svgHash": "4a974ac6"
       },
       "ji-parana": {
         "slug": "ji-parana",
@@ -4103,7 +4400,8 @@
           "700": "be6e4c4d",
           "1500": "8ac54360",
           "3000": "6e29aece"
-        }
+        },
+        "svgHash": "e2469293"
       },
       "river-pi": {
         "slug": "river-pi",
@@ -4117,7 +4415,8 @@
           "700": "9ae86d93",
           "1500": "69afc0b5",
           "3000": "57637fb0"
-        }
+        },
+        "svgHash": "04d2f82b"
       },
       "pelotas": {
         "slug": "pelotas",
@@ -4131,7 +4430,8 @@
           "700": "b5849218",
           "1500": "ccba6614",
           "3000": "32962610"
-        }
+        },
+        "svgHash": "bd6c02c2"
       },
       "coruripe": {
         "slug": "coruripe",
@@ -4145,7 +4445,8 @@
           "700": "a549a1af",
           "1500": "d9d9f816",
           "3000": "ad9727ad"
-        }
+        },
+        "svgHash": "a0c2e873"
       },
       "tupi": {
         "slug": "tupi",
@@ -4159,7 +4460,8 @@
           "700": "f835976c",
           "1500": "b1bcba6d",
           "3000": "61280fcd"
-        }
+        },
+        "svgHash": "44f22f5b"
       },
       "bare": {
         "slug": "bare",
@@ -4173,7 +4475,8 @@
           "700": "6f752583",
           "1500": "acb76460",
           "3000": "4aa46405"
-        }
+        },
+        "svgHash": "552ea2d6"
       },
       "gurupi": {
         "slug": "gurupi",
@@ -4187,7 +4490,8 @@
           "700": "3bd9a725",
           "1500": "a93e3a34",
           "3000": "0cb7c6e9"
-        }
+        },
+        "svgHash": "0d8720a5"
       },
       "nacional-sp": {
         "slug": "nacional-sp",
@@ -4201,7 +4505,8 @@
           "700": "365e8406",
           "1500": "6489259b",
           "3000": "8c571402"
-        }
+        },
+        "svgHash": "b3b67a95"
       },
       "rio-preto": {
         "slug": "rio-preto",
@@ -4215,7 +4520,8 @@
           "700": "5c6d177d",
           "1500": "b9afb02e",
           "3000": "3fa4f94a"
-        }
+        },
+        "svgHash": "9b708325"
       },
       "ssa-fc": {
         "slug": "ssa-fc",
@@ -4229,7 +4535,8 @@
           "700": "f31aca8c",
           "1500": "a52ff009",
           "3000": "5cd2eb86"
-        }
+        },
+        "svgHash": "ecaaa637"
       },
       "tanabi": {
         "slug": "tanabi",
@@ -4243,7 +4550,8 @@
           "700": "8aa98aac",
           "1500": "bec1625e",
           "3000": "59509947"
-        }
+        },
+        "svgHash": "a0fdb8ac"
       },
       "flamengo-pi": {
         "slug": "flamengo-pi",
@@ -4257,7 +4565,8 @@
           "700": "12030aad",
           "1500": "59dda6ce",
           "3000": "f24f42f5"
-        }
+        },
+        "svgHash": "39e3cb8a"
       },
       "mogi-mirim": {
         "slug": "mogi-mirim",
@@ -4271,7 +4580,8 @@
           "700": "8554f90a",
           "1500": "9cdd1bc4",
           "3000": "99883133"
-        }
+        },
+        "svgHash": "127ea9ab"
       },
       "gramadense": {
         "slug": "gramadense",
@@ -4285,7 +4595,8 @@
           "700": "e0f3900f",
           "1500": "1fc8f8ec",
           "3000": "fa11508e"
-        }
+        },
+        "svgHash": "524258b3"
       },
       "dom-bosco": {
         "slug": "dom-bosco",
@@ -4299,7 +4610,8 @@
           "700": "8792e447",
           "1500": "b35f65f0",
           "3000": "61908e81"
-        }
+        },
+        "svgHash": "634dcab5"
       },
       "audax-rio": {
         "slug": "audax-rio",
@@ -4313,7 +4625,8 @@
           "700": "85b01e97",
           "1500": "10db2794",
           "3000": "e227773d"
-        }
+        },
+        "svgHash": "139b2046"
       },
       "rondoniense": {
         "slug": "rondoniense",
@@ -4327,7 +4640,8 @@
           "700": "c4364352",
           "1500": "447c5dc6",
           "3000": "385f4861"
-        }
+        },
+        "svgHash": "4ea9a04b"
       },
       "rio-claro": {
         "slug": "rio-claro",
@@ -4341,7 +4655,8 @@
           "700": "8adbb08a",
           "1500": "abc382e6",
           "3000": "75012462"
-        }
+        },
+        "svgHash": "bb527e92"
       },
       "votuporanguense": {
         "slug": "votuporanguense",
@@ -4355,7 +4670,8 @@
           "700": "59f6f806",
           "1500": "bf9b6cca",
           "3000": "fa5d5536"
-        }
+        },
+        "svgHash": "f1b2208c"
       },
       "baraunas": {
         "slug": "baraunas",
@@ -4369,7 +4685,8 @@
           "700": "2f5631ac",
           "1500": "52f96959",
           "3000": "ad6337f1"
-        }
+        },
+        "svgHash": "e8aedd0e"
       },
       "sinop": {
         "slug": "sinop",
@@ -4383,7 +4700,8 @@
           "700": "812e3757",
           "1500": "0ed237c4",
           "3000": "0ef1f0ae"
-        }
+        },
+        "svgHash": "fd99fd48"
       },
       "sao-paulo-rs": {
         "slug": "sao-paulo-rs",
@@ -4397,7 +4715,8 @@
           "700": "2daca4f7",
           "1500": "cda410ec",
           "3000": "e0088f41"
-        }
+        },
+        "svgHash": "8f1251f6"
       },
       "fc-riograndense": {
         "slug": "fc-riograndense",
@@ -4411,7 +4730,8 @@
           "700": "5ba68c98",
           "1500": "63163023",
           "3000": "dec1223c"
-        }
+        },
+        "svgHash": "f386172a"
       },
       "sapucaiense": {
         "slug": "sapucaiense",
@@ -4425,7 +4745,8 @@
           "700": "ca4c4ca8",
           "1500": "8283522c",
           "3000": "03192bc8"
-        }
+        },
+        "svgHash": "66ef29ab"
       },
       "ec-uruguaiana": {
         "slug": "ec-uruguaiana",
@@ -4439,37 +4760,43 @@
           "700": "e44ee46a",
           "1500": "80115b8b",
           "3000": "2141c92a"
-        }
+        },
+        "svgHash": "ac41d3be"
       },
       "guarani-de-alegrete": {
         "slug": "guarani-de-alegrete",
         "name": "Guarani de Alegrete",
         "hash": "f807bafa",
-        "league": "brazilian-serie-a"
+        "league": "brazilian-serie-a",
+        "svgHash": "a6148db0"
       },
       "fc-esperanca": {
         "slug": "fc-esperanca",
         "name": "FC Esperança",
         "hash": "bec30587",
-        "league": "brazilian-serie-a"
+        "league": "brazilian-serie-a",
+        "svgHash": "904a19db"
       },
       "cer-atlantico": {
         "slug": "cer-atlantico",
         "name": "CER Atlântico",
         "hash": "a01b561a",
-        "league": "brazilian-serie-a"
+        "league": "brazilian-serie-a",
+        "svgHash": "a93b2b22"
       },
       "metropol": {
         "slug": "metropol",
         "name": "Metropol",
         "hash": "c630faa5",
-        "league": "brazilian-serie-a"
+        "league": "brazilian-serie-a",
+        "svgHash": "d83425d5"
       },
       "comercial-sc": {
         "slug": "comercial-sc",
         "name": "Comercial-SC",
         "hash": "fe305659",
-        "league": "brazilian-serie-a"
+        "league": "brazilian-serie-a",
+        "svgHash": "e96c156a"
       }
     }
   }

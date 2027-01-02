@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "jamaica",
     "iso2": "JM",
@@ -19,7 +19,8 @@
           "700": "96f10857",
           "1500": "143c78a5",
           "3000": "475f5701"
-        }
+        },
+        "svgHash": "dd005c23"
       }
     },
     "clubs": {
@@ -35,7 +36,8 @@
           "700": "2bdb2237",
           "1500": "ab8d2eea",
           "3000": "e1fcfec3"
-        }
+        },
+        "svgHash": "d9c608a5"
       },
       "arnett-gardens": {
         "slug": "arnett-gardens",
@@ -49,7 +51,8 @@
           "700": "a2cb83bc",
           "1500": "9eec9e37",
           "3000": "2495de8b"
-        }
+        },
+        "svgHash": "84cb1186"
       },
       "molynes-united": {
         "slug": "molynes-united",
@@ -63,7 +66,8 @@
           "700": "fe3fe9e0",
           "1500": "1ace4661",
           "3000": "16801068"
-        }
+        },
+        "svgHash": "101ca7bb"
       },
       "portmore-united": {
         "slug": "portmore-united",
@@ -77,7 +81,8 @@
           "700": "99dca12f",
           "1500": "c23f560a",
           "3000": "a2281a30"
-        }
+        },
+        "svgHash": "a923ed6c"
       },
       "racing-united": {
         "slug": "racing-united",
@@ -91,7 +96,8 @@
           "700": "d9dc3352",
           "1500": "86e71b14",
           "3000": "3b5c8ce9"
-        }
+        },
+        "svgHash": "d9b55f2f"
       },
       "tivoli-gardens": {
         "slug": "tivoli-gardens",
@@ -111,7 +117,8 @@
           "700": "1cf43428",
           "1500": "7af86e69",
           "3000": "924639de"
-        }
+        },
+        "svgHash": "07505691"
       }
     }
   }

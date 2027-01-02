@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "croatia",
     "iso2": "HR",
@@ -19,7 +19,8 @@
           "700": "9da7d14b",
           "1500": "8cbdaaad",
           "3000": "8494b60e"
-        }
+        },
+        "svgHash": "9a50162b"
       },
       "croatia-national-team": {
         "slug": "croatia-national-team",
@@ -32,7 +33,8 @@
           "700": "563e9580",
           "1500": "88f85184",
           "3000": "f55f7f96"
-        }
+        },
+        "svgHash": "2f674ca0"
       }
     },
     "clubs": {
@@ -48,7 +50,8 @@
           "700": "75127779",
           "1500": "b8055cdf",
           "3000": "a908fb0f"
-        }
+        },
+        "svgHash": "4e0dc26e"
       },
       "gorica": {
         "slug": "gorica",
@@ -62,7 +65,8 @@
           "700": "7f883b15",
           "1500": "fc209f2a",
           "3000": "ebc880f4"
-        }
+        },
+        "svgHash": "d7f48c88"
       },
       "hajduk-split": {
         "slug": "hajduk-split",
@@ -76,7 +80,8 @@
           "700": "11ccfa0b",
           "1500": "f1c14870",
           "3000": "1b7c10e4"
-        }
+        },
+        "svgHash": "bc54d0bf"
       },
       "istra-1961": {
         "slug": "istra-1961",
@@ -90,7 +95,8 @@
           "700": "0719aea9",
           "1500": "69789a05",
           "3000": "91e00b55"
-        }
+        },
+        "svgHash": "9c207d99"
       },
       "lokomotiva-zagreb": {
         "slug": "lokomotiva-zagreb",
@@ -104,7 +110,8 @@
           "700": "2d0114e6",
           "1500": "8d882fec",
           "3000": "1b88e793"
-        }
+        },
+        "svgHash": "eabc4c87"
       },
       "osijek": {
         "slug": "osijek",
@@ -118,7 +125,8 @@
           "700": "98cf390e",
           "1500": "3725868e",
           "3000": "b1216565"
-        }
+        },
+        "svgHash": "20d997c9"
       },
       "rijeka": {
         "slug": "rijeka",
@@ -132,7 +140,8 @@
           "700": "52c67963",
           "1500": "402a0f69",
           "3000": "6c36bbf0"
-        }
+        },
+        "svgHash": "cf091ee9"
       },
       "rudes": {
         "slug": "rudes",
@@ -146,7 +155,8 @@
           "700": "1ff785ff",
           "1500": "9d1dcb5f",
           "3000": "ec7f8ede"
-        }
+        },
+        "svgHash": "a759eb57"
       },
       "slaven": {
         "slug": "slaven",
@@ -160,7 +170,8 @@
           "700": "709ac076",
           "1500": "1fe3ba9c",
           "3000": "fa7ecfab"
-        }
+        },
+        "svgHash": "b6074eab"
       },
       "varazdin": {
         "slug": "varazdin",
@@ -174,7 +185,8 @@
           "700": "eee3d74c",
           "1500": "047382d2",
           "3000": "835e6322"
-        }
+        },
+        "svgHash": "5f430884"
       },
       "nk-zagora": {
         "slug": "nk-zagora",
@@ -188,7 +200,8 @@
           "700": "394760b7",
           "1500": "b636a472",
           "3000": "cd85ceca"
-        }
+        },
+        "svgHash": "94e3fd4c"
       },
       "sibenik": {
         "slug": "sibenik",
@@ -202,7 +215,8 @@
           "700": "beaf4525",
           "1500": "1585976a",
           "3000": "f1bec973"
-        }
+        },
+        "svgHash": "07fe8cf6"
       },
       "slavonija-pozega": {
         "slug": "slavonija-pozega",
@@ -216,7 +230,8 @@
           "700": "3dc96cc2",
           "1500": "8041cf9c",
           "3000": "b789fa9f"
-        }
+        },
+        "svgHash": "aa524b78"
       },
       "vukovar": {
         "slug": "vukovar",
@@ -230,7 +245,8 @@
           "700": "b8004aea",
           "1500": "f7a880f3",
           "3000": "ed8906b3"
-        }
+        },
+        "svgHash": "694d0d75"
       },
       "nk-dugopolje": {
         "slug": "nk-dugopolje",
@@ -244,7 +260,8 @@
           "700": "7b858e55",
           "1500": "7da81be4",
           "3000": "677613a4"
-        }
+        },
+        "svgHash": "1ead82ec"
       },
       "hnk-segesta-sisak": {
         "slug": "hnk-segesta-sisak",
@@ -258,7 +275,8 @@
           "700": "1574302e",
           "1500": "cb0f87fa",
           "3000": "765290d7"
-        }
+        },
+        "svgHash": "e80b1d75"
       },
       "cibalia": {
         "slug": "cibalia",
@@ -272,7 +290,8 @@
           "700": "895cdff4",
           "1500": "b90a578a",
           "3000": "b6a4bb8a"
-        }
+        },
+        "svgHash": "3d79d7b6"
       }
     }
   }

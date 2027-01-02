@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "congo-dr",
     "iso2": "CD",
@@ -19,7 +19,8 @@
           "700": "b8484bf7",
           "1500": "6307a41b",
           "3000": "9bc9d8f2"
-        }
+        },
+        "svgHash": "ad1feffa"
       }
     },
     "clubs": {
@@ -35,7 +36,8 @@
           "700": "263709bd",
           "1500": "73b90fdd",
           "3000": "1eac4d33"
-        }
+        },
+        "svgHash": "735920a3"
       },
       "as-maniema-union": {
         "slug": "as-maniema-union",
@@ -49,7 +51,8 @@
           "700": "005a0345",
           "1500": "81c3b2c8",
           "3000": "af1cdb22"
-        }
+        },
+        "svgHash": "3c97a75b"
       }
     }
   }

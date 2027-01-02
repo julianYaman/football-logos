@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "armenia",
     "iso2": "AM",
@@ -11,7 +11,8 @@
         "slug": "armenian-premier-league",
         "name": "Armenian Premier League",
         "hash": "183b27bc",
-        "code": "AM"
+        "code": "AM",
+        "svgHash": "ec67b37f"
       },
       "armenia-national-team": {
         "slug": "armenia-national-team",
@@ -24,7 +25,8 @@
           "700": "08301477",
           "1500": "44ef87f1",
           "3000": "7eab9213"
-        }
+        },
+        "svgHash": "87dac346"
       }
     },
     "clubs": {
@@ -40,7 +42,8 @@
           "700": "51d6bd41",
           "1500": "ff8fb579",
           "3000": "f34debc8"
-        }
+        },
+        "svgHash": "6bc0bd68"
       },
       "ararat": {
         "slug": "ararat",
@@ -54,7 +57,8 @@
           "700": "bd04a9d2",
           "1500": "cd5851d9",
           "3000": "800935aa"
-        }
+        },
+        "svgHash": "8c4dc2ed"
       },
       "ararat-armenia": {
         "slug": "ararat-armenia",
@@ -68,7 +72,8 @@
           "700": "93220b26",
           "1500": "9e60fed5",
           "3000": "a145272b"
-        }
+        },
+        "svgHash": "58639ec7"
       },
       "gandzasar": {
         "slug": "gandzasar",
@@ -82,7 +87,8 @@
           "700": "9a02e0eb",
           "1500": "01b48083",
           "3000": "a632b005"
-        }
+        },
+        "svgHash": "245e5ac4"
       },
       "noah": {
         "slug": "noah",
@@ -96,7 +102,8 @@
           "700": "01c96457",
           "1500": "64b05647",
           "3000": "1225443a"
-        }
+        },
+        "svgHash": "1a28dc6b"
       },
       "pyunik": {
         "slug": "pyunik",
@@ -110,7 +117,8 @@
           "700": "50d09c9d",
           "1500": "5c39daed",
           "3000": "cd7b61c5"
-        }
+        },
+        "svgHash": "00651b06"
       },
       "shirak": {
         "slug": "shirak",
@@ -124,7 +132,8 @@
           "700": "418d35d2",
           "1500": "d99f03e0",
           "3000": "33597710"
-        }
+        },
+        "svgHash": "e65eeb59"
       },
       "urartu": {
         "slug": "urartu",
@@ -138,7 +147,8 @@
           "700": "78ff24c7",
           "1500": "b64f9f18",
           "3000": "0c8bbc0c"
-        }
+        },
+        "svgHash": "b057ea69"
       },
       "van": {
         "slug": "van",
@@ -152,7 +162,8 @@
           "700": "84d6e11e",
           "1500": "53eaf7cd",
           "3000": "d556561c"
-        }
+        },
+        "svgHash": "de94b64b"
       },
       "bkma-yerevan": {
         "slug": "bkma-yerevan",
@@ -166,7 +177,8 @@
           "700": "df37f061",
           "1500": "622e8d61",
           "3000": "87a268ff"
-        }
+        },
+        "svgHash": "c9454602"
       },
       "sardarapat-fc": {
         "slug": "sardarapat-fc",
@@ -180,7 +192,8 @@
           "700": "15d1f724",
           "1500": "11a82351",
           "3000": "c843705f"
-        }
+        },
+        "svgHash": "a405f205"
       },
       "fc-syunik": {
         "slug": "fc-syunik",
@@ -194,7 +207,8 @@
           "700": "901099f7",
           "1500": "6f02b3d1",
           "3000": "442e83f5"
-        }
+        },
+        "svgHash": "d364bb48"
       }
     }
   }

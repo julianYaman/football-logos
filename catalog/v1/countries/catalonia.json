@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "catalonia",
     "iso2": "CAT",
@@ -19,7 +19,8 @@
           "700": "e498cc18",
           "1500": "f03b9387",
           "3000": "e9d0b59f"
-        }
+        },
+        "svgHash": "f4c82473"
       }
     },
     "clubs": {}

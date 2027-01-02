@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "san-marino",
     "iso2": "SM",
@@ -19,7 +19,8 @@
           "700": "f12fe7ad",
           "1500": "17c671ca",
           "3000": "2ca38967"
-        }
+        },
+        "svgHash": "d1ec8dc2"
       }
     },
     "clubs": {
@@ -27,85 +28,99 @@
         "slug": "cailungo",
         "name": "Cailungo",
         "hash": "2240e28e",
-        "league": ""
+        "league": "",
+        "svgHash": "6d8d1156"
       },
       "cosmos": {
         "slug": "cosmos",
         "name": "Cosmos",
         "hash": "50366b09",
-        "league": ""
+        "league": "",
+        "svgHash": "75279e70"
       },
       "faetano": {
         "slug": "faetano",
         "name": "Faetano",
         "hash": "dd689a02",
-        "league": ""
+        "league": "",
+        "svgHash": "1271b1a2"
       },
       "fiorentino": {
         "slug": "fiorentino",
         "name": "Fiorentino",
         "hash": "e0d9c060",
-        "league": ""
+        "league": "",
+        "svgHash": "daeb2aad"
       },
       "folgore": {
         "slug": "folgore",
         "name": "Folgore",
         "hash": "64da7531",
-        "league": ""
+        "league": "",
+        "svgHash": "dd6edd1a"
       },
       "juvenes-dogana": {
         "slug": "juvenes-dogana",
         "name": "Juvenes/Dogana",
         "hash": "9b8078f8",
-        "league": ""
+        "league": "",
+        "svgHash": "14e5a5de"
       },
       "la-fiorita": {
         "slug": "la-fiorita",
         "name": "La Fiorita",
         "hash": "6a20125e",
-        "league": ""
+        "league": "",
+        "svgHash": "65283b4f"
       },
       "libertas": {
         "slug": "libertas",
         "name": "Libertas",
         "hash": "ab7a5fbc",
-        "league": ""
+        "league": "",
+        "svgHash": "535a3ca8"
       },
       "murata": {
         "slug": "murata",
         "name": "Murata",
         "hash": "8510a09f",
-        "league": ""
+        "league": "",
+        "svgHash": "458876ed"
       },
       "pennarossa": {
         "slug": "pennarossa",
         "name": "Pennarossa",
         "hash": "7b356ca4",
-        "league": ""
+        "league": "",
+        "svgHash": "dbbb8407"
       },
       "san-giovanni": {
         "slug": "san-giovanni",
         "name": "San Giovanni",
         "hash": "28d3f675",
-        "league": ""
+        "league": "",
+        "svgHash": "59a0f0ab"
       },
       "tre-fiori": {
         "slug": "tre-fiori",
         "name": "Tre Fiori",
         "hash": "218eb403",
-        "league": ""
+        "league": "",
+        "svgHash": "23d3e0d3"
       },
       "tre-penne": {
         "slug": "tre-penne",
         "name": "Tre Penne",
         "hash": "7ff81e17",
-        "league": ""
+        "league": "",
+        "svgHash": "a8f8e4b0"
       },
       "virtus": {
         "slug": "virtus",
         "name": "Virtus",
         "hash": "93e60210",
-        "league": ""
+        "league": "",
+        "svgHash": "de309eb2"
       }
     }
   }

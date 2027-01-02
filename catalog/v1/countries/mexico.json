@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "mexico",
     "iso2": "MX",
@@ -19,7 +19,8 @@
           "700": "32510f86",
           "1500": "aa7dd397",
           "3000": "d3d494a3"
-        }
+        },
+        "svgHash": "6bd1d037"
       },
       "liga-de-expansion-mx": {
         "slug": "liga-de-expansion-mx",
@@ -32,7 +33,8 @@
           "700": "0fd270d1",
           "1500": "5d633cf6",
           "3000": "802e08f4"
-        }
+        },
+        "svgHash": "27e83a75"
       },
       "liga-premier-a": {
         "slug": "liga-premier-a",
@@ -45,12 +47,14 @@
           "700": "e241a01b",
           "1500": "e879c206",
           "3000": "47a7508c"
-        }
+        },
+        "svgHash": "400ded1b"
       },
       "mexico-national-team": {
         "slug": "mexico-national-team",
         "name": "Mexico National Team",
-        "hash": "3a360b20"
+        "hash": "3a360b20",
+        "svgHash": "2aa93963"
       }
     },
     "clubs": {
@@ -66,7 +70,8 @@
           "700": "ac83a1f7",
           "1500": "6af1aff0",
           "3000": "bc423db9"
-        }
+        },
+        "svgHash": "c1679fdd"
       },
       "toluca": {
         "slug": "toluca",
@@ -80,7 +85,8 @@
           "700": "4a7e23f5",
           "1500": "537630b3",
           "3000": "47872392"
-        }
+        },
+        "svgHash": "7739785f"
       },
       "tigres-uanl": {
         "slug": "tigres-uanl",
@@ -94,7 +100,8 @@
           "700": "cdf50823",
           "1500": "55f4d235",
           "3000": "cb8d316d"
-        }
+        },
+        "svgHash": "9e690fd0"
       },
       "unam-pumas": {
         "slug": "unam-pumas",
@@ -108,7 +115,8 @@
           "700": "bb66f960",
           "1500": "9fcc0119",
           "3000": "de105028"
-        }
+        },
+        "svgHash": "099f9d4a"
       },
       "monterrey": {
         "slug": "monterrey",
@@ -122,7 +130,8 @@
           "700": "67ceb369",
           "1500": "13ab6522",
           "3000": "2d3e7f53"
-        }
+        },
+        "svgHash": "d3e6ee22"
       },
       "atletico-de-san-luis": {
         "slug": "atletico-de-san-luis",
@@ -136,7 +145,8 @@
           "700": "d9751baa",
           "1500": "56dacec6",
           "3000": "f030bd56"
-        }
+        },
+        "svgHash": "8b1340a0"
       },
       "club-tijuana": {
         "slug": "club-tijuana",
@@ -150,13 +160,15 @@
           "700": "d7512ef9",
           "1500": "e360d5a3",
           "3000": "1b917049"
-        }
+        },
+        "svgHash": "15f97466"
       },
       "club-america": {
         "slug": "club-america",
         "name": "Club America",
         "hash": "5eace7cd",
-        "league": "liga-mx"
+        "league": "liga-mx",
+        "svgHash": "4e6c49d4"
       },
       "cd-guadalajara": {
         "slug": "cd-guadalajara",
@@ -170,7 +182,8 @@
           "700": "6e2f79e0",
           "1500": "eec5e18a",
           "3000": "17c644e3"
-        }
+        },
+        "svgHash": "62acfdf0"
       },
       "atlas": {
         "slug": "atlas",
@@ -184,13 +197,15 @@
           "700": "9b4e77aa",
           "1500": "ade8fe37",
           "3000": "d58f3bbb"
-        }
+        },
+        "svgHash": "340b5acd"
       },
       "club-leon": {
         "slug": "club-leon",
         "name": "Club Leon",
         "hash": "ac0a9d9d",
-        "league": "liga-mx"
+        "league": "liga-mx",
+        "svgHash": "1e1848c1"
       },
       "fc-juarez": {
         "slug": "fc-juarez",
@@ -204,7 +219,8 @@
           "700": "c19072de",
           "1500": "3a78bdd9",
           "3000": "ed979f55"
-        }
+        },
+        "svgHash": "f726e5ac"
       },
       "necaxa": {
         "slug": "necaxa",
@@ -218,7 +234,8 @@
           "700": "849d14d6",
           "1500": "fd034803",
           "3000": "711b576b"
-        }
+        },
+        "svgHash": "cff654c8"
       },
       "puebla": {
         "slug": "puebla",
@@ -232,7 +249,8 @@
           "700": "2aefc423",
           "1500": "30260deb",
           "3000": "aaff7982"
-        }
+        },
+        "svgHash": "4bd4d191"
       },
       "pachuca": {
         "slug": "pachuca",
@@ -246,7 +264,8 @@
           "700": "7a69e5e1",
           "1500": "61626e4b",
           "3000": "64399871"
-        }
+        },
+        "svgHash": "8493076d"
       },
       "queretaro-fc": {
         "slug": "queretaro-fc",
@@ -260,7 +279,8 @@
           "700": "26e23f1e",
           "1500": "c5fda08a",
           "3000": "7a6d8ee2"
-        }
+        },
+        "svgHash": "50566f53"
       },
       "santos-laguna": {
         "slug": "santos-laguna",
@@ -274,7 +294,8 @@
           "700": "284f3575",
           "1500": "812e805e",
           "3000": "26b53d24"
-        }
+        },
+        "svgHash": "086d121a"
       },
       "atlante": {
         "slug": "atlante",
@@ -288,7 +309,8 @@
           "700": "f23c9195",
           "1500": "6ff8e8c1",
           "3000": "e952484e"
-        }
+        },
+        "svgHash": "94857eb5"
       },
       "tepatitlan-fc": {
         "slug": "tepatitlan-fc",
@@ -302,7 +324,8 @@
           "700": "b737a19f",
           "1500": "f288c94b",
           "3000": "de2a304e"
-        }
+        },
+        "svgHash": "df81c539"
       },
       "cancun-fc": {
         "slug": "cancun-fc",
@@ -316,7 +339,8 @@
           "700": "594d3cbd",
           "1500": "515cc407",
           "3000": "71874d2f"
-        }
+        },
+        "svgHash": "11027f1e"
       },
       "atletico-morelia": {
         "slug": "atletico-morelia",
@@ -330,7 +354,8 @@
           "700": "2334bcf0",
           "1500": "1f9d9a99",
           "3000": "e4da61c8"
-        }
+        },
+        "svgHash": "5f9f53f3"
       },
       "atletico-la-paz": {
         "slug": "atletico-la-paz",
@@ -344,7 +369,8 @@
           "700": "56328915",
           "1500": "58a7045f",
           "3000": "ac3d4ece"
-        }
+        },
+        "svgHash": "2382a529"
       },
       "jaiba-brava": {
         "slug": "jaiba-brava",
@@ -358,13 +384,15 @@
           "700": "177a6a1a",
           "1500": "9ec5ccc3",
           "3000": "2facbe8b"
-        }
+        },
+        "svgHash": "6bafdad2"
       },
       "mineros-de-zacatecas": {
         "slug": "mineros-de-zacatecas",
         "name": "Mineros de Zacatecas",
         "hash": "ee09d131",
-        "league": "liga-de-expansion-mx"
+        "league": "liga-de-expansion-mx",
+        "svgHash": "502efe3f"
       },
       "tapatio": {
         "slug": "tapatio",
@@ -378,7 +406,8 @@
           "700": "69283255",
           "1500": "fd51455a",
           "3000": "cc106e83"
-        }
+        },
+        "svgHash": "60021ff1"
       },
       "irapuato": {
         "slug": "irapuato",
@@ -392,7 +421,8 @@
           "700": "5f974021",
           "1500": "2f65bbb2",
           "3000": "7a51a1bc"
-        }
+        },
+        "svgHash": "9b3ec3c8"
       },
       "tlaxcala-fc": {
         "slug": "tlaxcala-fc",
@@ -406,7 +436,8 @@
           "700": "1704d8b8",
           "1500": "f4507bcc",
           "3000": "3f0b41ce"
-        }
+        },
+        "svgHash": "a93bfe9e"
       },
       "venados-fc": {
         "slug": "venados-fc",
@@ -420,7 +451,8 @@
           "700": "3f4d9370",
           "1500": "aaf1e420",
           "3000": "eb1b3125"
-        }
+        },
+        "svgHash": "dd7428e2"
       },
       "alebrijes-de-oaxaca": {
         "slug": "alebrijes-de-oaxaca",
@@ -434,7 +466,8 @@
           "700": "00521cff",
           "1500": "4617a394",
           "3000": "ab10c775"
-        }
+        },
+        "svgHash": "459d7cc7"
       },
       "dorados-de-sinaloa": {
         "slug": "dorados-de-sinaloa",
@@ -448,7 +481,8 @@
           "700": "b61572bd",
           "1500": "6770627e",
           "3000": "13f0445e"
-        }
+        },
+        "svgHash": "e08b3d79"
       },
       "correcaminos-uat": {
         "slug": "correcaminos-uat",
@@ -462,7 +496,8 @@
           "700": "a46918d6",
           "1500": "eb2f2146",
           "3000": "b47e69c3"
-        }
+        },
+        "svgHash": "ced97a11"
       },
       "leones-negros-udeg": {
         "slug": "leones-negros-udeg",
@@ -476,7 +511,8 @@
           "700": "5e61f33d",
           "1500": "bf459993",
           "3000": "c0dc906a"
-        }
+        },
+        "svgHash": "0e9ee9dd"
       },
       "acf-zapotlanejo": {
         "slug": "acf-zapotlanejo",
@@ -490,7 +526,8 @@
           "700": "f38ddcf5",
           "1500": "ce3c517c",
           "3000": "e394843e"
-        }
+        },
+        "svgHash": "734d2d6b"
       },
       "heroes-de-zaci-fc": {
         "slug": "heroes-de-zaci-fc",
@@ -504,7 +541,8 @@
           "700": "96191a77",
           "1500": "896cb8ed",
           "3000": "716b6f33"
-        }
+        },
+        "svgHash": "2a41a5db"
       },
       "la-tribu-de-ciudad-juarez": {
         "slug": "la-tribu-de-ciudad-juarez",
@@ -518,7 +556,8 @@
           "700": "14a71631",
           "1500": "1b6bfdf0",
           "3000": "0e5ec603"
-        }
+        },
+        "svgHash": "8499996f"
       },
       "mineros-de-fresnillo": {
         "slug": "mineros-de-fresnillo",
@@ -532,7 +571,8 @@
           "700": "650c8ccc",
           "1500": "f1674a21",
           "3000": "45592817"
-        }
+        },
+        "svgHash": "d0cd8f34"
       },
       "real-apodaca-fc": {
         "slug": "real-apodaca-fc",
@@ -546,7 +586,8 @@
           "700": "dab1190b",
           "1500": "41a005f3",
           "3000": "a4e41bb9"
-        }
+        },
+        "svgHash": "3844afde"
       },
       "saltillo-soccer-fc": {
         "slug": "saltillo-soccer-fc",
@@ -560,7 +601,8 @@
           "700": "a16ece3e",
           "1500": "c4e2429a",
           "3000": "73bfadb9"
-        }
+        },
+        "svgHash": "930f600d"
       },
       "santiago-fc": {
         "slug": "santiago-fc",
@@ -574,7 +616,8 @@
           "700": "a858cf3b",
           "1500": "ad70650b",
           "3000": "1d595e11"
-        }
+        },
+        "svgHash": "2f8081f6"
       },
       "vaqueros-reynosa-fc": {
         "slug": "vaqueros-reynosa-fc",
@@ -588,7 +631,8 @@
           "700": "a009054d",
           "1500": "44520e79",
           "3000": "f0f0d642"
-        }
+        },
+        "svgHash": "7b0d69af"
       },
       "guerreros-de-autlan": {
         "slug": "guerreros-de-autlan",
@@ -602,7 +646,8 @@
           "700": "6d2b9848",
           "1500": "66f7424f",
           "3000": "c0b717cf"
-        }
+        },
+        "svgHash": "4602527a"
       },
       "acambaro-fc": {
         "slug": "acambaro-fc",
@@ -616,7 +661,8 @@
           "700": "6cf1df03",
           "1500": "aab78f66",
           "3000": "cf5054b3"
-        }
+        },
+        "svgHash": "a8b044d3"
       },
       "artesanos-metepec-fc": {
         "slug": "artesanos-metepec-fc",
@@ -630,7 +676,8 @@
           "700": "0de7cf58",
           "1500": "87bb2d71",
           "3000": "434a5bc3"
-        }
+        },
+        "svgHash": "ed469e96"
       },
       "club-calor": {
         "slug": "club-calor",
@@ -644,7 +691,8 @@
           "700": "a53f49a2",
           "1500": "516c950e",
           "3000": "a92016a3"
-        }
+        },
+        "svgHash": "2537c9f7"
       },
       "club-de-ciervos": {
         "slug": "club-de-ciervos",
@@ -658,7 +706,8 @@
           "700": "00a6c2d6",
           "1500": "532d4407",
           "3000": "5be56a55"
-        }
+        },
+        "svgHash": "4b79d99b"
       },
       "canoneros-marina": {
         "slug": "canoneros-marina",
@@ -672,7 +721,8 @@
           "700": "191e9e8c",
           "1500": "fdf731ad",
           "3000": "7892f98e"
-        }
+        },
+        "svgHash": "e1432119"
       },
       "delfines-de-coatzacoalcos": {
         "slug": "delfines-de-coatzacoalcos",
@@ -686,7 +736,8 @@
           "700": "aa57891f",
           "1500": "5286fe53",
           "3000": "1a2a9a8f"
-        }
+        },
+        "svgHash": "cba0e5d1"
       },
       "dragones-de-oaxaca": {
         "slug": "dragones-de-oaxaca",
@@ -700,7 +751,8 @@
           "700": "38b36877",
           "1500": "84a2d61c",
           "3000": "d290ca72"
-        }
+        },
+        "svgHash": "53e0512a"
       },
       "halcones-negros-fc": {
         "slug": "halcones-negros-fc",
@@ -714,7 +766,8 @@
           "700": "97db6390",
           "1500": "2d8ee8af",
           "3000": "9970b1fd"
-        }
+        },
+        "svgHash": "a659f7bd"
       },
       "real-refineros": {
         "slug": "real-refineros",
@@ -728,7 +781,8 @@
           "700": "3e943546",
           "1500": "3e951885",
           "3000": "3e833866"
-        }
+        },
+        "svgHash": "5de3245e"
       },
       "avispones-de-chilpancingo": {
         "slug": "avispones-de-chilpancingo",
@@ -742,7 +796,8 @@
           "700": "d820a8a3",
           "1500": "69a44baa",
           "3000": "fb9ba2cd"
-        }
+        },
+        "svgHash": "e93dba1d"
       },
       "copa-mx": {
         "slug": "copa-mx",
@@ -756,7 +811,8 @@
           "700": "0fe7f70c",
           "1500": "75fba2b0",
           "3000": "a535f65b"
-        }
+        },
+        "svgHash": "dd388e19"
       },
       "mazatlan-fc": {
         "slug": "mazatlan-fc",
@@ -770,7 +826,8 @@
           "700": "e6eb5bb6",
           "1500": "97b4890b",
           "3000": "bbd654d4"
-        }
+        },
+        "svgHash": "6523275e"
       },
       "guerreros-del-pacifico": {
         "slug": "guerreros-del-pacifico",
@@ -784,7 +841,8 @@
           "700": "745e94d5",
           "1500": "431af8ab",
           "3000": "1d05b2ac"
-        }
+        },
+        "svgHash": "5a67cd08"
       },
       "cd-veracruz": {
         "slug": "cd-veracruz",
@@ -798,7 +856,8 @@
           "700": "0a616a82",
           "1500": "d1498431",
           "3000": "79b75330"
-        }
+        },
+        "svgHash": "0da02ce4"
       },
       "indios-de-ciudad-juarez": {
         "slug": "indios-de-ciudad-juarez",
@@ -812,7 +871,8 @@
           "700": "c1fdfbb5",
           "1500": "b32c3396",
           "3000": "67022017"
-        }
+        },
+        "svgHash": "15f2c8f6"
       },
       "toros-neza": {
         "slug": "toros-neza",
@@ -826,7 +886,8 @@
           "700": "6b307e89",
           "1500": "b22d5b6c",
           "3000": "de98462b"
-        }
+        },
+        "svgHash": "3bff8ed9"
       },
       "cimarrones-de-sonora": {
         "slug": "cimarrones-de-sonora",
@@ -840,7 +901,8 @@
           "700": "d39f501d",
           "1500": "88569715",
           "3000": "beeb674e"
-        }
+        },
+        "svgHash": "f3ff27a9"
       },
       "cordobes-fc": {
         "slug": "cordobes-fc",
@@ -854,7 +916,8 @@
           "700": "694b41f8",
           "1500": "e7df4766",
           "3000": "dc963714"
-        }
+        },
+        "svgHash": "1f60e974"
       },
       "reboceros-de-la-piedad": {
         "slug": "reboceros-de-la-piedad",
@@ -868,7 +931,8 @@
           "700": "a06e2dc1",
           "1500": "7870ab10",
           "3000": "6a66137f"
-        }
+        },
+        "svgHash": "17a0087b"
       },
       "lobos-ulmx": {
         "slug": "lobos-ulmx",
@@ -882,7 +946,8 @@
           "700": "0b155cb9",
           "1500": "a2de6654",
           "3000": "daede750"
-        }
+        },
+        "svgHash": "a96c14ee"
       },
       "los-cabos-united": {
         "slug": "los-cabos-united",
@@ -896,7 +961,8 @@
           "700": "74e6a248",
           "1500": "ec964d24",
           "3000": "714272ed"
-        }
+        },
+        "svgHash": "bdef81a8"
       },
       "purepechas-fc": {
         "slug": "purepechas-fc",
@@ -910,7 +976,8 @@
           "700": "5f9e320c",
           "1500": "3fcbf055",
           "3000": "34df79e2"
-        }
+        },
+        "svgHash": "98e5cefe"
       },
       "tigres-de-alica-fc": {
         "slug": "tigres-de-alica-fc",
@@ -924,7 +991,8 @@
           "700": "cc5b5639",
           "1500": "7ba97b86",
           "3000": "847d9201"
-        }
+        },
+        "svgHash": "ea314759"
       },
       "tritones-vallarta-mfc": {
         "slug": "tritones-vallarta-mfc",
@@ -938,7 +1006,8 @@
           "700": "b1abfbc8",
           "1500": "023147ae",
           "3000": "0776cdd0"
-        }
+        },
+        "svgHash": "1c929b97"
       },
       "zacatepec": {
         "slug": "zacatepec",
@@ -952,7 +1021,8 @@
           "700": "5c65a462",
           "1500": "1ce3f769",
           "3000": "db7abed0"
-        }
+        },
+        "svgHash": "1de8247f"
       },
       "chapulineros-de-oaxaca": {
         "slug": "chapulineros-de-oaxaca",
@@ -966,7 +1036,8 @@
           "700": "0555feba",
           "1500": "40181669",
           "3000": "36e16df7"
-        }
+        },
+        "svgHash": "f2b17fb2"
       },
       "deportiva-venados": {
         "slug": "deportiva-venados",
@@ -980,7 +1051,8 @@
           "700": "c5b2e4cd",
           "1500": "7477419f",
           "3000": "bf74ab5c"
-        }
+        },
+        "svgHash": "7cac4125"
       },
       "inter-playa-del-carmen": {
         "slug": "inter-playa-del-carmen",
@@ -994,7 +1066,8 @@
           "700": "cbc6562a",
           "1500": "471578ae",
           "3000": "f56230ad"
-        }
+        },
+        "svgHash": "26014160"
       },
       "jaguares-fc": {
         "slug": "jaguares-fc",
@@ -1008,7 +1081,8 @@
           "700": "a3af640e",
           "1500": "e913367e",
           "3000": "c9879e41"
-        }
+        },
+        "svgHash": "f54edcc6"
       },
       "pioneros-de-cancun": {
         "slug": "pioneros-de-cancun",
@@ -1022,7 +1096,8 @@
           "700": "92ca2292",
           "1500": "ce16e528",
           "3000": "cab9b08a"
-        }
+        },
+        "svgHash": "4ab500cb"
       },
       "montaneses-fc": {
         "slug": "montaneses-fc",
@@ -1036,7 +1111,8 @@
           "700": "9e84bfb6",
           "1500": "9e192891",
           "3000": "ba908592"
-        }
+        },
+        "svgHash": "18600f5d"
       },
       "racing-de-veracruz": {
         "slug": "racing-de-veracruz",
@@ -1050,7 +1126,8 @@
           "700": "0ea46ba1",
           "1500": "63190251",
           "3000": "0a85ef18"
-        }
+        },
+        "svgHash": "b56bf228"
       }
     }
   }

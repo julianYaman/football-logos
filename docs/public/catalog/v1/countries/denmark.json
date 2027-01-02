@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "denmark",
     "iso2": "DK",
@@ -19,7 +19,8 @@
           "700": "acfeb027",
           "1500": "d0fbfbe8",
           "3000": "272bef50"
-        }
+        },
+        "svgHash": "a9801a8b"
       },
       "1st-division": {
         "slug": "1st-division",
@@ -32,7 +33,8 @@
           "700": "875d50fb",
           "1500": "a37efc4d",
           "3000": "7835fd69"
-        }
+        },
+        "svgHash": "233a9a78"
       },
       "2nd-division": {
         "slug": "2nd-division",
@@ -45,7 +47,8 @@
           "700": "c4fca44e",
           "1500": "25871b81",
           "3000": "102c897b"
-        }
+        },
+        "svgHash": "e1f7f294"
       },
       "denmark-national-team": {
         "slug": "denmark-national-team",
@@ -58,7 +61,8 @@
           "700": "46b84447",
           "1500": "bc724aca",
           "3000": "4fdba16d"
-        }
+        },
+        "svgHash": "4e341d25"
       },
       "danish-cup": {
         "slug": "danish-cup",
@@ -71,7 +75,8 @@
           "700": "f7962bd9",
           "1500": "d66cdf1d",
           "3000": "bd68e1a5"
-        }
+        },
+        "svgHash": "ad10d895"
       }
     },
     "clubs": {
@@ -87,7 +92,8 @@
           "700": "3bf78938",
           "1500": "70464c49",
           "3000": "8c68bce4"
-        }
+        },
+        "svgHash": "fbacbbb7"
       },
       "randers": {
         "slug": "randers",
@@ -101,7 +107,8 @@
           "700": "8c6d4b17",
           "1500": "4cbdfb03",
           "3000": "15dd1d38"
-        }
+        },
+        "svgHash": "3985f6fe"
       },
       "brondby": {
         "slug": "brondby",
@@ -115,7 +122,8 @@
           "700": "2c0c83f3",
           "1500": "4759b342",
           "3000": "7f8a12f6"
-        }
+        },
+        "svgHash": "17fa68a4"
       },
       "viborg": {
         "slug": "viborg",
@@ -129,7 +137,8 @@
           "700": "37a0c9e1",
           "1500": "bc7c0207",
           "3000": "35a94338"
-        }
+        },
+        "svgHash": "6ebab03e"
       },
       "midtjylland": {
         "slug": "midtjylland",
@@ -143,7 +152,8 @@
           "700": "bf3ff002",
           "1500": "b0a8da1c",
           "3000": "be09d5c4"
-        }
+        },
+        "svgHash": "03b0d325"
       },
       "agf": {
         "slug": "agf",
@@ -157,7 +167,8 @@
           "700": "fcd6eb20",
           "1500": "760eec43",
           "3000": "3f1f5395"
-        }
+        },
+        "svgHash": "9a7f9136"
       },
       "odense-boldklub": {
         "slug": "odense-boldklub",
@@ -171,7 +182,8 @@
           "700": "7972ca04",
           "1500": "682b983a",
           "3000": "ff5bd5ad"
-        }
+        },
+        "svgHash": "d7d4e027"
       },
       "sonderjyske": {
         "slug": "sonderjyske",
@@ -185,7 +197,8 @@
           "700": "7ae0f76f",
           "1500": "16080606",
           "3000": "2d9890aa"
-        }
+        },
+        "svgHash": "0b7a3574"
       },
       "nordsjaelland": {
         "slug": "nordsjaelland",
@@ -199,7 +212,8 @@
           "700": "d4168914",
           "1500": "d25fd4ca",
           "3000": "1578bdb4"
-        }
+        },
+        "svgHash": "8a5886b3"
       },
       "silkeborg": {
         "slug": "silkeborg",
@@ -213,7 +227,8 @@
           "700": "2a4d1c34",
           "1500": "2fcc8576",
           "3000": "3c6f0afd"
-        }
+        },
+        "svgHash": "f6a470be"
       },
       "horsens": {
         "slug": "horsens",
@@ -227,7 +242,8 @@
           "700": "8dd082f8",
           "1500": "d778f696",
           "3000": "b51d6e65"
-        }
+        },
+        "svgHash": "a713a451"
       },
       "lyngby": {
         "slug": "lyngby",
@@ -241,7 +257,8 @@
           "700": "dd81cc33",
           "1500": "020b2050",
           "3000": "536b8b26"
-        }
+        },
+        "svgHash": "91f37716"
       },
       "vejle-boldklub": {
         "slug": "vejle-boldklub",
@@ -255,7 +272,8 @@
           "700": "292e1d00",
           "1500": "b6617372",
           "3000": "b09056c1"
-        }
+        },
+        "svgHash": "3b76a1c8"
       },
       "fredericia": {
         "slug": "fredericia",
@@ -269,7 +287,8 @@
           "700": "1ae80015",
           "1500": "1b223d4a",
           "3000": "99e72473"
-        }
+        },
+        "svgHash": "1ee731a8"
       },
       "aab": {
         "slug": "aab",
@@ -283,7 +302,8 @@
           "700": "63e28794",
           "1500": "0ad28c4b",
           "3000": "bcf6d4bf"
-        }
+        },
+        "svgHash": "1883de31"
       },
       "ab": {
         "slug": "ab",
@@ -297,7 +317,8 @@
           "700": "d328655c",
           "1500": "ce2088fb",
           "3000": "86db03ae"
-        }
+        },
+        "svgHash": "6c26ec46"
       },
       "esbjerg": {
         "slug": "esbjerg",
@@ -311,7 +332,8 @@
           "700": "9e62fc99",
           "1500": "47b6042c",
           "3000": "ce90d6ac"
-        }
+        },
+        "svgHash": "d3611a25"
       },
       "hvidovre-if": {
         "slug": "hvidovre-if",
@@ -325,7 +347,8 @@
           "700": "48dc32af",
           "1500": "69bf3318",
           "3000": "1589dbb9"
-        }
+        },
+        "svgHash": "7ff133c0"
       },
       "koge": {
         "slug": "koge",
@@ -339,7 +362,8 @@
           "700": "70cf49b7",
           "1500": "d4765640",
           "3000": "662b3f28"
-        }
+        },
+        "svgHash": "3fda08ee"
       },
       "vendsyssel": {
         "slug": "vendsyssel",
@@ -353,7 +377,8 @@
           "700": "e3c6c84b",
           "1500": "cc3abe41",
           "3000": "c8857242"
-        }
+        },
+        "svgHash": "17a8b5b5"
       },
       "aarhus-fremad": {
         "slug": "aarhus-fremad",
@@ -367,7 +392,8 @@
           "700": "6793c8b8",
           "1500": "9e881076",
           "3000": "19901921"
-        }
+        },
+        "svgHash": "0f0a6238"
       },
       "kolding-if": {
         "slug": "kolding-if",
@@ -381,7 +407,8 @@
           "700": "8086b642",
           "1500": "48087381",
           "3000": "62bf5b20"
-        }
+        },
+        "svgHash": "9affc4eb"
       },
       "hobro-ik": {
         "slug": "hobro-ik",
@@ -395,7 +422,8 @@
           "700": "2ac7e78c",
           "1500": "3a3da4a9",
           "3000": "4d29374a"
-        }
+        },
+        "svgHash": "c58786a3"
       },
       "hillerod-fodbold": {
         "slug": "hillerod-fodbold",
@@ -409,7 +437,8 @@
           "700": "01e8da71",
           "1500": "74d25a48",
           "3000": "99860f29"
-        }
+        },
+        "svgHash": "30d82b0b"
       },
       "naestved": {
         "slug": "naestved",
@@ -423,7 +452,8 @@
           "700": "65ef5885",
           "1500": "6b488ff8",
           "3000": "366d040a"
-        }
+        },
+        "svgHash": "05e30552"
       },
       "skive": {
         "slug": "skive",
@@ -437,7 +467,8 @@
           "700": "ecc083f6",
           "1500": "d1411b1b",
           "3000": "4b8609a3"
-        }
+        },
+        "svgHash": "3beda690"
       },
       "b-93": {
         "slug": "b-93",
@@ -451,7 +482,8 @@
           "700": "90b829a6",
           "1500": "7669ec97",
           "3000": "af69ecaa"
-        }
+        },
+        "svgHash": "929d9214"
       },
       "brabrand-if": {
         "slug": "brabrand-if",
@@ -465,7 +497,8 @@
           "700": "f2d95251",
           "1500": "91cf077f",
           "3000": "c42c8eda"
-        }
+        },
+        "svgHash": "cbb8c259"
       },
       "fa-2000": {
         "slug": "fa-2000",
@@ -479,7 +512,8 @@
           "700": "577dbb93",
           "1500": "53aebcf6",
           "3000": "2f26dfed"
-        }
+        },
+        "svgHash": "d034dabd"
       },
       "fc-roskilde": {
         "slug": "fc-roskilde",
@@ -493,7 +527,8 @@
           "700": "bba972ac",
           "1500": "b54f2e26",
           "3000": "f28510c5"
-        }
+        },
+        "svgHash": "c3035a33"
       },
       "fremad-amager": {
         "slug": "fremad-amager",
@@ -507,7 +542,8 @@
           "700": "82cf584e",
           "1500": "2fa618be",
           "3000": "b9d5d349"
-        }
+        },
+        "svgHash": "4348c8d0"
       },
       "hik": {
         "slug": "hik",
@@ -521,7 +557,8 @@
           "700": "d9f9c79c",
           "1500": "72e4cd3a",
           "3000": "7874319b"
-        }
+        },
+        "svgHash": "c7eadb86"
       },
       "middelfart-boldklub": {
         "slug": "middelfart-boldklub",
@@ -535,7 +572,8 @@
           "700": "5079316c",
           "1500": "b4b4f976",
           "3000": "4e848f60"
-        }
+        },
+        "svgHash": "39462330"
       },
       "nykobing-fc": {
         "slug": "nykobing-fc",
@@ -549,7 +587,8 @@
           "700": "a17990b6",
           "1500": "51eecc4f",
           "3000": "0e6c506a"
-        }
+        },
+        "svgHash": "984ba33f"
       },
       "thisted-fc": {
         "slug": "thisted-fc",
@@ -563,7 +602,8 @@
           "700": "ef578f19",
           "1500": "18749122",
           "3000": "710def4e"
-        }
+        },
+        "svgHash": "621d4021"
       },
       "vsk-aarhus": {
         "slug": "vsk-aarhus",
@@ -577,7 +617,8 @@
           "700": "88866d10",
           "1500": "2a00d74a",
           "3000": "1a7b215c"
-        }
+        },
+        "svgHash": "5afa0f8c"
       },
       "b-1908": {
         "slug": "b-1908",
@@ -591,7 +632,8 @@
           "700": "763b4a10",
           "1500": "24cf29f1",
           "3000": "eb81eb1b"
-        }
+        },
+        "svgHash": "6682a457"
       },
       "b-1913": {
         "slug": "b-1913",
@@ -605,7 +647,8 @@
           "700": "970c27f8",
           "1500": "0eaf97d3",
           "3000": "59bc3b53"
-        }
+        },
+        "svgHash": "54a3787c"
       },
       "bronshoj": {
         "slug": "bronshoj",
@@ -619,7 +662,8 @@
           "700": "d4737fe0",
           "1500": "eb32565a",
           "3000": "a3655f62"
-        }
+        },
+        "svgHash": "3b0f406b"
       },
       "frem": {
         "slug": "frem",
@@ -633,7 +677,8 @@
           "700": "b150e939",
           "1500": "de815dc3",
           "3000": "eeed30fb"
-        }
+        },
+        "svgHash": "5f821d82"
       },
       "fc-helsingor": {
         "slug": "fc-helsingor",
@@ -647,7 +692,8 @@
           "700": "dfe52ada",
           "1500": "c6188d4d",
           "3000": "f63ead6c"
-        }
+        },
+        "svgHash": "79bda48f"
       },
       "aia-tranbjerg": {
         "slug": "aia-tranbjerg",
@@ -661,7 +707,8 @@
           "700": "5e2c19f4",
           "1500": "9e52eb05",
           "3000": "66b999b8"
-        }
+        },
+        "svgHash": "fe8c144a"
       },
       "bk-avarta": {
         "slug": "bk-avarta",
@@ -675,7 +722,8 @@
           "700": "c2df1347",
           "1500": "13946551",
           "3000": "2f2d925f"
-        }
+        },
+        "svgHash": "d3692384"
       },
       "bk-skjold": {
         "slug": "bk-skjold",
@@ -689,7 +737,8 @@
           "700": "a595c3d9",
           "1500": "30d3adaf",
           "3000": "b7b1da28"
-        }
+        },
+        "svgHash": "365a460f"
       },
       "koge-nord-fc": {
         "slug": "koge-nord-fc",
@@ -703,7 +752,8 @@
           "700": "ea835c64",
           "1500": "f0dc39e5",
           "3000": "f916c10a"
-        }
+        },
+        "svgHash": "4dde0aff"
       },
       "vanlose-if": {
         "slug": "vanlose-if",
@@ -717,7 +767,8 @@
           "700": "3e07514a",
           "1500": "9c917540",
           "3000": "ec6f0c17"
-        }
+        },
+        "svgHash": "0721fd9b"
       },
       "holstebro-bk": {
         "slug": "holstebro-bk",
@@ -731,7 +782,8 @@
           "700": "7588a987",
           "1500": "4e172c00",
           "3000": "7878e3d7"
-        }
+        },
+        "svgHash": "97585097"
       }
     }
   }

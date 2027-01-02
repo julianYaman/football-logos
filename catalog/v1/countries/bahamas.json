@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "bahamas",
     "iso2": "BS",
@@ -19,7 +19,8 @@
           "700": "dcd20826",
           "1500": "59c6135e",
           "3000": "a4b29ff1"
-        }
+        },
+        "svgHash": "1b02859d"
       }
     },
     "clubs": {}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "bahrain",
     "iso2": "BH",
@@ -19,7 +19,8 @@
           "700": "6e913aa4",
           "1500": "9c472054",
           "3000": "3b5491c4"
-        }
+        },
+        "svgHash": "a2d316bf"
       }
     },
     "clubs": {
@@ -35,7 +36,8 @@
           "700": "bbef3da5",
           "1500": "8b6c8e08",
           "3000": "b6c0fea3"
-        }
+        },
+        "svgHash": "2b7d584c"
       }
     }
   }

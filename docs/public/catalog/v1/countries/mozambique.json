@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "mozambique",
     "iso2": "MZ",
@@ -19,7 +19,8 @@
           "700": "6b2214cb",
           "1500": "b54faffd",
           "3000": "84dcff33"
-        }
+        },
+        "svgHash": "9ee5b21b"
       }
     },
     "clubs": {
@@ -35,7 +36,8 @@
           "700": "9a59cff8",
           "1500": "ca27abb4",
           "3000": "603b23f7"
-        }
+        },
+        "svgHash": "f0f57435"
       }
     }
   }

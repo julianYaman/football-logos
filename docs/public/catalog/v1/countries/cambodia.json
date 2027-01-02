@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "cambodia",
     "iso2": "KH",
@@ -19,7 +19,8 @@
           "700": "a72c714e",
           "1500": "a49c90fe",
           "3000": "55d3eda3"
-        }
+        },
+        "svgHash": "91fa96cf"
       },
       "cambodian-premier-league": {
         "slug": "cambodian-premier-league",
@@ -32,7 +33,8 @@
           "700": "b8107fcf",
           "1500": "c006dff5",
           "3000": "093074ca"
-        }
+        },
+        "svgHash": "fd3111b7"
       },
       "cambodian-league-cup": {
         "slug": "cambodian-league-cup",
@@ -45,7 +47,8 @@
           "700": "18c93a7e",
           "1500": "2ef9b3a0",
           "3000": "a2936c6b"
-        }
+        },
+        "svgHash": "6783b6f7"
       }
     },
     "clubs": {
@@ -61,7 +64,8 @@
           "700": "55c63773",
           "1500": "ac18edee",
           "3000": "f089960d"
-        }
+        },
+        "svgHash": "04266ed9"
       },
       "angkor-tiger-fc": {
         "slug": "angkor-tiger-fc",
@@ -75,7 +79,8 @@
           "700": "7fa5aca4",
           "1500": "4d6aef80",
           "3000": "bbeb7e04"
-        }
+        },
+        "svgHash": "a77beb3a"
       }
     }
   }

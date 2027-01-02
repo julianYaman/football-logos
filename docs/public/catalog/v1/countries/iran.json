@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "iran",
     "iso2": "IR",
@@ -18,7 +18,8 @@
           "700": "58d01230",
           "1500": "c2d18212",
           "3000": "36ad32fd"
-        }
+        },
+        "svgHash": "b79e204a"
       },
       "persian-gulf-pro-league": {
         "slug": "persian-gulf-pro-league",
@@ -32,7 +33,8 @@
           "700": "8c497c2d",
           "1500": "1ea24d69",
           "3000": "c7889001"
-        }
+        },
+        "svgHash": "f7295ed8"
       }
     },
     "clubs": {
@@ -48,7 +50,8 @@
           "700": "17c208d7",
           "1500": "fba59f69",
           "3000": "ebe10ecd"
-        }
+        },
+        "svgHash": "c140082e"
       },
       "sepahan": {
         "slug": "sepahan",
@@ -62,7 +65,8 @@
           "700": "4f640019",
           "1500": "e540987a",
           "3000": "7e7fd780"
-        }
+        },
+        "svgHash": "95aaab2b"
       },
       "tractor": {
         "slug": "tractor",
@@ -76,7 +80,8 @@
           "700": "c2e5a051",
           "1500": "e213603f",
           "3000": "32c4c78f"
-        }
+        },
+        "svgHash": "7633cc6c"
       },
       "gol-gohar": {
         "slug": "gol-gohar",
@@ -90,7 +95,8 @@
           "700": "4251b9c4",
           "1500": "fff0a2ab",
           "3000": "62c7c214"
-        }
+        },
+        "svgHash": "cfe9e0ca"
       },
       "persepolis": {
         "slug": "persepolis",
@@ -104,7 +110,8 @@
           "700": "e137559e",
           "1500": "15d72c8a",
           "3000": "c2f4db4c"
-        }
+        },
+        "svgHash": "c515d73d"
       },
       "chadormalu-ardakan": {
         "slug": "chadormalu-ardakan",
@@ -118,7 +125,8 @@
           "700": "e44c16af",
           "1500": "4b77da7c",
           "3000": "f03bc45d"
-        }
+        },
+        "svgHash": "4b19b449"
       },
       "fajr-sepasi": {
         "slug": "fajr-sepasi",
@@ -132,7 +140,8 @@
           "700": "48c48d9c",
           "1500": "88e6c1c1",
           "3000": "7875e32a"
-        }
+        },
+        "svgHash": "8fd6ada8"
       },
       "kheybar-khorramabad": {
         "slug": "kheybar-khorramabad",
@@ -146,7 +155,8 @@
           "700": "9cfc7c5d",
           "1500": "5e4e3a6e",
           "3000": "9e6df84a"
-        }
+        },
+        "svgHash": "0c55d1a8"
       },
       "malavan": {
         "slug": "malavan",
@@ -160,7 +170,8 @@
           "700": "74f9d873",
           "1500": "f2212281",
           "3000": "abf21583"
-        }
+        },
+        "svgHash": "c5408225"
       },
       "foolad": {
         "slug": "foolad",
@@ -174,7 +185,8 @@
           "700": "076084d1",
           "1500": "59d651c9",
           "3000": "93a2b7ae"
-        }
+        },
+        "svgHash": "8be55c60"
       },
       "esteghlal-khuzestan": {
         "slug": "esteghlal-khuzestan",
@@ -188,7 +200,8 @@
           "700": "0758c01d",
           "1500": "6e3aa041",
           "3000": "dce7105a"
-        }
+        },
+        "svgHash": "275ce115"
       },
       "paykan": {
         "slug": "paykan",
@@ -202,7 +215,8 @@
           "700": "e8957779",
           "1500": "53b17daa",
           "3000": "8fa965c5"
-        }
+        },
+        "svgHash": "81b617c6"
       },
       "aluminium-arak": {
         "slug": "aluminium-arak",
@@ -216,7 +230,8 @@
           "700": "4500455d",
           "1500": "e2e258d2",
           "3000": "dfb3e660"
-        }
+        },
+        "svgHash": "beda91f5"
       },
       "shams-azar": {
         "slug": "shams-azar",
@@ -230,7 +245,8 @@
           "700": "95746935",
           "1500": "2fee2eaf",
           "3000": "d8148ffe"
-        }
+        },
+        "svgHash": "a9b99be0"
       },
       "zob-ahan": {
         "slug": "zob-ahan",
@@ -244,7 +260,8 @@
           "700": "8ed2e98a",
           "1500": "44c627a6",
           "3000": "6e451033"
-        }
+        },
+        "svgHash": "a117b32d"
       },
       "mes-rafsanjan": {
         "slug": "mes-rafsanjan",
@@ -258,7 +275,8 @@
           "700": "3436aa41",
           "1500": "ff8bd66e",
           "3000": "70c0cf8b"
-        }
+        },
+        "svgHash": "64fcd729"
       },
       "esteghlal-fc": {
         "slug": "esteghlal-fc",
@@ -272,7 +290,8 @@
           "700": "5a501cbd",
           "1500": "7d21d138",
           "3000": "d2ee632a"
-        }
+        },
+        "svgHash": "390cb797"
       }
     }
   }

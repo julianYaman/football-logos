@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "kosovo",
     "iso2": "XK",
@@ -19,7 +19,8 @@
           "700": "d29ac2e4",
           "1500": "ab8ee521",
           "3000": "25f18ae0"
-        }
+        },
+        "svgHash": "a6818adf"
       }
     },
     "clubs": {
@@ -59,7 +60,8 @@
           "700": "6c789846",
           "1500": "61e4fd48",
           "3000": "12b785da"
-        }
+        },
+        "svgHash": "0c2cf975"
       },
       "dukagjini": {
         "slug": "dukagjini",
@@ -229,7 +231,8 @@
           "700": "859c56dd",
           "1500": "3e3d71df",
           "3000": "99dd11a8"
-        }
+        },
+        "svgHash": "1d5b134f"
       }
     }
   }

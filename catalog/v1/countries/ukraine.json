@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T13:14:43.431Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "ukraine",
     "iso2": "UA",
@@ -19,7 +19,8 @@
           "700": "e3fde7c3",
           "1500": "95588702",
           "3000": "e574c22e"
-        }
+        },
+        "svgHash": "4e2fb374"
       },
       "persha-liga": {
         "slug": "persha-liga",
@@ -32,7 +33,8 @@
           "700": "79208603",
           "1500": "5847156a",
           "3000": "60cdae33"
-        }
+        },
+        "svgHash": "ccb34964"
       },
       "ukraine-national-team": {
         "slug": "ukraine-national-team",
@@ -45,7 +47,8 @@
           "700": "954b8009",
           "1500": "d5cbedf0",
           "3000": "8c1836bf"
-        }
+        },
+        "svgHash": "e5ec7ac9"
       }
     },
     "clubs": {
@@ -61,7 +64,8 @@
           "700": "0e5dacc6",
           "1500": "ed5b7dde",
           "3000": "27c00196"
-        }
+        },
+        "svgHash": "3df83dbf"
       },
       "shakhtar": {
         "slug": "shakhtar",
@@ -75,7 +79,8 @@
           "700": "2794b980",
           "1500": "b3b80aef",
           "3000": "6e4e3e2e"
-        }
+        },
+        "svgHash": "39e8170c"
       },
       "karpaty": {
         "slug": "karpaty",
@@ -89,7 +94,8 @@
           "700": "925c4a39",
           "1500": "2211e81f",
           "3000": "64064907"
-        }
+        },
+        "svgHash": "b5dc9a9f"
       },
       "veres": {
         "slug": "veres",
@@ -103,7 +109,8 @@
           "700": "2e05ef2b",
           "1500": "64af1eda",
           "3000": "4096cf7e"
-        }
+        },
+        "svgHash": "8c8397d6"
       },
       "lnz-cherkasy": {
         "slug": "lnz-cherkasy",
@@ -117,7 +124,8 @@
           "700": "f2ae2ba0",
           "1500": "37f04469",
           "3000": "5524d3c6"
-        }
+        },
+        "svgHash": "095c8cc5"
       },
       "polissya": {
         "slug": "polissya",
@@ -131,7 +139,8 @@
           "700": "35e7e5a4",
           "1500": "878661b8",
           "3000": "440945af"
-        }
+        },
+        "svgHash": "c9cce804"
       },
       "kolos-kovalivka": {
         "slug": "kolos-kovalivka",
@@ -145,7 +154,8 @@
           "700": "25c371f7",
           "1500": "4958b8cc",
           "3000": "d9d8e244"
-        }
+        },
+        "svgHash": "df5ad625"
       },
       "kudrivka": {
         "slug": "kudrivka",
@@ -159,7 +169,8 @@
           "700": "4ebfd194",
           "1500": "76ccdb35",
           "3000": "f60855d7"
-        }
+        },
+        "svgHash": "fb66073f"
       },
       "epitsentr": {
         "slug": "epitsentr",
@@ -173,7 +184,8 @@
           "700": "03cc39bd",
           "1500": "0d324f99",
           "3000": "693c7a25"
-        }
+        },
+        "svgHash": "ba0a297b"
       },
       "zorya-luhansk": {
         "slug": "zorya-luhansk",
@@ -187,7 +199,8 @@
           "700": "9dfa2e59",
           "1500": "76edc512",
           "3000": "1c225ed2"
-        }
+        },
+        "svgHash": "8c924871"
       },
       "kryvbas": {
         "slug": "kryvbas",
@@ -201,7 +214,8 @@
           "700": "51a02090",
           "1500": "a98dcc4d",
           "3000": "9cd2deb9"
-        }
+        },
+        "svgHash": "c7277a03"
       },
       "obolon": {
         "slug": "obolon",
@@ -215,7 +229,8 @@
           "700": "908e3d45",
           "1500": "f279e2d4",
           "3000": "40fecd47"
-        }
+        },
+        "svgHash": "0db7b240"
       },
       "bukovyna": {
         "slug": "bukovyna",
@@ -229,7 +244,8 @@
           "700": "d02a55d4",
           "1500": "a0efbbff",
           "3000": "5f10032d"
-        }
+        },
+        "svgHash": "871b2805"
       },
       "chornomorets": {
         "slug": "chornomorets",
@@ -243,7 +259,8 @@
           "700": "3f2605ae",
           "1500": "87b3963c",
           "3000": "48015bfe"
-        }
+        },
+        "svgHash": "7b8d49ee"
       },
       "livyi-bereh": {
         "slug": "livyi-bereh",
@@ -257,7 +274,8 @@
           "700": "d06314df",
           "1500": "e503a2d2",
           "3000": "42a83b4a"
-        }
+        },
+        "svgHash": "96e8ddcc"
       },
       "fc-kharkiv": {
         "slug": "fc-kharkiv",
@@ -271,7 +289,8 @@
           "700": "9d2895d8",
           "1500": "079efa7e",
           "3000": "18fb098d"
-        }
+        },
+        "svgHash": "9c2a090f"
       },
       "inhulets-petrove": {
         "slug": "inhulets-petrove",
@@ -285,7 +304,8 @@
           "700": "df5d1447",
           "1500": "39669ed1",
           "3000": "21518714"
-        }
+        },
+        "svgHash": "4cb707d9"
       },
       "metalist": {
         "slug": "metalist",
@@ -299,7 +319,8 @@
           "700": "9be33045",
           "1500": "47debf82",
           "3000": "2072c683"
-        }
+        },
+        "svgHash": "34aea8aa"
       },
       "vorskla-poltava": {
         "slug": "vorskla-poltava",
@@ -313,7 +334,8 @@
           "700": "5126af3e",
           "1500": "0bf21846",
           "3000": "fc140013"
-        }
+        },
+        "svgHash": "1144f58a"
       },
       "ahrobiznes": {
         "slug": "ahrobiznes",
@@ -327,7 +349,8 @@
           "700": "1d67ae49",
           "1500": "aeb26fda",
           "3000": "94ee3816"
-        }
+        },
+        "svgHash": "0a5f5e56"
       },
       "ucsa": {
         "slug": "ucsa",
@@ -341,7 +364,8 @@
           "700": "d452fd1b",
           "1500": "a327218c",
           "3000": "b9e89f8a"
-        }
+        },
+        "svgHash": "7a79bba3"
       },
       "viktoriya": {
         "slug": "viktoriya",
@@ -355,7 +379,8 @@
           "700": "076b53e9",
           "1500": "0e7ebbf6",
           "3000": "1142399f"
-        }
+        },
+        "svgHash": "f757b74e"
       },
       "nyva": {
         "slug": "nyva",
@@ -369,7 +394,8 @@
           "700": "e2dd7ac7",
           "1500": "9df0970c",
           "3000": "2ca0b51c"
-        }
+        },
+        "svgHash": "97ead089"
       },
       "fenix-mariupol": {
         "slug": "fenix-mariupol",
@@ -383,7 +409,8 @@
           "700": "3aeded18",
           "1500": "4bb5c878",
           "3000": "c759dd2b"
-        }
+        },
+        "svgHash": "5faa3c94"
       },
       "podillya-khmelnytskyi": {
         "slug": "podillya-khmelnytskyi",
@@ -397,7 +424,8 @@
           "700": "4b4ba1ad",
           "1500": "6b90ea7a",
           "3000": "2271517e"
-        }
+        },
+        "svgHash": "599b3634"
       },
       "metalurh-zaporizhzhia": {
         "slug": "metalurh-zaporizhzhia",
@@ -411,7 +439,8 @@
           "700": "dbc313bc",
           "1500": "88a91a40",
           "3000": "f486acd5"
-        }
+        },
+        "svgHash": "5a1c5caf"
       },
       "prykarpattia-blaho": {
         "slug": "prykarpattia-blaho",
@@ -425,7 +454,8 @@
           "700": "1b147bf7",
           "1500": "624bbc83",
           "3000": "c6fb5cef"
-        }
+        },
+        "svgHash": "372c169a"
       },
       "probiy": {
         "slug": "probiy",
@@ -439,7 +469,8 @@
           "700": "4a8b5390",
           "1500": "41be275c",
           "3000": "d18ecf28"
-        }
+        },
+        "svgHash": "befe53de"
       },
       "fc-chernihiv": {
         "slug": "fc-chernihiv",
@@ -453,7 +484,8 @@
           "700": "f8483a87",
           "1500": "fef051d4",
           "3000": "3ecb8731"
-        }
+        },
+        "svgHash": "833cb287"
       },
       "dnipro": {
         "slug": "dnipro",
@@ -467,7 +499,8 @@
           "700": "d7183c26",
           "1500": "e256174c",
           "3000": "d8767e17"
-        }
+        },
+        "svgHash": "9f8b1c0b"
       },
       "fc-metalist-1925-kharkiv": {
         "slug": "fc-metalist-1925-kharkiv",
@@ -481,7 +514,8 @@
           "700": "871d5ab4",
           "1500": "2dab2118",
           "3000": "9f8a6b2e"
-        }
+        },
+        "svgHash": "1c93df5b"
       },
       "olexandriya": {
         "slug": "olexandriya",
@@ -495,7 +529,8 @@
           "700": "1557abee",
           "1500": "c5b6f504",
           "3000": "3f230f57"
-        }
+        },
+        "svgHash": "7b6e5da4"
       },
       "rukh-lviv": {
         "slug": "rukh-lviv",
@@ -509,7 +544,8 @@
           "700": "7e4fe4d0",
           "1500": "ed734e27",
           "3000": "aa264845"
-        }
+        },
+        "svgHash": "64b397f6"
       },
       "sk-poltava": {
         "slug": "sk-poltava",
@@ -523,7 +559,8 @@
           "700": "51e2a01a",
           "1500": "656c548a",
           "3000": "52c067e5"
-        }
+        },
+        "svgHash": "f4e44273"
       },
       "minaj": {
         "slug": "minaj",
@@ -537,7 +574,8 @@
           "700": "a6168738",
           "1500": "ff1d02d2",
           "3000": "bb1cb11f"
-        }
+        },
+        "svgHash": "8c2f808c"
       },
       "skala-1911": {
         "slug": "skala-1911",
@@ -551,7 +589,8 @@
           "700": "f91697c3",
           "1500": "27d1a856",
           "3000": "336a4b23"
-        }
+        },
+        "svgHash": "609f58bb"
       },
       "nyva-vinnytsia": {
         "slug": "nyva-vinnytsia",
@@ -565,13 +604,15 @@
           "700": "c5d65cd9",
           "1500": "6a17f6e1",
           "3000": "899d0fe6"
-        }
+        },
+        "svgHash": "f26c384d"
       },
       "sk-vilkhivtsi": {
         "slug": "sk-vilkhivtsi",
         "name": "SC Vilkhivtsi",
         "hash": "7470315b",
-        "league": "ukrainian-premier-league"
+        "league": "ukrainian-premier-league",
+        "svgHash": "ad0ad2cf"
       }
     }
   }

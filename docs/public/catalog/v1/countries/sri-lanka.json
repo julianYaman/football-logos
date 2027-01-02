@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "sri-lanka",
     "iso2": "LK",
@@ -19,7 +19,8 @@
           "700": "1a1b8d2a",
           "1500": "a4b9c988",
           "3000": "4f96c4e2"
-        }
+        },
+        "svgHash": "b4acde9a"
       }
     },
     "clubs": {}

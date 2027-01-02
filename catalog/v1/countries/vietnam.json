@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "vietnam",
     "iso2": "VN",
@@ -19,7 +19,8 @@
           "700": "e985afa1",
           "1500": "4ea74e31",
           "3000": "51c9d6dc"
-        }
+        },
+        "svgHash": "262b66d6"
       },
       "vietnam-national-team": {
         "slug": "vietnam-national-team",
@@ -32,7 +33,8 @@
           "700": "713eddaf",
           "1500": "e6366b0d",
           "3000": "e77f07e8"
-        }
+        },
+        "svgHash": "3eb02f1b"
       },
       "vietnam-football-federation": {
         "slug": "vietnam-football-federation",
@@ -45,7 +47,8 @@
           "700": "f98058fd",
           "1500": "6199c7a1",
           "3000": "dd8d1d82"
-        }
+        },
+        "svgHash": "3a8e1f40"
       }
     },
     "clubs": {
@@ -61,7 +64,8 @@
           "700": "2ba2b7fc",
           "1500": "61d59eca",
           "3000": "c9fd546b"
-        }
+        },
+        "svgHash": "636a0040"
       },
       "ninh-binh": {
         "slug": "ninh-binh",
@@ -75,7 +79,8 @@
           "700": "5c038a8b",
           "1500": "dc69cdb9",
           "3000": "6866d683"
-        }
+        },
+        "svgHash": "c22c4b70"
       },
       "viettel": {
         "slug": "viettel",
@@ -95,7 +100,8 @@
           "700": "89943111",
           "1500": "56c7b445",
           "3000": "113633a9"
-        }
+        },
+        "svgHash": "c9069aed"
       },
       "ho-chi-minh-city": {
         "slug": "ho-chi-minh-city",
@@ -121,7 +127,8 @@
           "700": "1b52be9c",
           "1500": "ebada6dc",
           "3000": "0b0b7a0b"
-        }
+        },
+        "svgHash": "f1de055d"
       },
       "nam-dinh": {
         "slug": "nam-dinh",
@@ -133,13 +140,15 @@
         "slug": "hoang-anh-gia-lai",
         "name": "Hoàng Anh Gia Lai FC",
         "hash": "4bb3573b",
-        "league": "v-league"
+        "league": "v-league",
+        "svgHash": "eb934066"
       },
       "song-lam-nghe-an": {
         "slug": "song-lam-nghe-an",
         "name": "Sông Lam Nghệ An FC",
         "hash": "efc5f567",
-        "league": "v-league"
+        "league": "v-league",
+        "svgHash": "6e1af4bd"
       },
       "dong-a-thanh-hoa": {
         "slug": "dong-a-thanh-hoa",

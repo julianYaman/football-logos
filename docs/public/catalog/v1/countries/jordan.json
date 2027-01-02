@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "jordan",
     "iso2": "JO",
@@ -19,7 +19,8 @@
           "700": "50fc35bc",
           "1500": "5a2c6689",
           "3000": "693912bf"
-        }
+        },
+        "svgHash": "edbc8128"
       }
     },
     "clubs": {
@@ -35,7 +36,8 @@
           "700": "ac9700a7",
           "1500": "ca19769b",
           "3000": "d60b0b91"
-        }
+        },
+        "svgHash": "f64a8685"
       },
       "al-faisaly": {
         "slug": "al-faisaly",
@@ -49,7 +51,8 @@
           "700": "1333f6cd",
           "1500": "971b2f63",
           "3000": "c2ba723c"
-        }
+        },
+        "svgHash": "7aa427e1"
       },
       "al-wehdat": {
         "slug": "al-wehdat",
@@ -63,7 +66,8 @@
           "700": "f6bfe28a",
           "1500": "7f9ac7aa",
           "3000": "282d0870"
-        }
+        },
+        "svgHash": "71678ca2"
       },
       "al-ramtha": {
         "slug": "al-ramtha",
@@ -77,7 +81,8 @@
           "700": "58939af9",
           "1500": "75568337",
           "3000": "57e2d9a0"
-        }
+        },
+        "svgHash": "7bae42c0"
       },
       "al-salt": {
         "slug": "al-salt",
@@ -91,7 +96,8 @@
           "700": "0075cdc3",
           "1500": "6c8e37f9",
           "3000": "7257772e"
-        }
+        },
+        "svgHash": "a2146cc0"
       },
       "shabab-al-ordon": {
         "slug": "shabab-al-ordon",
@@ -105,7 +111,8 @@
           "700": "f26d9946",
           "1500": "5c1564ba",
           "3000": "0df55cd6"
-        }
+        },
+        "svgHash": "a2fae8e9"
       },
       "sama-al-sarhan": {
         "slug": "sama-al-sarhan",
@@ -119,7 +126,8 @@
           "700": "d5b2c3ee",
           "1500": "2d49df6c",
           "3000": "e69b6ca3"
-        }
+        },
+        "svgHash": "15799dff"
       }
     }
   }

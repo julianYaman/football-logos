@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "switzerland",
     "iso2": "CH",
@@ -19,7 +19,8 @@
           "700": "1dd47392",
           "1500": "f59fc2dc",
           "3000": "a2f1653e"
-        }
+        },
+        "svgHash": "bd3c30b6"
       },
       "swiss-challenge-league": {
         "slug": "swiss-challenge-league",
@@ -32,7 +33,8 @@
           "700": "6a9e6029",
           "1500": "db488e3c",
           "3000": "27a3a96a"
-        }
+        },
+        "svgHash": "2cfecf8e"
       },
       "switzerland-national-team": {
         "slug": "switzerland-national-team",
@@ -45,7 +47,8 @@
           "700": "2bff4e73",
           "1500": "c50f88e5",
           "3000": "d01056d3"
-        }
+        },
+        "svgHash": "5aa16442"
       },
       "swiss-football-association": {
         "slug": "swiss-football-association",
@@ -58,7 +61,8 @@
           "700": "087751f7",
           "1500": "e83add1f",
           "3000": "0165fd72"
-        }
+        },
+        "svgHash": "000062a1"
       },
       "1-liga-classic": {
         "slug": "1-liga-classic",
@@ -71,7 +75,8 @@
           "700": "090eeeab",
           "1500": "c97148bc",
           "3000": "580be4b2"
-        }
+        },
+        "svgHash": "a98c53a8"
       }
     },
     "clubs": {
@@ -87,7 +92,8 @@
           "700": "b8f6b64d",
           "1500": "3c60cfda",
           "3000": "cd7af0bd"
-        }
+        },
+        "svgHash": "afdc85b2"
       },
       "grasshoppers": {
         "slug": "grasshoppers",
@@ -101,7 +107,8 @@
           "700": "3a5297cf",
           "1500": "b89906d8",
           "3000": "c0102940"
-        }
+        },
+        "svgHash": "93f3980f"
       },
       "lausanne-sport": {
         "slug": "lausanne-sport",
@@ -115,7 +122,8 @@
           "700": "5ea7e9e1",
           "1500": "36a1d911",
           "3000": "0d2a4878"
-        }
+        },
+        "svgHash": "e43b0310"
       },
       "lugano": {
         "slug": "lugano",
@@ -129,7 +137,8 @@
           "700": "8da368a1",
           "1500": "34f4e608",
           "3000": "1429c9c2"
-        }
+        },
+        "svgHash": "6db2424f"
       },
       "luzern": {
         "slug": "luzern",
@@ -143,7 +152,8 @@
           "700": "e4277684",
           "1500": "3aff4d6a",
           "3000": "6e6a31aa"
-        }
+        },
+        "svgHash": "57230abb"
       },
       "servette": {
         "slug": "servette",
@@ -157,7 +167,8 @@
           "700": "caf3fdfd",
           "1500": "747d25a0",
           "3000": "a139edf6"
-        }
+        },
+        "svgHash": "081c302a"
       },
       "sion": {
         "slug": "sion",
@@ -171,7 +182,8 @@
           "700": "850a581b",
           "1500": "e21651c8",
           "3000": "8f098af6"
-        }
+        },
+        "svgHash": "eb6f20a5"
       },
       "st-gallen": {
         "slug": "st-gallen",
@@ -185,7 +197,8 @@
           "700": "a8315cc8",
           "1500": "c4644616",
           "3000": "afb40a19"
-        }
+        },
+        "svgHash": "b4b4ed76"
       },
       "thun": {
         "slug": "thun",
@@ -199,7 +212,8 @@
           "700": "7faed3d8",
           "1500": "27756fb8",
           "3000": "05449ebf"
-        }
+        },
+        "svgHash": "3ac78791"
       },
       "young-boys": {
         "slug": "young-boys",
@@ -213,7 +227,8 @@
           "700": "66617fc6",
           "1500": "d5b49142",
           "3000": "6f453ee3"
-        }
+        },
+        "svgHash": "7ba5f4ce"
       },
       "zurich": {
         "slug": "zurich",
@@ -227,7 +242,8 @@
           "700": "6793741b",
           "1500": "9501b096",
           "3000": "43c3333c"
-        }
+        },
+        "svgHash": "099be1b9"
       },
       "aarau": {
         "slug": "aarau",
@@ -241,7 +257,8 @@
           "700": "b606de75",
           "1500": "9297aeb6",
           "3000": "c5d7847e"
-        }
+        },
+        "svgHash": "9c05b301"
       },
       "wil": {
         "slug": "wil",
@@ -255,7 +272,8 @@
           "700": "c4d3f165",
           "1500": "906d1323",
           "3000": "d8047bc0"
-        }
+        },
+        "svgHash": "1628763b"
       },
       "winterthur": {
         "slug": "winterthur",
@@ -269,7 +287,8 @@
           "700": "ad39fc57",
           "1500": "c47e65f9",
           "3000": "75ab4445"
-        }
+        },
+        "svgHash": "257702f0"
       },
       "xamax": {
         "slug": "xamax",
@@ -283,7 +302,8 @@
           "700": "b26097aa",
           "1500": "54b87a37",
           "3000": "900122b4"
-        }
+        },
+        "svgHash": "b7e18b7b"
       },
       "sc-kriens": {
         "slug": "sc-kriens",
@@ -297,7 +317,8 @@
           "700": "c9d1f6ea",
           "1500": "6e57a6ae",
           "3000": "0af742e5"
-        }
+        },
+        "svgHash": "51bd7f8f"
       },
       "etoile-carouge-fc": {
         "slug": "etoile-carouge-fc",
@@ -311,7 +332,8 @@
           "700": "9e6c448e",
           "1500": "db600f5d",
           "3000": "4a0bf822"
-        }
+        },
+        "svgHash": "a2326060"
       },
       "fc-stade-nyonnais": {
         "slug": "fc-stade-nyonnais",
@@ -325,7 +347,8 @@
           "700": "1aa980ec",
           "1500": "7515582a",
           "3000": "4f4c9826"
-        }
+        },
+        "svgHash": "2a14e582"
       },
       "yverdon-sport-fc": {
         "slug": "yverdon-sport-fc",
@@ -339,7 +362,8 @@
           "700": "cce0e554",
           "1500": "2f891b3b",
           "3000": "effb12e4"
-        }
+        },
+        "svgHash": "d6a2f71c"
       },
       "fc-rapperswil-jona": {
         "slug": "fc-rapperswil-jona",
@@ -353,7 +377,8 @@
           "700": "a94579a6",
           "1500": "488d10b6",
           "3000": "4516d068"
-        }
+        },
+        "svgHash": "d9a6edfd"
       },
       "fc-stade-lausanne-ouchy": {
         "slug": "fc-stade-lausanne-ouchy",
@@ -367,7 +392,8 @@
           "700": "e29dd29e",
           "1500": "e1d59eff",
           "3000": "05ff1541"
-        }
+        },
+        "svgHash": "bcc6bea3"
       },
       "bellinzona": {
         "slug": "bellinzona",
@@ -381,7 +407,8 @@
           "700": "703f4b92",
           "1500": "51de4295",
           "3000": "530d11f6"
-        }
+        },
+        "svgHash": "a510b8b4"
       },
       "vevey-sports": {
         "slug": "vevey-sports",
@@ -395,7 +422,8 @@
           "700": "f7a72503",
           "1500": "ad4f435f",
           "3000": "ca1329f2"
-        }
+        },
+        "svgHash": "e4109489"
       },
       "sc-cham": {
         "slug": "sc-cham",
@@ -409,7 +437,8 @@
           "700": "076d383d",
           "1500": "17c8b38f",
           "3000": "170d686a"
-        }
+        },
+        "svgHash": "ff6ad783"
       },
       "fc-amical-saint-prex": {
         "slug": "fc-amical-saint-prex",
@@ -423,7 +452,8 @@
           "700": "55493782",
           "1500": "dd2339cf",
           "3000": "a5c98493"
-        }
+        },
+        "svgHash": "5cb8bca6"
       },
       "fc-bavois": {
         "slug": "fc-bavois",
@@ -437,7 +467,8 @@
           "700": "1186c701",
           "1500": "45144fde",
           "3000": "f2f6c4a7"
-        }
+        },
+        "svgHash": "30a0447f"
       },
       "fc-biel-bienne": {
         "slug": "fc-biel-bienne",
@@ -451,7 +482,8 @@
           "700": "8d3e7659",
           "1500": "fe1b894f",
           "3000": "e1cbddf5"
-        }
+        },
+        "svgHash": "5e40af1f"
       },
       "fc-grand-saconnex": {
         "slug": "fc-grand-saconnex",
@@ -465,7 +497,8 @@
           "700": "4e3b712d",
           "1500": "845d5883",
           "3000": "f2caf032"
-        }
+        },
+        "svgHash": "dae742dd"
       },
       "fc-kreuzlingen": {
         "slug": "fc-kreuzlingen",
@@ -479,7 +512,8 @@
           "700": "4adf5ffd",
           "1500": "c6842fd3",
           "3000": "f33bbe4b"
-        }
+        },
+        "svgHash": "7d0e1c8e"
       },
       "fc-paradiso": {
         "slug": "fc-paradiso",
@@ -493,7 +527,8 @@
           "700": "6a148029",
           "1500": "596f0aa9",
           "3000": "652cfc65"
-        }
+        },
+        "svgHash": "bd3b353e"
       },
       "fc-kosova-zurich": {
         "slug": "fc-kosova-zurich",
@@ -507,7 +542,8 @@
           "700": "5f0d2e8e",
           "1500": "b5b5898e",
           "3000": "78513303"
-        }
+        },
+        "svgHash": "2db71f7c"
       },
       "fc-naters-oberwallis": {
         "slug": "fc-naters-oberwallis",
@@ -521,7 +557,8 @@
           "700": "42b901ab",
           "1500": "2d1cdd11",
           "3000": "82398e5e"
-        }
+        },
+        "svgHash": "4b48c4ef"
       },
       "lancy-fc": {
         "slug": "lancy-fc",
@@ -535,7 +572,8 @@
           "700": "86c4dd8a",
           "1500": "15e9272f",
           "3000": "a6db583c"
-        }
+        },
+        "svgHash": "9dedeebc"
       },
       "meyrin-fc": {
         "slug": "meyrin-fc",
@@ -549,7 +587,8 @@
           "700": "4e4ec080",
           "1500": "e25a8efa",
           "3000": "fc1d46ab"
-        }
+        },
+        "svgHash": "69cfe865"
       },
       "fc-solothurn": {
         "slug": "fc-solothurn",
@@ -563,7 +602,8 @@
           "700": "44bfbf40",
           "1500": "5a8d7a1f",
           "3000": "77f17935"
-        }
+        },
+        "svgHash": "9b6a818d"
       },
       "fc-munsingen": {
         "slug": "fc-munsingen",
@@ -577,7 +617,8 @@
           "700": "49c317ee",
           "1500": "b576093b",
           "3000": "ef2ae482"
-        }
+        },
+        "svgHash": "4f56da92"
       },
       "fc-monthey": {
         "slug": "fc-monthey",
@@ -591,7 +632,8 @@
           "700": "2a2a8664",
           "1500": "c659e653",
           "3000": "f89f7faa"
-        }
+        },
+        "svgHash": "34641d2d"
       },
       "fc-black-stars-basel": {
         "slug": "fc-black-stars-basel",
@@ -605,7 +647,8 @@
           "700": "9148e201",
           "1500": "26782e68",
           "3000": "9a196cf0"
-        }
+        },
+        "svgHash": "85e9e9ef"
       },
       "fc-echallens-region": {
         "slug": "fc-echallens-region",
@@ -619,7 +662,8 @@
           "700": "acf0c7b3",
           "1500": "b7c31e88",
           "3000": "45ce4b29"
-        }
+        },
+        "svgHash": "252a7c19"
       },
       "fc-muri-gumligen": {
         "slug": "fc-muri-gumligen",
@@ -633,7 +677,8 @@
           "700": "7c73541f",
           "1500": "62b96040",
           "3000": "31c3f6e2"
-        }
+        },
+        "svgHash": "ed37e3b8"
       },
       "fc-bassecourt": {
         "slug": "fc-bassecourt",
@@ -647,7 +692,8 @@
           "700": "42dc23bf",
           "1500": "fb427752",
           "3000": "173a92d5"
-        }
+        },
+        "svgHash": "aead4da6"
       },
       "sr-delemont": {
         "slug": "sr-delemont",
@@ -661,7 +707,8 @@
           "700": "494f901e",
           "1500": "24adf3ab",
           "3000": "2839bbcd"
-        }
+        },
+        "svgHash": "bf173bba"
       },
       "zug-94": {
         "slug": "zug-94",
@@ -675,7 +722,8 @@
           "700": "3bc5b201",
           "1500": "37c7b358",
           "3000": "83f9952e"
-        }
+        },
+        "svgHash": "70f93744"
       },
       "sc-buochs": {
         "slug": "sc-buochs",
@@ -689,7 +737,8 @@
           "700": "6d3c665f",
           "1500": "88f7c8fa",
           "3000": "797c4e9e"
-        }
+        },
+        "svgHash": "d348361b"
       },
       "fc-breitenrain": {
         "slug": "fc-breitenrain",
@@ -703,7 +752,8 @@
           "700": "835ce784",
           "1500": "9ea412f6",
           "3000": "7fc8c4fc"
-        }
+        },
+        "svgHash": "55a7e750"
       },
       "fc-schaffhausen": {
         "slug": "fc-schaffhausen",
@@ -717,7 +767,8 @@
           "700": "cbc8e568",
           "1500": "b1a9b934",
           "3000": "9032d885"
-        }
+        },
+        "svgHash": "597a2341"
       },
       "sc-bruhl": {
         "slug": "sc-bruhl",
@@ -731,7 +782,8 @@
           "700": "26a3a92d",
           "1500": "38ba165b",
           "3000": "75ccbca8"
-        }
+        },
+        "svgHash": "b6eed9ec"
       },
       "fc-bulle": {
         "slug": "fc-bulle",
@@ -745,7 +797,8 @@
           "700": "56e9fe4a",
           "1500": "9a51017b",
           "3000": "2a50a0ae"
-        }
+        },
+        "svgHash": "f1ebbf27"
       },
       "sv-muttenz": {
         "slug": "sv-muttenz",
@@ -759,7 +812,8 @@
           "700": "ce9a9170",
           "1500": "f490ccb1",
           "3000": "18d131ce"
-        }
+        },
+        "svgHash": "5ec5fad0"
       },
       "fc-freienbach": {
         "slug": "fc-freienbach",
@@ -773,7 +827,8 @@
           "700": "136164f5",
           "1500": "ad0ee905",
           "3000": "aea9e756"
-        }
+        },
+        "svgHash": "e3704ed0"
       },
       "fc-wettswil-bonstetten": {
         "slug": "fc-wettswil-bonstetten",
@@ -787,7 +842,8 @@
           "700": "15a4167e",
           "1500": "607134f2",
           "3000": "01d08de4"
-        }
+        },
+        "svgHash": "fa20786a"
       },
       "fc-dietikon": {
         "slug": "fc-dietikon",
@@ -801,7 +857,8 @@
           "700": "4c85c583",
           "1500": "bbdc380c",
           "3000": "902f2fe1"
-        }
+        },
+        "svgHash": "eb524e1a"
       },
       "fc-baden-1897": {
         "slug": "fc-baden-1897",
@@ -815,7 +872,8 @@
           "700": "c502bf9d",
           "1500": "ac9dfccd",
           "3000": "fedf92b7"
-        }
+        },
+        "svgHash": "50d1deb9"
       },
       "fc-locarno": {
         "slug": "fc-locarno",
@@ -829,7 +887,8 @@
           "700": "136435ea",
           "1500": "30658cdd",
           "3000": "8fbc42c7"
-        }
+        },
+        "svgHash": "796f9b74"
       },
       "fc-thalwil": {
         "slug": "fc-thalwil",
@@ -843,7 +902,8 @@
           "700": "42f99cda",
           "1500": "157c998c",
           "3000": "4e773de1"
-        }
+        },
+        "svgHash": "a099a639"
       },
       "fc-mendrisio": {
         "slug": "fc-mendrisio",
@@ -857,7 +917,8 @@
           "700": "84f003db",
           "1500": "12145251",
           "3000": "33710731"
-        }
+        },
+        "svgHash": "605ca584"
       },
       "fc-wohlen": {
         "slug": "fc-wohlen",
@@ -871,7 +932,8 @@
           "700": "5a9f18fc",
           "1500": "dee5993a",
           "3000": "c70c30fa"
-        }
+        },
+        "svgHash": "2b4e296b"
       },
       "fc-chiasso": {
         "slug": "fc-chiasso",
@@ -885,7 +947,8 @@
           "700": "2b00c4fb",
           "1500": "1ca32b4a",
           "3000": "0ef2416a"
-        }
+        },
+        "svgHash": "1f7f8213"
       },
       "fc-ibach": {
         "slug": "fc-ibach",
@@ -899,7 +962,8 @@
           "700": "1b3dbd16",
           "1500": "546df3c0",
           "3000": "4be0948e"
-        }
+        },
+        "svgHash": "5bf869a6"
       },
       "fc-malcantone": {
         "slug": "fc-malcantone",
@@ -913,7 +977,8 @@
           "700": "b6ec3b61",
           "1500": "0c5af67d",
           "3000": "49af5698"
-        }
+        },
+        "svgHash": "be60a135"
       },
       "sc-goldau": {
         "slug": "sc-goldau",
@@ -927,7 +992,8 @@
           "700": "b7b309ef",
           "1500": "6c6a8884",
           "3000": "2ff38788"
-        }
+        },
+        "svgHash": "ad0058e3"
       },
       "bsc-old-boys": {
         "slug": "bsc-old-boys",
@@ -941,7 +1007,8 @@
           "700": "32c6d2ec",
           "1500": "6f06e2c7",
           "3000": "e696c215"
-        }
+        },
+        "svgHash": "a4b9b8b0"
       },
       "fc-liestal": {
         "slug": "fc-liestal",
@@ -955,7 +1022,8 @@
           "700": "96684ffe",
           "1500": "98d4366e",
           "3000": "707df6db"
-        }
+        },
+        "svgHash": "4442fb60"
       },
       "fc-allschwil": {
         "slug": "fc-allschwil",
@@ -969,7 +1037,8 @@
           "700": "7b6e6e08",
           "1500": "ea8d3f8f",
           "3000": "73edbc63"
-        }
+        },
+        "svgHash": "40d341d5"
       },
       "fc-rothrist": {
         "slug": "fc-rothrist",
@@ -983,7 +1052,8 @@
           "700": "cb73ec37",
           "1500": "42d69c7c",
           "3000": "0c8d2bab"
-        }
+        },
+        "svgHash": "3e9ffdd8"
       },
       "fc-bern-1894": {
         "slug": "fc-bern-1894",
@@ -997,7 +1067,8 @@
           "700": "50986008",
           "1500": "55f23723",
           "3000": "a8e72081"
-        }
+        },
+        "svgHash": "20130b14"
       },
       "fc-koniz": {
         "slug": "fc-koniz",
@@ -1011,7 +1082,8 @@
           "700": "2b9e363e",
           "1500": "c1310f22",
           "3000": "a88f688a"
-        }
+        },
+        "svgHash": "9b8c413d"
       },
       "fc-seuzach": {
         "slug": "fc-seuzach",
@@ -1025,7 +1097,8 @@
           "700": "ccd70ce8",
           "1500": "6fd05619",
           "3000": "9fc04e17"
-        }
+        },
+        "svgHash": "c99e3793"
       },
       "sc-yf-juventus": {
         "slug": "sc-yf-juventus",
@@ -1039,7 +1112,8 @@
           "700": "5b1a4bed",
           "1500": "c1cb85c0",
           "3000": "3592b6c3"
-        }
+        },
+        "svgHash": "401e14e9"
       },
       "fc-seefeld-zurich": {
         "slug": "fc-seefeld-zurich",
@@ -1053,7 +1127,8 @@
           "700": "fd532f7b",
           "1500": "f9228d11",
           "3000": "d92ce93d"
-        }
+        },
+        "svgHash": "ed649f3a"
       },
       "fc-stafa": {
         "slug": "fc-stafa",
@@ -1067,7 +1142,8 @@
           "700": "865271c5",
           "1500": "c35fe02c",
           "3000": "b8099053"
-        }
+        },
+        "svgHash": "e035ea90"
       },
       "fc-rorschach-goldach-17": {
         "slug": "fc-rorschach-goldach-17",
@@ -1081,7 +1157,8 @@
           "700": "d0b5b640",
           "1500": "e0bca276",
           "3000": "8c9be784"
-        }
+        },
+        "svgHash": "3f43ef4b"
       },
       "fc-altstatten": {
         "slug": "fc-altstatten",
@@ -1095,7 +1172,8 @@
           "700": "649c8da0",
           "1500": "7564488c",
           "3000": "016f066b"
-        }
+        },
+        "svgHash": "a965c904"
       },
       "fc-linth-04": {
         "slug": "fc-linth-04",
@@ -1109,7 +1187,8 @@
           "700": "9cebc182",
           "1500": "9933d0ae",
           "3000": "c59a4605"
-        }
+        },
+        "svgHash": "fdbba16c"
       },
       "fc-uzwil": {
         "slug": "fc-uzwil",
@@ -1123,7 +1202,8 @@
           "700": "922114d6",
           "1500": "aba53f25",
           "3000": "a8649096"
-        }
+        },
+        "svgHash": "1e9509d7"
       },
       "fc-frauenfeld": {
         "slug": "fc-frauenfeld",
@@ -1137,7 +1217,8 @@
           "700": "f1df3b79",
           "1500": "0613623a",
           "3000": "192ca294"
-        }
+        },
+        "svgHash": "b38ac731"
       },
       "fc-concordia-basel": {
         "slug": "fc-concordia-basel",
@@ -1151,7 +1232,8 @@
           "700": "4a0322c4",
           "1500": "8978155f",
           "3000": "7b5374f5"
-        }
+        },
+        "svgHash": "27fc52e7"
       },
       "fc-schotz": {
         "slug": "fc-schotz",
@@ -1165,7 +1247,8 @@
           "700": "9fc4578f",
           "1500": "ba76f8e6",
           "3000": "b1f41415"
-        }
+        },
+        "svgHash": "92f41f50"
       },
       "fc-grenchen-15": {
         "slug": "fc-grenchen-15",
@@ -1179,7 +1262,8 @@
           "700": "bc77b61c",
           "1500": "1e3e767c",
           "3000": "78a83d11"
-        }
+        },
+        "svgHash": "2bfa143e"
       },
       "sc-binningen": {
         "slug": "sc-binningen",
@@ -1193,7 +1277,8 @@
           "700": "08b52beb",
           "1500": "6d129b4a",
           "3000": "572f860e"
-        }
+        },
+        "svgHash": "c1f167f2"
       },
       "sc-dudingen": {
         "slug": "sc-dudingen",
@@ -1207,7 +1292,8 @@
           "700": "c8aee5f3",
           "1500": "db88ccac",
           "3000": "b02ff435"
-        }
+        },
+        "svgHash": "0d0983d9"
       }
     }
   }

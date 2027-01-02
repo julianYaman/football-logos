@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "belgium",
     "iso2": "BE",
@@ -19,7 +19,8 @@
           "700": "0a11c474",
           "1500": "b2cec643",
           "3000": "60963a70"
-        }
+        },
+        "svgHash": "b5b34c11"
       },
       "challenger-pro-league": {
         "slug": "challenger-pro-league",
@@ -32,7 +33,8 @@
           "700": "a29a7df0",
           "1500": "037650f3",
           "3000": "54dde957"
-        }
+        },
+        "svgHash": "0aded074"
       },
       "belgium-national-team": {
         "slug": "belgium-national-team",
@@ -45,7 +47,8 @@
           "700": "51d98d15",
           "1500": "fa9a5779",
           "3000": "d86cdbf0"
-        }
+        },
+        "svgHash": "86528394"
       },
       "belgian-pro-league": {
         "slug": "belgian-pro-league",
@@ -58,7 +61,8 @@
           "700": "1016173b",
           "1500": "7e60399a",
           "3000": "c0ac174d"
-        }
+        },
+        "svgHash": "cb1fae5a"
       },
       "belgian-cup": {
         "slug": "belgian-cup",
@@ -71,7 +75,8 @@
           "700": "523dfaa9",
           "1500": "0963fd36",
           "3000": "ed3a9411"
-        }
+        },
+        "svgHash": "9dc9e0a7"
       }
     },
     "clubs": {
@@ -87,7 +92,8 @@
           "700": "6c79b99b",
           "1500": "c417e19a",
           "3000": "e451fea9"
-        }
+        },
+        "svgHash": "d92a44eb"
       },
       "antwerp": {
         "slug": "antwerp",
@@ -101,7 +107,8 @@
           "700": "15f4d638",
           "1500": "742342aa",
           "3000": "05483f2a"
-        }
+        },
+        "svgHash": "cc3e2866"
       },
       "cercle-brugge": {
         "slug": "cercle-brugge",
@@ -115,7 +122,8 @@
           "700": "4422b24b",
           "1500": "d5fac54b",
           "3000": "68c4e520"
-        }
+        },
+        "svgHash": "3239f933"
       },
       "club-brugge": {
         "slug": "club-brugge",
@@ -129,7 +137,8 @@
           "700": "fd6c7f8b",
           "1500": "d0728075",
           "3000": "ecae31b3"
-        }
+        },
+        "svgHash": "78644801"
       },
       "genk": {
         "slug": "genk",
@@ -143,7 +152,8 @@
           "700": "c1ec310d",
           "1500": "b8cbd189",
           "3000": "bf2a557c"
-        }
+        },
+        "svgHash": "eb7b7537"
       },
       "gent": {
         "slug": "gent",
@@ -157,7 +167,8 @@
           "700": "5e195555",
           "1500": "ef1b017e",
           "3000": "492ebf26"
-        }
+        },
+        "svgHash": "50769a24"
       },
       "mechelen": {
         "slug": "mechelen",
@@ -171,7 +182,8 @@
           "700": "93c47bc8",
           "1500": "c4584292",
           "3000": "d78e94e2"
-        }
+        },
+        "svgHash": "7bdefb08"
       },
       "oud-heverlee-leuven": {
         "slug": "oud-heverlee-leuven",
@@ -185,7 +197,8 @@
           "700": "187c23dc",
           "1500": "fdac6e80",
           "3000": "511c56f1"
-        }
+        },
+        "svgHash": "54477a4d"
       },
       "raal-la-louviere": {
         "slug": "raal-la-louviere",
@@ -199,7 +212,8 @@
           "700": "749fada1",
           "1500": "486d1ad0",
           "3000": "b376f222"
-        }
+        },
+        "svgHash": "cbce5f0c"
       },
       "sint-truidense": {
         "slug": "sint-truidense",
@@ -213,7 +227,8 @@
           "700": "87c68c5d",
           "1500": "8f4afcf8",
           "3000": "1daaac2f"
-        }
+        },
+        "svgHash": "b309f409"
       },
       "charleroi": {
         "slug": "charleroi",
@@ -227,7 +242,8 @@
           "700": "ccd5fcfe",
           "1500": "89c50afa",
           "3000": "25856741"
-        }
+        },
+        "svgHash": "5b243ee3"
       },
       "standard-liege": {
         "slug": "standard-liege",
@@ -241,7 +257,8 @@
           "700": "4a39f4f8",
           "1500": "b71a0f82",
           "3000": "9c09e617"
-        }
+        },
+        "svgHash": "2b1c902b"
       },
       "union-saint-gilloise": {
         "slug": "union-saint-gilloise",
@@ -255,7 +272,8 @@
           "700": "a98a05dc",
           "1500": "41e8808a",
           "3000": "36d038ff"
-        }
+        },
+        "svgHash": "97343aba"
       },
       "westerlo": {
         "slug": "westerlo",
@@ -269,7 +287,8 @@
           "700": "9de84c54",
           "1500": "363758cb",
           "3000": "eafe8b80"
-        }
+        },
+        "svgHash": "d5a92a09"
       },
       "zulte-waregem": {
         "slug": "zulte-waregem",
@@ -283,7 +302,8 @@
           "700": "1fdaa511",
           "1500": "87c22016",
           "3000": "6a3503cc"
-        }
+        },
+        "svgHash": "0a64474c"
       },
       "beveren": {
         "slug": "beveren",
@@ -297,7 +317,8 @@
           "700": "0004a58e",
           "1500": "d6f8bdc8",
           "3000": "686da081"
-        }
+        },
+        "svgHash": "329c78cc"
       },
       "kortrijk": {
         "slug": "kortrijk",
@@ -311,7 +332,8 @@
           "700": "4bdae7b4",
           "1500": "99ad9142",
           "3000": "17e2a2fc"
-        }
+        },
+        "svgHash": "dfc54312"
       },
       "lommel": {
         "slug": "lommel",
@@ -325,7 +347,8 @@
           "700": "d86ab4fd",
           "1500": "48ca3d90",
           "3000": "722c5e7c"
-        }
+        },
+        "svgHash": "42b19aab"
       },
       "fcv-dender-eh": {
         "slug": "fcv-dender-eh",
@@ -339,7 +362,8 @@
           "700": "e913cbe3",
           "1500": "48bf4ebb",
           "3000": "a33944fe"
-        }
+        },
+        "svgHash": "813fa70c"
       },
       "beerschot-wilrijk": {
         "slug": "beerschot-wilrijk",
@@ -353,7 +377,8 @@
           "700": "c7026657",
           "1500": "0e6e05e0",
           "3000": "f5e15c2d"
-        }
+        },
+        "svgHash": "4d64dabf"
       },
       "eupen": {
         "slug": "eupen",
@@ -367,7 +392,8 @@
           "700": "ac1d5a4f",
           "1500": "d7b5c7c4",
           "3000": "bf58a905"
-        }
+        },
+        "svgHash": "15e1623d"
       },
       "seraing": {
         "slug": "seraing",
@@ -381,7 +407,8 @@
           "700": "7a5a591e",
           "1500": "a0a7a145",
           "3000": "067defac"
-        }
+        },
+        "svgHash": "73ebaba2"
       },
       "rfc-liege": {
         "slug": "rfc-liege",
@@ -395,7 +422,8 @@
           "700": "d4abcfe3",
           "1500": "05db283c",
           "3000": "7f88c96b"
-        }
+        },
+        "svgHash": "4c861c78"
       },
       "lokeren": {
         "slug": "lokeren",
@@ -409,7 +437,8 @@
           "700": "c39e76da",
           "1500": "59bf9cdc",
           "3000": "3858ed95"
-        }
+        },
+        "svgHash": "ade5ba81"
       },
       "francs-borains": {
         "slug": "francs-borains",
@@ -423,7 +452,8 @@
           "700": "951e2d14",
           "1500": "c45b39c1",
           "3000": "93b66678"
-        }
+        },
+        "svgHash": "b5edfde6"
       },
       "patro-eisden-maasmechelen": {
         "slug": "patro-eisden-maasmechelen",
@@ -437,7 +467,8 @@
           "700": "cf392815",
           "1500": "3b6d12a7",
           "3000": "22933926"
-        }
+        },
+        "svgHash": "051322f9"
       },
       "lierse": {
         "slug": "lierse",
@@ -451,7 +482,8 @@
           "700": "e20a8711",
           "1500": "29700772",
           "3000": "28b1bdc6"
-        }
+        },
+        "svgHash": "d6ded108"
       },
       "virton": {
         "slug": "virton",
@@ -465,7 +497,8 @@
           "700": "21c1cab2",
           "1500": "431db7dd",
           "3000": "5618c55c"
-        }
+        },
+        "svgHash": "6d68ace2"
       },
       "sporting-hasselt": {
         "slug": "sporting-hasselt",
@@ -479,7 +512,8 @@
           "700": "7cd85c14",
           "1500": "7eac9b82",
           "3000": "8ab591f4"
-        }
+        },
+        "svgHash": "b067f5b6"
       },
       "dessel": {
         "slug": "dessel",
@@ -493,7 +527,8 @@
           "700": "3d43e601",
           "1500": "d86244a2",
           "3000": "06b5bea7"
-        }
+        },
+        "svgHash": "f42394d1"
       },
       "oostende": {
         "slug": "oostende",
@@ -507,7 +542,8 @@
           "700": "1de2a496",
           "1500": "d84078cf",
           "3000": "6133706d"
-        }
+        },
+        "svgHash": "7457dffa"
       },
       "rupel-boom": {
         "slug": "rupel-boom",
@@ -521,7 +557,8 @@
           "700": "674df67c",
           "1500": "38f44e11",
           "3000": "8819c091"
-        }
+        },
+        "svgHash": "3fd6c8c7"
       },
       "rwd-molenbeek": {
         "slug": "rwd-molenbeek",
@@ -535,7 +572,8 @@
           "700": "8dc8a107",
           "1500": "1fdcaf3e",
           "3000": "4d2ac5e5"
-        }
+        },
+        "svgHash": "83ae4e06"
       },
       "olympic-charleroi": {
         "slug": "olympic-charleroi",
@@ -549,7 +587,8 @@
           "700": "d2c9d11f",
           "1500": "4e730509",
           "3000": "8f406773"
-        }
+        },
+        "svgHash": "f7d81e25"
       },
       "kmsk-deinze": {
         "slug": "kmsk-deinze",
@@ -563,7 +602,8 @@
           "700": "8e0755a2",
           "1500": "e5924f62",
           "3000": "f5cdcd6c"
-        }
+        },
+        "svgHash": "ab783be7"
       },
       "eendracht-wervik": {
         "slug": "eendracht-wervik",
@@ -577,7 +617,8 @@
           "700": "43efa96c",
           "1500": "98fbdb3c",
           "3000": "59016bc2"
-        }
+        },
+        "svgHash": "121f91ea"
       },
       "ksk-heist": {
         "slug": "ksk-heist",
@@ -591,7 +632,8 @@
           "700": "b4218757",
           "1500": "9e50cd18",
           "3000": "103252bd"
-        }
+        },
+        "svgHash": "6255973b"
       },
       "belisia-bilzen": {
         "slug": "belisia-bilzen",
@@ -605,7 +647,8 @@
           "700": "83cc756d",
           "1500": "89cdbbe7",
           "3000": "b652e012"
-        }
+        },
+        "svgHash": "9d45a7cd"
       },
       "kfc-houtvenne": {
         "slug": "kfc-houtvenne",
@@ -619,7 +662,8 @@
           "700": "707bd153",
           "1500": "54ed0d16",
           "3000": "07b8ea57"
-        }
+        },
+        "svgHash": "f2cb7663"
       },
       "krc-harelbeke": {
         "slug": "krc-harelbeke",
@@ -633,7 +677,8 @@
           "700": "b4fd1128",
           "1500": "991093b5",
           "3000": "6da3b19d"
-        }
+        },
+        "svgHash": "9a208269"
       },
       "kvv-thes-sport": {
         "slug": "kvv-thes-sport",
@@ -647,7 +692,8 @@
           "700": "39531c3b",
           "1500": "66d82c70",
           "3000": "74f11176"
-        }
+        },
+        "svgHash": "cfd38cf3"
       },
       "kvv-zelzate": {
         "slug": "kvv-zelzate",
@@ -661,7 +707,8 @@
           "700": "9816d4bb",
           "1500": "41115650",
           "3000": "8145312f"
-        }
+        },
+        "svgHash": "63227615"
       },
       "mandel-united": {
         "slug": "mandel-united",
@@ -675,7 +722,8 @@
           "700": "10fc6277",
           "1500": "ec6910b5",
           "3000": "12cb154f"
-        }
+        },
+        "svgHash": "e2241d6c"
       },
       "sk-roeselare": {
         "slug": "sk-roeselare",
@@ -689,7 +737,8 @@
           "700": "90d2dcf9",
           "1500": "9847c6ba",
           "3000": "ed4b733d"
-        }
+        },
+        "svgHash": "b103a347"
       },
       "royal-knokke-fc": {
         "slug": "royal-knokke-fc",
@@ -703,7 +752,8 @@
           "700": "dfc59498",
           "1500": "6430618c",
           "3000": "c799f0cc"
-        }
+        },
+        "svgHash": "b48b4fe5"
       },
       "krc-mechelen": {
         "slug": "krc-mechelen",
@@ -717,7 +767,8 @@
           "700": "21257b62",
           "1500": "974346ad",
           "3000": "dd2beabf"
-        }
+        },
+        "svgHash": "df8752f2"
       },
       "raec-mons": {
         "slug": "raec-mons",
@@ -731,7 +782,8 @@
           "700": "990607c3",
           "1500": "660f7b0d",
           "3000": "c54a39bc"
-        }
+        },
+        "svgHash": "035ad78b"
       },
       "fc-wezel-sport": {
         "slug": "fc-wezel-sport",
@@ -745,7 +797,8 @@
           "700": "e7f81b4e",
           "1500": "9f1878fb",
           "3000": "1f7b667f"
-        }
+        },
+        "svgHash": "22afe2df"
       },
       "rsc-habay": {
         "slug": "rsc-habay",
@@ -759,7 +812,8 @@
           "700": "f29b1836",
           "1500": "eab8e3c3",
           "3000": "e2711451"
-        }
+        },
+        "svgHash": "8a627a90"
       },
       "tubize-braine": {
         "slug": "tubize-braine",
@@ -773,7 +827,8 @@
           "700": "9ec578a8",
           "1500": "cb1ab8a6",
           "3000": "d845587a"
-        }
+        },
+        "svgHash": "6f0184b4"
       },
       "union-namur": {
         "slug": "union-namur",
@@ -787,7 +842,8 @@
           "700": "31d5f724",
           "1500": "27bdf59b",
           "3000": "3f9608dd"
-        }
+        },
+        "svgHash": "7c08a8bd"
       },
       "lyra-lierse": {
         "slug": "lyra-lierse",
@@ -801,7 +857,8 @@
           "700": "04777c7f",
           "1500": "55f08443",
           "3000": "6ee1e92e"
-        }
+        },
+        "svgHash": "20ff9334"
       },
       "kvk-tienen": {
         "slug": "kvk-tienen",
@@ -815,7 +872,8 @@
           "700": "6d0bd43e",
           "1500": "5eba14da",
           "3000": "157b8079"
-        }
+        },
+        "svgHash": "92a1ee1c"
       },
       "ksv-bornem": {
         "slug": "ksv-bornem",
@@ -829,7 +887,8 @@
           "700": "40fda837",
           "1500": "5fa5ecb5",
           "3000": "b7153824"
-        }
+        },
+        "svgHash": "1789e3a8"
       },
       "kfc-sporting-sint-gillis-waas": {
         "slug": "kfc-sporting-sint-gillis-waas",
@@ -843,7 +902,8 @@
           "700": "9c0c0fd6",
           "1500": "77c0975c",
           "3000": "89147b21"
-        }
+        },
+        "svgHash": "ff5959cc"
       },
       "hoogstraten-vv": {
         "slug": "hoogstraten-vv",
@@ -857,7 +917,8 @@
           "700": "d06ca057",
           "1500": "bf065581",
           "3000": "12895125"
-        }
+        },
+        "svgHash": "02d36e89"
       }
     }
   }

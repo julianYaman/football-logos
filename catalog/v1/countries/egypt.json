@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "egypt",
     "iso2": "EG",
@@ -19,7 +19,8 @@
           "700": "cceb2972",
           "1500": "9574aa34",
           "3000": "34c25882"
-        }
+        },
+        "svgHash": "c4be52bc"
       },
       "egypt-national-team": {
         "slug": "egypt-national-team",
@@ -32,7 +33,8 @@
           "700": "cb1f75a6",
           "1500": "900bb95c",
           "3000": "24920ff1"
-        }
+        },
+        "svgHash": "d8e569fc"
       }
     },
     "clubs": {
@@ -40,7 +42,8 @@
         "slug": "zamalek",
         "name": "Zamalek SC",
         "hash": "4fde1095",
-        "league": "egyptian-premier-league"
+        "league": "egyptian-premier-league",
+        "svgHash": "5653d8de"
       },
       "al-masry": {
         "slug": "al-masry",
@@ -54,7 +57,8 @@
           "700": "d68ea2a0",
           "1500": "45732fa0",
           "3000": "8e6e14e4"
-        }
+        },
+        "svgHash": "5f91379a"
       },
       "pyramids": {
         "slug": "pyramids",
@@ -68,7 +72,8 @@
           "700": "6d510392",
           "1500": "1e218312",
           "3000": "09fff0c6"
-        }
+        },
+        "svgHash": "5d795130"
       },
       "wadi-degla": {
         "slug": "wadi-degla",
@@ -82,7 +87,8 @@
           "700": "f7c50488",
           "1500": "c0fc7ffb",
           "3000": "ae1c2e42"
-        }
+        },
+        "svgHash": "378ec33f"
       },
       "petrojet": {
         "slug": "petrojet",
@@ -96,7 +102,8 @@
           "700": "246a4a38",
           "1500": "9cbe214d",
           "3000": "4f3655dc"
-        }
+        },
+        "svgHash": "d1720567"
       },
       "enppi": {
         "slug": "enppi",
@@ -110,7 +117,8 @@
           "700": "9ca30df0",
           "1500": "f4d06a7a",
           "3000": "b41a2ebe"
-        }
+        },
+        "svgHash": "abdea52f"
       },
       "al-ahly": {
         "slug": "al-ahly",
@@ -124,7 +132,8 @@
           "700": "9b45a9d1",
           "1500": "d315a46b",
           "3000": "9d54a164"
-        }
+        },
+        "svgHash": "7454e5ef"
       },
       "zed-fc": {
         "slug": "zed-fc",
@@ -138,7 +147,8 @@
           "700": "5169d483",
           "1500": "2f27adb5",
           "3000": "3aea8706"
-        }
+        },
+        "svgHash": "25034765"
       },
       "ghazl-el-mahalla": {
         "slug": "ghazl-el-mahalla",
@@ -152,7 +162,8 @@
           "700": "1f3dd8a4",
           "1500": "e5eea82f",
           "3000": "93400acb"
-        }
+        },
+        "svgHash": "4cf19eeb"
       },
       "el-gouna": {
         "slug": "el-gouna",
@@ -166,7 +177,8 @@
           "700": "6fa3f428",
           "1500": "c02daf58",
           "3000": "8bf39020"
-        }
+        },
+        "svgHash": "606707e0"
       },
       "talaea-el-gaish": {
         "slug": "talaea-el-gaish",
@@ -180,7 +192,8 @@
           "700": "e8407cfd",
           "1500": "0527b74f",
           "3000": "498ac3b5"
-        }
+        },
+        "svgHash": "3738e8dc"
       },
       "national-bank": {
         "slug": "national-bank",
@@ -194,7 +207,8 @@
           "700": "85e97837",
           "1500": "d7dcf6c7",
           "3000": "d338c5fe"
-        }
+        },
+        "svgHash": "2d860370"
       },
       "al-ittihad-alexandria": {
         "slug": "al-ittihad-alexandria",
@@ -208,7 +222,8 @@
           "700": "00a8beb3",
           "1500": "ea109110",
           "3000": "3fdbee2b"
-        }
+        },
+        "svgHash": "fe40455e"
       },
       "al-mokawloon-al-arab": {
         "slug": "al-mokawloon-al-arab",
@@ -222,7 +237,8 @@
           "700": "f725351c",
           "1500": "3fdf9b9c",
           "3000": "f4a28e6a"
-        }
+        },
+        "svgHash": "5c19b5ef"
       },
       "modern-sport": {
         "slug": "modern-sport",
@@ -236,7 +252,8 @@
           "700": "c7f3d011",
           "1500": "18dd1ede",
           "3000": "efb19697"
-        }
+        },
+        "svgHash": "47c47f4d"
       },
       "smouha": {
         "slug": "smouha",
@@ -250,7 +267,8 @@
           "700": "b9169845",
           "1500": "d57b283f",
           "3000": "4d851f1a"
-        }
+        },
+        "svgHash": "6d743742"
       },
       "ceramica-cleopatra": {
         "slug": "ceramica-cleopatra",
@@ -264,7 +282,8 @@
           "700": "5dabc599",
           "1500": "f0c2ddd7",
           "3000": "226f9236"
-        }
+        },
+        "svgHash": "46638f16"
       },
       "abu-qir-semad": {
         "slug": "abu-qir-semad",
@@ -278,7 +297,8 @@
           "700": "67b140f0",
           "1500": "ee9dd2bb",
           "3000": "11330d1e"
-        }
+        },
+        "svgHash": "2a25e191"
       },
       "el-qanah": {
         "slug": "el-qanah",
@@ -292,7 +312,8 @@
           "700": "9e268e88",
           "1500": "247cc062",
           "3000": "dda28b01"
-        }
+        },
+        "svgHash": "8a376af2"
       },
       "asyut-petroleum": {
         "slug": "asyut-petroleum",
@@ -306,7 +327,8 @@
           "700": "88959dfc",
           "1500": "dcfa84bb",
           "3000": "0c0b4838"
-        }
+        },
+        "svgHash": "5be6f5ae"
       },
       "ismaily": {
         "slug": "ismaily",
@@ -320,7 +342,8 @@
           "700": "e11e8f1d",
           "1500": "ca148ddd",
           "3000": "9f06c9e2"
-        }
+        },
+        "svgHash": "c5612e02"
       },
       "kahrabaa-ismailia": {
         "slug": "kahrabaa-ismailia",
@@ -334,7 +357,8 @@
           "700": "e7b48039",
           "1500": "27b6112e",
           "3000": "78fe12a8"
-        }
+        },
+        "svgHash": "8f575857"
       },
       "haras-el-hodoud": {
         "slug": "haras-el-hodoud",
@@ -348,7 +372,8 @@
           "700": "b0ff115b",
           "1500": "0d022bc2",
           "3000": "96110238"
-        }
+        },
+        "svgHash": "affad392"
       },
       "pharco": {
         "slug": "pharco",
@@ -362,7 +387,8 @@
           "700": "18116153",
           "1500": "52a7e3f2",
           "3000": "8612a336"
-        }
+        },
+        "svgHash": "9fb054d9"
       }
     }
   }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "guatemala",
     "iso2": "GT",
@@ -19,7 +19,8 @@
           "700": "0e66e42f",
           "1500": "f8aafe42",
           "3000": "2573988a"
-        }
+        },
+        "svgHash": "92f2e520"
       },
       "guatemala-national-team": {
         "slug": "guatemala-national-team",
@@ -32,7 +33,8 @@
           "700": "f6d89cc7",
           "1500": "8696f142",
           "3000": "50178a9d"
-        }
+        },
+        "svgHash": "08397b26"
       }
     },
     "clubs": {
@@ -48,7 +50,8 @@
           "700": "dea7e49b",
           "1500": "cee580ee",
           "3000": "af93bcc6"
-        }
+        },
+        "svgHash": "8b052e8c"
       },
       "antigua-gfc": {
         "slug": "antigua-gfc",
@@ -62,7 +65,8 @@
           "700": "7042f2e0",
           "1500": "dd013806",
           "3000": "931666b6"
-        }
+        },
+        "svgHash": "028046c0"
       },
       "san-pedro-fc": {
         "slug": "san-pedro-fc",
@@ -76,7 +80,8 @@
           "700": "22f726da",
           "1500": "31ab1d7a",
           "3000": "e8dcf18b"
-        }
+        },
+        "svgHash": "041e3756"
       },
       "guastatoya": {
         "slug": "guastatoya",
@@ -90,7 +95,8 @@
           "700": "113151e9",
           "1500": "f3e6153f",
           "3000": "39dc8636"
-        }
+        },
+        "svgHash": "c95cf4c0"
       },
       "deportivo-mixco": {
         "slug": "deportivo-mixco",
@@ -104,7 +110,8 @@
           "700": "7a40ce6e",
           "1500": "c62ef80e",
           "3000": "647a548d"
-        }
+        },
+        "svgHash": "67343f1a"
       },
       "deportivo-marquense": {
         "slug": "deportivo-marquense",
@@ -118,7 +125,8 @@
           "700": "2f8c8c0a",
           "1500": "a329adc3",
           "3000": "d2494f89"
-        }
+        },
+        "svgHash": "ceec1bb0"
       },
       "xelaju-mc": {
         "slug": "xelaju-mc",
@@ -132,7 +140,8 @@
           "700": "a8de51c4",
           "1500": "6eefd292",
           "3000": "4ffc4387"
-        }
+        },
+        "svgHash": "7251ae3a"
       },
       "aurora-fc": {
         "slug": "aurora-fc",
@@ -146,7 +155,8 @@
           "700": "4b05572a",
           "1500": "ddce45f3",
           "3000": "b92129cf"
-        }
+        },
+        "svgHash": "29726bcb"
       },
       "comunicaciones-fc": {
         "slug": "comunicaciones-fc",
@@ -160,7 +170,8 @@
           "700": "76dacfff",
           "1500": "c1f049f2",
           "3000": "6e33f52e"
-        }
+        },
+        "svgHash": "5c917e27"
       },
       "deportivo-malacateco": {
         "slug": "deportivo-malacateco",
@@ -174,7 +185,8 @@
           "700": "7ebb9d51",
           "1500": "c9caca4b",
           "3000": "8785e2eb"
-        }
+        },
+        "svgHash": "eb5db887"
       },
       "coban-imperial": {
         "slug": "coban-imperial",
@@ -188,7 +200,8 @@
           "700": "a396a935",
           "1500": "f7feb16a",
           "3000": "dd1ce2f6"
-        }
+        },
+        "svgHash": "c426264d"
       },
       "deportivo-suchitepequez": {
         "slug": "deportivo-suchitepequez",
@@ -202,7 +215,8 @@
           "700": "318f1f41",
           "1500": "4cc85456",
           "3000": "d23c3bb8"
-        }
+        },
+        "svgHash": "f8fbb033"
       }
     }
   }

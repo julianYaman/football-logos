@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "saudi-arabia",
     "iso2": "SA",
@@ -19,7 +19,8 @@
           "700": "e9614afb",
           "1500": "49a229c2",
           "3000": "6d20e4ab"
-        }
+        },
+        "svgHash": "ba1a4a5d"
       },
       "saudi-arabia-national-team": {
         "slug": "saudi-arabia-national-team",
@@ -32,7 +33,8 @@
           "700": "dd90336c",
           "1500": "ea57e41d",
           "3000": "487d2f48"
-        }
+        },
+        "svgHash": "d0f35b8c"
       },
       "saudi-arabian-football-federation": {
         "slug": "saudi-arabian-football-federation",
@@ -45,7 +47,8 @@
           "700": "7e442843",
           "1500": "a92025fc",
           "3000": "5cd2bdf7"
-        }
+        },
+        "svgHash": "a653070d"
       },
       "saudi-first-division-league": {
         "slug": "saudi-first-division-league",
@@ -58,7 +61,8 @@
           "700": "d6837c9d",
           "1500": "58e33b5a",
           "3000": "dc9f205e"
-        }
+        },
+        "svgHash": "57dd5603"
       },
       "saudi-super-cup": {
         "slug": "saudi-super-cup",
@@ -71,7 +75,8 @@
           "700": "4bf91a60",
           "1500": "5b1653ee",
           "3000": "fd4a3e64"
-        }
+        },
+        "svgHash": "20773c53"
       }
     },
     "clubs": {
@@ -87,7 +92,8 @@
           "700": "31cfeda9",
           "1500": "ae53b0c3",
           "3000": "a7feedbf"
-        }
+        },
+        "svgHash": "d7c613a9"
       },
       "al-hilal": {
         "slug": "al-hilal",
@@ -101,7 +107,8 @@
           "700": "8048d91c",
           "1500": "9d518dfc",
           "3000": "c368cbe3"
-        }
+        },
+        "svgHash": "41314e60"
       },
       "al-qadsiah": {
         "slug": "al-qadsiah",
@@ -115,7 +122,8 @@
           "700": "e7233df3",
           "1500": "f5814af8",
           "3000": "d583d6fc"
-        }
+        },
+        "svgHash": "c56e563d"
       },
       "al-nassr": {
         "slug": "al-nassr",
@@ -129,7 +137,8 @@
           "700": "364981c5",
           "1500": "7d38170c",
           "3000": "ad06930e"
-        }
+        },
+        "svgHash": "e3888f14"
       },
       "al-ahli": {
         "slug": "al-ahli",
@@ -143,7 +152,8 @@
           "700": "9c18364c",
           "1500": "9ebe7c40",
           "3000": "a41ca9c8"
-        }
+        },
+        "svgHash": "00234ff3"
       },
       "al-shabab": {
         "slug": "al-shabab",
@@ -157,7 +167,8 @@
           "700": "4c04159a",
           "1500": "787733e5",
           "3000": "f1f131c8"
-        }
+        },
+        "svgHash": "d36d5bb5"
       },
       "al-hazem": {
         "slug": "al-hazem",
@@ -171,7 +182,8 @@
           "700": "8784f1be",
           "1500": "0765ab77",
           "3000": "bfb388a0"
-        }
+        },
+        "svgHash": "f3def8c4"
       },
       "al-ettifaq": {
         "slug": "al-ettifaq",
@@ -185,7 +197,8 @@
           "700": "1f627905",
           "1500": "16bb0f42",
           "3000": "e2efb7b7"
-        }
+        },
+        "svgHash": "d3d52080"
       },
       "al-taawoun": {
         "slug": "al-taawoun",
@@ -199,7 +212,8 @@
           "700": "c11d8a24",
           "1500": "460b6b0d",
           "3000": "650b9325"
-        }
+        },
+        "svgHash": "3b2c3ee6"
       },
       "al-riyadh": {
         "slug": "al-riyadh",
@@ -213,7 +227,8 @@
           "700": "0ea025b0",
           "1500": "23cd4476",
           "3000": "f98394c4"
-        }
+        },
+        "svgHash": "30dd76d9"
       },
       "al-khaleej": {
         "slug": "al-khaleej",
@@ -227,7 +242,8 @@
           "700": "932cadb5",
           "1500": "84d09b44",
           "3000": "a96e9176"
-        }
+        },
+        "svgHash": "39f8ebfd"
       },
       "diriyah-club": {
         "slug": "diriyah-club",
@@ -241,7 +257,8 @@
           "700": "b0257de5",
           "1500": "8eee2780",
           "3000": "141d9122"
-        }
+        },
+        "svgHash": "3f50ebbb"
       },
       "al-kholood": {
         "slug": "al-kholood",
@@ -255,7 +272,8 @@
           "700": "f0409d13",
           "1500": "d2da1203",
           "3000": "0bc5bcaa"
-        }
+        },
+        "svgHash": "7ab401b7"
       },
       "al-fateh": {
         "slug": "al-fateh",
@@ -269,7 +287,8 @@
           "700": "b11be857",
           "1500": "59fd10b7",
           "3000": "a5992875"
-        }
+        },
+        "svgHash": "08e710bd"
       },
       "al-fayha": {
         "slug": "al-fayha",
@@ -283,7 +302,8 @@
           "700": "f6910ac8",
           "1500": "4cf4d38a",
           "3000": "98c8fd5f"
-        }
+        },
+        "svgHash": "5511da2e"
       },
       "neom": {
         "slug": "neom",
@@ -297,7 +317,8 @@
           "700": "e12ff709",
           "1500": "134c3889",
           "3000": "9df6ad0c"
-        }
+        },
+        "svgHash": "4cafb7a6"
       },
       "abha": {
         "slug": "abha",
@@ -311,7 +332,8 @@
           "700": "a2073a4b",
           "1500": "fad4548e",
           "3000": "f06cb0bb"
-        }
+        },
+        "svgHash": "ab1cb4fe"
       },
       "al-faisaly-fc": {
         "slug": "al-faisaly-fc",
@@ -325,7 +347,8 @@
           "700": "c6cc376c",
           "1500": "caaacb78",
           "3000": "2bbdd2b7"
-        }
+        },
+        "svgHash": "90958eb1"
       },
       "al-batin": {
         "slug": "al-batin",
@@ -339,7 +362,8 @@
           "700": "326bd5a2",
           "1500": "c6e77c50",
           "3000": "ea006552"
-        }
+        },
+        "svgHash": "4f6a20a0"
       },
       "al-najma": {
         "slug": "al-najma",
@@ -353,7 +377,8 @@
           "700": "f5110c87",
           "1500": "c660028f",
           "3000": "3389a90f"
-        }
+        },
+        "svgHash": "d77d99d2"
       },
       "damac": {
         "slug": "damac",
@@ -367,7 +392,8 @@
           "700": "7dc599c7",
           "1500": "06ea9eb3",
           "3000": "cef0a29a"
-        }
+        },
+        "svgHash": "4b3ccf81"
       },
       "al-wehda": {
         "slug": "al-wehda",
@@ -381,7 +407,8 @@
           "700": "6b873c66",
           "1500": "23f61213",
           "3000": "5d515db5"
-        }
+        },
+        "svgHash": "5adc31aa"
       },
       "al-orobah": {
         "slug": "al-orobah",
@@ -395,7 +422,8 @@
           "700": "4cb8e99d",
           "1500": "8886713a",
           "3000": "080d4a0f"
-        }
+        },
+        "svgHash": "09b13143"
       },
       "al-okhdood": {
         "slug": "al-okhdood",
@@ -409,7 +437,8 @@
           "700": "9f91e485",
           "1500": "5efdc168",
           "3000": "7627392b"
-        }
+        },
+        "svgHash": "4c4c5bb2"
       },
       "al-raed": {
         "slug": "al-raed",
@@ -423,7 +452,8 @@
           "700": "bbe0ee70",
           "1500": "95a531e5",
           "3000": "38c69a73"
-        }
+        },
+        "svgHash": "34a8ddd9"
       },
       "al-ula": {
         "slug": "al-ula",
@@ -437,7 +467,8 @@
           "700": "0ee0f29a",
           "1500": "7197f09c",
           "3000": "9a40cf63"
-        }
+        },
+        "svgHash": "4beeca3c"
       },
       "al-jabalain": {
         "slug": "al-jabalain",
@@ -451,7 +482,8 @@
           "700": "8506a4c9",
           "1500": "a06c3008",
           "3000": "cdc56814"
-        }
+        },
+        "svgHash": "d63b97ea"
       },
       "al-bukayriyah": {
         "slug": "al-bukayriyah",
@@ -465,7 +497,8 @@
           "700": "afea3adf",
           "1500": "e7f43cbb",
           "3000": "ebc408dd"
-        }
+        },
+        "svgHash": "1bc57505"
       },
       "al-jandal": {
         "slug": "al-jandal",
@@ -479,7 +512,8 @@
           "700": "57ae89b7",
           "1500": "612f5bfc",
           "3000": "cc6a7438"
-        }
+        },
+        "svgHash": "26ba80cb"
       },
       "al-arabi": {
         "slug": "al-arabi",
@@ -493,7 +527,8 @@
           "700": "d6e0da56",
           "1500": "6c006457",
           "3000": "c0261724"
-        }
+        },
+        "svgHash": "f0d66911"
       }
     }
   }

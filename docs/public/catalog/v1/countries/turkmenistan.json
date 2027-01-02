@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "turkmenistan",
     "iso2": "TM",
@@ -19,7 +19,8 @@
           "700": "25a83c1a",
           "1500": "c12f81f1",
           "3000": "4ce915f3"
-        }
+        },
+        "svgHash": "54ab5626"
       }
     },
     "clubs": {
@@ -35,7 +36,8 @@
           "700": "93ab160f",
           "1500": "8e072e1b",
           "3000": "9bb5e5bb"
-        }
+        },
+        "svgHash": "66ac40fd"
       },
       "altyn-asyr": {
         "slug": "altyn-asyr",
@@ -49,7 +51,8 @@
           "700": "f71cc165",
           "1500": "d1f19e83",
           "3000": "b0efd2ff"
-        }
+        },
+        "svgHash": "cfccf3ec"
       },
       "fk-lebap": {
         "slug": "fk-lebap",
@@ -63,7 +66,8 @@
           "700": "35ac111c",
           "1500": "f00cd981",
           "3000": "47a55556"
-        }
+        },
+        "svgHash": "1dc792db"
       }
     }
   }

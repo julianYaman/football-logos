@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "singapore",
     "iso2": "SG",
@@ -19,7 +19,8 @@
           "700": "ee82460c",
           "1500": "f96299d2",
           "3000": "01f2acb5"
-        }
+        },
+        "svgHash": "dfa842fe"
       },
       "singapore-national-team": {
         "slug": "singapore-national-team",
@@ -32,7 +33,8 @@
           "700": "b9ea3e15",
           "1500": "e08e8d0c",
           "3000": "3c7d5d95"
-        }
+        },
+        "svgHash": "e02fc8b8"
       }
     },
     "clubs": {
@@ -48,7 +50,8 @@
           "700": "e5782046",
           "1500": "1f1eddc5",
           "3000": "eb707dfa"
-        }
+        },
+        "svgHash": "12591275"
       },
       "tampines-rovers": {
         "slug": "tampines-rovers",
@@ -62,7 +65,8 @@
           "700": "6c0622af",
           "1500": "d85edc5d",
           "3000": "df34c9d0"
-        }
+        },
+        "svgHash": "5f1c3450"
       },
       "fc-jurong": {
         "slug": "fc-jurong",
@@ -76,7 +80,8 @@
           "700": "cbb71245",
           "1500": "d1ad0cd8",
           "3000": "76379f01"
-        }
+        },
+        "svgHash": "929fd637"
       },
       "balestier-khalsa": {
         "slug": "balestier-khalsa",
@@ -90,7 +95,8 @@
           "700": "b1fe8ed9",
           "1500": "2f5046c6",
           "3000": "30ab78db"
-        }
+        },
+        "svgHash": "c539d5fe"
       },
       "hougang-united": {
         "slug": "hougang-united",
@@ -104,7 +110,8 @@
           "700": "9952398b",
           "1500": "22e7df73",
           "3000": "1172da2f"
-        }
+        },
+        "svgHash": "e44907a3"
       },
       "geylang-international": {
         "slug": "geylang-international",
@@ -118,7 +125,8 @@
           "700": "f5e98266",
           "1500": "5892937a",
           "3000": "c5793ce0"
-        }
+        },
+        "svgHash": "f55948a6"
       },
       "tanjong-pagar-united": {
         "slug": "tanjong-pagar-united",
@@ -132,7 +140,8 @@
           "700": "bc708098",
           "1500": "0d420368",
           "3000": "79b2423e"
-        }
+        },
+        "svgHash": "bb67fc98"
       },
       "young-lions": {
         "slug": "young-lions",
@@ -146,7 +155,8 @@
           "700": "24155852",
           "1500": "71004146",
           "3000": "806fa619"
-        }
+        },
+        "svgHash": "1b8d5651"
       }
     }
   }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T13:14:43.431Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "slovenia",
     "iso2": "SI",
@@ -19,7 +19,8 @@
           "700": "e9814406",
           "1500": "ddd35d2b",
           "3000": "b22fb0ab"
-        }
+        },
+        "svgHash": "a9552695"
       },
       "slovenia-national-team": {
         "slug": "slovenia-national-team",
@@ -32,7 +33,8 @@
           "700": "9509ca5d",
           "1500": "c714d235",
           "3000": "ce5a6130"
-        }
+        },
+        "svgHash": "3a771fb0"
       }
     },
     "clubs": {
@@ -48,7 +50,8 @@
           "700": "8ecef1b0",
           "1500": "faf8323a",
           "3000": "ed894176"
-        }
+        },
+        "svgHash": "4a2707df"
       },
       "bravo": {
         "slug": "bravo",
@@ -62,7 +65,8 @@
           "700": "9a02cae3",
           "1500": "820c99d2",
           "3000": "9786ef2b"
-        }
+        },
+        "svgHash": "2b5dd29c"
       },
       "celje": {
         "slug": "celje",
@@ -76,7 +80,8 @@
           "700": "144efa25",
           "1500": "d488c8be",
           "3000": "4cb058da"
-        }
+        },
+        "svgHash": "d54ab19d"
       },
       "koper": {
         "slug": "koper",
@@ -90,7 +95,8 @@
           "700": "ec986aad",
           "1500": "118e266e",
           "3000": "ad9b740f"
-        }
+        },
+        "svgHash": "416cec11"
       },
       "maribor": {
         "slug": "maribor",
@@ -104,7 +110,8 @@
           "700": "5039b323",
           "1500": "a94f3fd8",
           "3000": "b0f1ccac"
-        }
+        },
+        "svgHash": "44fe442b"
       },
       "mura": {
         "slug": "mura",
@@ -118,7 +125,8 @@
           "700": "2eb02391",
           "1500": "b3783253",
           "3000": "fe1edbd3"
-        }
+        },
+        "svgHash": "b36a4ca7"
       },
       "olimpija": {
         "slug": "olimpija",
@@ -132,7 +140,8 @@
           "700": "ca2858bc",
           "1500": "7659f1ca",
           "3000": "4aeaf2e3"
-        }
+        },
+        "svgHash": "786a5170"
       },
       "radomlje": {
         "slug": "radomlje",
@@ -146,7 +155,8 @@
           "700": "f22e7ffa",
           "1500": "f920e897",
           "3000": "f5a45f0e"
-        }
+        },
+        "svgHash": "62579427"
       },
       "nk-brinje-grosuplje": {
         "slug": "nk-brinje-grosuplje",
@@ -160,7 +170,8 @@
           "700": "82834c59",
           "1500": "36a4467c",
           "3000": "f05bea83"
-        }
+        },
+        "svgHash": "a7199cd3"
       },
       "nafta-1903": {
         "slug": "nafta-1903",
@@ -174,7 +185,8 @@
           "700": "4012c289",
           "1500": "7be71c20",
           "3000": "c6e43f94"
-        }
+        },
+        "svgHash": "494fc04c"
       },
       "domzale": {
         "slug": "domzale",
@@ -188,7 +200,8 @@
           "700": "2518fd53",
           "1500": "ac1f0c2b",
           "3000": "8221bf08"
-        }
+        },
+        "svgHash": "7e210c06"
       },
       "gorica": {
         "slug": "gorica",
@@ -202,7 +215,8 @@
           "700": "04ab5b41",
           "1500": "32888848",
           "3000": "f9cae519"
-        }
+        },
+        "svgHash": "6393997f"
       },
       "ib-ljubljana": {
         "slug": "ib-ljubljana",
@@ -216,7 +230,8 @@
           "700": "1e9b6e5e",
           "1500": "2701821f",
           "3000": "38441b67"
-        }
+        },
+        "svgHash": "397cf419"
       },
       "krsko": {
         "slug": "krsko",
@@ -230,7 +245,8 @@
           "700": "d882ce85",
           "1500": "b61df4e7",
           "3000": "15485a96"
-        }
+        },
+        "svgHash": "e7653a1b"
       },
       "primorje": {
         "slug": "primorje",
@@ -244,7 +260,8 @@
           "700": "dfb0b18d",
           "1500": "222b09a7",
           "3000": "8d68990a"
-        }
+        },
+        "svgHash": "58d8ad97"
       },
       "rudar-velenje": {
         "slug": "rudar-velenje",
@@ -258,7 +275,8 @@
           "700": "cfb51b3a",
           "1500": "18cb4404",
           "3000": "9ca54f52"
-        }
+        },
+        "svgHash": "2016e545"
       },
       "tabor": {
         "slug": "tabor",
@@ -272,7 +290,8 @@
           "700": "591a0403",
           "1500": "7b762193",
           "3000": "be2dcaee"
-        }
+        },
+        "svgHash": "8884e42c"
       },
       "nk-bela-krajina": {
         "slug": "nk-bela-krajina",
@@ -286,7 +305,8 @@
           "700": "5ebc1fd7",
           "1500": "cc07bb15",
           "3000": "4f9126fc"
-        }
+        },
+        "svgHash": "8265fc2f"
       },
       "olimpija-ljubljana-1945": {
         "slug": "olimpija-ljubljana-1945",
@@ -306,7 +326,8 @@
           "700": "c62bce84",
           "1500": "9652ba96",
           "3000": "9f526194"
-        }
+        },
+        "svgHash": "7849c367"
       },
       "nk-brezice-1919": {
         "slug": "nk-brezice-1919",
@@ -320,7 +341,8 @@
           "700": "4d75def4",
           "1500": "aecddc38",
           "3000": "ae37a702"
-        }
+        },
+        "svgHash": "bae467ae"
       },
       "nd-dravinja": {
         "slug": "nd-dravinja",
@@ -334,7 +356,8 @@
           "700": "2691c61c",
           "1500": "dbc74128",
           "3000": "1d1bdcc4"
-        }
+        },
+        "svgHash": "b05dea3b"
       },
       "nk-jesenice": {
         "slug": "nk-jesenice",
@@ -348,7 +371,8 @@
           "700": "ac33bd07",
           "1500": "4b7989b5",
           "3000": "39393033"
-        }
+        },
+        "svgHash": "fcf2814b"
       },
       "nk-krsko-posavje": {
         "slug": "nk-krsko-posavje",
@@ -362,7 +386,8 @@
           "700": "6baeb191",
           "1500": "c8761aa7",
           "3000": "00a318ed"
-        }
+        },
+        "svgHash": "94cc8fd7"
       },
       "nd-slovan": {
         "slug": "nd-slovan",
@@ -376,7 +401,8 @@
           "700": "ceb2c783",
           "1500": "b1bc16e4",
           "3000": "cb5f0101"
-        }
+        },
+        "svgHash": "40a1f18f"
       },
       "nk-triglav-kranj": {
         "slug": "nk-triglav-kranj",
@@ -390,7 +416,8 @@
           "700": "c6515347",
           "1500": "e42a61b0",
           "3000": "26084156"
-        }
+        },
+        "svgHash": "dfb62e0e"
       },
       "nk-vrhnika": {
         "slug": "nk-vrhnika",
@@ -404,7 +431,8 @@
           "700": "5ddac363",
           "1500": "b0a7afb3",
           "3000": "9731bded"
-        }
+        },
+        "svgHash": "c7daaf72"
       },
       "sd-tabor-69": {
         "slug": "sd-tabor-69",
@@ -418,7 +446,8 @@
           "700": "89feea14",
           "1500": "b0667a7b",
           "3000": "b27c337d"
-        }
+        },
+        "svgHash": "9df8ceff"
       },
       "nk-britof": {
         "slug": "nk-britof",
@@ -432,7 +461,8 @@
           "700": "89702f73",
           "1500": "680e6e62",
           "3000": "bb5cb0fe"
-        }
+        },
+        "svgHash": "42c7de87"
       },
       "sd-bukovci": {
         "slug": "sd-bukovci",
@@ -446,7 +476,8 @@
           "700": "6cdaecc5",
           "1500": "63728ef6",
           "3000": "a1e00243"
-        }
+        },
+        "svgHash": "d5f43280"
       },
       "nk-jadran-hrpelje-kozina": {
         "slug": "nk-jadran-hrpelje-kozina",
@@ -460,7 +491,8 @@
           "700": "cdfd6039",
           "1500": "0b64579a",
           "3000": "a045c21a"
-        }
+        },
+        "svgHash": "b94f5739"
       },
       "nk-cankova": {
         "slug": "nk-cankova",
@@ -474,7 +506,8 @@
           "700": "d735122b",
           "1500": "0e3da46f",
           "3000": "d9fb1950"
-        }
+        },
+        "svgHash": "d479614f"
       },
       "nk-dravograd": {
         "slug": "nk-dravograd",
@@ -488,7 +521,8 @@
           "700": "5f338290",
           "1500": "0b0307f5",
           "3000": "5c0f1dd1"
-        }
+        },
+        "svgHash": "270b88d6"
       },
       "nk-sencur": {
         "slug": "nk-sencur",
@@ -502,7 +536,8 @@
           "700": "c61fcdea",
           "1500": "fbac2149",
           "3000": "316b8c29"
-        }
+        },
+        "svgHash": "275c3797"
       },
       "nk-vipava": {
         "slug": "nk-vipava",
@@ -516,7 +551,8 @@
           "700": "15e5b869",
           "1500": "444cee9f",
           "3000": "40270644"
-        }
+        },
+        "svgHash": "221c8278"
       },
       "nk-ankaran": {
         "slug": "nk-ankaran",
@@ -530,7 +566,8 @@
           "700": "e222cc5e",
           "1500": "def86f8b",
           "3000": "f93778ee"
-        }
+        },
+        "svgHash": "1954c27c"
       },
       "nk-goricanka": {
         "slug": "nk-goricanka",
@@ -544,7 +581,8 @@
           "700": "93fda009",
           "1500": "edba8e5e",
           "3000": "c990498c"
-        }
+        },
+        "svgHash": "f1e0beb9"
       },
       "sd-gorisnica": {
         "slug": "sd-gorisnica",
@@ -558,7 +596,8 @@
           "700": "6505d3a1",
           "1500": "1d9a3cd5",
           "3000": "985037f0"
-        }
+        },
+        "svgHash": "84bbd3cc"
       },
       "nk-grad": {
         "slug": "nk-grad",
@@ -572,7 +611,8 @@
           "700": "927cf456",
           "1500": "55ca6c69",
           "3000": "d7a03f0e"
-        }
+        },
+        "svgHash": "fae1ed49"
       },
       "nk-rogaska": {
         "slug": "nk-rogaska",
@@ -586,7 +626,8 @@
           "700": "90396184",
           "1500": "dc9ed2d6",
           "3000": "c257cc28"
-        }
+        },
+        "svgHash": "521f288a"
       },
       "sd-grajena": {
         "slug": "sd-grajena",
@@ -600,7 +641,8 @@
           "700": "12cec4f9",
           "1500": "d071af1b",
           "3000": "6d7728e5"
-        }
+        },
+        "svgHash": "4ed6ad40"
       },
       "sd-hajdose": {
         "slug": "sd-hajdose",
@@ -614,7 +656,8 @@
           "700": "c58cfe69",
           "1500": "e31dc966",
           "3000": "11266ce8"
-        }
+        },
+        "svgHash": "d0641d36"
       },
       "nk-kresnice": {
         "slug": "nk-kresnice",
@@ -628,7 +671,8 @@
           "700": "66d5efd1",
           "1500": "fc35ce49",
           "3000": "5fc465f5"
-        }
+        },
+        "svgHash": "3382ae69"
       },
       "nk-podvinci": {
         "slug": "nk-podvinci",
@@ -642,7 +686,8 @@
           "700": "67ecedcc",
           "1500": "8aa6b829",
           "3000": "573aab44"
-        }
+        },
+        "svgHash": "1a4ad09e"
       },
       "nk-ihan": {
         "slug": "nk-ihan",
@@ -656,19 +701,22 @@
           "700": "b73d75f3",
           "1500": "ab42b133",
           "3000": "a5db1bcf"
-        }
+        },
+        "svgHash": "a2d97785"
       },
       "nk-izola": {
         "slug": "nk-izola",
         "name": "NK Izola",
         "hash": "caa9cc2f",
-        "league": "slovenian-prvaliga"
+        "league": "slovenian-prvaliga",
+        "svgHash": "7d8d9093"
       },
       "nk-jakob": {
         "slug": "nk-jakob",
         "name": "NK Jakob",
         "hash": "c2b4a3ea",
-        "league": "slovenian-prvaliga"
+        "league": "slovenian-prvaliga",
+        "svgHash": "ef6fd31d"
       }
     }
   }

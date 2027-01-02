@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "malaysia",
     "iso2": "MY",
@@ -19,7 +19,8 @@
           "700": "cb06d133",
           "1500": "bd2af411",
           "3000": "70a2c205"
-        }
+        },
+        "svgHash": "13335765"
       },
       "malaysia-super-league": {
         "slug": "malaysia-super-league",
@@ -32,7 +33,8 @@
           "700": "18ca559f",
           "1500": "b783e4ae",
           "3000": "7757397f"
-        }
+        },
+        "svgHash": "f4f74b32"
       }
     },
     "clubs": {
@@ -48,7 +50,8 @@
           "700": "f95d8cf7",
           "1500": "edf64413",
           "3000": "f414169c"
-        }
+        },
+        "svgHash": "ba435010"
       },
       "imigresen-fc": {
         "slug": "imigresen-fc",
@@ -62,7 +65,8 @@
           "700": "b4cd6ebb",
           "1500": "bfb2bac4",
           "3000": "1c6ba6a6"
-        }
+        },
+        "svgHash": "7edea77a"
       },
       "johor-darul-tazim": {
         "slug": "johor-darul-tazim",
@@ -76,7 +80,8 @@
           "700": "eaa9bb73",
           "1500": "d29d0d5f",
           "3000": "bbacf670"
-        }
+        },
+        "svgHash": "d03ea1d7"
       },
       "kelantan-the-real-warriors-fc": {
         "slug": "kelantan-the-real-warriors-fc",
@@ -90,7 +95,8 @@
           "700": "2d504ea3",
           "1500": "af0a3dd8",
           "3000": "61fdcec2"
-        }
+        },
+        "svgHash": "4dd9550e"
       },
       "kuala-lumpur-city-fc": {
         "slug": "kuala-lumpur-city-fc",
@@ -104,7 +110,8 @@
           "700": "7021b86f",
           "1500": "04ad7d8c",
           "3000": "f3b36ecb"
-        }
+        },
+        "svgHash": "ee67350c"
       },
       "kuching-city-fc": {
         "slug": "kuching-city-fc",
@@ -118,7 +125,8 @@
           "700": "64b9e0a1",
           "1500": "c7c04957",
           "3000": "dcb763a5"
-        }
+        },
+        "svgHash": "9c819fbd"
       },
       "negeri-sembilan-fc": {
         "slug": "negeri-sembilan-fc",
@@ -132,7 +140,8 @@
           "700": "21911143",
           "1500": "5baf8b10",
           "3000": "2b92c1ae"
-        }
+        },
+        "svgHash": "9db4de6c"
       },
       "penang-fc": {
         "slug": "penang-fc",
@@ -146,7 +155,8 @@
           "700": "f13b4592",
           "1500": "29ab2c4f",
           "3000": "65070388"
-        }
+        },
+        "svgHash": "c2dfb039"
       },
       "selangor-fc": {
         "slug": "selangor-fc",
@@ -160,7 +170,8 @@
           "700": "ad386040",
           "1500": "20467b2b",
           "3000": "71296277"
-        }
+        },
+        "svgHash": "98e43d47"
       },
       "terengganu-fc": {
         "slug": "terengganu-fc",
@@ -174,7 +185,8 @@
           "700": "9e5c5e80",
           "1500": "2db3f1dd",
           "3000": "b4cd8779"
-        }
+        },
+        "svgHash": "77843245"
       },
       "kedah-darul-aman": {
         "slug": "kedah-darul-aman",
@@ -188,7 +200,8 @@
           "700": "e2ce7ba8",
           "1500": "63d1ea0a",
           "3000": "ddd13ce0"
-        }
+        },
+        "svgHash": "c2bdb0b4"
       }
     }
   }

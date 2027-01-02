@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T13:14:43.431Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "greece",
     "iso2": "GR",
@@ -19,7 +19,8 @@
           "700": "0b3bd29f",
           "1500": "39cc04a4",
           "3000": "e3e2efab"
-        }
+        },
+        "svgHash": "e2bcee05"
       },
       "super-league-2": {
         "slug": "super-league-2",
@@ -32,7 +33,8 @@
           "700": "ad9a4e1b",
           "1500": "2f78a3c2",
           "3000": "ea01d4b1"
-        }
+        },
+        "svgHash": "1641456c"
       },
       "greece-national-team": {
         "slug": "greece-national-team",
@@ -45,7 +47,8 @@
           "700": "a593639d",
           "1500": "4256c012",
           "3000": "3966f696"
-        }
+        },
+        "svgHash": "681586c9"
       }
     },
     "clubs": {
@@ -61,7 +64,8 @@
           "700": "a8d3ff74",
           "1500": "94a32b9d",
           "3000": "bb5c18b5"
-        }
+        },
+        "svgHash": "bc92602c"
       },
       "aris-thessaloniki": {
         "slug": "aris-thessaloniki",
@@ -75,7 +79,8 @@
           "700": "d1caa1d3",
           "1500": "55648179",
           "3000": "f5cb197a"
-        }
+        },
+        "svgHash": "48ddf0d8"
       },
       "asteras": {
         "slug": "asteras",
@@ -89,7 +94,8 @@
           "700": "628d3100",
           "1500": "cc8717e3",
           "3000": "40d08d76"
-        }
+        },
+        "svgHash": "08a52102"
       },
       "atromitos": {
         "slug": "atromitos",
@@ -103,7 +109,8 @@
           "700": "1b336dbb",
           "1500": "acdf5bef",
           "3000": "c7b00abe"
-        }
+        },
+        "svgHash": "ee05ea57"
       },
       "kifisia": {
         "slug": "kifisia",
@@ -117,7 +124,8 @@
           "700": "1cba6c72",
           "1500": "afc8c4e4",
           "3000": "d2ce63d5"
-        }
+        },
+        "svgHash": "09112c45"
       },
       "levadiakos": {
         "slug": "levadiakos",
@@ -131,7 +139,8 @@
           "700": "a72b1296",
           "1500": "55d5b888",
           "3000": "e11ab46e"
-        }
+        },
+        "svgHash": "0e70446c"
       },
       "ofi": {
         "slug": "ofi",
@@ -145,7 +154,8 @@
           "700": "00776024",
           "1500": "5255fa77",
           "3000": "8766966a"
-        }
+        },
+        "svgHash": "e118c19e"
       },
       "olympiacos": {
         "slug": "olympiacos",
@@ -159,7 +169,8 @@
           "700": "1cb90996",
           "1500": "236ecf0f",
           "3000": "bb2d7e92"
-        }
+        },
+        "svgHash": "47cf1991"
       },
       "panathinaikos": {
         "slug": "panathinaikos",
@@ -173,7 +184,8 @@
           "700": "9f987cc8",
           "1500": "1d386dd4",
           "3000": "ba7b7b23"
-        }
+        },
+        "svgHash": "ed3ab8f9"
       },
       "panetolikos": {
         "slug": "panetolikos",
@@ -187,7 +199,8 @@
           "700": "258611d3",
           "1500": "2bb2c848",
           "3000": "cad5b170"
-        }
+        },
+        "svgHash": "6462bf67"
       },
       "paok": {
         "slug": "paok",
@@ -201,7 +214,8 @@
           "700": "c2e02e69",
           "1500": "c0695e45",
           "3000": "b7e13b42"
-        }
+        },
+        "svgHash": "41ebe6d5"
       },
       "volos": {
         "slug": "volos",
@@ -215,7 +229,8 @@
           "700": "7e3d3c2a",
           "1500": "9bfe26be",
           "3000": "649c4d0e"
-        }
+        },
+        "svgHash": "7c88807f"
       },
       "iraklis-thessaloniki": {
         "slug": "iraklis-thessaloniki",
@@ -229,7 +244,8 @@
           "700": "9fc48ee9",
           "1500": "cb8fd953",
           "3000": "fb4677c9"
-        }
+        },
+        "svgHash": "9869798d"
       },
       "kalamata": {
         "slug": "kalamata",
@@ -243,7 +259,8 @@
           "700": "e040d33a",
           "1500": "03985c02",
           "3000": "c1b5072f"
-        }
+        },
+        "svgHash": "aa660767"
       },
       "egaleo": {
         "slug": "egaleo",
@@ -257,7 +274,8 @@
           "700": "d8a92729",
           "1500": "5827f83e",
           "3000": "8b879785"
-        }
+        },
+        "svgHash": "eb549425"
       },
       "giannina": {
         "slug": "giannina",
@@ -271,7 +289,8 @@
           "700": "754d8632",
           "1500": "85055fcb",
           "3000": "934c3792"
-        }
+        },
+        "svgHash": "f9f2f2df"
       },
       "kavala": {
         "slug": "kavala",
@@ -285,7 +304,8 @@
           "700": "36073d6d",
           "1500": "1a83176c",
           "3000": "166ec89a"
-        }
+        },
+        "svgHash": "a83b6ae3"
       },
       "panionios": {
         "slug": "panionios",
@@ -299,7 +319,8 @@
           "700": "fb4f51c7",
           "1500": "97107070",
           "3000": "1b82073f"
-        }
+        },
+        "svgHash": "120d9e4d"
       },
       "niki-volou": {
         "slug": "niki-volou",
@@ -313,7 +334,8 @@
           "700": "2a8effcb",
           "1500": "1cf9b530",
           "3000": "baf41587"
-        }
+        },
+        "svgHash": "91a95d2b"
       },
       "anagennisi-karditsa": {
         "slug": "anagennisi-karditsa",
@@ -327,7 +349,8 @@
           "700": "7669ce00",
           "1500": "21731769",
           "3000": "48f32c08"
-        }
+        },
+        "svgHash": "b0c1fcd3"
       },
       "nestos-chrysoupoli": {
         "slug": "nestos-chrysoupoli",
@@ -341,7 +364,8 @@
           "700": "6c54893f",
           "1500": "f6185788",
           "3000": "f79a25d7"
-        }
+        },
+        "svgHash": "a31a0c7b"
       },
       "kampaniakos": {
         "slug": "kampaniakos",
@@ -355,7 +379,8 @@
           "700": "6d9255b9",
           "1500": "3b376046",
           "3000": "082501cc"
-        }
+        },
+        "svgHash": "d94326eb"
       },
       "makedonikos-neapolis": {
         "slug": "makedonikos-neapolis",
@@ -369,7 +394,8 @@
           "700": "a8cde5bb",
           "1500": "0ef8acaa",
           "3000": "6993aaa6"
-        }
+        },
+        "svgHash": "13e937e4"
       },
       "marko": {
         "slug": "marko",
@@ -383,7 +409,8 @@
           "700": "9d373170",
           "1500": "ff6fa7fb",
           "3000": "24218499"
-        }
+        },
+        "svgHash": "035f7def"
       },
       "ilioupoli-gs": {
         "slug": "ilioupoli-gs",
@@ -397,7 +424,8 @@
           "700": "c76cfe71",
           "1500": "c43020de",
           "3000": "93c19d4a"
-        }
+        },
+        "svgHash": "699fa80a"
       },
       "athens-kallithea": {
         "slug": "athens-kallithea",
@@ -411,7 +439,8 @@
           "700": "ed187b53",
           "1500": "a183108d",
           "3000": "2dd979c1"
-        }
+        },
+        "svgHash": "cf81029a"
       },
       "hellas-syros": {
         "slug": "hellas-syros",
@@ -425,7 +454,8 @@
           "700": "e1ceb4ce",
           "1500": "edc4a99b",
           "3000": "409f5b29"
-        }
+        },
+        "svgHash": "e0883903"
       },
       "chania": {
         "slug": "chania",
@@ -439,7 +469,8 @@
           "700": "b1b00689",
           "1500": "1eb760fb",
           "3000": "c6fa9937"
-        }
+        },
+        "svgHash": "9cbd781e"
       },
       "panargiakos": {
         "slug": "panargiakos",
@@ -453,7 +484,8 @@
           "700": "3b4175b5",
           "1500": "a9e00ba6",
           "3000": "afdeb48b"
-        }
+        },
+        "svgHash": "2fcf3a9e"
       },
       "ionikos": {
         "slug": "ionikos",
@@ -467,7 +499,8 @@
           "700": "6404652f",
           "1500": "b12987f4",
           "3000": "dd92c563"
-        }
+        },
+        "svgHash": "677234eb"
       },
       "larissa": {
         "slug": "larissa",
@@ -481,7 +514,8 @@
           "700": "3352b06c",
           "1500": "31a0e697",
           "3000": "1b14484a"
-        }
+        },
+        "svgHash": "04595b8a"
       },
       "olympiacos-volou": {
         "slug": "olympiacos-volou",
@@ -495,7 +529,8 @@
           "700": "9fa48e8a",
           "1500": "af30d4e6",
           "3000": "3c947fb1"
-        }
+        },
+        "svgHash": "f2b5d449"
       },
       "panahaiki": {
         "slug": "panahaiki",
@@ -509,7 +544,8 @@
           "700": "bd2ebd82",
           "1500": "ee5b80ca",
           "3000": "6a7cf81c"
-        }
+        },
+        "svgHash": "12053374"
       },
       "panserraikos": {
         "slug": "panserraikos",
@@ -523,7 +559,8 @@
           "700": "62d68f8a",
           "1500": "f4dc3393",
           "3000": "7d54ca52"
-        }
+        },
+        "svgHash": "aaca8ed8"
       },
       "lamia": {
         "slug": "lamia",
@@ -537,7 +574,8 @@
           "700": "067ca153",
           "1500": "75ce7018",
           "3000": "3c95bd42"
-        }
+        },
+        "svgHash": "f3bfbd77"
       },
       "kerkyra": {
         "slug": "kerkyra",
@@ -551,7 +589,8 @@
           "700": "97a1b7ec",
           "1500": "80ddac10",
           "3000": "d142f23c"
-        }
+        },
+        "svgHash": "70f74ad7"
       },
       "xanthi": {
         "slug": "xanthi",
@@ -565,7 +604,8 @@
           "700": "d27170b7",
           "1500": "af263fce",
           "3000": "6b81b9f4"
-        }
+        },
+        "svgHash": "efb5a220"
       },
       "platanias": {
         "slug": "platanias",
@@ -579,7 +619,8 @@
           "700": "b81bd39f",
           "1500": "143250d2",
           "3000": "df44a1f9"
-        }
+        },
+        "svgHash": "a553da6b"
       },
       "apollon-smyrnis": {
         "slug": "apollon-smyrnis",
@@ -593,7 +634,8 @@
           "700": "d1573c14",
           "1500": "13772b14",
           "3000": "ef887c6f"
-        }
+        },
+        "svgHash": "3e5aaa73"
       },
       "ao-nea-ionia": {
         "slug": "ao-nea-ionia",
@@ -607,7 +649,8 @@
           "700": "a5024754",
           "1500": "1bfc56c2",
           "3000": "6b4e1001"
-        }
+        },
+        "svgHash": "81504914"
       },
       "almopos-aridaia": {
         "slug": "almopos-aridaia",
@@ -621,7 +664,8 @@
           "700": "77413609",
           "1500": "28350bd8",
           "3000": "b18fdce6"
-        }
+        },
+        "svgHash": "a5313243"
       },
       "ao-koropi": {
         "slug": "ao-koropi",
@@ -635,7 +679,8 @@
           "700": "4e1ff46b",
           "1500": "c1a75932",
           "3000": "dab6da03"
-        }
+        },
+        "svgHash": "3cfbbcf2"
       },
       "asteras-petriti": {
         "slug": "asteras-petriti",
@@ -649,7 +694,8 @@
           "700": "32532670",
           "1500": "c147aefd",
           "3000": "824d0465"
-        }
+        },
+        "svgHash": "5b1ce441"
       },
       "panelefsiniakos": {
         "slug": "panelefsiniakos",
@@ -663,7 +709,8 @@
           "700": "22eb9c97",
           "1500": "acc6d028",
           "3000": "bdb45dcb"
-        }
+        },
+        "svgHash": "16f84688"
       },
       "fostiras": {
         "slug": "fostiras",
@@ -677,7 +724,8 @@
           "700": "e8cb6d3d",
           "1500": "3e9b6a0b",
           "3000": "60cc4b39"
-        }
+        },
+        "svgHash": "c1035bc7"
       },
       "pandramaikos": {
         "slug": "pandramaikos",
@@ -691,7 +739,8 @@
           "700": "bbb1d11c",
           "1500": "f5f3f45b",
           "3000": "6cc4e99f"
-        }
+        },
+        "svgHash": "bc8abff2"
       },
       "atsalenios": {
         "slug": "atsalenios",
@@ -705,7 +754,8 @@
           "700": "357d16b0",
           "1500": "0a783cc3",
           "3000": "ab56a476"
-        }
+        },
+        "svgHash": "5a158511"
       },
       "korinthos": {
         "slug": "korinthos",
@@ -719,7 +769,8 @@
           "700": "12ae7f5f",
           "1500": "910a0c6a",
           "3000": "88f06af9"
-        }
+        },
+        "svgHash": "14316246"
       },
       "diagoras-agias-paraskevis": {
         "slug": "diagoras-agias-paraskevis",
@@ -733,7 +784,8 @@
           "700": "bd6f5418",
           "1500": "5efe3da7",
           "3000": "0c8a6a87"
-        }
+        },
+        "svgHash": "e895b061"
       },
       "agios-nikolaos": {
         "slug": "agios-nikolaos",
@@ -747,7 +799,8 @@
           "700": "1e8171d9",
           "1500": "0ec66b21",
           "3000": "65da3527"
-        }
+        },
+        "svgHash": "579b89b2"
       },
       "panarkadikos": {
         "slug": "panarkadikos",
@@ -761,7 +814,8 @@
           "700": "48ee8cc3",
           "1500": "e386335a",
           "3000": "7c229c29"
-        }
+        },
+        "svgHash": "17e45c0b"
       },
       "diagoras-rhodes": {
         "slug": "diagoras-rhodes",
@@ -775,7 +829,8 @@
           "700": "28af3887",
           "1500": "3de6ffe0",
           "3000": "f01e8786"
-        }
+        },
+        "svgHash": "6ee3f5a0"
       },
       "niki-tragano": {
         "slug": "niki-tragano",
@@ -789,7 +844,8 @@
           "700": "5d1c8b17",
           "1500": "8e56fa73",
           "3000": "0da7cf36"
-        }
+        },
+        "svgHash": "df2c2d14"
       },
       "pao-kosmio": {
         "slug": "pao-kosmio",
@@ -803,7 +859,8 @@
           "700": "4411c1c8",
           "1500": "dd1c1fde",
           "3000": "242c8ba3"
-        }
+        },
+        "svgHash": "45183dcc"
       },
       "meteora": {
         "slug": "meteora",
@@ -817,7 +874,8 @@
           "700": "5ca0af77",
           "1500": "8cd566d5",
           "3000": "7a252bea"
-        }
+        },
+        "svgHash": "3fc29490"
       },
       "atromitos-piraeus": {
         "slug": "atromitos-piraeus",
@@ -831,7 +889,8 @@
           "700": "3bb9f6da",
           "1500": "15409924",
           "3000": "6898d831"
-        }
+        },
+        "svgHash": "4eb5c074"
       },
       "nikitaras-doliana": {
         "slug": "nikitaras-doliana",
@@ -845,7 +904,8 @@
           "700": "3d1f7c76",
           "1500": "0f2ca352",
           "3000": "55870dfe"
-        }
+        },
+        "svgHash": "49c9bc6f"
       },
       "proodeftiki": {
         "slug": "proodeftiki",
@@ -859,7 +919,8 @@
           "700": "12203cec",
           "1500": "c7b6b141",
           "3000": "d8d726f3"
-        }
+        },
+        "svgHash": "21c58146"
       },
       "ao-sellana": {
         "slug": "ao-sellana",
@@ -873,7 +934,8 @@
           "700": "c368efc9",
           "1500": "313ac570",
           "3000": "819dd681"
-        }
+        },
+        "svgHash": "de051607"
       },
       "olympiakos-kiminon": {
         "slug": "olympiakos-kiminon",
@@ -887,7 +949,8 @@
           "700": "42f08e28",
           "1500": "3249e26f",
           "3000": "48eda37f"
-        }
+        },
+        "svgHash": "1583ce6e"
       },
       "svornos": {
         "slug": "svornos",
@@ -901,7 +964,8 @@
           "700": "512b9d7c",
           "1500": "d2ef3df3",
           "3000": "207fa634"
-        }
+        },
+        "svgHash": "c86ca7d9"
       },
       "kyanous-asteras-vari": {
         "slug": "kyanous-asteras-vari",
@@ -915,7 +979,8 @@
           "700": "c468872c",
           "1500": "83e8d703",
           "3000": "0b893c6a"
-        }
+        },
+        "svgHash": "870b9840"
       },
       "thrasyvoulos": {
         "slug": "thrasyvoulos",
@@ -929,7 +994,8 @@
           "700": "c80586a5",
           "1500": "7d5efc24",
           "3000": "a92d3a0b"
-        }
+        },
+        "svgHash": "f3cad6d7"
       },
       "ae-kalampaki": {
         "slug": "ae-kalampaki",
@@ -943,7 +1009,8 @@
           "700": "4233d4bd",
           "1500": "a39c569e",
           "3000": "3e09ab1e"
-        }
+        },
+        "svgHash": "a7846363"
       },
       "ao-tegea": {
         "slug": "ao-tegea",
@@ -957,7 +1024,8 @@
           "700": "71847a54",
           "1500": "e3e5f64b",
           "3000": "a219b655"
-        }
+        },
+        "svgHash": "b57b268f"
       },
       "doxa-megalopolis": {
         "slug": "doxa-megalopolis",
@@ -971,7 +1039,8 @@
           "700": "091ab671",
           "1500": "9dfda826",
           "3000": "584a67a6"
-        }
+        },
+        "svgHash": "2fd70825"
       },
       "ampelakiakos": {
         "slug": "ampelakiakos",
@@ -985,7 +1054,8 @@
           "700": "659bd912",
           "1500": "0a51dcac",
           "3000": "e179e56a"
-        }
+        },
+        "svgHash": "96cafea5"
       },
       "nafpaktiakos-asteras": {
         "slug": "nafpaktiakos-asteras",
@@ -999,7 +1069,8 @@
           "700": "b516ba89",
           "1500": "ebe7b338",
           "3000": "940c5f58"
-        }
+        },
+        "svgHash": "c25f968d"
       },
       "ethnikos-sidirokastro": {
         "slug": "ethnikos-sidirokastro",
@@ -1013,7 +1084,8 @@
           "700": "f7ba2227",
           "1500": "51ef0c25",
           "3000": "70a6f6a1"
-        }
+        },
+        "svgHash": "2636a538"
       },
       "tyrnavos-2005": {
         "slug": "tyrnavos-2005",
@@ -1027,7 +1099,8 @@
           "700": "7f0de5e2",
           "1500": "63651b8a",
           "3000": "bdd5b4f5"
-        }
+        },
+        "svgHash": "07d71052"
       },
       "orestis-orestiada": {
         "slug": "orestis-orestiada",
@@ -1041,7 +1114,8 @@
           "700": "4efbdd12",
           "1500": "765eab7f",
           "3000": "b3a8d6e8"
-        }
+        },
+        "svgHash": "845e253c"
       },
       "vyzas-megara": {
         "slug": "vyzas-megara",
@@ -1055,7 +1129,8 @@
           "700": "48305bc7",
           "1500": "a3221952",
           "3000": "d9db6e15"
-        }
+        },
+        "svgHash": "79e03c14"
       },
       "ae-didymoteicho": {
         "slug": "ae-didymoteicho",
@@ -1069,7 +1144,8 @@
           "700": "f9eee3c3",
           "1500": "6a585c3f",
           "3000": "27f6192b"
-        }
+        },
+        "svgHash": "dfc7844b"
       },
       "ialysos": {
         "slug": "ialysos",
@@ -1083,7 +1159,8 @@
           "700": "30019249",
           "1500": "25293399",
           "3000": "1a8b63c1"
-        }
+        },
+        "svgHash": "3fcb54ab"
       },
       "ao-pyliou-kos": {
         "slug": "ao-pyliou-kos",
@@ -1097,7 +1174,8 @@
           "700": "e89346e2",
           "1500": "672e6e75",
           "3000": "87117dde"
-        }
+        },
+        "svgHash": "df45f1af"
       },
       "diagoras-vrachnaiika": {
         "slug": "diagoras-vrachnaiika",
@@ -1111,7 +1189,8 @@
           "700": "16ab93c2",
           "1500": "e260bdef",
           "3000": "21c9c2d6"
-        }
+        },
+        "svgHash": "dd998e0b"
       },
       "iraklis-psachna": {
         "slug": "iraklis-psachna",
@@ -1125,7 +1204,8 @@
           "700": "f052abc6",
           "1500": "eeda01e4",
           "3000": "339ed677"
-        }
+        },
+        "svgHash": "7ce27fc8"
       },
       "ao-tympaki": {
         "slug": "ao-tympaki",
@@ -1139,7 +1219,8 @@
           "700": "a10c0c0a",
           "1500": "bcd52f08",
           "3000": "8af35670"
-        }
+        },
+        "svgHash": "98b50492"
       },
       "apollon-kalamaria": {
         "slug": "apollon-kalamaria",
@@ -1153,7 +1234,8 @@
           "700": "494782d9",
           "1500": "fac1d87e",
           "3000": "9d425e5b"
-        }
+        },
+        "svgHash": "2805e1b4"
       },
       "aias-evosmou": {
         "slug": "aias-evosmou",
@@ -1167,7 +1249,8 @@
           "700": "41b85ba3",
           "1500": "7619e834",
           "3000": "415c6cb2"
-        }
+        },
+        "svgHash": "bb1c0c35"
       },
       "rodos-fc": {
         "slug": "rodos-fc",
@@ -1181,7 +1264,8 @@
           "700": "0a90c5c9",
           "1500": "bd831011",
           "3000": "be77f697"
-        }
+        },
+        "svgHash": "0ef37776"
       },
       "agios-ierotheos": {
         "slug": "agios-ierotheos",
@@ -1195,7 +1279,8 @@
           "700": "6af871b8",
           "1500": "3b705671",
           "3000": "947034bd"
-        }
+        },
+        "svgHash": "3ac58f64"
       },
       "aps-patrai": {
         "slug": "aps-patrai",
@@ -1209,7 +1294,8 @@
           "700": "06e5744a",
           "1500": "86587463",
           "3000": "a75a7371"
-        }
+        },
+        "svgHash": "c078d396"
       },
       "asteras-vlachioti": {
         "slug": "asteras-vlachioti",
@@ -1223,7 +1309,8 @@
           "700": "ed7e80c2",
           "1500": "e32b4f6c",
           "3000": "dda4c6fa"
-        }
+        },
+        "svgHash": "6a9f1145"
       },
       "aspida-xanthi": {
         "slug": "aspida-xanthi",
@@ -1237,7 +1324,8 @@
           "700": "7aaaa923",
           "1500": "0c3b98c1",
           "3000": "4069aa8e"
-        }
+        },
+        "svgHash": "b7c52072"
       },
       "po-alexandroupolis": {
         "slug": "po-alexandroupolis",
@@ -1251,7 +1339,8 @@
           "700": "fb867fd9",
           "1500": "9fa2d834",
           "3000": "b10c44c0"
-        }
+        },
+        "svgHash": "14d3369c"
       },
       "kozani": {
         "slug": "kozani",
@@ -1265,7 +1354,8 @@
           "700": "85aeec34",
           "1500": "7c4f1aeb",
           "3000": "12135b13"
-        }
+        },
+        "svgHash": "e34fdf9a"
       },
       "kalloni": {
         "slug": "kalloni",
@@ -1279,7 +1369,8 @@
           "700": "c5f88c84",
           "1500": "3b53ba46",
           "3000": "4dd53789"
-        }
+        },
+        "svgHash": "05afa791"
       },
       "apollon-eretria": {
         "slug": "apollon-eretria",
@@ -1293,7 +1384,8 @@
           "700": "36276f20",
           "1500": "5b6c6780",
           "3000": "aa07c94e"
-        }
+        },
+        "svgHash": "7d4c40fb"
       },
       "ermis-zoniana": {
         "slug": "ermis-zoniana",
@@ -1307,7 +1399,8 @@
           "700": "8ff8aa1c",
           "1500": "f90fb601",
           "3000": "edbbf405"
-        }
+        },
+        "svgHash": "df11ef0d"
       },
       "thyella-patras": {
         "slug": "thyella-patras",
@@ -1321,7 +1414,8 @@
           "700": "9e0444e4",
           "1500": "09eacb5c",
           "3000": "337d1ae1"
-        }
+        },
+        "svgHash": "8de41fff"
       },
       "aias-gastounis": {
         "slug": "aias-gastounis",
@@ -1335,7 +1429,8 @@
           "700": "c7651aca",
           "1500": "69403f74",
           "3000": "42326eab"
-        }
+        },
+        "svgHash": "3cba58a4"
       },
       "ae-moschato": {
         "slug": "ae-moschato",
@@ -1349,7 +1444,8 @@
           "700": "ec88baef",
           "1500": "d6d460b4",
           "3000": "cff9a822"
-        }
+        },
+        "svgHash": "83ae97fd"
       },
       "opountios-martinou": {
         "slug": "opountios-martinou",
@@ -1363,7 +1459,8 @@
           "700": "6f859e9e",
           "1500": "d742ca73",
           "3000": "bb7e8ea0"
-        }
+        },
+        "svgHash": "6ac05f25"
       },
       "pangytheatikos": {
         "slug": "pangytheatikos",
@@ -1377,7 +1474,8 @@
           "700": "99981c54",
           "1500": "20d4f331",
           "3000": "08d2f357"
-        }
+        },
+        "svgHash": "bf2fc7c3"
       },
       "ao-nea-artaki": {
         "slug": "ao-nea-artaki",
@@ -1391,7 +1489,8 @@
           "700": "d10d2980",
           "1500": "7f7277f9",
           "3000": "b633d7b5"
-        }
+        },
+        "svgHash": "a058ffcb"
       },
       "amvrysseas-distomo": {
         "slug": "amvrysseas-distomo",
@@ -1405,7 +1504,8 @@
           "700": "4b64bb76",
           "1500": "2399a826",
           "3000": "5ac0fea6"
-        }
+        },
+        "svgHash": "6489e5ae"
       },
       "ao-giouchtas": {
         "slug": "ao-giouchtas",
@@ -1419,7 +1519,8 @@
           "700": "ff3d4ab0",
           "1500": "5c096c0e",
           "3000": "00329426"
-        }
+        },
+        "svgHash": "eaf154fb"
       },
       "ao-tilikratis-lefkada": {
         "slug": "ao-tilikratis-lefkada",
@@ -1433,7 +1534,8 @@
           "700": "9b8edbf5",
           "1500": "24cfb955",
           "3000": "57342087"
-        }
+        },
+        "svgHash": "e7a12db6"
       },
       "aps-zakynthos": {
         "slug": "aps-zakynthos",
@@ -1447,7 +1549,8 @@
           "700": "1c1b274b",
           "1500": "d3cb405a",
           "3000": "68ce5c8d"
-        }
+        },
+        "svgHash": "9108f588"
       },
       "ae-evosmou": {
         "slug": "ae-evosmou",
@@ -1461,7 +1564,8 @@
           "700": "92cd63ac",
           "1500": "e25293d0",
           "3000": "8056b129"
-        }
+        },
+        "svgHash": "0967ded5"
       },
       "keratsini": {
         "slug": "keratsini",
@@ -1475,7 +1579,8 @@
           "700": "91632ace",
           "1500": "7b31a019",
           "3000": "b05e1e7c"
-        }
+        },
+        "svgHash": "c7701db5"
       },
       "ao-chalkis": {
         "slug": "ao-chalkis",
@@ -1489,7 +1594,8 @@
           "700": "ff138a1b",
           "1500": "064892e1",
           "3000": "a55a2783"
-        }
+        },
+        "svgHash": "9a95b8c9"
       },
       "byzantio-kokkinochoma": {
         "slug": "byzantio-kokkinochoma",
@@ -1503,7 +1609,8 @@
           "700": "3fa92b0f",
           "1500": "7b38df2a",
           "3000": "a17f17ba"
-        }
+        },
+        "svgHash": "af727893"
       },
       "gs-patision": {
         "slug": "gs-patision",
@@ -1517,7 +1624,8 @@
           "700": "d344a7ac",
           "1500": "8329f02b",
           "3000": "0170e3ca"
-        }
+        },
+        "svgHash": "9aafadbc"
       },
       "panegialios": {
         "slug": "panegialios",
@@ -1531,7 +1639,8 @@
           "700": "a5a2eb2e",
           "1500": "1d8f8613",
           "3000": "4cd45229"
-        }
+        },
+        "svgHash": "80f153a3"
       },
       "souli-paramythia": {
         "slug": "souli-paramythia",
@@ -1545,7 +1654,8 @@
           "700": "f4b239f4",
           "1500": "05bbf35d",
           "3000": "a28e38c4"
-        }
+        },
+        "svgHash": "f0997509"
       },
       "ao-thiva": {
         "slug": "ao-thiva",
@@ -1559,7 +1669,8 @@
           "700": "4a11dc99",
           "1500": "0fe72ade",
           "3000": "e6240c47"
-        }
+        },
+        "svgHash": "ab9910e5"
       },
       "pamisos-messini": {
         "slug": "pamisos-messini",
@@ -1573,7 +1684,8 @@
           "700": "915b7152",
           "1500": "779687f7",
           "3000": "bf115db5"
-        }
+        },
+        "svgHash": "f4160e82"
       },
       "acharnaiikos": {
         "slug": "acharnaiikos",
@@ -1587,7 +1699,8 @@
           "700": "8a39dc47",
           "1500": "e6c5801b",
           "3000": "a5649672"
-        }
+        },
+        "svgHash": "86ecee16"
       },
       "thesprotos": {
         "slug": "thesprotos",
@@ -1601,7 +1714,8 @@
           "700": "866e7d96",
           "1500": "ebec2db9",
           "3000": "f03f0b17"
-        }
+        },
+        "svgHash": "adc3a8ea"
       },
       "aris-palaiochori": {
         "slug": "aris-palaiochori",
@@ -1615,7 +1729,8 @@
           "700": "73338629",
           "1500": "a20e7afd",
           "3000": "98464fb4"
-        }
+        },
+        "svgHash": "5eedd76f"
       },
       "elpida-tripolis": {
         "slug": "elpida-tripolis",
@@ -1629,7 +1744,8 @@
           "700": "a1fbf731",
           "1500": "d33d0cbc",
           "3000": "09a9b4ea"
-        }
+        },
+        "svgHash": "f34507f0"
       },
       "aek-tripolis": {
         "slug": "aek-tripolis",
@@ -1643,7 +1759,8 @@
           "700": "23b36725",
           "1500": "5838560b",
           "3000": "94696d0f"
-        }
+        },
+        "svgHash": "decc41aa"
       },
       "episkopi": {
         "slug": "episkopi",
@@ -1657,7 +1774,8 @@
           "700": "687ea4ac",
           "1500": "f1e917b8",
           "3000": "c604fcfc"
-        }
+        },
+        "svgHash": "8c39d05c"
       },
       "panthrakikos": {
         "slug": "panthrakikos",
@@ -1671,7 +1789,8 @@
           "700": "9399944e",
           "1500": "e3f3a2e4",
           "3000": "370fd5a3"
-        }
+        },
+        "svgHash": "3f01ebbd"
       },
       "doxa-drama": {
         "slug": "doxa-drama",
@@ -1685,7 +1804,8 @@
           "700": "a29d8419",
           "1500": "9e24b8d3",
           "3000": "c19b04ac"
-        }
+        },
+        "svgHash": "96998c81"
       },
       "almyros": {
         "slug": "almyros",
@@ -1699,7 +1819,8 @@
           "700": "e69a3db3",
           "1500": "790ab3aa",
           "3000": "f9f7eb81"
-        }
+        },
+        "svgHash": "16672eec"
       },
       "kastoria": {
         "slug": "kastoria",
@@ -1713,7 +1834,8 @@
           "700": "bff88d3c",
           "1500": "6cc4040f",
           "3000": "5744d829"
-        }
+        },
+        "svgHash": "559bc6d9"
       },
       "aer-afantou": {
         "slug": "aer-afantou",
@@ -1727,7 +1849,8 @@
           "700": "f53405f7",
           "1500": "cbf026c1",
           "3000": "d96be4b5"
-        }
+        },
+        "svgHash": "e0965ccb"
       },
       "orfeas-xanthi": {
         "slug": "orfeas-xanthi",
@@ -1741,7 +1864,8 @@
           "700": "a684557e",
           "1500": "7298c4b9",
           "3000": "ef0da124"
-        }
+        },
+        "svgHash": "dfbc8733"
       },
       "anagennisi-epanomi": {
         "slug": "anagennisi-epanomi",
@@ -1755,7 +1879,8 @@
           "700": "07986a28",
           "1500": "33162d37",
           "3000": "ef33603e"
-        }
+        },
+        "svgHash": "1c053b60"
       },
       "ao-trikala": {
         "slug": "ao-trikala",
@@ -1769,7 +1894,8 @@
           "700": "acc7f70d",
           "1500": "5b3367f4",
           "3000": "0dfad8f0"
-        }
+        },
+        "svgHash": "b9f31588"
       },
       "iraklis-thermaikou": {
         "slug": "iraklis-thermaikou",
@@ -1783,7 +1909,8 @@
           "700": "bf1ad6e0",
           "1500": "75f36f39",
           "3000": "cc277722"
-        }
+        },
+        "svgHash": "435236b7"
       },
       "fokikos": {
         "slug": "fokikos",
@@ -1797,7 +1924,8 @@
           "700": "7e706487",
           "1500": "0ecf1785",
           "3000": "4e71ac7e"
-        }
+        },
+        "svgHash": "5807e3ef"
       },
       "ilysiakos": {
         "slug": "ilysiakos",
@@ -1811,13 +1939,15 @@
           "700": "8e3b7aba",
           "1500": "f8012bcc",
           "3000": "658f3f00"
-        }
+        },
+        "svgHash": "0a6722ab"
       },
       "poseidon-nea-michaniona": {
         "slug": "poseidon-nea-michaniona",
         "name": "Poseidon Nea Michaniona",
         "hash": "5e990931",
-        "league": "super-league-1"
+        "league": "super-league-1",
+        "svgHash": "bfc0cb31"
       }
     }
   }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "new-zealand",
     "iso2": "NZ",
@@ -19,7 +19,8 @@
           "700": "0dab4821",
           "1500": "2ae8afa9",
           "3000": "a8bc9604"
-        }
+        },
+        "svgHash": "caa445aa"
       },
       "new-zealand-national-team": {
         "slug": "new-zealand-national-team",
@@ -32,7 +33,8 @@
           "700": "9c5d5412",
           "1500": "8d95187f",
           "3000": "ce579240"
-        }
+        },
+        "svgHash": "b459ddae"
       }
     },
     "clubs": {
@@ -48,7 +50,8 @@
           "700": "f9a3d7b2",
           "1500": "51abbbb0",
           "3000": "7f5c09ed"
-        }
+        },
+        "svgHash": "998482aa"
       },
       "auckland-city-fc": {
         "slug": "auckland-city-fc",
@@ -62,7 +65,8 @@
           "700": "ce0bf486",
           "1500": "1bdf2b02",
           "3000": "0926aa20"
-        }
+        },
+        "svgHash": "e7bd04ba"
       },
       "miramar-rangers": {
         "slug": "miramar-rangers",
@@ -76,7 +80,8 @@
           "700": "c930e9b7",
           "1500": "2a77bdcf",
           "3000": "d218a5e6"
-        }
+        },
+        "svgHash": "089397c1"
       },
       "western-springs-afc": {
         "slug": "western-springs-afc",
@@ -90,7 +95,8 @@
           "700": "a0cd1d32",
           "1500": "53f76fda",
           "3000": "8da2e927"
-        }
+        },
+        "svgHash": "7b75d0b0"
       },
       "birkenhead-united": {
         "slug": "birkenhead-united",
@@ -104,7 +110,8 @@
           "700": "8825e449",
           "1500": "c07a5ee3",
           "3000": "6f0b0a0a"
-        }
+        },
+        "svgHash": "d81f4cf9"
       },
       "christchurch-united": {
         "slug": "christchurch-united",
@@ -118,7 +125,8 @@
           "700": "ca76d657",
           "1500": "139500fc",
           "3000": "10fd1832"
-        }
+        },
+        "svgHash": "1a3de4e9"
       },
       "western-suburbs-fc": {
         "slug": "western-suburbs-fc",
@@ -132,7 +140,8 @@
           "700": "aedf19b2",
           "1500": "3049169e",
           "3000": "efb46c57"
-        }
+        },
+        "svgHash": "a5d818a1"
       },
       "auckland-united-fc": {
         "slug": "auckland-united-fc",
@@ -146,7 +155,8 @@
           "700": "bd1eba95",
           "1500": "8e140364",
           "3000": "ecdad993"
-        }
+        },
+        "svgHash": "05de118a"
       },
       "coastal-spirit": {
         "slug": "coastal-spirit",
@@ -160,7 +170,8 @@
           "700": "7e5f2755",
           "1500": "c3ea6886",
           "3000": "c6648e04"
-        }
+        },
+        "svgHash": "1559315d"
       },
       "auckland-fc": {
         "slug": "auckland-fc",
@@ -174,7 +185,8 @@
           "700": "865643af",
           "1500": "d1ba9798",
           "3000": "7e1d2fad"
-        }
+        },
+        "svgHash": "54273411"
       },
       "wellington-phoenix": {
         "slug": "wellington-phoenix",
@@ -188,7 +200,8 @@
           "700": "7cef0f9f",
           "1500": "777f1c2b",
           "3000": "c0134e9a"
-        }
+        },
+        "svgHash": "7690f48d"
       }
     }
   }

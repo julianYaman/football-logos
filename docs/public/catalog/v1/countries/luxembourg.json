@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "luxembourg",
     "iso2": "LU",
@@ -19,7 +19,8 @@
           "700": "30daed58",
           "1500": "ca2703c4",
           "3000": "65715d66"
-        }
+        },
+        "svgHash": "454e4da9"
       }
     },
     "clubs": {
@@ -27,109 +28,127 @@
         "slug": "avenir",
         "name": "Avenir",
         "hash": "c8d67543",
-        "league": ""
+        "league": "",
+        "svgHash": "be649a0b"
       },
       "diddeleng": {
         "slug": "diddeleng",
         "name": "Diddeleng",
         "hash": "6564e5ee",
-        "league": ""
+        "league": "",
+        "svgHash": "48d5d04d"
       },
       "differdange": {
         "slug": "differdange",
         "name": "Differdange",
         "hash": "e17e924c",
-        "league": ""
+        "league": "",
+        "svgHash": "65c49ca4"
       },
       "etzella": {
         "slug": "etzella",
         "name": "Etzella",
         "hash": "7ef70967",
-        "league": ""
+        "league": "",
+        "svgHash": "660a5ef3"
       },
       "fola": {
         "slug": "fola",
         "name": "Fola",
         "hash": "e21d21af",
-        "league": ""
+        "league": "",
+        "svgHash": "54b5f224"
       },
       "grevenmacher": {
         "slug": "grevenmacher",
         "name": "Grevenmacher",
         "hash": "f18d79d7",
-        "league": ""
+        "league": "",
+        "svgHash": "ec841630"
       },
       "hamm-benfica": {
         "slug": "hamm-benfica",
         "name": "Hamm Benfica",
         "hash": "66d822c7",
-        "league": ""
+        "league": "",
+        "svgHash": "7380ad4a"
       },
       "hostert": {
         "slug": "hostert",
         "name": "Hostert",
         "hash": "12a28555",
-        "league": ""
+        "league": "",
+        "svgHash": "c01531cd"
       },
       "jeunesse-esch": {
         "slug": "jeunesse-esch",
         "name": "Jeunesse Esch",
         "hash": "ce364bb6",
-        "league": ""
+        "league": "",
+        "svgHash": "0530dba0"
       },
       "kaerjeng": {
         "slug": "kaerjeng",
         "name": "Käerjéng",
         "hash": "a4da4849",
-        "league": ""
+        "league": "",
+        "svgHash": "b4eb9fe8"
       },
       "mondercange": {
         "slug": "mondercange",
         "name": "Mondercange",
         "hash": "50c599b7",
-        "league": ""
+        "league": "",
+        "svgHash": "828769a3"
       },
       "progres": {
         "slug": "progres",
         "name": "Progrès",
         "hash": "868b7e8c",
-        "league": ""
+        "league": "",
+        "svgHash": "da294190"
       },
       "racing-union": {
         "slug": "racing-union",
         "name": "Racing Union",
         "hash": "ae563fd5",
-        "league": ""
+        "league": "",
+        "svgHash": "99f5fb3d"
       },
       "rosport": {
         "slug": "rosport",
         "name": "Rosport",
         "hash": "6ec2758c",
-        "league": ""
+        "league": "",
+        "svgHash": "df8501ee"
       },
       "rumelange": {
         "slug": "rumelange",
         "name": "Rumelange",
         "hash": "671c3b88",
-        "league": ""
+        "league": "",
+        "svgHash": "c6205f28"
       },
       "swift-hesper": {
         "slug": "swift-hesper",
         "name": "Swift Hesper",
         "hash": "e08f7090",
-        "league": ""
+        "league": "",
+        "svgHash": "2ee0f7b5"
       },
       "una-strassen": {
         "slug": "una-strassen",
         "name": "UNA Strassen",
         "hash": "e9f4290f",
-        "league": ""
+        "league": "",
+        "svgHash": "bd6377b6"
       },
       "union-titus": {
         "slug": "union-titus",
         "name": "Union Titus",
         "hash": "84709005",
-        "league": ""
+        "league": "",
+        "svgHash": "6d4124ab"
       },
       "fc-erpeldange-72": {
         "slug": "fc-erpeldange-72",
@@ -143,7 +162,8 @@
           "700": "24ebadd6",
           "1500": "735e5886",
           "3000": "a46b28ae"
-        }
+        },
+        "svgHash": "bae4e75a"
       },
       "fc-koeppchen-wormeldange": {
         "slug": "fc-koeppchen-wormeldange",
@@ -157,7 +177,8 @@
           "700": "dd0cfb21",
           "1500": "3534a8e0",
           "3000": "7c81e673"
-        }
+        },
+        "svgHash": "efdc745a"
       },
       "fc-schifflange-95": {
         "slug": "fc-schifflange-95",
@@ -171,7 +192,8 @@
           "700": "38cfb413",
           "1500": "a500aea7",
           "3000": "2dcd6f59"
-        }
+        },
+        "svgHash": "a369bf95"
       },
       "sc-bettembourg": {
         "slug": "sc-bettembourg",
@@ -185,7 +207,8 @@
           "700": "d6bce1be",
           "1500": "ae057700",
           "3000": "b3a46942"
-        }
+        },
+        "svgHash": "857ba337"
       },
       "fc-alisontia-steinsel": {
         "slug": "fc-alisontia-steinsel",
@@ -199,7 +222,8 @@
           "700": "2c6f9658",
           "1500": "e835d105",
           "3000": "1c5107fe"
-        }
+        },
+        "svgHash": "f562b24e"
       }
     }
   }

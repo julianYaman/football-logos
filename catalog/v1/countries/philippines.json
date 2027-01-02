@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "philippines",
     "iso2": "PH",
@@ -19,7 +19,8 @@
           "700": "7dcf71a6",
           "1500": "e7da1228",
           "3000": "844430ef"
-        }
+        },
+        "svgHash": "2d3e6bae"
       },
       "philippines-football-league": {
         "slug": "philippines-football-league",
@@ -32,7 +33,8 @@
           "700": "40fc9031",
           "1500": "24f6f172",
           "3000": "075f4a1b"
-        }
+        },
+        "svgHash": "764b6387"
       }
     },
     "clubs": {
@@ -48,7 +50,8 @@
           "700": "4b60c1d1",
           "1500": "de2de413",
           "3000": "da1a1320"
-        }
+        },
+        "svgHash": "d053af72"
       },
       "manila-digger": {
         "slug": "manila-digger",
@@ -62,7 +65,8 @@
           "700": "ffd58f90",
           "1500": "856425ae",
           "3000": "e8640752"
-        }
+        },
+        "svgHash": "34b3e771"
       },
       "kaya-iloilo": {
         "slug": "kaya-iloilo",
@@ -76,7 +80,8 @@
           "700": "3da521f2",
           "1500": "6490371e",
           "3000": "8edcb43f"
-        }
+        },
+        "svgHash": "5f92048d"
       },
       "stallion-laguna": {
         "slug": "stallion-laguna",
@@ -90,7 +95,8 @@
           "700": "9da48387",
           "1500": "60c5b0bd",
           "3000": "906e39d1"
-        }
+        },
+        "svgHash": "28f2af10"
       },
       "dynamic-herb-cebu": {
         "slug": "dynamic-herb-cebu",
@@ -104,7 +110,8 @@
           "700": "5ae7cd58",
           "1500": "8823efd4",
           "3000": "17c1f3fb"
-        }
+        },
+        "svgHash": "ff78332b"
       },
       "philippine-army": {
         "slug": "philippine-army",
@@ -118,7 +125,8 @@
           "700": "e828adf0",
           "1500": "1d97e96c",
           "3000": "37a3bbc5"
-        }
+        },
+        "svgHash": "bd31f0cf"
       }
     }
   }

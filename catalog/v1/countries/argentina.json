@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T15:01:43.368Z",
   "country": {
     "slug": "argentina",
     "iso2": "AR",
@@ -19,7 +19,8 @@
           "700": "57664552",
           "1500": "818d8b2e",
           "3000": "5c3c0164"
-        }
+        },
+        "svgHash": "31ea2b8d"
       },
       "primera-nacional": {
         "slug": "primera-nacional",
@@ -32,7 +33,8 @@
           "700": "b9471424",
           "1500": "5ff4a9c9",
           "3000": "5cb18f50"
-        }
+        },
+        "svgHash": "b413c55a"
       },
       "primera-b-metropolitana": {
         "slug": "primera-b-metropolitana",
@@ -45,7 +47,8 @@
           "700": "bee87767",
           "1500": "f7d0c282",
           "3000": "ab4d302c"
-        }
+        },
+        "svgHash": "9e692f27"
       },
       "primera-c-metropolitana": {
         "slug": "primera-c-metropolitana",
@@ -58,7 +61,8 @@
           "700": "351bdb38",
           "1500": "ad80549d",
           "3000": "7b5b96aa"
-        }
+        },
+        "svgHash": "6e3b4be5"
       },
       "argentina-national-team": {
         "slug": "argentina-national-team",
@@ -71,7 +75,8 @@
           "700": "83b3320e",
           "1500": "25139a90",
           "3000": "c9f85c9b"
-        }
+        },
+        "svgHash": "8df10ce7"
       }
     },
     "clubs": {
@@ -87,7 +92,8 @@
           "700": "ec2d204f",
           "1500": "9bfcd526",
           "3000": "1eab7a8d"
-        }
+        },
+        "svgHash": "e96643fc"
       },
       "argeninos-juniors": {
         "slug": "argeninos-juniors",
@@ -99,13 +105,15 @@
         "slug": "atletico-tucuman",
         "name": "Atlético Tucumán",
         "hash": "10ddf6b8",
-        "league": "argentina-primera-division"
+        "league": "argentina-primera-division",
+        "svgHash": "94eee7a3"
       },
       "banfield": {
         "slug": "banfield",
         "name": "Banfield",
         "hash": "b34d0f03",
-        "league": "argentina-primera-division"
+        "league": "argentina-primera-division",
+        "svgHash": "c6707de3"
       },
       "barracas-central": {
         "slug": "barracas-central",
@@ -119,7 +127,8 @@
           "700": "6d046145",
           "1500": "9d7e023c",
           "3000": "b4ec1f2d"
-        }
+        },
+        "svgHash": "db072b5d"
       },
       "belgrano": {
         "slug": "belgrano",
@@ -133,7 +142,8 @@
           "700": "1b7471ec",
           "1500": "c36ced57",
           "3000": "906751d6"
-        }
+        },
+        "svgHash": "5da6f982"
       },
       "boca-juniors": {
         "slug": "boca-juniors",
@@ -147,7 +157,8 @@
           "700": "71c098ad",
           "1500": "009a4e59",
           "3000": "9dd602e2"
-        }
+        },
+        "svgHash": "e46cf587"
       },
       "ca-huracan": {
         "slug": "ca-huracan",
@@ -161,13 +172,15 @@
           "700": "34fc6926",
           "1500": "7f8adc63",
           "3000": "cb0db98a"
-        }
+        },
+        "svgHash": "8f4adde5"
       },
       "central-cordoba": {
         "slug": "central-cordoba",
         "name": "Central Córdoba",
         "hash": "2ebcc2c9",
-        "league": "argentina-primera-division"
+        "league": "argentina-primera-division",
+        "svgHash": "9333e54f"
       },
       "club-atletico-platanense": {
         "slug": "club-atletico-platanense",
@@ -179,7 +192,8 @@
         "slug": "defensa-y-justicia",
         "name": "Defensa y Justicia",
         "hash": "1a8311a2",
-        "league": "argentina-primera-division"
+        "league": "argentina-primera-division",
+        "svgHash": "288e1a47"
       },
       "deportivo-riestra": {
         "slug": "deportivo-riestra",
@@ -193,7 +207,8 @@
           "700": "8184a001",
           "1500": "786a553f",
           "3000": "4713e1fe"
-        }
+        },
+        "svgHash": "6b91add0"
       },
       "estudiantes-de-la-plata": {
         "slug": "estudiantes-de-la-plata",
@@ -207,7 +222,8 @@
           "700": "b5d59477",
           "1500": "092833b5",
           "3000": "e44d1b29"
-        }
+        },
+        "svgHash": "e38ce675"
       },
       "gimnasia-lp": {
         "slug": "gimnasia-lp",
@@ -221,19 +237,22 @@
           "700": "0b23882a",
           "1500": "c1fce3cb",
           "3000": "10ad4e14"
-        }
+        },
+        "svgHash": "e7ba72f2"
       },
       "independiente": {
         "slug": "independiente",
         "name": "Independiente",
         "hash": "fd959dab",
-        "league": "argentina-primera-division"
+        "league": "argentina-primera-division",
+        "svgHash": "3d31c752"
       },
       "independiente-rivadavia": {
         "slug": "independiente-rivadavia",
         "name": "Independiente Rivadavia",
         "hash": "55b639a5",
-        "league": "argentina-primera-division"
+        "league": "argentina-primera-division",
+        "svgHash": "2d918eb0"
       },
       "instituto-cordoba": {
         "slug": "instituto-cordoba",
@@ -247,13 +266,15 @@
           "700": "2eae5d0a",
           "1500": "6dcde9f2",
           "3000": "bd78d2f7"
-        }
+        },
+        "svgHash": "5abf6816"
       },
       "lanus": {
         "slug": "lanus",
         "name": "Lanús",
         "hash": "479fce96",
-        "league": "argentina-primera-division"
+        "league": "argentina-primera-division",
+        "svgHash": "9cbee9ac"
       },
       "newells-old-boys": {
         "slug": "newells-old-boys",
@@ -267,7 +288,8 @@
           "700": "00b4b79c",
           "1500": "44715cf2",
           "3000": "283d4626"
-        }
+        },
+        "svgHash": "7819f1d2"
       },
       "racing-club": {
         "slug": "racing-club",
@@ -281,7 +303,8 @@
           "700": "7c146807",
           "1500": "2e7a0fc0",
           "3000": "c3958527"
-        }
+        },
+        "svgHash": "31decd39"
       },
       "river-plate": {
         "slug": "river-plate",
@@ -295,19 +318,22 @@
           "700": "ba9a37c8",
           "1500": "1ac01d84",
           "3000": "0ed57391"
-        }
+        },
+        "svgHash": "af31279a"
       },
       "rosario-central": {
         "slug": "rosario-central",
         "name": "Rosario Central",
         "hash": "028c4599",
-        "league": "argentina-primera-division"
+        "league": "argentina-primera-division",
+        "svgHash": "6449dead"
       },
       "san-lorenzo-de-almagro": {
         "slug": "san-lorenzo-de-almagro",
         "name": "San Lorenzo de Almagro",
         "hash": "55e6a0bf",
-        "league": "argentina-primera-division"
+        "league": "argentina-primera-division",
+        "svgHash": "b7d5efef"
       },
       "sarmiento": {
         "slug": "sarmiento",
@@ -321,13 +347,15 @@
           "700": "3e505467",
           "1500": "3077050e",
           "3000": "0ab37983"
-        }
+        },
+        "svgHash": "62a20fc5"
       },
       "talleres": {
         "slug": "talleres",
         "name": "Talleres",
         "hash": "d1c887d7",
-        "league": "argentina-primera-division"
+        "league": "argentina-primera-division",
+        "svgHash": "9f1dc0b9"
       },
       "tigre": {
         "slug": "tigre",
@@ -341,7 +369,8 @@
           "700": "3cccc383",
           "1500": "f0a44434",
           "3000": "73ba4671"
-        }
+        },
+        "svgHash": "d3e48929"
       },
       "union": {
         "slug": "union",
@@ -355,7 +384,8 @@
           "700": "53ad0565",
           "1500": "0d305081",
           "3000": "530ab6ed"
-        }
+        },
+        "svgHash": "df531379"
       },
       "velez-sarsfield": {
         "slug": "velez-sarsfield",
@@ -369,7 +399,8 @@
           "700": "482ffd0c",
           "1500": "15cda916",
           "3000": "69232606"
-        }
+        },
+        "svgHash": "6f5b96e8"
       },
       "gimnasia-y-esgrima": {
         "slug": "gimnasia-y-esgrima",
@@ -383,7 +414,8 @@
           "700": "6c6e9a70",
           "1500": "8e17789e",
           "3000": "0743ad4a"
-        }
+        },
+        "svgHash": "c2fa9f52"
       },
       "estudiantes-de-rio-cuarto": {
         "slug": "estudiantes-de-rio-cuarto",
@@ -397,7 +429,8 @@
           "700": "060a70e4",
           "1500": "03ea8729",
           "3000": "35e227e6"
-        }
+        },
+        "svgHash": "fc953664"
       },
       "almagro": {
         "slug": "almagro",
@@ -411,7 +444,8 @@
           "700": "c816c28f",
           "1500": "60edc3b7",
           "3000": "7b4e5f22"
-        }
+        },
+        "svgHash": "e55d9bd4"
       },
       "alvarado": {
         "slug": "alvarado",
@@ -425,7 +459,8 @@
           "700": "de738eb5",
           "1500": "c3e4f62c",
           "3000": "303b22e4"
-        }
+        },
+        "svgHash": "f76a2161"
       },
       "arsenal-de-sarandi": {
         "slug": "arsenal-de-sarandi",
@@ -439,7 +474,8 @@
           "700": "5789fffc",
           "1500": "85b6ee7a",
           "3000": "6bfe8b79"
-        }
+        },
+        "svgHash": "baa64a5f"
       },
       "all-boys": {
         "slug": "all-boys",
@@ -453,13 +489,15 @@
           "700": "6ce98391",
           "1500": "ba9074bf",
           "3000": "e0c3e27c"
-        }
+        },
+        "svgHash": "33f92dcb"
       },
       "atletico-atlanta": {
         "slug": "atletico-atlanta",
         "name": "Atlético Atlanta",
         "hash": "92f4aacb",
-        "league": "primera-nacional"
+        "league": "primera-nacional",
+        "svgHash": "1dc191b0"
       },
       "colegiales": {
         "slug": "colegiales",
@@ -473,19 +511,22 @@
           "700": "43d5df81",
           "1500": "79c039a3",
           "3000": "19a5e9ab"
-        }
+        },
+        "svgHash": "1af54261"
       },
       "deportivo-madryn": {
         "slug": "deportivo-madryn",
         "name": "Deportivo Madryn",
         "hash": "30c14e40",
-        "league": "primera-nacional"
+        "league": "primera-nacional",
+        "svgHash": "6feb67e0"
       },
       "deportivo-maipu": {
         "slug": "deportivo-maipu",
         "name": "Deportivo Maipú",
         "hash": "21fa1e4a",
-        "league": "primera-nacional"
+        "league": "primera-nacional",
+        "svgHash": "024fd88c"
       },
       "ferro-carril-oeste": {
         "slug": "ferro-carril-oeste",
@@ -499,13 +540,15 @@
           "700": "5edc1cc7",
           "1500": "8a605879",
           "3000": "ed12374c"
-        }
+        },
+        "svgHash": "04d86846"
       },
       "gimnasia-y-tiro": {
         "slug": "gimnasia-y-tiro",
         "name": "Gimnasia y Tiro",
         "hash": "ba950f5e",
-        "league": "primera-nacional"
+        "league": "primera-nacional",
+        "svgHash": "9f44e0f9"
       },
       "guemes": {
         "slug": "guemes",
@@ -519,7 +562,8 @@
           "700": "4d009013",
           "1500": "1651e4c6",
           "3000": "96104173"
-        }
+        },
+        "svgHash": "3a9eeaec"
       },
       "los-andes": {
         "slug": "los-andes",
@@ -533,7 +577,8 @@
           "700": "4c8f02b9",
           "1500": "d77697f1",
           "3000": "cff3b152"
-        }
+        },
+        "svgHash": "39984281"
       },
       "patronato": {
         "slug": "patronato",
@@ -547,7 +592,8 @@
           "700": "7edebb4b",
           "1500": "f88444ef",
           "3000": "9f7bcbfd"
-        }
+        },
+        "svgHash": "b6bac239"
       },
       "quilmes": {
         "slug": "quilmes",
@@ -561,7 +607,8 @@
           "700": "a1d3db26",
           "1500": "7dbb0ee1",
           "3000": "611229b0"
-        }
+        },
+        "svgHash": "464e9fc2"
       },
       "racing": {
         "slug": "racing",
@@ -575,7 +622,8 @@
           "700": "616f09fb",
           "1500": "4d26e175",
           "3000": "895a88ca"
-        }
+        },
+        "svgHash": "432fffc1"
       },
       "san-martin-tucuman": {
         "slug": "san-martin-tucuman",
@@ -589,7 +637,8 @@
           "700": "940ff219",
           "1500": "f7ce7a1a",
           "3000": "b200895a"
-        }
+        },
+        "svgHash": "0f781c11"
       },
       "san-miguel": {
         "slug": "san-miguel",
@@ -603,13 +652,15 @@
           "700": "945fe70d",
           "1500": "ff5b1eb9",
           "3000": "51267f56"
-        }
+        },
+        "svgHash": "25241a8b"
       },
       "tristan-suarez": {
         "slug": "tristan-suarez",
         "name": "Tristán Suárez",
         "hash": "e5100087",
-        "league": "primera-nacional"
+        "league": "primera-nacional",
+        "svgHash": "7291fdfe"
       },
       "estudiantes-de-buenos-aires": {
         "slug": "estudiantes-de-buenos-aires",
@@ -623,7 +674,8 @@
           "700": "93c3a4d6",
           "1500": "87332c2d",
           "3000": "48201e8d"
-        }
+        },
+        "svgHash": "6f1824a7"
       },
       "deportivo-moron": {
         "slug": "deportivo-moron",
@@ -637,7 +689,8 @@
           "700": "8a27e964",
           "1500": "b0971ec0",
           "3000": "e388849c"
-        }
+        },
+        "svgHash": "91a2f890"
       },
       "gimnasia-de-jujuy": {
         "slug": "gimnasia-de-jujuy",
@@ -651,13 +704,15 @@
           "700": "42eb085b",
           "1500": "b81e2eda",
           "3000": "9dbf1d71"
-        }
+        },
+        "svgHash": "38178fa4"
       },
       "temperley": {
         "slug": "temperley",
         "name": "Club Atlético Temperley",
         "hash": "dae6515f",
-        "league": "primera-nacional"
+        "league": "primera-nacional",
+        "svgHash": "a4c8bf0f"
       },
       "agropecuario-argentino": {
         "slug": "agropecuario-argentino",
@@ -671,7 +726,8 @@
           "700": "87e29aba",
           "1500": "ab79be12",
           "3000": "09b764ea"
-        }
+        },
+        "svgHash": "6537b7a0"
       },
       "chaco-for-ever": {
         "slug": "chaco-for-ever",
@@ -685,7 +741,8 @@
           "700": "9d4330f9",
           "1500": "22550fd8",
           "3000": "007b6d1c"
-        }
+        },
+        "svgHash": "1609b3bd"
       },
       "chacarita-juniors": {
         "slug": "chacarita-juniors",
@@ -699,7 +756,8 @@
           "700": "05be721d",
           "1500": "9dc803fa",
           "3000": "e569ff73"
-        }
+        },
+        "svgHash": "7d09260a"
       },
       "defensores-de-belgrano": {
         "slug": "defensores-de-belgrano",
@@ -713,7 +771,8 @@
           "700": "79ae3bb2",
           "1500": "47898da5",
           "3000": "749cff96"
-        }
+        },
+        "svgHash": "1bc69e7a"
       },
       "nueva-chicago": {
         "slug": "nueva-chicago",
@@ -727,7 +786,8 @@
           "700": "107946dd",
           "1500": "0079f787",
           "3000": "b207af5d"
-        }
+        },
+        "svgHash": "bbeae820"
       },
       "san-telmo": {
         "slug": "san-telmo",
@@ -741,7 +801,8 @@
           "700": "f5e756da",
           "1500": "8dbec638",
           "3000": "e58641f6"
-        }
+        },
+        "svgHash": "9422efc4"
       },
       "mitre-santiago-del-estero": {
         "slug": "mitre-santiago-del-estero",
@@ -755,7 +816,8 @@
           "700": "62b645f6",
           "1500": "32a26f88",
           "3000": "62a833ef"
-        }
+        },
+        "svgHash": "93053d88"
       },
       "almirante-brown": {
         "slug": "almirante-brown",
@@ -769,7 +831,8 @@
           "700": "0d40e3db",
           "1500": "0e146151",
           "3000": "93435a26"
-        }
+        },
+        "svgHash": "e98c957e"
       },
       "central-norte": {
         "slug": "central-norte",
@@ -783,7 +846,8 @@
           "700": "ffa72cd1",
           "1500": "657f3120",
           "3000": "5c197a9c"
-        }
+        },
+        "svgHash": "04c67c5c"
       },
       "colon-santa-fe": {
         "slug": "colon-santa-fe",
@@ -797,7 +861,8 @@
           "700": "b70927bf",
           "1500": "b98a837d",
           "3000": "8e3cfc2d"
-        }
+        },
+        "svgHash": "ddb1e933"
       },
       "talleres-remedios-de-escalada": {
         "slug": "talleres-remedios-de-escalada",
@@ -811,7 +876,8 @@
           "700": "4d99fb48",
           "1500": "51dea70d",
           "3000": "38a74933"
-        }
+        },
+        "svgHash": "8b015737"
       },
       "defensores-unidos": {
         "slug": "defensores-unidos",
@@ -825,7 +891,8 @@
           "700": "6d63ac2c",
           "1500": "63d22ad9",
           "3000": "c3ac0b19"
-        }
+        },
+        "svgHash": "dc872ac3"
       },
       "deportivo-merlo": {
         "slug": "deportivo-merlo",
@@ -839,7 +906,8 @@
           "700": "9198afc2",
           "1500": "5f873736",
           "3000": "bbb4549d"
-        }
+        },
+        "svgHash": "887b72c4"
       },
       "excursionistas": {
         "slug": "excursionistas",
@@ -853,7 +921,8 @@
           "700": "3eb89fbe",
           "1500": "065da07b",
           "3000": "f1c15ffa"
-        }
+        },
+        "svgHash": "9b279827"
       },
       "villa-dalmine": {
         "slug": "villa-dalmine",
@@ -867,7 +936,8 @@
           "700": "47322279",
           "1500": "98bcb549",
           "3000": "076c0fd7"
-        }
+        },
+        "svgHash": "d082d224"
       },
       "villa-san-carlos": {
         "slug": "villa-san-carlos",
@@ -881,7 +951,8 @@
           "700": "56ade182",
           "1500": "d29e8d28",
           "3000": "debc4846"
-        }
+        },
+        "svgHash": "0b79c906"
       },
       "brown-de-adrogue": {
         "slug": "brown-de-adrogue",
@@ -895,7 +966,8 @@
           "700": "3123ae04",
           "1500": "c611d934",
           "3000": "dcfdf949"
-        }
+        },
+        "svgHash": "7d05e9d3"
       },
       "deportivo-camioneros": {
         "slug": "deportivo-camioneros",
@@ -909,7 +981,8 @@
           "700": "b53891b2",
           "1500": "886f317a",
           "3000": "7ed28195"
-        }
+        },
+        "svgHash": "b2117a37"
       },
       "sportivo-italiano": {
         "slug": "sportivo-italiano",
@@ -923,7 +996,8 @@
           "700": "d2c125e6",
           "1500": "b4b83afc",
           "3000": "19cf98a3"
-        }
+        },
+        "svgHash": "e97fe8c1"
       },
       "real-pilar": {
         "slug": "real-pilar",
@@ -937,7 +1011,8 @@
           "700": "08e98fdf",
           "1500": "957be604",
           "3000": "4e068888"
-        }
+        },
+        "svgHash": "65839d77"
       },
       "comunicaciones": {
         "slug": "comunicaciones",
@@ -951,7 +1026,8 @@
           "700": "821dd43c",
           "1500": "253dafe2",
           "3000": "fcfd7fc0"
-        }
+        },
+        "svgHash": "9adc112a"
       },
       "deportivo-armenio": {
         "slug": "deportivo-armenio",
@@ -965,7 +1041,8 @@
           "700": "fa4ce184",
           "1500": "ffee98f3",
           "3000": "b9aba06a"
-        }
+        },
+        "svgHash": "7c11954b"
       },
       "deportivo-laferrere": {
         "slug": "deportivo-laferrere",
@@ -979,7 +1056,8 @@
           "700": "da0d42b9",
           "1500": "8f1b2ccb",
           "3000": "dd016e5f"
-        }
+        },
+        "svgHash": "0fd33487"
       },
       "dock-sud": {
         "slug": "dock-sud",
@@ -993,7 +1071,8 @@
           "700": "d00dd69e",
           "1500": "615b7989",
           "3000": "5113894c"
-        }
+        },
+        "svgHash": "b40406ee"
       },
       "argentino-de-merlo": {
         "slug": "argentino-de-merlo",
@@ -1007,7 +1086,8 @@
           "700": "401d173a",
           "1500": "0c53efa4",
           "3000": "aaff0e5e"
-        }
+        },
+        "svgHash": "b66047dc"
       },
       "san-martin-de-burzaco": {
         "slug": "san-martin-de-burzaco",
@@ -1021,7 +1101,8 @@
           "700": "26988131",
           "1500": "89996472",
           "3000": "580e5087"
-        }
+        },
+        "svgHash": "ab430c30"
       },
       "argentino-de-quilmes": {
         "slug": "argentino-de-quilmes",
@@ -1035,7 +1116,8 @@
           "700": "f0b29c9c",
           "1500": "7e9df88b",
           "3000": "0800974b"
-        }
+        },
+        "svgHash": "67cdb1a2"
       },
       "liniers": {
         "slug": "liniers",
@@ -1049,7 +1131,8 @@
           "700": "9899bdbe",
           "1500": "63ae16ce",
           "3000": "67d8d313"
-        }
+        },
+        "svgHash": "eee24bed"
       },
       "flandria": {
         "slug": "flandria",
@@ -1063,7 +1146,8 @@
           "700": "65f3e577",
           "1500": "5900d73a",
           "3000": "0844489c"
-        }
+        },
+        "svgHash": "1bd6c79a"
       },
       "uai-urquiza": {
         "slug": "uai-urquiza",
@@ -1077,7 +1161,8 @@
           "700": "3e50758d",
           "1500": "b66c7c98",
           "3000": "e064ddde"
-        }
+        },
+        "svgHash": "cf132f70"
       },
       "ituzaingo": {
         "slug": "ituzaingo",
@@ -1091,7 +1176,8 @@
           "700": "37861bfe",
           "1500": "b77a8a20",
           "3000": "4efd908b"
-        }
+        },
+        "svgHash": "c900ad1c"
       },
       "sacachispas": {
         "slug": "sacachispas",
@@ -1105,7 +1191,8 @@
           "700": "6e1827f9",
           "1500": "6b24c679",
           "3000": "c39a75d1"
-        }
+        },
+        "svgHash": "7688ed32"
       },
       "canuelas": {
         "slug": "canuelas",
@@ -1119,7 +1206,8 @@
           "700": "b7f2b639",
           "1500": "f9aa8006",
           "3000": "ef339bd6"
-        }
+        },
+        "svgHash": "04a29929"
       },
       "central-cordoba-rosario": {
         "slug": "central-cordoba-rosario",
@@ -1133,7 +1221,8 @@
           "700": "4f890669",
           "1500": "ce8acdcc",
           "3000": "00039c1e"
-        }
+        },
+        "svgHash": "1e8aabe7"
       },
       "lujan": {
         "slug": "lujan",
@@ -1147,7 +1236,8 @@
           "700": "9a48a775",
           "1500": "ae9edcbe",
           "3000": "44863095"
-        }
+        },
+        "svgHash": "982b43f7"
       },
       "deportivo-espanol": {
         "slug": "deportivo-espanol",
@@ -1161,7 +1251,8 @@
           "700": "6dc1685e",
           "1500": "17b177a4",
           "3000": "5eb5c927"
-        }
+        },
+        "svgHash": "567060ea"
       },
       "berazategui": {
         "slug": "berazategui",
@@ -1175,7 +1266,8 @@
           "700": "2c07e907",
           "1500": "a729e874",
           "3000": "e13b57aa"
-        }
+        },
+        "svgHash": "b6c79a58"
       },
       "lugano": {
         "slug": "lugano",
@@ -1189,7 +1281,8 @@
           "700": "38209298",
           "1500": "8e80ef34",
           "3000": "b8ff873f"
-        }
+        },
+        "svgHash": "20f2252e"
       },
       "centro-espanol": {
         "slug": "centro-espanol",
@@ -1203,7 +1296,8 @@
           "700": "858d56e5",
           "1500": "abf92510",
           "3000": "f8c1efc4"
-        }
+        },
+        "svgHash": "a820a3ec"
       },
       "estrella-del-sur": {
         "slug": "estrella-del-sur",
@@ -1217,7 +1311,8 @@
           "700": "8898dcd3",
           "1500": "a4eacb6b",
           "3000": "c3d32297"
-        }
+        },
+        "svgHash": "ec99ca10"
       },
       "juventud-unida-san-miguel": {
         "slug": "juventud-unida-san-miguel",
@@ -1231,7 +1326,8 @@
           "700": "43c057bf",
           "1500": "1dbd97a2",
           "3000": "e4ab9c81"
-        }
+        },
+        "svgHash": "4dc5b039"
       },
       "puerto-nuevo": {
         "slug": "puerto-nuevo",
@@ -1245,7 +1341,8 @@
           "700": "e9d7bdee",
           "1500": "2e9d64e6",
           "3000": "673d9b46"
-        }
+        },
+        "svgHash": "59f6db1c"
       },
       "club-mercedes": {
         "slug": "club-mercedes",
@@ -1259,7 +1356,8 @@
           "700": "aea9a0de",
           "1500": "9441154a",
           "3000": "b4445c56"
-        }
+        },
+        "svgHash": "12d6799f"
       },
       "victoriano-arenas": {
         "slug": "victoriano-arenas",
@@ -1273,7 +1371,8 @@
           "700": "a6ba9a87",
           "1500": "293f6a40",
           "3000": "d5000226"
-        }
+        },
+        "svgHash": "ed9a34cb"
       },
       "defensores-de-cambaceres": {
         "slug": "defensores-de-cambaceres",
@@ -1287,7 +1386,8 @@
           "700": "574d12bf",
           "1500": "19289be4",
           "3000": "b0c908a6"
-        }
+        },
+        "svgHash": "bbc02e9f"
       },
       "leandro-n-alem": {
         "slug": "leandro-n-alem",
@@ -1301,7 +1401,8 @@
           "700": "e72df2d9",
           "1500": "8204a161",
           "3000": "a23a6d02"
-        }
+        },
+        "svgHash": "675aa2e8"
       },
       "justo-jose-de-urquiza": {
         "slug": "justo-jose-de-urquiza",
@@ -1315,7 +1416,8 @@
           "700": "7c95ec74",
           "1500": "cfe2dd2d",
           "3000": "4eed9a3b"
-        }
+        },
+        "svgHash": "718bfb46"
       },
       "deportivo-paraguayo": {
         "slug": "deportivo-paraguayo",
@@ -1329,7 +1431,8 @@
           "700": "4dc61fe3",
           "1500": "acfaa47c",
           "3000": "fe81ddb5"
-        }
+        },
+        "svgHash": "9855b9ea"
       },
       "argentino-de-rosario": {
         "slug": "argentino-de-rosario",
@@ -1343,7 +1446,8 @@
           "700": "1246b75e",
           "1500": "2a576e2d",
           "3000": "e832a12f"
-        }
+        },
+        "svgHash": "b4e5550d"
       },
       "leones-de-rosario": {
         "slug": "leones-de-rosario",
@@ -1357,7 +1461,8 @@
           "700": "469e2c2b",
           "1500": "a13a99c7",
           "3000": "72d6635f"
-        }
+        },
+        "svgHash": "6e251ac8"
       },
       "sportivo-barracas": {
         "slug": "sportivo-barracas",
@@ -1371,7 +1476,8 @@
           "700": "7b14004b",
           "1500": "a67cf401",
           "3000": "a5183ff2"
-        }
+        },
+        "svgHash": "ca992700"
       },
       "central-ballester": {
         "slug": "central-ballester",
@@ -1385,7 +1491,8 @@
           "700": "818e7799",
           "1500": "0a5c6e49",
           "3000": "6f66e27d"
-        }
+        },
+        "svgHash": "03fbeed6"
       },
       "general-lamadrid": {
         "slug": "general-lamadrid",
@@ -1399,7 +1506,8 @@
           "700": "01bc4937",
           "1500": "66068e60",
           "3000": "1d7dc65e"
-        }
+        },
+        "svgHash": "6ecec687"
       },
       "el-porvenir": {
         "slug": "el-porvenir",
@@ -1413,7 +1521,8 @@
           "700": "b80cdda4",
           "1500": "8207ff42",
           "3000": "fe0457a8"
-        }
+        },
+        "svgHash": "bcb73d49"
       },
       "atlas": {
         "slug": "atlas",
@@ -1427,7 +1536,8 @@
           "700": "7f3edad4",
           "1500": "80eadf61",
           "3000": "3c95f106"
-        }
+        },
+        "svgHash": "ca5ae4c8"
       },
       "yupanqui": {
         "slug": "yupanqui",
@@ -1441,7 +1551,8 @@
           "700": "d29b0a93",
           "1500": "abeae7a9",
           "3000": "a9c19647"
-        }
+        },
+        "svgHash": "6894c7fb"
       },
       "fenix": {
         "slug": "fenix",
@@ -1455,7 +1566,8 @@
           "700": "4b89bb52",
           "1500": "3c495423",
           "3000": "50c974fb"
-        }
+        },
+        "svgHash": "568cc13c"
       },
       "claypole": {
         "slug": "claypole",
@@ -1469,7 +1581,8 @@
           "700": "833e08a8",
           "1500": "07b0af4a",
           "3000": "c3739bd9"
-        }
+        },
+        "svgHash": "dcafd9dd"
       },
       "deportivo-muniz": {
         "slug": "deportivo-muniz",
@@ -1483,7 +1596,8 @@
           "700": "5f6afd73",
           "1500": "89abdfe0",
           "3000": "eb57e37c"
-        }
+        },
+        "svgHash": "242eb387"
       },
       "godoy-cruz": {
         "slug": "godoy-cruz",
@@ -1497,19 +1611,22 @@
           "700": "35e3fce3",
           "1500": "c1f885d1",
           "3000": "9b21e52d"
-        }
+        },
+        "svgHash": "03e465cf"
       },
       "san-martin-san-juan": {
         "slug": "san-martin-san-juan",
         "name": "San Martín San Juan",
         "hash": "1da5bb39",
-        "league": ""
+        "league": "",
+        "svgHash": "74f30e9a"
       },
       "platense": {
         "slug": "platense",
         "name": "Platense",
         "hash": "4062422d",
-        "league": ""
+        "league": "",
+        "svgHash": "9f42a0ae"
       },
       "douglas-haig": {
         "slug": "douglas-haig",
@@ -1523,7 +1640,8 @@
           "700": "ed43c351",
           "1500": "0f8d3e64",
           "3000": "4b11ce61"
-        }
+        },
+        "svgHash": "87231647"
       },
       "villa-mitre": {
         "slug": "villa-mitre",
@@ -1537,7 +1655,8 @@
           "700": "2337d788",
           "1500": "c2c9de8c",
           "3000": "4cc2ec89"
-        }
+        },
+        "svgHash": "f8778d4f"
       },
       "germinal": {
         "slug": "germinal",
@@ -1551,7 +1670,8 @@
           "700": "16833ecc",
           "1500": "cfcc060d",
           "3000": "fa8b42c6"
-        }
+        },
+        "svgHash": "13b8a815"
       },
       "guillermo-brown": {
         "slug": "guillermo-brown",
@@ -1565,7 +1685,8 @@
           "700": "d675f1f4",
           "1500": "bf16f769",
           "3000": "dcd5483e"
-        }
+        },
+        "svgHash": "e8188f00"
       },
       "juventud-unida-universitario": {
         "slug": "juventud-unida-universitario",
@@ -1579,7 +1700,8 @@
           "700": "72b26dac",
           "1500": "8875c0f2",
           "3000": "0d9ec820"
-        }
+        },
+        "svgHash": "cc9e01aa"
       },
       "tucuman-central": {
         "slug": "tucuman-central",
@@ -1593,7 +1715,8 @@
           "700": "96a016a2",
           "1500": "2c4e21a3",
           "3000": "a31c2684"
-        }
+        },
+        "svgHash": "f994de4f"
       },
       "libertad-sunchales": {
         "slug": "libertad-sunchales",
@@ -1607,7 +1730,8 @@
           "700": "5e5b10cb",
           "1500": "0ff19163",
           "3000": "2cfe0d49"
-        }
+        },
+        "svgHash": "a59ef565"
       },
       "sportivo-desamparados": {
         "slug": "sportivo-desamparados",
@@ -1621,7 +1745,8 @@
           "700": "d8d5a426",
           "1500": "7144873d",
           "3000": "65c0099c"
-        }
+        },
+        "svgHash": "94017a38"
       },
       "racing-de-olavarria": {
         "slug": "racing-de-olavarria",
@@ -1635,7 +1760,8 @@
           "700": "dd67222c",
           "1500": "331f7263",
           "3000": "90e39303"
-        }
+        },
+        "svgHash": "181bf651"
       },
       "general-paz-juniors": {
         "slug": "general-paz-juniors",
@@ -1649,7 +1775,8 @@
           "700": "dfca2ec4",
           "1500": "adf06abd",
           "3000": "025e74b4"
-        }
+        },
+        "svgHash": "75d4d4ee"
       },
       "gutierrez-sc": {
         "slug": "gutierrez-sc",
@@ -1663,7 +1790,8 @@
           "700": "3e23e88d",
           "1500": "d3e7c12e",
           "3000": "3127755d"
-        }
+        },
+        "svgHash": "7f3bbf87"
       },
       "sportivo-ben-hur": {
         "slug": "sportivo-ben-hur",
@@ -1677,7 +1805,8 @@
           "700": "6f80632c",
           "1500": "1dcfb192",
           "3000": "482f6ebb"
-        }
+        },
+        "svgHash": "4806660c"
       },
       "atletico-policial": {
         "slug": "atletico-policial",
@@ -1691,7 +1820,8 @@
           "700": "a248539d",
           "1500": "a277665c",
           "3000": "e06fce9d"
-        }
+        },
+        "svgHash": "d7f0b6f6"
       },
       "juventud-antoniana": {
         "slug": "juventud-antoniana",
@@ -1705,13 +1835,15 @@
           "700": "c3c3e36c",
           "1500": "b2cafa27",
           "3000": "6d5cd9fe"
-        }
+        },
+        "svgHash": "a92d8cd5"
       },
       "sportivo-belgrano": {
         "slug": "sportivo-belgrano",
         "league": "argentina-primera-division",
         "name": "Sportivo Belgrano",
-        "hash": "706180c7"
+        "hash": "706180c7",
+        "svgHash": "3a9c23e0"
       },
       "rivadavia-de-lincoln": {
         "slug": "rivadavia-de-lincoln",
@@ -1725,7 +1857,8 @@
           "700": "72e92eaf",
           "1500": "8ad0877c",
           "3000": "d16656b3"
-        }
+        },
+        "svgHash": "c6610b52"
       },
       "crucero-del-norte": {
         "slug": "crucero-del-norte",
@@ -1739,7 +1872,8 @@
           "700": "6881344c",
           "1500": "9d5b2e7e",
           "3000": "eef3d79e"
-        }
+        },
+        "svgHash": "eb3e2a21"
       },
       "jorge-gibson-brown": {
         "slug": "jorge-gibson-brown",
@@ -1753,7 +1887,8 @@
           "700": "c4ff5662",
           "1500": "0366d415",
           "3000": "c5fdf7a1"
-        }
+        },
+        "svgHash": "d0b79163"
       },
       "guarani-antonio-franco": {
         "slug": "guarani-antonio-franco",
@@ -1767,13 +1902,15 @@
           "700": "5cfc2935",
           "1500": "fa732f6e",
           "3000": "5b597e1d"
-        }
+        },
+        "svgHash": "e337c9ec"
       },
       "atletico-rafaela": {
         "slug": "atletico-rafaela",
         "league": "argentina-primera-division",
         "name": "Atlético de Rafaela",
-        "hash": "e7a8f2d4"
+        "hash": "e7a8f2d4",
+        "svgHash": "b2afcec3"
       },
       "kimberley-mar-del-plata": {
         "slug": "kimberley-mar-del-plata",
@@ -1787,7 +1924,8 @@
           "700": "f3c6e6b2",
           "1500": "0c6d5f17",
           "3000": "aa51d7ca"
-        }
+        },
+        "svgHash": "0201f4c3"
       },
       "boca-unidos": {
         "slug": "boca-unidos",
@@ -1801,7 +1939,8 @@
           "700": "29344628",
           "1500": "2ea55355",
           "3000": "1a5019b1"
-        }
+        },
+        "svgHash": "9564a7ac"
       },
       "boca-rio-gallegos": {
         "slug": "boca-rio-gallegos",
@@ -1815,7 +1954,8 @@
           "700": "ce8add1c",
           "1500": "decf5db5",
           "3000": "b6932c9d"
-        }
+        },
+        "svgHash": "8bb79d61"
       },
       "union-sunchales": {
         "slug": "union-sunchales",
@@ -1829,7 +1969,8 @@
           "700": "3b2aa2e7",
           "1500": "40596a03",
           "3000": "b1e157e8"
-        }
+        },
+        "svgHash": "6d56907b"
       },
       "gimnasia-concepcion-del-uruguay": {
         "slug": "gimnasia-concepcion-del-uruguay",
@@ -1843,7 +1984,8 @@
           "700": "3509deab",
           "1500": "afd1f818",
           "3000": "59c1e7b1"
-        }
+        },
+        "svgHash": "49de5a1d"
       },
       "santamarina": {
         "slug": "santamarina",
@@ -1857,13 +1999,15 @@
           "700": "333328ab",
           "1500": "4c45217d",
           "3000": "0ddec0af"
-        }
+        },
+        "svgHash": "64243b24"
       },
       "atenas-rio-cuarto": {
         "slug": "atenas-rio-cuarto",
         "league": "argentina-primera-division",
         "name": "Atenas de Río Cuarto",
-        "hash": "32560144"
+        "hash": "32560144",
+        "svgHash": "f672fce9"
       },
       "supercopa-argentina": {
         "slug": "supercopa-argentina",
@@ -1877,7 +2021,8 @@
           "700": "da37ff47",
           "1500": "8851d94e",
           "3000": "500af7c4"
-        }
+        },
+        "svgHash": "84281bb7"
       },
       "costa-brava": {
         "slug": "costa-brava",
@@ -1891,7 +2036,8 @@
           "700": "325a72ad",
           "1500": "dd7103f0",
           "3000": "0bef3554"
-        }
+        },
+        "svgHash": "f10f2aee"
       },
       "defensores-de-vilelas": {
         "slug": "defensores-de-vilelas",
@@ -1905,7 +2051,8 @@
           "700": "9804891d",
           "1500": "b0a376f6",
           "3000": "8cf87632"
-        }
+        },
+        "svgHash": "3f282d0c"
       },
       "torneo-federal-a": {
         "slug": "torneo-federal-a",
@@ -1919,7 +2066,8 @@
           "700": "92723a39",
           "1500": "6b665bc5",
           "3000": "3d069740"
-        }
+        },
+        "svgHash": "23e0fe9f"
       },
       "escobar-fc": {
         "slug": "escobar-fc",
@@ -1933,7 +2081,8 @@
           "700": "cdb6a826",
           "1500": "cd9941df",
           "3000": "32d08065"
-        }
+        },
+        "svgHash": "bfe3b9ef"
       },
       "bartolome-mitre": {
         "slug": "bartolome-mitre",
@@ -1947,7 +2096,8 @@
           "700": "710fd83a",
           "1500": "694e697a",
           "3000": "6c6359f5"
-        }
+        },
+        "svgHash": "7d79e71f"
       },
       "independiente-de-chivilcoy": {
         "slug": "independiente-de-chivilcoy",
@@ -1961,7 +2111,8 @@
           "700": "b33a7550",
           "1500": "3f81fb3a",
           "3000": "cf7a08b0"
-        }
+        },
+        "svgHash": "bcffcded"
       },
       "9-de-julio-de-rafaela": {
         "slug": "9-de-julio-de-rafaela",
@@ -1975,7 +2126,8 @@
           "700": "72b9e599",
           "1500": "c93f44e3",
           "3000": "0e17432a"
-        }
+        },
+        "svgHash": "57b1335c"
       }
     }
   }
