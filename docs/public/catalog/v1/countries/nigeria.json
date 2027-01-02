@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T13:14:43.431Z",
   "country": {
     "slug": "nigeria",
     "iso2": "NG",
@@ -391,6 +391,12 @@
           "1500": "b728e7b3",
           "3000": "d073b8c8"
         }
+      },
+      "adamawa-united": {
+        "slug": "adamawa-united",
+        "name": "Adamawa United",
+        "hash": "2731a026",
+        "league": "nigeria-premier-football-league"
       }
     }
   }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T13:14:43.431Z",
   "country": {
     "slug": "brazil",
     "iso2": "BR",
@@ -4440,6 +4440,36 @@
           "1500": "80115b8b",
           "3000": "2141c92a"
         }
+      },
+      "guarani-de-alegrete": {
+        "slug": "guarani-de-alegrete",
+        "name": "Guarani de Alegrete",
+        "hash": "f807bafa",
+        "league": "brazilian-serie-a"
+      },
+      "fc-esperanca": {
+        "slug": "fc-esperanca",
+        "name": "FC Esperança",
+        "hash": "bec30587",
+        "league": "brazilian-serie-a"
+      },
+      "cer-atlantico": {
+        "slug": "cer-atlantico",
+        "name": "CER Atlântico",
+        "hash": "a01b561a",
+        "league": "brazilian-serie-a"
+      },
+      "metropol": {
+        "slug": "metropol",
+        "name": "Metropol",
+        "hash": "c630faa5",
+        "league": "brazilian-serie-a"
+      },
+      "comercial-sc": {
+        "slug": "comercial-sc",
+        "name": "Comercial-SC",
+        "hash": "fe305659",
+        "league": "brazilian-serie-a"
       }
     }
   }

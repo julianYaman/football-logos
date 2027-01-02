@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T13:14:43.431Z",
   "country": {
     "slug": "slovenia",
     "iso2": "SI",
@@ -657,6 +657,18 @@
           "1500": "ab42b133",
           "3000": "a5db1bcf"
         }
+      },
+      "nk-izola": {
+        "slug": "nk-izola",
+        "name": "NK Izola",
+        "hash": "caa9cc2f",
+        "league": "slovenian-prvaliga"
+      },
+      "nk-jakob": {
+        "slug": "nk-jakob",
+        "name": "NK Jakob",
+        "hash": "c2b4a3ea",
+        "league": "slovenian-prvaliga"
       }
     }
   }

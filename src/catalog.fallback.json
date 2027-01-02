@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:13:10.241Z",
+  "generatedAt": "2027-01-02T13:14:43.431Z",
   "defaultSize": 512,
   "assetBase": "https://assets.football-logos.cc/logos",
   "countries": {
@@ -11158,6 +11158,36 @@
             "1500": "80115b8b",
             "3000": "2141c92a"
           }
+        },
+        "guarani-de-alegrete": {
+          "slug": "guarani-de-alegrete",
+          "name": "Guarani de Alegrete",
+          "hash": "f807bafa",
+          "league": "brazilian-serie-a"
+        },
+        "fc-esperanca": {
+          "slug": "fc-esperanca",
+          "name": "FC Esperança",
+          "hash": "bec30587",
+          "league": "brazilian-serie-a"
+        },
+        "cer-atlantico": {
+          "slug": "cer-atlantico",
+          "name": "CER Atlântico",
+          "hash": "a01b561a",
+          "league": "brazilian-serie-a"
+        },
+        "metropol": {
+          "slug": "metropol",
+          "name": "Metropol",
+          "hash": "c630faa5",
+          "league": "brazilian-serie-a"
+        },
+        "comercial-sc": {
+          "slug": "comercial-sc",
+          "name": "Comercial-SC",
+          "hash": "fe305659",
+          "league": "brazilian-serie-a"
         }
       }
     },
@@ -35168,6 +35198,24 @@
             "1500": "7b18a601",
             "3000": "42dd3d44"
           }
+        },
+        "efc-ruhla-08": {
+          "slug": "efc-ruhla-08",
+          "name": "EFC Ruhla 08",
+          "hash": "c482e718",
+          "league": "bundesliga"
+        },
+        "sc-freital": {
+          "slug": "sc-freital",
+          "name": "SC Freital",
+          "hash": "10a1dc17",
+          "league": "bundesliga"
+        },
+        "sv-empor-wanzleben": {
+          "slug": "sv-empor-wanzleben",
+          "name": "SV Empor Wanzleben",
+          "hash": "ca8e1bf4",
+          "league": "bundesliga"
         }
       }
     },
@@ -37441,6 +37489,12 @@
             "1500": "f8012bcc",
             "3000": "658f3f00"
           }
+        },
+        "poseidon-nea-michaniona": {
+          "slug": "poseidon-nea-michaniona",
+          "name": "Poseidon Nea Michaniona",
+          "hash": "5e990931",
+          "league": "super-league-1"
         }
       }
     },
@@ -46287,6 +46341,12 @@
             "1500": "2df5c102",
             "3000": "9e03c7d0"
           }
+        },
+        "millesimo": {
+          "slug": "millesimo",
+          "name": "Millesimo",
+          "hash": "a9c3a0dc",
+          "league": "serie-a"
         }
       }
     },
@@ -54467,6 +54527,12 @@
             "1500": "b728e7b3",
             "3000": "d073b8c8"
           }
+        },
+        "adamawa-united": {
+          "slug": "adamawa-united",
+          "name": "Adamawa United",
+          "hash": "2731a026",
+          "league": "nigeria-premier-football-league"
         }
       }
     },
@@ -65519,6 +65585,18 @@
             "1500": "ab42b133",
             "3000": "a5db1bcf"
           }
+        },
+        "nk-izola": {
+          "slug": "nk-izola",
+          "name": "NK Izola",
+          "hash": "caa9cc2f",
+          "league": "slovenian-prvaliga"
+        },
+        "nk-jakob": {
+          "slug": "nk-jakob",
+          "name": "NK Jakob",
+          "hash": "c2b4a3ea",
+          "league": "slovenian-prvaliga"
         }
       }
     },
@@ -76148,6 +76226,12 @@
             "1500": "6a17f6e1",
             "3000": "899d0fe6"
           }
+        },
+        "sk-vilkhivtsi": {
+          "slug": "sk-vilkhivtsi",
+          "name": "SC Vilkhivtsi",
+          "hash": "7470315b",
+          "league": "ukrainian-premier-league"
         }
       }
     },
@@ -78946,6 +79030,36 @@
             "1500": "365b4868",
             "3000": "6c5143cf"
           }
+        },
+        "northern-colorado-hailstorm-fc": {
+          "slug": "northern-colorado-hailstorm-fc",
+          "name": "Northern Colorado Hailstorm FC",
+          "hash": "fc7d6062",
+          "league": "mls"
+        },
+        "queensboro-fc": {
+          "slug": "queensboro-fc",
+          "name": "Queensboro FC",
+          "hash": "7f939cc6",
+          "league": "mls"
+        },
+        "rayo-okc": {
+          "slug": "rayo-okc",
+          "name": "Rayo OKC",
+          "hash": "bff4e303",
+          "league": "mls"
+        },
+        "reno-1868-fc": {
+          "slug": "reno-1868-fc",
+          "name": "Reno 1868 FC",
+          "hash": "a126a8a8",
+          "league": "mls"
+        },
+        "rio-grande-valley-fc-toros": {
+          "slug": "rio-grande-valley-fc-toros",
+          "name": "Rio Grande Valley FC Toros",
+          "hash": "ec863b8d",
+          "league": "mls"
         }
       }
     },
@@ -80759,5 +80873,5 @@
       }
     }
   },
-  "contentHash": "bf244ad6a24e2ec7"
+  "contentHash": "8ffe9121d6d69f32"
 }
